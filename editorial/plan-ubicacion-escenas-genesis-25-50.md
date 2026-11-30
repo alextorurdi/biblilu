@@ -11,7 +11,7 @@ Fuente de las correcciones aprobadas: [acuerdos-distribucion-genesis-25-50.md](a
 
 | Escena | Escritorio (E) | Móvil (M) | Ambos (A) |
 |---|---|---|---|
-| **16 De Abraham a Isaac** (25:1–18) | Funeral de Abraham hasta **25:10**; mapa de descendencias desde **25:11** hasta fin | Funeral tras **25:10**; mapa al **final** | **Árbol 09** tras **25:4**; **Árbol 10** tras **25:17** |
+| **16 De Abraham a Isaac** (25:1–18) | Ilustración pendiente, lateral toda la escena | Ilustración tras **25:10** | **Árbol 09** tras **25:4**; **Árbol 10** tras **25:16**; sin mapa |
 | **17 Isaac** (25:19–26:35) | Imagen del guiso/primogenitura desde inicio hasta el cambio alrededor de **26:17**; mapa de Gerar/Beerseba desde **26:17** al final | Imagen tras **25:34**; mapa tras **26:17** | Sin árbol adicional fijado |
 | **18 Bendición** (27:1–40) | Imagen de la bendición de Isaac durante toda la escena | Imagen tras **27:29** | Sin nuevo mapa |
 | **19 Piedra** (27:41–28:22) | Mapa Beerseba–Bet-el–Harán hasta **28:11**; sueño de Jacob desde **28:12** | Mapa tras **28:4**; ilustración tras **28:17** | Sin árbol nuevo |
@@ -51,3 +51,5 @@ Fuente de las correcciones aprobadas: [acuerdos-distribucion-genesis-25-50.md](a
 
 - **23/11/2026:** propuesta completa del editor en `Contrapropuesta.wps`. 
 - **23/11/2026:** aceptadas las seis correcciones de referencias/cortes (2A), reorganización de Edom, aclaración de Árboles 14–18 y cortes móviles de Reencuentro, ilustración sustitutiva de Horror, cambio de lateral en Coda y plan completo de Hambre. Documentadas en [acuerdos](acuerdos-distribucion-genesis-25-50.md).
+
+- **30/11/2026, P6:** el editor rectifica la escena 16: elimina las dos notas propuestas y el mapa; una única ilustración lateral en escritorio y tras Gn 25:10 en móvil; árboles 09 y 10 tras Gn 25:4 y 25:16 en ambos formatos. Se interpreta «15:16» como «25:16» por el alcance de la escena. Prevalece sobre la distribución P1 anterior.
