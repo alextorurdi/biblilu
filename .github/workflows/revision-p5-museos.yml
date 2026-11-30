@@ -51,9 +51,13 @@ jobs:
           }
           met={'objetos/anillo':'signet ring','objetos/arco-y-flechas':'bow','objetos/aretes':'earrings','objetos/baston':'walking stick','objetos/cama':'bed','objetos/canasta':'basket','objetos/carro':'chariot','objetos/cetro':'scepter','objetos/copa':'cup','objetos/espada':'sword','objetos/estela':'stela','objetos/idolo':'figurine','objetos/manto':'shawl','objetos/mesa':'table','objetos/saco':'bag','objetos/sello-y-cordon':'cylinder seal','objetos/terafin':'Judean figurine','objetos/tumba':'tomb model','objetos/tunica':'tunic','objetos/velo':'veil','objetos/yugo':'yoke','instrumentos/tof':'drum','materiales/perfume':'perfume vessel'}
           rows=[]
+          exact={'objetos/cabana':['File:Sumerian Reed Mudhif.jpg','File:Mudhif Reception Hall (30943793762).jpg','File:مضيف قصب سومري Sumerian Reed Mudhif.jpg'],'objetos/estela':['File:Monoliths at gezer.jpg','File:Standing Stones at Gezer B (5759253530).jpg'],'objetos/terafin':['File:Nude female figure (Judean pillar figurine) MET DP-42289-001.jpg']}
           for eid,term in commons.items():
               try:
                   q={'action':'query','format':'json','generator':'search','gsrsearch':term+' filetype:bitmap','gsrnamespace':6,'gsrlimit':16,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':500}
+                  if eid in exact:
+                      q={k:v for k,v in q.items() if k not in ('generator','gsrsearch','gsrnamespace','gsrlimit')}
+                      q['titles']='|'.join(exact[eid]);q['redirects']=1
                   data=get('https://commons.wikimedia.org/w/api.php?'+urlencode(q))
                   if 'error' in data:raise ValueError(str(data['error']))
                   result=[]
@@ -74,7 +78,7 @@ jobs:
           api='https://collectionapi.metmuseum.org/public/collection/v1/'
           for eid,term in met.items():
               try:
-                  ids=get(api+'search?'+urlencode({'hasImages':'true','isPublicDomain':'true','departmentId':10 if eid not in ('objetos/sello-y-cordon','objetos/terafin','objetos/espada','objetos/yugo') else 3,'q':term})).get('objectIDs') or []
+                  ids=get(api.replace('/v1/','/v1.1/')+'search?'+urlencode({'hasImages':'true','title':'true','dateBegin':-3500,'dateEnd':500,'limit':20,'departmentId':10 if eid not in ('objetos/sello-y-cordon','objetos/terafin','objetos/espada','objetos/yugo') else 3,'q':term})).get('objectIDs') or []
                   result=[]
                   for oid in ids[:12]:
                       try:
