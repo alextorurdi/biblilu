@@ -1,6 +1,6 @@
 # BIBLILU · Génesis 25–50 · P5: recursos documentales y gráficos
 
-**Estado 30/11/2026: en curso.** Base validada P4: `13f3236305e75cbc4206073789ceb17cb00dedc1`. No se modifica data/, assets/ ni docs/; los recursos definitivos y su publicación se reservan a la integración aprobada.
+**Estado 30/11/2026: cerrada editorial y técnicamente en versión de revisión; no publicada.** Base validada P4: `13f3236305e75cbc4206073789ceb17cb00dedc1`. No se modifica data/, assets/ ni docs/; los recursos definitivos y su publicación se reservan a la integración aprobada.
 
 ## Inventario y primer lote
 
@@ -67,3 +67,7 @@ Ejecutar el nuevo generador de revisión P5 y los controles integrales P4/P5; ex
 ## Aprobación editorial expresa — 30/11/2026
 
 El editor aprueba P5-AP-01 a P5-AP-05: lámina horea, Lugares, representación regional de tribus, 54 imágenes para 52 fichas y reserva de Escalera de Jacob para P6. [Acta](p5-genesis-25-50/aprobaciones.json). No quedan decisiones editoriales P5 pendientes. La integración reproducible de los bytes aprobados y los enlaces comunes se comprueba en una salida de revisión; no se publica. P6 se inicia con los recursos y cortes aprobados, sin reabrirlos. El cierre técnico se registra por separado.
+
+## Cierre P5 — 30/11/2026
+
+Las cinco decisiones están aprobadas. [Actions 46407740783](https://github.com/alextorurdi/biblilu/actions/runs/46407740783) comprueba la integración aislada: 54 imágenes con SHA-256 exacto en 52 fichas, 48 enlaces de Lugares/Tribus a la cartografía común de revisión, visor genealógico aprobado y 874 anclas BES. [Archivo permanente](https://github.com/alextorurdi/biblilu/tree/f080395e434c04d698aaff0730785c8a2fbc4de8/editorial/p5-genesis-25-50/archivo-aprobado): 54 PNG y atribuciones, commit f080395e434c04d698aaff0730785c8a2fbc4de8, rama editorial independiente; [control de archivo](https://github.com/alextorurdi/biblilu/actions/runs/46407927271) correcto. No depende de la caducidad de los artefactos. P5 cerrada en versión de revisión, sin publicación ni alteraciones en data/, docs/ o assets/ de main; la integración en el pipeline definitivo y el despliegue se reservan a P8–P9. [Continuar P6](fase6-genesis-plan-y-seguimiento.md).
