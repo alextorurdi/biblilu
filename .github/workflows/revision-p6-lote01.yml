@@ -1,0 +1,56 @@
+name: P5 integracion aprobada y P6 lote 01
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p6-lote01.yml'
+      - 'scripts/build_genesis_p6_review.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar exactamente los archivos aprobados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/p5-inputs"
+          for id in 15360220884 15368215689 15370736124; do
+            mkdir "$RUNNER_TEMP/p5-inputs/$id"
+            gh api "/repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$RUNNER_TEMP/p5-inputs/$id"
+          done
+      - name: Integrar P5 y generar revisión P6
+        run: python3 scripts/build_genesis_p6_review.py --output "$RUNNER_TEMP/p6-review" --inputs "$RUNNER_TEMP/p5-inputs"
+      - name: Comprobar anclas y recursos
+        run: |
+          python3 - <<'PY'
+          import os,re,json
+          from pathlib import Path
+          from html.parser import HTMLParser
+          root=Path(os.environ['RUNNER_TEMP'])/'p6-review'/'biblilu-p5-review'
+          scene=json.loads(Path('editorial/p2-rutas-genesis-25-50.json').read_text())['escenas']
+          total=0
+          for s in scene:
+              p=root/'genesis'/s['ruta']/'index.html'
+              t=p.read_text()
+              anchors=re.findall(r'class="verse-inline" id="(gn-\d+-\d+)"',t)
+              assert len(anchors)==s['versiculos'] and anchors[0]==s['primer_ancla'] and anchors[-1]==s['ultima_ancla']
+              total+=len(anchors)
+          assert total==874
+          assert len(list((root/'assets/p5-aprobadas').rglob('*.png')))==54
+          print('CONTROL OK: 874 anclas, 19 escenas, 54 archivos aprobados')
+          PY
+      - name: No tocar la web publicada
+        if: always()
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p6-lote01-revision
+          path: ${{ runner.temp }}/p6-review
+          retention-days: 30
