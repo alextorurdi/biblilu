@@ -53,8 +53,32 @@ def get_rivers(out):
         features.append({'type':'Feature','properties':{'id':'lugares/nilo','nombre':'Nilo','fuente':url,'licencia':'Natural Earth, public domain','nota':'Curso moderno en Egipto; no reconstruye el delta antiguo.'},'geometry':{'type':'MultiLineString','coordinates':reaches}})
         print('RIO NILO',len(reaches),sum(map(len,reaches)),flush=True)
     except Exception as e:errors.append({'id':'lugares/nilo','error':str(e)})
+    # Relación Zarqa identificada en Wikimedia Commons / Wikidata.
+    direct='https://api.openstreetmap.org/api/0.6/relation/10323868/full.json'
+    try:
+        osm=fetch(direct,35)['elements']
+        relation=next(e for e in osm if e['type']=='relation' and e['id']==10323868)
+        tags=relation.get('tags',{})
+        names=' '.join(str(v) for k,v in tags.items() if k.startswith('name')).lower()
+        assert re.search(r'zarqa|jabbok|zarka|الزرقاء',names),tags
+        assert tags.get('type')=='waterway' or tags.get('waterway')=='river',tags
+        node={e['id']:[round(e['lon'],6),round(e['lat'],6)] for e in osm if e['type']=='node'}
+        ways={e['id']:e for e in osm if e['type']=='way'}
+        members=[m['ref'] for m in relation['members'] if m['type']=='way' and m.get('role','') not in ('side_stream','tributary','side_channel')]
+        lines=[]
+        used=[]
+        for wid in dict.fromkeys(members):
+            w=ways[wid]
+            if w.get('tags',{}).get('waterway') not in ('river','stream'):continue
+            line=[node[n] for n in w['nodes']]
+            if len(line)>1:lines.append(line);used.append(wid)
+        lines=clip(lines,[35.45,31.85,36.35,32.50])
+        if not lines:raise ValueError('Relación sin tramos fluviales utilizables')
+        features.append({'type':'Feature','properties':{'id':'lugares/jaboc','nombre':'Jaboc / Zarqa','fuente':direct,'relacion_osm':10323868,'licencia':'ODbL 1.0; © OpenStreetMap contributors','atribucion':'https://www.openstreetmap.org/copyright','ids_osm':used,'nota':'Curso moderno de referencia de la relación OSM Zarqa; no identifica el vado ni reconstruye el cauce antiguo.'},'geometry':{'type':'MultiLineString','coordinates':lines}})
+        print('RIO JABOC API OFICIAL',len(lines),sum(map(len,lines)),flush=True)
+    except Exception as e:errors.append({'id':'lugares/jaboc','endpoint':direct,'error':str(e)})
     query='[out:json][timeout:35];(way["waterway"="river"]["name:en"~"^(Zarqa|Az Zarqa|Jabbok|Zarka)( River)?$",i](31.9,35.45,32.45,36.35);way["waterway"="river"]["name"~"^(Zarqa|Az Zarqa|Jabbok|Zarka)( River)?$",i](31.9,35.45,32.45,36.35);way["waterway"="river"]["name"~"الزرقاء"](31.9,35.45,32.45,36.35););out geom;'
-    for endpoint in ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter']:
+    for endpoint in ([] if any(f['properties']['id']=='lugares/jaboc' for f in features) else ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter']):
         try:
             result=fetch(endpoint+'?'+urlencode({'data':query}),50)
             ways={e['id']:e for e in result.get('elements',[]) if e.get('type')=='way' and len(e.get('geometry',[]))>=2}
@@ -86,17 +110,19 @@ def main():
     def link(id):return '../biblilu-p5-review/apendices/'+quote(id,safe='/')+'/index.html'
     def marker(c,label,colour,ref,id,kind):
         x,y=xy(c)
-        return f'<g class="{kind}"><title>{esc(label+" — "+ref)}</title><circle cx="{x:.2f}" cy="{y:.2f}" r="3" fill="{colour}" stroke="#fff" stroke-width=".6"/><text x="{x+5:.2f}" y="{y-4:.2f}" fill="{colour}" font-size="8" paint-order="stroke" stroke="#fff" stroke-width="1.7">{esc(label)}</text></g>'
+        symbol='<path d="M0,-4 L4,0 L0,4 L-4,0 Z" fill="'+colour+'" stroke="#fff" stroke-width=".7"/>' if kind in ('tribu','region') else '<circle r="3.5" fill="'+colour+'" stroke="#fff" stroke-width=".8"/>'
+        return f'<g class="{kind} map-marker" transform="translate({x:.2f},{y:.2f})" data-label="{esc(label)}" data-ref="{esc(ref)}" data-entry="{esc(id)}" role="button" tabindex="0" aria-label="{esc(label)}"><title>{esc(label+" — "+ref)}</title><g class="map-marker-scale">{symbol}<text class="map-label" x="7" y="-5" fill="{colour}" font-size="11" paint-order="stroke" stroke="#fff" stroke-width="2.2">{esc(label)}</text></g></g>'
     paths=[]
     for f in rivers:
         for l in f['geometry']['coordinates']:
-            paths.append('<path d="M'+' L'.join(map(point,l))+'" stroke="#197ca7" stroke-width="1.7" fill="none"/>')
+            paths.append('<path d="M'+' L'.join(map(point,l))+'" stroke="#197ca7" stroke-width="1.7" vector-effect="non-scaling-stroke" fill="none"/>')
     loc=[];rows=[]
     for p in places:
         coords=p.get('coordenadas')
         if coords is not None:
             loc.append(marker(coords,p['nombre'],'#9b511b',p['representacion'],p['id'],'lugar'))
         rows.append(f'<tr><td><a href="{link(p["id"])}">{esc(p["nombre"])}</a></td><td>{esc(p["representacion"])}</td></tr>')
+    loc.append(marker([35.60,30.55],'Edom (región)','#9b511b','Referencia regional; sin fronteras ni ubicación puntual','lugares/edom','region'))
     reg=[]
     for f in tribes['features']:
         p=f['properties']
@@ -107,7 +133,7 @@ def main():
         trows.append(f'<tr><td><a href="{link(p["id"])}">{esc(p["nombre"])}</a></td><td>{esc(p["rotulo"])}</td><td>{esc(p["referencia"])}</td></tr>')
     trows.append('<tr><td>Levitas</td><td>Sin territorio propio</td><td>Jos 21; Nm 35:1–8</td></tr>')
     body='''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BIBLILU · Propuesta cartográfica P5</title><style>
-body{font:16px Arial,sans-serif;color:#27392e;background:#f7f5ef;max-width:1200px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif}svg{width:100%;height:auto;background:#dce6e6;border:1px solid #bbb}table{border-collapse:collapse;width:100%;margin:12px 0}td,th{padding:7px;text-align:left;border-bottom:1px solid #ccc}a{color:#285d4a}button{padding:8px;margin:4px}small{line-height:1.5}.off{display:none}</style><h1>Cartografía P5 · propuesta de revisión</h1><p>Los rótulos tribales son anclajes regionales, no fronteras ni reconstrucciones de asentamientos patriarcales. Los ríos son trazados modernos; las localizaciones hipotéticas siguen siendo hipótesis.</p><p>''' + ''.join('<button type="button" data-view="'+v+'">'+label+'</button>' for v,label in [('0 0 1280 920','Oriente Próximo'),('398 403 130 133','Canaán y Transjordania'),('225 490 280 400','Egipto')]) + '''<button id="toggletribus">Mostrar/ocultar tribus</button><button id="togglelugares">Mostrar/ocultar lugares</button></p><svg id="mapa" viewBox="0 0 1280 920" role="img" aria-label="Mapa de revisión"><image href="relieve.webp" width="1280" height="920" preserveAspectRatio="none"/>''' + ''.join(paths) + '<g id="lugares">'+''.join(loc)+'</g><g id="tribus">'+''.join(reg)+'</g></svg><p><small>Relieve: recurso histórico del Atlas BIBLILU. Hidrografía: Natural Earth (dominio público); si hay trazados del Jaboc, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL 1.0. Datos modernos, no reconstrucción histórica.</small></p><h2>Lugares</h2><table><tr><th>Ficha</th><th>Representación</th></tr>'+''.join(rows)+'</table><h2>Tribus</h2><table><tr><th>Ficha</th><th>Región</th><th>Referencia</th></tr>'+''.join(trows)+'</table><script>document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>document.getElementById("mapa").setAttribute("viewBox",b.dataset.view));for(const x of ["tribus","lugares"])document.getElementById("toggle"+x).onclick=()=>document.getElementById(x).classList.toggle("off");</script></html>'
+body{font:16px Arial,sans-serif;color:#27392e;background:#f7f5ef;max-width:1200px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif}svg{width:100%;height:auto;background:#dce6e6;border:1px solid #bbb}table{border-collapse:collapse;width:100%;margin:12px 0}td,th{padding:7px;text-align:left;border-bottom:1px solid #ccc}a{color:#285d4a}button{padding:8px;margin:4px}small{line-height:1.5}.off{display:none}.map-marker{cursor:pointer}.map-marker:focus{outline:none}.map-marker:focus .map-marker-scale,.map-marker:hover .map-marker-scale{filter:drop-shadow(0 0 2px #000)}.map-marker:focus .map-label,.map-marker:hover .map-label{visibility:visible!important;font-weight:bold}#selection{min-height:42px;border-left:3px solid #a4471d;padding:8px 12px;background:#eeede6}</style><h1>Cartografía P5 · propuesta de revisión</h1><p>Los rótulos tribales son anclajes regionales, no fronteras ni reconstrucciones de asentamientos patriarcales. Los ríos son trazados modernos; las localizaciones hipotéticas siguen siendo hipótesis.</p><p>''' + ''.join('<button type="button" data-view="'+v+'">'+label+'</button>' for v,label in [('0 0 1280 920','Oriente Próximo'),('398 403 130 133','Canaán y Transjordania'),('225 490 280 400','Egipto')]) + '''<button id="toggletribus">Mostrar/ocultar tribus</button><button id="togglelugares">Mostrar/ocultar lugares</button></p><svg id="mapa" viewBox="0 0 1280 920" role="img" aria-label="Mapa de revisión"><image href="relieve.webp" width="1280" height="920" preserveAspectRatio="none"/>''' + ''.join(paths) + '<g id="lugares">'+''.join(loc)+'</g><g id="tribus">'+''.join(reg)+'</g></svg><p id="selection" aria-live="polite">Selecciona un símbolo para consultar la ficha. Círculos: lugares; rombos: rótulos regionales.</p><p><small>Relieve: recurso histórico del Atlas BIBLILU. Hidrografía: Natural Earth (dominio público); si hay trazados del Jaboc, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL 1.0. Datos modernos, no reconstrucción histórica.</small></p><h2>Lugares</h2><table><tr><th>Ficha</th><th>Representación</th></tr>'+''.join(rows)+'</table><h2>Tribus</h2><table><tr><th>Ficha</th><th>Región</th><th>Referencia</th></tr>'+''.join(trows)+'</table><script>const map=document.getElementById("mapa"),markers=[...map.querySelectorAll(".map-marker")];function layout(){const scale=map.viewBox.baseVal.width/1280;const used=[];for(const m of markers){m.querySelector(".map-marker-scale").setAttribute("transform","scale("+scale+")");m.querySelector(".map-label").style.visibility="visible"}for(const m of markers){const t=m.querySelector(".map-label"),r=t.getBoundingClientRect(),visible=!!m.getClientRects().length&&!m.closest(".off")&&r.width>0;if(!visible||used.some(x=>r.left<x.right+3&&r.right>x.left-3&&r.top<x.bottom+3&&r.bottom>x.top-3))t.style.visibility="hidden";else used.push(r)}}function choose(m){const target=document.getElementById("selection");target.replaceChildren();const strong=document.createElement("strong");strong.textContent=m.dataset.label+" — ";const text=document.createTextNode(m.dataset.ref+" · ");const a=document.createElement("a");a.href="../biblilu-p5-review/apendices/"+m.dataset.entry+"/index.html";a.textContent="Consultar ficha";target.append(strong,text,a)}for(const m of markers){m.addEventListener("click",()=>choose(m));m.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose(m)}})}document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{map.setAttribute("viewBox",b.dataset.view);layout()});for(const x of ["tribus","lugares"])document.getElementById("toggle"+x).onclick=()=>{document.getElementById(x).classList.toggle("off");layout()};window.addEventListener("resize",layout);layout();</script></html>'
     (out/'index.html').write_text(body,encoding='utf-8')
-    print('CARTOGRAFIA',len(loc),'puntos',len(reg),'rotulos de 16 tribus, 1 sin territorio',len(rivers),'rios',flush=True)
+    print('CARTOGRAFIA',len(loc)-1,'puntos y 1 rotulo de Edom',len(reg),'rotulos de 16 tribus, 1 sin territorio',len(rivers),'rios',flush=True)
 if __name__=='__main__':main()
