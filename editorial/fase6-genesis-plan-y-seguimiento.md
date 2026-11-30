@@ -1,0 +1,31 @@
+# BIBLILU · Génesis 25–50 · P6: revisión editorial de escenas
+
+**Estado: P6 iniciada el 30/11/2026, lote 01 en revisión.** P5 cerrada editorial y técnicamente en versión de trabajo; ninguna publicación. Base: [P5 y aprobaciones](fase5-genesis-plan-y-seguimiento.md), [protocolo](protocolo-libros.md), [P1](fase1-genesis.md), [distribución aprobada](plan-ubicacion-escenas-genesis-25-50.md), [traspaso P4](p4-genesis-25-50/traspaso-p5-p6.md).
+
+## Lotes narrativos
+
+| Lote | Escenas | Estado |
+|---|---|---|
+| 01 | 16 De Abraham a Isaac; 17 Isaac; 18 Bendición | Borrador de revisión, 109 versículos, 247 enlaces contextuales y 9 notas propuestas; imágenes y montaje pendientes |
+| 02 | 19 Piedra; 20 Trabajo; 21 Nacimiento; 22 Salario; 23 Luchas | Pendiente; Escalera de Jacob reservada como visión narrativa |
+| 03 | 24 Horror; 25 Despedidas; 26 Edom | Pendiente |
+| 04 | 27 Venta; 28 Judá; 29 Sueños | Pendiente |
+| 05 | 30 Hambre; 31 Reencuentro; 32 Quinto | Pendiente; Hambre indivisa, 121 versículos |
+| 06 | 33 Testamento; 34 Coda | Pendiente |
+
+[Matriz operativa de las 19 escenas](p6-genesis-25-50/matriz-escenas.json). Lotes definidos por afinidad narrativa como decisión operativa del asistente, sin alterar los cortes aprobados.
+
+## Lote 01: resultado
+
+[Propuestas de revisión y recursos](p6-genesis-25-50/lote-01.json): 9 notas nuevas no aprobadas; tres encuadres narrativos (funeral de Abraham, guiso de Esaú, bendición de Jacob); referencias a dos mapas y árboles 09–10, conservando los cortes E/M/A. El artículo compartido de primogenitura y bendición se propone para P7, no se redacta ni se publica.
+
+[Control Actions 46407740783](https://github.com/alextorurdi/biblilu/actions/runs/46407740783) OK: las 19 escenas BES tienen 874 anclas; se integran 54 recursos gráficos P5 y 48 enlaces a cartografía de revisión. En las primeras tres escenas (109 versos), se añaden 247 enlaces de P3/P4 por posición exacta. Se conservan sin enlace cinco menciones en discursos divinos (Gn 26:2,3,5,24 x2); no se otorgan excepciones no aprobadas. [Control](p6-genesis-25-50/control-lote-01.json) y [ZIP](https://github.com/alextorurdi/biblilu/actions/runs/46407740783/artifacts/15373726255). No se alteró data/, docs/ ni assets/.
+
+[Notas de traspaso](p6-genesis-25-50/notas-traspaso.json): siete registros de los acuerdos P3/P4, cinco literales aprobados y dos borradores (Cisterna/Pozo y Cilicio) pendientes de revisión de redacción. No corregir el texto literal del editor de Gn 31:27 sin autorización. Conservar «Qesitá» y su enlace específico conforme al texto. Numeración de notas global pendiente.
+
+## Reanudar
+
+1. Completar el lote 01 con ilustraciones de escena, mapas de detalle y montaje en los cortes aprobados de escritorio/móvil/ambos. Los enlaces actuales a mapas y árboles son de referencia, no montaje definitivo.
+2. Comprobar visualmente escritorio y móvil; verificar enlaces inversos a los versículos y bibliografía y el panel lateral, incluido el último recurso.
+3. Presentar lote 01 completo para aprobación editorial. No volver a pedir aprobación de los 54 recursos P5. Mantener las tres ilustraciones narrativas P6 como pendientes hasta contar con imágenes pertinentes.
+4. Continuar lotes 02–06, luego P7–P9 conforme al protocolo. Las escenas Gn 1–24 siguen en RVR1960; las menciones retrospectivas se prepararán sin modificar su texto. No publicar.
