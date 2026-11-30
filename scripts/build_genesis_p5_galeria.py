@@ -21,7 +21,7 @@ def get(url): return json.loads(fetch(url))
 def commons(q):
     return get('https://commons.wikimedia.org/w/api.php?'+urlencode({'action':'query','format':'json','formatversion':2,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':800,**q}))
 def clean(s):return html.unescape(re.sub(r'<[^>]*>',' ',s or '')).strip()
-def lic_ok(s):return s in ('CC0','Public domain') or bool(re.fullmatch(r'CC BY(?:-SA)? [234]\.\d',s))
+def lic_ok(s):return s in ('CC0','Public domain') or bool(re.fullmatch(r'CC BY(?:-SA)? [1234]\.\d',s))
 def meta(page):
     if page.get('missing') or not page.get('imageinfo'):raise ValueError('Archivo no encontrado')
     i=page['imageinfo'][0];m=i.get('extmetadata',{})
@@ -37,7 +37,7 @@ def meta(page):
 def verify(r):
     if r['proveedor']=='articulo':
         # Figura 39, Avner (2023), licencia CC BY 4.0 declarada en el artículo; sin crédito de terceros en el pie.
-        return dict(titulo='Dos tipos de majanos del Néguev (figura 39)',fuente='https://doi.org/10.3390/rel14121472',autor='Uzi Avner',licencia='CC BY 4.0',licencia_url='https://creativecommons.org/licenses/by/4.0/',descripcion='Maaleh Deqalim y Maaleh Shaharut: dos montones de piedras de referencia; no el de Galaad.',fecha_fuente='2023',url_archivo='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039.png',url_revision='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039-550.jpg')
+        return dict(titulo='Dos tipos de majanos del Néguev (figura 39)',fuente='https://doi.org/10.3390/rel14121472',autor='Uzi Avner',licencia='CC BY 4.0',licencia_url='https://creativecommons.org/licenses/by/4.0/',descripcion='Maaleh Deqalim y Maaleh Shaharut: dos montones de piedras de referencia; no el de Galaad.',fecha_fuente='2023',url_archivo='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039-550.jpg',url_revision='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039-550.jpg')
     if r['proveedor']=='met':
         oid=r['object_id'];x=get('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(oid))
         if not x.get('isPublicDomain') or not x.get('primaryImageSmall'):raise ValueError('No consta Open Access de esta imagen')
@@ -65,7 +65,7 @@ def main():
     # Propuestas adicionales: no se dan por existentes antes de consulta.
     extra=[
         dict(id='materiales/piel-animal',proveedor='commons',archivo='File:Cow hide stretched and pegged to the ground for drying in Mpambire drum-making workshop.jpg',nota='Piel bovina sin curtir, secado tradicional en Uganda (2026); analogía técnica moderna.'),
-        dict(id='materiales/sangre',proveedor='commons',archivo='File:Blood smears.jpg',nota='Muestras de sangre sobre portaobjetos, fotografía moderna.'),
+        dict(id='materiales/sangre',proveedor='commons',archivo='File:Blood.jpg',nota='Gotas de sangre humana; fotografía del material, sin contexto narrativo.'),
         dict(id='objetos/majano',proveedor='articulo',nota='Avner, U. (2023). Prehistoric cult sites along the desert roads. Religions, 14(12), 1472, fig. 39. No identificar con el de Galaad.'),
         dict(id='materiales/polvo',proveedor='commons',archivo='File:Dry sowing near Junee to east.jpg',nota='Polvo de tierra en suspensión durante labores agrícolas modernas; no reconstrucción antigua.'),
     ]
