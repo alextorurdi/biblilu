@@ -1,0 +1,53 @@
+name: Revision integral P5
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-integral.yml'
+      - 'scripts/build_genesis_p5.py'
+      - 'editorial/p5-genesis-25-50/**'
+permissions:
+  contents: read
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar vista aislada y validar P4 y P5.1
+        run: |
+          set -o pipefail
+          python3 scripts/build_genesis_p5.py --output "$RUNNER_TEMP/biblilu-p5-review" | tee "$RUNNER_TEMP/p5-validacion.txt"
+      - name: Control de inventarios y cartografia
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+          p = Path('editorial/p5-genesis-25-50')
+          read = lambda f: json.loads((p/f).read_text())
+          places = read('lugares.json')['registros']
+          assert len(places) == len({x['id'] for x in places}) == 31
+          points = {x['id']:x['coordenadas'] for x in places if x['coordenadas'] is not None}
+          assert len(points) == 20
+          assert all(-180 <= c[0] <= 180 and -90 <= c[1] <= 90 for c in points.values())
+          geo = read('lugares.geojson')
+          assert len(geo['features']) == 20
+          assert sorted(tuple(f['geometry']['coordinates']) for f in geo['features']) == sorted(tuple(c) for c in points.values())
+          tribes = read('tribus.json')['registros']
+          assert len(tribes) == len({x['id'] for x in tribes}) == 17
+          assert all(x.get('region_propuesta') and x.get('referencia_cartografica') for x in tribes)
+          assert all(x['geometria'] is None for x in tribes)
+          print('Lugares:', dict(Counter(x['estado'] for x in places)))
+          print('Tribus: 17 criterios, ninguna geometria aprobada.')
+          PY
+      - name: Confirmar que no se modifico la web publicada
+        run: git diff --exit-code -- data docs assets
+      - name: Guardar visor de revision y resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: biblilu-p5-review
+          path: |
+            ${{ runner.temp }}/biblilu-p5-review
+            ${{ runner.temp }}/p5-validacion.txt
+          retention-days: 7
