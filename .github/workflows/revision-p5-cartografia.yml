@@ -1,0 +1,93 @@
+name: P5 cartografia y navegador
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-cartografia.yml'
+      - 'scripts/build_genesis_p5_cartografia.py'
+      - 'editorial/p5-genesis-25-50/tribus-rotulos-propuestos.geojson'
+permissions:
+  contents: read
+jobs:
+  cartografia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir visor editorial P5
+        run: python3 scripts/build_genesis_p5.py --output "$RUNNER_TEMP/biblilu-p5-review"
+      - name: Construir propuesta cartografica y obtener trazados modernos
+        run: python3 scripts/build_genesis_p5_cartografia.py --output "$RUNNER_TEMP/p5-cartografia"
+      - name: Comprobar enlaces locales y estructura
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          p=root/'p5-cartografia'
+          text=(p/'index.html').read_text()
+          refs=re.findall(r'href="(\.\./biblilu-p5-review/[^"]+)"',text)
+          assert len(refs)==50
+          assert all((p/r).is_file() for r in refs)
+          g=json.loads((p/'rios-modernos-propuestos.geojson').read_text())
+          print('Rios verificados',[(f['properties']['id'],len(f['geometry']['coordinates'])) for f in g['features']])
+          print('Errores de fuente',g['errores'])
+          print('Enlaces locales del mapa:',len(refs))
+          PY
+      - name: Instalar navegador de pruebas
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/p5-playwright" playwright
+          PYTHONPATH="$RUNNER_TEMP/p5-playwright" python3 -m playwright install chromium
+      - name: Probar visor genealogico y mapa en navegador
+        env:
+          PYTHONPATH: ${{ runner.temp }}/p5-playwright
+        run: |
+          python3 - <<'PY'
+          import os, threading, functools
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=Path(os.environ['RUNNER_TEMP'])
+          handler=functools.partial(SimpleHTTPRequestHandler,directory=str(root))
+          server=ThreadingHTTPServer(('127.0.0.1',0),handler)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/'
+          with sync_playwright() as p:
+              b=p.chromium.launch(headless=True)
+              page=b.new_page(viewport={'width':1440,'height':1000})
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.goto(base+'biblilu-p5-review/assets/genealogias/visor.html#lamina=horeos')
+              page.wait_for_selector('#canvas [data-person="dison-hijo-de-ana"]')
+              assert page.locator('#canvas [data-person]').count()==29
+              page.locator('#canvas [data-person="dison-hijo-de-ana"]').click()
+              assert 'Disón' in page.locator('#detail').inner_text()
+              page.wait_for_selector('#detail a.onomastico-link, #detail .onomastico-link a')
+              assert 'dison-hijo-de-ana/index.html' in page.locator('#detail .onomastico-link a').get_attribute('href')
+              page.screenshot(path=str(root/'p5-cartografia'/'genealogia-horea.png'),full_page=True)
+              page.goto(base+'p5-cartografia/index.html')
+              assert page.locator('#lugares .lugar').count()==20
+              assert page.locator('#tribus .tribu').count()==19
+              page.get_by_role('button',name='Canaán y Transjordania').click()
+              assert page.locator('#mapa').get_attribute('viewBox')=='398 403 130 133'
+              page.get_by_role('button',name='Mostrar/ocultar tribus').click()
+              assert not page.locator('#tribus').is_visible()
+              page.get_by_role('button',name='Mostrar/ocultar tribus').click()
+              page.screenshot(path=str(root/'p5-cartografia'/'mapa-canaan.png'),full_page=True)
+              page.get_by_role('button',name='Oriente Próximo').click()
+              page.screenshot(path=str(root/'p5-cartografia'/'mapa-general.png'),full_page=True)
+              assert not errors,errors
+              b.close()
+          print('NAVEGADOR OK: genealogia interactiva, enlace Dison, mapa, zoom, filtros y sin errores JavaScript')
+          PY
+      - name: No modificar la web publicada
+        if: always()
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p5-cartografia-revision
+          path: |
+            ${{ runner.temp }}/p5-cartografia
+            ${{ runner.temp }}/biblilu-p5-review
+          retention-days: 7
