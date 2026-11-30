@@ -1,7 +1,7 @@
 {
   "fecha": "2026-11-30",
   "base": "13f3236305e75cbc4206073789ceb17cb00dedc1",
-  "estado": "P5_aprobada_editorialmente_integracion_de_revision_pendiente_control_final",
+  "estado": "P5_cerrada_aprobada_e_integrada_en_version_de_revision",
   "recursos_historicos": {
     "mapas": 15,
     "pueblos_atlas": 27,
@@ -21,7 +21,7 @@
       "sin_lamina_por_decision": 11,
       "incidencias_editoriales": 0,
       "incidencias_resueltas": 1,
-      "integracion_visor": "Actions_OK_revision_visual_corregida_pendiente_aprobacion",
+      "integracion_visor": "aprobada_integrada_y_validada_en_revision",
       "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46379090001",
       "validacion_navegador": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977",
       "revision_visual": "Colores según leyenda histórica y selección comprobados; 29 nodos, 27 filiaciones.",
@@ -47,7 +47,8 @@
       "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977/artifacts/15367746422",
       "geometria_fluvial_conservada": "rios-modernos-propuestos.geojson",
       "validacion_geometria": "https://github.com/alextorurdi/biblilu/actions/runs/46402243469",
-      "aprobacion": "P5-AP-02"
+      "aprobacion": "P5-AP-02",
+      "enlaces_fichas_revision": 31
     },
     "tribus": {
       "total": 17,
@@ -59,7 +60,8 @@
       "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977",
       "revision_visual": "Rótulos con nombres tribales, corregidos; fondo vectorial complementario obtenido por Actions, integración adicional en ZIP local no validada en Chromium.",
       "aprobacion": "P5-AP-03",
-      "rotulos_aprobados": 19
+      "rotulos_aprobados": 19,
+      "enlaces_fichas_revision": 17
     },
     "imagenes": {
       "total": 53,
@@ -87,7 +89,9 @@
       "validacion_complementaria": "https://github.com/alextorurdi/biblilu/actions/runs/46402243469",
       "excepcion_propuesta": "Escalera de Jacob: reserva P6 aprobada (P5-AP-05)",
       "fichas_con_imagenes_aprobadas": 52,
-      "aprobacion": "P5-AP-04"
+      "aprobacion": "P5-AP-04",
+      "integradas_en_revision": 54,
+      "archivo_permanente_commit": "f080395e434c04d698aaff0730785c8a2fbc4de8"
     }
   },
   "publicado": false,
@@ -112,5 +116,19 @@
       }
     ]
   },
-  "aprobaciones": "aprobaciones.json"
+  "aprobaciones": "aprobaciones.json",
+  "cierre": {
+    "fecha": "2026-11-30",
+    "aprobaciones": "aprobaciones.json",
+    "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46407740783",
+    "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46407740783/artifacts/15373726255",
+    "archivo_permanente": {
+      "rama": "archivo-p5-aprobado-20261130",
+      "commit": "f080395e434c04d698aaff0730785c8a2fbc4de8",
+      "ruta": "editorial/p5-genesis-25-50/archivo-aprobado/",
+      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46407927271",
+      "imagenes": 54
+    },
+    "publicado": false
+  }
 }
