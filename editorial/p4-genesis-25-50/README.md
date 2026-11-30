@@ -1,0 +1,33 @@
+# Génesis · Entrega definitiva P4 · 30/11/2026
+
+**137 fichas aprobadas e implementadas en la versión editorial; publicación pendiente de P9.**
+
+[Estado y acta de cierre del lote](../fase4-genesis-plan-y-seguimiento.md) · [Registro maestro](../p4-registro-maestro-altas-genesis-25-50.md) · [Bibliografía](bibliografia.md) · [Siguiente fase](traspaso-p5-p6.md).
+
+## Fuentes y datos
+
+- `fuentes.json`: documentos definitivos aportados por el editor y sus huellas SHA-256.
+- `fichas.json`: importación de las 137 fichas, con párrafos fuente y aprobación de la entrega.
+- `catalogo.json`: fichas consolidadas, tres remisiones y actualizaciones de metadatos de 139 fichas existentes. Es la versión que debe consumir la integración futura.
+- `menciones-resueltas.json`: conserva las 1.973 menciones de P3 y registra por separado el ID anterior y su resolución P4.
+- `retrospectiva-genesis-1-24.json`: revisión de Materiales y Objetos sobre la RVR1960 existente, con falsos positivos conservados como controles.
+- `bibliografia.json`: referencias y correspondencias del documento aportado; `complemento-bibliografico.json`: identificación de citas adicionales y decisión Elitzur; `bibliografia-consolidada.json`: resultado, con las 69 referencias históricas intactas.
+- `coordenadas.json`: datos aportados, grados de certeza y tratamiento previsto en P5. Belén/Efrata comparten ficha; Esec/Sitna no reciben coordenadas inventadas.
+- `notas-para-p6.json`: notas y enlaces separados de las fichas; `ajustes-de-importacion.json`: cambios mecánicos trazables.
+- `fichas/*.md` y `bibliografia.md`: documentos de lectura generados desde los datos anteriores.
+- `control-integracion.json`, `control-citas.json` y `control-validacion.json`: resultados de las comprobaciones.
+
+## Reproducción
+
+La importación desde los tres documentos originales necesita `python-docx`. La consolidación, los documentos de lectura, la vista HTML y su control utilizan únicamente la biblioteca estándar de Python.
+
+```bash
+python scripts/import_genesis_p4.py fichas.docx bibliografia.docx coordenadas.docx
+python scripts/consolidate_genesis_p4.py
+python scripts/build_genesis_p4.py --dossiers --output /tmp/biblilu-p4-review
+python scripts/check_genesis_p4.py --preview /tmp/biblilu-p4-review --write
+```
+
+Si se parte del repositorio, los datos importados ya están presentes: comenzar por la consolidación. La salida HTML debe ser un directorio inexistente fuera del repositorio. El constructor rechaza escribir en `docs/` o sobrescribir una salida anterior. No ejecutar el generador público sobre estos datos hasta completar la integración P8–P9.
+
+La vista de revisión conserva las páginas existentes, añade las nuevas fichas, sus remisiones, índices, catálogo emergente y enlaces bibliográficos. Las referencias a escenas aún inéditas se mantienen como texto. No incluye los recursos gráficos futuros de P5 ni sustituye la revisión visual general de P8.

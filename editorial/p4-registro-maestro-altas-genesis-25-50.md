@@ -1,213 +1,163 @@
-# BIBLILU · P4 · Registro maestro de 137 altas previstas
+# BIBLILU · Registro maestro de las 137 altas de P4
 
-**Corte:** 25/11/2026. **Fuente canónica editable:** [`p4-registro-maestro-altas-genesis-25-50.json`](p4-registro-maestro-altas-genesis-25-50.json). **Estado:** planificación editorial; ninguna de estas fichas está publicada.
+**Actualización: 30/11/2026.** Textos definitivos aprobados e implementados en la versión editorial; sin publicación. Los 28 identificadores pendientes han quedado fijados y los cinco cotejos de identidad quedan resueltos por la entrega definitiva del editor.
 
-## Control global
+[Acta y estado vigente](fase4-genesis-plan-y-seguimiento.md) · [Catálogo implementado](p4-genesis-25-50/catalogo.json) · [Controles](p4-genesis-25-50/control-validacion.json)
 
-| Apéndice | Altas | Identificadores por fijar | Borradores disponibles |
-|---|---:|---:|---:|
-| Onomástico | 32 | 28 | 3 |
-| Lugares | 31 | 0 | 0 |
-| Seres Vivos | 10 | 0 | 0 |
-| Materiales | 15 | 0 | 2 |
-| Tribus | 17 | 0 | 0 |
-| Objetos y Símbolos | 27 | 0 | 0 |
-| Instrumentos Musicales | 1 | 0 | 0 |
-| Medidas y Unidades | 4 | 0 | 0 |
-| **Total** | **137** | **28** | **5** |
+| Apéndice | Fichas | IDs pendientes | Textos pendientes | Publicadas |
+|---|---:|---:|---:|---:|
+| Onomástico | 32 | 0 | 0 | 0 |
+| Lugares | 31 | 0 | 0 | 0 |
+| Seres Vivos | 10 | 0 | 0 | 0 |
+| Materiales | 15 | 0 | 0 | 0 |
+| Tribus | 17 | 0 | 0 | 0 |
+| Objetos y Símbolos | 27 | 0 | 0 | 0 |
+| Instrumentos Musicales | 1 | 0 | 0 | 0 |
+| Medidas y Unidades | 4 | 0 | 0 | 0 |
+| **Total** | **137** | **0** | **0** | **0** |
 
-**109 identificadores propuestos**, ninguno colisiona con las **451 entradas históricas**; **28** fichas de Onomástico requieren identificador definitivo. **5** de estas 28 exigen también cotejar la documentación concreta de aprobación (Hamor, Hira, Potifar, Potifera y Siquem hijo de Hamor): no equivale a solicitar al editor una nueva aprobación.
+## Inventario
 
-## Estados y límites
+| Código | Apéndice | Ficha | Identificador | Texto definitivo |
+|---|---|---|---|---|
+| P4-ALT-001 | Onomástico | Acán | `onomastico/acan-hijo-de-ezer` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-002 | Onomástico | Acbor | `onomastico/acbor-padre-de-baal-hanan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-003 | Onomástico | Ahuzat | `onomastico/ahuzat` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-004 | Onomástico | Aja | `onomastico/aja` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-005 | Onomástico | Alván | `onomastico/alvan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-006 | Onomástico | Aná (hijo de Zibeón) | `onomastico/ana-hijo-de-zibeon` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-007 | Onomástico | Arán | `onomastico/aran-hijo-de-disan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-008 | Onomástico | Bedad | `onomastico/bedad` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-009 | Onomástico | Beeri (heteo) | `onomastico/beeri-heteo` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-010 | Onomástico | Beor | `onomastico/beor-padre-de-bela` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-011 | Onomástico | Bilhán | `onomastico/bilhan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-012 | Onomástico | Débora (nodriza de Rebeca) | `onomastico/debora-nodriza-rebeca` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-013 | Onomástico | Ebal | `onomastico/ebal-hijo-de-sobal` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-014 | Onomástico | Esbán | `onomastico/esban` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-015 | Onomástico | Hamor | `onomastico/hamor` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-016 | Onomástico | Hemam | `onomastico/hemam` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-017 | Onomástico | Hemdán | `onomastico/hemdan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-018 | Onomástico | Hira | `onomastico/hira` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-019 | Onomástico | Hori | `onomastico/hori-hijo-de-lotan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-020 | Onomástico | Itrán | `onomastico/itran` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-021 | Onomástico | Manahat | `onomastico/manahat` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-022 | Onomástico | Matred | `onomastico/matred` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-023 | Onomástico | Mehetabel | `onomastico/mehetabel` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-024 | Onomástico | Mezaab | `onomastico/mezaab` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-025 | Onomástico | Onam | `onomastico/onam` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-026 | Onomástico | Potifar | `onomastico/potifar` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-027 | Onomástico | Potifera | `onomastico/potifera` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-028 | Onomástico | Querán | `onomastico/queran` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-029 | Onomástico | Sefo | `onomastico/sefo` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-030 | Onomástico | Siquem (hijo de Hamor) | `onomastico/siquem-hijo-de-hamor` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-031 | Onomástico | Uz | `onomastico/uz-hijo-de-disan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-032 | Onomástico | Zaaván | `onomastico/zaavan` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-033 | Lugares | Abel-mizraim (Atad) | `lugares/abel-mizraim` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-034 | Lugares | Adulam | `lugares/adulam` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-035 | Lugares | Alón-bacut | `lugares/alon-bacut` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-036 | Lugares | Avit | `lugares/avit` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-037 | Lugares | Belén (Efrata) | `lugares/belen` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-038 | Lugares | Bosra | `lugares/bosra` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-039 | Lugares | Dinaba | `lugares/dinaba` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-040 | Lugares | Dotán | `lugares/dotan` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-041 | Lugares | Edom (territorio) | `lugares/edom` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-042 | Lugares | Enaim | `lugares/enaim` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-043 | Lugares | Esec (pozo) | `lugares/esec` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-044 | Lugares | Galaad (región) | `lugares/galaad` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-045 | Lugares | Gosén | `lugares/gosen` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-046 | Lugares | Jaboc | `lugares/jaboc` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-047 | Lugares | Lugar del pacto Jacob–Labán | `lugares/pacto-jacob-laban` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-048 | Lugares | Mahanaim | `lugares/mahanaim` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-049 | Lugares | Masreca | `lugares/masreca` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-050 | Lugares | Migdal-eder | `lugares/migdal-eder` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-051 | Lugares | Nilo | `lugares/nilo` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-052 | Lugares | On | `lugares/on` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-053 | Lugares | Padán-aram | `lugares/padan-aram` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-054 | Lugares | Pau | `lugares/pau` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-055 | Lugares | Peniel | `lugares/peniel` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-056 | Lugares | Quezib | `lugares/quezib` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-057 | Lugares | Ramesés | `lugares/rameses` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-058 | Lugares | Rehobot (pozo) | `lugares/rehobot-pozo` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-059 | Lugares | Rehobot del Río | `lugares/rehobot-del-rio` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-060 | Lugares | Seba (pozo) | `lugares/seba-pozo` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-061 | Lugares | Sitna (pozo) | `lugares/sitna` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-062 | Lugares | Sucot (de Jacob) | `lugares/sucot-jacob` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-063 | Lugares | Timnat | `lugares/timnat` | [Texto](p4-genesis-25-50/fichas/lugares.md) |
+| P4-ALT-064 | Seres Vivos | Álamo | `animales/alamo` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-065 | Seres Vivos | Almendro | `animales/almendro` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-066 | Seres Vivos | Caballo | `animales/caballo` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-067 | Seres Vivos | Ciervo / Cierva | `animales/ciervo` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-068 | Seres Vivos | Encina | `animales/encina` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-069 | Seres Vivos | León | `animales/leon` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-070 | Seres Vivos | Lobo | `animales/lobo` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-071 | Seres Vivos | Mandrágora | `animales/mandragora` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-072 | Seres Vivos | Plátano oriental | `animales/platano-oriental` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-073 | Seres Vivos | Trigo | `animales/trigo` | [Texto](p4-genesis-25-50/fichas/animales.md) |
+| P4-ALT-074 | Materiales | Aceite | `materiales/aceite` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-075 | Materiales | Agua | `materiales/agua` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-076 | Materiales | Bálsamo | `materiales/balsamo` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-077 | Materiales | Leche | `materiales/leche` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-078 | Materiales | Lino | `materiales/lino` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-079 | Materiales | Madera (incluye leña) | `materiales/madera` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-080 | Materiales | Miel | `materiales/miel` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-081 | Materiales | Mirra | `materiales/mirra` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-082 | Materiales | Perfume | `materiales/perfume` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-083 | Materiales | Piel animal | `materiales/piel-animal` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-084 | Materiales | Polvo | `materiales/polvo` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-085 | Materiales | Rocío | `materiales/rocio` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-086 | Materiales | Sal | `materiales/sal` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-087 | Materiales | Sangre | `materiales/sangre` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-088 | Materiales | Vino | `materiales/vino` | [Texto](p4-genesis-25-50/fichas/materiales.md) |
+| P4-ALT-089 | Tribus | Aser | `tribus/aser` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-090 | Tribus | Benjamín | `tribus/benjamin` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-091 | Tribus | Dan | `tribus/dan` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-092 | Tribus | Edomitas | `tribus/edomitas` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-093 | Tribus | Efraín | `tribus/efrain` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-094 | Tribus | Gad | `tribus/gad` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-095 | Tribus | Isacar | `tribus/isacar` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-096 | Tribus | Ismaelitas | `tribus/ismaelitas` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-097 | Tribus | Israelitas | `tribus/israelitas` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-098 | Tribus | Judá | `tribus/juda` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-099 | Tribus | Levitas | `tribus/levitas` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-100 | Tribus | Madianitas | `tribus/madianitas` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-101 | Tribus | Manasés | `tribus/manases` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-102 | Tribus | Neftalí | `tribus/neftali` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-103 | Tribus | Rubén | `tribus/ruben` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-104 | Tribus | Simeón | `tribus/simeon` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-105 | Tribus | Zabulón | `tribus/zabulon` | [Texto](p4-genesis-25-50/fichas/tribus.md) |
+| P4-ALT-106 | Objetos y Símbolos | Anillo | `objetos/anillo` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-107 | Objetos y Símbolos | Arco y flechas | `objetos/arco-y-flechas` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-108 | Objetos y Símbolos | Aretes | `objetos/aretes` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-109 | Objetos y Símbolos | Bastón | `objetos/baston` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-110 | Objetos y Símbolos | Cabaña | `objetos/cabana` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-111 | Objetos y Símbolos | Cama | `objetos/cama` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-112 | Objetos y Símbolos | Canasta | `objetos/canasta` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-113 | Objetos y Símbolos | Carro | `objetos/carro` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-114 | Objetos y Símbolos | Cetro | `objetos/cetro` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-115 | Objetos y Símbolos | Cilicio | `objetos/cilicio` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-116 | Objetos y Símbolos | Cisterna | `objetos/cisterna` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-117 | Objetos y Símbolos | Copa | `objetos/copa` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-118 | Objetos y Símbolos | Escalera de Jacob | `objetos/escalera-de-jacob` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-119 | Objetos y Símbolos | Espada | `objetos/espada` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-120 | Objetos y Símbolos | Estela | `objetos/estela` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-121 | Objetos y Símbolos | Ídolo | `objetos/idolo` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-122 | Objetos y Símbolos | Majano | `objetos/majano` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-123 | Objetos y Símbolos | Manto | `objetos/manto` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-124 | Objetos y Símbolos | Mesa | `objetos/mesa` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-125 | Objetos y Símbolos | Pozo | `objetos/pozo` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-126 | Objetos y Símbolos | Saco | `objetos/saco` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-127 | Objetos y Símbolos | Sello y Cordón | `objetos/sello-y-cordon` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-128 | Objetos y Símbolos | Terafín | `objetos/terafin` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-129 | Objetos y Símbolos | Tumba | `objetos/tumba` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-130 | Objetos y Símbolos | Túnica | `objetos/tunica` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-131 | Objetos y Símbolos | Velo | `objetos/velo` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-132 | Objetos y Símbolos | Yugo | `objetos/yugo` | [Texto](p4-genesis-25-50/fichas/objetos.md) |
+| P4-ALT-133 | Instrumentos Musicales | Tof | `instrumentos/tof` | [Texto](p4-genesis-25-50/fichas/instrumentos.md) |
+| P4-ALT-134 | Medidas y Unidades | Diezmo | `medidas/diezmo` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
+| P4-ALT-135 | Medidas y Unidades | Kibrá | `medidas/kibra` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
+| P4-ALT-136 | Medidas y Unidades | Qesitá | `medidas/qesita` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
+| P4-ALT-137 | Medidas y Unidades | Quinto | `medidas/quinto` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
 
-- **Alta aprobada P3:** está documentada; falta redactar y materializar. **Prevista P3 — cotejo documental:** no asumir la aprobación literal de cada alta sin ver el Excel consolidado correspondiente.
-- **ID propuesto:** ruta reservada, todavía no creada; no usar como hipervínculo público. **Por definir:** el ID aún no figura en fuentes aprobadas; evitar inventar un slug definitivo.
-- **Borrador preparado:** texto listo para revisión, NO aprobado literalmente ni publicado. **Por redactar:** sin borrador registrado en este inventario.
-- No se cuentan remisiones, apuntes de escena, notas, extensiones de fichas previas ni la ficha ya incorporada de Zohar (heteo).
-- **Caso excluido por ahora:** *Zera (padre de Jobab), Gn 36:33*. La P3 reconoce el personaje, pero no hay acuerdo inequívoco que autorice una ficha adicional; si se aprueba posteriormente, el total subiría a 138.
+## Fuera del lote
 
-## Onomástico (32)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-001 | Acán | **Por definir** | Por redactar | Gn 36:27 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-002 | Acbor | **Por definir** | Por redactar | Gn 36:38 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-003 | Ahuzat | `onomastico/ahuzat` | Borrador | Gn 26:26 | [P3](p3-onomastico-lote3-genesis-26.md) |
-| P4-ALT-004 | Aja | **Por definir** | Por redactar | Gn 36:24 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-005 | Alván | **Por definir** | Por redactar | Gn 36:23 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-006 | Aná (hijo de Zibeón) | `onomastico/ana-hijo-de-zibeon` | Por redactar | Gn 36:2,14,18,24–25 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-007 | Arán | **Por definir** | Por redactar | Gn 36:28 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-008 | Bedad | **Por definir** | Por redactar | Gn 36:35 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-009 | Beeri (heteo) | `onomastico/beeri-heteo` | Borrador | Gn 26:34 | [P3](p3-onomastico-lote3-genesis-26.md) |
-| P4-ALT-010 | Beor | **Por definir** | Por redactar | Gn 36:32 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-011 | Bilhán | **Por definir** | Por redactar | Gn 36:27 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-012 | Débora (nodriza de Rebeca) | `onomastico/debora-nodriza-rebeca` | Borrador | Gn 35:8 | [P3](p3-cierre-definitivo-genesis-25-50-2026-11-25.md) |
-| P4-ALT-013 | Ebal | **Por definir** | Por redactar | Gn 36:23 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-014 | Esbán | **Por definir** | Por redactar | Gn 36:26 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-015 | Hamor | **Por definir** | Cotejo documental | Gn 33:19 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-016 | Hemam | **Por definir** | Por redactar | Gn 36:22 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-017 | Hemdán | **Por definir** | Por redactar | Gn 36:26 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-018 | Hira | **Por definir** | Cotejo documental | Gn 38:1 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-019 | Hori | **Por definir** | Por redactar | Gn 36:22 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-020 | Itrán | **Por definir** | Por redactar | Gn 36:26 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-021 | Manahat | **Por definir** | Por redactar | Gn 36:23 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-022 | Matred | **Por definir** | Por redactar | Gn 36:39 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-023 | Mehetabel | **Por definir** | Por redactar | Gn 36:39 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-024 | Mezaab | **Por definir** | Por redactar | Gn 36:39 | [P3](p3-ct27-cobertura-nombres.md) |
-| P4-ALT-025 | Onam | **Por definir** | Por redactar | Gn 36:23 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-026 | Potifar | **Por definir** | Cotejo documental | Gn 37:36 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-027 | Potifera | **Por definir** | Cotejo documental | Gn 41:45 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-028 | Querán | **Por definir** | Por redactar | Gn 36:26 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-029 | Sefo | **Por definir** | Por redactar | Gn 36:23 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-030 | Siquem (hijo de Hamor) | **Por definir** | Cotejo documental | Gn 33:19 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-031 | Uz | **Por definir** | Por redactar | Gn 36:28 | [P3](p3-ct19-genealogias-horeas.md) |
-| P4-ALT-032 | Zaaván | **Por definir** | Por redactar | Gn 36:27 | [P3](p3-ct19-genealogias-horeas.md) |
-
-## Lugares (31)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-033 | Abel-mizraim (Atad) | `lugares/abel-mizraim` | Por redactar | Gn 50:11 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-034 | Adulam | `lugares/adulam` | Por redactar | Gn 38:1 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-035 | Alón-bacut | `lugares/alon-bacut` | Por redactar | Gn 35:8 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-036 | Avit | `lugares/avit` | Por redactar | Gn 36:35 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-037 | Belén (Efrata) | `lugares/belen` | Por redactar | Gn 35:16 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-038 | Bosra | `lugares/bosra` | Por redactar | Gn 36:33 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-039 | Dinaba | `lugares/dinaba` | Por redactar | Gn 36:32 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-040 | Dotán | `lugares/dotan` | Por redactar | Gn 37:17 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-041 | Edom (territorio) | `lugares/edom` | Por redactar | Gn 32:3 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-042 | Enaim | `lugares/enaim` | Por redactar | Gn 38:14 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-043 | Esec (pozo) | `lugares/esec` | Por redactar | Gn 26:20 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-044 | Galaad (región) | `lugares/galaad` | Por redactar | Gn 31:21 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-045 | Gosén | `lugares/gosen` | Por redactar | Gn 45:10 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-046 | Jaboc | `lugares/jaboc` | Por redactar | Gn 32:22 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-047 | Lugar del pacto Jacob–Labán | `lugares/pacto-jacob-laban` | Por redactar | Gn 31:47 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-048 | Mahanaim | `lugares/mahanaim` | Por redactar | Gn 32:2 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-049 | Masreca | `lugares/masreca` | Por redactar | Gn 36:36 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-050 | Migdal-eder | `lugares/migdal-eder` | Por redactar | Gn 35:21 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-051 | Nilo | `lugares/nilo` | Por redactar | Gn 41:1 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-052 | On | `lugares/on` | Por redactar | Gn 41:45 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-053 | Padán-aram | `lugares/padan-aram` | Por redactar | Gn 25:20 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-054 | Pau | `lugares/pau` | Por redactar | Gn 36:39 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-055 | Peniel | `lugares/peniel` | Por redactar | Gn 32:30 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-056 | Quezib | `lugares/quezib` | Por redactar | Gn 38:5 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-057 | Ramesés | `lugares/rameses` | Por redactar | Gn 47:11 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-058 | Rehobot (pozo) | `lugares/rehobot-pozo` | Por redactar | Gn 26:22 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-059 | Rehobot del Río | `lugares/rehobot-del-rio` | Por redactar | Gn 36:37 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-060 | Seba (pozo) | `lugares/seba-pozo` | Por redactar | Gn 26:33 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-061 | Sitna (pozo) | `lugares/sitna` | Por redactar | Gn 26:21 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-062 | Sucot (de Jacob) | `lugares/sucot-jacob` | Por redactar | Gn 33:17 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-| P4-ALT-063 | Timnat | `lugares/timnat` | Por redactar | Gn 38:12 | [P3](p3-lugares-decisiones-genesis-25-50.md) |
-
-## Seres Vivos (10)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-064 | Álamo | `animales/alamo` | Por redactar | Gn 30:37 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-065 | Almendro | `animales/almendro` | Por redactar | Gn 30:37; 43:11 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-066 | Caballo | `animales/caballo` | Por redactar | Gn 47:17; 49:17 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-067 | Ciervo / Cierva | `animales/ciervo` | Por redactar | Gn 49:21 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-068 | Encina | `animales/encina` | Por redactar | Gn 35:4,8 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-069 | León | `animales/leon` | Por redactar | Gn 49:9 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-070 | Lobo | `animales/lobo` | Por redactar | Gn 49:27 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-071 | Mandrágora | `animales/mandragora` | Por redactar | Gn 30:14–16 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-072 | Plátano oriental | `animales/platano-oriental` | Por redactar | Gn 30:37 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-| P4-ALT-073 | Trigo | `animales/trigo` | Por redactar | Gn 30:14 | [P3](p3-seres-vivos-decisiones-genesis-25-50.md) |
-
-## Materiales (15)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-074 | Aceite | `materiales/aceite` | Por redactar | Gn 28:18 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-075 | Agua | `materiales/agua` | Borrador | Gn 26:19 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-076 | Bálsamo | `materiales/balsamo` | Por redactar | Gn 43:11 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-077 | Leche | `materiales/leche` | Por redactar | Gn 49:12 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-078 | Lino | `materiales/lino` | Por redactar | Gn 41:42 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-079 | Madera (incluye leña) | `materiales/madera` | Por redactar | — | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-080 | Miel | `materiales/miel` | Por redactar | Gn 43:11 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-081 | Mirra | `materiales/mirra` | Por redactar | — | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-082 | Perfume | `materiales/perfume` | Por redactar | Gn 43:11 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-083 | Piel animal | `materiales/piel-animal` | Por redactar | Gn 27:11 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-084 | Polvo | `materiales/polvo` | Por redactar | Gn 28:14 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-085 | Rocío | `materiales/rocio` | Borrador | Gn 27:28 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-086 | Sal | `materiales/sal` | Por redactar | Gn 19:26 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-087 | Sangre | `materiales/sangre` | Por redactar | Gn 37:22 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-| P4-ALT-088 | Vino | `materiales/vino` | Por redactar | Gn 27:25 | [P3](p3-materiales-acuerdos-parciales-genesis-25-50.md) |
-
-## Tribus (17)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-089 | Aser | `tribus/aser` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-090 | Benjamín | `tribus/benjamin` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-091 | Dan | `tribus/dan` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-092 | Edomitas | `tribus/edomitas` | Por redactar | Gn 36:43 | [P3](p3-onomastico-decisiones-genesis-27-50.md) |
-| P4-ALT-093 | Efraín | `tribus/efrain` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-094 | Gad | `tribus/gad` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-095 | Isacar | `tribus/isacar` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-096 | Ismaelitas | `tribus/ismaelitas` | Por redactar | Gn 37:25 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-097 | Israelitas | `tribus/israelitas` | Por redactar | Gn 34:7 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-098 | Judá | `tribus/juda` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-099 | Levitas | `tribus/levitas` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-100 | Madianitas | `tribus/madianitas` | Por redactar | Gn 36:35 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-101 | Manasés | `tribus/manases` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-102 | Neftalí | `tribus/neftali` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-103 | Rubén | `tribus/ruben` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-104 | Simeón | `tribus/simeon` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-| P4-ALT-105 | Zabulón | `tribus/zabulon` | Por redactar | Gn 48–49 | [P3](p3-tribus-tr29-genesis-48-49.md) |
-
-## Objetos y Símbolos (27)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-106 | Anillo | `objetos/anillo` | Por redactar | Gn 41:42 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-107 | Arco y flechas | `objetos/arco-y-flechas` | Por redactar | Gn 27:3; 48:22; 49:24 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-108 | Aretes | `objetos/aretes` | Por redactar | Gn 35:4 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-109 | Bastón | `objetos/baston` | Por redactar | Gn 32:10; 38:18,25; 49:10 (bastón de mando, distinguir) | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-110 | Cabaña | `objetos/cabana` | Por redactar | Gn 33:17 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-111 | Cama | `objetos/cama` | Por redactar | Gn 47:31; 48:2; 49:4,33 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-112 | Canasta | `objetos/canasta` | Por redactar | Gn 40:16–18 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-113 | Carro | `objetos/carro` | Por redactar | Gn 41:43; 45:19,21,27; 46:5,29; 50:9 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-114 | Cetro | `objetos/cetro` | Por redactar | Gn 49:10 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-115 | Cilicio | `objetos/cilicio` | Por redactar | Gn 37:34 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-116 | Cisterna | `objetos/cisterna` | Por redactar | Gn 37:20–29 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-117 | Copa | `objetos/copa` | Por redactar | Gn 40:11,13,21; 44:2–17 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-118 | Escalera de Jacob | `objetos/escalera-de-jacob` | Por redactar | Gn 28:12 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-119 | Espada | `objetos/espada` | Por redactar | Gn 27:40; 34:25; 48:22; 49:5 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-120 | Estela | `objetos/estela` | Por redactar | Gn 28:18,22; 31:13,45,51–52; 35:14,20 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-121 | Ídolo | `objetos/idolo` | Por redactar | Gn 35:2,4 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-122 | Majano | `objetos/majano` | Por redactar | Gn 31:46–52 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-123 | Manto | `objetos/manto` | Por redactar | Gn 25:25 (símil); 49:11 (imagen poética) | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-124 | Mesa | `objetos/mesa` | Por redactar | Gn 43:34 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-125 | Pozo | `objetos/pozo` | Por redactar | Gn 26:15–33; 29:2–10 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-126 | Saco | `objetos/saco` | Por redactar | Gn 42:25–44:12 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-127 | Sello y Cordón | `objetos/sello-y-cordon` | Por redactar | Gn 38:18,25 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-128 | Terafín | `objetos/terafin` | Por redactar | Gn 31:19,30,32,34–35 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-129 | Tumba | `objetos/tumba` | Por redactar | Gn 35:20; 50:5 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-130 | Túnica | `objetos/tunica` | Por redactar | Gn 37:3,23,31–33 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-131 | Velo | `objetos/velo` | Por redactar | Gn 38:14,19 | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-| P4-ALT-132 | Yugo | `objetos/yugo` | Por redactar | Gn 27:40 (figurado) | [P3](p3-objetos-decisiones-genesis-25-50.md) |
-
-## Instrumentos Musicales (1)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-133 | Tof | `instrumentos/tof` | Por redactar | Gn 31:27 | [P3](p3-instrumentos-musicales-decisiones-genesis-25-50.md) |
-
-## Medidas y Unidades (4)
-
-| Código | Nueva ficha | ID propuesto | Estado P4 | Referencia | Fuente |
-|---|---|---|---|---|---|
-| P4-ALT-134 | Diezmo | `medidas/diezmo` | Por redactar | Gn 28:22 | [P3](p3-medidas-y-unidades-decisiones-genesis-25-50.md) |
-| P4-ALT-135 | Kibrá | `medidas/kibra` | Por redactar | Gn 35:16; 48:7 | [P3](p3-medidas-y-unidades-decisiones-genesis-25-50.md) |
-| P4-ALT-136 | Qesitá | `medidas/qesita` | Por redactar | Gn 33:19 | [P3](p3-medidas-y-unidades-decisiones-genesis-25-50.md) |
-| P4-ALT-137 | Quinto | `medidas/quinto` | Por redactar | Gn 41:34; 47:24,26 | [P3](p3-medidas-y-unidades-decisiones-genesis-25-50.md) |
-
-## Pendientes técnicos de reconciliación
-
-1. Asignar 28 identificadores onomásticos inequívocos, comprobando homónimos (en especial Uz, Arán, Aná y Siquem).
-2. Cotejar las cinco altas marcadas como «cotejo documental» con la hoja de decisiones onomásticas consolidada; mantener el registro sin presumir la aprobación literal de nuevas fichas.
-3. Resolver Zera (padre de Jobab) mediante la decisión histórica o aprobación específica; no contarlo antes.
-4. Actualizar este registro cuando se apruebe la **redacción** de cada ficha; creación en P4, enlaces y publicación en las fases correspondientes.
-
-**Control de integridad de la lista:** 137 filas, 109 IDs propuestos sin duplicados ni solapamientos con las 451 entradas históricas, 28 IDs por fijar, 5 borradores y 0 fichas publicadas por este registro.
+**Zera (padre de Jobab), Gn 36:33:** no tiene ficha definitiva en la entrega ni aprobación inequívoca de alta. Conserva el estado de cotejo pendiente; no se suma como ficha 138. Las remisiones y las actualizaciones de fichas existentes se contabilizan por separado en el catálogo P4.

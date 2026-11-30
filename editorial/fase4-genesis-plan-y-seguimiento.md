@@ -1,44 +1,50 @@
-# BIBLILU · Génesis 25–50 · Fase 4: elaboración y actualización de fichas
+# BIBLILU · Génesis 25–50 · Fase 4: fichas de apéndices
 
-**Inicio:** 25/11/2026, tras cierre de P3 y GitHub Actions #37 en verde. **Estado:** P4 INICIADA; primer lote de borradores presentado para aprobación textual, sin publicación ni fichas nuevas en catálogo.
+**Estado al 30/11/2026: lote P4 de 137 fichas completado en la versión editorial, sin publicación web.** El editor ha entregado los textos definitivos, su bibliografía y las coordenadas. Esta entrega sustituye las leyendas antiguas de «pendiente de aprobación» del Word y de los primeros borradores.
 
-## Registro maestro completo de altas · 25/11/2026
+P3 estaba cerrada desde el 25/11/2026: 874 versículos BES, 19 escenas y 1.973 menciones reconciliadas. Al iniciar esta entrega, P4 contenía un inventario de 137 altas, 109 IDs propuestos, 28 IDs por fijar y cinco cotejos de identidad. Ahora las 137 redacciones están aprobadas e implementadas en un catálogo editorial reproducible. Los textos bíblicos y las páginas públicas permanecen en su estado anterior; la publicación corresponde a P9.
 
-**[Consultar el inventario tabulado de las 137 altas](p4-registro-maestro-altas-genesis-25-50.md)** · [Datos estructurados para seguimiento](p4-registro-maestro-altas-genesis-25-50.json). Recuento: Onomástico 32, Lugares 31, Seres Vivos 10, Materiales 15, Tribus 17, Objetos 27, Instrumentos 1 y Medidas 4. De las 137 fichas, 109 tienen ID propuesto, 28 del Onomástico requieren fijarlo y cinco de estas necesitan cotejo documental (Hamor, Hira, Potifar, Potifera, Siquem persona). **Zera (padre de Jobab)** queda excluido del total por falta de aprobación inequívoca de nueva ficha; podría elevarlo a 138. Se han localizado cinco borradores (Ahuzat, Beeri, Débora, Agua y Rocío); ningún borrador implica publicación.
+## Entrega por apéndice
 
-## Principio de trabajo
+| Apéndice | Fichas definitivas | Lectura |
+|---|---:|---|
+| Onomástico | 32 | [Textos](p4-genesis-25-50/fichas/onomastico.md) |
+| Lugares | 31 | [Textos](p4-genesis-25-50/fichas/lugares.md) |
+| Seres Vivos | 10 | [Textos](p4-genesis-25-50/fichas/animales.md) |
+| Materiales | 15 | [Textos](p4-genesis-25-50/fichas/materiales.md) |
+| Tribus | 17 | [Textos](p4-genesis-25-50/fichas/tribus.md) |
+| Objetos y Símbolos | 27 | [Textos](p4-genesis-25-50/fichas/objetos.md) |
+| Instrumentos Musicales | 1 | [Texto](p4-genesis-25-50/fichas/instrumentos.md) |
+| Medidas y Unidades | 4 | [Textos](p4-genesis-25-50/fichas/medidas.md) |
+| **Total** | **137** | [Registro maestro](p4-registro-maestro-altas-genesis-25-50.md) |
 
-1. Partir de los acuerdos aprobados de P3 y del registro maestro de 451 identificadores; no contar una mención nueva como alta de ficha.
-2. Separar: **altas de fichas**, **actualizaciones de fichas existentes**, **remisiones** y **notas/enlaces** que van a revisión de escenas P6.
-3. Conservar cada borrador en editorial; no editar data/entries.json ni generar páginas finales hasta aprobar su redacción.
-4. Redactar por lotes homogéneos, con identificación, relaciones, hechos bíblicos, etimología y referencias según el esquema del apéndice; cotejar homónimos y datos filológicos.
-5. Antes de pasar una ficha a implementada, verificar identificador estable, enlaces existentes, ausencia de colisiones, bibliografía y consistencia con P3. Publicación únicamente en P9.
+## Implementación realizada
 
-## Matriz inicial
+- Los 28 IDs pendientes están fijados, sin colisiones con las 451 rutas históricas. Hamor, Hira, Potifar, Potifera y Siquem (hijo de Hamor) disponen de aprobación textual e identidad explícita en la entrega definitiva.
+- Se han resuelto 61 menciones de P3 que estaban clasificadas sin ID. Se preservan las 1.973 menciones, sus posiciones, contextos y exclusiones.
+- Se añaden tres remisiones: **Israel → Israelitas**, **Hebreos → Israelitas** y **Almendra → Almendro**. La remisión Vaca → Ganado Bovino ya estaba corregida y se conserva.
+- Se preparan nuevas menciones y relaciones para 139 fichas históricas, sin reescribir sus textos aprobados. Se preservan las distinciones persona/tribu/lugar y los homónimos.
+- Se completa la revisión retrospectiva de las 42 nuevas fichas de Materiales y Objetos en Gn 1–24, con las variantes y controles contextuales documentados en [el inventario retrospectivo](p4-genesis-25-50/retrospectiva-genesis-1-24.json). Los metadatos de las fichas incorporan las referencias válidas; los enlaces sobre el texto se aplicarán en P6.
+- Se conserva la redacción de las fichas. Los ajustes de importación se limitan a controles editoriales pegados al texto, estilos de título incorrectos, un rótulo repetido, un espacio y un párrafo duplicado; quedan registrados [caso por caso](p4-genesis-25-50/ajustes-de-importacion.json).
 
-| Apéndice | Altas P3 aprobadas | Prioridades P4 | Estado |
-|---|---:|---|---|
-| Onomástico | 32 previstas; 28 ID por fijar y 5 cotejos de soporte | Primer lote: Ahuzat, Beeri (heteo), Débora (nodriza de Rebeca); luego Hamor, Siquem persona, Hira, Potifar/Potifera, genealogías horeas/edomitas | 3 borradores redactados, a aprobar |
-| Lugares | 31 propuestas aprobadas | Pozos de Isaac; Alón-bacut; lugares de Jacob; Egipto y regiones | Pendiente |
-| Seres Vivos | 10 | Mandrágora y especies; remisión Almendra → Almendro; corregir Vaca → Ganado Bovino | Pendiente |
-| Materiales | 15 | Agua, Rocío, Madera (incluye leña), Sangre y restantes fichas aprobadas; revisión retrospectiva Gn 1–24 | Pendiente |
-| Tribus | 17 (13 de Jacob, Israelitas, Edomitas, Ismaelitas, Madianitas) | Distinguir individuo/colectivo en Gn 48–49; R-01/D-01/D-03 | Pendiente |
-| Objetos y Símbolos | 27 | Pozo/Cisterna, Terafín/Ídolo, Estela/Majano, Sello y Cordón y resto de altas; Cilicio incluido | Pendiente |
-| Instrumentos Musicales | 1 | Tof; nota interversional Gn 31:27 con Kinnor; sin alterar BES | Pendiente |
-| Medidas y Unidades | 4 | Qesitá, Kibrá, Diezmo, Quinto; notas plata/siclo y Kibrá | Pendiente |
+## Bibliografía y coordenadas
 
-## Primer lote prioritario · Onomástico
+La [bibliografía consolidada](p4-genesis-25-50/bibliografia.md) contiene **187 referencias**: 69 históricas intactas, 89 nuevas del documento aportado y 29 referencias adicionales identificadas para las citas incluidas en las fichas. Se reutilizan los IDs de BDB, HALOT y el diccionario de imágenes bíblicas, sin duplicar sus registros. Las citas explícitas se distinguen de la bibliografía de apoyo; la identificación de una referencia no equivale a haber consultado íntegramente la obra.
 
-- **P4-ON-01:** Ahuzat (onomastico/ahuzat), Gn 26:26–31. Alta de identidad aprobada; redacción pendiente.
-- **P4-ON-02:** Beeri (heteo) (onomastico/beeri-heteo), Gn 26:34. Alta de identidad aprobada; redacción pendiente. No confundir con otros Beeri.
-- **P4-ON-03:** Débora (nodriza de Rebeca) (onomastico/debora-nodriza-rebeca), Gn 35:8. D-04 aprobada; redacción pendiente, con Rebeca/Alón-bacut.
+**P4-BIB-01, aprobada expresamente por el editor:** corregir «Elitzur, 2014» a **«Elitzur, 2004»** en Dotán y Quezib. La decisión y la obra se conservan en [complemento-bibliografico.json](p4-genesis-25-50/complemento-bibliografico.json).
 
-**Fuente:** editorial/p3-onomastico-lote3-genesis-26.md, data/p3-reconciliacion-genesis-25-50.json y editorial/p3-cierre-definitivo-genesis-25-50-2026-11-25.md. Los textos y las etimologías del primer lote se preparan como propuestas en un documento separado para revisión editorial; aprobación de la entidad **no equivale** a aprobación de cada frase.
+Las [20 filas de coordenadas](p4-genesis-25-50/coordenadas.json) corresponden a **19 fichas**: Belén y Efrata comparten identidad y coordenadas. Esec y Sitna permanecen sin coordenadas puntuales. Se conservan los grados de certeza, las referencias regionales y los emplazamientos hipotéticos del documento; P4 no convierte esos puntos en límites territoriales ni genera mapas.
 
-## Exclusiones y traspasos
+## Validación y límite del cierre
 
-- Sin fichas separadas para Hebreos, José (tribu), jefaturas edomitas sin identidad personal, Nueces, Cadena (Objeto), Bolsa, Silla de camello, Semana.
-- Las notas sobre Gn 31:27, 37:24, 37:28, 45:22, Kibrá, etc., están aprobadas conceptualmente; su integración visual y los enlaces se revisarán con las escenas en P6.
-- Abimelec/Ficol, Basemat/Ada/Judit, Aná, Siquem, Zera, Israel/Edom: conservar las decisiones contextuales de P3, sin fusionar fichas por coincidencia literal.
+El [control reproducible](p4-genesis-25-50/control-validacion.json) comprueba la fidelidad textual de las 137 fichas, IDs, remisiones, menciones, bibliografía, coordenadas, 140 páginas nuevas de revisión, ocho índices y los enlaces internos. Las 451 rutas históricas se conservan. La versión HTML de revisión se genera fuera de `docs/`; no se cambia el flujo público de construcción o publicación.
 
-**[Borradores completos del primer lote](p4-onomastico-lote1-propuestas-ahuzat-beeri-debora.md):** P4-ON-01 a P4-ON-03. Identidades ya autorizadas en P3; solo está pendiente la aprobación de los nuevos textos. Las etimologías se han cotejado en fuentes léxicas, citadas por separado. **Próximo hito:** revisión editorial de estas redacciones; ninguna acción de publicación autorizada por este plan.
+**Zera (padre de Jobab), Gn 36:33, permanece fuera de las 137 altas:** no se ha aportado una ficha definitiva ni existe aprobación inequívoca documentada. Tampoco se crean entradas para las siete jefaturas edomitas sin identidad personal, árbol/hierba genéricos o Cadena. Estos doce registros clasificados sin ficha se mantienen como tales; no son enlaces rotos. Otros 47 registros sin destino conservan las exclusiones y estados contextuales de P3.
+
+El cierre comprende las fichas entregadas y sus metadatos. Las notas de las escenas mantienen su propio estado: Tof, Kibrá y Plata/Siclo conservan los acuerdos anteriores; la redacción de la nota de Gn 37:24 requiere todavía validación literal y se presenta junto a la escena en P6. No se trata la aprobación de una ficha como aprobación automática de una nota distinta.
+
+## Punto de reanudación
+
+**Siguiente fase: P5**, recursos documentales y gráficos. Usar el [traspaso P5–P6](p4-genesis-25-50/traspaso-p5-p6.md), el catálogo y las coordenadas de esta entrega. P6 incorporará los enlaces y notas en las escenas; P7 revisará la documentación general; P8 verificará la integración completa y P9 publicará lo aprobado.
+
+Fuentes y reproducción: [README de la entrega](p4-genesis-25-50/README.md), [procedencia y huellas de los documentos](p4-genesis-25-50/fuentes.json). El historial anterior de este archivo conserva el plan inicial del 25/11/2026.
