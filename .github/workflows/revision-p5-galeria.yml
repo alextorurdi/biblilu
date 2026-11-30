@@ -1,0 +1,56 @@
+name: P5 galeria documental
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-galeria.yml'
+      - 'scripts/build_genesis_p5_galeria.py'
+      - 'editorial/p5-genesis-25-50/propuesta-imagenes.json'
+permissions:
+  contents: read
+jobs:
+  galeria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Pillow en entorno aislado
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install Pillow
+      - name: Verificar licencias y descargar miniaturas
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" scripts/build_genesis_p5_galeria.py --output "$RUNNER_TEMP/p5-galeria"
+      - name: Validar integridad de la galería
+        run: |
+          python3 - <<'PY'
+          import os, json, hashlib
+          from pathlib import Path
+          from html.parser import HTMLParser
+          root=Path(os.environ['RUNNER_TEMP'])/'p5-galeria'
+          report=json.loads((root/'verificacion.json').read_text())
+          class Check(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.images=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='img':self.images.append(dict(attrs)['src'])
+          p=Check();p.feed((root/'index.html').read_text())
+          rows=[x for x in report['registros'] if x.get('archivo_revision')]
+          assert len(rows)==len(p.images)
+          assert len(set(p.images))==len(rows)
+          assert len(report['cobertura'])==53
+          for r in rows:
+              assert r['fuente'].startswith('https://')
+              assert r['licencia']
+              assert hashlib.sha256((root/r['archivo_revision']).read_bytes()).hexdigest()==r['sha256_revision']
+          print('INTEGRIDAD OK',len(rows),'miniaturas locales con SHA256')
+          PY
+      - name: Preservar web publicada
+        if: always()
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p5-galeria-documental-local
+          path: ${{ runner.temp }}/p5-galeria
+          retention-days: 14
