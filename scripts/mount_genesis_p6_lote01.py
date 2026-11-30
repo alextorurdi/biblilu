@@ -9,7 +9,7 @@ def esc(x):return html.escape(str(x),quote=True)
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--review',type=Path,required=True);a=ap.parse_args()
     out=a.review/'biblilu-p5-review';assets=out/'assets/p6-lote01';assets.mkdir()
-    files=[('funeral','Figures Isaac and Ishmael Bury Abraham.jpg','Isaac e Ismael sepultan a Abraham'),('guiso','Figures Esau Sells His Birthright for Pottage of Lentils.jpg','Esaú vende su derecho de hijo mayor'),('bendicion','Figures Isaac Blesses Jacob.jpg','Isaac bendice a Jacob')]
+    files=[('guiso','Figures Esau Sells His Birthright for Pottage of Lentils.jpg','Esaú vende su derecho de hijo mayor'),('bendicion','Figures Isaac Blesses Jacob.jpg','Isaac bendice a Jacob')]
     meta={}
     for key,name,title in files:
         r=gallery.verify({'id':key,'proveedor':'commons','archivo':'File:'+name})
@@ -40,19 +40,20 @@ def main():
             p.append(f'<text x="{x+dx}" y="{y+dy}" fill="{color}" font-size="17" font-family="Arial" font-weight="bold" paint-order="stroke" stroke="white" stroke-width="3">{esc(name)}</text>')
         for i,line in enumerate(foot):p.append(f'<text x="32" y="{735+i*22}" font-family="Arial" font-size="15" fill="#41524a">{esc(line)}</text>')
         p.append('</svg>');(assets/(key+'.svg')).write_text(''.join(p))
-    svgmap('descendencias','Descendencias de Abraham',(27,24,43,36),[(35.1,31.53,'Canaán', 'region',-65,-15),(38.2,30,'Ismaelitas','region',0,-10),(35.5,28.75,'Madianitas','region',-10,20),(31.3,30.1,'Egipto','region',-20,0),(39,33,'Región oriental','region',-30,0)],['Rótulos regionales, no fronteras ni rutas precisas.','Havila y Sur: límites textuales de identificación discutida.','Base: relieve histórico del Atlas BIBLILU.'])
     p=places['lugares/rehobot-pozo']['coordenadas'];q=places['lugares/seba-pozo']['coordenadas']
     svgmap('isaac-mapa','Isaac · Gerar y Beerseba',(34.2,30.8,35.3,31.8),[(34.61,31.38,'Gerar (región)','region',-125,-20),(*p,'Rehobot (?)','hyp',-125,24),(*q,'Beerseba / Seba','point',15,-8)],['Gerar: rótulo regional, no coordenada arqueológica exacta.','Rehobot: hipótesis; Seba comparte referencia con Beerseba.','Esec y Sitna no se ubican. No se traza un itinerario seguro.'])
     # Incorporar el fondo en el SVG para que se muestre también vía img.
     import base64
-    for key in ('descendencias','isaac-mapa'):
+    for key in ('isaac-mapa',):
         p=assets/(key+'.svg');s=p.read_text();s=s.replace('href="'+key+'-base.webp"','href="data:image/webp;base64,'+base64.b64encode((assets/(key+'-base.webp')).read_bytes()).decode()+'"');p.write_text(s)
     plans={
-      '25':{'lateral':[('25:1','funeral'),('25:11','descendencias')],'mobile':[('25:10','funeral'),('25:18','descendencias')],'both':[('25:4','arbol-09'),('25:17','arbol-10')]},
+      '25':{'lateral':[('25:1','funeral')],'mobile':[('25:10','funeral')],'both':[('25:4','arbol-09'),('25:16','arbol-10')]},
       '25-19':{'lateral':[('25:19','guiso'),('26:17','isaac-mapa')],'mobile':[('25:34','guiso'),('26:17','isaac-mapa')],'both':[]},
       '27':{'lateral':[('27:1','bendicion')],'mobile':[('27:29','bendicion')],'both':[]}}
     titles={'descendencias':'Descendencias de Abraham · referencias regionales','isaac-mapa':'Gerar y Beerseba · orientación geográfica','arbol-09':'Árbol 09 · Abraham, Sara, Agar y Cetura','arbol-10':'Árbol 10 · Ismael, hijos e hijas mencionados'}
     def figure(k,cls,extra=''):
+        if k=='funeral':
+            return '<figure class="'+cls+'" '+extra+'><div class="p6-art-pending" role="img" aria-label="Ilustración pendiente: funeral de Abraham">Ilustración pendiente</div></figure>'
         isart=k in meta
         title=meta[k]['tema'] if isart else titles[k]
         src='../../assets/p6-lote01/'+k+('.webp' if isart else '.svg')
@@ -78,8 +79,8 @@ def main():
         panels=''.join(figure(k,'p6-side-panel','data-start="gn-'+ref.replace(':','-')+'"'+(' hidden' if i else '')) for i,(ref,k) in enumerate(p['lateral']))
         s=re.sub(r'<aside class="reading-art">[\s\S]*?</aside>','<aside class="reading-art p6-side">'+panels+'</aside>',s,count=1)
         page.write_text(s)
-    (assets/'review.css').write_text(''' .p6-layout{align-items:start}.p6-layout .p6-side{position:sticky;top:90px;align-self:start;min-width:0;width:100%;max-height:calc(100vh - 110px)}.p6-layout figure{margin:1.4rem 0}.p6-layout figure img{display:block;width:100%;height:auto;object-fit:contain}.p6-layout .p6-side-panel img{max-height:calc(100vh - 210px);object-fit:contain;width:100%;height:auto}.p6-layout .p6-side-panel{margin:0;width:100%}.p6-layout figcaption{font-size:.8rem;line-height:1.5;color:#54645a}.p6-layout .p6-mobile{display:none}.p6-layout .p6-common{display:block}.p6-side-panel[hidden]{display:none!important}@media(max-width:900px){.p6-layout .p6-side{display:none!important}.p6-layout .p6-mobile{display:block}.p6-layout{display:block}}''')
+    (assets/'review.css').write_text(''' .p6-art-pending{min-height:180px;display:grid;place-items:center;background:#f3efe6;color:#54645a;border:1px dashed #b6b4a8;padding:1rem;text-align:center}.p6-layout{align-items:start}.p6-layout .p6-side{position:sticky;top:90px;align-self:start;min-width:0;width:100%;max-height:calc(100vh - 110px)}.p6-layout figure{margin:1.4rem 0}.p6-layout figure img{display:block;width:100%;height:auto;object-fit:contain}.p6-layout .p6-side-panel img{max-height:calc(100vh - 210px);object-fit:contain;width:100%;height:auto}.p6-layout .p6-side-panel{margin:0;width:100%}.p6-layout figcaption{font-size:.8rem;line-height:1.5;color:#54645a}.p6-layout .p6-mobile{display:none}.p6-layout .p6-common{display:block}.p6-side-panel[hidden]{display:none!important}@media(max-width:900px){.p6-layout .p6-side{display:none!important}.p6-layout .p6-mobile{display:block}.p6-layout{display:block}}''')
     (assets/'review.js').write_text('''(()=>{const p=[...document.querySelectorAll(".p6-side-panel")];if(!p.length)return;function sync(){let i=0;for(let j=0;j<p.length;j++){const t=document.getElementById(p[j].dataset.start);if(t&&t.getBoundingClientRect().top<=innerHeight*.35)i=j;}p.forEach((x,j)=>x.hidden=i!==j)}addEventListener("scroll",sync,{passive:true});addEventListener("resize",sync);sync()})();''')
-    print('MONTAJE OK: 3 propuestas de arte, 2 mapas, 2 árboles, 5 cortes móviles, 2 comunes, 5 paneles laterales')
+    print('MONTAJE OK: 2 propuestas de arte, 1 ilustración pendiente, 1 mapa, 2 árboles, 4 cortes móviles, 2 comunes, 4 paneles laterales')
     print('ATRIBUCIONES',json.dumps({k:{x:r.get(x) for x in ('titulo','autor','licencia','fuente')} for k,r in meta.items()},ensure_ascii=False))
 if __name__=='__main__':main()
