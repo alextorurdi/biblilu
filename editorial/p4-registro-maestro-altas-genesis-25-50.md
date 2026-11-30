@@ -161,4 +161,4 @@
 
 ## Alta posterior
 
-Zera: creación autorizada el 30/11/2026. Redacción por encargo, no procedente del Word original. Control integral de la ampliación pendiente. Las remisiones y actualizaciones de fichas existentes se contabilizan por separado.
+Zera: creación autorizada el 30/11/2026. Redacción por encargo, no procedente del Word original. Control integral de la ampliación superado; véase el informe de validación. Las remisiones y actualizaciones de fichas existentes se contabilizan por separado.

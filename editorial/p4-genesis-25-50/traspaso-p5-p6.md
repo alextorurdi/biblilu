@@ -1,5 +1,7 @@
 # Génesis · Traspaso de P4 a P5–P6
 
+P4 cerrada técnicamente el 30/11/2026. [Control integral superado](control-validacion.json); 138 fichas, 141 páginas nuevas y 3.213 enlaces locales verificados. Sin publicación web.
+
 ## P5 · Recursos
 
 1. Preparar imágenes de las nuevas fichas de seres naturales, materiales, objetos e instrumentos, con procedencia y licencias. No ilustrar seres sobrenaturales por defecto. Para Tof, respetar la evidencia organológica y no añadir sonajas como rasgo necesario.
@@ -27,6 +29,6 @@
 - P8: incorporar esta capa editorial al generador definitivo, adaptar los conteos fijos de los controles antiguos y comprobar mapas, árboles, escenas, buscadores, enlaces y diseño en escritorio/móvil. El constructor de revisión P4 es una comprobación aislada, no un sustituto de esta integración.
 - P9: regenerar y publicar solo después de los controles y aprobaciones correspondientes. Hasta entonces se preservan `data/`, `docs/`, los recursos y el pipeline público.
 
-## Fuera de este lote
+## Alta adicional y exclusiones conservadas
 
 Zera (padre de Jobab), Gn 36:33, se incorpora por encargo del editor como P4-ALT-138. En P6 consumir su destino contextual `onomastico/zera-padre-de-jobab`; en P5 mantener separada su ficha de la del hijo de Reuel. Las jefaturas edomitas sin identidad personal, árbol/hierba genéricos y Cadena conservan los acuerdos y estados de P3.

@@ -1,6 +1,6 @@
 # Génesis · Entrega definitiva P4 · 30/11/2026
 
-**137 fichas definitivas y un alta adicional (Zera) implementadas en la versión editorial; control integral pendiente de reejecución; publicación pendiente de P9.**
+**137 fichas definitivas y un alta adicional (Zera) implementadas en la versión editorial; control integral superado; publicación pendiente de P9.**
 
 [Estado y acta de cierre del lote](../fase4-genesis-plan-y-seguimiento.md) · [Registro maestro](../p4-registro-maestro-altas-genesis-25-50.md) · [Bibliografía](bibliografia.md) · [Siguiente fase](traspaso-p5-p6.md).
 
@@ -17,6 +17,10 @@
 - `notas-para-p6.json`: notas y enlaces separados de las fichas; `ajustes-de-importacion.json`: cambios mecánicos trazables.
 - `fichas/*.md` y `bibliografia.md`: documentos de lectura generados desde los datos anteriores.
 - `control-integracion.json`, `control-citas.json` y `control-validacion.json`: resultados de las comprobaciones.
+
+## Validación final
+
+[GitHub Actions 46372215585](https://github.com/alextorurdi/biblilu/actions/runs/46372215585): consolidación, constructor de revisión, validación de fichas y enlaces, y comprobación de no modificación de data/docs completadas correctamente. Informe generado: [control-validacion.json](control-validacion.json).
 
 ## Reproducción
 
