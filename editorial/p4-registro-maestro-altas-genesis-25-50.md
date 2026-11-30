@@ -164,4 +164,6 @@
 
 Zera: creación autorizada el 30/11/2026. Redacción por encargo, no procedente del Word original. Control integral de la ampliación superado; véase el informe de validación. Las remisiones y actualizaciones de fichas existentes se contabilizan por separado.
 
-Disón (hijo de Aná): creación autorizada en P5-GEN-01. Gn 36:25 se reasigna a esta ficha; Gn 36:26 permanece asociado al hijo de Seir. El control integral de esta rectificación está pendiente.
+Disón (hijo de Aná): creación autorizada en P5-GEN-01. Gn 36:25 se reasigna a esta ficha; Gn 36:26 permanece asociado al hijo de Seir. El control integral de esta rectificación ha sido superado.
+
+**Validación P5-GEN-01:** [GitHub Actions 46376082061](https://github.com/alextorurdi/biblilu/actions/runs/46376082061) — OK, 139 fichas, 142 páginas, 3.233 enlaces locales y 29 nodos SVG; sin cambios en data/, docs/ ni assets/.
