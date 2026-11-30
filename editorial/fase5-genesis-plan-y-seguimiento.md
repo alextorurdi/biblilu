@@ -6,7 +6,7 @@
 
 | Lote | Alcance | Resultado de arranque |
 |---|---:|---|
-| P5.1 Genealogías | 34 altas personales | 1 lámina horea; 2 descartadas; generador de revisión preparado, ejecución pendiente |
+| P5.1 Genealogías | 34 altas personales | 1 lámina horea; 2 descartadas; visor generado y validado por Actions; revisión visual pendiente |
 | P5.2 Lugares | 31 | 20 puntos; 2 sin punto por decisión; 6 sin punto propuesto; 1 región y 2 ríos pendientes de geometría |
 | P5.3 Tribus | 17 | 17 criterios regionales documentados; sin geometrías aprobadas |
 | P5.4 Imágenes | 53 | inventario de candidatas; selección y licencias pendientes |
@@ -28,11 +28,15 @@ Ejecutar el nuevo generador de revisión P5 y los controles integrales P4/P5; ex
 
 **Validación P5-GEN-01:** [GitHub Actions 46376082061](https://github.com/alextorurdi/biblilu/actions/runs/46376082061) — OK, 139 fichas, 142 páginas, 3.233 enlaces locales y 29 nodos SVG; sin cambios en data/, docs/ ni assets/.
 
-**Redacción definitiva P4-ALT-139 (30/11/2026):** el editor sustituye la redacción de Disón (hijo de Aná), con las citas de Strong y Brown et al. Se mantiene el ID y la resolución genealógica P5-GEN-01; nueva validación textual pendiente.
+**Redacción definitiva P4-ALT-139 (30/11/2026):** el editor sustituye la redacción de Disón (hijo de Aná), con las citas de Strong y Brown et al. Se mantiene el ID y la resolución genealógica P5-GEN-01; nueva validación textual superada mediante Actions 46379090001.
 
 ## Continuación 30/11/2026
 
-- P5.1: `scripts/build_genesis_p5.py` incorpora la lámina al visor copiado de P4; 29 nodos, 28 nuevos y Aholibama reutilizada, 27 filiaciones, 1 relación de hermandad no convertida en filiación. Comprobados datos de origen y ausencia de colisiones por inspección programática del repositorio. Pendiente ejecutar Python/validación de navegador; no se ha verificado de nuevo toda P4 tras la redacción definitiva.
+- P5.1: `scripts/build_genesis_p5.py` incorpora la lámina al visor copiado de P4; 29 nodos, 28 nuevos y Aholibama reutilizada, 27 filiaciones, 1 relación de hermandad no convertida en filiación. Comprobados datos de origen y ausencia de colisiones por inspección programática del repositorio. Ejecución Python y nueva validación P4 superadas en Actions 46379090001; revisión de navegador pendiente.
 - P5.2: documentados los 9 registros restantes; 20 puntos anteriores intactos. Seis propuestas sin punto, una representación regional y dos cursos fluviales pendientes. Fuente nueva propuesta: MacDonald (2000), pp. 187–191; no altera la bibliografía consolidada P4.
 - P5.3: 17 criterios geográficos y cronológicos registrados en tribus.json, sin adoptar fronteras ni coordenadas nuevas como aprobadas. La distribución de Josué no se presenta como contemporánea a Génesis.
 - P5.4: 53 candidatas aún pendientes de selección y licencias. No se publica contenido ni se altera la web histórica.
+
+## Control automatizado P5.1 y P4-ALT-139
+
+[Actions 46379090001](https://github.com/alextorurdi/biblilu/actions/runs/46379090001) — resultado success. Base b052a0a, rama 435e859, merge de prueba 7071b65. 139 fichas, 142 páginas, 3.236 enlaces locales, 29 nodos en lámina (28 nuevos), 31 lugares y 17 criterios tribales comprobados. [Visor ZIP](https://github.com/alextorurdi/biblilu/actions/runs/46379090001/artifacts/15357542033), caduca el 07/12/2026. No se modificaron data/, docs/ ni assets/. La validación técnica no equivale a aprobación visual ni cartográfica; siguen pendientes geometrías, imágenes y revisión de navegador.
