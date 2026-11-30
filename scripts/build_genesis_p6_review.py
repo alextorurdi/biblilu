@@ -17,7 +17,7 @@ def integrate_p5(out,inputs):
     sel=read(P5/'seleccion-visual-propuesta.json');assert sel['estado']=='aprobada_editorialmente_no_publicada'
     groups=collections.defaultdict(list)
     for i,r in enumerate(sel['registros'],1):
-        src=inputs/str(r['artefacto_origen'])/r['archivo_revision']
+        src=inputs/r['archivo_permanente'] if r.get('archivo_permanente') else inputs/str(r['artefacto_origen'])/r['archivo_revision']
         assert hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256_revision'],r['fuente']
         dest=out/'assets/p5-aprobadas'/r['id']/(str(i).zfill(2)+'.png')
         dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dest)
@@ -61,7 +61,7 @@ def link_rendered(item,original,mentions,out,stats):
         last=0;buf=[]
         for a,b,i,eid in sorted(candidates,key=lambda x:(x[0],-x[1])):
             if a<last:continue
-            buf.append(esc(plain[last:a]));buf.append('<a class="p6-entity" href="'+href(eid)+'">'+esc(plain[a:b])+'</a>');last=b;done.add(i)
+            buf.append(esc(plain[last:a]));buf.append('<a class="term p6-entity '+eid.split('/')[0]+'" data-entry="'+esc(eid)+'" href="'+href(eid)+'">'+esc(plain[a:b])+'</a>');last=b;done.add(i)
         if buf:render.append(''.join(buf)+esc(plain[last:]))
         else:render.append(token)
     # No sustituir por coincidencia global; reconstrucción exacta antes del enlace.
