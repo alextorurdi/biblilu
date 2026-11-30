@@ -1,0 +1,95 @@
+name: P5 recursos documentales
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-recursos.yml'
+permissions:
+  contents: read
+jobs:
+  recursos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar candidatos de licencia y cartografia de dominio publico
+        run: |
+          mkdir -p "$RUNNER_TEMP/p5-recursos"
+          python3 - <<'PY'
+          import json, os, re, time, html
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlencode
+          from collections import defaultdict
+          out = Path(os.environ['RUNNER_TEMP'])/'p5-recursos'
+          def get(url):
+              req = Request(url, headers={'User-Agent':'BIBLILU editorial review/1.0 (https://github.com/alextorurdi/biblilu)'})
+              with urlopen(req, timeout=35) as response:
+                  return json.load(response)
+          def clean(value):
+              return html.unescape(re.sub(r'<[^>]+>', ' ', value or '')).strip()
+          queries = {
+              'animales/alamo':['Populus alba','Styrax officinalis'],
+              'animales/almendro':['Prunus dulcis'],
+              'animales/caballo':['Equus ferus caballus'],
+              'animales/ciervo':['Cervus elaphus','Dama mesopotamica','Capreolus capreolus'],
+              'animales/encina':['Quercus calliprinos','Quercus ithaburensis','Pistacia palaestina'],
+              'animales/leon':['Asiatic lion'],
+              'animales/lobo':['Canis lupus arabs','Canis lupus pallipes'],
+              'animales/mandragora':['Mandragora autumnalis','Mandragora officinarum'],
+              'animales/platano-oriental':['Platanus orientalis'],
+              'animales/trigo':['Triticum aestivum','Triticum durum']
+          }
+          rows, errors = [], []
+          for eid, terms in queries.items():
+              for term in terms:
+                  try:
+                      params = {'action':'query','format':'json','generator':'search','gsrsearch':'"'+term+'" filetype:bitmap','gsrnamespace':6,'gsrlimit':10,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':600}
+                      data = get('https://commons.wikimedia.org/w/api.php?'+urlencode(params))
+                      if 'error' in data: raise ValueError(str(data['error']))
+                      candidates=[]
+                      for page in data.get('query',{}).get('pages',{}).values():
+                          info=page.get('imageinfo',[{}])[0]
+                          meta=info.get('extmetadata',{})
+                          val=lambda k:clean(meta.get(k,{}).get('value',''))
+                          license_name=val('LicenseShortName')
+                          license_url=val('LicenseUrl')
+                          if not (license_name in ('CC0','Public domain') or re.fullmatch(r'CC BY(?:-SA)? [234]\.\d',license_name)): continue
+                          if info.get('mime') not in ('image/jpeg','image/png','image/webp'): continue
+                          if info.get('width',0)<600 or info.get('height',0)<400: continue
+                          if license_name not in ('CC0','Public domain') and not license_url: continue
+                          candidates.append({'title':page['title'],'page_url':info.get('descriptionurl'),'image_url':info.get('url'),'thumbnail':info.get('thumburl'),'author':val('Artist'),'credit':val('Credit'),'license':license_name,'license_url':license_url,'description':val('ImageDescription')[:800],'width':info['width'],'height':info['height']})
+                      candidates.sort(key=lambda x: (0 if x['license']=='CC0' else 1 if x['license']=='Public domain' else 2 if x['license'].startswith('CC BY ') else 3, -(x['width']*x['height'])))
+                      rows.append({'id':eid,'taxon_query':term,'status':'candidates_not_visually_reviewed','candidates':candidates[:3]})
+                      print('IMAGEN',eid,term,len(candidates),'candidatos',flush=True)
+                      for c in candidates[:2]:
+                          print('  ',c['title'],'|',c['license'],'|',c['page_url'],flush=True)
+                  except Exception as e:
+                      errors.append({'id':eid,'term':term,'error':str(e)})
+                      print('ERROR',eid,term,str(e),flush=True)
+                  time.sleep(0.5)
+          (out/'candidatos-biologicos.json').write_text(json.dumps({'source':'Wikimedia Commons API; metadatos de licencia, no aprobacion visual ni taxonomica','rows':rows,'errors':errors},ensure_ascii=False,indent=2))
+          url='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson'
+          try:
+              rivers=get(url)
+              features=[]
+              for f in rivers['features']:
+                  props=f.get('properties',{})
+                  names=[str(props.get(k,'')).lower() for k in ('name','name_en','name_alt','name_ar','name_local')]
+                  if not any(re.search(r'\b(nile|zarqa|jabbok|zarka)\b',n) for n in names): continue
+                  features.append(f)
+                  print('RIO',props.get('name'),props.get('name_en'),f['geometry']['type'],flush=True)
+              (out/'rios-natural-earth.geojson').write_text(json.dumps({'type':'FeatureCollection','features':features,'source':url,'license':'public domain','note':'Cursos modernos candidatos sin recorte ni revision visual; no reconstruccion de cauces antiguos'},ensure_ascii=False))
+              print('RIOS TOTAL',len(features),flush=True)
+          except Exception as e:
+              (out/'rios-error.json').write_text(json.dumps({'error':str(e),'source':url}))
+              print('ERROR RIOS',str(e),flush=True)
+          print('RESUMEN',len(rows),'consultas completadas',len(errors),'errores',sum(len(r['candidates']) for r in rows),'candidatos conservados',flush=True)
+          PY
+      - name: Confirmar que no se modifico la web publicada
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p5-recursos-candidatos
+          path: ${{ runner.temp }}/p5-recursos
+          retention-days: 7
