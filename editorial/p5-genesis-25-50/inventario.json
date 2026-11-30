@@ -1,7 +1,7 @@
 {
   "fecha": "2026-11-30",
   "base": "13f3236305e75cbc4206073789ceb17cb00dedc1",
-  "estado": "P5_en_curso_cartografia_y_genealogia_validadas_tecnicamente_preseleccion_grafica",
+  "estado": "P5_propuesta_consolidada_pendiente_aprobacion_editorial",
   "recursos_historicos": {
     "mapas": 15,
     "pueblos_atlas": 27,
@@ -21,10 +21,11 @@
       "sin_lamina_por_decision": 11,
       "incidencias_editoriales": 0,
       "incidencias_resueltas": 1,
-      "integracion_visor": "Actions_y_navegador_OK_revision_visual_editorial_pendiente",
+      "integracion_visor": "Actions_OK_revision_visual_corregida_pendiente_aprobacion",
       "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46379090001",
-      "validacion_navegador": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044",
-      "revision_visual": "Observada discrepancia de colores con la leyenda histórica y realce seleccionado poco legible; corrección pendiente."
+      "validacion_navegador": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977",
+      "revision_visual": "Colores según leyenda histórica y selección comprobados; 29 nodos, 27 filiaciones.",
+      "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977/artifacts/15367746422"
     },
     "lugares": {
       "total": 31,
@@ -41,8 +42,10 @@
       "region_con_rotulo_propuesto": 1,
       "lineas_propuestas": 2,
       "lineas_aprobadas": 0,
-      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044",
-      "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044/artifacts/15358847973"
+      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977",
+      "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977/artifacts/15367746422",
+      "geometria_fluvial_conservada": "rios-modernos-propuestos.geojson",
+      "validacion_geometria": "https://github.com/alextorurdi/biblilu/actions/runs/46402243469"
     },
     "tribus": {
       "total": 17,
@@ -51,8 +54,8 @@
       "rotulos_propuestos": 19,
       "fichas_con_rotulos": 16,
       "sin_territorio": 1,
-      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044",
-      "revision_visual": "Rótulos demasiado pequeños y varios muestran solo región, sin nombre de tribu; corrección pendiente."
+      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46396746977",
+      "revision_visual": "Rótulos con nombres tribales, corregidos; fondo vectorial complementario obtenido por Actions, integración adicional en ZIP local no validada en Chromium."
     },
     "imagenes": {
       "total": 53,
@@ -61,28 +64,46 @@
       "candidatos_biologicos_artefacto": 54,
       "candidatos_biologicos_registro": 36,
       "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/46379495369",
-      "fichas_con_propuesta_documental": 49,
-      "imagenes_propuestas": 51,
-      "fichas_sin_propuesta_documental": 4,
+      "fichas_con_propuesta_documental": 52,
+      "imagenes_propuestas": 54,
+      "fichas_sin_propuesta_documental": 1,
       "candidatos_museo": 51,
       "validacion_ampliada": "https://github.com/alextorurdi/biblilu/actions/runs/46381482261",
       "propuesta": "propuesta-imagenes.json",
-      "candidatos_verificados": 98,
-      "miniaturas_descargadas": 95,
-      "fichas_con_miniatura": 49,
-      "preseleccion_visual_imagenes": 50,
-      "preseleccion_visual_fichas": 48,
+      "candidatos_verificados": 99,
+      "miniaturas_descargadas": 98,
+      "fichas_con_miniatura": 52,
+      "preseleccion_visual_imagenes": 54,
+      "preseleccion_visual_fichas": 52,
       "revision_visual": "revision-visual-imagenes.json",
-      "validacion_individual": "https://github.com/alextorurdi/biblilu/actions/runs/46383962370",
-      "artefacto_galeria": "https://github.com/alextorurdi/biblilu/actions/runs/46383962370/artifacts/15360220884",
-      "pendientes_pertinencia": [
-        "materiales/piel-animal",
-        "materiales/sangre",
-        "materiales/polvo",
-        "objetos/majano",
-        "objetos/escalera-de-jacob"
-      ]
+      "validacion_individual": "https://github.com/alextorurdi/biblilu/actions/runs/46396527635",
+      "artefacto_galeria": "https://github.com/alextorurdi/biblilu/actions/runs/46396527635/artifacts/15368215689",
+      "pendientes_pertinencia": [],
+      "seleccion_propuesta": "seleccion-visual-propuesta.json",
+      "validacion_complementaria": "https://github.com/alextorurdi/biblilu/actions/runs/46402243469",
+      "excepcion_propuesta": "objetos/escalera-de-jacob: reserva P6, pendiente aprobación"
     }
   },
-  "publicado": false
+  "publicado": false,
+  "revision_consolidada": {
+    "nombre": "BIBLILU_P5_revision_consolidada.zip",
+    "sha256": "1151436df8360c4a330cf8f74b2f6e09d5c74e5c98a1135fc747793ca92bb980",
+    "archivos": 792,
+    "imagenes_verificadas_sha256": 54,
+    "estado": "ZIP local; integridad y enlaces a fichas comprobados; mapa base anterior validado por Actions; botón de contornos añadido al ZIP no validado en navegador por restricción local",
+    "artefactos": [
+      {
+        "id": 15360220884,
+        "run": 46383962370
+      },
+      {
+        "id": 15368215689,
+        "run": 46396527635
+      },
+      {
+        "id": 15370736124,
+        "run": 46402243469
+      }
+    ]
+  }
 }
