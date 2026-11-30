@@ -27,3 +27,5 @@ Datos: [inventario](p5-genesis-25-50/inventario.json), [genealogías](p5-genesis
 Verificar la lámina horea actualizada e integrar en el visor de revisión; completar las nueve fichas geográficas restantes y las fuentes tribales; proponer recursos visuales con licencias. Integrar en visores de revisión y ejecutar pruebas antes de declarar P5 cerrada. La estructura de esta matriz es una propuesta de trabajo, no una aprobación gráfica.
 
 **Validación P5-GEN-01:** [GitHub Actions 46376082061](https://github.com/alextorurdi/biblilu/actions/runs/46376082061) — OK, 139 fichas, 142 páginas, 3.233 enlaces locales y 29 nodos SVG; sin cambios en data/, docs/ ni assets/.
+
+**Redacción definitiva P4-ALT-139 (30/11/2026):** el editor sustituye la redacción de Disón (hijo de Aná), con las citas de Strong y Brown et al. Se mantiene el ID y la resolución genealógica P5-GEN-01; nueva validación textual pendiente.

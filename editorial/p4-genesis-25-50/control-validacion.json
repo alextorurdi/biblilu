@@ -1,12 +1,54 @@
 {
   "fecha": "2026-11-30",
-  "resultado": "OK",
-  "ultimo_control_P4": {
+  "resultado": "PENDIENTE_REEJECUCION_REDACCION_DISON",
+  "ultimo_control_P5_GEN_01": {
     "fecha": "2026-11-30",
     "resultado": "OK",
+    "ultimo_control_P4": {
+      "fecha": "2026-11-30",
+      "resultado": "OK",
+      "controles": {
+        "fidelidad_textual": 138,
+        "altas_sin_colisiones": 138,
+        "remisiones_validas": 3,
+        "rutas_historicas_conservadas": 451,
+        "menciones_preservadas": 1973,
+        "menciones_resueltas": 62,
+        "sin_ficha_conservados": 11,
+        "exclusiones_y_contextos_sin_destino_conservados": 47,
+        "referencias_bibliograficas": 187,
+        "referencias_historicas_intactas": 69,
+        "coordenadas_importadas": 20,
+        "fichas_geograficas": 19,
+        "menciones_retrospectivas_validas": 99,
+        "falsos_positivos_retrospectivos_descartados": 19,
+        "paginas_nuevas_verificadas": 141,
+        "indices_verificados": 8,
+        "enlaces_locales_verificados": 3213,
+        "fichas_existentes_con_metadatos_verificadas": 139
+      },
+      "limites": "Control editorial y técnico de P4. Recursos P5, escenas P6, revisión general P8 y publicación P9 permanecen pendientes.",
+      "evidencia": {
+        "ejecucion": "https://github.com/alextorurdi/biblilu/actions/runs/46372215585",
+        "commit_base": "009fcc1c75200fc0aa3772ec196c68ac498aa1b2",
+        "commit_rama_revision": "252181aa00a1dc92b4b07db796db33b1bc291a49",
+        "commit_merge_pr": "f30d48bd541436541d04af49cf5583aafe66be6e",
+        "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46372215585/artifacts/15354369055",
+        "data_docs_sin_cambios": true,
+        "nota": "Resultados transcritos del log de GitHub Actions; no implica aprobación literal independiente del alta adicional por encargo."
+      }
+    },
+    "comprobaciones_datos": {
+      "altas": 139,
+      "menciones_preservadas": 1973,
+      "menciones_sin_id_resueltas": 62,
+      "menciones_reasignadas": 1,
+      "metadatos": 139
+    },
+    "limites": "Rectificación P5-GEN-01 validada; integración del visor, resto de recursos P5 y publicación P9 pendientes.",
     "controles": {
-      "fidelidad_textual": 138,
-      "altas_sin_colisiones": 138,
+      "fidelidad_textual": 139,
+      "altas_sin_colisiones": 139,
       "remisiones_validas": 3,
       "rutas_historicas_conservadas": 451,
       "menciones_preservadas": 1973,
@@ -19,57 +61,20 @@
       "fichas_geograficas": 19,
       "menciones_retrospectivas_validas": 99,
       "falsos_positivos_retrospectivos_descartados": 19,
-      "paginas_nuevas_verificadas": 141,
+      "paginas_nuevas_verificadas": 142,
       "indices_verificados": 8,
-      "enlaces_locales_verificados": 3213,
-      "fichas_existentes_con_metadatos_verificadas": 139
+      "enlaces_locales_verificados": 3233,
+      "fichas_existentes_con_metadatos_verificadas": 139,
+      "menciones_reasignadas_P5": 1
     },
-    "limites": "Control editorial y técnico de P4. Recursos P5, escenas P6, revisión general P8 y publicación P9 permanecen pendientes.",
-    "evidencia": {
-      "ejecucion": "https://github.com/alextorurdi/biblilu/actions/runs/46372215585",
-      "commit_base": "009fcc1c75200fc0aa3772ec196c68ac498aa1b2",
-      "commit_rama_revision": "252181aa00a1dc92b4b07db796db33b1bc291a49",
-      "commit_merge_pr": "f30d48bd541436541d04af49cf5583aafe66be6e",
-      "artefacto": "https://github.com/alextorurdi/biblilu/actions/runs/46372215585/artifacts/15354369055",
-      "data_docs_sin_cambios": true,
-      "nota": "Resultados transcritos del log de GitHub Actions; no implica aprobación literal independiente del alta adicional por encargo."
+    "evidencia_rectificacion": {
+      "ejecucion": "https://github.com/alextorurdi/biblilu/actions/runs/46376082061",
+      "commit_base": "628f53a3abafedeef01079f5a38cbff9739520fb",
+      "commit_rama_revision": "9a40c09d35c30e2a14f9abeef4dd20fbbb8e4bab",
+      "genealogia_nodos": 29,
+      "laminas_descartadas": 2,
+      "data_docs_assets_sin_cambios": true
     }
   },
-  "comprobaciones_datos": {
-    "altas": 139,
-    "menciones_preservadas": 1973,
-    "menciones_sin_id_resueltas": 62,
-    "menciones_reasignadas": 1,
-    "metadatos": 139
-  },
-  "limites": "Rectificación P5-GEN-01 validada; integración del visor, resto de recursos P5 y publicación P9 pendientes.",
-  "controles": {
-    "fidelidad_textual": 139,
-    "altas_sin_colisiones": 139,
-    "remisiones_validas": 3,
-    "rutas_historicas_conservadas": 451,
-    "menciones_preservadas": 1973,
-    "menciones_resueltas": 62,
-    "sin_ficha_conservados": 11,
-    "exclusiones_y_contextos_sin_destino_conservados": 47,
-    "referencias_bibliograficas": 187,
-    "referencias_historicas_intactas": 69,
-    "coordenadas_importadas": 20,
-    "fichas_geograficas": 19,
-    "menciones_retrospectivas_validas": 99,
-    "falsos_positivos_retrospectivos_descartados": 19,
-    "paginas_nuevas_verificadas": 142,
-    "indices_verificados": 8,
-    "enlaces_locales_verificados": 3233,
-    "fichas_existentes_con_metadatos_verificadas": 139,
-    "menciones_reasignadas_P5": 1
-  },
-  "evidencia_rectificacion": {
-    "ejecucion": "https://github.com/alextorurdi/biblilu/actions/runs/46376082061",
-    "commit_base": "628f53a3abafedeef01079f5a38cbff9739520fb",
-    "commit_rama_revision": "9a40c09d35c30e2a14f9abeef4dd20fbbb8e4bab",
-    "genealogia_nodos": 29,
-    "laminas_descartadas": 2,
-    "data_docs_assets_sin_cambios": true
-  }
+  "limites": "Modificación literal autorizada del texto de P4-ALT-139; sin cambios de identidad, menciones, genealogía ni publicación."
 }
