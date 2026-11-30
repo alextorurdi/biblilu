@@ -26,9 +26,23 @@ jobs:
           root=Path(os.environ['RUNNER_TEMP'])
           p=root/'p5-cartografia'
           text=(p/'index.html').read_text()
-          refs=re.findall(r'href="(\.\./biblilu-p5-review/[^"]+)"',text)
-          assert len(refs)==50
+          from html.parser import HTMLParser
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.refs=[]
+                  self.markers=[]
+              def handle_starttag(self,tag,attrs):
+                  attrs=dict(attrs)
+                  if tag=='a' and attrs.get('href','').startswith('../biblilu-p5-review/'):self.refs.append(attrs['href'])
+                  if 'data-entry' in attrs:self.markers.append(attrs['data-entry'])
+          parsed=Links()
+          parsed.feed(text)
+          refs=parsed.refs
+          assert len(refs)==50,len(refs)
           assert all((p/r).is_file() for r in refs)
+          assert len(parsed.markers)==40,len(parsed.markers)
+          assert all((root/'biblilu-p5-review/apendices'/id/'index.html').is_file() for id in parsed.markers)
           g=json.loads((p/'rios-modernos-propuestos.geojson').read_text())
           print('Rios verificados',[(f['properties']['id'],len(f['geometry']['coordinates'])) for f in g['features']])
           print('Errores de fuente',g['errores'])
@@ -68,11 +82,14 @@ jobs:
               page.goto(base+'p5-cartografia/index.html')
               assert page.locator('#lugares .lugar').count()==20
               assert page.locator('#tribus .tribu').count()==19
+              assert page.locator('#lugares .region').count()==1
               page.get_by_role('button',name='Canaán y Transjordania').click()
               assert page.locator('#mapa').get_attribute('viewBox')=='398 403 130 133'
               page.get_by_role('button',name='Mostrar/ocultar tribus').click()
               assert not page.locator('#tribus').is_visible()
               page.get_by_role('button',name='Mostrar/ocultar tribus').click()
+              page.locator('#lugares [data-entry="lugares/dotan"]').press('Enter')
+              assert page.locator('#selection a').get_attribute('href').endswith('/lugares/dotan/index.html')
               page.screenshot(path=str(root/'p5-cartografia'/'mapa-canaan.png'),full_page=True)
               page.get_by_role('button',name='Oriente Próximo').click()
               page.screenshot(path=str(root/'p5-cartografia'/'mapa-general.png'),full_page=True)
