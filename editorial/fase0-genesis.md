@@ -2,7 +2,7 @@
 
 **Protocolo rector:** [Fases P0–P9](protocolo-libros.md). Este informe es el estado del primer libro y no sustituye el procedimiento general.
 
-**Estado posterior vigente (30/11/2026):** P3 cerrada; [lote P4 de 137 fichas completado en la versión editorial](fase4-genesis-plan-y-seguimiento.md), sin publicación. Continuar por P5. El inventario siguiente conserva la fotografía inicial del 20/11/2026 y sus cifras no describen las altas editoriales posteriores.
+**Estado posterior vigente (30/11/2026):** P3 cerrada; [lote P4 de 137 fichas definitivas y un alta adicional en la versión editorial](fase4-genesis-plan-y-seguimiento.md), sin publicación. Reejecutar el control integral P4 y continuar por P5. El inventario siguiente conserva la fotografía inicial del 20/11/2026 y sus cifras no describen las altas editoriales posteriores.
 
 Estado: registro maestro interno generado desde los datos actuales. Este informe no aprueba por sí mismo nuevas fichas ni cambia interpretaciones.
 

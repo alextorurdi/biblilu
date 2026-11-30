@@ -133,7 +133,10 @@ def import_cards(ps, master):
                        'estado_editorial': 'texto_definitivo_aprobado', 'publicado': False,
                        'source_paragraphs': source})
     assert len({e['id'] for e in result}) == 137
-    write('fichas.json', {'fecha': DATE, 'aprobacion': 'Entrega explícita de textos definitivos por el editor, 30/11/2026; prevalece sobre las casillas y leyendas antiguas del Word.', 'entries': result})
+    extra = read(OUT/'alta-zera.json')
+    assert extra['id'] not in historical and extra['id'] not in {e['id'] for e in result}
+    result.append(extra)
+    write('fichas.json', {'fecha': DATE, 'aprobacion': 'Entrega explícita de 137 textos definitivos por el editor, 30/11/2026, más alta adicional por encargo; prevalece sobre las casillas y leyendas antiguas del Word.', 'entries': result})
     write('ajustes-de-importacion.json', fixes)
     write('notas-para-p6.json', notes)
     return result
@@ -199,8 +202,8 @@ def main():
     import_coordinates(paragraphs(args.coordenadas)[1], cards)
     write('fuentes.json', {'fecha': DATE, 'base_commit': 'd0ad696', 'documentos': [
         {'tipo': key, 'nombre': path.name, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
-        for key, path in vars(args).items()], 'recuento': dict(Counter(e['category'] for e in cards))})
-    print('Importadas 137 fichas definitivas, bibliografía y 20 filas de coordenadas; fuentes públicas intactas.')
+        for key, path in vars(args).items()], 'recuento': dict(Counter(e['category'] for e in cards if e['codigo'] != 'P4-ALT-138'))})
+    print('Importadas 137 fichas definitivas más el alta por encargo, bibliografía y 20 filas de coordenadas; fuentes públicas intactas.')
 
 
 if __name__ == '__main__':

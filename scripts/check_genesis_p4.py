@@ -45,15 +45,15 @@ def check(preview=None):
     catalog = read(P4 / 'catalogo.json')
     cards, remissions = catalog['entries'], catalog['remissions']
     historical = read(ROOT / 'data/registro_maestro.json')['entidades']
-    expected = {'onomastico': 32, 'lugares': 31, 'animales': 10, 'materiales': 15,
+    expected = {'onomastico': 33, 'lugares': 31, 'animales': 10, 'materiales': 15,
                 'tribus': 17, 'objetos': 27, 'instrumentos': 1, 'medidas': 4}
     assert dict(Counter(c['category'] for c in cards)) == expected
-    assert {c['codigo'] for c in cards} == {'P4-ALT-%03d' % n for n in range(1, 138)}
+    assert {c['codigo'] for c in cards} == {'P4-ALT-%03d' % n for n in range(1, 139)}
     ids = {c['id'] for c in cards + remissions}
     oldids = {c['id'] for c in historical}
-    assert len(ids) == 140 and not ids & oldids
+    assert len(ids) == 141 and not ids & oldids
     allids = ids | oldids
-    assert len(allids) == 591
+    assert len(allids) == 592
     assert all(not e['publicado'] for e in cards + remissions)
     for r in remissions:
         assert r['redirect_to'] in {c['id'] for c in cards}
@@ -115,9 +115,12 @@ def check(preview=None):
             assert after['id'] in ids
             changes += 1
         assert after['id'] is None or after['id'] in allids
-    assert changes == 61
-    assert sum(m['id'] is None and m['estado'] == 'clasificado_sin_id' for m in resolved) == 12
+    assert changes == 62
+    assert sum(m['id'] is None and m['estado'] == 'clasificado_sin_id' for m in resolved) == 11
     assert sum(m['id'] is None and m['estado'] != 'clasificado_sin_id' for m in resolved) == 47
+    assert [m['ref'] for m in resolved if m['id']=='onomastico/zera-padre-de-jobab'] == ['Gn 36:33']
+    assert 'onomastico/jobab-rey-de-edom' in card_index['onomastico/zera-padre-de-jobab']['related']
+    assert any(u['id']=='onomastico/jobab-rey-de-edom' and 'onomastico/zera-padre-de-jobab' in u['add_related'] for u in catalog['existing_updates'])
     books = read(P4 / 'bibliografia-consolidada.json')['entries']
     original_books = read(ROOT / 'data/bibliography_apa7.json')['entries']
     assert books[:len(original_books)] == original_books
@@ -137,9 +140,9 @@ def check(preview=None):
         if r['lat'] is not None:
             assert -90 <= r['lat'] <= 90 and -180 <= r['lon'] <= 180
     assert {r['id'] for r in coords if r['lat'] is None} == {'lugares/esec', 'lugares/sitna'}
-    checks = {'fidelidad_textual': 137, 'altas_sin_colisiones': 137, 'remisiones_validas': 3,
+    checks = {'fidelidad_textual': 138, 'altas_sin_colisiones': 138, 'remisiones_validas': 3,
               'rutas_historicas_conservadas': len(oldids), 'menciones_preservadas': 1973,
-              'menciones_resueltas': changes, 'sin_ficha_conservados': 12,
+              'menciones_resueltas': changes, 'sin_ficha_conservados': 11,
               'exclusiones_y_contextos_sin_destino_conservados': 47,
               'referencias_bibliograficas': 187, 'referencias_historicas_intactas': 69,
               'coordenadas_importadas': 20, 'fichas_geograficas': 19,
@@ -188,7 +191,7 @@ def check(preview=None):
         original_popups = set(read(ROOT / 'docs/assets/entries.json'))
         assert set(read(preview / 'assets/entries.json')) == original_popups | ids
         assert all((preview / 'apendices' / eid / 'index.html').is_file() for eid in oldids)
-        checks.update({'paginas_nuevas_verificadas': 140, 'indices_verificados': 8,
+        checks.update({'paginas_nuevas_verificadas': 141, 'indices_verificados': 8,
                        'enlaces_locales_verificados': checked_links,
                        'fichas_existentes_con_metadatos_verificadas': len(catalog['existing_updates'])})
     return {'fecha': '2026-11-30', 'resultado': 'OK', 'controles': checks,

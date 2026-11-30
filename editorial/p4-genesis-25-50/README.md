@@ -1,13 +1,14 @@
 # Génesis · Entrega definitiva P4 · 30/11/2026
 
-**137 fichas aprobadas e implementadas en la versión editorial; publicación pendiente de P9.**
+**137 fichas definitivas y un alta adicional (Zera) implementadas en la versión editorial; control integral pendiente de reejecución; publicación pendiente de P9.**
 
 [Estado y acta de cierre del lote](../fase4-genesis-plan-y-seguimiento.md) · [Registro maestro](../p4-registro-maestro-altas-genesis-25-50.md) · [Bibliografía](bibliografia.md) · [Siguiente fase](traspaso-p5-p6.md).
 
 ## Fuentes y datos
 
 - `fuentes.json`: documentos definitivos aportados por el editor y sus huellas SHA-256.
-- `fichas.json`: importación de las 137 fichas, con párrafos fuente y aprobación de la entrega.
+- `alta-zera.json`: redacción adicional por encargo editorial, fuera del Word original.
+- `fichas.json`: importación de las 137 fichas más Zera, con párrafos fuente y aprobación de la entrega.
 - `catalogo.json`: fichas consolidadas, tres remisiones y actualizaciones de metadatos de 139 fichas existentes. Es la versión que debe consumir la integración futura.
 - `menciones-resueltas.json`: conserva las 1.973 menciones de P3 y registra por separado el ID anterior y su resolución P4.
 - `retrospectiva-genesis-1-24.json`: revisión de Materiales y Objetos sobre la RVR1960 existente, con falsos positivos conservados como controles.
@@ -28,6 +29,6 @@ python scripts/build_genesis_p4.py --dossiers --output /tmp/biblilu-p4-review
 python scripts/check_genesis_p4.py --preview /tmp/biblilu-p4-review --write
 ```
 
-Si se parte del repositorio, los datos importados ya están presentes: comenzar por la consolidación. La salida HTML debe ser un directorio inexistente fuera del repositorio. El constructor rechaza escribir en `docs/` o sobrescribir una salida anterior. No ejecutar el generador público sobre estos datos hasta completar la integración P8–P9.
+Si se parte del repositorio, los datos importados y el alta adicional ya están presentes: comenzar por la consolidación. La salida HTML debe ser un directorio inexistente fuera del repositorio. El constructor rechaza escribir en `docs/` o sobrescribir una salida anterior. No ejecutar el generador público sobre estos datos hasta completar la integración P8–P9.
 
 La vista de revisión conserva las páginas existentes, añade las nuevas fichas, sus remisiones, índices, catálogo emergente y enlaces bibliográficos. Las referencias a escenas aún inéditas se mantienen como texto. No incluye los recursos gráficos futuros de P5 ni sustituye la revisión visual general de P8.

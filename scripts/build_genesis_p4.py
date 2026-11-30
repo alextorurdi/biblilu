@@ -219,7 +219,7 @@ def main():
         update_index(output / 'apendices' / cat / 'index.html', cat, cards, catalog['existing_updates'])
     (output / 'assets/entries.json').write_text(json.dumps(historical, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     build_bibliography(output, books, catalog['entries'])
-    print('Vista P4: 137 fichas, 3 remisiones, 139 actualizaciones de metadatos, 187 fuentes. ' + str(output))
+    print('Vista P4: 138 fichas, 3 remisiones, 139 actualizaciones de metadatos, 187 fuentes. ' + str(output))
 
 
 if __name__ == '__main__':

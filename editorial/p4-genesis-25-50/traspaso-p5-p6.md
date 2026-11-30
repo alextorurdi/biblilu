@@ -5,7 +5,7 @@
 1. Preparar imágenes de las nuevas fichas de seres naturales, materiales, objetos e instrumentos, con procedencia y licencias. No ilustrar seres sobrenaturales por defecto. Para Tof, respetar la evidencia organológica y no añadir sonajas como rasgo necesario.
 2. Incorporar los lugares al visor común usando `coordenadas.json`. Mantener grados de certeza, referencias regionales y localizaciones hipotéticas. No crear puntos para Esec y Sitna ni duplicar Belén/Efrata. Las otras doce fichas nuevas de Lugares no tienen coordenadas aportadas en este documento; documentarlas en P5 sin rellenarlas automáticamente.
 3. Preparar la representación de las 17 nuevas fichas tribales. El documento aportado contiene coordenadas de lugares, no territorios tribales; no derivar polígonos de puntos ni asignar a Leví un territorio compacto.
-4. Ampliar y verificar las genealogías con los 32 IDs personales ya fijados, preservando homónimos y enlaces a todas las láminas pertinentes.
+4. Ampliar y verificar las genealogías con los 33 IDs personales ya fijados, preservando homónimos y enlaces a todas las láminas pertinentes.
 
 ## P6 · Texto, notas y enlaces
 
@@ -29,4 +29,4 @@
 
 ## Fuera de este lote
 
-Zera (padre de Jobab), Gn 36:33, carece de texto definitivo y de aprobación inequívoca de alta. Mantenerlo registrado sin inventar ficha. Las jefaturas edomitas sin identidad personal, árbol/hierba genéricos y Cadena conservan los acuerdos y estados de P3.
+Zera (padre de Jobab), Gn 36:33, se incorpora por encargo del editor como P4-ALT-138. En P6 consumir su destino contextual `onomastico/zera-padre-de-jobab`; en P5 mantener separada su ficha de la del hijo de Reuel. Las jefaturas edomitas sin identidad personal, árbol/hierba genéricos y Cadena conservan los acuerdos y estados de P3.

@@ -125,7 +125,9 @@ def consolidate():
     for m in source:
         eid = m['id']
         if eid is None and m['estado']=='clasificado_sin_id':
-            eid = byname.get((m['categoria'],norm(m['literal'])))
+            eid = ('onomastico/zera-padre-de-jobab' if m['ref']=='Gn 36:33' and m['categoria']=='onomastico' and norm(m['literal'])=='zera' else byname.get((m['categoria'],norm(m['literal']))))
+            if eid == 'onomastico/zera-padre-de-jobab' and m['ref'] != 'Gn 36:33':
+                eid = None
             if eid:
                 counts['menciones_sin_id_resueltas'] += 1
         # Las exclusiones y jefaturas sin ficha conservan el estado P3.
@@ -259,6 +261,7 @@ def consolidate():
     write('control-citas.json',{'ambiguas':unresolved_citations,'nota':'Enlaces de cita y bibliografía de apoyo se distinguen. Los documentos aportados constituyen la fuente editorial; no se afirma consulta íntegra de cada obra.'})
     # Relaciones inequívocas ya aprobadas; no inferir parentescos ni identidades.
     pairs = [
+        ('onomastico/zera-padre-de-jobab','onomastico/jobab-rey-de-edom'),
         ('onomastico/debora-nodriza-rebeca','onomastico/rebeca'),
         ('onomastico/debora-nodriza-rebeca','lugares/alon-bacut'),
         ('onomastico/hamor','onomastico/siquem-hijo-de-hamor'),

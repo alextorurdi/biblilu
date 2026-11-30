@@ -1,6 +1,6 @@
 # Onomástico · Textos definitivos P4
 
-Aprobados el 30/11/2026. Integrados en la versión editorial; publicación reservada a P9.
+Lote original aprobado el 30/11/2026; incluye al final el alta posterior de Zera por encargo. Integrados en la versión editorial; publicación reservada a P9.
 
 ## Acán
 
@@ -746,6 +746,32 @@ Se ha propuesto para Zaʿăwān (זַעֲוָן) una relación con ideas de temb
 ### Referencias
 
 Gn 36:27 Lugares Fichas nuevas 033–063 · Borradores de Génesis · Pendientes de aprobación de su redacción.
+
+**Bibliografía asociada:**
+
+- [Brown, F., Driver, S. R., & Briggs, C. A. (1906)](../bibliografia.md#bib-brown-driver-briggs-1906-lexicon)
+
+## Zera (padre de Jobab)
+
+`P4-ALT-138` · `onomastico/zera-padre-de-jobab`
+
+Personaje mencionado en la sucesión de los reyes de Edom.
+
+### Relaciones familiares
+
+Padre de Jobab, quien sucedió a Bela como rey de Edom.
+
+### Identificación
+
+No se puede establecer con certeza si es el mismo Zera, hijo de Reuel, citado en Gn 36:13,17. Brown et al. (1906) recogen ambas menciones por separado y dejan abierta su posible identidad.
+
+### Etimología
+
+Del hebreo זֶרַח (zeraḥ), relacionado con la raíz זרח, «salir» o «brillar», especialmente en relación con la salida del sol. El nombre se asocia con el amanecer o el resplandor (Brown et al., 1906).
+
+### Referencias
+
+Gn 36:33; 1 Cr 1:44
 
 **Bibliografía asociada:**
 
