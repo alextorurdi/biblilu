@@ -216,7 +216,7 @@
       ],
       "estado": "region_propuesta_P5",
       "coordenadas": null,
-      "representacion": "region_sin_geometria",
+      "representacion": "rotulo_regional_propuesto",
       "fuentes": [
         {
           "nombre": "MacDonald (2000), pp. 187–188; Edom and southern Jordan in the Iron Age",
@@ -228,7 +228,7 @@
       "bibliografia": [
         "bib-bartlett-1992-edom"
       ],
-      "nota_revision_P5": "Región histórica del sur de Transjordania, con extensión variable; presentar como etiqueta regional, no como punto exacto ni frontera estatal de la época patriarcal."
+      "nota_revision_P5": "Región histórica del sur de Transjordania, con extensión variable; presentar como etiqueta regional, no como punto exacto ni frontera estatal de la época patriarcal. Rótulo regional incorporado a la revisión, sin polígono ni coordenada puntual de la ficha."
     },
     {
       "id": "lugares/enaim",
@@ -338,14 +338,21 @@
       "referencias": [
         "Gn 32:22"
       ],
-      "estado": "linea_pendiente_P5",
+      "estado": "linea_propuesta_P5_pendiente_aprobacion",
       "coordenadas": null,
-      "representacion": "curso_fluvial_pendiente",
+      "representacion": "curso_fluvial_moderno_propuesto",
       "fuentes": [
         {
           "nombre": "Encyclopedia of the Bible, Jabbok",
           "urls": [
             "https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Jabbok"
+          ]
+        },
+        {
+          "nombre": "OpenStreetMap, relación 10323868",
+          "urls": [
+            "https://www.openstreetmap.org/relation/10323868",
+            "https://www.openstreetmap.org/copyright"
           ]
         }
       ],
@@ -353,7 +360,9 @@
         "bib-arnold-2009-genesis",
         "bib-brown-driver-briggs-1906-lexicon"
       ],
-      "nota_revision_P5": "Identificado con el Zarqa; preparar trazado fluvial moderno de referencia, sin afirmar la ubicación del vado de Gn 32:22. Verificar la geometría y licencia antes de incorporar."
+      "nota_revision_P5": "Trazado moderno de referencia del Zarqa, relación OSM 10323868: 13 tramos, 1.357 vértices; no identifica vado ni reconstruye curso antiguo. ODbL 1.0, © OpenStreetMap contributors.",
+      "validacion_cartografica": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044",
+      "artefacto_cartografico": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044/artifacts/15358847973"
     },
     {
       "id": "lugares/pacto-jacob-laban",
@@ -447,9 +456,9 @@
         "Gn 41:1",
         "Gn 41:17"
       ],
-      "estado": "linea_pendiente_P5",
+      "estado": "linea_propuesta_P5_pendiente_aprobacion",
       "coordenadas": null,
-      "representacion": "curso_fluvial_pendiente",
+      "representacion": "curso_fluvial_moderno_propuesto",
       "fuentes": [
         {
           "nombre": "Natural Earth, Rivers + lake centerlines",
@@ -462,7 +471,9 @@
         "bib-noonan-2019-loanwords",
         "bib-piccolo-2023-neilos"
       ],
-      "nota_revision_P5": "Representar el curso moderno del Nilo en Egipto como referencia; no reconstruir los cauces antiguos del delta ni localizar el sueño de Gn 41. Fuente cartográfica candidata Natural Earth, dominio público; falta extraer y comprobar geometría."
+      "nota_revision_P5": "Trazado moderno de Natural Earth: 2 tramos, 418 vértices; no reconstruye cauces antiguos ni localiza el sueño de Gn 41.",
+      "validacion_cartografica": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044",
+      "artefacto_cartografico": "https://github.com/alextorurdi/biblilu/actions/runs/46381889044/artifacts/15358847973"
     },
     {
       "id": "lugares/on",
