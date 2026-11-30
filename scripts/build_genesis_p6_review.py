@@ -105,7 +105,7 @@ def main():
                     assert (out/'apendices'/eid/'index.html').is_file(),eid
                     notes+=' · <a href="'+href(eid)+'">'+esc(eid.split('/')[-1].replace('-',' '))+'</a>'
                 notes+='</p>'
-            notes+='</section>'
+            notes=notes+'</section>' if review['notas'] else ''
             resources='<section class="section"><h2>Recursos previstos · pendientes de montaje P6</h2>'
             for r in review['recursos']:
                 if r['tipo']=='genealogia':
