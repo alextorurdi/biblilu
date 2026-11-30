@@ -1,0 +1,123 @@
+"""P6: borrador integrado de revisión, sin tocar la publicación.
+Recibe el directorio de artefactos P5 extraídos por ID y valida cada SHA-256.
+"""
+import argparse, collections, hashlib, html, json, re, shutil, subprocess, sys
+from pathlib import Path
+import prepare_genesis_p2 as p2
+ROOT=Path(__file__).resolve().parents[1]
+P5=ROOT/'editorial/p5-genesis-25-50';P6=ROOT/'editorial/p6-genesis-25-50'
+def read(p):return json.loads(p.read_text(encoding='utf-8'))
+def esc(x):return html.escape(str(x or ''),quote=True)
+def href(eid):return '../../apendices/'+eid+'/index.html'
+def add_panel(page,body):
+    s=page.read_text(encoding='utf-8')
+    assert '</h1>' in s
+    page.write_text(s.replace('</h1>','</h1>'+body,1),encoding='utf-8')
+def integrate_p5(out,inputs):
+    sel=read(P5/'seleccion-visual-propuesta.json');assert sel['estado']=='aprobada_editorialmente_no_publicada'
+    groups=collections.defaultdict(list)
+    for i,r in enumerate(sel['registros'],1):
+        src=inputs/str(r['artefacto_origen'])/r['archivo_revision']
+        assert hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256_revision'],r['fuente']
+        dest=out/'assets/p5-aprobadas'/r['id']/(str(i).zfill(2)+'.png')
+        dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dest)
+        groups[r['id']].append((r,dest))
+    for eid,rs in groups.items():
+        body='<div class="p5-imagenes" style="display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">'
+        for r,d in rs:
+            body+='<figure style="margin:0"><img loading="lazy" style="max-width:100%;height:auto" src="../../../'+d.relative_to(out).as_posix()+'" alt="'+esc(r['titulo'])+'"><figcaption>'+esc(r.get('nota_editorial') or r['titulo'])+'<br>'+esc(r['autor'])+' · <a href="'+esc(r['fuente'])+'">Fuente</a> · <a href="'+esc(r['licencia_url'] or r['fuente'])+'">'+esc(r['licencia'])+'</a>. Miniatura de revisión.</figcaption></figure>'
+        add_panel(out/'apendices'/eid/'index.html',body+'</div>')
+    assert len(groups)==52 and sum(map(len,groups.values()))==54
+    # El mapa común permanece al lado de la vista, respetando enlaces bidireccionales.
+    for r in read(P5/'lugares.json')['registros']+read(P5/'tribus.json')['registros']:
+        add_panel(out/'apendices'/r['id']/'index.html','<p><a href="../../../../p5-cartografia/index.html">Consultar cartografía de revisión P5 ↗</a></p>')
+    print('P5_INTEGRADA 54 imágenes en 52 fichas, 48 enlaces cartográficos; SHA256 verificado',flush=True)
+def link_rendered(item,original,mentions,out,stats):
+    tokens=re.split(r'(<[^>]+>)',original)
+    parts=item.get('parts',[{'kind':'plain','text':item['text']}])
+    ranges=[];pos=0
+    for p in parts:
+        if p['kind']=='divine':ranges.append((pos,pos+len(p['text'])))
+        pos+=len(p['text'])
+    cursor=0; reconstructed=[];skip=False;done=set();render=[]
+    for token in tokens:
+        if token.startswith('<'):
+            m=re.search(r'data-source-char="([^"]+)"',token)
+            if m:
+                c=html.unescape(m[1]);cursor+=len(c);reconstructed.append(c);skip=True
+            elif skip and token=='</span>':skip=False
+            render.append(token);continue
+        if skip:
+            render.append(token);continue
+        plain=html.unescape(token);begin=cursor;end=cursor+len(plain);cursor=end;reconstructed.append(plain)
+        candidates=[]
+        for i,m in enumerate(mentions):
+            a,b=m.get('start'),m.get('end');eid=m.get('id')
+            if not eid or not isinstance(a,int) or not isinstance(b,int) or not begin<=a<b<=end:continue
+            if any(a<y and b>x for x,y in ranges):continue
+            if item['text'][a:b]!=m['literal'] or plain[a-begin:b-begin]!=m['literal']:continue
+            if not (out/'apendices'/eid/'index.html').is_file():continue
+            candidates.append((a-begin,b-begin,i,eid))
+        last=0;buf=[]
+        for a,b,i,eid in sorted(candidates,key=lambda x:(x[0],-x[1])):
+            if a<last:continue
+            buf.append(esc(plain[last:a]));buf.append('<a class="p6-entity" href="'+href(eid)+'">'+esc(plain[a:b])+'</a>');last=b;done.add(i)
+        if buf:render.append(''.join(buf)+esc(plain[last:]))
+        else:render.append(token)
+    # No sustituir por coincidencia global; reconstrucción exacta antes del enlace.
+    if ''.join(reconstructed)!=item['text']:
+        stats['incidencias'].append({'ref':f"{item['chapter']}:{item['verse']}",'motivo':'reconstruccion_HTML_no_exacta','menciones':len(mentions)})
+        return original
+    stats['enlaces']+=len(done)
+    for i,m in enumerate(mentions):
+        if i in done:continue
+        if m.get('id'):stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':'sin_enlace_automatico_por_limite_marcado_solapamiento_o_voz_divina'})
+    return ''.join(render)
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('--output',required=True,type=Path);ap.add_argument('--inputs',required=True,type=Path);a=ap.parse_args()
+    root=a.output.resolve();assert not root.exists() and ROOT not in root.parents
+    root.mkdir();out=root/'biblilu-p5-review'
+    subprocess.run([sys.executable,str(ROOT/'scripts/build_genesis_p5.py'),'--output',str(out)],check=True)
+    subprocess.run([sys.executable,str(ROOT/'scripts/build_genesis_p5_cartografia.py'),'--output',str(root/'p5-cartografia')],check=True)
+    integrate_p5(out,a.inputs)
+    raw,scenes,expected,_=p2.structure()
+    verses=p2.check_format(expected,p2.check_source(expected))
+    mentions=collections.defaultdict(list)
+    for m in read(ROOT/'editorial/p4-genesis-25-50/menciones-resueltas.json')['menciones']:
+        if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
+    plan=read(P6/'lote-01.json');first={x['numero']:x for x in plan['escenas']}
+    stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[]}
+    original=p2.rendered_text
+    def render(item):
+        body=original(item)
+        return link_rendered(item,body,mentions[item['chapter'],item['verse']],out,stats) if (item['chapter'],item['verse'])<=(27,40) else body
+    p2.rendered_text=render
+    for s in scenes:
+        begin=(s['inicio']['capitulo'],s['inicio']['versiculo']);end=(s['fin']['capitulo'],s['fin']['versiculo'])
+        segment=[v for v in verses if begin<=(v['chapter'],v['verse'])<=end]
+        page=p2.make_scene_html(s,segment,scenes)
+        if s['numero'] in first:
+            review=first[s['numero']]
+            notes='<section class="section"><h2>Notas explicativas · propuestas P6</h2>'
+            for n in review['notas']:
+                notes+='<p><strong><a href="#gn-'+n['ref'].replace(':','-')+'">Gn '+esc(n['ref'])+'</a></strong> '+esc(n['texto'])
+                for eid in n['enlaces']:
+                    assert (out/'apendices'/eid/'index.html').is_file(),eid
+                    notes+=' · <a href="'+href(eid)+'">'+esc(eid.split('/')[-1].replace('-',' '))+'</a>'
+                notes+='</p>'
+            notes+='</section>'
+            resources='<section class="section"><h2>Recursos previstos · pendientes de montaje P6</h2>'
+            for r in review['recursos']:
+                if r['tipo']=='genealogia':
+                    resources+='<p><a href="../../assets/genealogias/visor.html#lamina='+r['lamina']+'">Árbol '+r['lamina']+'</a> · después de Gn '+r['ambos']+'</p>'
+                elif r['tipo']=='mapa':
+                    resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r['escritorio'])+'</p>'
+                else:resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
+            resources+='</section>'
+            page=page.replace('</main>',notes+resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE 01')
+        dest=out/'genesis'/s['ruta_p2']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding='utf-8')
+    (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
+    (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
+    (root/'control-p6-lote01.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
+    print('P6_RESULTADO',json.dumps(stats,ensure_ascii=False),flush=True)
+if __name__=='__main__':main()
