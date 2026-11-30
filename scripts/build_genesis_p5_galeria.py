@@ -35,6 +35,9 @@ def meta(page):
     if restrictions:raise ValueError('Restricciones adicionales: '+restrictions)
     return dict(titulo=page['title'],fuente=i['descriptionurl'],autor=v('Artist') or v('Credit') or 'No consignado por la fuente',licencia=license,licencia_url=v('LicenseUrl'),descripcion=v('ImageDescription')[:1600],credito=v('Credit')[:500],fecha_fuente=v('DateTimeOriginal'),url_archivo=i['url'],url_revision=i.get('thumburl') or i['url'],dimensiones_original=[i['width'],i['height']],copyrighted=v('Copyrighted'),attribution_required=v('AttributionRequired'))
 def verify(r):
+    if r['proveedor']=='articulo':
+        # Figura 39, Avner (2023), licencia CC BY 4.0 declarada en el artículo; sin crédito de terceros en el pie.
+        return dict(titulo='Dos tipos de majanos del Néguev (figura 39)',fuente='https://doi.org/10.3390/rel14121472',autor='Uzi Avner',licencia='CC BY 4.0',licencia_url='https://creativecommons.org/licenses/by/4.0/',descripcion='Maaleh Deqalim y Maaleh Shaharut: dos montones de piedras de referencia; no el de Galaad.',fecha_fuente='2023',url_archivo='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039.png',url_revision='https://mdpi-res.com/religions/religions-14-01472/article_deploy/html/images/religions-14-01472-g039-550.jpg')
     if r['proveedor']=='met':
         oid=r['object_id'];x=get('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(oid))
         if not x.get('isPublicDomain') or not x.get('primaryImageSmall'):raise ValueError('No consta Open Access de esta imagen')
@@ -61,9 +64,10 @@ def main():
     proposal=read(P/'propuesta-imagenes.json')
     # Propuestas adicionales: no se dan por existentes antes de consulta.
     extra=[
-        dict(id='materiales/piel-animal',proveedor='commons',archivo='File:Rawhide.jpg',nota='Piel sin curtir; comprobar contenido y procedencia.'),
-        dict(id='materiales/sangre',proveedor='commons',archivo='File:Blood.jpg',nota='Muestra de sangre, no representación narrativa.'),
-        dict(id='objetos/majano',proveedor='commons',archivo='File:Cairn in the Negev.jpg',nota='Montón de piedras; no identificarlo con el de Galaad.'),
+        dict(id='materiales/piel-animal',proveedor='commons',archivo='File:Cow hide stretched and pegged to the ground for drying in Mpambire drum-making workshop.jpg',nota='Piel bovina sin curtir, secado tradicional en Uganda (2026); analogía técnica moderna.'),
+        dict(id='materiales/sangre',proveedor='commons',archivo='File:Blood smears.jpg',nota='Muestras de sangre sobre portaobjetos, fotografía moderna.'),
+        dict(id='objetos/majano',proveedor='articulo',nota='Avner, U. (2023). Prehistoric cult sites along the desert roads. Religions, 14(12), 1472, fig. 39. No identificar con el de Galaad.'),
+        dict(id='materiales/polvo',proveedor='commons',archivo='File:Dry sowing near Junee to east.jpg',nota='Polvo de tierra en suspensión durante labores agrícolas modernas; no reconstrucción antigua.'),
     ]
     rows=[]
     for i,r in enumerate(proposal['registros']+extra,1):
