@@ -1,12 +1,12 @@
-# BIBLILU · Registro maestro de las 138 altas de P4
+# BIBLILU · Registro maestro de las 139 altas de P4
 
-**Actualización: 30/11/2026.** 137 textos definitivos aprobados y un alta posterior por encargo, implementados en la versión editorial; sin publicación. Los 28 identificadores pendientes han quedado fijados y los cinco cotejos de identidad quedan resueltos por la entrega definitiva del editor.
+**Actualización: 30/11/2026.** 137 textos definitivos aprobados y dos altas posteriores por encargo, implementados en la versión editorial; sin publicación. Los 28 identificadores pendientes han quedado fijados y los cinco cotejos de identidad quedan resueltos por la entrega definitiva del editor.
 
 [Acta y estado vigente](fase4-genesis-plan-y-seguimiento.md) · [Catálogo implementado](p4-genesis-25-50/catalogo.json) · [Controles](p4-genesis-25-50/control-validacion.json)
 
 | Apéndice | Fichas | IDs pendientes | Textos pendientes | Publicadas |
 |---|---:|---:|---:|---:|
-| Onomástico | 33 | 0 | 0 | 0 |
+| Onomástico | 34 | 0 | 0 | 0 |
 | Lugares | 31 | 0 | 0 | 0 |
 | Seres Vivos | 10 | 0 | 0 | 0 |
 | Materiales | 15 | 0 | 0 | 0 |
@@ -14,7 +14,7 @@
 | Objetos y Símbolos | 27 | 0 | 0 | 0 |
 | Instrumentos Musicales | 1 | 0 | 0 | 0 |
 | Medidas y Unidades | 4 | 0 | 0 | 0 |
-| **Total** | **138** | **0** | **0** | **0** |
+| **Total** | **139** | **0** | **0** | **0** |
 
 ## Inventario
 
@@ -158,7 +158,10 @@
 | P4-ALT-136 | Medidas y Unidades | Qesitá | `medidas/qesita` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
 | P4-ALT-137 | Medidas y Unidades | Quinto | `medidas/quinto` | [Texto](p4-genesis-25-50/fichas/medidas.md) |
 | P4-ALT-138 | Onomástico | Zera (padre de Jobab) | `onomastico/zera-padre-de-jobab` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
+| P4-ALT-139 | Onomástico | Disón (hijo de Aná) | `onomastico/dison-hijo-de-ana` | [Texto](p4-genesis-25-50/fichas/onomastico.md) |
 
-## Alta posterior
+## Altas posteriores
 
 Zera: creación autorizada el 30/11/2026. Redacción por encargo, no procedente del Word original. Control integral de la ampliación superado; véase el informe de validación. Las remisiones y actualizaciones de fichas existentes se contabilizan por separado.
+
+Disón (hijo de Aná): creación autorizada en P5-GEN-01. Gn 36:25 se reasigna a esta ficha; Gn 36:26 permanece asociado al hijo de Seir. El control integral de esta rectificación está pendiente.

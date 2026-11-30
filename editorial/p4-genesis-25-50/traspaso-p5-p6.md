@@ -32,3 +32,6 @@ P4 cerrada técnicamente el 30/11/2026. [Control integral superado](control-vali
 ## Alta adicional y exclusiones conservadas
 
 Zera (padre de Jobab), Gn 36:33, se incorpora por encargo del editor como P4-ALT-138. En P6 consumir su destino contextual `onomastico/zera-padre-de-jobab`; en P5 mantener separada su ficha de la del hijo de Reuel. Las jefaturas edomitas sin identidad personal, árbol/hierba genéricos y Cadena conservan los acuerdos y estados de P3.
+
+
+**Actualización posterior P5-GEN-01 (30/11/2026):** el editor autorizó el alta independiente de Disón (hijo de Aná), con ID `onomastico/dison-hijo-de-ana`, y la reasignación de Gn 36:25. Disón (hijo de Seir) conserva título e ID histórico; Gn 36:26 y los cuatro hijos Hemdán, Esbán, Itrán y Querán permanecen asociados a él. El catálogo editorial vigente contiene 139 fichas (34 onomásticas); las 138 del cierre original P4 siguen siendo el hito histórico de aquella validación. Control integral de esta rectificación pendiente, sin publicación web.

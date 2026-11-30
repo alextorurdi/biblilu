@@ -48,3 +48,6 @@ El cierre comprende las fichas entregadas y sus metadatos. Las notas de las esce
 **Siguiente fase: P5**, recursos documentales y gráficos. Usar el [traspaso P5–P6](p4-genesis-25-50/traspaso-p5-p6.md), el catálogo y las coordenadas de esta entrega. P6 incorporará los enlaces y notas en las escenas; P7 revisará la documentación general; P8 verificará la integración completa y P9 publicará lo aprobado.
 
 Fuentes y reproducción: [README de la entrega](p4-genesis-25-50/README.md), [procedencia y huellas de los documentos](p4-genesis-25-50/fuentes.json). El historial anterior de este archivo conserva el plan inicial del 25/11/2026.
+
+
+**Actualización posterior P5-GEN-01 (30/11/2026):** el editor autorizó el alta independiente de Disón (hijo de Aná), con ID `onomastico/dison-hijo-de-ana`, y la reasignación de Gn 36:25. Disón (hijo de Seir) conserva título e ID histórico; Gn 36:26 y los cuatro hijos Hemdán, Esbán, Itrán y Querán permanecen asociados a él. El catálogo editorial vigente contiene 139 fichas (34 onomásticas); las 138 del cierre original P4 siguen siendo el hito histórico de aquella validación. Control integral de esta rectificación pendiente, sin publicación web.

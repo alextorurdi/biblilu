@@ -36,3 +36,6 @@ python scripts/check_genesis_p4.py --preview /tmp/biblilu-p4-review --write
 Si se parte del repositorio, los datos importados y el alta adicional ya están presentes: comenzar por la consolidación. La salida HTML debe ser un directorio inexistente fuera del repositorio. El constructor rechaza escribir en `docs/` o sobrescribir una salida anterior. No ejecutar el generador público sobre estos datos hasta completar la integración P8–P9.
 
 La vista de revisión conserva las páginas existentes, añade las nuevas fichas, sus remisiones, índices, catálogo emergente y enlaces bibliográficos. Las referencias a escenas aún inéditas se mantienen como texto. No incluye los recursos gráficos futuros de P5 ni sustituye la revisión visual general de P8.
+
+
+**Actualización posterior P5-GEN-01 (30/11/2026):** el editor autorizó el alta independiente de Disón (hijo de Aná), con ID `onomastico/dison-hijo-de-ana`, y la reasignación de Gn 36:25. Disón (hijo de Seir) conserva título e ID histórico; Gn 36:26 y los cuatro hijos Hemdán, Esbán, Itrán y Querán permanecen asociados a él. El catálogo editorial vigente contiene 139 fichas (34 onomásticas); las 138 del cierre original P4 siguen siendo el hito histórico de aquella validación. Control integral de esta rectificación pendiente, sin publicación web.
