@@ -7,9 +7,9 @@
   "alcance": "Altas de fichas aprobadas/previstas en P3 de Génesis 25–50; excluye fichas ya existentes, remisiones, enlaces y notas",
   "base": "registro maestro histórico de 451 entradas",
   "resumen": {
-    "total": 137,
+    "total": 138,
     "por_apendice": {
-      "Onomástico": 32,
+      "Onomástico": 33,
       "Lugares": 31,
       "Seres Vivos": 10,
       "Materiales": 15,
@@ -19,22 +19,15 @@
       "Medidas y Unidades": 4
     },
     "publicadas": 0,
-    "ids_fijados": 137,
+    "ids_fijados": 138,
     "ids_por_fijar": 0,
     "textos_aprobados": 137,
-    "implementadas_editorial": 137,
+    "implementadas_editorial": 138,
     "redacciones_pendientes": 0,
-    "casos_con_cotejo_documental": 0
+    "casos_con_cotejo_documental": 0,
+    "textos_redactados_por_encargo": 1
   },
-  "casos_no_contabilizados": [
-    {
-      "nombre": "Zera (padre de Jobab)",
-      "referencia": "Gn 36:33",
-      "categoria": "Onomástico",
-      "motivo": "P3 lo clasificó sin ID, pero el acuerdo específico de alta no está demostrado en las fuentes examinadas; cotejar Excel antes de autorizar o sumar",
-      "decision": "pendiente_cotejo_de_aprobacion"
-    }
-  ],
+  "casos_no_contabilizados": [],
   "entradas": [
     {
       "apendice": "Onomástico",
@@ -2095,8 +2088,23 @@
       "codigo": "P4-ALT-137",
       "texto_definitivo": "editorial/p4-genesis-25-50/fichas/medidas.md",
       "resolucion_P4": "La entrega definitiva aprueba el texto y la identidad de esta ficha; conserva la diferenciación de homónimos de P3."
+    },
+    {
+      "apendice": "Onomástico",
+      "nombre": "Zera (padre de Jobab)",
+      "id": "onomastico/zera-padre-de-jobab",
+      "estado_editorial": "redactado_por_encargo_editorial_2026-11-30",
+      "estado_id": "fijado_sin_colision",
+      "estado_ficha": "implementada_en_version_editorial",
+      "publicado": false,
+      "referencias": "Gn 36:33; 1 Cr 1:44",
+      "fuente": "editorial/p4-genesis-25-50/alta-zera.json",
+      "observaciones": "Alta autorizada por el editor el 30/11/2026; redacción por encargo. No identificar automáticamente con el hijo de Reuel.",
+      "codigo": "P4-ALT-138",
+      "texto_definitivo": "editorial/p4-genesis-25-50/fichas/onomastico.md",
+      "resolucion_P4": "Enlace contextual Gn 36:33; relación recíproca con Jobab, rey de Edom."
     }
   ],
-  "estado": "textos_definitivos_aprobados_e_implementados_en_version_editorial_no_publicados",
+  "estado": "137_textos_definitivos_aprobados_y_1_alta_por_encargo_integrados_control_integral_pendiente",
   "fuente_textual": "editorial/p4-genesis-25-50/fuentes.json"
 }
