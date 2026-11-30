@@ -91,6 +91,8 @@ def integrate(output):
     match = DATA.search(html)
     encoded = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     html = html[:match.start()] + '<template id="t-horeos">' + svg + '</template>' + match.group(1) + encoded + match.group(3) + html[match.end():]
+    html = html.replace('#canvas .selected text{stroke:#e7cb71;stroke-width:1.5}', '#canvas .selected text{stroke:none;font-weight:bold}#canvas .selected rect{stroke:#a4471d;stroke-width:3}', 1)
+    html = html.replace('Árbol general y 18 láminas de las filiaciones del libro.', 'Árbol general, láminas históricas y lámina complementaria de Seir y los horeos.', 1)
     html = html.replace('Pareja incluida como contexto; sin cadena individual hasta Adán en Génesis.', 'Sin cadena individual hasta Adán en Génesis.')
     assert all(data['sections'][k] == v for k,v in original_sections.items())
     assert data['families'][:len(historical_families)] == historical_families
