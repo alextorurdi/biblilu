@@ -130,11 +130,17 @@ def consolidate():
                 eid = None
             if eid:
                 counts['menciones_sin_id_resueltas'] += 1
+        # P5-GEN-01: corrección autorizada, preservando el ID original de P3.
+        if m['ref']=='Gn 36:25' and eid=='onomastico/dison-hijo-de-seir' and norm(m['literal'])=='dison':
+            eid = 'onomastico/dison-hijo-de-ana'
+            counts['menciones_reasignadas_P5'] += 1
+        if eid=='onomastico/dison-hijo-de-ana' and m['ref']!='Gn 36:25':
+            raise AssertionError('Destino Disón hijo de Aná fuera de contexto')
         # Las exclusiones y jefaturas sin ficha conservan el estado P3.
         if eid and eid not in all_ids:
             raise AssertionError('Destino P3 no materializado: '+eid)
         entry = {k:m.get(k) for k in ['ref','chapter','verse','start','end','literal','categoria','estado','fuentes']}
-        entry.update({'id':eid, 'id_p3':m['id'], 'origen':'P3 cerrado; resolución de identidades P4'})
+        entry.update({'id':eid, 'id_p3':m['id'], 'origen':'P3 cerrado; rectificación editorial P5-GEN-01' if eid=='onomastico/dison-hijo-de-ana' else 'P3 cerrado; resolución de identidades P4'})
         mentions.append(entry)
         if eid and m['estado'] not in ['excluido_aprobado','exclusion_personal_aprobada']:
             updates[eid].add(m['ref'])
@@ -261,6 +267,12 @@ def consolidate():
     write('control-citas.json',{'ambiguas':unresolved_citations,'nota':'Enlaces de cita y bibliografía de apoyo se distinguen. Los documentos aportados constituyen la fuente editorial; no se afirma consulta íntegra de cada obra.'})
     # Relaciones inequívocas ya aprobadas; no inferir parentescos ni identidades.
     pairs = [
+        ('onomastico/dison-hijo-de-ana','onomastico/ana-hijo-de-zibeon'),
+        ('onomastico/dison-hijo-de-ana','onomastico/aholibama-mujer-de-esau'),
+        ('onomastico/dison-hijo-de-seir','onomastico/hemdan'),
+        ('onomastico/dison-hijo-de-seir','onomastico/esban'),
+        ('onomastico/dison-hijo-de-seir','onomastico/itran'),
+        ('onomastico/dison-hijo-de-seir','onomastico/queran'),
         ('onomastico/zera-padre-de-jobab','onomastico/jobab-rey-de-edom'),
         ('onomastico/debora-nodriza-rebeca','onomastico/rebeca'),
         ('onomastico/debora-nodriza-rebeca','lugares/alon-bacut'),

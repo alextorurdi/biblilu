@@ -776,3 +776,25 @@ Gn 36:33; 1 Cr 1:44
 **Bibliografía asociada:**
 
 - [Brown, F., Driver, S. R., & Briggs, C. A. (1906)](../bibliografia.md#bib-brown-driver-briggs-1906-lexicon)
+
+## Disón (hijo de Aná)
+
+`P4-ALT-139` · `onomastico/dison-hijo-de-ana` · alta posterior P5-GEN-01
+
+Descendiente de Seir mencionado en la genealogía de los horeos de Génesis 36.
+
+### Relaciones familiares
+
+Hijo de Aná, hijo de Zibeón, y hermano de Aholibama (Gn 36:24–25). No debe confundirse con Disón, hijo de Seir (Gn 36:21), a quien BIBLILU atribuye la descendencia enumerada en Gn 36:26.
+
+### Etimología
+
+En hebreo דִּשֹׁן (dišōn), variante de דִּישׁוֹן (dîšōn). La etimología del antropónimo no es segura. Brown et al., 1906 distinguen a los dos personajes homónimos.
+
+### Referencias
+
+Gn 36:25; 1 Cr 1:41
+
+**Bibliografía asociada:**
+
+- [Brown, F., Driver, S. R., & Briggs, C. A. (1906)](../bibliografia.md#bib-brown-driver-briggs-1906-lexicon)
