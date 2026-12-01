@@ -53,3 +53,5 @@ Fuente de las correcciones aprobadas: [acuerdos-distribucion-genesis-25-50.md](a
 - **23/11/2026:** aceptadas las seis correcciones de referencias/cortes (2A), reorganización de Edom, aclaración de Árboles 14–18 y cortes móviles de Reencuentro, ilustración sustitutiva de Horror, cambio de lateral en Coda y plan completo de Hambre. Documentadas en [acuerdos](acuerdos-distribucion-genesis-25-50.md).
 
 - **30/11/2026, P6:** el editor rectifica la escena 16: elimina las dos notas propuestas y el mapa; una única ilustración lateral en escritorio y tras Gn 25:10 en móvil; árboles 09 y 10 tras Gn 25:4 y 25:16 en ambos formatos. Se interpreta «15:16» como «25:16» por el alcance de la escena. Prevalece sobre la distribución P1 anterior.
+
+- **01/12/2026, P6:** escena 17, Isaac: guiso en lateral hasta Gn 26:1 y antes de 26:1 en móvil; conflicto sobre los pozos en lateral desde 26:2 y tras 26:22 en móvil; mapa Gerar, valle, Rehobot y Beerseba en corte final en ambos formatos. Esta decisión del editor prevalece sobre la propuesta P1 y el montaje previo.
