@@ -75,7 +75,7 @@ def link_rendered(item,original,mentions,out,stats):
     return ''.join(render)
 def note_html(n):
     value=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',esc(n['texto']))
-    citations={'bib-biblical-studies-press-2005-net':'Biblical Studies Press, 2005','bib-ryle-1921-genesis':'Ryle, 1921','bib-reyburn-fry-1997-genesis':'Reyburn & Fry, 1997'}
+    citations={'bib-biblical-studies-press-2005-net':'Biblical Studies Press, 2005','bib-ryle-1921-genesis':'Ryle, 1921','bib-reyburn-fry-1997-genesis':'Reyburn & Fry, 1997','bib-skinner-1910-genesis':'Skinner, 1910','bib-selman-1980-comparative-customs':'Selman, 1980'}
     for bid in n.get('bibliografia',[]):
         label=esc(citations[bid])
         assert label in value,(n['ref'],bid)
