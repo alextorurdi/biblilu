@@ -74,8 +74,11 @@ def link_rendered(item,original,mentions,out,stats):
         if m.get('id'):stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':'sin_enlace_automatico_por_limite_marcado_solapamiento_o_voz_divina'})
     return ''.join(render)
 def note_html(n):
-    value=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',esc(n['texto']))
+    value=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',esc(n['texto']))
+    value=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',value)
     citations={'bib-biblical-studies-press-2005-net':'Biblical Studies Press, 2005','bib-ryle-1921-genesis':'Ryle, 1921','bib-reyburn-fry-1997-genesis':'Reyburn & Fry, 1997','bib-skinner-1910-genesis':'Skinner, 1910','bib-selman-1980-comparative-customs':'Selman, 1980','bib-lange-1868-genesis':'Lange, 1868','bib-himbaza-2026-isaac-blesses':'Himbaza, 2026','bib-sarna-1989-genesis':'Sarna, 1989'}
+    citations.update({x['id']:x['citation_label'] for x in read(P6/'bibliografia-notas.json')['entries']})
+    citations['bib-arnold-2009-genesis']='Arnold, 2009'
     for bid in n.get('bibliografia',[]):
         label=esc(citations[bid])
         assert label in value,(n['ref'],bid)
@@ -112,7 +115,11 @@ def main():
     mentions=collections.defaultdict(list)
     for m in read(ROOT/'editorial/p4-genesis-25-50/menciones-resueltas.json')['menciones']:
         if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
-    plan=read(P6/'lote-01.json');first={x['numero']:x for x in plan['escenas']}
+    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json') if (P6/n).exists()]
+    first={x['numero']:x for plan in plans for x in plan['escenas']}
+    explicit=collections.defaultdict(list)
+    for scene in first.values():
+        for r in scene.get('enlaces_explicitos',[]):explicit[tuple(map(int,r['ref'].split(':')))].append(r)
     stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[]}
     approved={tuple(map(int,n['ref'].split(':'))):n for scene in first.values() for n in scene['notas'] if n.get('estado')=='literal_editor_aprobado'}
     original=p2.rendered_text
@@ -120,6 +127,14 @@ def main():
         body=original(item)
         ref=(item['chapter'],item['verse'])
         if ref<=(27,40):body=link_rendered(item,body,mentions[ref],out,stats)
+        elif ref in explicit:
+            ms=[]
+            for r in explicit[ref]:
+                matches=list(re.finditer(r'(?<!\w)'+re.escape(r['literal'])+r'(?!\w)',item['text'],flags=re.I))
+                assert len(matches)==1,(ref,r,matches)
+                m=matches[0];ms.append({'ref':r['ref'],'id':r['id'],'literal':m[0],'start':m.start(),'end':m.end()})
+            previous=stats['enlaces'];body=link_rendered(item,body,ms,out,stats)
+            assert stats['enlaces']-previous==len(ms),(ref,ms)
         if ref in approved:
             num=str(approved[ref]['numero'])
             body+='<sup class="fn-marker"><a class="fn-link" id="fnref-'+num+'" data-note="'+num+'" href="#fn-'+num+'" aria-label="Nota '+num+'">'+num+'</a></sup>'
@@ -153,9 +168,12 @@ def main():
                     resources+='<p><a href="../../assets/genealogias/visor.html#lamina='+r['lamina']+'">Árbol '+r['lamina']+'</a> · después de Gn '+r['ambos']+'</p>'
                 elif r['tipo']=='mapa':
                     resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r.get('ambos') or r.get('escritorio'))+'</p>'
-                else:resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
+                elif r['tipo']=='ilustracion_narrativa':resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
+                elif r['tipo']=='cronologia':
+                    resources+='<p>'+esc(r['tema'])+' · '+esc(r['ambos'])+'</p>'
+                else:resources+='<p>'+esc(r['tema'])+' · '+esc(r.get('ambos'))+'</p>'
             resources+='</section>'
-            page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE 01')
+            page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE '+('01' if s['numero']<=18 else '02'))
         dest=out/'genesis'/s['ruta_p2']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding='utf-8')
     (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
     (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
