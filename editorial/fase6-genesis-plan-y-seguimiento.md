@@ -41,3 +41,7 @@ El editor descarta las dos notas propuestas para Gn 25:6 y 25:18 y el mapa de de
 ## Notas editoriales de Isaac — 01/12/2026
 
 El editor sustituye íntegramente las cuatro propuestas por diez notas de su autoría (Gn 25:23,25–27,30; 26:8,20–22,33). Se conservan literalmente texto, transliteraciones, cursivas y citas, retirando únicamente separadores y marcas de pegado. Numeración 154–163, consecutiva tras la escena Familia; escena 16 sin notas. Se registran las referencias de NET Bible (Biblical Studies Press, 2005) y Ryle (1921), y se reutiliza Reyburn y Fry (1997). El constructor incorpora llamadas, retorno al versículo y enlaces bibliográficos en revisión. La distribución de Isaac y su texto BES no cambian. [Notas](p6-genesis-25-50/lote-01.json) · [Bibliografía P6](p6-genesis-25-50/bibliografia-notas.json) · [Control específico](https://github.com/alextorurdi/biblilu/actions/runs/46616580191). Sin publicación.
+
+### Ampliación de notas de Isaac — 01/12/2026
+
+El editor añade literalmente una nota en Gn 25:31 sobre primogenitura, número 159. Las notas posteriores pasan a 160–164: total 11. Referencias verificadas: Skinner (1910) y Selman (1980), registradas en [bibliografía P6](p6-genesis-25-50/bibliografia-notas.json). [Control específico](https://github.com/alextorurdi/biblilu/actions/runs/46626093595). Se mantienen texto BES y recursos sin cambios. No se publica.
