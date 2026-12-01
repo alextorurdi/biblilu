@@ -72,7 +72,7 @@ jobs:
                           for bid in n.get('bibliografia',[]):
                               assert page.locator('#fn-'+num+' a[href="../../bibliografia/index.html#'+bid+'"]').count()==1
                       b=browser.new_page()
-                      b.goto(base+'../../bibliografia/index.html')
+                      b.goto(base+'../bibliografia/index.html')
                       for bid in ['bib-biblical-studies-press-2005-net','bib-ryle-1921-genesis','bib-reyburn-fry-1997-genesis']:
                           assert b.locator('#'+bid).count()==1
                       b.close()
