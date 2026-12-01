@@ -48,12 +48,13 @@ def main():
         p=assets/(key+'.svg');s=p.read_text();s=s.replace('href="'+key+'-base.webp"','href="data:image/webp;base64,'+base64.b64encode((assets/(key+'-base.webp')).read_bytes()).decode()+'"');p.write_text(s)
     plans={
       '25':{'lateral':[('25:1','funeral')],'mobile':[('25:10','funeral')],'both':[('25:4','arbol-09'),('25:16','arbol-10')]},
-      '25-19':{'lateral':[('25:19','guiso'),('26:17','isaac-mapa')],'mobile':[('25:34','guiso'),('26:17','isaac-mapa')],'both':[]},
+      '25-19':{'lateral':[('25:19','guiso'),('26:2','pozos')],'mobile':[('25:34','guiso'),('26:22','pozos')],'both':[('26:35','isaac-mapa')]},
       '27':{'lateral':[('27:1','bendicion')],'mobile':[('27:29','bendicion')],'both':[]}}
     titles={'descendencias':'Descendencias de Abraham · referencias regionales','isaac-mapa':'Gerar y Beerseba · orientación geográfica','arbol-09':'Árbol 09 · Abraham, Sara, Agar y Cetura','arbol-10':'Árbol 10 · Ismael, hijos e hijas mencionados'}
     def figure(k,cls,extra=''):
-        if k=='funeral':
-            return '<figure class="'+cls+'" '+extra+'><div class="p6-art-pending" role="img" aria-label="Ilustración pendiente: funeral de Abraham">Ilustración pendiente</div></figure>'
+        if k in ('funeral','pozos'):
+            theme={'funeral':'funeral de Abraham','pozos':'conflicto sobre los pozos'}[k]
+            return '<figure class="'+cls+'" '+extra+'><div class="p6-art-pending" role="img" aria-label="Ilustración pendiente: '+esc(theme)+'">Ilustración pendiente: '+esc(theme)+'</div></figure>'
         isart=k in meta
         title=meta[k]['tema'] if isart else titles[k]
         src='../../assets/p6-lote01/'+k+('.webp' if isart else '.svg')
@@ -81,6 +82,6 @@ def main():
         page.write_text(s)
     (assets/'review.css').write_text(''' .p6-art-pending{min-height:180px;display:grid;place-items:center;background:#f3efe6;color:#54645a;border:1px dashed #b6b4a8;padding:1rem;text-align:center}.p6-layout{align-items:start}.p6-layout .p6-side{position:sticky;top:90px;align-self:start;min-width:0;width:100%;max-height:calc(100vh - 110px)}.p6-layout figure{margin:1.4rem 0}.p6-layout figure img{display:block;width:100%;height:auto;object-fit:contain}.p6-layout .p6-side-panel img{max-height:calc(100vh - 210px);object-fit:contain;width:100%;height:auto}.p6-layout .p6-side-panel{margin:0;width:100%}.p6-layout figcaption{font-size:.8rem;line-height:1.5;color:#54645a}.p6-layout .p6-mobile{display:none}.p6-layout .p6-common{display:block}.p6-side-panel[hidden]{display:none!important}@media(max-width:900px){.p6-layout .p6-side{display:none!important}.p6-layout .p6-mobile{display:block}.p6-layout{display:block}}''')
     (assets/'review.js').write_text('''(()=>{const p=[...document.querySelectorAll(".p6-side-panel")];if(!p.length)return;function sync(){let i=0;for(let j=0;j<p.length;j++){const t=document.getElementById(p[j].dataset.start);if(t&&t.getBoundingClientRect().top<=innerHeight*.35)i=j;}p.forEach((x,j)=>x.hidden=i!==j)}addEventListener("scroll",sync,{passive:true});addEventListener("resize",sync);sync()})();''')
-    print('MONTAJE OK: 2 propuestas de arte, 1 ilustración pendiente, 1 mapa, 2 árboles, 4 cortes móviles, 2 comunes, 4 paneles laterales')
+    print('MONTAJE OK: 2 propuestas de arte, 2 ilustraciones pendientes, 1 mapa, 2 árboles, 4 cortes móviles, 3 comunes, 4 paneles laterales')
     print('ATRIBUCIONES',json.dumps({k:{x:r.get(x) for x in ('titulo','autor','licencia','fuente')} for k,r in meta.items()},ensure_ascii=False))
 if __name__=='__main__':main()
