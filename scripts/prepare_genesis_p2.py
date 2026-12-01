@@ -456,7 +456,7 @@ def rendered_text(item):
 def verse_html(item, first_in_paragraph=True, prior_spoken_ended=False):
     c, v = item["chapter"], item["verse"]
     anchor = "gn-" + str(c) + "-" + str(v)
-    label = str(c) + ":" + str(v) if v == 1 else str(v)
+    label = str(c) + ":" + str(v)
     # Poner el número del verso y las palabras en la MISMA línea nueva.
     # No duplicar el salto al empezar un párrafo.
     prefix = (DIALOGUE_BREAK if not first_in_paragraph and
