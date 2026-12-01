@@ -83,6 +83,16 @@ def note_html(n):
         label=esc(citations[bid])
         assert label in value,(n['ref'],bid)
         value=value.replace(label,'<a href="../../bibliografia/index.html#'+bid+'">'+label+'</a>')
+    for link in n.get('referencias_cruzadas',[]):
+        label=esc(link['literal'])
+        assert label in value,(n['ref'],link)
+        value=value.replace(label,'<a href="'+esc(link['href'])+'">'+label+'</a>',1)
+    for eid in n.get('enlaces',[]):
+        names={'instrumentos/tof':'tōf','instrumentos/kinnor':'kinnôr'}
+        if eid in names:
+            label='<em>'+esc(names[eid])+'</em>'
+            assert label in value,(n['ref'],eid)
+            value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
     return value
 
 def integrate_p6_bibliography(out):
@@ -153,7 +163,7 @@ def main():
                 notes='<section class="section footnotes"><h2>Notas explicativas</h2><ol>'
                 for n in approved_notes:
                     num=str(n['numero'])
-                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n['ref'])+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a></div></li>'
+                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n.get('ref_visible',n['ref']))+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a></div></li>'
                 notes+='</ol></section>'
             for n in ([] if approved_notes else review['notas']):
                 notes+='<p><strong><a href="#gn-'+n['ref'].replace(':','-')+'">Gn '+esc(n['ref'])+'</a></strong> '+esc(n['texto'])
@@ -169,7 +179,7 @@ def main():
                 elif r['tipo']=='mapa':
                     resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r.get('ambos') or r.get('escritorio'))+'</p>'
                 elif r['tipo']=='ilustracion_narrativa':resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
-                elif r['tipo']=='cronologia':
+                elif r['tipo'] in ('cronologia','ilustracion_objeto'):
                     resources+='<p>'+esc(r['tema'])+' · '+esc(r['ambos'])+'</p>'
                 else:resources+='<p>'+esc(r['tema'])+' · '+esc(r.get('ambos'))+'</p>'
             resources+='</section>'
