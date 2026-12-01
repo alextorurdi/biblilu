@@ -125,7 +125,7 @@ def main():
     mentions=collections.defaultdict(list)
     for m in read(ROOT/'editorial/p4-genesis-25-50/menciones-resueltas.json')['menciones']:
         if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
-    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json') if (P6/n).exists()]
+    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json','lote-03.json') if (P6/n).exists()]
     first={x['numero']:x for plan in plans for x in plan['escenas']}
     explicit=collections.defaultdict(list)
     for scene in first.values():
@@ -183,7 +183,7 @@ def main():
                     resources+='<p>'+esc(r['tema'])+' · '+esc(r['ambos'])+'</p>'
                 else:resources+='<p>'+esc(r['tema'])+' · '+esc(r.get('ambos'))+'</p>'
             resources+='</section>'
-            page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE '+('01' if s['numero']<=18 else '02'))
+            page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE '+str(next(i for i,plan in enumerate(plans,1) if any(x['numero']==s['numero'] for x in plan['escenas']))).zfill(2))
         dest=out/'genesis'/s['ruta_p2']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding='utf-8')
     (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
     (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
