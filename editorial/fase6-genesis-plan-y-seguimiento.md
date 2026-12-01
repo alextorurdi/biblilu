@@ -45,3 +45,7 @@ El editor sustituye íntegramente las cuatro propuestas por diez notas de su aut
 ### Ampliación de notas de Isaac — 01/12/2026
 
 El editor añade literalmente una nota en Gn 25:31 sobre primogenitura, número 159. Las notas posteriores pasan a 160–164: total 11. Referencias verificadas: Skinner (1910) y Selman (1980), registradas en [bibliografía P6](p6-genesis-25-50/bibliografia-notas.json). [Control específico](https://github.com/alextorurdi/biblilu/actions/runs/46626093595). Se mantienen texto BES y recursos sin cambios. No se publica.
+
+## Numeración visible completa y distribución de Isaac — 01/12/2026
+
+El editor detecta que los borradores P2/P6 omitían el capítulo en los versículos distintos del primero. Se corrige `verse_html` en `scripts/prepare_genesis_p2.py` para que muestre siempre capítulo:versículo, igual que en las escenas publicadas; se mantienen anclas, enlaces, texto BES y formato de prosa. Alcance: las 19 escenas de Gn 25–50 (874 versículos). Se registra además la distribución de Isaac aprobada en la revisión anterior: guiso lateral hasta 26:1 y antes de 26:1 en móvil; conflicto sobre los pozos lateral desde 26:2 y tras 26:22 en móvil; mapa en corte común final tras 26:35. Ilustración de pozos pendiente, con reserva de espacio; guiso provisional sin nueva selección. [Control específico](https://github.com/alextorurdi/biblilu/actions/runs/46628410157). Sin publicación.
