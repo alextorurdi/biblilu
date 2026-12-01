@@ -73,6 +73,32 @@ def link_rendered(item,original,mentions,out,stats):
         if i in done:continue
         if m.get('id'):stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':'sin_enlace_automatico_por_limite_marcado_solapamiento_o_voz_divina'})
     return ''.join(render)
+def note_html(n):
+    value=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',esc(n['texto']))
+    citations={'bib-biblical-studies-press-2005-net':'Biblical Studies Press, 2005','bib-ryle-1921-genesis':'Ryle, 1921','bib-reyburn-fry-1997-genesis':'Reyburn & Fry, 1997'}
+    for bid in n.get('bibliografia',[]):
+        label=esc(citations[bid])
+        assert label in value,(n['ref'],bid)
+        value=value.replace(label,'<a href="../../bibliografia/index.html#'+bid+'">'+label+'</a>')
+    return value
+
+def integrate_p6_bibliography(out):
+    path=out/'bibliografia/index.html';s=path.read_text(encoding='utf-8')
+    marker='<div class="bib-list" id="bibliography-list">'
+    assert marker in s
+    new=read(P6/'bibliografia-notas.json')['entries']
+    articles=[]
+    for b in new:
+        if 'id="'+b['id']+'"' in s:continue
+        apa=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',esc(b['apa']))
+        articles.append('<article class="bib-item" id="'+b['id']+'" data-search="'+esc(b['apa'].lower())+'" data-categories="'+esc('|'.join(b['categories']))+'"><p class="bib-reference">'+apa+' <a class="bib-external" href="'+esc(b['verificacion_url'])+'">Fuente bibliográfica</a></p></article>')
+    s=s.replace(marker,marker+''.join(articles),1)
+    if articles:
+        count=len(re.findall(r'<article class="bib-item"',s))
+        s=re.sub(r'<strong>\d+</strong> referencias','<strong>'+str(count)+'</strong> referencias',s)
+        s=re.sub(r'>\d+ referencias</p>','>'+str(count)+' referencias</p>',s)
+    path.write_text(s,encoding='utf-8')
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--output',required=True,type=Path);ap.add_argument('--inputs',required=True,type=Path);a=ap.parse_args()
     root=a.output.resolve();assert not root.exists() and ROOT not in root.parents
@@ -80,6 +106,7 @@ def main():
     subprocess.run([sys.executable,str(ROOT/'scripts/build_genesis_p5.py'),'--output',str(out)],check=True)
     subprocess.run([sys.executable,str(ROOT/'scripts/build_genesis_p5_cartografia.py'),'--output',str(root/'p5-cartografia')],check=True)
     integrate_p5(out,a.inputs)
+    integrate_p6_bibliography(out)
     raw,scenes,expected,_=p2.structure()
     verses=p2.check_format(expected,p2.check_source(expected))
     mentions=collections.defaultdict(list)
@@ -87,10 +114,16 @@ def main():
         if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
     plan=read(P6/'lote-01.json');first={x['numero']:x for x in plan['escenas']}
     stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[]}
+    approved={tuple(map(int,n['ref'].split(':'))):n for scene in first.values() for n in scene['notas'] if n.get('estado')=='literal_editor_aprobado'}
     original=p2.rendered_text
     def render(item):
         body=original(item)
-        return link_rendered(item,body,mentions[item['chapter'],item['verse']],out,stats) if (item['chapter'],item['verse'])<=(27,40) else body
+        ref=(item['chapter'],item['verse'])
+        if ref<=(27,40):body=link_rendered(item,body,mentions[ref],out,stats)
+        if ref in approved:
+            num=str(approved[ref]['numero'])
+            body+='<sup class="fn-marker"><a class="fn-link" id="fnref-'+num+'" data-note="'+num+'" href="#fn-'+num+'" aria-label="Nota '+num+'">'+num+'</a></sup>'
+        return body
     p2.rendered_text=render
     for s in scenes:
         begin=(s['inicio']['capitulo'],s['inicio']['versiculo']);end=(s['fin']['capitulo'],s['fin']['versiculo'])
@@ -99,13 +132,21 @@ def main():
         if s['numero'] in first:
             review=first[s['numero']]
             notes='<section class="section"><h2>Notas explicativas · propuestas P6</h2>'
-            for n in review['notas']:
+            approved_notes=[n for n in review['notas'] if n.get('estado')=='literal_editor_aprobado']
+            if approved_notes:
+                assert len(approved_notes)==len(review['notas'])
+                notes='<section class="section footnotes"><h2>Notas explicativas</h2><ol>'
+                for n in approved_notes:
+                    num=str(n['numero'])
+                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n['ref'])+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a></div></li>'
+                notes+='</ol></section>'
+            for n in ([] if approved_notes else review['notas']):
                 notes+='<p><strong><a href="#gn-'+n['ref'].replace(':','-')+'">Gn '+esc(n['ref'])+'</a></strong> '+esc(n['texto'])
                 for eid in n['enlaces']:
                     assert (out/'apendices'/eid/'index.html').is_file(),eid
                     notes+=' · <a href="'+href(eid)+'">'+esc(eid.split('/')[-1].replace('-',' '))+'</a>'
                 notes+='</p>'
-            notes=notes+'</section>' if review['notas'] else ''
+            if not approved_notes:notes=notes+'</section>' if review['notas'] else ''
             resources='<section class="section"><h2>Recursos previstos · pendientes de montaje P6</h2>'
             for r in review['recursos']:
                 if r['tipo']=='genealogia':
@@ -114,7 +155,7 @@ def main():
                     resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r['escritorio'])+'</p>'
                 else:resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
             resources+='</section>'
-            page=page.replace('</main>',notes+resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE 01')
+            page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE 01')
         dest=out/'genesis'/s['ruta_p2']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding='utf-8')
     (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
     (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
