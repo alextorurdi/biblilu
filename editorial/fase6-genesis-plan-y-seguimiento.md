@@ -65,3 +65,7 @@ Se registran en lote-02.json las 15 notas de Nacimiento (175–189) en orden can
 ## Revisión de Horror — 01/12/2026
 
 Se incorporan las cuatro notas literales del editor en Gn 33:20, 34:2, 34:13 y 34:17 (206–209) al [lote 03](p6-genesis-25-50/lote-03.json). Se registran siete referencias bibliográficas (Van Wolde, Shemesh, Blyth, Wenham, Jacobsen, Tooman y Parry), identificadas para P7, sin afirmar comprobación exhaustiva de cada atribución. Ilustración de la negociación entre Israel y sus hijos y la familia de Siquem: lateral toda la escena y corte móvil tras 34:12. Mapa existente de Siquem en corte común tras 33:20; se conserva el corte previamente aprobado en P1 porque 33:1 pertenece a Luchas. Corrección comunicada al editor. Montaje visual pendiente. Sin publicación.
+
+## Revisión de Despedidas — 02/12/2026
+
+Se incorporan cuatro notas del editor en Gn 35:7, 35:8, 35:18 y 35:22, y se recupera la nota literal aprobada en P3 sobre kibrāh en 35:16 con enlace a medidas/kibra. Numeración canónica 210–214. Se conserva la distribución gráfica de P1 sin nueva decisión editorial ni montaje. Sin publicación.
