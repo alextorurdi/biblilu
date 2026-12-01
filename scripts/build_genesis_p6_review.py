@@ -152,7 +152,7 @@ def main():
                 if r['tipo']=='genealogia':
                     resources+='<p><a href="../../assets/genealogias/visor.html#lamina='+r['lamina']+'">Árbol '+r['lamina']+'</a> · después de Gn '+r['ambos']+'</p>'
                 elif r['tipo']=='mapa':
-                    resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r['escritorio'])+'</p>'
+                    resources+='<p><a href="../../../p5-cartografia/index.html">'+esc(r['tema'])+'</a> · '+esc(r.get('ambos') or r.get('escritorio'))+'</p>'
                 else:resources+='<p>Ilustración pendiente: '+esc(r['tema'])+' · '+esc(r['escritorio'])+'</p>'
             resources+='</section>'
             page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE 01')
