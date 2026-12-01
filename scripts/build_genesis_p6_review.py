@@ -93,6 +93,10 @@ def note_html(n):
             label='<em>'+esc(names[eid])+'</em>'
             assert label in value,(n['ref'],eid)
             value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
+        elif eid=='medidas/kibra':
+            label=esc('kibrāh')
+            assert label in value,(n['ref'],eid)
+            value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
     return value
 
 def integrate_p6_bibliography(out):
