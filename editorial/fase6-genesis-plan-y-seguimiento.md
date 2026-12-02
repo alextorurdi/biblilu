@@ -97,3 +97,7 @@ Se incorpora la nota literal de Gn 46:34 sobre los pastores y el establecimiento
 ## Revisión de Quinto — 03/12/2026
 
 Se incorpora la nota literal de Gn 47:26 (240), con las referencias Arnold (2009), Katary (2012) y Guerin (2021). Se reutiliza Arnold y se identifican las dos referencias nuevas, sin cerrar la revisión de las atribuciones bibliográficas (P7). El lote 05 reúne nueve notas (232–240). Validación de Reencuentro superada. Se mantiene la distribución P1. Sin publicación.
+
+## Revisión de Testamento — 03/12/2026
+
+Se incorporan diecinueve notas nuevas y la nota de traspaso de kibrāh en Gn 48:7, numeradas 241–260. Se corrige explícitamente la errata factual de Gn 49:4, Abraham → Jacob, conservando el resto de los literales. Se identifican seis referencias nuevas (Mendelsohn 1959, De Hoop 1999, Hamilton 1995, Heck 1986, Keil & Delitzsch 1866, Lieber 2001), con revisión puntual de atribuciones reservada a P7. Validación de Quinto superada. Se mantiene la distribución gráfica de P1, sin montaje nuevo. Sin publicación.
