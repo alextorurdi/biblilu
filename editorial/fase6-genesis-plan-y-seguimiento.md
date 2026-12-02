@@ -77,3 +77,7 @@ Se incorpora la nota literal del editor en Gn 36:3, número 215, sobre las discr
 ## Revisión de Venta — 02/12/2026
 
 Se incorporan cuatro notas literales del editor en Gn 37:5, 8 (una nota con dos llamadas), 37:11, 37:28 y 37:32, y se recupera la nota previamente aprobada en P3 sobre plata y siclo en 37:28. Numeración 216–220, cinco notas y seis llamadas independientes. Se reutiliza Bejon (2019a). El constructor admite varias notas en un mismo versículo y una nota común a varios versículos, con identificadores únicos y enlaces de retorno. Las propuestas de Gn 37:24 (Cisterna/Pozo) y 37:34 (Cilicio) siguen pendientes de aprobación literal, sin numerar. Se conserva la distribución P1. Sin publicación.
+
+## Revisión de Judá — 02/12/2026
+
+Se incorporan nueve notas literales del editor en Gn 38:5, 7, 8, 9, 10, 14, 25–26, 29 y 30 (221–229). La nota de 38:25–26 conserva el intervalo visible y una llamada en 38:25. Se añade Bejon (2019b), segunda parte del artículo de Theopolis Institute, y se reutilizan Bejon (2019a) y Reyburn & Fry (1997). Se preserva la distribución P1 sin nueva decisión gráfica ni montaje. Las propuestas de Venta 37:24 y 37:34 siguen pendientes. Sin publicación.
