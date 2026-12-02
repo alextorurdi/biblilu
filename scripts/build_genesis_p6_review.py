@@ -93,6 +93,10 @@ def note_html(n):
             label='<em>'+esc(names[eid])+'</em>'
             assert label in value,(n['ref'],eid)
             value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
+        elif eid in ('materiales/plata','medidas/siclo'):
+            label=esc({'materiales/plata':'plata','medidas/siclo':'siclo'}[eid])
+            assert label in value,(n['ref'],eid)
+            value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
         elif eid=='medidas/kibra':
             label=esc('kibrāh')
             assert label in value,(n['ref'],eid)
@@ -129,13 +133,18 @@ def main():
     mentions=collections.defaultdict(list)
     for m in read(ROOT/'editorial/p4-genesis-25-50/menciones-resueltas.json')['menciones']:
         if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
-    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json','lote-03.json') if (P6/n).exists()]
+    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json','lote-03.json','lote-04.json') if (P6/n).exists()]
     first={x['numero']:x for plan in plans for x in plan['escenas']}
     explicit=collections.defaultdict(list)
     for scene in first.values():
         for r in scene.get('enlaces_explicitos',[]):explicit[tuple(map(int,r['ref'].split(':')))].append(r)
     stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[]}
-    approved={tuple(map(int,n['ref'].split(':'))):n for scene in first.values() for n in scene['notas'] if n.get('estado')=='literal_editor_aprobado'}
+    approved=collections.defaultdict(list)
+    for scene in first.values():
+        for n in scene['notas']:
+            if n.get('estado')!='literal_editor_aprobado':continue
+            for r in [n['ref']]+n.get('refs_adicionales',[]):
+                approved[tuple(map(int,r.split(':')))].append(n)
     original=p2.rendered_text
     def render(item):
         body=original(item)
@@ -149,9 +158,11 @@ def main():
                 m=matches[0];ms.append({'ref':r['ref'],'id':r['id'],'literal':m[0],'start':m.start(),'end':m.end()})
             previous=stats['enlaces'];body=link_rendered(item,body,ms,out,stats)
             assert stats['enlaces']-previous==len(ms),(ref,ms)
-        if ref in approved:
-            num=str(approved[ref]['numero'])
-            body+='<sup class="fn-marker"><a class="fn-link" id="fnref-'+num+'" data-note="'+num+'" href="#fn-'+num+'" aria-label="Nota '+num+'">'+num+'</a></sup>'
+        for n in approved[ref]:
+            num=str(n['numero'])
+            r=':'.join(map(str,ref))
+            marker='fnref-'+num+('' if r==n['ref'] else '-'+r.replace(':','-'))
+            body+='<sup class="fn-marker"><a class="fn-link" id="'+marker+'" data-note="'+num+'" href="#fn-'+num+'" aria-label="Nota '+num+'">'+num+'</a></sup>'
         return body
     p2.rendered_text=render
     for s in scenes:
@@ -167,7 +178,7 @@ def main():
                 notes='<section class="section footnotes"><h2>Notas explicativas</h2><ol>'
                 for n in approved_notes:
                     num=str(n['numero'])
-                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n.get('ref_visible',n['ref']))+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a></div></li>'
+                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n.get('ref_visible',n['ref']))+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a>'+''.join(' <a href="#fnref-'+num+'-'+r.replace(':','-')+'" aria-label="Volver a Gn '+esc(r)+'">↩ Gn '+esc(r)+'</a>' for r in n.get('refs_adicionales',[]))+'</div></li>'
                 notes+='</ol></section>'
             for n in ([] if approved_notes else review['notas']):
                 notes+='<p><strong><a href="#gn-'+n['ref'].replace(':','-')+'">Gn '+esc(n['ref'])+'</a></strong> '+esc(n['texto'])
