@@ -138,7 +138,7 @@ def main():
     explicit=collections.defaultdict(list)
     for scene in first.values():
         for r in scene.get('enlaces_explicitos',[]):explicit[tuple(map(int,r['ref'].split(':')))].append(r)
-    stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[]}
+    stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[],'por_versiculo':{},'menciones_resueltas':sum(map(len,mentions.values()))}
     approved=collections.defaultdict(list)
     for scene in first.values():
         for n in scene['notas']:
@@ -149,15 +149,19 @@ def main():
     def render(item):
         body=original(item)
         ref=(item['chapter'],item['verse'])
-        if ref<=(27,40):body=link_rendered(item,body,mentions[ref],out,stats)
-        elif ref in explicit:
-            ms=[]
-            for r in explicit[ref]:
-                matches=list(re.finditer(r'(?<!\w)'+re.escape(r['literal'])+r'(?!\w)',item['text'],flags=re.I))
-                assert len(matches)==1,(ref,r,matches)
-                m=matches[0];ms.append({'ref':r['ref'],'id':r['id'],'literal':m[0],'start':m.start(),'end':m.end()})
-            previous=stats['enlaces'];body=link_rendered(item,body,ms,out,stats)
-            assert stats['enlaces']-previous==len(ms),(ref,ms)
+        ms=list(mentions[ref])
+        for r in explicit[ref]:
+            matches=list(re.finditer(r'(?<!\w)'+re.escape(r['literal'])+r'(?!\w)',item['text'],flags=re.I))
+            assert len(matches)==1,(ref,r,matches)
+            m=matches[0]
+            # Prevalece la decisión posterior explícita sobre el mismo intervalo.
+            ms=[x for x in ms if (x.get('start'),x.get('end'))!=(m.start(),m.end())]
+            ms.append({'ref':r['ref'],'id':r['id'],'literal':m[0],'start':m.start(),'end':m.end()})
+        previous=stats['enlaces']
+        if ms:body=link_rendered(item,body,ms,out,stats)
+        stats['por_versiculo'][f"{ref[0]}:{ref[1]}"]=stats['enlaces']-previous
+        for r in explicit[ref]:
+            assert 'data-entry="'+esc(r['id'])+'"' in body,(ref,r)
         for n in approved[ref]:
             num=str(n['numero'])
             r=':'.join(map(str,ref))
@@ -203,5 +207,7 @@ def main():
     (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
     (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
     (root/'control-p6-lote01.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
-    print('P6_RESULTADO',json.dumps(stats,ensure_ascii=False),flush=True)
+    assert len(stats['por_versiculo'])==874
+    assert stats['enlaces']==sum(stats['por_versiculo'].values())
+    print('P6_RESULTADO',json.dumps({k:v for k,v in stats.items() if k!='por_versiculo'},ensure_ascii=False),flush=True)
 if __name__=='__main__':main()
