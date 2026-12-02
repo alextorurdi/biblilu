@@ -89,3 +89,7 @@ Se incorporan dos notas literales del editor en Gn 40:13 y 40:20 (230–231), so
 ## Revisión de Hambre — 02/12/2026
 
 Se incorporan seis notas literales del editor en Gn 41:51, 41:52, 42:8, 42:17, 43:9 y 44:16 (232–237). Se reutiliza Biblical Studies Press (2005). Se preserva la unidad narrativa de 121 versículos y la distribución gráfica de P1, sin nueva decisión gráfica ni montaje. Sin publicación.
+
+## Revisión de Reencuentro — 03/12/2026
+
+Se incorpora la nota literal de Gn 46:34 sobre los pastores y el establecimiento en Gosen, y se recupera la nota aprobada de Gn 45:22 sobre plata y siclo (238–239). Se añaden las referencias Pinker (2009) y Shupak (2020), identificadas mediante SciELO, la Universidad de Haifa y el registro editorial de JSTOR. Distribución P1 conservada; montaje pendiente. Sin publicación.
