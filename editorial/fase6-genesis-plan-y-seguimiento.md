@@ -93,3 +93,7 @@ Se incorporan seis notas literales del editor en Gn 41:51, 41:52, 42:8, 42:17, 4
 ## Revisión de Reencuentro — 03/12/2026
 
 Se incorpora la nota literal de Gn 46:34 sobre los pastores y el establecimiento en Gosen, y se recupera la nota aprobada de Gn 45:22 sobre plata y siclo (238–239). Se añaden las referencias Pinker (2009) y Shupak (2020), identificadas mediante SciELO, la Universidad de Haifa y el registro editorial de JSTOR. Distribución P1 conservada; montaje pendiente. Sin publicación.
+
+## Revisión de Quinto — 03/12/2026
+
+Se incorpora la nota literal de Gn 47:26 (240), con las referencias Arnold (2009), Katary (2012) y Guerin (2021). Se reutiliza Arnold y se identifican las dos referencias nuevas, sin cerrar la revisión de las atribuciones bibliográficas (P7). El lote 05 reúne nueve notas (232–240). Validación de Reencuentro superada. Se mantiene la distribución P1. Sin publicación.
