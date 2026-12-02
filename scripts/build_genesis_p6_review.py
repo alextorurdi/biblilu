@@ -133,7 +133,7 @@ def main():
     mentions=collections.defaultdict(list)
     for m in read(ROOT/'editorial/p4-genesis-25-50/menciones-resueltas.json')['menciones']:
         if m.get('id'):mentions[m['chapter'],m['verse']].append(m)
-    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json','lote-03.json','lote-04.json','lote-05.json') if (P6/n).exists()]
+    plans=[read(P6/n) for n in ('lote-01.json','lote-02.json','lote-03.json','lote-04.json','lote-05.json','lote-06.json') if (P6/n).exists()]
     first={x['numero']:x for plan in plans for x in plan['escenas']}
     explicit=collections.defaultdict(list)
     for scene in first.values():
