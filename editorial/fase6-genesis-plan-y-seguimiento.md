@@ -81,3 +81,7 @@ Se incorporan cuatro notas literales del editor en Gn 37:5, 8 (una nota con dos 
 ## Revisión de Judá — 02/12/2026
 
 Se incorporan nueve notas literales del editor en Gn 38:5, 7, 8, 9, 10, 14, 25–26, 29 y 30 (221–229). La nota de 38:25–26 conserva el intervalo visible y una llamada en 38:25. Se añade Bejon (2019b), segunda parte del artículo de Theopolis Institute, y se reutilizan Bejon (2019a) y Reyburn & Fry (1997). Se preserva la distribución P1 sin nueva decisión gráfica ni montaje. Las propuestas de Venta 37:24 y 37:34 siguen pendientes. Sin publicación.
+
+## Revisión de Sueños — 02/12/2026
+
+Se incorporan dos notas literales del editor en Gn 40:13 y 40:20 (230–231), sobre el doble sentido de levantar la cabeza; se reutiliza Biblical Studies Press (2005). Se respeta la llamada de la segunda nota en 40:20, aunque el anuncio citado se encuentra en 40:19. El lote 04 acumula dieciséis notas (216–231). Distribución gráfica P1 conservada, montaje pendiente. Sin publicación.
