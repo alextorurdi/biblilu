@@ -69,3 +69,7 @@ Se incorporan las cuatro notas literales del editor en Gn 33:20, 34:2, 34:13 y 3
 ## Revisión de Despedidas — 02/12/2026
 
 Se incorporan cuatro notas del editor en Gn 35:7, 35:8, 35:18 y 35:22, y se recupera la nota literal aprobada en P3 sobre kibrāh en 35:16 con enlace a medidas/kibra. Numeración canónica 210–214. Se conserva la distribución gráfica de P1 sin nueva decisión editorial ni montaje. Sin publicación.
+
+## Revisión de Edom — 02/12/2026
+
+Se incorpora la nota literal del editor en Gn 36:3, número 215, sobre las discrepancias en las listas de las esposas de Esaú. Se reutilizan las referencias Ryle (1921) y Leupold (1942). El lote 03 reúne diez notas (206–215), incluida la de traspaso de kibrāh. Se conserva la distribución P1 sin nueva decisión gráfica ni montaje. Sin publicación.
