@@ -105,3 +105,7 @@ Se incorporan diecinueve notas nuevas y la nota de traspaso de kibrāh en Gn 48:
 ## Revisión de Coda — 03/12/2026
 
 Se incorporan dos notas literales de Gn 50:11 y 50:15 (261–262), y se añade Utley (2012), con comprobación directa del comentario a Gn 50:11. El sitio oficial consigna copyright 2012 y portada 2020; normalización de fecha pendiente en P7. Se reutiliza Biblical Studies Press (2005). Validación de Testamento superada. El lote 06 reúne 22 notas (241–262). La revisión de notas ha alcanzado las 19 escenas; no se declara cerrado P6.2 mientras permanezcan pendientes las propuestas de Gn 37:24 y 37:34 y el control global. Se conserva la distribución gráfica de P1. Sin publicación.
+
+## Actualización bibliográfica — 03/12/2026
+
+Se cotejan las nueve referencias aportadas por el editor con P4 y P6. Se incorporan únicamente Bible.org (s. f.), Genesis 25: Studies and commentary, y Sefaria (s. f.), Genesis [Texto hebreo masorético], con sus URL originales. Anderson, Bejon (a y b), Biblical Studies Press, Noegel, USCCB y Utley ya están registrados; no se duplican ni se cambian sus datos. Total combinado de 222 identificadores únicos (187 P4 + 35 P6). Revisión bibliográfica final reservada a P7. Sin publicación.
