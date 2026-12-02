@@ -85,3 +85,7 @@ Se incorporan nueve notas literales del editor en Gn 38:5, 7, 8, 9, 10, 14, 25�
 ## Revisión de Sueños — 02/12/2026
 
 Se incorporan dos notas literales del editor en Gn 40:13 y 40:20 (230–231), sobre el doble sentido de levantar la cabeza; se reutiliza Biblical Studies Press (2005). Se respeta la llamada de la segunda nota en 40:20, aunque el anuncio citado se encuentra en 40:19. El lote 04 acumula dieciséis notas (216–231). Distribución gráfica P1 conservada, montaje pendiente. Sin publicación.
+
+## Revisión de Hambre — 02/12/2026
+
+Se incorporan seis notas literales del editor en Gn 41:51, 41:52, 42:8, 42:17, 43:9 y 44:16 (232–237). Se reutiliza Biblical Studies Press (2005). Se preserva la unidad narrativa de 121 versículos y la distribución gráfica de P1, sin nueva decisión gráfica ni montaje. Sin publicación.
