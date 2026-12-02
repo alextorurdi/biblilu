@@ -1,0 +1,232 @@
+name: P6 Reencuentro notas editoriales
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/revision-p6-reencuentro-notas.yml','scripts/mount_genesis_p6_lote01.py','scripts/build_genesis_p6_review.py']
+permissions:
+  contents: read
+jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f080395e434c04d698aaff0730785c8a2fbc4de8
+          path: .p5-archive
+      - name: Construir revisión con archivo permanente
+        run: |
+          python3 scripts/build_genesis_p6_review.py --output "$RUNNER_TEMP/p6-review" --inputs "$GITHUB_WORKSPACE/.p5-archive"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install Pillow playwright
+          "$RUNNER_TEMP/venv/bin/python" scripts/mount_genesis_p6_lote01.py --review "$RUNNER_TEMP/p6-review"
+          "$RUNNER_TEMP/venv/bin/python" -m playwright install chromium
+      - name: Probar escritorio y móvil
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" - <<'PY'
+          import os, threading, functools
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=Path(os.environ['RUNNER_TEMP'])/'p6-review'
+          shots=root/'capturas';shots.mkdir()
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/biblilu-p5-review/genesis/'
+          import re
+          from collections import Counter
+          refs=[]
+          counts=Counter()
+          for f in (root/'biblilu-p5-review/genesis').glob('*/index.html'):
+              txt=f.read_text()
+              pairs=re.findall(r'<span class="verse-inline" id="gn-(\d+)-(\d+)"><a class="verse-num" href="#gn-(\d+)-(\d+)" aria-label="Génesis (\d+):(\d+)">([^<]+)</a>',txt)
+              if not pairs: continue
+              counts[f.parent.name]=len(pairs)
+              for c,v,hc,hv,ac,av,label in pairs:
+                  assert (c,v)==(hc,hv)==(ac,av)
+                  assert label==c+':'+v,(f,label,c,v)
+                  refs.append((int(c),int(v)))
+          assert len(counts)==19 and len(refs)==len(set(refs))==874,(counts,len(refs))
+          print('NUMERACION COMPLETA OK: 874 referencias capítulo:versículo en 19 escenas; anclas y etiquetas accesibles coinciden')
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for route,cut,nmobile,ncommon in [('25',None,1,2),('25-19','gn-26-2',2,1),('27',None,1,0)]:
+                  page=browser.new_page(viewport={'width':1440,'height':950})
+                  errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.goto(base+route+'/index.html');page.wait_for_timeout(300)
+                  assert page.locator('.p6-side-panel:visible').count()==1
+                  first=page.locator('.p6-side-panel:visible').get_attribute('data-start')
+                  assert page.locator('.p6-mobile:visible').count()==0
+                  if cut:
+                      page.locator('#'+cut).evaluate('(el)=>window.scrollTo(0,el.getBoundingClientRect().top+scrollY-100)')
+                      page.wait_for_timeout(300)
+                      assert page.locator('.p6-side-panel:visible').get_attribute('data-start')==cut
+                      page.screenshot(path=str(shots/(route+'-desktop-final.png')))
+                      page.evaluate('window.scrollTo(0,0)');page.wait_for_timeout(200)
+                      assert page.locator('.p6-side-panel:visible').get_attribute('data-start')==first
+                  assert page.locator('.p6-common:visible').count()==ncommon
+                  if route=='25':
+                      assert page.locator('.p6-side-panel').count()==1
+                      assert page.locator('.p6-side-panel .p6-art-pending').count()==1
+                      assert page.locator('.p6-common').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.cut)')==['25:4','25:16']
+                      assert page.locator('.p6-mobile').get_attribute('data-cut')=='25:10'
+                      assert 'Notas explicativas' not in page.locator('main').inner_text()
+                      assert 'Descendencias de Abraham' not in page.locator('main').inner_text()
+                  if route=='25-19':
+                      assert page.locator('.p6-side-panel').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.start)')==['gn-25-19','gn-26-2']
+                      assert page.locator('.p6-mobile').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.cut)')==['25:34','26:22']
+                      assert page.locator('.p6-common').get_attribute('data-cut')=='26:35'
+                      assert page.locator('.p6-side-panel .p6-art-pending').count()==1
+                      import json
+                      notes=json.loads(Path('editorial/p6-genesis-25-50/lote-01.json').read_text())['escenas'][1]['notas']
+                      assert len(notes)==11
+                      assert [n['numero'] for n in notes]==list(range(154,165))
+                      assert notes[5]['ref']=='25:31' and notes[5]['numero']==159
+                      assert page.locator('.fn-marker').count()==11
+                      assert page.locator('.footnotes li').count()==11
+                      for n in notes:
+                          num=str(n['numero'])
+                          assert page.locator('#gn-'+n['ref'].replace(':','-')+' #fnref-'+num).count()==1
+                          assert page.locator('#fn-'+num+' .p6-note-text').text_content()==n['texto'].replace('*','')
+                          assert page.locator('#fn-'+num+' a[href="#fnref-'+num+'"]').count()==1
+                          for bid in n.get('bibliografia',[]):
+                              assert page.locator('#fn-'+num+' a[href="../../bibliografia/index.html#'+bid+'"]').count()==1
+                      b=browser.new_page()
+                      b.goto(base+'../bibliografia/index.html')
+                      for bid in ['bib-biblical-studies-press-2005-net','bib-ryle-1921-genesis','bib-reyburn-fry-1997-genesis','bib-skinner-1910-genesis','bib-selman-1980-comparative-customs']:
+                          assert b.locator('#'+bid).count()==1
+                      b.close()
+                      print('NOTAS ISAAC OK: 11 literales, marcadores 154–164, 5 referencias bibliográficas')
+                  if route=='27':
+                      import json
+                      notes=json.loads(Path('editorial/p6-genesis-25-50/lote-01.json').read_text())['escenas'][2]['notas']
+                      assert [n['ref'] for n in notes]==['27:4','27:29','27:40']
+                      assert [n['numero'] for n in notes]==[165,166,167]
+                      assert page.locator('.fn-marker').count()==3
+                      assert page.locator('.footnotes li').count()==3
+                      for n in notes:
+                          num=str(n['numero'])
+                          assert page.locator('#gn-'+n['ref'].replace(':','-')+' #fnref-'+num).count()==1
+                          assert page.locator('#fn-'+num+' .p6-note-text').text_content()==n['texto'].replace('*','')
+                          assert page.locator('#fn-'+num+' a[href="#fnref-'+num+'"]').count()==1
+                          for bid in n.get('bibliografia',[]):
+                              assert page.locator('#fn-'+num+' a[href="../../bibliografia/index.html#'+bid+'"]').count()==1
+                      b=browser.new_page()
+                      b.goto(base+'../bibliografia/index.html')
+                      for bid in ['bib-lange-1868-genesis','bib-himbaza-2026-isaac-blesses','bib-sarna-1989-genesis','bib-ryle-1921-genesis']:
+                          assert b.locator('#'+bid).count()==1
+                      b.close()
+                      print('NOTAS BENDICION OK: 3 notas, marcadores 165–167, 4 referencias bibliográficas')
+                  page.screenshot(path=str(shots/(route+'-desktop.png')))
+                  assert not errors,errors
+                  page.set_viewport_size({'width':390,'height':844});page.reload();page.wait_for_timeout(300)
+                  assert page.locator('.p6-side:visible').count()==0
+                  assert page.locator('.p6-mobile:visible').count()==nmobile
+                  assert page.locator('.p6-common:visible').count()==ncommon
+                  for im in page.locator('.p6-mobile img,.p6-common img').all():
+                      im.scroll_into_view_if_needed();assert im.evaluate('(x)=>x.complete&&x.naturalWidth>0')
+                  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+                  page.screenshot(path=str(shots/(route+'-mobile.png')),full_page=True)
+                  page.close()
+              import json
+              lot=json.loads(Path('editorial/p6-genesis-25-50/lote-02.json').read_text())
+              lot['escenas'].extend(json.loads(Path('editorial/p6-genesis-25-50/lote-03.json').read_text())['escenas'])
+              lot['escenas'].extend(json.loads(Path('editorial/p6-genesis-25-50/lote-04.json').read_text())['escenas'])
+              lot['escenas'].extend(json.loads(Path('editorial/p6-genesis-25-50/lote-05.json').read_text())['escenas'])
+              for scene,first,last in [(scene,scene['notas'][0]['numero'],scene['notas'][-1]['numero']) for scene in lot['escenas']]:
+                  notes=scene['notas']
+                  assert [n['numero'] for n in notes]==list(range(first,last+1))
+                  candidates=[f for f in (root/'biblilu-p5-review/genesis').glob('*/index.html') if f'id="fnref-{first}"' in f.read_text()]
+                  assert len(candidates)==1,candidates
+                  page=browser.new_page(viewport={'width':1440,'height':950})
+                  page.goto(base+candidates[0].parent.name+'/index.html')
+                  assert page.locator('.fn-marker').count()==sum(1+len(n.get('refs_adicionales',[])) for n in notes)
+                  assert page.locator('.footnotes li').count()==len(notes)
+                  for n in notes:
+                      num=str(n['numero'])
+                      assert page.locator('#gn-'+n['ref'].replace(':','-')+' #fnref-'+num).count()==1
+                      assert page.locator('#fn-'+num+' .p6-note-text').text_content()==n['texto'].replace('*','')
+                      assert page.locator('#fn-'+num+' a[href="#fnref-'+num+'"]').count()==1
+                      for bid in n.get('bibliografia',[]):
+                          assert page.locator('#fn-'+num+' a[href="../../bibliografia/index.html#'+bid+'"]').count()==1
+                  if scene['numero']==19:
+                      assert page.locator('#gn-28-12 a[data-entry="objetos/escalera-de-jacob"]').count()==1
+                  if scene['numero']==21:
+                      assert page.locator('#gn-30-24 #fnref-189').count()==1
+                      assert page.locator('#fn-179 a[href="../16/index.html#gn-16-2"]').count()==1
+                      q=browser.new_page()
+                      q.goto(base+'16/index.html#gn-16-2')
+                      assert q.locator('#gn-16-2').count()==1
+                      q.close()
+                  if scene['numero']==22:
+                      assert page.locator('#gn-31-27 #fnref-194').count()==1
+                      for eid in ['instrumentos/tof','instrumentos/kinnor']:
+                          assert page.locator('#fn-194 a[data-entry="'+eid+'"]').count()==1
+                          assert (root/'biblilu-p5-review/apendices'/eid/'index.html').is_file(),eid
+                      assert page.locator('#fn-196 .p6-note-ref').inner_text()=='Gn 31:47–48. '
+                  if scene['numero']==25:
+                      assert [n['ref'] for n in notes]==['35:7','35:8','35:16','35:18','35:22']
+                      assert [n['numero'] for n in notes]==list(range(210,215))
+                      assert page.locator('#fn-212 a[data-entry="medidas/kibra"]').count()==1
+                      assert (root/'biblilu-p5-review/apendices/medidas/kibra/index.html').is_file()
+                  if scene['numero']==26:
+                      assert [n['ref'] for n in notes]==['36:3']
+                      assert [n['numero'] for n in notes]==[215]
+                      assert [n['bibliografia'] for n in notes]==[['bib-ryle-1921-genesis','bib-leupold-1942-genesis']]
+                  if scene['numero']==27:
+                      assert [n['numero'] for n in notes]==list(range(216,221))
+                      assert page.locator('#gn-37-5 #fnref-216').count()==1
+                      assert page.locator('#gn-37-8 #fnref-216-37-8[href="#fn-216"]').count()==1
+                      assert page.locator('#fn-216 a[href="#fnref-216-37-8"]').count()==1
+                      assert page.locator('#gn-37-28 .fn-marker').count()==2
+                      assert page.locator('#gn-37-28 #fnref-218').count()==1
+                      assert page.locator('#gn-37-28 #fnref-219').count()==1
+                      for eid in ['materiales/plata','medidas/siclo']:
+                          assert page.locator('#fn-219 a[data-entry="'+eid+'"]').count()==1
+                          assert (root/'biblilu-p5-review/apendices'/eid/'index.html').is_file(),eid
+                      assert page.locator('#gn-37-24 .fn-marker,#gn-37-34 .fn-marker').count()==0
+                  if scene['numero']==28:
+                      assert [n['numero'] for n in notes]==list(range(221,230))
+                      assert [n['ref'] for n in notes]==['38:5','38:7','38:8','38:9','38:10','38:14','38:25','38:29','38:30']
+                      assert page.locator('#fn-227 .p6-note-ref').inner_text()=='Gn 38:25–26. '
+                      assert page.locator('#gn-38-25 #fnref-227').count()==1
+                      assert page.locator('#gn-38-26 .fn-marker').count()==0
+                  if scene['numero']==29:
+                      assert [n['numero'] for n in notes]==[230,231]
+                      assert [n['ref'] for n in notes]==['40:13','40:20']
+                      assert [n['bibliografia'] for n in notes]==[['bib-biblical-studies-press-2005-net']]*2
+                      assert page.locator('#gn-40-19 .fn-marker').count()==0
+                  if scene['numero']==30:
+                      assert [n['numero'] for n in notes]==list(range(232,238))
+                      assert [n['ref'] for n in notes]==['41:51','41:52','42:8','42:17','43:9','44:16']
+                      assert [n['numero'] for n in notes if n['bibliografia']]==[234,235]
+                      assert page.locator('#gn-41-46').count()==1
+                      assert page.locator('#gn-45-3').count()==1
+                  if scene['numero']==31:
+                      assert [n['numero'] for n in notes]==[238,239]
+                      assert [n['ref'] for n in notes]==['45:22','46:34']
+                      assert notes[1]['bibliografia']==['bib-pinker-2009-abomination','bib-shupak-2020-joseph-story']
+                      for eid in ['materiales/plata','medidas/siclo']:
+                          assert page.locator('#fn-238 a[data-entry="'+eid+'"]').count()==1
+                          assert (root/'biblilu-p5-review/apendices'/eid/'index.html').is_file(),eid
+                  page.screenshot(path=str(shots/(candidates[0].parent.name+'-notas.png')),full_page=True)
+                  page.close()
+              b=browser.new_page()
+              b.goto(base+'../bibliografia/index.html')
+              for bid in ['bib-alter-1996-genesis','bib-leupold-1942-genesis','bib-gilmour-2025-kissing','bib-bejon-2019a-genesis-38','bib-arnold-2009-genesis','bib-usccb-2011-nabre','bib-noegel-1997-sex-sticks','bib-anderson-2016-human-divine','bib-van-wolde-2002-inna','bib-shemesh-2007-dinah','bib-blyth-2010-dinah','bib-wenham-1994-genesis','bib-jacobsen-2023-dinah','bib-tooman-2024-genesis-34','bib-parry-2000-genesis-34','bib-bejon-2019b-genesis-38','bib-pinker-2009-abomination','bib-shupak-2020-joseph-story']:
+                  assert b.locator('#'+bid).count()==1,bid
+              b.close()
+              print('LOTES 02–05 OK: notas 168–239, literalidad, referencias, retorno, escalera, enlace Gn 16:2 y nota de instrumentos')
+              browser.close()
+          print('NAVEGADOR OK: tres escenas, cortes móviles, cambios laterales en ambos sentidos, imágenes cargadas y sin desbordamiento móvil')
+          PY
+      - name: Preservar publicación
+        if: always()
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p6-reencuentro-notas
+          path: ${{ runner.temp }}/p6-review
+          retention-days: 30
