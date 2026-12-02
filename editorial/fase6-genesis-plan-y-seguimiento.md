@@ -73,3 +73,7 @@ Se incorporan cuatro notas del editor en Gn 35:7, 35:8, 35:18 y 35:22, y se recu
 ## Revisión de Edom — 02/12/2026
 
 Se incorpora la nota literal del editor en Gn 36:3, número 215, sobre las discrepancias en las listas de las esposas de Esaú. Se reutilizan las referencias Ryle (1921) y Leupold (1942). El lote 03 reúne diez notas (206–215), incluida la de traspaso de kibrāh. Se conserva la distribución P1 sin nueva decisión gráfica ni montaje. Sin publicación.
+
+## Revisión de Venta — 02/12/2026
+
+Se incorporan cuatro notas literales del editor en Gn 37:5, 8 (una nota con dos llamadas), 37:11, 37:28 y 37:32, y se recupera la nota previamente aprobada en P3 sobre plata y siclo en 37:28. Numeración 216–220, cinco notas y seis llamadas independientes. Se reutiliza Bejon (2019a). El constructor admite varias notas en un mismo versículo y una nota común a varios versículos, con identificadores únicos y enlaces de retorno. Las propuestas de Gn 37:24 (Cisterna/Pozo) y 37:34 (Cilicio) siguen pendientes de aprobación literal, sin numerar. Se conserva la distribución P1. Sin publicación.
