@@ -74,7 +74,14 @@ def link_rendered(item,original,mentions,out,stats):
         stats['por_ficha'].setdefault(eid,[]).append(f"{item['chapter']}:{item['verse']}")
     for i,m in enumerate(mentions):
         if i in done:continue
-        if m.get('id'):stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':'sin_enlace_automatico_por_limite_marcado_solapamiento_o_voz_divina'})
+        if not m.get('id'):continue
+        a,b=m.get('start'),m.get('end')
+        reason='limite_marcado_o_literal'
+        if isinstance(a,int) and isinstance(b,int):
+            if any(a<y and b>x for x,y in ranges):reason='voz_divina_sin_excepcion_aprobada'
+            elif any(a<mentions[j]['end'] and b>mentions[j]['start'] for j in done):reason='solapamiento_con_enlace_prioritario'
+        if not (out/'apendices'/m['id']/'index.html').is_file():reason='destino_ausente'
+        stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':reason})
     return ''.join(render)
 def note_html(n,verse_routes=None):
     value=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',esc(n['texto']))
