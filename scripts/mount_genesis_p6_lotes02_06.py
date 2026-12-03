@@ -40,6 +40,22 @@ def main():
             img=tree(sheet)
             label='Seir y los horeos' if sheet=='horeos' else 'Árbol '+sheet
             return ('<a href="../../assets/genealogias/visor.html#lamina='+esc(sheet)+'"><img loading="lazy" src="../../assets/p6-montaje/'+esc(img)+'" alt="'+esc(label)+'"></a><figcaption>'+esc(label)+' · <a href="../../assets/genealogias/visor.html#lamina='+esc(sheet)+'">Visor genealógico</a></figcaption>','reutilizado')
+        if n==19 and typ=='genealogia_nueva':
+            # Esquema compacto de ascendencia común; no confundir a Mahalat con
+            # Basemat, cuya identificación se comenta en Gn 36:3.
+            relations=r['relaciones'];assert len(relations)==4
+            nodes={'onomastico/abraham':(330,45,'Abraham'),'onomastico/isaac':(160,145,'Isaac'),'onomastico/ismael':(500,145,'Ismael'),'onomastico/esau':(160,250,'Esaú'),'onomastico/mahalat-hija-de-ismael':(500,250,'Mahalat')}
+            svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" role="img" aria-labelledby="p6-tree-title p6-tree-desc"><title id="p6-tree-title">Esaú y Mahalat</title><desc id="p6-tree-desc">Abraham es padre de Isaac e Ismael; Isaac es padre de Esaú, e Ismael de Mahalat. Esaú y Mahalat se casan.</desc>']
+            for parent,child,reftext in relations:
+                x,y,_=nodes[parent];u,v,_=nodes[child]
+                svg.append(f'<path d="M{x},{y+24} V{(y+v)/2} H{u} V{v-24}" fill="none" stroke="#66766d" stroke-width="2"><title>{esc(reftext)}</title></path>')
+            svg.append('<path d="M245 250 H415" stroke="#95704e" stroke-width="2" stroke-dasharray="6 4"/><text x="330" y="239" font-size="16" text-anchor="middle" fill="#624b36">Matrimonio</text>')
+            for eid,(x,y,label) in nodes.items():
+                assert (out/'apendices'/eid/'index.html').is_file(),eid
+                svg.append(f'<a href="../../apendices/{esc(eid)}/index.html" data-entry="{esc(eid)}"><rect x="{x-85}" y="{y-24}" width="170" height="48" rx="8" fill="#f3efe6" stroke="#66766d"/><text x="{x}" y="{y+7}" font-size="22" text-anchor="middle" fill="#27392e">{esc(label)}</text></a>')
+            svg.append('</svg>')
+            # SVG inline: conserva enlaces a fichas, sin inventar una lámina del visor.
+            return (''.join(svg)+'<figcaption>Esaú y Mahalat: ascendencia común desde Abraham (Gn 25:12,19,25; 28:9). Línea discontinua: matrimonio. <a href="../../assets/genealogias/visor.html">Visor genealógico general</a></figcaption>','arbol_complementario_montado')
         if typ=='cronologia':
             assert len(r['pasos'])==6
             body='<figcaption><strong>'+esc(title)+'</strong></figcaption><ol class="p6-chronology">'
