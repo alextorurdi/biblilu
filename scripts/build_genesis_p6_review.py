@@ -107,6 +107,10 @@ def note_html(n,verse_routes=None):
             label=esc({'materiales/plata':'plata','medidas/siclo':'siclo'}[eid])
             assert label in value,(n['ref'],eid)
             value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
+        elif eid in ('objetos/cisterna','objetos/pozo','objetos/cilicio'):
+            label={'objetos/cisterna':'<strong>Cisterna</strong>','objetos/pozo':'<strong>Pozo</strong>','objetos/cilicio':'cilicio'}[eid]
+            assert label in value,(n['ref'],eid)
+            value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
         elif eid=='medidas/kibra':
             label=esc('kibrāh')
             assert label in value,(n['ref'],eid)
