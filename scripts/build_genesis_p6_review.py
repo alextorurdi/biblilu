@@ -69,11 +69,14 @@ def link_rendered(item,original,mentions,out,stats):
         stats['incidencias'].append({'ref':f"{item['chapter']}:{item['verse']}",'motivo':'reconstruccion_HTML_no_exacta','menciones':len(mentions)})
         return original
     stats['enlaces']+=len(done)
+    for i in done:
+        eid=mentions[i]['id']
+        stats['por_ficha'].setdefault(eid,[]).append(f"{item['chapter']}:{item['verse']}")
     for i,m in enumerate(mentions):
         if i in done:continue
         if m.get('id'):stats['incidencias'].append({'ref':m['ref'],'id':m['id'],'literal':m['literal'],'motivo':'sin_enlace_automatico_por_limite_marcado_solapamiento_o_voz_divina'})
     return ''.join(render)
-def note_html(n):
+def note_html(n,verse_routes=None):
     value=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',esc(n['texto']))
     value=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',value)
     citations={'bib-biblical-studies-press-2005-net':'Biblical Studies Press, 2005','bib-ryle-1921-genesis':'Ryle, 1921','bib-reyburn-fry-1997-genesis':'Reyburn & Fry, 1997','bib-skinner-1910-genesis':'Skinner, 1910','bib-selman-1980-comparative-customs':'Selman, 1980','bib-lange-1868-genesis':'Lange, 1868','bib-himbaza-2026-isaac-blesses':'Himbaza, 2026','bib-sarna-1989-genesis':'Sarna, 1989'}
@@ -101,6 +104,23 @@ def note_html(n):
             label=esc('kibrāh')
             assert label in value,(n['ref'],eid)
             value=value.replace(label,'<a href="'+href(eid)+'" class="term" data-entry="'+eid+'">'+label+'</a>',1)
+    # Enlaces de las citas explícitas a Génesis, sin tocar su literal ni anidar anchors.
+    if verse_routes:
+        tokens=re.split(r'(<[^>]+>)',value)
+        inside=False
+        for i,t in enumerate(tokens):
+            if t.startswith('<'):
+                if re.match(r'<a\b',t):inside=True
+                elif t=='</a>':inside=False
+                continue
+            if inside:continue
+            def cross(m):
+                c=int(m[1]);v=int(m[2] or 1)
+                route=verse_routes.get((c,v))
+                if not route:return m[0]
+                return '<a data-p6-crossref="gn-'+str(c)+'-'+str(v)+'" href="../'+esc(route)+'/index.html#gn-'+str(c)+'-'+str(v)+'">'+m[0]+'</a>'
+            tokens[i]=re.sub(r'\bGn\s+(\d{1,2})(?::(\d{1,2})(?:[–-]\d{1,2}(?::\d{1,2})?)?)?(?![\d:])',cross,t)
+        value=''.join(tokens)
     return value
 
 def integrate_p6_bibliography(out):
@@ -138,13 +158,25 @@ def main():
     explicit=collections.defaultdict(list)
     for scene in first.values():
         for r in scene.get('enlaces_explicitos',[]):explicit[tuple(map(int,r['ref'].split(':')))].append(r)
-    stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[],'por_versiculo':{},'menciones_resueltas':sum(map(len,mentions.values()))}
+    stats={'escenas':19,'versiculos':874,'lote_01':3,'versiculos_lote_01':109,'enlaces':0,'incidencias':[],'por_versiculo':{},'por_ficha':{},'menciones_resueltas':sum(map(len,mentions.values()))}
     approved=collections.defaultdict(list)
     for scene in first.values():
         for n in scene['notas']:
             if n.get('estado')!='literal_editor_aprobado':continue
             for r in [n['ref']]+n.get('refs_adicionales',[]):
                 approved[tuple(map(int,r.split(':')))].append(n)
+    # Rutas reales: las antiguas se leen del HTML copiado, las nuevas del catálogo.
+    verse_routes={}
+    for page in (out/'genesis').glob('*/index.html'):
+        for c,v in re.findall(r'id="gn-(\d+)-(\d+)"',page.read_text(encoding='utf-8')):
+            if int(c)<=24:verse_routes[(int(c),int(v))]=page.parent.name
+    scene_titles={s['ruta_p2']:s['titulo'] for s in scenes}
+    for scene in scenes:
+        begin=(scene['inicio']['capitulo'],scene['inicio']['versiculo'])
+        end=(scene['fin']['capitulo'],scene['fin']['versiculo'])
+        for point in expected:
+            if begin<=point<=end:verse_routes[point]=scene['ruta_p2']
+    assert all(point in verse_routes for point in expected)
     original=p2.rendered_text
     def render(item):
         body=original(item)
@@ -182,7 +214,7 @@ def main():
                 notes='<section class="section footnotes"><h2>Notas explicativas</h2><ol>'
                 for n in approved_notes:
                     num=str(n['numero'])
-                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n.get('ref_visible',n['ref']))+'. </span><span class="p6-note-text">'+note_html(n)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a>'+''.join(' <a href="#fnref-'+num+'-'+r.replace(':','-')+'" aria-label="Volver a Gn '+esc(r)+'">↩ Gn '+esc(r)+'</a>' for r in n.get('refs_adicionales',[]))+'</div></li>'
+                    notes+='<li id="fn-'+num+'"><b>'+num+'</b><div><span class="p6-note-ref">Gn '+esc(n.get('ref_visible',n['ref']))+'. </span><span class="p6-note-text">' +note_html(n,verse_routes)+'</span> <a href="#fnref-'+num+'" aria-label="Volver al versículo">↩</a>'+''.join(' <a href="#fnref-'+num+'-'+r.replace(':','-')+'" aria-label="Volver a Gn '+esc(r)+'">↩ Gn '+esc(r)+'</a>' for r in n.get('refs_adicionales',[]))+'</div></li>'
                 notes+='</ol></section>'
             for n in ([] if approved_notes else review['notas']):
                 notes+='<p><strong><a href="#gn-'+n['ref'].replace(':','-')+'">Gn '+esc(n['ref'])+'</a></strong> '+esc(n['texto'])
@@ -204,10 +236,35 @@ def main():
             resources+='</section>'
             page=page.replace('</article>',notes+'</article>',1).replace('</main>',resources+'</main>',1).replace('BORRADOR P2','BORRADOR P6 LOTE '+str(next(i for i,plan in enumerate(plans,1) if any(x['numero']==s['numero'] for x in plan['escenas']))).zfill(2))
         dest=out/'genesis'/s['ruta_p2']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding='utf-8')
+    # Referencias de retorno desde las fichas: únicamente versículos con enlace
+    # efectivo y las llamadas a fichas en notas aprobadas.
+    for review in first.values():
+        for n in review['notas']:
+            if n.get('estado')=='literal_editor_aprobado':
+                for eid in n.get('enlaces',[]):
+                    stats['por_ficha'].setdefault(eid,[]).append(n['ref'])
+    returns=0
+    for eid,rs in sorted(stats['por_ficha'].items()):
+        path=out/'apendices'/eid/'index.html'
+        assert path.is_file(),eid
+        text=path.read_text(encoding='utf-8')
+        groups=collections.defaultdict(list)
+        for c,v in sorted({tuple(map(int,r.split(':'))) for r in rs}):
+            groups[verse_routes[c,v]].append((c,v))
+        count=sum(map(len,groups.values()))
+        returns+=count
+        content='<details class="p6-backlinks"><summary>Referencias enlazadas en Génesis 25–50 ('+str(count)+')</summary>'
+        for route,points in groups.items():
+            content+='<p><strong>'+esc(scene_titles[route])+'</strong> · '+', '.join('<a data-p6-backref="gn-'+str(c)+'-'+str(v)+'" href="../../../genesis/'+esc(route)+'/index.html#gn-'+str(c)+'-'+str(v)+'">Gn '+str(c)+':'+str(v)+'</a>' for c,v in points)+'</p>'
+        content+='</details>'
+        assert '</main>' in text,eid
+        path.write_text(text.replace('</main>',content+'</main>',1),encoding='utf-8')
+    stats['fichas_con_retornos']=len(stats['por_ficha'])
+    stats['retornos']=returns
     (out/'genesis/index.html').write_text(p2.index_html(scenes,expected),encoding='utf-8')
     (out/'assets/p2-prose.css').write_text(p2.PROSE_CSS,encoding='utf-8')
     (root/'control-p6-lote01.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
     assert len(stats['por_versiculo'])==874
     assert stats['enlaces']==sum(stats['por_versiculo'].values())
-    print('P6_RESULTADO',json.dumps({k:v for k,v in stats.items() if k!='por_versiculo'},ensure_ascii=False),flush=True)
+    print('P6_RESULTADO',json.dumps({k:v for k,v in stats.items() if k not in ('por_versiculo','por_ficha')},ensure_ascii=False),flush=True)
 if __name__=='__main__':main()
