@@ -1,0 +1,809 @@
+{
+  "fase": "T1",
+  "fecha": "2026-12-04",
+  "estado": "cribado_lexico_no_validado",
+  "fuentes": [
+    "data/registro_maestro.json",
+    "data/genesis.json",
+    "data/genesis_1_24_bes.json"
+  ],
+  "metodo": "Nombre principal o variante registrada, sin sufijo entre paréntesis, comparación Unicode sin distinción de mayúsculas y con límites de palabras. Candidato si la forma aparece en BES y no en RVR60 del mismo versículo. No implica identidad, alta ni nueva referencia aprobada. No detecta variantes no registradas, flexiones no enumeradas ni entidades nuevas ajenas al registro; no sustituye revisión contextual.",
+  "totales": {
+    "formas": 565,
+    "candidatos": 71,
+    "ambiguos": 2,
+    "referencias": 67
+  },
+  "escenas": [
+    {
+      "escena": 1,
+      "titulo": "Creación",
+      "candidatos": 1
+    },
+    {
+      "escena": 2,
+      "titulo": "Paraíso",
+      "candidatos": 5
+    },
+    {
+      "escena": 3,
+      "titulo": "Crueldad",
+      "candidatos": 0
+    },
+    {
+      "escena": 4,
+      "titulo": "De Adán a Noé",
+      "candidatos": 0
+    },
+    {
+      "escena": 5,
+      "titulo": "Diluvio",
+      "candidatos": 3
+    },
+    {
+      "escena": 6,
+      "titulo": "Dispersión",
+      "candidatos": 1
+    },
+    {
+      "escena": 7,
+      "titulo": "Vanidad",
+      "candidatos": 0
+    },
+    {
+      "escena": 8,
+      "titulo": "De Noé a Abram",
+      "candidatos": 0
+    },
+    {
+      "escena": 9,
+      "titulo": "Viaje",
+      "candidatos": 6
+    },
+    {
+      "escena": 10,
+      "titulo": "Guerra",
+      "candidatos": 4
+    },
+    {
+      "escena": 11,
+      "titulo": "Promesas",
+      "candidatos": 6
+    },
+    {
+      "escena": 12,
+      "titulo": "Legado",
+      "candidatos": 9
+    },
+    {
+      "escena": 13,
+      "titulo": "Perdición",
+      "candidatos": 13
+    },
+    {
+      "escena": 14,
+      "titulo": "Cumplimiento",
+      "candidatos": 7
+    },
+    {
+      "escena": 15,
+      "titulo": "Familia",
+      "candidatos": 16
+    }
+  ],
+  "candidatos": [
+    {
+      "ref": "1:29",
+      "escena": 1,
+      "forma": "dan",
+      "ids": [
+        "lugares/dan",
+        "onomastico/dan",
+        "tribus/dan"
+      ],
+      "ambigua": true,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "2:9",
+      "escena": 2,
+      "forma": "árbol de la vida",
+      "ids": [
+        "animales/arbol-de-la-vida"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "2:12",
+      "escena": 2,
+      "forma": "piedra",
+      "ids": [
+        "materiales/piedra"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "2:14",
+      "escena": 2,
+      "forma": "tigris",
+      "ids": [
+        "lugares/hidekel"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "3:17",
+      "escena": 2,
+      "forma": "adán",
+      "ids": [
+        "onomastico/adan"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "3:21",
+      "escena": 2,
+      "forma": "adán",
+      "ids": [
+        "onomastico/adan"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "8:8",
+      "escena": 5,
+      "forma": "noé",
+      "ids": [
+        "onomastico/noe"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "8:9",
+      "escena": 5,
+      "forma": "noé",
+      "ids": [
+        "onomastico/noe"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "9:24",
+      "escena": 5,
+      "forma": "vino",
+      "ids": [
+        "materiales/vino"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "10:16",
+      "escena": 6,
+      "forma": "amorreos",
+      "ids": [
+        "tribus/amorreos"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "12:6",
+      "escena": 9,
+      "forma": "encina",
+      "ids": [
+        "animales/encina"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "12:8",
+      "escena": 9,
+      "forma": "betel",
+      "ids": [
+        "lugares/bet-el"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "12:14",
+      "escena": 9,
+      "forma": "sarai",
+      "ids": [
+        "onomastico/sara"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "12:15",
+      "escena": 9,
+      "forma": "sarai",
+      "ids": [
+        "onomastico/sara"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "12:16",
+      "escena": 9,
+      "forma": "faraón",
+      "ids": [
+        "onomastico/faraon"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "13:3",
+      "escena": 9,
+      "forma": "betel",
+      "ids": [
+        "lugares/bet-el"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "14:7",
+      "escena": 10,
+      "forma": "tamar",
+      "ids": [
+        "onomastico/tamar"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "14:7",
+      "escena": 10,
+      "forma": "amorreos",
+      "ids": [
+        "tribus/amorreos"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "14:15",
+      "escena": 10,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "14:17",
+      "escena": 10,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:2",
+      "escena": 11,
+      "forma": "damasco",
+      "ids": [
+        "lugares/damasco"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:5",
+      "escena": 11,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:6",
+      "escena": 11,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:8",
+      "escena": 11,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:10",
+      "escena": 11,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "15:16",
+      "escena": 11,
+      "forma": "amorreos",
+      "ids": [
+        "tribus/amorreos"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:4",
+      "escena": 12,
+      "forma": "abram",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:4",
+      "escena": 12,
+      "forma": "sarai",
+      "ids": [
+        "onomastico/sara"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:6",
+      "escena": 12,
+      "forma": "agar",
+      "ids": [
+        "onomastico/agar"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:7",
+      "escena": 12,
+      "forma": "sur",
+      "ids": [
+        "lugares/shur"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:7",
+      "escena": 12,
+      "forma": "agar",
+      "ids": [
+        "onomastico/agar"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:12",
+      "escena": 12,
+      "forma": "asno",
+      "ids": [
+        "animales/asno"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:13",
+      "escena": 12,
+      "forma": "agar",
+      "ids": [
+        "onomastico/agar"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "16:14",
+      "escena": 12,
+      "forma": "beer lahai roi",
+      "ids": [
+        "lugares/pozo-del-viviente-que-me-ve"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "17:17",
+      "escena": 12,
+      "forma": "luz",
+      "ids": [
+        "lugares/bet-el"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:1",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:2",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:8",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:9",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:25",
+      "escena": 13,
+      "forma": "misma",
+      "ids": [
+        "onomastico/misma"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:29",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:30",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:31",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "18:32",
+      "escena": 13,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "19:3",
+      "escena": 13,
+      "forma": "lot",
+      "ids": [
+        "onomastico/lot"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "19:16",
+      "escena": 13,
+      "forma": "lot",
+      "ids": [
+        "onomastico/lot"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "19:33",
+      "escena": 13,
+      "forma": "lot",
+      "ids": [
+        "onomastico/lot"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "19:35",
+      "escena": 13,
+      "forma": "lot",
+      "ids": [
+        "onomastico/lot"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "20:1",
+      "escena": 14,
+      "forma": "sur",
+      "ids": [
+        "lugares/shur"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "21:15",
+      "escena": 14,
+      "forma": "agar",
+      "ids": [
+        "onomastico/agar"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "21:19",
+      "escena": 14,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "21:23",
+      "escena": 14,
+      "forma": "misma",
+      "ids": [
+        "onomastico/misma"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "21:30",
+      "escena": 14,
+      "forma": "abraham",
+      "ids": [
+        "onomastico/abraham"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "22:24",
+      "escena": 14,
+      "forma": "nacor",
+      "ids": [
+        "onomastico/nacor-i",
+        "onomastico/nacor-ii"
+      ],
+      "ambigua": true,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "23:3",
+      "escena": 14,
+      "forma": "sara",
+      "ids": [
+        "onomastico/sara"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:13",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:14",
+      "escena": 15,
+      "forma": "agua",
+      "ids": [
+        "materiales/agua"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:16",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:22",
+      "escena": 15,
+      "forma": "anillo",
+      "ids": [
+        "objetos/anillo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:29",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:30",
+      "escena": 15,
+      "forma": "anillo",
+      "ids": [
+        "objetos/anillo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:30",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:31",
+      "escena": 15,
+      "forma": "labán",
+      "ids": [
+        "onomastico/laban"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:33",
+      "escena": 15,
+      "forma": "labán",
+      "ids": [
+        "onomastico/laban"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:42",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:43",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:45",
+      "escena": 15,
+      "forma": "pozo",
+      "ids": [
+        "objetos/pozo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:46",
+      "escena": 15,
+      "forma": "agua",
+      "ids": [
+        "materiales/agua"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:47",
+      "escena": 15,
+      "forma": "anillo",
+      "ids": [
+        "objetos/anillo"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:55",
+      "escena": 15,
+      "forma": "rebeca",
+      "ids": [
+        "onomastico/rebeca"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    },
+    {
+      "ref": "24:62",
+      "escena": 15,
+      "forma": "beer lahai roi",
+      "ids": [
+        "lugares/pozo-del-viviente-que-me-ve"
+      ],
+      "ambigua": false,
+      "estado": "candidata_no_validada"
+    }
+  ]
+}
