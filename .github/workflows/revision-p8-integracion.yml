@@ -2,7 +2,7 @@ name: P8 - validar revision consolidada sin publicar
 on:
   push:
     branches: [revision-p8-integracion-20261204]
-    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**']
+    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py']
   workflow_dispatch:
 permissions:
   contents: read
@@ -56,22 +56,46 @@ jobs:
                       response=page.goto(base+route,wait_until='load')
                       assert response.status==200,route
                       assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(width,route)
-                      for im in page.locator('img:visible').all():
-                          im.scroll_into_view_if_needed()
-                          im.evaluate('(e)=>e.decode().catch(()=>{})')
-                          assert im.evaluate('(e)=>e.complete && e.naturalWidth>0'),(route,im.get_attribute('src'))
+                      # Las imágenes laterales cambian de visibilidad al desplazarse.
+                      # Cargar y decodificar todos los elementos por identidad DOM, sin scroll.
+                      print(f'HTTP {width}px {route}',flush=True)
+                      images=page.evaluate("""async () => {
+                        const imgs=Array.from(document.images);
+                        for (const im of imgs) im.loading='eager';
+                        return Promise.all(imgs.map(async im => {
+                          let error=null, timer;
+                          try {
+                            await Promise.race([im.decode(),new Promise((_,reject)=>{
+                              timer=setTimeout(()=>reject(new Error('decode timeout')),15000);
+                            })]);
+                          } catch(e) { error=String(e); } finally { clearTimeout(timer); }
+                          return {src:im.currentSrc||im.src,ok:!error&&im.complete&&im.naturalWidth>0,error};
+                        }));
+                      }""")
+                      assert all(im['ok'] for im in images),(width,route,[im for im in images if not im['ok']])
                       if route in routes[:len(scenes)]:
                           refs += page.locator('[id^="gn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))')
                           notes += page.locator('[id^="fn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))')
                   assert len(refs)==len(set(refs))==1533,(width,len(refs))
                   assert len(notes)==len(set(notes))==264,(width,len(notes))
                   page.goto(base+'genesis/25-19/index.html')
+                  if width==1366:
+                      panel=page.locator('.p6-side-panel[data-start="gn-26-2"]')
+                      page.locator('.p6-side-panel[data-start="gn-25-19"]').wait_for(state='visible')
+                      page.locator('#gn-26-2').evaluate("(el)=>window.scrollTo(0,el.getBoundingClientRect().top+scrollY-80)")
+                      panel.wait_for(state='visible',timeout=5000)
+                      page.evaluate('window.scrollTo(0,0)')
+                      page.locator('.p6-side-panel[data-start="gn-25-19"]').wait_for(state='visible',timeout=5000)
+                  else:
+                      assert page.locator('.p6-side-panel:visible').count()==0
+                      assert page.locator('.p6-mobile:visible').count()==2
                   page.locator('a[data-entry]:visible').first.click()
-                  assert page.locator('#entry-dialog').is_visible()
+                  page.locator('#entry-dialog').wait_for(state='visible')
                   page.keyboard.press('Escape')
                   page.locator('.fn-marker:visible').first.click()
-                  assert page.locator('#note-dialog').is_visible()
+                  page.locator('#note-dialog').wait_for(state='visible')
                   page.goto(base+'assets/genealogias/visor.html')
+                  page.locator('#canvas [data-person]').first.wait_for(state='attached')
                   keys=page.locator('#sheet option').evaluate_all('(xs)=>xs.map(x=>x.value)')
                   assert len(keys)==21
                   for key in keys:
