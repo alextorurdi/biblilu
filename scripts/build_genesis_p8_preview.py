@@ -49,7 +49,7 @@ def correct_jericke(site):
 
 
 def correct_bib02(site):
-    """P8-BIB-02a–g: correcciones aprobadas el 04/12/2026."""
+    """P8-BIB-02a–m: correcciones aprobadas el 04/12/2026."""
     import html, re
     p=site/'bibliografia/index.html'
     original=p.read_text(encoding='utf-8')
@@ -57,6 +57,12 @@ def correct_bib02(site):
         url='https://doi.org/'+value
         return ' <a class="bib-external" href="'+url+'" rel="noopener noreferrer" target="_blank">'+url+'</a>'
     replacements={
+        'bib-brown-driver-briggs-1906-lexicon':('A Hebrew and English lexicon of the Old Testament</em>','A Hebrew and English lexicon of the Old Testament: With an appendix containing the Biblical Aramaic, based on the lexicon of William Gesenius as translated by Edward Robinson</em>',''),
+        'bib-koehler-l-baumgartner-1994-45':('(HALOT, 5 vols.)','(M. E. J. Richardson, trad. y ed.; HALOT, 5 vols.)',''),
+        'bib-jericke-2013-die-ortsangaben-im-buch-genesis':('Die Ortsangaben im Buch Genesis</em>','Die Ortsangaben im Buch Genesis: Ein historisch-topographischer und literarisch-topographischer Kommentar</em>',''),
+        'bib-van-wolde-2002-inna':('Van Wolde, E. (2002)','Van Wolde, E. J. (2002)',''),
+        'bib-riley-2014-the-hand-drum-and-israelite':('13</em>(1).','13</em>(1), 23–47.',''),
+        'bib-paz-2007-drums-women-and-goddesses-drumming':('Academic Press Fribourg.','Academic Press Fribourg; Vandenhoeck &amp; Ruprecht.',''),
         'bib-routledge-r-2015-51':('A tall story?','A tall story? Who were the Nephilim and how did they survive the flood?',doi('10.53751/001c.29386')),
         'bib-algaze-g-2013-38':('68–95','68–94',doi('10.4324/9780203096604.ch4')),
         'bib-day-2012-giants':('and the giants.','and the giants: Disputed points in the interpretation of Genesis 6:1–4.',''),
@@ -89,7 +95,7 @@ def correct_bib02(site):
         return [u for u in re.findall(r'href="([^"]+)"',s) if not u.startswith(('https://','http://'))]
     assert internal(original)==internal(result)
     p.write_text(result,encoding='utf-8')
-    print('P8-BIB-02a–g: 7 referencias corregidas, 3 DOI nuevos; anclas y enlaces internos conservados.')
+    print('P8-BIB-02a–m: 13 referencias corregidas, 3 DOI nuevos; anclas y enlaces internos conservados.')
 
 
 
