@@ -2,11 +2,10 @@ name: P8 - validar revision consolidada sin publicar
 on:
   push:
     branches: [revision-p8-integracion-20261204]
-    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py']
+    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py','scripts/build.py','scripts/build_genesis_p8_preview.py']
   workflow_dispatch:
 permissions:
-  contents: write
-  actions: read
+  contents: read
 jobs:
   revision:
     if: github.ref == 'refs/heads/revision-p8-integracion-20261204'
@@ -14,35 +13,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Recuperar la base oficial P6
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Reconstruir con generador oficial y base permanente
         run: |
-          test -f editorial/p8-genesis-25-50/manifest.json
-          archive=editorial/p8-genesis-25-50/base-p6
-          expected=e735e3f0bbcabf04c2458c92d3f8e490fff22c358d64d56eaf88004cc7faab3e
-          if test -f "$archive/base-p6.zip.part-aa"; then
-            cat "$archive"/base-p6.zip.part-* > "$RUNNER_TEMP/base-p6.zip"
-          else
-            gh api repos/${{ github.repository }}/actions/artifacts/15670431845/zip > "$RUNNER_TEMP/base-p6.zip"
-          fi
-          echo "$expected  $RUNNER_TEMP/base-p6.zip" | sha256sum -c -
-          python3 scripts/integrar_genesis_p8.py --base "$RUNNER_TEMP/base-p6.zip" --salida "$RUNNER_TEMP/p8-review"
-      - name: Conservar base P6 permanente en rama de revision
+          python3 scripts/build.py --genesis-p8-preview "$RUNNER_TEMP/p8-review"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Comprobar reproduccion exacta independiente
         run: |
-          test "$GITHUB_REF" = refs/heads/revision-p8-integracion-20261204
-          archive=editorial/p8-genesis-25-50/base-p6
-          if ! test -f "$archive/base-p6.zip.part-aa"; then
-            mkdir -p "$archive"
-            split -b 35m "$RUNNER_TEMP/base-p6.zip" "$archive/base-p6.zip.part-"
-            printf '%s\n' 'base-p6.zip.part-* -text' > "$archive/.gitattributes"
-            git add -- "$archive"
-            git -c user.name='BIBLILU revision bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'P8: conservar base P6 exacta verificada por SHA-256'
-            git push origin HEAD:refs/heads/revision-p8-integracion-20261204
-          fi
-      - name: Integrar catalogo cartografico comun
-        run: |
-          python3 scripts/armonizar_cartografia_p8.py "$RUNNER_TEMP/p8-review"
+          python3 scripts/build.py --genesis-p8-preview "$RUNNER_TEMP/p8-repeat"
+          diff -qr "$RUNNER_TEMP/p8-review" "$RUNNER_TEMP/p8-repeat"
       - name: Instalar navegador
         run: |
           python3 -m pip install playwright
