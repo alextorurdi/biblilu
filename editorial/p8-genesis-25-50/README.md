@@ -29,3 +29,12 @@ La prueba cartográfica pasó en https://github.com/alextorurdi/biblilu/actions/
 - Cerrar P8 cuando se hayan superado los controles pendientes. Preparar en P9 la integración de publicación controlada; no desplegar desde la rama de revisión.
 
 Main y docs/ permanecen intactos. No se ha publicado la revisión.
+
+## Avance documental adicional
+Se han inventariado individualmente las 222 referencias (inventario-cotejo-p8.json): 96 tienen algún registro de comprobación o localización y 126 quedan sin registro consolidado. De las 171 sin DOI, 45 cuentan con registro. No se suman los 18 cotejos P7 sin identificadores contrastados. Estos conteos no equivalen a certificar íntegramente los metadatos ni el respaldo textual de cada obra.
+
+- cotejo-notas-p6-20261204.json: las 35 fuentes citadas en las notas P6 tienen registro individual; 25 se han cotejado en esta sesión (6 identificaciones, 13 metadatos y 6 cotejos textuales selectivos), 10 remiten a controles previos.
+- cotejo-lexicos-lugares-20261204.json: 17 referencias adicionales, incluidos los siete artículos de Jericke y los principales léxicos. Se documenta propuesta de corregir la responsabilidad editorial de Ortsangaben der Bibel y uniformar fechas de actualización sin renumerar sufijos; no se ha aplicado.
+- Continuar con las 126 referencias sin registro consolidado y las reservas de metadatos/atribución consignadas en los registros. Mantener sin modificar las notas y referencias aprobadas hasta resolver las incidencias.
+
+No se ha cambiado el sitio ni la rama main en este avance documental. P8 continúa abierta.
