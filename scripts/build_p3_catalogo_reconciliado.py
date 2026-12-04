@@ -14,7 +14,7 @@ def key(x):
 def generate():
     raw=load("data/p3-extracciones-genesis-25-50.json")
     rules=load("data/p3-reconciliacion-genesis-25-50.json")
-    reg=load("data/registro_maestro.json")
+    reg=load("editorial/p9-genesis-25-50/historico/registro_maestro.json" if (ROOT/"editorial/p9-genesis-25-50/historico/registro_maestro.json").is_file() else "data/registro_maestro.json")
     historical={x["id"] for x in reg["entidades"]}
     entries={}
     for cat,items in raw["categorias"].items():
