@@ -12,7 +12,7 @@ def main():
     verses = read("data/genesis_25_50_bes.json")
     raw = read("data/p3-extracciones-genesis-25-50.json")
     rules = read("data/p3-reconciliacion-genesis-25-50.json")
-    registry = read("data/registro_maestro.json")
+    registry = read("editorial/p9-genesis-25-50/historico/registro_maestro.json" if (ROOT/"editorial/p9-genesis-25-50/historico/registro_maestro.json").is_file() else "data/registro_maestro.json")
     assert len(verses) == 874
     text = {f"Gn {v['chapter']}:{v['verse']}": v["text"] for v in verses}
     assert len(text) == 874
