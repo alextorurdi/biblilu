@@ -1,0 +1,36 @@
+name: T0 - recuperar fuente BES de Génesis 1–24
+on:
+  push:
+    branches: [genesis-transicion-bes2026]
+    paths:
+      - '.github/workflows/t0-importar-bes-genesis.yml'
+      - 'scripts/import_bes_genesis_t0.py'
+permissions:
+  contents: write
+concurrency:
+  group: t0-importar-bes-genesis
+  cancel-in-progress: false
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Comprobar rama y fuente protegida
+        run: |
+          test "$GITHUB_REF" = refs/heads/genesis-transicion-bes2026
+          git diff --exit-code a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0 HEAD -- docs/ data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/
+      - name: Descargar y cotejar
+        run: python3 scripts/import_bes_genesis_t0.py
+      - name: Guardar solo la fuente verificada en la rama de trabajo
+        run: |
+          git add -- data/genesis_1_24_bes.json editorial/procedencia-bes-genesis-1-24.json
+          git diff --cached --exit-code -- docs/ data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "T0: importar 659 versículos BES verificados, sin publicar"
+            git push origin HEAD:refs/heads/genesis-transicion-bes2026
+          fi

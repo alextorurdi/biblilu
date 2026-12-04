@@ -25,7 +25,7 @@
     "archivo": "02-GENspabes.usfm",
     "sha256_esperado_p2": "45c412d35fd1cbcf51ad4405ed0c3dea840cb7db39b157c0bbebd244fe51c578",
     "sha256_nueva_descarga": null,
-    "estado": "Fuente identificada; descarga directa fallida por DNS; no afirmar identidad hasta comprobar hash o cotejo literal Gn 25–50"
+    "estado": "Descarga local fallida por DNS; se prepara acción de importación restringida a la rama de transición."
   },
   "inventario": {
     "escenas": [
@@ -495,6 +495,158 @@
           "source_label": "2-1"
         }
       ]
+    },
+    "auditoria_html": {
+      "base": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
+      "estado": "superada",
+      "alcance": "IDs y href/src estáticos; existencia de rutas en árbol Git y anclajes locales; no se probaron anclajes de otras páginas ni navegador",
+      "versiculos": 659,
+      "notas": 153,
+      "llamadas_notas": 153,
+      "anclajes_historicos": 112,
+      "enlaces_href": 2172,
+      "enlaces_apendices": 930,
+      "referencias_src": 114,
+      "rutas_ausentes": 0,
+      "anclas_locales_ausentes": 0,
+      "ids_duplicados": 0,
+      "escenas": [
+        {
+          "escena": 1,
+          "versiculos": 34,
+          "notas": 8,
+          "anclas_historicas": 31,
+          "enlaces_apendices": 1,
+          "href": 71,
+          "src": 3
+        },
+        {
+          "escena": 2,
+          "versiculos": 46,
+          "notas": 14,
+          "anclas_historicas": 25,
+          "enlaces_apendices": 38,
+          "href": 132,
+          "src": 7
+        },
+        {
+          "escena": 3,
+          "versiculos": 24,
+          "notas": 17,
+          "anclas_historicas": 24,
+          "enlaces_apendices": 56,
+          "href": 129,
+          "src": 7
+        },
+        {
+          "escena": 4,
+          "versiculos": 34,
+          "notas": 14,
+          "anclas_historicas": 32,
+          "enlaces_apendices": 62,
+          "href": 140,
+          "src": 4
+        },
+        {
+          "escena": 5,
+          "versiculos": 97,
+          "notas": 14,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 67,
+          "href": 220,
+          "src": 11
+        },
+        {
+          "escena": 6,
+          "versiculos": 32,
+          "notas": 9,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 135,
+          "href": 202,
+          "src": 10
+        },
+        {
+          "escena": 7,
+          "versiculos": 9,
+          "notas": 2,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 8,
+          "href": 37,
+          "src": 3
+        },
+        {
+          "escena": 8,
+          "versiculos": 23,
+          "notas": 3,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 5,
+          "href": 50,
+          "src": 5
+        },
+        {
+          "escena": 9,
+          "versiculos": 38,
+          "notas": 12,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 72,
+          "href": 152,
+          "src": 8
+        },
+        {
+          "escena": 10,
+          "versiculos": 24,
+          "notas": 10,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 54,
+          "href": 115,
+          "src": 8
+        },
+        {
+          "escena": 11,
+          "versiculos": 21,
+          "notas": 7,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 21,
+          "href": 71,
+          "src": 5
+        },
+        {
+          "escena": 12,
+          "versiculos": 43,
+          "notas": 11,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 69,
+          "href": 152,
+          "src": 8
+        },
+        {
+          "escena": 13,
+          "versiculos": 71,
+          "notas": 9,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 78,
+          "href": 184,
+          "src": 8
+        },
+        {
+          "escena": 14,
+          "versiculos": 96,
+          "notas": 14,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 180,
+          "href": 327,
+          "src": 14
+        },
+        {
+          "escena": 15,
+          "versiculos": 67,
+          "notas": 9,
+          "anclas_historicas": 0,
+          "enlaces_apendices": 84,
+          "href": 190,
+          "src": 13
+        }
+      ]
     }
   },
   "preservacion": {
@@ -831,9 +983,8 @@
     }
   ],
   "pendientes": [
-    "Descargar paquete oficial y registrar SHA-256; si difiere, cotejar los 874 versículos de Gn 25–50 antes de resolver.",
-    "Extraer y verificar 659 referencias BES; almacenar como fuente separada, sin alterar data/genesis.json.",
-    "Completar inventario de enlaces por página y cotejar anclas y notas reales; el inventario actual proviene del registro P9.",
+    "Descargar paquete oficial y verificar SHA-256 y 874 textos BES aprobados.",
+    "Extraer y verificar 659 referencias BES en archivo independiente.",
     "PA-01: confirmar fuente y base antes de T1."
   ]
 }
