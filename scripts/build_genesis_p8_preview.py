@@ -47,6 +47,47 @@ def correct_jericke(site):
     print('P8-BIB-01: 7 referencias de Jericke corregidas; 222 referencias e identificadores conservados.')
 
 
+
+def correct_bib02(site):
+    """P8-BIB-02a–d: correcciones aprobadas el 04/12/2026."""
+    import html, re
+    p=site/'bibliografia/index.html'
+    original=p.read_text(encoding='utf-8')
+    def doi(value):
+        url='https://doi.org/'+value
+        return ' <a class="bib-external" href="'+url+'" rel="noopener noreferrer" target="_blank">'+url+'</a>'
+    replacements={
+        'bib-algaze-g-2013-38':('68–95','68–94',doi('10.4324/9780203096604.ch4')),
+        'bib-day-2012-giants':('and the giants.','and the giants: Disputed points in the interpretation of Genesis 6:1–4.',''),
+        'bib-emerton-1975-some-problems-in-genesis-xxxviii':('25</em>, 338–361.','25</em>(2), 338–361.',doi('10.2307/1516950')),
+        'bib-elliger-1997-biblia-hebraica-stuttgartensia-5-ed':('(5.ª ed. corregida)','(A. Schenker, responsable de la 5.ª ed. corregida)',''),
+    }
+    seen=set()
+    def replace(m):
+        block=m[0]
+        id=re.search(r' id="([^"]+)"',block)[1]
+        if id not in replacements: return block
+        old,new,extra=replacements[id]
+        ref=re.search(r'<p class="bib-reference">([\s\S]*?)</p>',block)
+        assert ref and ref[1].count(old)==1,id
+        body=ref[1].replace(old,new,1)+extra
+        block=block[:ref.start(1)]+body+block[ref.end(1):]
+        plain=html.unescape(re.sub(r'<[^>]+>','',body)).lower()
+        block,n=re.subn(r'data-search="[^"]*"',lambda _: 'data-search="'+html.escape(plain,quote=True)+'"',block)
+        assert n==1,id
+        seen.add(id)
+        return block
+    result=re.sub(r'<article class="bib-item"[^>]*>[\s\S]*?</article>',replace,original)
+    assert seen==set(replacements)
+    assert re.findall(r'\bid="([^"]+)"',original)==re.findall(r'\bid="([^"]+)"',result)
+    assert len(re.findall(r'<article class="bib-item"',result))==222
+    def internal(s):
+        return [u for u in re.findall(r'href="([^"]+)"',s) if not u.startswith(('https://','http://'))]
+    assert internal(original)==internal(result)
+    p.write_text(result,encoding='utf-8')
+    print('P8-BIB-02a–d: 4 referencias corregidas, 2 DOI nuevos; anclas y enlaces internos conservados.')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--genesis-p8-preview',required=True,type=Path,metavar='SALIDA')
@@ -68,6 +109,7 @@ def main():
         build(base,PACKAGE,site)
         apply(site)
         correct_jericke(site)
+        correct_bib02(site)
         original=json.loads((PACKAGE/'manifest.json').read_text(encoding='utf-8'))['final']
         final=inventory(site)
         assert set(final)==set(original),'No añadir ni eliminar archivos en armonización'
