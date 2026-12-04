@@ -2,10 +2,10 @@ name: P8 - validar revision consolidada sin publicar
 on:
   push:
     branches: [revision-p8-integracion-20261204]
-    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py']
+    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   revision:
@@ -19,8 +19,30 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           test -f editorial/p8-genesis-25-50/manifest.json
-          gh api repos/${{ github.repository }}/actions/artifacts/15670431845/zip > "$RUNNER_TEMP/base-p6.zip"
+          archive=editorial/p8-genesis-25-50/base-p6
+          expected=e735e3f0bbcabf04c2458c92d3f8e490fff22c358d64d56eaf88004cc7faab3e
+          if test -f "$archive/base-p6.zip.part-aa"; then
+            cat "$archive"/base-p6.zip.part-* > "$RUNNER_TEMP/base-p6.zip"
+          else
+            gh api repos/${{ github.repository }}/actions/artifacts/15670431845/zip > "$RUNNER_TEMP/base-p6.zip"
+          fi
+          echo "$expected  $RUNNER_TEMP/base-p6.zip" | sha256sum -c -
           python3 scripts/integrar_genesis_p8.py --base "$RUNNER_TEMP/base-p6.zip" --salida "$RUNNER_TEMP/p8-review"
+      - name: Conservar base P6 permanente en rama de revision
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-p8-integracion-20261204
+          archive=editorial/p8-genesis-25-50/base-p6
+          if ! test -f "$archive/base-p6.zip.part-aa"; then
+            mkdir -p "$archive"
+            split -b 35m "$RUNNER_TEMP/base-p6.zip" "$archive/base-p6.zip.part-"
+            printf '%s\n' 'base-p6.zip.part-* -text' > "$archive/.gitattributes"
+            git add -- "$archive"
+            git -c user.name='BIBLILU revision bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'P8: conservar base P6 exacta verificada por SHA-256'
+            git push origin HEAD:refs/heads/revision-p8-integracion-20261204
+          fi
+      - name: Integrar catalogo cartografico comun
+        run: |
+          python3 scripts/armonizar_cartografia_p8.py "$RUNNER_TEMP/p8-review"
       - name: Instalar navegador
         run: |
           python3 -m pip install playwright
@@ -94,6 +116,19 @@ jobs:
                   page.keyboard.press('Escape')
                   page.locator('.fn-marker:visible').first.click()
                   page.locator('#note-dialog').wait_for(state='visible')
+                  page.goto(base+'apendices/mapas/index.html')
+                  page.wait_for_function("document.querySelectorAll('#map-select option').length === 25")
+                  for key in ['p6-17-3','p6-19-1','p6-22-1','p6-23-1','p6-24-2','p6-25-1','p6-26-1','p6-27-2','p6-30-7','p6-31-10']:
+                      page.locator('#map-select').select_option(key)
+                      page.wait_for_function("(key)=>document.querySelector('#map-canvas').shadowRoot?.querySelector('image')?.getAttribute('href')?.endsWith(key.replace('p6-','')+'.webp')",arg=key)
+                      assert page.locator('#map-caption a').count()>=3,key
+                  page.locator('#map-search').fill('Rehobot')
+                  assert 'Isaac' in page.locator('#map-results').inner_text()
+                  page.locator('#map-results a').filter(has_text='Isaac').first.click()
+                  page.wait_for_function("document.querySelector('#map-status').textContent.includes('Mapa ilustrado')")
+                  assert page.locator('#map-caption a').filter(has_text='Rehobot').count()==1
+                  page.locator('#map-in').click()
+                  page.locator('#map-reset').click()
                   page.goto(base+'assets/genealogias/visor.html')
                   page.locator('#canvas [data-person]').first.wait_for(state='attached')
                   keys=page.locator('#sheet option').evaluate_all('(xs)=>xs.map(x=>x.value)')
@@ -106,7 +141,7 @@ jobs:
                   page.close()
               browser.close()
           assert not errors,errors
-          print('P8 HTTP: 34 escenas, 1533 versículos, 264 notas, 13 artículos, 21 vistas genealógicas; escritorio y móvil.')
+          print('P8 HTTP: 34 escenas, 1533 versículos, 264 notas, 13 artículos, 25 mapas, 21 vistas genealógicas; escritorio y móvil.')
           PY
       - uses: actions/upload-artifact@v4
         with:
