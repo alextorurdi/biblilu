@@ -18,7 +18,8 @@ import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
 BES = ROOT/"data/genesis_25_50_bes.json"
-REGISTRY = ROOT/"data/registro_maestro.json"
+REGISTRY = ROOT/"editorial/p9-genesis-25-50/historico/registro_maestro.json"
+if not REGISTRY.is_file(): REGISTRY = ROOT/"data/registro_maestro.json"
 EXTRACTIONS = ROOT/"data/p3-extracciones-genesis-25-50.json"
 SUMMARY = ROOT/"editorial/p3-resumen-genesis-25-50.json"
 CATEGORIES = ["onomastico","lugares","animales","materiales","tribus","objetos","instrumentos","medidas"]

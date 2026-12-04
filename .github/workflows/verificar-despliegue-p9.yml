@@ -45,10 +45,16 @@ jobs:
                       assert r and r.status==200,path
                       assert page.locator('body').is_visible(),path
                       assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),(width,path)
-                      for img in page.locator('img:visible').all():
-                          img.scroll_into_view_if_needed()
-                          img.evaluate("el=>el.decode().catch(()=>{})")
-                          assert img.evaluate('el=>el.naturalWidth>0'),(path,img.get_attribute('src'))
+                      # Las imágenes laterales cambian con el scroll. Fijar referencias
+                      # a los elementos, cargar sus recursos sin desplazarse ni alterar su visibilidad.
+                      images=page.locator('img[src]').evaluate_all("""async nodes => {
+                        return await Promise.all(nodes.map(async el => {
+                          el.loading='eager';
+                          try { await el.decode(); } catch (_) {}
+                          return {src:el.getAttribute('src'),ok:el.naturalWidth>0};
+                        }));
+                      }""")
+                      assert all(img['ok'] for img in images),(path,[img for img in images if not img['ok']])
                       print('P9 PUBLICO',width,path,flush=True)
                   page.goto(base+'genesis/24/index.html')
                   page.locator('.chapter-nav a[href="../25/index.html"]').click()

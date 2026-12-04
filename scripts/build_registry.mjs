@@ -2,10 +2,15 @@
  * Uso: node scripts/build_registry.mjs [--check]
  * No modifica fichas ni páginas publicadas; reconstituye el registro desde las fuentes.
  */
-import {readFileSync,writeFileSync} from "node:fs";
+import {readFileSync,writeFileSync,existsSync} from "node:fs";
+import {spawnSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 import {dirname,resolve} from "node:path";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+if(existsSync(resolve(ROOT,"editorial/p9-genesis-25-50/release-manifest.json"))){
+  const r=spawnSync("python3",[resolve(ROOT,"scripts/build.py"),...(process.argv.includes("--check")?["--check"]:[])],{stdio:"inherit"});
+  process.exit(r.status??1);
+}
 const FILES=[
   "data/entries.json",
   "data/materiales_revision.json",

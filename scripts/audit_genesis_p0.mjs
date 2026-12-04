@@ -2,9 +2,14 @@
  * node scripts/audit_genesis_p0.mjs [--write|--check]
  */
 import {readFileSync,writeFileSync,existsSync} from "node:fs";
+import {spawnSync} from "node:child_process";
 import {resolve,dirname,join} from "node:path";
 import {fileURLToPath} from "node:url";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+if(existsSync(resolve(ROOT,"editorial/p9-genesis-25-50/release-manifest.json"))){
+ const r=spawnSync("python3",[resolve(ROOT,"scripts/build.py"),...(process.argv.includes("--write")?[]:["--check"])],{stdio:"inherit"});
+ process.exit(r.status??1);
+}
 const p=x=>resolve(ROOT,x);
 const read=x=>readFileSync(p(x),"utf8");
 const j=x=>JSON.parse(read(x));

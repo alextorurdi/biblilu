@@ -1,0 +1,22 @@
+name: P9 - comprobar conservacion de controles historicos
+on:
+  push:
+    branches: [p9-controles-historicos-20261204]
+    paths: ['.github/workflows/control-historico-p9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 scripts/extract_genesis_p3.py --check
+          python3 scripts/check_p3_reconciliacion.py
+          python3 scripts/check_p3_cobertura_lexica.py
+          python3 scripts/build_p3_catalogo_reconciliado.py --check
+          python3 scripts/test_p3_onomastico_approved.py
+          node scripts/build_registry.mjs --check
+          node scripts/audit_genesis_p0.mjs --check
+          git diff --exit-code -- docs/ data/ editorial/
