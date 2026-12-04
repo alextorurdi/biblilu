@@ -1,0 +1,76 @@
+name: P9 - verificar despliegue publico de Genesis
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/verificar-despliegue-p9.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  verificar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirmar fuente de Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}; print("Pages:",p["html_url"],p["status"],p["source"])'
+      - name: Contrastar todas las paginas publicas con el manifiesto
+        run: python3 scripts/verify_genesis_p9_deployed.py https://alextorurdi.github.io/biblilu/ "$RUNNER_TEMP/p9-http-publico.json"
+      - name: Instalar Chromium
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Verificar presentacion publica en escritorio y movil
+        run: |
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          base='https://alextorurdi.github.io/biblilu/'
+          paths=['index.html','genesis/index.html','genesis/24/index.html','genesis/25/index.html','genesis/25-19/index.html','genesis/27-41/index.html','genesis/50/index.html','bibliografia/index.html','apendices/index.html','apendices/onomastico/tiras/index.html','apendices/mapas/index.html','apendices/genealogias/index.html','articulos/index.html','sobre/index.html']
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              for width in (1366,390):
+                  page=browser.new_page(viewport={'width':width,'height':900})
+                  errors=[]
+                  page.on('pageerror',lambda e: errors.append(str(e)))
+                  for path in paths:
+                      r=page.goto(base+path,wait_until='networkidle',timeout=60000)
+                      assert r and r.status==200,path
+                      assert page.locator('body').is_visible(),path
+                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),(width,path)
+                      for img in page.locator('img:visible').all():
+                          img.scroll_into_view_if_needed()
+                          img.evaluate("el=>el.decode().catch(()=>{})")
+                          assert img.evaluate('el=>el.naturalWidth>0'),(path,img.get_attribute('src'))
+                      print('P9 PUBLICO',width,path,flush=True)
+                  page.goto(base+'genesis/24/index.html')
+                  page.locator('.chapter-nav a[href="../25/index.html"]').click()
+                  assert page.locator('h1').inner_text()=='De Abraham a Isaac'
+                  assert page.locator('#chapter-select option').count()==34
+                  assert 'BES' in page.locator('.subtitle').inner_text()
+                  page.goto(base+'genesis/10/index.html')
+                  page.locator('a[data-entry="onomastico/tiras"]:visible').first.click()
+                  page.locator('#entry-dialog').wait_for(state='visible')
+                  assert 'Billigmeier (1977, p. 9)' in page.locator('#dialog-content').inner_text()
+                  page.goto(base+'bibliografia/index.html')
+                  assert page.locator('.bib-item').count()==222
+                  page.locator('#bibliography-search').fill('Billigmeier')
+                  assert page.locator('.bib-item:visible').count()==1
+                  assert not errors,errors
+                  page.close()
+              browser.close()
+          print('P9 NAVEGADOR PUBLICO: pruebas superadas a 1366 y 390 px')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p9-verificacion-publica
+          path: ${{ runner.temp }}/p9-http-publico.json
+          retention-days: 30
