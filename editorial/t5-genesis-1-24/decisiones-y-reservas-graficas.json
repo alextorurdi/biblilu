@@ -1,7 +1,7 @@
 {
   "fase": "T5",
   "fecha": "2026-12-04",
-  "estado": "rotulos_y_catalogo_candidatos_preparados",
+  "estado": "PA04a_aprobada_integracion_grafica_en_curso",
   "fuentes": [
     "editorial/t1-genesis-1-24/cierre-t1.json",
     "editorial/t5-genesis-1-24/inventario-diseno-historico.json",
@@ -22,17 +22,6 @@
   ],
   "catalogo": "editorial/t5-genesis-1-24/recursos/catalogo-mapas-candidato.json",
   "criterio": "Sólo rótulos visibles y metadatos de accesibilidad; IDs canónicos, parentescos y geometría preservados. El-Parán sustituye el destino del marcador de Parán en Guerra y se indica con interrogante y color de hipótesis. No se asignan coordenadas nuevas.",
-  "decision_pendiente": {
-    "id": "PA-04a",
-    "referencia": "Gn 10:14",
-    "problema": "BES sitúa la frase de procedencia filistea al final de la enumeración; la lámina 04 conserva Casluhim→Filisteos, coherente con el orden del texto masorético, que inserta la frase antes de Caftorim. Am 9:7 y Jer 47:4 relacionan a los filisteos con Caftor.",
-    "recomendacion": "Conservar la relación de la lámina 04 según texto masorético y explicar la discrepancia de traducción y procedencia en nota T6; no cambiar arista por mera cercanía sintáctica en BES.",
-    "alternativa": "Representar procedencia como relación discutida, con leyenda textual; requiere rediseño y aprobación.",
-    "fuentes": [
-      "https://tips.translation.bible/es/story/translation-commentary-on-genesis-1013-1014/",
-      "https://www.sefaria.org/Genesis.10?lang=he-en&layout=heLeft&sidebarLang=all"
-    ]
-  },
   "reservas": [
     {
       "id": "T5-GEO-01",
@@ -55,5 +44,28 @@
     "Control de SVG, catálogo cartográfico y navegación en navegador; inspección visual real.",
     "Ajustar registro maestro candidato con asociaciones cartográficas finales."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "decision_aprobada": {
+    "id": "PA-04a",
+    "referencia": "Gn 10:14",
+    "problema": "BES sitúa la frase de procedencia filistea al final de la enumeración; la lámina 04 conserva Casluhim→Filisteos, coherente con el orden del texto masorético, que inserta la frase antes de Caftorim. Am 9:7 y Jer 47:4 relacionan a los filisteos con Caftor.",
+    "recomendacion": "Conservar la relación de la lámina 04 según texto masorético y explicar la discrepancia de traducción y procedencia en nota T6; no cambiar arista por mera cercanía sintáctica en BES.",
+    "alternativa": "Representar procedencia como relación discutida, con leyenda textual; requiere rediseño y aprobación.",
+    "fuentes": [
+      "https://tips.translation.bible/es/story/translation-commentary-on-genesis-1013-1014/",
+      "https://www.sefaria.org/Genesis.10?lang=he-en&layout=heLeft&sidebarLang=all"
+    ],
+    "estado": "aprobada",
+    "opcion": "A",
+    "fecha": "2026-12-04",
+    "decision": "Conservar Casluhim→Filisteos en lámina 04 y explicar la discrepancia en T6.",
+    "aprobacion_literal": "Apruebo PA-04a, opción A. Registra la decisión y continúa con T5."
+  },
+  "traspaso_T6": [
+    {
+      "id": "PA-04a",
+      "ref": "10:14",
+      "accion": "Redactar nota sobre el orden de la frase hebrea, la redacción BES y la procedencia de Caftor en Am 9:7 y Jer 47:4. Conservar la relación de lámina 04."
+    }
+  ]
 }
