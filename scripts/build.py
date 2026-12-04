@@ -2,6 +2,10 @@
 # La ejecución sin argumentos conserva íntegramente el generador histórico.
 if __name__ == '__main__':
  import sys
+ if '--genesis-p9-candidate' in sys.argv[1:]:
+  from build_genesis_p9 import main as _candidate_main
+  _candidate_main()
+  raise SystemExit(0)
  if '--genesis-p8-preview' in sys.argv[1:]:
   from build_genesis_p8_preview import main as _preview_main
   _preview_main()
