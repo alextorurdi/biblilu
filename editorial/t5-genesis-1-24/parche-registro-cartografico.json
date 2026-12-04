@@ -1,0 +1,233 @@
+{
+  "fase": "T5",
+  "fecha": "2026-12-04",
+  "estado": "parche_cartografico_candidato",
+  "fuentes": [
+    {
+      "path": "editorial/t4-genesis-1-24/candidato/registro_maestro.json",
+      "sha": "e3ccf0a6eed865ca4e89db450fa51b100f082c04"
+    },
+    {
+      "path": "editorial/t5-genesis-1-24/recursos/catalogo-mapas-candidato.json",
+      "sha": "6489acd90dce66dfcc4e8dc39fa5c0284af3bd06"
+    }
+  ],
+  "criterio": "Actualización por ID estable; no añadir coordenadas. El-Parán sustituye el destino de Guerra; Parán conserva ficha propia. No convertir relaciones contextuales en puntos.",
+  "cambios": [
+    {
+      "id": "lugares/astarot-carnaim",
+      "antes": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Astarot-carnaim (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Astarot Karnaim (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/bet-el",
+      "antes": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Bet-el"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Bet-el"
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Bet-el"
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Betel"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Betel"
+        }
+      ]
+    },
+    {
+      "id": "lugares/el-paran",
+      "antes": [],
+      "despues": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "El-Parán (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "antes": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Hazezontamar (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Hazezon-tamar (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/hoba",
+      "antes": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hobá (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hoba (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/moriah",
+      "antes": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Moriah (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Moria (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/paran",
+      "antes": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Parán"
+        }
+      ],
+      "despues": []
+    },
+    {
+      "id": "lugares/save",
+      "antes": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save-quiriataim (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "antes": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save-quiriataim (?)"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        }
+      ]
+    },
+    {
+      "id": "lugares/shur",
+      "antes": [
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "SHUR"
+        }
+      ],
+      "despues": [
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "SUR"
+        }
+      ]
+    }
+  ],
+  "relaciones_contextuales": [
+    {
+      "id": "lugares/encina-de-more",
+      "mapa": "viaje-1",
+      "referencia": "Siquem",
+      "tipo": "entorno",
+      "texto": "La encina de More se sitúa en las proximidades de Siquem (Gn 12:6). Su ubicación exacta es desconocida; el rótulo Siquem no identifica el árbol.",
+      "representacion": "Referencia explicativa en ficha y pie del mapa; no asociar la ficha al mismo punto sin distinguir el carácter contextual."
+    }
+  ],
+  "pendiente": [
+    {
+      "id": "lugares/montes-de-ararat",
+      "representacion": "Mapa regional de tierras altas de Armenia y Urartu; no cumbre ni coordenada del arca. Pendiente base cartográfica adecuada y fuente regional."
+    }
+  ],
+  "publicacion": false
+}
