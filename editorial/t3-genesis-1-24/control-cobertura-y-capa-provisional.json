@@ -1,12 +1,13 @@
 {
   "fase": "T3",
   "fecha": "2026-12-04",
-  "estado": "PA02b_aprobada_pendiente_PA02a_y_reconciliacion_barrido_anterior",
+  "estado": "PA02_resuelta_capa_validada_con_alta_T4_pendiente_integracion",
   "fuentes": [
     "data/registro_maestro.json",
     "data/genesis_1_24_bes.json",
     "editorial/t3-genesis-1-24/ampliacion-lexica.json",
-    "editorial/t3-genesis-1-24/control-contextual-y-pa02.json"
+    "editorial/t3-genesis-1-24/control-contextual-y-pa02.json",
+    "editorial/t4-genesis-1-24/altas-aprobadas.json"
   ],
   "metodo": "Nombres, títulos sin etimología, variantes, slugs, flexiones mecánicas de categorías no onomásticas ni geográficas, candidatos T3 y términos de enlaces previos. Normalización minúsculas sin diacríticos, coincidencia de palabra completa, exclusión de intervalos ya cubiertos. Clasificación contextual por forma y referencias. Índices UTF-16.",
   "limitacion": "El barrido previo de 244 coincidencias se mencionó en conversación, pero no consta su listado ni algoritmo en los archivos T3 disponibles. Este barrido independiente no se presenta como reconciliación de esas 244.",
@@ -17,13 +18,14 @@
     "coincidencias_sin_cubrir": 114,
     "decisiones": {
       "rechazar": 107,
-      "reservar": 4,
-      "aceptar": 3
+      "reservar": 3,
+      "aceptar": 3,
+      "cubierto_por_otro_enlace": 1
     },
-    "enlaces_provisionales": 1195,
+    "enlaces_provisionales": 1196,
     "categorias": {
       "materiales": 99,
-      "lugares": 169,
+      "lugares": 170,
       "animales": 81,
       "onomastico": 713,
       "objetos": 77,
@@ -31,7 +33,7 @@
       "medidas": 11,
       "tribus": 43
     },
-    "ids_distintos": 285,
+    "ids_distintos": 286,
     "referencias": 504,
     "versiculos_fuente": 659,
     "errores": 0
@@ -718,8 +720,9 @@
       "ids": [
         "lugares/paran"
       ],
-      "decision": "reservar",
-      "motivo": "PA-02a: El-Parán; no asimilar a región Parán."
+      "decision": "cubierto_por_otro_enlace",
+      "motivo": "PA-02a aprobada: ancla completa El-Parán, no Parán aislado.",
+      "destino": "lugares/el-paran"
     },
     {
       "ref": "14:10",
@@ -1326,6 +1329,15 @@
       "fin": 72,
       "termino": "ángel",
       "origen": "PA-02b_aprobada"
+    },
+    {
+      "ref": "14:6",
+      "escena": 10,
+      "id": "lugares/el-paran",
+      "inicio": 79,
+      "fin": 87,
+      "termino": "El-Parán",
+      "origen": "PA-02a_aprobada_T4"
     }
   ],
   "decisiones_PA02": [
@@ -1340,7 +1352,12 @@
         "B": "Enlazar a Parán como referencia contextual a la región; ampliar la ficha distinguiendo topónimo y región."
       },
       "recomendacion": "A",
-      "motivo": "La ficha actual de Parán describe una región desértica. BES nombra El-Parán como punto de la campaña, no como sinónimo demostrado."
+      "motivo": "La ficha actual de Parán describe una región desértica. BES nombra El-Parán como punto de la campaña, no como sinónimo demostrado.",
+      "estado": "aprobada",
+      "opcion_aprobada": "A",
+      "fecha_aprobacion": "2026-12-04",
+      "decision": "Crear ficha independiente El-Parán; relación con Parán sin identidad. Alta registrada en T4.",
+      "destino": "lugares/el-paran"
     },
     {
       "id": "PA-02b",
@@ -1460,7 +1477,7 @@
     }
   ],
   "publicacion": false,
-  "control_capa": "La capa de anotaciones queda separada de BES y de los HTML T2; sus destinos son IDs canónicos. No se aplica a docs ni se altera la fuente textual.",
+  "control_capa": "Capa separada y reversible; validada contra BES y registro maestro más alta El-Parán aprobada. Pendiente aplicar a HTML.",
   "enlaces_propuestos": [
     {
       "ref": "1:2",
@@ -7032,6 +7049,15 @@
       "fin": 53,
       "termino": "montes de Seir",
       "origen": "ampliacion_T3"
+    },
+    {
+      "ref": "14:6",
+      "escena": 10,
+      "id": "lugares/el-paran",
+      "inicio": 79,
+      "fin": 87,
+      "termino": "El-Parán",
+      "origen": "PA-02a_aprobada_T4"
     },
     {
       "ref": "14:7",
