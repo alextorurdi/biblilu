@@ -1,16 +1,17 @@
 {
   "fase": "T5",
   "fecha": "2026-12-04",
-  "estado": "51_recursos_y_47_cortes_con_presentacion_historica_identificada",
+  "estado": "52_recursos_en_47_cortes_con_nuevo_mapa_regional",
   "totales": {
-    "recursos": 51,
+    "recursos": 52,
     "cortes": 47,
     "ilustraciones": 28,
-    "mapas": 15,
+    "mapas": 16,
     "genealogias": 8,
     "adaptados": 11,
     "recursos_sin_figure_historico": 1,
-    "recursos_sin_presentacion_historica": 0
+    "recursos_sin_presentacion_historica": 0,
+    "nuevos": 1
   },
   "recursos": [
     {
@@ -329,6 +330,26 @@
       ],
       "estado": "ubicacion_cotejada_pendiente_render",
       "nota": "Conservar presentación histórica y texto alternativo, adaptar nomenclatura cuando proceda."
+    },
+    {
+      "escena": 5,
+      "titulo": "Diluvio",
+      "despues": "8:5",
+      "asset": "mapa-ararat.svg",
+      "tipo": "mapa",
+      "fuente": "editorial/t5-genesis-1-24/recursos/mapa-ararat.svg",
+      "mapa": "ararat",
+      "figuras_historicas": [
+        {
+          "attrs": "",
+          "asset": "mapa-ararat.svg",
+          "alt": "Montes de Ararat: mapa regional de las tierras altas de Armenia",
+          "caption": "Gn 8:4 · Ararat / Urartu: entorno regional orientativo; no se identifica el lugar del arca.",
+          "href": null
+        }
+      ],
+      "estado": "nuevo_mapa_regional_candidato",
+      "nota": "Nuevo recurso al corte existente tras Gn 8:5, junto a la referencia de 8:4. Mostrar en línea en ambos tamaños; no desplazar ilustración de tormenta."
     },
     {
       "escena": 5,
