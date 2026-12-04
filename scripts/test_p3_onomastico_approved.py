@@ -5,7 +5,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 entries=json.loads((ROOT/"data/entries.json").read_text(encoding="utf-8"))
-registry=json.loads((ROOT/"data/registro_maestro.json").read_text(encoding="utf-8"))
+historical=ROOT/"editorial/p9-genesis-25-50/historico/registro_maestro.json"
+registry=json.loads((historical if historical.is_file() else ROOT/"data/registro_maestro.json").read_text(encoding="utf-8"))
 bes=json.loads((ROOT/"data/genesis_25_50_bes.json").read_text(encoding="utf-8"))
 old_text=json.loads((ROOT/"data/genesis.json").read_text(encoding="utf-8"))
 by={x["id"]:x for x in entries}
