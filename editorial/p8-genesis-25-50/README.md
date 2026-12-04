@@ -38,3 +38,6 @@ Se han inventariado individualmente las 222 referencias (inventario-cotejo-p8.js
 - Continuar con las 126 referencias sin registro consolidado y las reservas de metadatos/atribución consignadas en los registros. Mantener sin modificar las notas y referencias aprobadas hasta resolver las incidencias.
 
 No se ha cambiado el sitio ni la rama main en este avance documental. P8 continúa abierta.
+
+## Decisión editorial P8-BIB-01 — aprobada (04/12/2026)
+El editor aprueba la corrección de las siete referencias de Jericke. Implementada mediante scripts/build_genesis_p8_preview.py (commit 69c91223acb4cfdaf4b1f97b216a295e9ee6f70a). Se atribuye la edición de Ortsangaben der Bibel a J. C. Gertz y E. Gaß, se conservan los sufijos 2016a–g y los identificadores, y se indican las fechas de actualización verificadas y la fecha de consulta 04/12/2026. Se emplean las URL oficiales www.odb.bibelwissenschaft.de comprobadas directamente. El inventario bibliográfico anterior documenta la situación antes de esta corrección; su cobertura de 96/222 no cambia. Validación: https://github.com/alextorurdi/biblilu/actions/runs/47338589942. P8-BIB-02 y las 126 referencias sin cotejo consolidado permanecen pendientes. No se publica ni se modifica main.
