@@ -1,15 +1,19 @@
 {
   "fase": "T4",
   "fecha": "2026-12-04",
-  "estado": "revision_inicial_PA03_pendiente",
+  "estado": "PA03_aprobada_indice_inverso_actualizado",
   "base_capa": "editorial/t3-genesis-1-24/control-cobertura-y-capa-provisional.json",
   "alta_aprobada": [
-    "lugares/el-paran"
+    "lugares/el-paran",
+    "lugares/montes-de-ararat",
+    "lugares/encina-de-more",
+    "objetos/brazalete",
+    "objetos/abrevadero"
   ],
   "menciones": {
     "criterio": "Índice inverso exclusivamente de enlaces explícitos en BES Gn 1–24. No elimina menciones exegéticas, referencias de otras fuentes ni menciones de Gn 25–50; no sustituir automáticamente registro maestro.",
-    "fichas": 286,
-    "enlaces": 1196,
+    "fichas": 291,
+    "enlaces": 1203,
     "referencias": 504,
     "detalle": [
       {
@@ -552,6 +556,16 @@
         "enlaces": 4
       },
       {
+        "id": "lugares/encina-de-more",
+        "menciones_BES_1_24": [
+          "Gn 12:6"
+        ],
+        "formas_BES": [
+          "More"
+        ],
+        "enlaces": 1
+      },
+      {
         "id": "lugares/enoc",
         "menciones_BES_1_24": [
           "Gn 4:17",
@@ -815,6 +829,16 @@
         ],
         "formas_BES": [
           "Mesopotamia"
+        ],
+        "enlaces": 1
+      },
+      {
+        "id": "lugares/montes-de-ararat",
+        "menciones_BES_1_24": [
+          "Gn 8:4"
+        ],
+        "formas_BES": [
+          "montes de Ararat"
         ],
         "enlaces": 1
       },
@@ -1388,6 +1412,16 @@
         "enlaces": 4
       },
       {
+        "id": "objetos/abrevadero",
+        "menciones_BES_1_24": [
+          "Gn 24:20"
+        ],
+        "formas_BES": [
+          "abrevadero"
+        ],
+        "enlaces": 1
+      },
+      {
         "id": "objetos/altar",
         "menciones_BES_1_24": [
           "Gn 8:20",
@@ -1468,12 +1502,34 @@
         "enlaces": 3
       },
       {
+        "id": "objetos/brazalete",
+        "menciones_BES_1_24": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47"
+        ],
+        "formas_BES": [
+          "brazaletes"
+        ],
+        "enlaces": 3
+      },
+      {
         "id": "objetos/espada-encendida",
         "menciones_BES_1_24": [
           "Gn 3:24"
         ],
         "formas_BES": [
           "espada de fuego"
+        ],
+        "enlaces": 1
+      },
+      {
+        "id": "objetos/manto",
+        "menciones_BES_1_24": [
+          "Gn 9:23"
+        ],
+        "formas_BES": [
+          "capa"
         ],
         "enlaces": 1
       },
@@ -3736,7 +3792,9 @@
         "https://classic.net.bible.org/verse.php?book=Gen&chapter=8&tab=commentaries&theme=wiki&verse=4",
         "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=9"
       ],
-      "recomendacion": "alta independiente, cartografía regional"
+      "recomendacion": "alta independiente, cartografía regional",
+      "estado": "aprobada",
+      "fecha_aprobacion": "2026-12-04"
     },
     {
       "id": "PA-03b",
@@ -3749,7 +3807,9 @@
       "fuentes": [
         "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=88"
       ],
-      "recomendacion": "alta geográfica; conservar enlace Encina y añadir More como ancla geográfica no solapada"
+      "recomendacion": "alta geográfica; conservar enlace Encina y añadir More como ancla geográfica no solapada",
+      "estado": "aprobada",
+      "fecha_aprobacion": "2026-12-04"
     },
     {
       "id": "PA-03c",
@@ -3764,7 +3824,9 @@
       "fuentes": [
         "https://biblehub.com/bdb/6781.htm"
       ],
-      "recomendacion": "alta independiente"
+      "recomendacion": "alta independiente",
+      "estado": "aprobada",
+      "fecha_aprobacion": "2026-12-04"
     },
     {
       "id": "PA-03d",
@@ -3784,7 +3846,9 @@
         "https://sahd-online.com/words/rahat/",
         "https://www.openbible.com/text/genesis/30-41.htm"
       ],
-      "recomendacion": "Alta independiente con ambas voces hebreas; trasladar eventual enlace en escenas BES 25–50 a control de regresión, sin modificar texto."
+      "recomendacion": "Alta independiente con ambas voces hebreas; trasladar eventual enlace en escenas BES 25–50 a control de regresión, sin modificar texto.",
+      "estado": "aprobada",
+      "fecha_aprobacion": "2026-12-04"
     }
   ],
   "variantes": [
@@ -3792,7 +3856,7 @@
       "ref": "9:23",
       "forma": "capa",
       "id": "objetos/manto",
-      "estado": "equivalencia_filologica_verificada_propuesta",
+      "estado": "aprobada_PA-03e",
       "motivo": "śimlâ figura expresamente en título de Manto y BDB identifica Gn 9:23 como prenda exterior. No ampliar alias global sin contexto.",
       "fuente": "https://biblehub.com/strongs/hebrew/8071.htm"
     }
@@ -3853,10 +3917,10 @@
     }
   ],
   "pendientes": [
-    "Aprobar PA-03; forma BES Gn 30:38 y 30:41 ya verificada; autorización separada para enlaces retrospectivos de escenas publicadas.",
-    "Integrar altas y alias aprobados en fuentes definitivas y regenerar índices/buscadores.",
-    "Aplicar capa a HTML T2 y verificar visualmente.",
-    "Mantener la incidencia documental del barrido de 244 sin inventar su detalle."
+    "Consolidar cinco altas y variante contextual en fuentes editoriales de transición, preservando registros previos.",
+    "Regenerar índices y borradores HTML con controles de anclas y formato.",
+    "No modificar escenas 25–50: propuesta retrospectiva de Abrevadero queda reservada.",
+    "Conservar la incidencia documental de las 244 coincidencias."
   ],
   "publicacion": false
 }
