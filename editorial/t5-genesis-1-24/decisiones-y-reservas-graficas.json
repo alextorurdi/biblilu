@@ -1,0 +1,59 @@
+{
+  "fase": "T5",
+  "fecha": "2026-12-04",
+  "estado": "rotulos_y_catalogo_candidatos_preparados",
+  "fuentes": [
+    "editorial/t1-genesis-1-24/cierre-t1.json",
+    "editorial/t5-genesis-1-24/inventario-diseno-historico.json",
+    "editorial/t4-genesis-1-24/control-integracion-candidata.json"
+  ],
+  "recursos_adaptados": [
+    "genealogias/03.svg",
+    "genealogias/04.svg",
+    "mapas/jafet.svg",
+    "mapas/cam.svg",
+    "mapa-viaje-1.svg",
+    "mapa-viaje-2.svg",
+    "mapa-viaje-3.svg",
+    "mapa-guerra-2.svg",
+    "mapa-guerra-3.svg",
+    "legado-mapa.svg",
+    "cumplimiento-mapa.svg"
+  ],
+  "catalogo": "editorial/t5-genesis-1-24/recursos/catalogo-mapas-candidato.json",
+  "criterio": "Sólo rótulos visibles y metadatos de accesibilidad; IDs canónicos, parentescos y geometría preservados. El-Parán sustituye el destino del marcador de Parán en Guerra y se indica con interrogante y color de hipótesis. No se asignan coordenadas nuevas.",
+  "decision_pendiente": {
+    "id": "PA-04a",
+    "referencia": "Gn 10:14",
+    "problema": "BES sitúa la frase de procedencia filistea al final de la enumeración; la lámina 04 conserva Casluhim→Filisteos, coherente con el orden del texto masorético, que inserta la frase antes de Caftorim. Am 9:7 y Jer 47:4 relacionan a los filisteos con Caftor.",
+    "recomendacion": "Conservar la relación de la lámina 04 según texto masorético y explicar la discrepancia de traducción y procedencia en nota T6; no cambiar arista por mera cercanía sintáctica en BES.",
+    "alternativa": "Representar procedencia como relación discutida, con leyenda textual; requiere rediseño y aprobación.",
+    "fuentes": [
+      "https://tips.translation.bible/es/story/translation-commentary-on-genesis-1013-1014/",
+      "https://www.sefaria.org/Genesis.10?lang=he-en&layout=heLeft&sidebarLang=all"
+    ]
+  },
+  "reservas": [
+    {
+      "id": "T5-GEO-01",
+      "lugar": "Montes de Ararat",
+      "propuesta": "Representar región de Urartu, no punto preciso; pendiente cartografía nueva."
+    },
+    {
+      "id": "T5-GEO-02",
+      "lugar": "Encina de More",
+      "propuesta": "Referir al entorno de Siquem; no asignar coordenadas al árbol. Valorar rótulo contextual en mapa Viaje."
+    },
+    {
+      "id": "T5-GEO-03",
+      "lugar": "El-Parán",
+      "propuesta": "Marcador meridional heredado sólo como hipótesis de trabajo; confirmar representación regional alternativa antes de integración definitiva."
+    }
+  ],
+  "pendientes": [
+    "Integración de los 51 recursos en los candidatos, usando el diseño histórico de escritorio y móvil; revisar ilustraciones raster individualmente.",
+    "Control de SVG, catálogo cartográfico y navegación en navegador; inspección visual real.",
+    "Ajustar registro maestro candidato con asociaciones cartográficas finales."
+  ],
+  "publicacion": false
+}
