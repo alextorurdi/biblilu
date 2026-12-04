@@ -92,6 +92,74 @@ def correct_bib02(site):
     print('P8-BIB-02a–g: 7 referencias corregidas, 3 DOI nuevos; anclas y enlaces internos conservados.')
 
 
+
+def correct_tiras(site):
+    """P8-BIB-03: ficha y sustitución bibliográfica aprobadas el 04/12/2026."""
+    import html, re
+    p=site/'apendices/onomastico/tiras/index.html'
+    s=p.read_text(encoding='utf-8')
+    data=json.loads((PACKAGE/'cotejo-bibliografico-lote-05-20261204.json').read_text(encoding='utf-8'))
+    decision=next(x for x in data['incidencias'] if x['id']=='P8-BIB-03')
+    identification=decision['propuesta_identificacion']
+    etymology=decision['propuesta_etimologia']
+    def cite(id, label):
+        return '<a href="../../../bibliografia/index.html#'+id+'">'+label+'</a>'
+    ident=html.escape(identification).replace('turuša','<em>turuša</em>').replace('Skinner, 1910',cite('bib-skinner-1910-genesis','Skinner, 1910')).replace('Demsky, 2023',cite('bib-demsky-2023-genealogy','Demsky, 2023')).replace('Billigmeier (1977, p. 9)',cite('bib-billigmeier-1977-troy-taruisa-etruscans','Billigmeier (1977, p. 9)'))
+    etym=html.escape(etymology).replace('tîrās','<em>tîrās</em>').replace('Strong, 1890',cite('bib-strong-1890-concordance','Strong, 1890'))
+    assert 'bib-tiras-1988-33' in s
+    def section(s, heading, content):
+        pat=r'(<h2>'+heading+r'</h2>\s*<p>)[\s\S]*?(</p>)'
+        result,n=re.subn(pat,lambda m:m[1]+content+m[2],s)
+        assert n==1,heading
+        return result
+    s=section(s,'Identificación',ident)
+    s=section(s,'Etimología',etym)
+    # La sección de referencias se añade sin tocar genealogía, relaciones ni menciones.
+    s,n=re.subn(r'(<h2>Etimología</h2>\s*<p>[\s\S]*?</p>)',lambda m:m[1]+'<h2>Referencias</h2><p><a href="../../../genesis/10/index.html#gn-10-2">Gn 10:2</a>; 1 Cr 1:5.</p>',s,count=1)
+    assert n==1 and 'bib-tiras-1988-33' not in s
+    p.write_text(s,encoding='utf-8')
+    p=site/'assets/entries.json'
+    entries=json.loads(p.read_text(encoding='utf-8'))
+    entry=entries['onomastico/tiras']
+    assert '[Tiras, 1988]' in entry['body']
+    entry['body']='Hijo de Jafet. Relaciones familiares. Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Tubal y Mesec. Identificación. '+identification+' Etimología. '+etymology+' Referencias. Gn 10:2; 1 Cr 1:5.'
+    p.write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    p=site/'bibliografia/index.html'
+    s=p.read_text(encoding='utf-8')
+    pat=r'<article class="bib-item"[^>]* id="bib-tiras-1988-33"[^>]*>[\s\S]*?</article>'
+    match=re.search(pat,s)
+    assert match and len(re.findall(pat,s))==1
+    old=match[0]
+    assert 'id="ref-33"' in old
+    new_id='bib-billigmeier-1977-troy-taruisa-etruscans'
+    url='https://www.talanta.nl/wp-content/uploads/2014/10/Billigmeier-5-10.pdf'
+    ref='Billigmeier, J.-Chr. (1977). Troy, Taruiša, and the Etruscans. <em>Talanta, 8–9</em>, 5–10. <a class="bib-external" href="'+url+'" rel="noopener noreferrer" target="_blank">'+url+'</a>'
+    plain=html.unescape(re.sub(r'<[^>]+>','',ref)).lower()
+    block='<article class="bib-item" data-categories="Estudios bíblicos|Historia y arqueología" data-search="'+html.escape(plain,quote=True)+'" id="'+new_id+'"><span aria-hidden="true" class="bib-legacy-anchor" id="ref-33"></span><span class="bib-legacy-anchor" id="bib-tiras-1988-33" title="Referencia anterior sustituida en P8-BIB-03"></span><p class="bib-reference">'+ref+'</p><details class="bib-uses"><summary>Fichas relacionadas · 1</summary><ul><li><a href="../apendices/onomastico/tiras/index.html">Tiras</a></li></ul></details></article>'
+    s=s[:match.start()]+s[match.end():]
+    # Insertar alfabéticamente entre Biga y Bloch.
+    pos=re.search(r'<article class="bib-item"[^>]* id="bib-bloch-2010-industrial-apiculture-in-the-jordan"',s)
+    assert pos
+    s=s[:pos.start()]+block+s[pos.start():]
+    for id in ('bib-skinner-1910-genesis','bib-demsky-2023-genealogy','bib-strong-1890-concordance'):
+        pat=r'<article class="bib-item"[^>]* id="'+id+r'"[^>]*>[\s\S]*?</article>'
+        def back(m):
+            b=m[0]
+            assert 'tiras/index.html' not in b and '</ul></details>' in b
+            b,n=re.subn(r'(<summary>[^<]*?· )(\d+)(</summary>)',lambda x:x[1]+str(int(x[2])+1)+x[3],b)
+            if n==0:
+                b,n=re.subn(r'(<summary>Utilizado en BIBLILU · )(\d+)( referencias?</summary>)',lambda x:x[1]+str(int(x[2])+1)+' referencias</summary>',b)
+            assert n==1,id
+            return b.replace('</ul></details>','<li><a href="../apendices/onomastico/tiras/index.html">Tiras</a></li></ul></details>')
+        s,n=re.subn(pat,back,s)
+        assert n==1,id
+    assert len(re.findall(r'<article class="bib-item"',s))==222
+    ids=re.findall(r'\bid="([^"]+)"',s)
+    assert len(ids)==len(set(ids)) and new_id in ids and 'bib-tiras-1988-33' in ids
+    p.write_text(s,encoding='utf-8')
+    print('P8-BIB-03: ficha, índice, bibliografía y cuatro enlaces inversos sincronizados; 222 referencias.')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--genesis-p8-preview',required=True,type=Path,metavar='SALIDA')
@@ -114,11 +182,12 @@ def main():
         apply(site)
         correct_jericke(site)
         correct_bib02(site)
+        correct_tiras(site)
         original=json.loads((PACKAGE/'manifest.json').read_text(encoding='utf-8'))['final']
         final=inventory(site)
         assert set(final)==set(original),'No añadir ni eliminar archivos en armonización'
         changed=sorted(k for k in final if final[k]!=original[k])
-        assert len(changed)==15 and 'bibliografia/index.html' in changed,(len(changed),changed)
+        assert len(changed)==17 and {'bibliografia/index.html','assets/entries.json','apendices/onomastico/tiras/index.html'} <= set(changed),(len(changed),changed)
         site.rename(output)
     print(f'Generador oficial: {len(final)} archivos; {len(changed)} archivos modificados por cartografía y bibliografía; sin publicación.')
 if __name__=='__main__': main()
