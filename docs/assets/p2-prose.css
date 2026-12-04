@@ -1,0 +1,56 @@
+
+/* Únicamente en borradores P2; el sitio publicado conserva su CSS original. */
+.reader .verses .prose-paragraph {
+  display: block;
+  margin: 0 0 1.38em;
+  line-height: 1.86;
+  text-wrap: pretty;
+}
+.reader .verses .prose-paragraph.poetic-paragraph { margin-bottom: 1.28em; }
+.reader .verses .verse-inline {
+  display: inline;
+  scroll-margin-top: 4rem;
+  border-radius: .13em;
+}
+.reader .verses .verse-inline:target {
+  background: #e9eedf;
+  box-shadow: 0 0 0 3px #e9eedf;
+}
+.reader .verses .verse-inline .verse-num {
+  white-space: nowrap;
+  vertical-align: super;
+  font-size: 10px;
+  line-height: 0;
+  margin-left: .12em;
+  margin-right: .2em;
+  text-decoration: none;
+}
+.reader .verses .prose-paragraph .speech,
+.reader .verses .prose-paragraph .thought { font-style: italic; }
+/* Cada intervención con raya comienza en una línea propia, como en prosa moderna.
+   Se usa un salto HTML real para mantener la raya y todo el discurso
+   siguiente en la MISMA línea. */
+.reader .verses .p2-dialogue-break,
+.reader .verses .p2-narrative-break { line-height: inherit; }
+/* Inciso del narrador cuando el MISMO interlocutor reanuda su parlamento. */
+.reader .verses .p2-inline-narrator-mark::before {
+  content: "— ";
+  font-style: normal;
+}
+/* Raya editorial de diálogo; aparece SOLO al comenzar un parlamento, no por versículo. */
+.reader .verses .p2-spoken-dash {
+  font-style: normal;
+  white-space: nowrap;
+  letter-spacing: 0;
+}
+.reader .verses .p2-quote-omitted { display: none; }
+.reader .verses .prose-paragraph em.speech { color: inherit; }
+/* El color de .divine y el control de ocultar colores los aporta style.css. */
+.reader .verses .prose-paragraph em.thought { color: inherit; }
+@media(max-width:700px) {
+  .reader .verses .prose-paragraph { margin-bottom: 1.25em; }
+  .reader .verses .verse-inline { scroll-margin-top: 5rem; }
+}
+@media print {
+  .reader .verses .prose-paragraph { orphans: 2; widows: 2; }
+}

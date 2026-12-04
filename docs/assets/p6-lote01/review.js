@@ -1,0 +1,1 @@
+(()=>{const p=[...document.querySelectorAll(".p6-side-panel")];if(!p.length)return;function sync(){let i=0;for(let j=0;j<p.length;j++){const t=document.getElementById(p[j].dataset.start);if(t&&t.getBoundingClientRect().top<=innerHeight*.35)i=j;}p.forEach((x,j)=>x.hidden=i!==j)}addEventListener("scroll",sync,{passive:true});addEventListener("resize",sync);sync()})();
