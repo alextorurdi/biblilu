@@ -1,7 +1,7 @@
 {
   "fase": "T3",
   "fecha": "2026-12-04",
-  "estado": "control_independiente_realizado_pendiente_PA02_y_reconciliacion_barrido_anterior",
+  "estado": "PA02b_aprobada_pendiente_PA02a_y_reconciliacion_barrido_anterior",
   "fuentes": [
     "data/registro_maestro.json",
     "data/genesis_1_24_bes.json",
@@ -17,14 +17,14 @@
     "coincidencias_sin_cubrir": 114,
     "decisiones": {
       "rechazar": 107,
-      "reservar": 6,
-      "aceptar": 1
+      "reservar": 4,
+      "aceptar": 3
     },
-    "enlaces_provisionales": 1193,
+    "enlaces_provisionales": 1195,
     "categorias": {
       "materiales": 99,
       "lugares": 169,
-      "animales": 79,
+      "animales": 81,
       "onomastico": 713,
       "objetos": 77,
       "instrumentos": 2,
@@ -32,7 +32,7 @@
       "tribus": 43
     },
     "ids_distintos": 285,
-    "referencias": 502,
+    "referencias": 504,
     "versiculos_fuente": 659,
     "errores": 0
   },
@@ -1182,8 +1182,9 @@
         "animales/angeles",
         "animales/angel-de-jehova"
       ],
-      "decision": "reservar",
-      "motivo": "PA-02b: mensajero no identificado; no decidir sin aprobación."
+      "decision": "aceptar",
+      "motivo": "PA-02b opción A aprobada explícitamente; ángel enviado por Dios, no título específico.",
+      "destino": "animales/angeles"
     },
     {
       "ref": "24:7",
@@ -1260,8 +1261,9 @@
         "animales/angeles",
         "animales/angel-de-jehova"
       ],
-      "decision": "reservar",
-      "motivo": "PA-02b: mensajero no identificado; no decidir sin aprobación."
+      "decision": "aceptar",
+      "motivo": "PA-02b opción A aprobada explícitamente; ángel enviado por Dios, no título específico.",
+      "destino": "animales/angeles"
     },
     {
       "ref": "24:44",
@@ -1306,6 +1308,24 @@
       "fin": 129,
       "termino": "ferezeos",
       "origen": "control_final_T3"
+    },
+    {
+      "ref": "24:7",
+      "escena": 15,
+      "id": "animales/angeles",
+      "inicio": 169,
+      "fin": 174,
+      "termino": "ángel",
+      "origen": "PA-02b_aprobada"
+    },
+    {
+      "ref": "24:40",
+      "escena": 15,
+      "id": "animales/angeles",
+      "inicio": 67,
+      "fin": 72,
+      "termino": "ángel",
+      "origen": "PA-02b_aprobada"
     }
   ],
   "decisiones_PA02": [
@@ -1335,7 +1355,11 @@
         "C": "No enlazar estos dos pasajes."
       },
       "recomendacion": "A",
-      "motivo": "El texto identifica un ángel enviado por Dios, no emplea el título específico. Las excepciones aprobadas SV-17 y SV-18 son pasajes concretos."
+      "motivo": "El texto identifica un ángel enviado por Dios, no emplea el título específico. Las excepciones aprobadas SV-17 y SV-18 son pasajes concretos.",
+      "estado": "aprobada",
+      "opcion_aprobada": "A",
+      "fecha_aprobacion": "2026-12-04",
+      "decision": "Enlazar a Ángeles en Gn 24:7 y 24:40 por aprobación explícita del usuario."
     }
   ],
   "traspaso": [
@@ -11222,6 +11246,15 @@
       "origen": "heredado"
     },
     {
+      "ref": "24:7",
+      "escena": 15,
+      "id": "animales/angeles",
+      "inicio": 169,
+      "fin": 174,
+      "termino": "ángel",
+      "origen": "PA-02b_aprobada"
+    },
+    {
       "ref": "24:9",
       "escena": 15,
       "id": "onomastico/abraham",
@@ -11733,6 +11766,15 @@
       "fin": 93,
       "termino": "cananeos",
       "origen": "heredado"
+    },
+    {
+      "ref": "24:40",
+      "escena": 15,
+      "id": "animales/angeles",
+      "inicio": 67,
+      "fin": 72,
+      "termino": "ángel",
+      "origen": "PA-02b_aprobada"
     },
     {
       "ref": "24:42",
