@@ -62,10 +62,14 @@ def prepare(site,report):
         s=p.read_text(encoding='utf-8')
         newtext=s.replace('<span>Español · RVR 1960</span>','<span>Español · RVR60 / BES 2026</span>').replace('Miniatura de revisión.','Imagen documental.')
         if newtext!=s:p.write_text(newtext,encoding='utf-8')
+    # El sitio histórico contiene este marcador vacío; el artefacto P8 omitió el archivo oculto.
+    marker=site/'.nojekyll'
+    assert not marker.exists() or marker.read_bytes()==b''
+    marker.write_bytes(b'')
     after=inventory(site)
-    assert set(before)==set(after)
+    assert set(after)==set(before)|{'.nojekyll'}
     changed=sorted(k for k in after if after[k]!=before[k])
-    assert all(k.endswith('.html') for k in changed)
+    assert all(k.endswith('.html') or k=='.nojekyll' for k in changed)
     # No se eliminan recursos, no se reescriben versículos. Cotejo posterior obligatorio.
     residual=[]
     for p in site.rglob('*.html'):
