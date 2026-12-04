@@ -1,0 +1,23 @@
+name: P9 - comprobar Pages antes de publicar
+on:
+  push:
+    branches: [integracion-p9-genesis-20261204]
+    paths: ['.github/workflows/comprobar-pages-p9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  comprobar:
+    if: github.ref == 'refs/heads/integracion-p9-genesis-20261204'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar configuracion real de Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); print(json.dumps({k:p.get(k) for k in ("html_url","status","build_type","source","cname")},ensure_ascii=False)); assert p.get("source")=={"branch":"main","path":"/docs"} and p.get("build_type")=="legacy", "Configuración inesperada: no fusionar"'
+          url=$(python3 -c 'import json,os; print(json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json"))["html_url"])')
+          curl -fsSL --max-time 30 "$url" -o "$RUNNER_TEMP/portada.html"
+          echo "Portada pública accesible: $url"
