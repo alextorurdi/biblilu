@@ -1,0 +1,70 @@
+{
+  "libro": "Génesis",
+  "fase": "P9",
+  "fecha": "2026-12-04",
+  "estado": "integracion_materializada_controles_previos_superados_no_publicado",
+  "base_main": "dcfe0d0801b13e10bb1786cdb04e325ea6182f5f",
+  "base_p8": "df02972d300643275f5af5b2139462cd95062207",
+  "commit_integracion": "46692b6de60138044a962c01ee75b78af7a7ba0e",
+  "validaciones": [
+    {
+      "run": 47347170426,
+      "resultado": "success",
+      "alcance": "candidato inicial, navegador y registro maestro"
+    },
+    {
+      "run": 47348228518,
+      "resultado": "failure",
+      "alcance": "pruebas de contenido superadas; el control de conservación detecta ausencia de .nojekyll"
+    },
+    {
+      "run": 47348491015,
+      "resultado": "failure",
+      "alcance": "corrección de .nojekyll; comparación de inventario necesitaba admitir archivo añadido"
+    },
+    {
+      "run": 47348592633,
+      "resultado": "success",
+      "alcance": "candidato definitivo, metadatos, navegador, conservación de rutas y materialización"
+    },
+    {
+      "run": 47348885885,
+      "resultado": "success",
+      "alcance": "reproducción exacta desde checkout limpio, fuentes protegidas y main intactos"
+    }
+  ],
+  "inventario": {
+    "archivos": 924,
+    "paginas": 676,
+    "escenas": 34,
+    "capitulos": 50,
+    "versiculos": 1533,
+    "notas": 264,
+    "referencias": 222,
+    "doi": 54,
+    "mapas": 25,
+    "vistas_genealogicas": 21,
+    "fichas_principales": 572,
+    "remisiones": 21,
+    "rutas_registro": 593,
+    "articulos_proximamente": 13
+  },
+  "decisiones": "Se respetan ambas traducciones, las 21 reservas bibliográficas aceptadas y los 13 artículos provisionales. Ajustes de presentación y navegación, incluidos pies de página y recuperación del marcador .nojekyll, sin reabrir el texto editorial.",
+  "fuentes": "Generador oficial consolidado con manifiesto SHA-256, base P6 archivada, overlay P8, decisiones aprobadas y ajustes P9. Los índices oficiales se generan y verifican; no se ha migrado cada ficha y recurso al esquema legado de datos. Se conservan las fuentes originales de Génesis 1–24, P2, P4 y P6.",
+  "limites": [
+    "Los controles no verifican exhaustivamente los destinos externos ni todas las atribuciones académicas.",
+    "Se conserva la versión histórica del flujo automático de publicación como evidencia; se sustituye por validación de solo lectura al integrar la rama.",
+    "La comprobación real del despliegue y de la web pública queda pendiente de la autorización de publicación. El ZIP de Actions puede omitir .nojekyll por la configuración de archivos ocultos; el commit y manifiesto sí lo contienen."
+  ],
+  "pr": {
+    "numero": 72,
+    "url": "https://github.com/alextorurdi/biblilu/pull/72",
+    "estado": "borrador_no_fusionar_sin_autorizacion"
+  },
+  "artefactos": {
+    "candidato": 15850130603,
+    "control": 15849111378
+  },
+  "siguiente": "Autorizar publicación de la rama P9; comprobar configuración de Pages, revisar PR y fusionar únicamente con autorización expresa, verificar despliegue real, actualizar estados de publicación y documentar cierre definitivo de P9.",
+  "publicado": false
+}

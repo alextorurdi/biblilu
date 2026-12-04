@@ -1,0 +1,22 @@
+name: P8 - cotejo bibliografico DOI
+on:
+  push:
+    branches: [revision-p8-integracion-20261204]
+    paths: ['scripts/cotejar_doi_p8.py','.github/workflows/revision-p8-bibliografia.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cotejo:
+    if: github.ref == 'refs/heads/revision-p8-integracion-20261204'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar metadatos externos
+        run: python3 scripts/cotejar_doi_p8.py editorial/p8-genesis-25-50/overlay/bibliografia/index.html "$RUNNER_TEMP/cotejo-doi-p8.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cotejo-doi-p8
+          path: ${{ runner.temp }}/cotejo-doi-p8.json
+          retention-days: 30

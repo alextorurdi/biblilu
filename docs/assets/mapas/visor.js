@@ -21,13 +21,25 @@
  async function open(){
   const token=++request,p=new URLSearchParams(location.hash.slice(1)),m=maps.find(m=>m.id===p.get('mapa'))||maps[0];active=m;select.value=m.id;status.textContent='Cargando mapa…';
   try{
-   const response=await fetch(base+'assets/'+m.asset);if(!response.ok)throw Error();const xml=await response.text();if(token!==request)return;
-   const parsed=new DOMParser().parseFromString(xml,'image/svg+xml');if(parsed.querySelector('parsererror'))throw Error();
-   const shadow=canvas.shadowRoot||canvas.attachShadow({mode:'open'});shadow.replaceChildren();svg=document.importNode(parsed.documentElement,true);svg.style.cssText='width:100%;height:100%;display:block;touch-action:none;user-select:none';shadow.append(svg);
+   let element;
+   if(m.kind==='raster'){
+    const url=new URL(base+'assets/'+m.asset,document.baseURI).href;
+    const probe=new Image();probe.src=url;await probe.decode();
+    const ns='http://www.w3.org/2000/svg';
+    element=document.createElementNS(ns,'svg');
+    element.setAttribute('viewBox','0 0 '+probe.naturalWidth+' '+probe.naturalHeight);
+    const im=document.createElementNS(ns,'image');
+    im.setAttribute('href',url);im.setAttribute('width',probe.naturalWidth);im.setAttribute('height',probe.naturalHeight);element.append(im);
+   }else{
+    const response=await fetch(base+'assets/'+m.asset);if(!response.ok)throw Error();const xml=await response.text();
+    const parsed=new DOMParser().parseFromString(xml,'image/svg+xml');if(parsed.querySelector('parsererror'))throw Error();element=document.importNode(parsed.documentElement,true);
+   }
+   if(token!==request)return;
+   const shadow=canvas.shadowRoot||canvas.attachShadow({mode:'open'});shadow.replaceChildren();svg=element;svg.style.cssText='width:100%;height:100%;display:block;touch-action:none;user-select:none';shadow.append(svg);
    original=svg.getAttribute('viewBox').split(/\s+/).map(Number);view=[...original];
    let label=m.labels.find(l=>l.entries.includes(p.get('lugar')))||m.labels.find(l=>String(l.index)===p.get('rotulo'));
    caption.replaceChildren();const scene=document.createElement('a');scene.href=base+'genesis/'+m.scene+'/index.html';scene.textContent='Volver a la escena →';caption.append(scene);
-   if(label){
+   if(label&&m.kind!=='raster'){
     const t=svg.querySelectorAll('text')[label.index],b=t.getBBox(),matrix=t.getCTM();
     const points=[[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y])=>new DOMPoint(x,y).matrixTransform(matrix));
     // Convert screen viewport coordinates back to the root SVG coordinate system.
@@ -36,6 +48,12 @@
     const rect=document.createElementNS('http://www.w3.org/2000/svg','rect');for(const [k,v] of Object.entries({x,y,width:w,height:h,fill:'#ffc857','fill-opacity':'.22',stroke:'#9a4800','stroke-width':3,rx:5,'pointer-events':'none'}))rect.setAttribute(k,v);svg.append(rect);
     status.textContent='Rótulo resaltado: '+label.label+'. Se mantienen las incertidumbres del mapa.';
     for(const eid of label.entries){const a=document.createElement('a');a.href=base+'apendices/'+eid+'/index.html';a.textContent='Ficha: '+eid.split('/')[1].replaceAll('-',' ')+' ↗';caption.append(a)}
+   }else if(m.kind==='raster'){
+    status.textContent=m.title+'. Mapa ilustrado: usa los controles para ampliar. No se asignan resaltados georreferenciados.';
+    for(const l of (label?[label]:m.labels))for(const eid of l.entries){
+     const a=document.createElement('a');a.href=base+'apendices/'+eid+'/index.html';a.textContent='Ficha: '+l.label+' ↗';caption.append(a);
+    }
+    const a=document.createElement('a');a.href=base+'assets/'+m.asset.replace(/\.webp$/,'.png');a.textContent='Abrir imagen original ↗';caption.append(a);
    }else status.textContent=m.title+'. Arrastra para desplazar el mapa y utiliza los controles para ampliar.';
    let drag,moved=false;
    svg.addEventListener('pointerdown',e=>{if(e.button!==0)return;svg.setPointerCapture(e.pointerId);moved=false;drag={x:e.clientX,y:e.clientY,view:[...view]}});

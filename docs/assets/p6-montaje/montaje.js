@@ -1,0 +1,1 @@
+(()=>{const l=document.querySelector(".p6-coda");if(!l)return;const f=l.querySelector(".p6-common[data-cut='50:26']");if(!f)return;function sync(){l.classList.toggle("p6-final-visible",f.getBoundingClientRect().top<=innerHeight*.8)}addEventListener("scroll",sync,{passive:true});addEventListener("resize",sync);sync()})();

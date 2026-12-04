@@ -1,0 +1,32 @@
+name: P9 - verificar integracion materializada
+on:
+  push:
+    branches: [integracion-p9-genesis-20261204]
+    paths:
+      - '.github/workflows/verificar-integracion-p9.yml'
+      - 'docs/**'
+      - 'data/registro_maestro.json'
+      - 'data/bibliography_apa7.json'
+      - 'editorial/inventario-genesis.json'
+      - 'editorial/p9-genesis-25-50/release-manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    if: github.ref == 'refs/heads/integracion-p9-genesis-20261204'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validar candidato guardado y fuentes protegidas
+        run: |
+          test -f docs/.nojekyll
+          test -f editorial/p9-genesis-25-50/release-manifest.json
+          python3 scripts/build.py --check
+          git diff --exit-code -- docs/ data/ editorial/inventario-genesis.json
+          git diff --exit-code dcfe0d0801b13e10bb1786cdb04e325ea6182f5f HEAD -- data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = dcfe0d0801b13e10bb1786cdb04e325ea6182f5f
+          git status --porcelain
