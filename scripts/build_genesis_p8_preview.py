@@ -49,7 +49,7 @@ def correct_jericke(site):
 
 
 def correct_bib02(site):
-    """P8-BIB-02a–d: correcciones aprobadas el 04/12/2026."""
+    """P8-BIB-02a–f: correcciones aprobadas el 04/12/2026."""
     import html, re
     p=site/'bibliografia/index.html'
     original=p.read_text(encoding='utf-8')
@@ -60,6 +60,8 @@ def correct_bib02(site):
         'bib-algaze-g-2013-38':('68–95','68–94',doi('10.4324/9780203096604.ch4')),
         'bib-day-2012-giants':('and the giants.','and the giants: Disputed points in the interpretation of Genesis 6:1–4.',''),
         'bib-emerton-1975-some-problems-in-genesis-xxxviii':('25</em>, 338–361.','25</em>(2), 338–361.',doi('10.2307/1516950')),
+        'bib-hess-r-2009-44':('Genesis 1–11</em>','Genesis 1–11: Saving the Children</em>',''),
+        'bib-granger-taylor-s-f-linen-digital-egypt-for-universities':('/digitegypt/','/digitalegypt/',''),
         'bib-elliger-1997-biblia-hebraica-stuttgartensia-5-ed':('(5.ª ed. corregida)','(A. Schenker, responsable de la 5.ª ed. corregida)',''),
     }
     seen=set()
@@ -69,8 +71,9 @@ def correct_bib02(site):
         if id not in replacements: return block
         old,new,extra=replacements[id]
         ref=re.search(r'<p class="bib-reference">([\s\S]*?)</p>',block)
-        assert ref and ref[1].count(old)==1,id
-        body=ref[1].replace(old,new,1)+extra
+        expected=2 if id=='bib-granger-taylor-s-f-linen-digital-egypt-for-universities' else 1
+        assert ref and ref[1].count(old)==expected,id
+        body=ref[1].replace(old,new)+extra
         block=block[:ref.start(1)]+body+block[ref.end(1):]
         plain=html.unescape(re.sub(r'<[^>]+>','',body)).lower()
         block,n=re.subn(r'data-search="[^"]*"',lambda _: 'data-search="'+html.escape(plain,quote=True)+'"',block)
@@ -85,7 +88,7 @@ def correct_bib02(site):
         return [u for u in re.findall(r'href="([^"]+)"',s) if not u.startswith(('https://','http://'))]
     assert internal(original)==internal(result)
     p.write_text(result,encoding='utf-8')
-    print('P8-BIB-02a–d: 4 referencias corregidas, 2 DOI nuevos; anclas y enlaces internos conservados.')
+    print('P8-BIB-02a–f: 6 referencias corregidas, 2 DOI nuevos; anclas y enlaces internos conservados.')
 
 
 def main():
