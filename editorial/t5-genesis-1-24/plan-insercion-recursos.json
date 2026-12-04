@@ -1,7 +1,7 @@
 {
   "fase": "T5",
   "fecha": "2026-12-04",
-  "estado": "51_recursos_y_47_cortes_reconciliados",
+  "estado": "51_recursos_y_47_cortes_con_presentacion_historica_identificada",
   "totales": {
     "recursos": 51,
     "cortes": 47,
@@ -9,7 +9,8 @@
     "mapas": 15,
     "genealogias": 8,
     "adaptados": 11,
-    "recursos_sin_figure_historico": 1
+    "recursos_sin_figure_historico": 1,
+    "recursos_sin_presentacion_historica": 0
   },
   "recursos": [
     {
@@ -538,9 +539,26 @@
       "tipo": "genealogia",
       "fuente": "docs/assets/genealogias/06.svg",
       "mapa": null,
-      "figuras_historicas": [],
+      "figuras_historicas": [
+        {
+          "attrs": " class=\"dispersion-tree-mobile\"",
+          "asset": "genealogias/06.svg",
+          "alt": "Lámina 06: genealogía de Peleg a la familia de Taré",
+          "caption": "Árbol genealógico 06: De Peleg a la familia de Taré",
+          "href": "../../apendices/genealogias/index.html#lamina=06",
+          "elemento": "details"
+        },
+        {
+          "attrs": " class=\"v05-genealogy\"",
+          "asset": "genealogias/06.svg",
+          "alt": "Lámina 06: genealogía de Peleg a la familia de Taré",
+          "caption": "Ver lámina 06 en el Apéndice Genealógico",
+          "href": "../../apendices/genealogias/index.html#lamina=06",
+          "elemento": "div lateral"
+        }
+      ],
       "estado": "ubicacion_cotejada_pendiente_render",
-      "nota": "Recurso registrado en T0/T1 y corte T2; recuperar presentación exacta en HTML histórico."
+      "nota": "Recuperado en details móvil y div lateral del HTML histórico."
     },
     {
       "escena": 8,
