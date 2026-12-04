@@ -125,7 +125,7 @@ jobs:
                   page.locator('#map-search').fill('Rehobot')
                   assert 'Isaac' in page.locator('#map-results').inner_text()
                   page.locator('#map-results a').filter(has_text='Isaac').first.click()
-                  page.wait_for_function("document.querySelector('#map-status').textContent.includes('Mapa ilustrado')")
+                  page.wait_for_function("document.querySelector('#map-canvas').shadowRoot?.querySelector('image')?.getAttribute('href')?.endsWith('17-3.webp') && document.querySelector('#map-status').textContent.includes('Mapa ilustrado') && document.querySelector('#map-caption a[href*=\"lugares/rehobot-pozo/\"]')")
                   assert page.locator('#map-caption a').filter(has_text='Rehobot').count()==1
                   page.locator('#map-in').click()
                   page.locator('#map-reset').click()
