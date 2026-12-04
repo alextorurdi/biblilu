@@ -5,6 +5,7 @@ import {existsSync} from 'node:fs';
 import {spawn,execFileSync} from 'node:child_process';
 import path from 'node:path';
 import os from 'node:os';
+import http from 'node:http';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -39,6 +40,9 @@ try{
  const call=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;waiting.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}))});
  const evaluate=async fn=>{const r=await call('Runtime.evaluate',{expression:'('+fn.toString()+')()',returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
  await call('Page.enable');
+ const server=http.createServer(async(req,res)=>{try{const u=new URL(req.url,'http://127.0.0.1');const f=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(!f.startsWith(root+path.sep))throw Error('ruta');const data=await fs.readFile(f);const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.webp':'image/webp','.jpg':'image/jpeg','.png':'image/png'};res.writeHead(200,{'Content-Type':types[path.extname(f)]||'application/octet-stream'});res.end(data)}catch{res.writeHead(404);res.end('Not found')}});await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ const site='http://127.0.0.1:'+server.address().port+'/editorial/t5-genesis-1-24/candidato/';
+ try{
  for(const [label,width,height] of [['escritorio',1280,900],['movil',390,844]]){
   await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
   const totals={versiculos:0,exactos:0,anclas_historicas:0,notas:0,destinos_notas:0,parrafos:0,cortes:0,rayas:0,incisos:0,href_sin_destino:0},seen=new Set(),seenLinks=new Set(),per=[];
@@ -84,5 +88,25 @@ try{
   for(const [k,v] of Object.entries({versiculos:659,exactos:659,anclas_historicas:114,notas:153,destinos_notas:153,parrafos:307,cortes:47,rayas:185,href_sin_destino:0}))ck(totals[k]===v,label+' '+k+'='+totals[k]+' esperado '+v);
   report.viewports[label]={totales:totals,escenas:per};
  }
+ const navigate=async (url,fn)=>{await call('Page.navigate',{url});for(let i=0;i<120;i++){try{if(await evaluate(fn))return true}catch{}await sleep(50)}return false};
+ await call('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+ const mapURL=site+'visores/mapas/index.html';
+ let ready=await navigate(mapURL+'#mapa=ararat&lugar=lugares/montes-de-ararat',()=>document.querySelector('#map-status')?.textContent.includes('Ararat / Urartu'));
+ ck(ready,'visor: Ararat cargado y rótulo regional');
+ if(ready){const a=await evaluate(()=>{const svg=document.querySelector('#map-canvas').shadowRoot.querySelector('svg'),v=svg.getAttribute('viewBox');document.getElementById('map-in').click();const zoom=svg.getAttribute('viewBox')!==v;document.getElementById('map-reset').click();return {zoom,reset:svg.getAttribute('viewBox')===v,options:document.getElementById('map-select').options.length,ficha:[...document.querySelectorAll('#map-caption a')].some(a=>a.href.includes('lugares/montes-de-ararat/index.html'))};});ck(a.zoom&&a.reset&&a.options===26&&a.ficha,'visor: zoom, catálogo 26 y ficha Ararat')}
+ ready=await navigate(mapURL+'#mapa=viaje-1&contexto=lugares%2Fencina-de-more',()=>document.querySelector('#map-status')?.textContent.includes('sin punto propio'));
+ ck(ready,'visor: contexto More sin punto');
+ if(ready){const a=await evaluate(()=>{const input=document.getElementById('map-search');input.value='Encina de More';input.dispatchEvent(new Event('input',{bubbles:true}));return {found:[...document.querySelectorAll('#map-results a')].some(a=>a.textContent.includes('Encina de More')),ficha:[...document.querySelectorAll('#map-caption a')].some(a=>a.href.includes('encina-de-more/index.html'))};});ck(a.found&&a.ficha,'visor: búsqueda y ficha More')}
+ ready=await navigate(mapURL+'#mapa=guerra-2&lugar=lugares/el-paran',()=>document.querySelector('#map-status')?.textContent.includes('El-Parán'));
+ ck(ready,'visor: El-Parán resaltado');
+ if(ready)ck(await evaluate(()=>document.querySelector('#map-caption').textContent.includes('Arabá')&&[...document.querySelectorAll('#map-caption a')].some(a=>a.href.includes('el-paran/index.html'))),'visor: hipótesis y ficha El-Parán');
+ const geneURL=site+'visores/genealogias/index.html';
+ ready=await navigate(geneURL+'#lamina=03',()=>document.querySelector('#viewer svg')?.textContent.includes('Asquenaz'));
+ ck(ready,'visor genealógico: Asquenaz');
+ ready=await navigate(geneURL+'#lamina=04',()=>document.querySelector('#viewer svg')?.textContent.includes('Put'));
+ ck(ready,'visor genealógico: Put');
+ if(ready)ck(await evaluate(()=>[...document.querySelectorAll('#viewer svg title')].some(t=>t.textContent==='casluhim->filisteos')),'visor genealógico: PA-04a');
+ report.visores={mapas:26,casos:['Ararat','More','El-Parán','lámina 03','lámina 04'],interaccion:'zoom, restablecer, búsqueda, fichas, selección de láminas'};
+ }finally{await new Promise(resolve=>server.close(resolve));}
 }catch(e){report.errors.push(String(e));}finally{ws?.close();proc.kill();await fs.writeFile(path.join(out,'informe.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));}
 if(report.errors.length)process.exitCode=1;
