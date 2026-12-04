@@ -10,6 +10,16 @@ if __name__ == '__main__':
   from build_genesis_p8_preview import main as _preview_main
   _preview_main()
   raise SystemExit(0)
+ # Tras P9, el constructor ordinario usa el manifiesto consolidado,
+ # sin volver a generar Génesis 1–24 a partir de la antigua canalización.
+ from pathlib import Path as _Path
+ _manifest=_Path(__file__).resolve().parents[1]/'editorial/p9-genesis-25-50/release-manifest.json'
+ if _manifest.is_file():
+  if sys.argv[1:] not in ([],['--check']):
+   raise SystemExit('Usar scripts/build.py [--check] o un modo de candidato explícito.')
+  from stage_genesis_p9 import regenerate as _regenerate
+  _regenerate(check='--check' in sys.argv[1:])
+  raise SystemExit(0)
 
 from pathlib import Path
 import json,re,html,os,shutil,unicodedata
