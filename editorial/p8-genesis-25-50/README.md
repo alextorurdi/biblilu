@@ -55,3 +55,10 @@ El editor aprueba las cuatro propuestas del lote 03. Implementadas en commit 2fc
 Lote 04: 35 registros nuevos (26 metadatos confirmados, 2 metadatos principales confirmados con reservas, 5 identificaciones y 2 discrepancias). Inventario: 172/222 con registro, 50 pendientes, 121 de las 171 referencias inicialmente sin DOI con registro. No se certifica el respaldo textual de todas las afirmaciones. Propuestas P8-BIB-02e (URL de Granger-Taylor) y 02f (subtítulo Hess 2009), pendientes de aprobación, recogidas en cotejo-bibliografico-lote-04-20261204.json. Reservas de ediciones y paginación conservadas sin modificaciones.
 
 Punto exacto de continuación: 50 referencias pendientes en inventario-cotejo-p8.json y resolución de propuestas y reservas. P8 abierta; P9 no iniciada.
+
+## Decisiones P8-BIB-02e–f y lote 05 (04/12/2026)
+El editor aprueba las propuestas 02e y 02f. Aplicadas mediante commit d45821f14dd245106f9684929ab6c0e7ae0a7ffa (URL oficial UCL y subtítulo de Hess) y validadas en https://github.com/alextorurdi/biblilu/actions/runs/47342590119. Se conservan las 222 referencias, anclas y vínculos internos. El generador sigue sin escribir en docs/.
+
+Lote 05: 49 nuevos registros (29 metadatos confirmados, 7 metadatos principales con reservas, 12 identificaciones y 1 discrepancia); 221/222 tienen ahora registro de cotejo. Queda una referencia sin evidencia independiente suficiente: Tiras (1988), ISBE, vol. 4, p.859. El catálogo de la edición y una cita secundaria coinciden, pero no se ha consultado esa página; no confundir con la edición de 1915. No se suprime ni sustituye la referencia. Propuesta P8-BIB-02g: completar subtítulo y DOI de Routledge 2015, pendiente de aprobación. Véase cotejo-bibliografico-lote-05-20261204.json.
+
+P8 continúa abierta: resolver 02g, decidir sobre la reserva de Tiras, consolidar reservas bibliográficas de los lotes previos y realizar control final. 221 registros no equivalen a certificar 221 obras íntegramente ni todas las atribuciones. P9 no iniciada.
