@@ -136,11 +136,12 @@
   "incidencias": [
     {
       "id": "P8-BIB-01",
-      "estado": "aprobada_implementada_pendiente_validacion",
+      "estado": "aprobada_implementada_validada",
       "detalle": "Las siete entradas Jericke de 2016 citan la base Ortsangaben der Bibel. Su portada recomienda citar autor, título, base, año y URL y atribuye la edición a Jan Christian Gertz y Erasmus Gaß. La atribución de la base a Deutsche Bibelgesellschaft no figura como responsable editorial en la portada consultada. Propuesta: sustituir esa atribución por la identificación de la base y sus editores, conservar 2016a–g conforme al criterio de la base, uniformar fecha de última actualización/consulta. Fuente https://odb.bibelwissenschaft.de/.",
       "fecha_aprobacion": "2026-12-04",
       "commit": "69c91223acb4cfdaf4b1f97b216a295e9ee6f70a",
-      "implementacion": "El generador de revisión corrige las siete referencias, conserva sufijos, identificadores y enlaces inversos, añade los editores y las fechas de actualización verificadas, y utiliza el dominio oficial www.odb.bibelwissenschaft.de con fecha de consulta 4 de diciembre de 2026."
+      "implementacion": "El generador de revisión corrige las siete referencias, conserva sufijos, identificadores y enlaces inversos, añade los editores y las fechas de actualización verificadas, y utiliza el dominio oficial www.odb.bibelwissenschaft.de con fecha de consulta 4 de diciembre de 2026.",
+      "validacion": "https://github.com/alextorurdi/biblilu/actions/runs/47338589942"
     },
     {
       "id": "P8-BIB-02",
@@ -148,5 +149,5 @@
       "detalle": "Completar créditos, subtítulos e iniciales donde los catálogos lo respalden, sin cambiar identificadores ni texto de notas."
     }
   ],
-  "cambios": "P8-BIB-01 aprobada e implementada en el generador de revisión; no se modifican las notas, identificadores ni la web publicada. P8-BIB-02 sigue pendiente."
+  "cambios": "P8-BIB-01 aprobada, implementada y validada en GitHub Actions; sin modificación de notas ni de la web publicada. P8-BIB-02 sigue pendiente."
 }
