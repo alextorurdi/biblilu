@@ -9,7 +9,7 @@ on:
       - 'data/genesis_25_50_bes.json'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: extraccion-p3-bes
   cancel-in-progress: false
@@ -21,14 +21,13 @@ jobs:
       - name: Obtener repositorio
         uses: actions/checkout@v7
         with:
-          persist-credentials: true
+          persist-credentials: false
       - name: Proteger texto y fuentes editoriales existentes
         run: |
           sha256sum data/genesis_25_50_bes.json data/genesis.json data/registro_maestro.json > /tmp/fuentes-p3.sha
           find editorial/approved-pages/genesis -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/paginas-protegidas-p3.sha
       - name: Extraer las ocho categorías en los 874 versículos
         run: |
-          python3 scripts/extract_genesis_p3.py
           python3 scripts/extract_genesis_p3.py --check
           python3 - <<'PY'
           import json
@@ -48,13 +47,5 @@ jobs:
           sha256sum --check --status /tmp/fuentes-p3.sha
           sha256sum --check --status /tmp/paginas-protegidas-p3.sha
           test ! -d build/p2
-      - name: Guardar solo catálogos P3, sin publicar ni editar fichas
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/p3-extracciones-genesis-25-50.json editorial/p3-resumen-genesis-25-50.json
-          if ! git diff --cached --quiet; then
-            git commit -m "P3: primer catálogo de menciones BES de Génesis 25-50, pendiente de revisión"
-            git pull --rebase origin main
-            git push
-          fi
+      - name: Comprobar que el inventario histórico permanece intacto
+        run: git diff --exit-code -- data/ editorial/
