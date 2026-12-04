@@ -1,7 +1,7 @@
 {
   "fase": "T6",
   "fecha": "2026-12-04",
-  "estado": "iniciada_inventario_reconciliado_pendiente_redaccion",
+  "estado": "T6_en_revision_con_criterio_de_intervencion_minima",
   "fuentes": [
     {
       "path": "editorial/t6-genesis-1-24/inventario-notas-historicas.json",
@@ -34,9 +34,12 @@
       "adaptar": 62,
       "conservar": 88,
       "proponer_eliminacion": 3
-    }
+    },
+    "resueltas_T6": 8,
+    "conservadas_literalmente_T6": 8,
+    "pendientes_T6": 145
   },
-  "criterio": "Mantener identificadores 1–153 y no renumerar 154–264. Toda redacción sustantiva y retirada se someterá a aprobación por lotes. Mantener citas y referencias históricas que siguen siendo pertinentes.",
+  "criterio": "Preservar literalmente las notas originales siempre que sigan siendo válidas con BES 2026. Las glosas del hebreo que coinciden con RVR60 no requieren modificación por sí solas. Proponer cambios sólo por incompatibilidad real con BES, error o pérdida de sentido, y someterlos a aprobación. Mantener numeración y anclas históricas 1–153; no renumerar 154–264. No modificar notas por normalización estilística. Disponibilidad de artículos se verificará en T7.",
   "lotes": [
     {
       "lote": "T-L01",
@@ -95,7 +98,17 @@
         52,
         53
       ],
-      "estado": "pendiente_redaccion"
+      "estado": "parcialmente_resuelto_creacion_1_8",
+      "resueltas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "lote": "T-L02",
@@ -235,7 +248,10 @@
       "texto_BES": "Al principio Dios hizo el cielo y la tierra.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar remisión a cosmología, sin anunciar publicado hasta verificar.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-1\"><b>1</b><div>Para entender mejor el proceso de la Creación y acceder a una aclaración más detallada sobre los términos usados en este capítulo, recomendamos leer el Apéndice A: <a href=\"../../articulos/cosmologia-hebrea/index.html\">Cosmología Hebrea Bíblica</a>.<small>Apéndice pendiente de publicación.</small> <a href=\"#fnref-1\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 2,
@@ -248,7 +264,10 @@
       "texto_BES": "Dios dijo: «Que haya un espacio entre las aguas, para separar unas aguas de otras».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Espacio en BES; conservar firmamento como glosa.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-2\"><b>2</b><div><em>rā·qî·a‘</em> – “Firmamento”. Ver Apéndice A: <a href=\"../../articulos/cosmologia-hebrea/index.html\">Cosmología Hebrea Bíblica</a>.<small>Apéndice pendiente de publicación.</small> <a href=\"#fnref-2\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 3,
@@ -261,7 +280,10 @@
       "texto_BES": "Dios llamó cielo a ese espacio. Hubo tarde y mañana: el segundo día.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Cielo en singular; conservar análisis šāmayim.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-3\"><b>3</b><div><em>šā·mā·yim</em> – “Cielos”. Curiosamente en hebreo se da la misma coincidencia semántica que en español. Shamayim se refiere tanto al Cielo donde habita el Señor como al Cielo atmosférico. Ver Apéndice A: <em><a href=\"../../articulos/cosmologia-hebrea/index.html\">Cosmología Hebrea Bíblica</a></em>.<small>Apéndice pendiente de publicación.</small> <a href=\"#fnref-3\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 4,
@@ -274,7 +296,10 @@
       "texto_BES": "Dios dijo: «Que la tierra produzca hierba, plantas que den semilla y árboles frutales que den fruto con semilla, cada uno según su especie». Y así fue.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Glosa plantas/vegetación pertinente.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-4\"><b>4</b><div><em>‘ê·śeḇ</em> - “Plantas, vegetación”. <a href=\"#fnref-4\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 5,
@@ -287,7 +312,10 @@
       "texto_BES": "Dios dijo: «Que haya luces en el cielo para separar el día de la noche. Servirán como señales para marcar las épocas del año, los días y los años.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Luces en BES; conservar explicación de luminaria.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-5\"><b>5</b><div><em>lim·’ō·w·rōṯ</em> - “Luminaria, objeto que produce luz” <a href=\"#fnref-5\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 6,
@@ -300,7 +328,10 @@
       "texto_BES": "Dios dijo: «Hagamos al ser humano a nuestra imagen, semejante a nosotros. Que gobierne sobre los peces del mar, las aves del cielo, el ganado, toda la tierra y todos los animales que se mueven sobre la tierra».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Semejante a nosotros sustituye nuestra semejanza; mantener alternancia plural/singular.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-6\"><b>6</b><div><em>na·‘ă·śeh</em> – «Hagamos», primera persona del plural del verbo hebreo «hacer». También se emplea el plural en «nuestra imagen» y «nuestra semejanza», aunque en el versículo siguiente «creó» aparece en singular. Esta alternancia ha suscitado diversas consideraciones que exceden el marco de este proyecto <a href=\"#fnref-6\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 7,
@@ -313,7 +344,10 @@
       "texto_BES": "Dios dijo: «Les doy todas las plantas que producen semilla sobre toda la tierra y todos los árboles que dan fruto con semilla. Todo esto será su alimento.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar nombre divino; mantener debate alimentario.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-7\"><b>7</b><div>Existe una controversia alrededor de este versículo ya que Dios parece dar a entender que el ser humano debe consumir sólo alimentos vegetales. En el capítulo 4 vemos a Abel criando y sacrificando ovejas  a Jehová pero no hay una mención explícita a su consumo. La autorización de comer carne aparece explícitamente sólo después del Diluvio en Gn 9:3. Por tanto, hay un cierto debate sobre si la humanidad prediluviana era vegetariana. <a href=\"#fnref-7\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 8,
@@ -326,7 +360,10 @@
       "texto_BES": "En el séptimo día Dios llegó al fin de toda su obra y descansó de todo el trabajo que había hecho.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Descansó; conservar raíz šāḇaṯ/šabbāt.",
-      "estado": "pendiente_revision_T6"
+      "estado": "conservacion_literal_aprobada",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-8\"><b>8</b><div><em>way·yiš·bōṯ</em> – \"Reposó\", del verbo hebreo <em>šāḇaṯ</em>, «cesar» o «dejar de trabajar». De esta misma raíz procede <em>šabbāt</em>, \"sábado\" o \"día de descanso\". Aunque Génesis describe la santificación del séptimo día, todavía no utiliza el término <em>šabbāt</em>, que aparece posteriormente en Éxodo 16:23. En Éxodo 20:8-11 se establece expresamente la relación entre el descanso sabático y los siete días de la Creación. <a href=\"#fnref-8\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05a"
     },
     {
       "id": 9,
@@ -2214,5 +2251,24 @@
       "estado": "pendiente_revision_T6"
     }
   ],
-  "publicacion": false
+  "publicacion": false,
+  "criterio_original": "Mantener identificadores 1–153 y no renumerar 154–264. Toda redacción sustantiva y retirada se someterá a aprobación por lotes. Mantener citas y referencias históricas que siguen siendo pertinentes.",
+  "decisiones_T6": [
+    {
+      "id": "PA-05a",
+      "fecha": "2026-12-04",
+      "notas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "decision": "conservar_literal",
+      "registro": "editorial/t6-genesis-1-24/lote-01a-creacion.json"
+    }
+  ]
 }
