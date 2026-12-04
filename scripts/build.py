@@ -1,3 +1,12 @@
+# Modo aislado de revisión P8: debe ejecutarse antes de inicializar docs/.
+# La ejecución sin argumentos conserva íntegramente el generador histórico.
+if __name__ == '__main__':
+ import sys
+ if '--genesis-p8-preview' in sys.argv[1:]:
+  from build_genesis_p8_preview import main as _preview_main
+  _preview_main()
+  raise SystemExit(0)
+
 from pathlib import Path
 import json,re,html,os,shutil,unicodedata
 from urllib.parse import quote
