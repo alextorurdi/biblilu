@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/t5-candidato-browser.yml'
       - 'scripts/build_t5_candidato.mjs'
+      - 'scripts/build_t5_visores.mjs'
+      - 'scripts/test_t5_visores.mjs'
       - 'scripts/test_t5_candidato_browser.mjs'
       - 'editorial/t5-genesis-1-24/recursos/**'
       - 'editorial/t5-genesis-1-24/plan-insercion-recursos.json'
@@ -22,6 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node scripts/build_t5_visores.mjs
       - run: node scripts/build_t5_candidato.mjs
       - run: node scripts/test_t5_candidato_browser.mjs
       - uses: actions/upload-artifact@v4
