@@ -3,6 +3,7 @@
 import argparse, json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from integrar_genesis_p8 import inventory
+from build_metadata_p9 import publication_verified
 ROOT=Path(__file__).resolve().parents[1]
 P9=ROOT/'editorial/p9-genesis-25-50'
 MANIFEST=P9/'release-manifest.json'
@@ -23,7 +24,7 @@ def verify(site,data,report):
     assert set(p.name for p in data.iterdir() if p.is_file())==set(METADATA)
     assert read(data/'registro_maestro.json')['totales']['rutas_registradas']==593
     assert read(data/'bibliography_apa7.json')['total']==222
-    return {'version':1,'libro':'Génesis','estado':'candidato_integrado_no_publicado','fuente':'editorial/p8-genesis-25-50/manifest.json y decisiones aprobadas P8, presentación P9','sha256_sitio':m['sha256'],'sha256_metadatos':inventory(data),'archivos':m['archivos']}
+    return {'version':1,'libro':'Génesis','estado':'publicado_verificado' if publication_verified() else 'candidato_integrado_no_publicado','fuente':'editorial/p8-genesis-25-50/manifest.json y decisiones aprobadas P8, presentación P9','sha256_sitio':m['sha256'],'sha256_metadatos':inventory(data),'archivos':m['archivos']}
 def materialize(site,data):
     docs=ROOT/'docs'
     old=inventory(docs)

@@ -12,6 +12,10 @@ P8=ROOT/'editorial/p8-genesis-25-50'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
+def publication_verified():
+    p=P9/'cierre-p9-20261204.json'
+    return p.is_file() and read(p).get('estado')=='publicado_verificado' and read(p).get('publicado') is True
+
 def bibliography(site,out):
     base=read(ROOT/'editorial/p4-genesis-25-50/bibliografia-consolidada.json')
     notes=read(ROOT/'editorial/p6-genesis-25-50/bibliografia-notas.json')
@@ -40,7 +44,7 @@ def bibliography(site,out):
     assert len(entries)==len({e['id'] for e in entries})==222
     assert {e['id'] for e in entries}==(set(original)-{'bib-tiras-1988-33'})|{'bib-billigmeier-1977-troy-taruisa-etruscans'}
     assert sum(any('doi.org/' in u for u in e['enlaces_fuente']) for e in entries)==54
-    write(out/'bibliography_apa7.json',{'version':2,'format':'APA 7','total':222,'deleted_legacy':base['deleted_legacy'],'estado':'indice_generado_p9_no_publicado','entries':entries})
+    write(out/'bibliography_apa7.json',{'version':2,'format':'APA 7','total':222,'deleted_legacy':base['deleted_legacy'],'estado':'indice_generado_p9_publicado' if publication_verified() else 'indice_generado_p9_no_publicado','entries':entries})
     return entries
 
 def inventory(site,out,bib):
@@ -62,13 +66,13 @@ def inventory(site,out,bib):
         assert all((site/'assets'/a).is_file() for a in assets)
         trees=[x for x in assets if x.startswith('genealogias/')]
         map_assets={x['asset'] for x in maps if str(x['scene'])==route}
-        rows.append({'numero':n,'escena':title,'ruta':f'docs/genesis/{route}/index.html','inicio':verses[0],'final':verses[-1],'versiculos':len(verses),'notas':len(notes),'primera_nota':notes[0] if notes else None,'ultima_nota':notes[-1] if notes else None,'ilustraciones':[x for x in assets if x not in trees and x not in map_assets and x!='favicon.svg'],'arboles':trees,'mapas':[x['id'] for x in maps if str(x['scene'])==route],'fuente_editorial':source,'fuente_igual_a_salida':(ROOT/source).read_bytes()==p.read_bytes(),'traduccion':'RVR60' if n<=15 else 'BES 2026','estado':'implementado_candidato_no_publicado'})
+        rows.append({'numero':n,'escena':title,'ruta':f'docs/genesis/{route}/index.html','inicio':verses[0],'final':verses[-1],'versiculos':len(verses),'notas':len(notes),'primera_nota':notes[0] if notes else None,'ultima_nota':notes[-1] if notes else None,'ilustraciones':[x for x in assets if x not in trees and x not in map_assets and x!='favicon.svg'],'arboles':trees,'mapas':[x['id'] for x in maps if str(x['scene'])==route],'fuente_editorial':source,'fuente_igual_a_salida':(ROOT/source).read_bytes()==p.read_bytes(),'traduccion':'RVR60' if n<=15 else 'BES 2026','estado':'publicado_verificado' if publication_verified() else 'implementado_candidato_no_publicado'})
     assert [r['numero'] for r in rows]==list(range(1,35))
     assert sum(r['versiculos'] for r in rows)==1533 and sum(r['notas'] for r in rows)==264
     for new,old in zip(rows[:15],historical['escenas']):
         for key in ('numero','escena','ruta','inicio','final','versiculos','notas','primera_nota','ultima_nota'):assert new[key]==old[key],(new['numero'],key)
     totals=registry['totales']
-    result={'version_esquema':2,'libro':'Génesis','estado':'candidato_no_publicado','texto':{'capitulos':list(range(1,51)),'versiculos':1533,'capitulos_pendientes':[],'traducciones':{'1–24':'RVR60','25–50':'BES 2026'}},'resumen':{'escenas':34,'notas':264,'mapas_catalogados':25,'arboles_svg':totals['arboles_svg'],'registros_maestros':totals['rutas_registradas'],'fichas_principales':totals['fichas_principales'],'remisiones':totals['remisiones'],'entidades_con_menciones':totals['entradas_con_menciones'],'entidades_en_genealogias':sum(bool(e.get('genealogias',{})) for e in registry['entidades']),'entidades_con_mapas':sum(bool(e['mapas']) for e in registry['entidades']),'referencias_bibliograficas':len(bib),'articulos_proximamente':13,'archivos_web':sum(p.is_file() for p in site.rglob('*'))},'escenas':rows,'incidencias':[]}
+    result={'version_esquema':2,'libro':'Génesis','estado':'publicado_verificado' if publication_verified() else 'candidato_no_publicado','texto':{'capitulos':list(range(1,51)),'versiculos':1533,'capitulos_pendientes':[],'traducciones':{'1–24':'RVR60','25–50':'BES 2026'}},'resumen':{'escenas':34,'notas':264,'mapas_catalogados':25,'arboles_svg':totals['arboles_svg'],'registros_maestros':totals['rutas_registradas'],'fichas_principales':totals['fichas_principales'],'remisiones':totals['remisiones'],'entidades_con_menciones':totals['entradas_con_menciones'],'entidades_en_genealogias':sum(bool(e.get('genealogias',{})) for e in registry['entidades']),'entidades_con_mapas':sum(bool(e['mapas']) for e in registry['entidades']),'referencias_bibliograficas':len(bib),'articulos_proximamente':13,'archivos_web':sum(p.is_file() for p in site.rglob('*'))},'escenas':rows,'incidencias':[]}
     write(out/'inventario-genesis.json',result)
     print('P9 inventario',json.dumps(result['resumen'],ensure_ascii=False))
 
