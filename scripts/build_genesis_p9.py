@@ -68,7 +68,7 @@ def prepare(site,report):
     marker.write_bytes(b'')
     after=inventory(site)
     assert set(after)==set(before)|{'.nojekyll'}
-    changed=sorted(k for k in after if after[k]!=before[k])
+    changed=sorted(k for k in after if after[k]!=before.get(k))
     assert all(k.endswith('.html') or k=='.nojekyll' for k in changed)
     # No se eliminan recursos, no se reescriben versículos. Cotejo posterior obligatorio.
     residual=[]
