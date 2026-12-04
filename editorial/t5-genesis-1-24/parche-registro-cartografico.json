@@ -1,7 +1,7 @@
 {
   "fase": "T5",
   "fecha": "2026-12-04",
-  "estado": "parche_cartografico_candidato",
+  "estado": "parche_cartografico_26_mapas_con_region_ararat_y_contexto_more",
   "fuentes": [
     {
       "path": "editorial/t4-genesis-1-24/candidato/registro_maestro.json",
@@ -9,10 +9,10 @@
     },
     {
       "path": "editorial/t5-genesis-1-24/recursos/catalogo-mapas-candidato.json",
-      "sha": "6489acd90dce66dfcc4e8dc39fa5c0284af3bd06"
+      "sha": "202dfc6e6107e4e449feddb1d3aafad3e9d1dad1"
     }
   ],
-  "criterio": "Actualización por ID estable; no añadir coordenadas. El-Parán sustituye el destino de Guerra; Parán conserva ficha propia. No convertir relaciones contextuales en puntos.",
+  "criterio": "Actualización por ID estable; no añadir coordenadas a las fichas. El-Parán sustituye el destino de Guerra; Ararat se representa por rótulo regional; More se registra como relación contextual separada.",
   "cambios": [
     {
       "id": "lugares/astarot-carnaim",
@@ -134,6 +134,17 @@
       ]
     },
     {
+      "id": "lugares/montes-de-ararat",
+      "antes": [],
+      "despues": [
+        {
+          "mapa": "ararat",
+          "escena": "6",
+          "rotulo": "Ararat / Urartu"
+        }
+      ]
+    },
+    {
       "id": "lugares/moriah",
       "antes": [
         {
@@ -220,14 +231,14 @@
       "referencia": "Siquem",
       "tipo": "entorno",
       "texto": "La encina de More se sitúa en las proximidades de Siquem (Gn 12:6). Su ubicación exacta es desconocida; el rótulo Siquem no identifica el árbol.",
-      "representacion": "Referencia explicativa en ficha y pie del mapa; no asociar la ficha al mismo punto sin distinguir el carácter contextual."
+      "representacion": "Texto visible en mapa y entrada contextual del buscador, sin resaltado de punto. Pendiente aplicar a ficha HTML definitiva en integración."
     }
   ],
-  "pendiente": [
-    {
-      "id": "lugares/montes-de-ararat",
-      "representacion": "Mapa regional de tierras altas de Armenia y Urartu; no cumbre ni coordenada del arca. Pendiente base cartográfica adecuada y fuente regional."
-    }
-  ],
-  "publicacion": false
+  "pendiente": [],
+  "publicacion": false,
+  "totales": {
+    "mapas": 26,
+    "cambios": 11,
+    "contextos": 1
+  }
 }
