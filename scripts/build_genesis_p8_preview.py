@@ -49,7 +49,7 @@ def correct_jericke(site):
 
 
 def correct_bib02(site):
-    """P8-BIB-02a–f: correcciones aprobadas el 04/12/2026."""
+    """P8-BIB-02a–g: correcciones aprobadas el 04/12/2026."""
     import html, re
     p=site/'bibliografia/index.html'
     original=p.read_text(encoding='utf-8')
@@ -57,6 +57,7 @@ def correct_bib02(site):
         url='https://doi.org/'+value
         return ' <a class="bib-external" href="'+url+'" rel="noopener noreferrer" target="_blank">'+url+'</a>'
     replacements={
+        'bib-routledge-r-2015-51':('A tall story?','A tall story? Who were the Nephilim and how did they survive the flood?',doi('10.53751/001c.29386')),
         'bib-algaze-g-2013-38':('68–95','68–94',doi('10.4324/9780203096604.ch4')),
         'bib-day-2012-giants':('and the giants.','and the giants: Disputed points in the interpretation of Genesis 6:1–4.',''),
         'bib-emerton-1975-some-problems-in-genesis-xxxviii':('25</em>, 338–361.','25</em>(2), 338–361.',doi('10.2307/1516950')),
@@ -88,7 +89,7 @@ def correct_bib02(site):
         return [u for u in re.findall(r'href="([^"]+)"',s) if not u.startswith(('https://','http://'))]
     assert internal(original)==internal(result)
     p.write_text(result,encoding='utf-8')
-    print('P8-BIB-02a–f: 6 referencias corregidas, 2 DOI nuevos; anclas y enlaces internos conservados.')
+    print('P8-BIB-02a–g: 7 referencias corregidas, 3 DOI nuevos; anclas y enlaces internos conservados.')
 
 
 def main():
