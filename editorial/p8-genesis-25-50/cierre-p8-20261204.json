@@ -1,0 +1,75 @@
+{
+  "libro": "Génesis",
+  "fase": "P8",
+  "fecha": "2026-12-04",
+  "estado": "cerrada_en_revision_no_publicada",
+  "alcance": "Integración y control de Génesis 1–50, con las 19 nuevas escenas y las decisiones editoriales aprobadas. P9 no iniciada.",
+  "versiones": {
+    "genesis_1_24": "RVR 1960",
+    "genesis_25_50": "BES 2026"
+  },
+  "validacion": {
+    "commit": "8b6ddeb5ddd29c716efdcdbc2383c2b5e6131720",
+    "run": 47346066689,
+    "job": 145085935335,
+    "conclusion": "success",
+    "artefacto_sitio": 15848335012,
+    "artefacto_control": 15844954839,
+    "url": "https://github.com/alextorurdi/biblilu/actions/runs/47346066689",
+    "reconstrucciones_identicas": 2,
+    "docs_intacto": true
+  },
+  "resultados": {
+    "paginas": 676,
+    "archivos": 923,
+    "escenas": 34,
+    "versiculos": 1533,
+    "notas": 264,
+    "notas_p6_cotejadas": 111,
+    "referencias": 222,
+    "doi_vigentes": 54,
+    "mapas": 25,
+    "vistas_genealogicas": 21,
+    "articulos_proximamente": 13,
+    "enlaces_html": 20176,
+    "enlaces_locales": 19819,
+    "enlaces_externos": 357,
+    "fragmentos": 8025,
+    "vinculos_contextuales": 2840,
+    "errores_estaticos": 0,
+    "diferencias_textuales": {
+      "rvr60": 0,
+      "bes": 0,
+      "notas_p6": 0
+    },
+    "navegador": {
+      "anchos_px": [
+        1366,
+        390
+      ],
+      "resultado": "success",
+      "pruebas": "Escenas, páginas clave, imágenes, paneles laterales, fichas, notas, mapas, búsqueda bibliográfica y genealogías"
+    }
+  },
+  "decisiones": {
+    "p8_bib_01": "aprobada_implementada_validada",
+    "p8_bib_02a_m": "13 aprobadas_implementadas_validadas",
+    "p8_bib_03": "aprobada_implementada_validada",
+    "p8_bib_04": "21 reservas aceptadas explícitamente; conservar sin declarar verificación plena",
+    "referencias_vigentes_con_registro": 222,
+    "referencia_historica_ISBE_1988": "retirada, no verificada; anclas históricas conservadas"
+  },
+  "limites": [
+    "Cotejo bibliográfico de identidad/metadatos y comprobaciones textuales selectivas, no lectura integral de 222 obras ni verificación de toda atribución.",
+    "No se comprobó externamente cada URL ni cada parámetro dinámico de genealogía/atlas; controles estáticos y funcionales según alcance del informe.",
+    "Generador oficial dispone de modo de revisión reproducible, con base congelada permanente y overlay verificado; no se ha migrado todo a fuentes nativas del modo de publicación.",
+    "Los 13 artículos contienen Próximamente por decisión editorial; no presentarlos como redactados.",
+    "Los recursos finales proceden de los dosieres aprobados; no se certifica la disponibilidad independiente de todos los maestros."
+  ],
+  "p9": {
+    "estado": "no_iniciada",
+    "siguiente": "Integrar la revisión aprobada en las fuentes oficiales de publicación, actualizar pipeline y registro maestro, reconstruir y verificar sin desplegar hasta autorización de publicación, después publicar y comprobar la web conforme al protocolo."
+  },
+  "main_verificado": "dcfe0d0801b13e10bb1786cdb04e325ea6182f5f",
+  "publicado": false
+}
