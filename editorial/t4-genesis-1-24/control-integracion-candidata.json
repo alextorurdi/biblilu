@@ -1,0 +1,53 @@
+{
+  "fase": "T4",
+  "fecha": "2026-12-04",
+  "estado": "candidato_integrado_control_estatico_superado_pendiente_control_navegador",
+  "aprobaciones": [
+    "PA-02a",
+    "PA-02b",
+    "PA-03a",
+    "PA-03b",
+    "PA-03c",
+    "PA-03d",
+    "PA-03e"
+  ],
+  "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
+  "ultimo_commit_candidato": "f95537b0ada3f0ec0c16eb49f148f49aef1a68a7",
+  "rama": "genesis-transicion-bes2026",
+  "fuentes": {
+    "altas": "editorial/t4-genesis-1-24/altas-aprobadas.json",
+    "consolidacion": "editorial/t4-genesis-1-24/consolidacion-candidata.json",
+    "capa": "editorial/t3-genesis-1-24/control-cobertura-y-capa-provisional.json",
+    "candidato": "editorial/t4-genesis-1-24/candidato/"
+  },
+  "controles": {
+    "escenas_html": 15,
+    "fichas_html_nuevas": 5,
+    "versiculos_recuperados_literalmente": 659,
+    "enlaces_validados": 1203,
+    "fichas_enlazadas": 291,
+    "versiculos_enlazados": 504,
+    "notas_reservadas": 153,
+    "parrafos": 307,
+    "cortes_recursos": 47,
+    "rayas": 185,
+    "anclas_historicas": 114,
+    "registros_candidatos": 598,
+    "fichas_principales": 577,
+    "remisiones": 21,
+    "entradas_modales": 597,
+    "errores_estaticos": 0,
+    "archivos_docs_modificados": 0
+  },
+  "validacion": "Lectura posterior de los 15 HTML guardados: reconstrucción literal de BES con caracteres fuente; comparación de cada enlace por ref, desplazamiento y ID; comprobación de anclas internas y registro. No se ha ejecutado Chrome, ni verificado clics en navegador ni maquetación definitiva.",
+  "reservas": [
+    "Las fichas existentes enlazadas desde maquetas apuntan a los HTML preservados de producción; el catálogo candidato incluye las menciones nuevas, pero sus páginas anteriores aún no se han regenerado.",
+    "172 referencias preexistentes en 97 fichas no coinciden exactamente con una referencia individual de la nueva capa; incluyen rangos y referencias explicativas, no son 172 errores. Conservar y revisar editorialmente en T6.",
+    "La lista original de 244 coincidencias del barrido anterior no está disponible; mantener incidencia documental.",
+    "Gn 30:38,41: Abrevadero recoge las referencias, sin modificar escenas 25–50; eventual enlace retrospectivo pendiente.",
+    "Cartografía regional de Ararat y entorno de Siquem, y revisión de El-Parán en Guerra: T5; no fijar ubicaciones inciertas.",
+    "Revisar bibliografía de las altas y las adiciones de cuerpo propuestas en las fases correspondientes."
+  ],
+  "siguiente": "Control visual de candidato y T5: diseño y recursos; T6: notas y reservas editoriales.",
+  "publicacion": false
+}
