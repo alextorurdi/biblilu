@@ -2,7 +2,7 @@ name: P8 - validar revision consolidada sin publicar
 on:
   push:
     branches: [revision-p8-integracion-20261204]
-    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py','scripts/build.py','scripts/build_genesis_p8_preview.py']
+    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py','scripts/build.py','scripts/build_genesis_p8_preview.py','scripts/check_genesis_p8_preview.py']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +22,8 @@ jobs:
         run: |
           python3 scripts/build.py --genesis-p8-preview "$RUNNER_TEMP/p8-repeat"
           diff -qr "$RUNNER_TEMP/p8-review" "$RUNNER_TEMP/p8-repeat"
+      - name: Control estatico integral del sitio consolidado
+        run: python3 scripts/check_genesis_p8_preview.py "$RUNNER_TEMP/p8-review" "$RUNNER_TEMP/control-final-p8.json"
       - name: Instalar navegador
         run: |
           python3 -m pip install playwright
@@ -108,6 +110,23 @@ jobs:
                   assert page.locator('#map-caption a').filter(has_text='Rehobot').count()==1
                   page.locator('#map-in').click()
                   page.locator('#map-reset').click()
+                  page.goto(base+'genesis/10/index.html')
+                  page.locator('a[data-entry="onomastico/tiras"]:visible').first.click()
+                  page.locator('#entry-dialog').wait_for(state='visible')
+                  assert 'Billigmeier (1977, p. 9)' in page.locator('#dialog-content').inner_text()
+                  page.goto(base+'apendices/onomastico/tiras/index.html')
+                  assert page.locator('a[href*="bibliografia/index.html#"]').count()==4
+                  page.locator('a[href$="#bib-billigmeier-1977-troy-taruisa-etruscans"]').click()
+                  page.locator('#bibliography-search').fill('Billigmeier')
+                  assert page.locator('.bib-item:visible').count()==1
+                  assert page.locator('#bib-billigmeier-1977-troy-taruisa-etruscans').is_visible()
+                  page.locator('#bibliography-search').fill('')
+                  assert page.locator('.bib-item:visible').count()==222
+                  for term in ('Jericke','Saving the Children','Who were the Nephilim'):
+                      page.locator('#bibliography-search').fill(term)
+                      assert page.locator('.bib-item:visible').count()==(8 if term=='Jericke' else 1),term
+                  page.goto(base+'bibliografia/index.html#bib-tiras-1988-33')
+                  assert page.locator('#bib-tiras-1988-33').count()==1
                   page.goto(base+'assets/genealogias/visor.html')
                   page.locator('#canvas [data-person]').first.wait_for(state='attached')
                   keys=page.locator('#sheet option').evaluate_all('(xs)=>xs.map(x=>x.value)')
@@ -126,4 +145,9 @@ jobs:
         with:
           name: p8-revision-no-publicada
           path: ${{ runner.temp }}/p8-review
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: control-final-p8
+          path: ${{ runner.temp }}/control-final-p8.json
           retention-days: 30
