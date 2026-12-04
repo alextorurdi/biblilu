@@ -1,0 +1,91 @@
+name: P8 - validar revision consolidada sin publicar
+on:
+  push:
+    branches: [revision-p8-integracion-20261204]
+    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  revision:
+    if: github.ref == 'refs/heads/revision-p8-integracion-20261204'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar la base oficial P6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f editorial/p8-genesis-25-50/manifest.json
+          gh api repos/${{ github.repository }}/actions/artifacts/15670431845/zip > "$RUNNER_TEMP/base-p6.zip"
+          python3 scripts/integrar_genesis_p8.py --base "$RUNNER_TEMP/base-p6.zip" --salida "$RUNNER_TEMP/p8-review"
+      - name: Instalar navegador
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Pruebas sobre HTTP real
+        run: |
+          python3 - <<'PY'
+          import functools, os, re, threading
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=Path(os.environ['RUNNER_TEMP'])/'p8-review'
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/'
+          scenes=[p for p in (root/'genesis').glob('*/index.html') if re.search(r'id="gn-\d+-\d+"',p.read_text())]
+          assert len(scenes)==34,len(scenes)
+          routes=[p.relative_to(root).as_posix() for p in scenes]
+          routes += ['index.html','genesis/index.html','bibliografia/index.html','apendices/index.html','apendices/onomastico/index.html','apendices/mapas/index.html','apendices/atlas-pueblos/index.html','apendices/cartografia-detalle/index.html','apendices/genealogias/index.html','articulos/index.html']
+          articles=list((root/'articulos').glob('*/index.html'))
+          assert len(articles)==13
+          routes += [p.relative_to(root).as_posix() for p in articles]
+          for p in articles: assert 'Próximamente' in p.read_text(),p
+          errors=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (1366,390):
+                  page=browser.new_page(viewport={'width':width,'height':900})
+                  page.on('pageerror',lambda e: errors.append(str(e)))
+                  page.on('response',lambda r: errors.append(f'{r.status}: {r.url}') if r.url.startswith(base) and r.status>=400 else None)
+                  refs=[]; notes=[]
+                  for route in routes:
+                      response=page.goto(base+route,wait_until='load')
+                      assert response.status==200,route
+                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(width,route)
+                      for im in page.locator('img:visible').all():
+                          im.scroll_into_view_if_needed()
+                          im.evaluate('(e)=>e.decode().catch(()=>{})')
+                          assert im.evaluate('(e)=>e.complete && e.naturalWidth>0'),(route,im.get_attribute('src'))
+                      if route in routes[:len(scenes)]:
+                          refs += page.locator('[id^="gn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))')
+                          notes += page.locator('[id^="fn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))')
+                  assert len(refs)==len(set(refs))==1533,(width,len(refs))
+                  assert len(notes)==len(set(notes))==264,(width,len(notes))
+                  page.goto(base+'genesis/25-19/index.html')
+                  page.locator('a[data-entry]:visible').first.click()
+                  assert page.locator('#entry-dialog').is_visible()
+                  page.keyboard.press('Escape')
+                  page.locator('.fn-marker:visible').first.click()
+                  assert page.locator('#note-dialog').is_visible()
+                  page.goto(base+'assets/genealogias/visor.html')
+                  keys=page.locator('#sheet option').evaluate_all('(xs)=>xs.map(x=>x.value)')
+                  assert len(keys)==21
+                  for key in keys:
+                      page.locator('#sheet').select_option(key)
+                      assert page.locator('#canvas [data-person]').count()>0,key
+                  page.locator('#search').fill('Jacob')
+                  assert 'Jacob' in page.locator('#results').inner_text()
+                  page.close()
+              browser.close()
+          assert not errors,errors
+          print('P8 HTTP: 34 escenas, 1533 versículos, 264 notas, 13 artículos, 21 vistas genealógicas; escritorio y móvil.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p8-revision-no-publicada
+          path: ${{ runner.temp }}/p8-review
+          retention-days: 30
