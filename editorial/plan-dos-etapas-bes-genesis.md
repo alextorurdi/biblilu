@@ -46,3 +46,6 @@ Durante la Etapa I la web tendrá una edición **mixta y explícitamente indicad
 ## Estado de ejecución
 
 La decisión en dos etapas **no equivale a haber importado o publicado el texto**. El cambio a BES y su licencia declarada ya se han verificado en la página de eBible; el archivo de datos BES, la maquetación y las pruebas de P2 deben registrarse separadamente como realizados o pendientes conforme se ejecuten. La Etapa II permanece fuera de alcance hasta nueva orden editorial.
+
+## Actualización 04/12/2026
+Etapa I completada y publicada. P0–P9 de Génesis cerradas para la Etapa I. Véase [cierre definitivo](p9-genesis-25-50/cierre-p9-20261204.json). Se mantienen las quince escenas de RVR60; Etapa II no iniciada y expresamente pospuesta.

@@ -1,0 +1,29 @@
+name: P9 - validar registro de cierre definitivo
+on:
+  push:
+    branches: [cierre-p9-genesis-20261204]
+    paths: ['.github/workflows/validar-cierre-p9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          python3 scripts/build.py --check
+          git diff --exit-code 2cbb3562a713de4b69f9f2ac257c2a10b50c7ebf HEAD -- docs/ data/genesis.json data/genesis_25_50_bes.json editorial/approved-pages/
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path('editorial/p9-genesis-25-50/cierre-p9-20261204.json').read_text())
+          i=json.loads(Path('editorial/inventario-genesis.json').read_text())
+          assert c['publicado'] and c['estado']==i['estado']=='publicado_verificado'
+          assert len(i['escenas'])==len(c['matriz_escenas'])==34
+          assert all(e['estado']=='publicado_verificado' for e in i['escenas'])
+          assert all(e['estado']=='cerrada' for e in c['matriz_fases'])
+          print('P9: estados de publicación y matriz de cierre verificados.')
+          PY
