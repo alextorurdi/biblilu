@@ -19,7 +19,7 @@ def write_json(p,data):
 
 def prepare(site,report):
     _,new,_,_=p2.structure()
-    historical=json.loads((ROOT/'editorial/inventario-genesis.json').read_text(encoding='utf-8'))['escenas']
+    historical=json.loads(((ROOT/'editorial/p9-genesis-25-50/historico/inventario-genesis.json' if (ROOT/'editorial/p9-genesis-25-50/historico/inventario-genesis.json').is_file() else ROOT/'editorial/inventario-genesis.json')).read_text(encoding='utf-8'))['escenas']
     scenes=[{'numero':e['numero'],'titulo':e['escena'],'ruta':e['ruta'].split('/')[2]} for e in historical]+[{'numero':e['numero'],'titulo':e['titulo'],'ruta':e['ruta_p2']} for e in new]
     assert len(scenes)==34 and len({x['ruta'] for x in scenes})==34
     before=inventory(site)
@@ -60,7 +60,7 @@ def prepare(site,report):
     for p in site.rglob('*.html'):
         if p in scene_paths:continue
         s=p.read_text(encoding='utf-8')
-        newtext=s.replace('<span>Español · RVR 1960</span>','<span>Español · RVR60 / BES 2026</span>')
+        newtext=s.replace('<span>Español · RVR 1960</span>','<span>Español · RVR60 / BES 2026</span>').replace('Miniatura de revisión.','Imagen documental.')
         if newtext!=s:p.write_text(newtext,encoding='utf-8')
     after=inventory(site)
     assert set(before)==set(after)
@@ -70,11 +70,12 @@ def prepare(site,report):
     residual=[]
     for p in site.rglob('*.html'):
         s=p.read_text(encoding='utf-8')
-        for pattern in [r'<meta[^>]*noindex[^>]*>',r'<title>[^<]*(?:BORRADOR|REVISIÓN|propuesta de revisión)[^<]*</title>',r'<(?:p|h1|h2)[^>]*>[^<]*(?:BORRADOR P[2-8]|Borrador editorial|PREVISUALIZACIÓN P[2-8]|Miniatura de revisión|No publicado)[^<]*</(?:p|h1|h2)>']:
+        for pattern in [r'<meta[^>]*noindex[^>]*>',r'<title>[^<]*(?:BORRADOR|REVISIÓN|propuesta de revisión)[^<]*</title>',r'<(?:p|h1|h2|figcaption)[^>]*>[^<]*(?:BORRADOR P[2-8]|Borrador editorial|PREVISUALIZACIÓN P[2-8]|Miniatura de revisión|No publicado)[^<]*</(?:p|h1|h2|figcaption)>']:
             for m in re.finditer(pattern,s,re.I):residual.append([p.relative_to(site).as_posix(),m[0][:240]])
     write_json(report,{'estado':'candidato_no_publicado','archivos':len(after),'cambios_presentacion':changed,'marcas_revision_pendientes':residual,'sha256':after})
     print('P9 candidato:',len(after),'archivos;',len(changed),'ajustes de presentación;',len(residual),'marcas pendientes')
     for row in residual[:40]:print('P9 MARCA',row)
+    assert not residual,residual[:40]
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
