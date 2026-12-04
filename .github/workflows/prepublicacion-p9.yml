@@ -1,0 +1,173 @@
+name: P9 - candidato de publicacion sin desplegar
+on:
+  push:
+    branches: [integracion-p9-genesis-20261204]
+    paths: ['scripts/build_genesis_p9.py','scripts/build_registry_p9.py','scripts/build.py','scripts/check_genesis_p8_preview.py','.github/workflows/prepublicacion-p9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  revision:
+    if: github.ref == 'refs/heads/integracion-p9-genesis-20261204'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruir con generador oficial y base permanente
+        run: |
+          python3 scripts/build.py --genesis-p9-candidate "$RUNNER_TEMP/p9-candidate" --report "$RUNNER_TEMP/p9-manifest.json"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Comprobar reproduccion exacta independiente
+        run: |
+          python3 scripts/build.py --genesis-p9-candidate "$RUNNER_TEMP/p9-repeat" --report "$RUNNER_TEMP/p9-repeat-manifest.json"
+          diff -qr "$RUNNER_TEMP/p9-candidate" "$RUNNER_TEMP/p9-repeat"
+          cmp "$RUNNER_TEMP/p9-manifest.json" "$RUNNER_TEMP/p9-repeat-manifest.json"
+      - name: Generar registro maestro y comprobar fuentes
+        run: |
+          python3 scripts/build_registry_p9.py "$RUNNER_TEMP/p9-candidate" "$RUNNER_TEMP/p9-data"
+          python3 scripts/build_registry_p9.py "$RUNNER_TEMP/p9-repeat" "$RUNNER_TEMP/p9-data-repeat"
+          diff -qr "$RUNNER_TEMP/p9-data" "$RUNNER_TEMP/p9-data-repeat"
+          git ls-tree --name-only HEAD:.github/workflows
+          git diff --exit-code -- docs/ data/ editorial/approved-pages/
+      - name: Control estatico integral del sitio consolidado
+        run: python3 scripts/check_genesis_p8_preview.py "$RUNNER_TEMP/p9-candidate" "$RUNNER_TEMP/control-final-p8.json"
+      - name: Instalar navegador
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Pruebas sobre HTTP real
+        run: |
+          python3 - <<'PY'
+          import functools, os, re, threading
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          root=Path(os.environ['RUNNER_TEMP'])/'p9-candidate'
+          server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          base=f'http://127.0.0.1:{server.server_port}/'
+          scenes=[p for p in (root/'genesis').glob('*/index.html') if re.search(r'id="gn-\d+-\d+"',p.read_text())]
+          assert len(scenes)==34,len(scenes)
+          routes=[p.relative_to(root).as_posix() for p in scenes]
+          routes += ['index.html','genesis/index.html','bibliografia/index.html','apendices/index.html','apendices/onomastico/index.html','apendices/mapas/index.html','apendices/atlas-pueblos/index.html','apendices/cartografia-detalle/index.html','apendices/genealogias/index.html','articulos/index.html']
+          articles=list((root/'articulos').glob('*/index.html'))
+          assert len(articles)==13
+          routes += [p.relative_to(root).as_posix() for p in articles]
+          for p in articles: assert 'Próximamente' in p.read_text(),p
+          errors=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width in (1366,390):
+                  page=browser.new_page(viewport={'width':width,'height':900})
+                  page.on('pageerror',lambda e: errors.append(str(e)))
+                  page.on('response',lambda r: errors.append(f'{r.status}: {r.url}') if r.url.startswith(base) and r.status>=400 else None)
+                  refs=[]; notes=[]
+                  for route in routes:
+                      response=page.goto(base+route,wait_until='load')
+                      assert response.status==200,route
+                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(width,route)
+                      # Las imágenes laterales cambian de visibilidad al desplazarse.
+                      # Cargar y decodificar todos los elementos por identidad DOM, sin scroll.
+                      print(f'HTTP {width}px {route}',flush=True)
+                      images=page.evaluate("""async () => {
+                        const imgs=Array.from(document.images);
+                        for (const im of imgs) im.loading='eager';
+                        return Promise.all(imgs.map(async im => {
+                          let error=null, timer;
+                          try {
+                            await Promise.race([im.decode(),new Promise((_,reject)=>{
+                              timer=setTimeout(()=>reject(new Error('decode timeout')),15000);
+                            })]);
+                          } catch(e) { error=String(e); } finally { clearTimeout(timer); }
+                          return {src:im.currentSrc||im.src,ok:!error&&im.complete&&im.naturalWidth>0,error};
+                        }));
+                      }""")
+                      assert all(im['ok'] for im in images),(width,route,[im for im in images if not im['ok']])
+                      if route in routes[:len(scenes)]:
+                          refs += page.locator('[id^="gn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))')
+                          notes += page.locator('[id^="fn-"]').evaluate_all('(xs)=>xs.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))')
+                  assert len(refs)==len(set(refs))==1533,(width,len(refs))
+                  assert len(notes)==len(set(notes))==264,(width,len(notes))
+                  page.goto(base+'genesis/24/index.html')
+                  assert page.locator('#chapter-select option').count()==34
+                  page.locator('.chapter-nav a[href="../25/index.html"]').click()
+                  assert page.locator('h1').inner_text()=='De Abraham a Isaac'
+                  assert page.locator('#chapter-select option').count()==34
+                  assert 'BES' in page.locator('.subtitle').inner_text()
+                  page.locator('.chapter-nav a[href="../24/index.html"]').click()
+                  assert page.locator('h1').inner_text()=='Familia'
+                  assert 'Reina-Valera 1960' in page.locator('.subtitle').inner_text()
+                  page.goto(base+'genesis/25-19/index.html')
+                  if width==1366:
+                      panel=page.locator('.p6-side-panel[data-start="gn-26-2"]')
+                      page.locator('.p6-side-panel[data-start="gn-25-19"]').wait_for(state='visible')
+                      page.locator('#gn-26-2').evaluate("(el)=>window.scrollTo(0,el.getBoundingClientRect().top+scrollY-80)")
+                      panel.wait_for(state='visible',timeout=5000)
+                      page.evaluate('window.scrollTo(0,0)')
+                      page.locator('.p6-side-panel[data-start="gn-25-19"]').wait_for(state='visible',timeout=5000)
+                  else:
+                      assert page.locator('.p6-side-panel:visible').count()==0
+                      assert page.locator('.p6-mobile:visible').count()==2
+                  page.locator('a[data-entry]:visible').first.click()
+                  page.locator('#entry-dialog').wait_for(state='visible')
+                  page.keyboard.press('Escape')
+                  page.locator('.fn-marker:visible').first.click()
+                  page.locator('#note-dialog').wait_for(state='visible')
+                  page.goto(base+'apendices/mapas/index.html')
+                  page.wait_for_function("document.querySelectorAll('#map-select option').length === 25")
+                  for key in ['p6-17-3','p6-19-1','p6-22-1','p6-23-1','p6-24-2','p6-25-1','p6-26-1','p6-27-2','p6-30-7','p6-31-10']:
+                      page.locator('#map-select').select_option(key)
+                      page.wait_for_function("(key)=>document.querySelector('#map-canvas').shadowRoot?.querySelector('image')?.getAttribute('href')?.endsWith(key.replace('p6-','')+'.webp')",arg=key)
+                      assert page.locator('#map-caption a').count()>=3,key
+                  page.locator('#map-search').fill('Rehobot')
+                  assert 'Isaac' in page.locator('#map-results').inner_text()
+                  page.locator('#map-results a').filter(has_text='Isaac').first.click()
+                  page.wait_for_function("document.querySelector('#map-canvas').shadowRoot?.querySelector('image')?.getAttribute('href')?.endsWith('17-3.webp') && document.querySelector('#map-status').textContent.includes('Mapa ilustrado') && document.querySelector('#map-caption a[href*=\"lugares/rehobot-pozo/\"]')")
+                  assert page.locator('#map-caption a').filter(has_text='Rehobot').count()==1
+                  page.locator('#map-in').click()
+                  page.locator('#map-reset').click()
+                  page.goto(base+'genesis/10/index.html')
+                  page.locator('a[data-entry="onomastico/tiras"]:visible').first.click()
+                  page.locator('#entry-dialog').wait_for(state='visible')
+                  assert 'Billigmeier (1977, p. 9)' in page.locator('#dialog-content').inner_text()
+                  page.goto(base+'apendices/onomastico/tiras/index.html')
+                  assert page.locator('a[href*="bibliografia/index.html#"]').count()==4
+                  page.locator('a[href$="#bib-billigmeier-1977-troy-taruisa-etruscans"]').click()
+                  page.locator('#bibliography-search').fill('Billigmeier')
+                  assert page.locator('.bib-item:visible').count()==1
+                  assert page.locator('#bib-billigmeier-1977-troy-taruisa-etruscans').is_visible()
+                  page.locator('#bibliography-search').fill('')
+                  assert page.locator('.bib-item:visible').count()==222
+                  for term in ('Jericke','Saving the Children','Who were the Nephilim'):
+                      page.locator('#bibliography-search').fill(term)
+                      assert page.locator('.bib-item:visible').count()==(8 if term=='Jericke' else 1),term
+                  page.goto(base+'bibliografia/index.html#bib-tiras-1988-33')
+                  assert page.locator('#bib-tiras-1988-33').count()==1
+                  page.goto(base+'assets/genealogias/visor.html')
+                  page.locator('#canvas [data-person]').first.wait_for(state='attached')
+                  keys=page.locator('#sheet option').evaluate_all('(xs)=>xs.map(x=>x.value)')
+                  assert len(keys)==21
+                  for key in keys:
+                      page.locator('#sheet').select_option(key)
+                      assert page.locator('#canvas [data-person]').count()>0,key
+                  page.locator('#search').fill('Jacob')
+                  assert 'Jacob' in page.locator('#results').inner_text()
+                  page.close()
+              browser.close()
+          assert not errors,errors
+          print('P8 HTTP: 34 escenas, 1533 versículos, 264 notas, 13 artículos, 25 mapas, 21 vistas genealógicas; escritorio y móvil.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p9-candidato-no-publicado
+          path: ${{ runner.temp }}/p9-candidate
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: control-prepublicacion-p9
+          path: |
+            ${{ runner.temp }}/control-final-p8.json
+            ${{ runner.temp }}/p9-manifest.json
+            ${{ runner.temp }}/p9-data/
+          retention-days: 30
