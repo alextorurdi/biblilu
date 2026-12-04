@@ -1,16 +1,31 @@
 # P8 · Integración de Génesis 25–50 (04/12/2026)
 
-Estado: revisión local P8 reconstruida y validada; integración remota iniciada, sin publicar.
+Estado: integración técnica reproducible y pruebas HTTP reales superadas en rama de revisión; cotejo bibliográfico externo en curso. Sin publicación ni cierre definitivo de P8.
+
 Se mantienen los 13 artículos con «Próximamente». El editor ha aprobado los seis lotes de P6; no se reabre su revisión editorial.
 
+## Base e integración
 Base oficial: commit 4f1c35da82784c789ba87dc9ae4d96af88a0d617, Actions 47001611347, artefacto 15670431845 (SHA-256 e735e3f0bbcabf04c2458c92d3f8e490fff22c358d64d56eaf88004cc7faab3e). La rama de integración parte de main dcfe0d0801b13e10bb1786cdb04e325ea6182f5f.
 
-La revisión final se reproduce a partir de los 821 archivos del sitio base, mediante 106 reemplazos y 102 archivos nuevos; total 923. Sin eliminaciones. El paquete local contiene overlay/ y manifest.json con hashes de cada archivo de la base y del resultado. La prueba local de reconstrucción fue correcta. Servidor HTTP local: 923 archivos + 675 rutas de directorio = 1598 peticiones correctas, bytes idénticos. Chromium bloquea la navegación HTTP en el entorno local; la prueba en Actions está preparada, no ejecutada.
+Paquete incorporado por el editor: 821 archivos base + 102 nuevos y 106 reemplazos = 923 archivos, sin eliminaciones; manifiesto SHA-256 verificado. Control local inicial: 1598 peticiones HTTP correctas. Validación HTTP remota inicial: https://github.com/alextorurdi/biblilu/actions/runs/47334121040.
+
+La base exacta P6 se conserva permanentemente en dos fragmentos binarios, verificados por SHA-256 (commit a9ff4868be91453f92581bbd8849b6448f355db1). Ya no depende de la caducidad del artefacto de Actions. El generador oficial dispone de un modo explícito de revisión:
+```sh
+python scripts/build.py --genesis-p8-preview directorio-nuevo
+```
+Reconstruye la base congelada, aplica el overlay verificado y armoniza la cartografía. La generación histórica por defecto queda intacta. No es aún una migración completa a datos editoriales nativos ni un modo de publicación.
+
+## Cartografía y controles
+El visor común incorpora 15 mapas SVG anteriores y 10 mapas ilustrados aprobados de P6, con búsqueda, ampliación y enlaces entre mapas, fichas y escenas. No se asignan coordenadas artificiales a los mapas raster. Las imágenes se mantienen intactas; proceden de recursos incrustados en dosieres aprobados, no de maestros independientes verificados.
+
+La prueba cartográfica pasó en https://github.com/alextorurdi/biblilu/actions/runs/47335611722 tras corregir una espera asíncrona de la búsqueda. El nuevo modo oficial pasó en https://github.com/alextorurdi/biblilu/actions/runs/47335958853 (dos reconstrucciones idénticas, docs/ intacto, Chromium HTTP a 1366 y 390 px, 34 escenas, 1533 versículos, 264 notas, 13 artículos provisionales, 25 mapas y 21 vistas genealógicas). Artefacto de revisión: https://github.com/alextorurdi/biblilu/actions/runs/47335958853/artifacts/15840288869.
+
+## Bibliografía
+222 referencias, 113 con enlaces externos, 51 con DOI. Cotejo automatizado Crossref: 31 coincidencias, 1 aviso de entidad HTML y 19 consultas no confirmadas (18 límites de peticiones, 1 ausencia en Crossref). Ejecución: https://github.com/alextorurdi/biblilu/actions/runs/47335785457. Se han localizado fuentes alternativas para los 20 casos, con reservas de identidad o metadatos cuando procede; no equivale a certificación íntegra de las referencias. Registros: cotejo-bibliografico-20261204.json y reconciliacion-doi-20261204.json. No se suman automáticamente los seis cotejos selectivos a los 18 de P7, pues pueden solaparse. No se han modificado las referencias aprobadas.
 
 ## Continuación
-1. Incorporar el contenido de editorial/p8-genesis-25-50/ del ZIP BIBLILU_P8_paquete_integracion.zip a esta rama. No copiar a docs/ ni a main. Incluir todos los archivos del overlay, sin normalizar finales de línea.
-2. El flujo revision-p8-integracion.yml se ejecuta al subir el manifiesto o los recursos. Recupera la base exacta, reconstruye la revisión mediante scripts/integrar_genesis_p8.py y comprueba HTTP real con Chromium. No despliega.
-3. Revisar resultados, corregir incidencias. Conservar permanentemente la base P6 (el artefacto caduca el 02/01/2027) y la capa P8; integrar el proceso con el generador oficial a partir de fuentes verificadas antes de P9. El constructor acepta una carpeta base ya generada o el ZIP exacto.
-4. Completar el cotejo bibliográfico externo (18 entradas cotejadas selectivamente en P7) y la armonización cartográfica. Las imágenes de P6 proceden de los recursos incrustados en dosieres aprobados, no de maestros independientes verificados. No publicar ni cerrar P8 hasta superar las comprobaciones pendientes.
+- Completar el cotejo individual de las referencias sin DOI (171, incluidas las ya examinadas anteriormente), aclarar los avisos restantes de metadatos y comprobar correspondencia entre citas y fuentes.
+- Registrar incidencias editoriales que requieran aprobación, sin corregir silenciosamente textos aprobados.
+- Cerrar P8 cuando se hayan superado los controles pendientes. Preparar en P9 la integración de publicación controlada; no desplegar desde la rama de revisión.
 
-No se ha cambiado main ni el sitio publicado. Este registro no afirma que el paquete ya se haya subido.
+Main y docs/ permanecen intactos. No se ha publicado la revisión.
