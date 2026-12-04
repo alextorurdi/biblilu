@@ -1,0 +1,57 @@
+{
+  "fase": "T4",
+  "fecha": "2026-12-04",
+  "estado": "alta_aprobada_preparada_para_integracion",
+  "aprobacion": {
+    "id": "PA-02a",
+    "opcion": "A",
+    "decision": "Acepto la nueva ficha de El-Parán. Sigue con la transición."
+  },
+  "entries": [
+    {
+      "id": "lugares/el-paran",
+      "category": "lugares",
+      "name": "El-Parán",
+      "title": "El-Parán",
+      "text": "El-Parán. Lugar situado junto al desierto de Parán, mencionado como el extremo meridional de la campaña militar de Quedorlaomer y sus aliados. Hechos bíblicos Los reyes aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6). Ubicación Tradicionalmente identificado con la antigua ciudad de Elat, situada en el extremo septentrional del golfo de Áqaba (Brown et al., 1906; Ryle, 1921). Alternativamente, Elitzur ha propuesto su identificación con la llanura del Arabá, que delimita por el oeste la región montañosa de Seir. Su ubicación exacta permanece incierta. Etimología Del hebreo אֵיל פָּארָן (*ʾêl pāʾrān*), generalmente interpretado como «terebinto de Parán», aunque también se ha propuesto el significado de «llanura de Parán», en consonancia con la tradición de los tárgumes arameos. Ver también [[lugares/paran|Parán]]. Referencias Gn 14:6.",
+      "body": "Lugar situado junto al desierto de Parán, mencionado como el extremo meridional de la campaña militar de Quedorlaomer y sus aliados.\n\n### Hechos bíblicos\n\nLos reyes aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6).\n\n### Ubicación\n\nTradicionalmente identificado con la antigua ciudad de Elat, situada en el extremo septentrional del golfo de Áqaba (Brown et al., 1906; Ryle, 1921). Alternativamente, Elitzur ha propuesto su identificación con la llanura del Arabá, que delimita por el oeste la región montañosa de Seir. Su ubicación exacta permanece incierta.\n\n### Etimología\n\nDel hebreo אֵיל פָּארָן (*ʾêl pāʾrān*), generalmente interpretado como «terebinto de Parán», aunque también se ha propuesto el significado de «llanura de Parán», en consonancia con la tradición de los tárgumes arameos.\n\nVer también [[lugares/paran|Parán]].\n\n### Referencias\n\nGn 14:6.",
+      "mentions": [
+        "Gn 14:6"
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "lugares/el-paran",
+      "destino": "lugares/paran",
+      "tipo": "relacion_geografica_no_identidad",
+      "reciproca": true
+    }
+  ],
+  "mapas": [
+    {
+      "mapa": "guerra-2",
+      "accion": "revisar marcador existente de Parán, distinguir región de enclave; no asignar coordenadas definitivas hasta resolver alternativa geográfica",
+      "fase": "T5"
+    }
+  ],
+  "bibliografia_verificacion": [
+    {
+      "autor": "Elitzur, Y.",
+      "titulo": "Beha'alotekha - The Wilderness of Paran",
+      "url": "https://www.etzion.org.il/en/tanakh/studies-tanakh/core-studies-tanakh/behaalotekha-wilderness-paran"
+    },
+    {
+      "titulo": "Ortsangaben im Buch Genesis: El-Paran",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=31"
+    },
+    {
+      "autor": "Ryle, H. E.",
+      "titulo": "The Book of Genesis",
+      "referencia": "Gn 14:6",
+      "url": "https://lemma.gebible.app/v/genesis/14/6"
+    }
+  ],
+  "publicacion": false,
+  "integracion": "Entrada en formato del catálogo data/entries.json; alta editorial en rama de transición. Pendiente consolidar en fuentes definitivas y regenerar HTML durante integración."
+}
