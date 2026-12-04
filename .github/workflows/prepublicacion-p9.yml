@@ -2,10 +2,13 @@ name: P9 - candidato de publicacion sin desplegar
 on:
   push:
     branches: [integracion-p9-genesis-20261204]
-    paths: ['scripts/build_genesis_p9.py','scripts/build_registry_p9.py','scripts/build.py','scripts/check_genesis_p8_preview.py','.github/workflows/prepublicacion-p9.yml']
+    paths: ['scripts/build_genesis_p9.py','scripts/build_registry_p9.py','scripts/build_metadata_p9.py','scripts/stage_genesis_p9.py','scripts/build.py','scripts/check_genesis_p8_preview.py','.github/workflows/prepublicacion-p9.yml']
   workflow_dispatch:
+concurrency:
+  group: integracion-genesis-p9
+  cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write
 jobs:
   revision:
     if: github.ref == 'refs/heads/integracion-p9-genesis-20261204'
@@ -13,6 +16,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Conservar instantaneas historicas verificadas
+        run: |
+          test "$GITHUB_REF" = refs/heads/integracion-p9-genesis-20261204
+          hist=editorial/p9-genesis-25-50/historico
+          mkdir -p "$hist"
+          for src in data/registro_maestro.json data/bibliography_apa7.json editorial/inventario-genesis.json; do
+            git show dcfe0d0801b13e10bb1786cdb04e325ea6182f5f:"$src" > "$RUNNER_TEMP/$(basename "$src")"
+            if test -f "$hist/$(basename "$src")"; then cmp "$hist/$(basename "$src")" "$RUNNER_TEMP/$(basename "$src")"; else cp "$RUNNER_TEMP/$(basename "$src")" "$hist/"; fi
+          done
       - name: Reconstruir con generador oficial y base permanente
         run: |
           python3 scripts/build.py --genesis-p9-candidate "$RUNNER_TEMP/p9-candidate" --report "$RUNNER_TEMP/p9-manifest.json"
@@ -25,8 +39,8 @@ jobs:
           cmp "$RUNNER_TEMP/p9-manifest.json" "$RUNNER_TEMP/p9-repeat-manifest.json"
       - name: Generar registro maestro y comprobar fuentes
         run: |
-          python3 scripts/build_registry_p9.py "$RUNNER_TEMP/p9-candidate" "$RUNNER_TEMP/p9-data"
-          python3 scripts/build_registry_p9.py "$RUNNER_TEMP/p9-repeat" "$RUNNER_TEMP/p9-data-repeat"
+          python3 scripts/build_metadata_p9.py "$RUNNER_TEMP/p9-candidate" "$RUNNER_TEMP/p9-data"
+          python3 scripts/build_metadata_p9.py "$RUNNER_TEMP/p9-repeat" "$RUNNER_TEMP/p9-data-repeat"
           diff -qr "$RUNNER_TEMP/p9-data" "$RUNNER_TEMP/p9-data-repeat"
           git ls-tree --name-only HEAD:.github/workflows
           git diff --exit-code -- docs/ data/ editorial/approved-pages/
@@ -158,6 +172,19 @@ jobs:
           assert not errors,errors
           print('P8 HTTP: 34 escenas, 1533 versículos, 264 notas, 13 artículos, 25 mapas, 21 vistas genealógicas; escritorio y móvil.')
           PY
+      - name: Materializar candidato validado en rama de integracion
+        run: |
+          test "$GITHUB_REF" = refs/heads/integracion-p9-genesis-20261204
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = dcfe0d0801b13e10bb1786cdb04e325ea6182f5f
+          python3 scripts/stage_genesis_p9.py --stage --site "$RUNNER_TEMP/p9-candidate" --metadata "$RUNNER_TEMP/p9-data" --report "$RUNNER_TEMP/p9-manifest.json"
+          python3 scripts/build.py --check
+          git diff --exit-code -- data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/
+          git add -- docs/ data/registro_maestro.json data/bibliography_apa7.json editorial/inventario-genesis.json editorial/p9-genesis-25-50/
+          if ! git diff --cached --quiet; then
+            git -c user.name='BIBLILU revision bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'P9: materializar candidato verificado e indices consolidados sin desplegar'
+            git push origin HEAD:refs/heads/integracion-p9-genesis-20261204
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: p9-candidato-no-publicado
