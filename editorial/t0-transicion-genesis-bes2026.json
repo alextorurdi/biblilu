@@ -2,7 +2,7 @@
   "proyecto": "BIBLILU",
   "fecha": "2026-12-04",
   "fase": "T0",
-  "estado": "en_curso_fuente_pendiente_de_descarga_y_cotejo",
+  "estado": "T0_tecnicamente_completada_pendiente_PA01",
   "autorizacion": "Inicio T0 por el editor; Etapa II abierta, sin autorización de publicación ni fusión",
   "base": {
     "commit": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
@@ -24,8 +24,14 @@
     "url": "https://ebible.org/Scriptures/spabes_usfm.zip",
     "archivo": "02-GENspabes.usfm",
     "sha256_esperado_p2": "45c412d35fd1cbcf51ad4405ed0c3dea840cb7db39b157c0bbebd244fe51c578",
-    "sha256_nueva_descarga": null,
-    "estado": "Descarga local fallida por DNS; se prepara acción de importación restringida a la rama de transición."
+    "sha256_nueva_descarga": "45c412d35fd1cbcf51ad4405ed0c3dea840cb7db39b157c0bbebd244fe51c578",
+    "estado": "Importada y verificada: ZIP idéntico al de P2 y 874/874 textos publicados Gn 25–50 coincidentes; 659/659 referencias Gn 1–24 completas.",
+    "datos": "data/genesis_1_24_bes.json",
+    "procedencia_registro": "editorial/procedencia-bes-genesis-1-24.json",
+    "sha256_datos": "35d46a5c1e567e36f04fa1b56b8e34eab3c9c72a0c9c875f08abce5105a5432c",
+    "git_blob_sha": "4f05134555dd24fb904139ad3801d9295400bf20",
+    "workflow_run": 47386560606,
+    "commit_importacion": "bd07deb49887cca89e9d518ca5e268ee0ae931fe"
   },
   "inventario": {
     "escenas": [
@@ -983,8 +989,37 @@
     }
   ],
   "pendientes": [
-    "Descargar paquete oficial y verificar SHA-256 y 874 textos BES aprobados.",
-    "Extraer y verificar 659 referencias BES en archivo independiente.",
-    "PA-01: confirmar fuente y base antes de T1."
-  ]
+    "PA-01: aprobación editorial de la fuente y base antes de T1."
+  ],
+  "control_final": {
+    "referencias_bes": 659,
+    "unicas": 659,
+    "capitulos": 24,
+    "etiquetas_incorrectas": 0,
+    "version_anterior_preservada": true,
+    "archivos_cambiados": [
+      {
+        "path": ".github/workflows/t0-importar-bes-genesis.yml",
+        "status": "added"
+      },
+      {
+        "path": "data/genesis_1_24_bes.json",
+        "status": "added"
+      },
+      {
+        "path": "editorial/procedencia-bes-genesis-1-24.json",
+        "status": "added"
+      },
+      {
+        "path": "editorial/t0-transicion-genesis-bes2026.json",
+        "status": "added"
+      },
+      {
+        "path": "scripts/import_bes_genesis_t0.py",
+        "status": "added"
+      }
+    ],
+    "publicacion": false,
+    "incidencia_001": "Etiqueta 2-2 correcta en nueva fuente; archivo histórico preservado"
+  }
 }
