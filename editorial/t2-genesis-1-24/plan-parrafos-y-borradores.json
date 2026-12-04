@@ -1,7 +1,7 @@
 {
   "fase": "T2",
   "fecha": "2026-12-04",
-  "estado": "borradores_generados_revision_editorial_visual_pendiente",
+  "estado": "borradores_ajustados_pendiente_control_visual",
   "base": "e9836b070791ba5cab36d025c69adf31a64d06df",
   "fuente": "data/genesis_1_24_bes_formato.json",
   "criterio": "Párrafos por unidad narrativa, con cortes obligatorios de recursos extraídos del HTML P9. Maqueta autónoma basada en convenciones P2; no es la integración de diseño final. Las notas son reservas al final de verso, no redacciones ni anclajes internos definitivos. No se incluyen enlaces de entidades hasta T3. Los recursos se representan por reservas de posición, no imágenes.",
@@ -505,11 +505,11 @@
   ],
   "casos_mismo_hablante": {
     "dentro_versiculo": [
-      "19:9#2"
+      "19:9#2",
+      "16:13#2"
     ],
     "entre_versiculos": [
       "9:26",
-      "11:4",
       "15:3",
       "16:10",
       "16:11",
@@ -523,5 +523,23 @@
     "Control de párrafos y cortes de recursos en escritorio y móvil; integración T5.",
     "Reconciliar fichas y notas en T3–T6."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "revision_contextual": [
+    {
+      "ref": "11:4",
+      "decision": "Nuevo parlamento después de la acción narrativa de 11:3; raya en línea nueva."
+    },
+    {
+      "ref": "16:13",
+      "decision": "BES dice «porque dijo», no «pensó». Tratar como segundo tramo del mismo hablante, con inciso en la misma línea; no inferir pensamiento."
+    },
+    {
+      "ref": "18:15",
+      "decision": "Respuesta de él remite al Señor que acaba de hablar en 18:13–14; atribución contextual divina. 18:10 permanece provisionalmente negra."
+    },
+    {
+      "ref": "24:12–14; 24:42–44",
+      "decision": "Oración interior identificada por 24:45; cursiva sin raya en primera presentación; en relato del siervo, conservar comillas internas y distinguir pensamiento del marco oral."
+    }
+  ]
 }
