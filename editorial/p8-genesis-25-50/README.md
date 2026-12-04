@@ -41,3 +41,10 @@ No se ha cambiado el sitio ni la rama main en este avance documental. P8 contin�
 
 ## Decisión editorial P8-BIB-01 — aprobada (04/12/2026)
 El editor aprueba la corrección de las siete referencias de Jericke. Implementada mediante scripts/build_genesis_p8_preview.py (commit 69c91223acb4cfdaf4b1f97b216a295e9ee6f70a). Se atribuye la edición de Ortsangaben der Bibel a J. C. Gertz y E. Gaß, se conservan los sufijos 2016a–g y los identificadores, y se indican las fechas de actualización verificadas y la fecha de consulta 04/12/2026. Se emplean las URL oficiales www.odb.bibelwissenschaft.de comprobadas directamente. El inventario bibliográfico anterior documenta la situación antes de esta corrección; su cobertura de 96/222 no cambia. Validación: https://github.com/alextorurdi/biblilu/actions/runs/47338589942. P8-BIB-02 y las 126 referencias sin cotejo consolidado permanecen pendientes. No se publica ni se modifica main.
+
+## Avance documental — lote 03 (04/12/2026)
+P8-BIB-01 queda aprobada, implementada y validada: Actions 47338589942 terminó correctamente, incluidas dos reconstrucciones reproducibles y pruebas HTTP reales. No se ha modificado main ni docs/.
+
+Se han incorporado 41 registros nuevos de cotejo en cotejo-bibliografico-lote-03-20261204.json: 32 coincidencias de metadatos principales, 7 identificaciones con reservas de comprobación y 2 discrepancias de metadatos. Inventario actualizado: 137/222 referencias con registro, 85 sin registro consolidado; 86 de las 171 referencias inicialmente sin DOI tienen registro. No se certifica el respaldo textual de todas las citas. Las cuatro propuestas P8-BIB-02a–d (Algaze, Day, Emerton y Biblia Hebraica Stuttgartensia) quedan documentadas, sin aplicar. Las reservas previas P8-BIB-02 siguen vigentes. No se modifica la bibliografía visible ni las notas en este lote.
+
+Punto exacto de continuación: 85 referencias pendientes (filtrar estado pendiente en inventario-cotejo-p8.json), y resolución editorial de las propuestas y reservas documentadas. P8 permanece abierta y P9 no iniciada.
