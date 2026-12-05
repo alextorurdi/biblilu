@@ -18,8 +18,8 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 |---|---|---|
 | RT-00 | Inventario y diagnóstico | Cerrado |
 | RT-01 | Unificación del índice | Cerrado y aprobado |
-| RT-02 | Encabezados y estructura | En curso |
-| RT-03 | Revisión y ampliación de fichas antiguas | Pendiente |
+| RT-02 | Encabezados y estructura | Cerrado y verificado |
+| RT-03 | Revisión y ampliación de fichas antiguas | En curso |
 | RT-04 | Integración cartográfica en el Atlas | Pendiente |
 | RT-05 | Bibliografía, remisiones y enlaces | Pendiente |
 | RT-06 | Homogeneización de ventanas modales | Pendiente |
@@ -64,3 +64,11 @@ No se publica ni se cierra RT-02 hasta resolver RT-02b.3 y completar los control
 **Aprobada por el editor:** integrar «Controversia» en «Identificación» en Amalecitas y Ceneos. Los párrafos completos se trasladan al final de Identificación, inmediatamente antes de Cultura, sin subapartado ni cambios de redacción, citas o enlaces. Se elimina el encabezado Controversia en ambas fichas.
 
 Commits: `8cb4c10b60b01a04bb8760478522b9280a5c5292` (Amalecitas) y `987d3f506f48c5b1f8f9751fb2c30841296ee381` (Ceneos). Se verifica la reversibilidad exacta del traslado. La comprobación académica de las afirmaciones queda para RT-03. RT-02 sigue abierta hasta su control final; no se publica.
+
+## RT-02 — Cierre
+
+**Cerrada y verificada el 05/12/2026.** El editor autoriza completar los controles, registrar el cierre e iniciar RT-03. Candidato controlado: `6c3edc1986c873456bf1bf366f15a3071f6a60a7`. [Control integral](https://github.com/alextorurdi/biblilu/actions/runs/47564082556), trabajo 145811765347, artefacto 15950178871. En Chromium a 320, 390 y 1280 px: 46 entradas, 44 encabezados uniformes, 44 apartados únicos de Referencias, cero desbordamientos y cero errores JS. Se verifican 211 destinos internos únicos (archivo/ancla), sin incidencias detectadas; se preservan los destinos originales. La primera ejecución detectó cuatro contenedores vacíos de menciones en Amonitas, Moabitas, Filisteos y Heteos; fueron retirados, sin cambios textuales. La revisión de rangos y fuentes permanece en RT-05. Las ventanas modales quedan para RT-06.
+
+## RT-03 — Apertura
+
+El control de cierre identifica 24 fichas con 60 apartados básicos ausentes (12 Hechos bíblicos, 12 Identificación, 12 Cultura, 24 Etimología), 20 fichas con estructura básica completa y dos remisiones excluidas. Se abre RT-03 con revisión por lotes de las 27 fichas anteriores a P4, conservando las 17 fichas P4 salvo incidencias editoriales constatadas. Priorizar la información disponible y fuentes especializadas; distinguir tradición bíblica, identificación histórica y cultura del lugar de una atribución étnica demostrada. No completar por simetría con conjeturas. Las propuestas de redacción y fuentes se someten a aprobación antes de integrarlas. No se publican cambios.
