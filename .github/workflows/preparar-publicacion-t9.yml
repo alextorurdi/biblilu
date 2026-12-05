@@ -1,0 +1,63 @@
+name: T9 · Preparar producción certificada sin desplegar
+on:
+  push:
+    branches: [publicacion-t9-genesis-bes2026]
+    paths:
+      - '.github/workflows/preparar-publicacion-t9.yml'
+      - 'scripts/prepare_genesis_t9.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: read
+jobs:
+  preparar:
+    if: github.ref == 'refs/heads/publicacion-t9-genesis-bes2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Confirmar base y configuración real de Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git rev-parse origin/main)" = a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"} and p["build_type"]=="legacy"; print("Pages:",p["html_url"],p["source"])'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python scripts/build_t8_fichas.py
+      - run: node scripts/build_t5_visores.mjs
+      - run: node scripts/build_t5_candidato.mjs
+      - run: node scripts/build_t6_candidato.mjs
+      - run: node scripts/build_t7_candidato.mjs
+      - run: python scripts/build_t8_escenas.py
+      - run: python scripts/prepare_genesis_t9.py prepare
+      - run: python scripts/test_t8_static.py
+      - run: python scripts/test_t8_browser.py
+      - run: python scripts/prepare_genesis_t9.py stage
+      - run: python scripts/build.py --check
+      - name: Confirmar inmutabilidad de fuentes históricas y materializar rama de publicación
+        run: |
+          git diff --exit-code -- data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0
+          git add docs/ data/entries.json data/registro_maestro.json data/bibliography_apa7.json editorial/inventario-genesis.json editorial/approved-pages/genesis/ editorial/t9-genesis-bes2026/release-manifest.json
+          git diff --cached --stat | tail -n 5
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "T9: materializar producción BES 2026 certificada, sin desplegar"
+          git push origin HEAD:publicacion-t9-genesis-bes2026
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biblilu-t9-prepublicacion
+          path: build/t8-reports/
+          retention-days: 90
