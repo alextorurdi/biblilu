@@ -50,7 +50,7 @@ def ref_link(t):
     c,v=map(int,m.groups());route=scene_routes.get((c,v))
     if route is None:return esc(t)
     return '<a href="../../../genesis/'+route+'/index.html#gn-'+str(c)+'-'+str(v)+'">'+esc(t)+'</a>'
-bibids={'Hess, 2007':'bib-hess-r-2007-8','Strong, 1890':'bib-strong-1890-concordance','Brown et al., 1906':'bib-brown-driver-briggs-1906-lexicon','Ryle, 1921':'bib-ryle-1921-genesis'}
+bibids={'Hess, 2007':'bib-hess-r-2007-8','Strong, 1890':'bib-strong-1890-concordance','Brown et al., 1906':'bib-brown-driver-briggs-1906-lexicon','Ryle, 1921':'bib-ryle-1921-genesis','Metropolitan Museum of Art, s. f.':'bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de','Ter Haar Romeny y De Hoop, 2026':'bib-ter-haar-romeny-de-hoop-2026-shoqet'}
 def render(text):
     s=esc(text)
     s=re.sub(r'\[\[([^|\]]+)\|([^\]]+)\]\]',lambda m:'<a href="../../../apendices/'+m[1]+'/index.html">'+m[2]+'</a>',s)
@@ -84,6 +84,30 @@ def update_backlinks(doc,mentions,add=False):
     p.clear()
     p.append(soup(' · '.join(ref_link(t) for t in mentions)))
     return True
+# PA-08: supplement the T4 baseline only in the generated candidate.
+pa08=load(ROOT/'editorial/t8-genesis-1-24/propuestas-completar-objetos.json')
+pa08_report=[]
+for proposal in pa08['propuestas']:
+    assert proposal['estado']=='aprobada',proposal['id']
+    id=proposal['ficha'];x=entries[id];original=x['body']
+    marker='### Etimología'
+    assert original.count(marker)==1 and '### Características y usos' not in original
+    block=''.join('### '+heading+'\n\n'+'\n\n'.join(paragraphs)+'\n\n' for heading,paragraphs in proposal['secciones'].items())
+    updated=original.replace(marker,block+marker)
+    if id=='objetos/abrevadero':
+        old_sentence='El hebreo שֹׁקֶת (*šōqeṯ*) designa un abrevadero o recipiente para beber;'
+        new_sentence='El hebreo שֹׁקֶת (*šōqeṯ*) designa un abrevadero o recipiente para beber y deriva de la raíz hebrea *šqh*, «dar de beber» o «regar»;'
+        assert updated.count(old_sentence)==1
+        updated=updated.replace(old_sentence,new_sentence).replace('Gn 30:41 y Ex 2:16.','Gn 30:41 y Ex 2:16 (Brown et al., 1906).')
+    # Preserve the approved list and add contextual reference intervals, not modal mention claims.
+    updated=updated.rstrip().removesuffix('.')+'; '+'; '.join(proposal['referencias_adicionales'])+'.'
+    x['body']=updated
+    entity=next(e for e in reg['entidades'] if e['id']==id)
+    entity.setdefault('fuentes',[])
+    source='editorial/t8-genesis-1-24/propuestas-completar-objetos.json'
+    if source not in entity['fuentes']:entity['fuentes'].append(source)
+    pa08_report.append({'id':id,'decision':proposal['id'],'secciones':list(proposal['secciones']),'original':original,'definitivo':updated,'menciones_preservadas':x['mentions']})
+save(OUT/'integracion-pa08.json',pa08_report)
 # Approved new cards use native production shell and the full approved T4 body.
 new_ids=set(entries)-set(old)
 assert len(new_ids)==5
@@ -97,6 +121,15 @@ for id in sorted(new_ids):
     for part in x['body'].split('\n\n'):
         if part.startswith('### '):body.append(soup('<h2>'+esc(part[4:])+'</h2>').h2)
         elif part:body.append(soup('<p>'+render(part)+'</p>').p)
+    if id in {'objetos/brazalete','objetos/abrevadero'}:
+        # The template Pozo contains backlinks to unrelated later scenes.
+        for inherited in doc.select('details.p6-backlinks'):inherited.decompose()
+        refs={'objetos/brazalete':[('bib-brown-driver-briggs-1906-lexicon','Brown, Driver y Briggs (1906)'),('bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de','Metropolitan Museum of Art (s. f.)'),('bib-semantics-of-ancient-hebrew-database-s-f-semantics-of-ancient-hebrew-database','Semantics of Ancient Hebrew Database (s. f.)')],'objetos/abrevadero':[('bib-brown-driver-briggs-1906-lexicon','Brown, Driver y Briggs (1906)'),('bib-ter-haar-romeny-de-hoop-2026-shoqet','Ter Haar Romeny y De Hoop (2026)')]}[id]
+        body.append(soup('<h2>Bibliografía de apoyo</h2>').h2)
+        ul=doc.new_tag('ul')
+        for anchor,label in refs:
+            ul.append(soup('<li><a href="../../../bibliografia/index.html#'+anchor+'">'+esc(label)+'</a></li>').li)
+        body.append(ul)
     for figure in doc.select('.entry figure,.entry .entry-image,.entry .object-illustration'):
         if not figure.find_parent(class_='entry-body'):figure.decompose()
     assert update_backlinks(doc,x['mentions'])
