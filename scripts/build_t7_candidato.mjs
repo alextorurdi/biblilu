@@ -24,11 +24,12 @@ editArticle(doi.id,x=>{
  return x.replace(/data-search="([^"]+)"/,(_,v)=>'data-search="'+v+' '+doi.url+'"').replace('</p>',' <a class="bib-external" href="'+doi.url+'" rel="noopener noreferrer" target="_blank">'+doi.url+'</a></p>');
 });
 for(const u of patch.bibliografia.altas_usos)editArticle(u.id,x=>{
- assert(!x.includes('href="'+u.ruta+'"'));
+ if(x.includes('href="'+u.ruta+'"'))return x;
  return x.replace('</article>','<details class="bib-uses"><summary>Uso añadido en T7 · 1 referencia</summary><ul><li><a href="'+u.ruta+'">'+u.titulo+'</a></li></ul></details></article>');
 });
 for(const u of patch.bibliografia.bajas_usos)editArticle(u.id,x=>{
- const re=new RegExp('<li><a href="[^"]+#fn-'+u.nota+'">[^<]*</a></li>','g');
+ const escaped=v=>v.replace(/[.*+?^${}()|[\]\\]/g,'\\const re=new RegExp('<li><a href="[^"]+#fn-'+u.nota+'">[^<]*</a></li>','g');');
+ const re=new RegExp('<li><a href="'+(u.ruta?escaped(u.ruta):'[^"]+#fn-'+u.nota)+'">[^<]*</a></li>','g');
  assert.equal([...x.matchAll(re)].length,1);
  return x.replace(re,'').replace(/(Utilizado en BIBLILU · )(\d+)( referencias)/,(_,a,n,b)=>a+(Number(n)-1)+b);
 });
@@ -63,4 +64,7 @@ for(let scene=1;scene<=15;scene++){
  html=html.replaceAll('href="'+old+'#','href="'+next+'#');
  await fs.writeFile(file,html);
 }
-console.log(JSON.stringify({fase:'T7',notas:patch.notas.length,doi:doi.url,bibliografia:bibDest,publicacion:false}));
+const entries=JSON.parse(await fs.readFile(path.join(root,'editorial/t4-genesis-1-24/candidato/entries.json'),'utf8'));
+for(const f of patch.fichas??[])assert.equal(entries[f.id].body,f.definitivo,f.id);
+await fs.writeFile(path.join(base,'entries.json'),JSON.stringify(entries,null,2)+'\n');
+console.log(JSON.stringify({fase:'T7',notas:patch.notas.length,fichas:patch.fichas?.length??0,doi:doi.url,bibliografia:bibDest,publicacion:false}));
