@@ -1,4 +1,6 @@
-name: P3 · Control de reconciliación Génesis 25–50
+name: Histórico P3 (Etapa I) · P3 · Control de reconciliación Génesis 25–50
+# Los controles de la Etapa I se conservan contra su base histórica inmutable.
+# Los controles vigentes de Génesis completo corresponden a T9.
 on:
   push:
     branches: [main]
@@ -26,6 +28,8 @@ jobs:
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v7
+        with:
+          ref: a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0
       - name: Validar reconciliación contextual
         run: python3 scripts/check_p3_reconciliacion.py
       - name: Control de cobertura léxica dirigida CT-32
