@@ -64,8 +64,14 @@ def apply(site):
     changed={}
     for rel in SCENES:
         p=site/rel;before=p.read_bytes().decode('utf-8')
-        after=translate(before,MAPPING)
-        assert translate(after,{v:k for k,v in MAPPING.items()})==before,rel
+        # Deleted notes retained invisible legacy anchors in T9. Their old IDs
+        # now belong to real notes; namespace the historical anchors, reversibly.
+        legacy=re.compile(r'(<span\b[^>]*class="legacy-note-anchor"[^>]*id=")(fn(?:ref)?-(?:26|89|101|132))(")')
+        safe=legacy.sub(lambda m:m[1]+'legacy-'+m[2]+m[3],before)
+        after=translate(safe,MAPPING)
+        recovered=translate(after,{v:k for k,v in MAPPING.items()})
+        recovered=re.sub(r'(<span\b[^>]*class="legacy-note-anchor"[^>]*id=")legacy-(fn(?:ref)?-(?:26|89|101|132))(")',r'\1\2\3',recovered)
+        assert recovered==before,rel
         if before!=after:
             p.write_bytes(after.encode('utf-8'));changed[rel]=sha(p)
     # Detect note anchors outside the canonical scenes rather than silently breaking them.
