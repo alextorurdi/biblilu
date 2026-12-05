@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Verify the real public T9 deployment against release manifest."""
+import hashlib,json,os,time,concurrent.futures,shutil
+from pathlib import Path
+from urllib.parse import quote
+from urllib.request import Request,urlopen
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'build/t9-public'
+OUT.mkdir(parents=True,exist_ok=True)
+m=json.loads((ROOT/'editorial/t9-genesis-bes2026/release-manifest.json').read_text(encoding='utf-8'))
+base='https://alextorurdi.github.io/biblilu/'
+manifest=m['sha256_sitio']
+def fetch(path):
+    try:
+        req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+        with urlopen(req,timeout=30) as r:
+            digest=hashlib.sha256(r.read()).hexdigest()
+            return {'ruta':path,'status':r.status,'sha256':digest,'coincide':r.status==200 and digest==manifest[path]}
+    except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
+sentinels=['index.html','genesis/index.html','genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','genesis/50/index.html','assets/entries.json','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html']
+for attempt in range(24):
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:r=list(pool.map(fetch,sentinels))
+    if all(x['coincide'] for x in r):break
+    print('T9 propagacion Pages',attempt+1,[x['ruta'] for x in r if not x['coincide']],flush=True)
+    time.sleep(15)
+else:raise RuntimeError('No se confirmó la versión pública esperada')
+paths=sorted(k for k in manifest if k.endswith(('.html','.json','.js','.css','.svg','.geojson')))
+images=sorted(k for k in manifest if k.endswith(('.webp','.png','.jpg','.jpeg')))
+sample=images[::max(1,len(images)//32)]
+paths=sorted(set(paths+sample))
+with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(fetch,paths))
+failed=[x for x in results if not x['coincide']]
+if failed:
+    time.sleep(10)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:retry={r['ruta']:r for r in pool.map(fetch,[x['ruta'] for x in failed])}
+    results=[retry.get(r['ruta'],r) for r in results]
+failed=[x for x in results if not x['coincide']]
+report={'url':base,'commit':os.getenv('GITHUB_SHA'),'paginas_html':sum(k.endswith('.html') for k in paths),'archivos_comprobados':len(paths),'imagenes_muestreadas':len(sample),'coincidencias':len(paths)-len(failed),'errores':failed,'resultados':results}
+(OUT/'http.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('T9 HTTP PUBLICO',json.dumps({k:v for k,v in report.items() if k!='resultados'},ensure_ascii=False),flush=True)
+assert not failed,failed[:10]
+routes=['1','2','4','5','6','10','11','11-10','12','14','15','16','18','20','24','25','25-19','27','27-41','29','29-31','30-25','32','33-18','35','36','37','38','39','41-46','45-4','47-13','47-27','50']
+extras=['index.html','genesis/index.html','apendices/index.html','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html','apendices/mapas/index.html','apendices/genealogias/index.html','articulos/index.html','sobre/index.html']
+browser_report={}
+with sync_playwright() as pw:
+    chrome=shutil.which('google-chrome') or shutil.which('chromium')
+    assert chrome
+    browser=pw.chromium.launch(executable_path=chrome,headless=True,args=['--no-sandbox'])
+    for w,h in [(1280,900),(390,844)]:
+        page=browser.new_page(viewport={'width':w,'height':h})
+        errors=[];http=[]
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.on('response',lambda r:http.append({'url':r.url,'status':r.status}) if r.url.startswith(base) and r.status>=400 else None)
+        verses=[];notes=[]
+        for path in ['genesis/'+r+'/index.html' for r in routes]+extras:
+            r=page.goto(base+path+'?t9='+manifest[path][:16],wait_until='load',timeout=30000)
+            assert r.status==200,path
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),(w,path)
+            if path.startswith('genesis/') and path!='genesis/index.html':
+                assert 'BES' in page.locator('.subtitle').inner_text(),path
+                assert not page.locator('meta[name=robots][content*=noindex]').count(),path
+                verses+=page.locator('[id^="gn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))")
+                notes+=page.locator('li[id^="fn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))")
+            ims=page.locator('img[src]').evaluate_all("""async nodes=>{for(const im of nodes)im.loading='eager';return Promise.all(nodes.map(async im=>{try{await im.decode()}catch{}return [im.getAttribute('src'),im.naturalWidth>0]}))}""")
+            assert all(x[1] for x in ims),(path,[x for x in ims if not x[1]])
+            if path in ('genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html'):page.screenshot(path=str(OUT/(str(w)+'-'+path.replace('/','-')+'.png')),animations='disabled')
+        assert len(verses)==len(set(verses))==1533,(w,len(verses))
+        assert len(notes)==len(set(notes))==260,(w,len(notes))
+        page.goto(base+'genesis/24/index.html')
+        assert page.locator('#chapter-select option').count()==34
+        page.locator('.chapter-nav a[href="../25/index.html"]').click()
+        assert 'De Abraham a Isaac'==page.locator('h1').inner_text()
+        page.locator('.chapter-nav a[href="../24/index.html"]').click()
+        assert 'BES' in page.locator('.subtitle').inner_text()
+        for id in ['objetos/brazalete','objetos/abrevadero']:
+            page.goto(base+'genesis/24/index.html')
+            page.locator('a[data-entry="'+id+'"]:visible').first.click()
+            d=page.locator('#entry-dialog');d.wait_for(state='visible')
+            assert 'Características y usos' in d.inner_text() and 'Simbolismo' in d.inner_text(),id
+            d.locator('.close').click()
+        page.goto(base+'genesis/1/index.html')
+        page.locator('sup.fn-marker a[data-note]').first.click()
+        d=page.locator('#note-dialog');d.wait_for(state='visible')
+        assert d.locator('#note-dialog-content > div').inner_html()==page.locator('#fn-1 > div').inner_html()
+        page.goto(base+'apendices/mapas/index.html#mapa=ararat&lugar=lugares/montes-de-ararat')
+        page.wait_for_function("document.querySelector('#map-select option') && document.querySelectorAll('#map-select option').length===26 && document.querySelector('#map-status').textContent.includes('Ararat')")
+        assert not errors and not http,(errors,http)
+        browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0}
+        page.close()
+    browser.close()
+(OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('T9 NAVEGADOR PUBLICO',json.dumps(browser_report,ensure_ascii=False),flush=True)
