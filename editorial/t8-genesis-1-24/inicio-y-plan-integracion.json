@@ -1,7 +1,7 @@
 {
   "fase": "T8",
   "fecha": "2026-12-05",
-  "estado": "T8_03_auditoria_estatica_superada_navegador_en_ejecucion",
+  "estado": "T8_03_completada_T8_04_preparada",
   "base_T7": "a0982cc88e83dc520c7389104e22c1270c2cf365",
   "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
   "rama": "genesis-transicion-bes2026",
@@ -81,7 +81,7 @@
     {
       "id": "T8-03",
       "objetivo": "Auditar texto literal, referencias, enlaces, recursos, controles interactivos, regresión y capturas escritorio/móvil.",
-      "estado": "estatica_superada_navegador_en_ejecucion",
+      "estado": "completada",
       "control_estatico": {
         "commit": "9f580059bd91a13b1599e12c5a3666774598c919",
         "run": 47518093153,
@@ -117,7 +117,7 @@
         "commit": "c33fb2f45e4bb8c922b59cbe1c6ee65cfe1d1d36",
         "run": 47518203230,
         "job": 145668394335,
-        "estado": "en_ejecucion_ultima_consulta",
+        "estado": "completado_y_superado_en_ejecucion_final",
         "viewports": [
           [
             1280,
@@ -134,12 +134,29 @@
         "Auditoría estática comprueba destinos locales y anclajes literales, no disponibilidad externa ni revisión de todas las afirmaciones editoriales.",
         "La comprobación de controles y modales en navegador es por escenas y casos seleccionados; las capturas requieren revisión visual antes del cierre.",
         "El éxito de la ejecución no sustituye revisar las incidencias recogidas en los informes JSON."
-      ]
+      ],
+      "cierre": "editorial/t8-genesis-1-24/cierre-control-calidad.json",
+      "control_final": {
+        "commit": "87d50950fe0b78170f8deadb7e2dcb5ea553ea76",
+        "run": 47522269434,
+        "job": 145681022160,
+        "artefacto": 15933687694,
+        "resultado": "success",
+        "paginas": 681,
+        "enlaces": 22013,
+        "anclajes": 8910,
+        "errores_estaticos": 0,
+        "errores_navegador": 0,
+        "capturas_revisadas": 38,
+        "fichas_PA08": 2,
+        "secciones_PA08": 4,
+        "docs_intacto": true
+      }
     },
     {
       "id": "T8-04",
       "objetivo": "Resolver incidencias, cerrar control editorial y preparar solicitud de autorización T9.",
-      "estado": "pendiente"
+      "estado": "preparada"
     }
   ],
   "umbrales": {
