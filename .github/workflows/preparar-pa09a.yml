@@ -2,7 +2,7 @@ name: PA-09a · Preparar corrección editorial
 on:
   push:
     branches: [correccion-pa-09a-genesis]
-    paths: ['.github/workflows/preparar-pa09a.yml']
+    paths: ['.github/workflows/preparar-pa09a.yml', 'scripts/renumber_genesis_pa09a.py']
 permissions:
   contents: write
 jobs:
