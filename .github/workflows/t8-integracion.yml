@@ -36,7 +36,7 @@ jobs:
       - run: python scripts/build_t8_escenas.py
       - run: python scripts/test_t8_static.py
       - run: python -m pip install playwright==1.51.0
-      - run: python -m playwright install chromium
+      - run: google-chrome --version
       - run: python scripts/test_t8_browser.py
       - if: always()
         run: git diff --exit-code -- docs/ data/ editorial/approved-pages/
