@@ -1,7 +1,7 @@
 {
   "decision": "PA-09a",
   "fecha": "2026-12-05",
-  "estado": "candidato_validado",
+  "estado": "publicado_verificado",
   "autorizacion": "Renumerar todas las notas de Génesis, realizar controles, publicar y verificar el despliegue.",
   "base_commit": "f98160aef558ba33cbf5ceaf7f4020701968d991",
   "base_manifiesto_sha256": "cbc9d35cbd0c8f423ddfed9254284a61b27fe7354c1af66a8c6e3363cf7c078f",
@@ -550,5 +550,28 @@
       "ultima": 260
     }
   ],
-  "control": "Secuencia 1–260; 261 llamadas; anclas, retornos y reversibilidad exacta verificados."
+  "control": "Secuencia 1–260; 261 llamadas; anclas, retornos y reversibilidad exacta verificados.",
+  "publicacion": {
+    "commit": "cad1fadf8b2913e55b5689c3c76860cd6bd0b6b9",
+    "pull_request": 76,
+    "validacion_previa": 47535111543,
+    "validacion_consolidada": 47535194179,
+    "verificacion_publica": 47535194163,
+    "artefacto": 15939172511,
+    "fecha_verificacion_utc": "2026-12-05T15:17:29Z",
+    "archivos_comprobados": 795,
+    "coincidencias_sha256": 795,
+    "escenas": 34,
+    "versiculos": 1533,
+    "notas": 260,
+    "llamadas": 261,
+    "numeracion": "1–260",
+    "anchos_navegador": [
+      1280,
+      390
+    ],
+    "paginas_por_ancho": 44,
+    "errores_http": 0,
+    "errores_js": 0
+  }
 }
