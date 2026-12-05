@@ -1,7 +1,7 @@
 {
   "fase": "T6",
   "fecha": "2026-12-04",
-  "estado": "revision_completa_pendiente_ultimo_lote_e_integracion",
+  "estado": "revision_editorial_aprobada_pendiente_integracion_y_controles",
   "fuentes": [
     {
       "path": "editorial/t6-genesis-1-24/inventario-notas-historicas.json",
@@ -35,14 +35,15 @@
       "conservar": 88,
       "proponer_eliminacion": 3
     },
-    "resueltas_T6": 110,
-    "conservadas_literalmente_T6": 90,
-    "pendientes_T6": 43,
+    "resueltas_T6": 153,
+    "conservadas_literalmente_T6": 125,
+    "pendientes_T6": 0,
     "revisadas_T6": 153,
     "pendientes_revision_T6": 0,
-    "pendientes_aprobacion_T6": 43,
-    "adaptadas_T6": 17,
-    "retiradas_T6": 3
+    "pendientes_aprobacion_T6": 0,
+    "adaptadas_T6": 24,
+    "retiradas_T6": 4,
+    "notas_resultantes_T6": 149
   },
   "criterio": "Preservar literalmente las notas originales siempre que sigan siendo válidas con BES 2026. Las glosas del hebreo que coinciden con RVR60 no requieren modificación por sí solas. Proponer cambios sólo por incompatibilidad real con BES, error o pérdida de sentido, y someterlos a aprobación. Mantener numeración y anclas históricas 1–153; no renumerar 154–264. No modificar notas por normalización estilística. Disponibilidad de artículos se verificará en T7.",
   "lotes": [
@@ -337,58 +338,52 @@
         152,
         153
       ],
-      "estado": "revisado_completo_pendiente_aprobacion",
-      "propuestas_pendientes": {
-        "ruta": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-        "ids": [
-          111,
-          112,
-          113,
-          114,
-          115,
-          116,
-          117,
-          118,
-          119,
-          120,
-          121,
-          122,
-          123,
-          124,
-          125,
-          126,
-          127,
-          128,
-          129,
-          130,
-          131,
-          132,
-          133,
-          134,
-          135,
-          136,
-          137,
-          138,
-          139,
-          140,
-          141,
-          142,
-          143,
-          144,
-          145,
-          146,
-          147,
-          148,
-          149,
-          150,
-          151,
-          152,
-          153
-        ],
-        "conservar": 35,
-        "adaptar": 7,
-        "retirar": 1
-      }
+      "estado": "cerrado_aprobado",
+      "resueltas": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ]
     }
   ],
   "traspaso_PA04a": {
@@ -2420,9 +2415,12 @@
       "texto_BES": "Sarai dijo a Abram: «Mira, el Señor no me ha permitido tener hijos. Únete a mi sierva; quizá pueda formar una familia por medio de ella». Abram hizo lo que Sarai le dijo.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Sierva y unión para descendencia se conservan; mantener contexto jurídico con cautela.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-111\"><b>111</b><div>En el antiguo Oriente Próximo estaba documentada la práctica de que una esposa sin hijos entregara una esclava a su marido para obtener descendencia. Algunos contratos matrimoniales babilónicos establecían que los hijos nacidos de esta unión fueran considerados legalmente hijos de la esposa principal. <a href=\"#fnref-111\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 112,
@@ -2435,10 +2433,13 @@
       "texto_BES": "Un ángel del Señor encontró a Agar junto a una fuente de agua en el desierto, en el camino a Sur.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Sur en BES, Shur como variante histórica; conservar incertidumbre geográfica.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05w"
+      "codigo_T6": "PA-05w",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-112\"><b>112</b><div>Sur era una región desértica situada en las proximidades de la frontera oriental de Egipto, probablemente vinculada al noreste de la península del Sinaí. <a href=\"#fnref-112\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w"
     },
     {
       "id": 113,
@@ -2451,9 +2452,12 @@
       "texto_BES": "El ángel del Señor también le dijo: «Estás embarazada y tendrás un hijo. Lo llamarás Ismael, porque el Señor ha escuchado tu aflicción.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ismael y escuchado conservan juego.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-113\"><b>113</b><div>Yishma'el, “Dios ha escuchado” <a href=\"#fnref-113\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 114,
@@ -2466,10 +2470,13 @@
       "texto_BES": "Será como un asno salvaje entre los hombres. Estará contra todos, y todos estarán contra él; y vivirá frente a todos sus hermanos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES explicita asno salvaje; conservar explicación de pereʾ ʾādām y distinguir de asno doméstico.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05x"
+      "codigo_T6": "PA-05x",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-114\"><b>114</b><div>La expresión hebrea <em>pereʾ ʾadam</em>, traducida en RVR60 como «hombre fiero» y en BES como «un asno salvaje entre los hombres», significa literalmente «asno salvaje de hombre». La imagen del asno salvaje en el antiguo Oriente Próximo evocaba libertad, independencia y resistencia a la domesticación. No necesariamente implica una naturaleza violenta, aunque el resto del versículo anticipa relaciones conflictivas con otros pueblos. <a href=\"#fnref-114\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05x"
     },
     {
       "id": 115,
@@ -2482,9 +2489,12 @@
       "texto_BES": "Agar dio este nombre al Señor que hablaba con ella: «Tú eres un Dios que se deja ver», porque dijo: «¿De verdad he visto aquí al que me ve y sigo viva?».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Dios que se deja ver frente a Dios que ve; conservar ambigüedad El Roʾí, distinguir ángel y narrador.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-115\"><b>115</b><div>Agar llama a Dios <em>El Roʾí</em>, expresión hebrea que puede entenderse como «Dios que me ve» o «Dios de la visión». El pasaje también permite interpretar que Agar se sorprende de haber visto una manifestación divina y continuar con vida. El ángel de Jehová que aparece en 16:7 es identificado con Jehová en la narración de 16:13. <a href=\"#fnref-115\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 116,
@@ -2497,10 +2507,13 @@
       "texto_BES": "Cuando Abram tenía noventa y nueve años, el Señor se le apareció y le dijo: «Yo soy Dios, el que gobierna sobre todo. Camina en mis caminos y vive con rectitud.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Dios, el que gobierna sobre todo en BES; Dios Todopoderoso como glosa interversional.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05y"
+      "codigo_T6": "PA-05y",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-116\"><b>116</b><div>ʾEl Šadday se traduce tradicionalmente como &quot;Dios Todopoderoso&quot; y en BES como «Dios, el que gobierna sobre todo» pero su etimología es discutida. <a href=\"#fnref-116\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05y"
     },
     {
       "id": 117,
@@ -2513,9 +2526,12 @@
       "texto_BES": "Ya no te llamarás Abram. Tu nombre será Abraham, porque te he hecho padre de muchas naciones.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Abram/Abraham y padre de muchas naciones conservan juego.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-117\"><b>117</b><div>El nombre Abram suele interpretarse como «el padre es exaltado». Abraham parece ser una variante ampliada del mismo nombre, aunque el texto bíblico establece un juego de palabras con <em>ʾab hamôn</em>, «padre de una multitud». Así, el cambio de nombre expresa la promesa de que Abraham será padre de numerosas naciones. <a href=\"#fnref-117\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 118,
@@ -2528,9 +2544,12 @@
       "texto_BES": "Dios también dijo a Abraham: «En cuanto a Sarai, tu mujer, ya no la llamarás Sarai. Su nombre será Sara.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Sarai/Sara se conservan.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-118\"><b>118</b><div>Sarai y Sara son variantes de un nombre hebreo relacionado con la idea de «princesa» o «señora». La tradición judía ha interpretado el cambio como el paso de «mi princesa» a «princesa», es decir, &quot;la princesa de todos los judíos&quot;. <a href=\"#fnref-118\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 119,
@@ -2543,9 +2562,12 @@
       "texto_BES": "Dios respondió: «No. Sara, tu mujer, tendrá un hijo y lo llamarás Isaac. Estableceré mi pacto con él y con su descendencia como pacto eterno.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Isaac y motivo de la risa se conservan.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-119\"><b>119</b><div>El nombre hebreo <em>Yiṣḥāq</em> (Isaac) está relacionado con el verbo <em>ṣāḥaq</em>, «reír». El relato establece así un juego de palabras con la reacción de Abraham al recibir el anuncio del nacimiento de su hijo. El motivo de la risa reaparecerá en Génesis 18:12 y 21:6. <a href=\"#fnref-119\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 120,
@@ -2558,9 +2580,12 @@
       "texto_BES": "En cuanto a Ismael, he escuchado tu petición. Lo bendeciré, haré que tenga muchos descendientes y que aumente mucho. Será padre de doce jefes, y haré de él una gran nación.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Escuchado permanece.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-120\"><b>120</b><div>Juego de palabras con el nombre de Ismael, que significa “Dios ha escuchado” <a href=\"#fnref-120\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 121,
@@ -2573,9 +2598,12 @@
       "texto_BES": "En cuanto a Ismael, he escuchado tu petición. Lo bendeciré, haré que tenga muchos descendientes y que aumente mucho. Será padre de doce jefes, y haré de él una gran nación.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Doce jefes permanecen; mantener tradición como tal.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-121\"><b>121</b><div>Según la tradición árabe, éstos serán los Adnanitas, los árabes del norte. También son llamados “arabizados” por que Ismael era hebreo y sus descendientes tomaron mujeres de entre los Qahtanitas, los árabes del sur o árabes originales, y adoptaron su cultura. Ya vimos que los Qahnitas también se consideran descendientes de Sem por la rama de Joctán, hermano de Peleg, el antepasado de Abraham. <a href=\"#fnref-121\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 122,
@@ -2588,9 +2616,12 @@
       "texto_BES": "Abraham levantó la vista y vio a tres hombres de pie cerca de él. Cuando los vio, corrió desde la entrada de la tienda a recibirlos y se inclinó rostro en tierra.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar tres hombres y Ángel del Señor, conservar interpretaciones de identidad sin resolverlas por traducción.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-122\"><b>122</b><div>La narrativa parece indicar que el Señor mismo es uno de estos tres varones;hay hay varias interpretaciones sobre la identidad de los otros visitantes. La tradición cristiana lo interpreta con una representación de la Trinidad (Padre, Hijo y Espíritu Santo). En la tradición judía, son tres ángeles; quizás con el Ángel de Jehová hablando en representación del Padre. Otra interpretación común es que se trata de una manifestación de Dios acompañado de dos ángeles. <a href=\"#fnref-122\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 123,
@@ -2603,9 +2634,12 @@
       "texto_BES": "Sara tuvo miedo y dijo: «Yo no me reí». Pero él respondió: «Sí, te reíste».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Isaac y risa permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-123\"><b>123</b><div>El niño profetizado aquí es Isaac que significa “risa”. <a href=\"#fnref-123\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 124,
@@ -2618,9 +2652,12 @@
       "texto_BES": "Finalmente Abraham dijo: «No se enoje el Señor. Hablaré solo una vez más. ¿Y si hay diez?». El Señor respondió: «No la destruiré por causa de los diez».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Intercesión y diez justos permanecen; mantener interpretación cristiana como tradición.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-124\"><b>124</b><div>En la tradición cristiana, este pasaje ilustra el papel de Cristo como intercesor por la Humanidad frente al Padre. <a href=\"#fnref-124\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 125,
@@ -2633,9 +2670,12 @@
       "texto_BES": "Llamaron a Lot y le dijeron: «¿Dónde están los hombres que vinieron a tu casa esta noche? Sácalos para que tengamos relaciones sexuales con ellos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES explicita relaciones sexuales; conservar explicación eufemística del hebreo y carácter de amenaza de agresión.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-125\"><b>125</b><div>El verbo hebreo <em>yādaʿ</em>, «conocer», puede emplearse como eufemismo de las relaciones sexuales. En este contexto, especialmente por la respuesta de Lot en 19:8, parece expresar una amenaza de agresión sexual colectiva contra los visitantes. El episodio también contrasta la hospitalidad de Abraham con la hostilidad de los habitantes de Sodoma hacia los extranjeros. Otros pasajes bíblicos, como Ezequiel 16:49–50, atribuyen a Sodoma pecados adicionales, entre ellos la soberbia y la indiferencia hacia los pobres. <a href=\"#fnref-125\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 126,
@@ -2648,9 +2688,12 @@
       "texto_BES": "Tengo dos hijas que nunca han estado con un hombre. Se las sacaré y podrán hacer con ellas lo que quieran. Pero no hagan nada a estos hombres, porque han venido bajo la protección de mi techo».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ofrecimiento y falta de aprobación narrativa permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-126\"><b>126</b><div>Este ofrecimiento y las posteriores acciones de sus hijas parecen indicar que Lot y su familia también estaban empezando a contagiarse de la corrupción moral de la ciudad. Hay que notar que ni el narrador ni Dios validan estos actos. <a href=\"#fnref-126\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 127,
@@ -2663,10 +2706,13 @@
       "texto_BES": "Lot salió y habló con sus yernos, que estaban casados con sus hijas. Les dijo: «Levántense y salgan de este lugar, porque el Señor está a punto de destruir la ciudad». Pero sus yernos pensaron que estaba bromeando.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES yernos casados, RVR60 los que habían de tomar; distinguir traducciones y posibilidad de prometidos u otras hijas, no afirmar solución.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05z"
+      "codigo_T6": "PA-05z",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-127\"><b>127</b><div>Aunque BES dice que los yernos de Lot estaban casados con sus hijas, la expresión hebrea también permite entender que iban a casarse con ellas. Dado el comentario de Lot en Gn 19:8, es posible que fueran los prometidos de las dos hijas que estaban en casa. Otra posibilidad es que Lot tuviera otras hijas ya casadas. <a href=\"#fnref-127\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05z"
     },
     {
       "id": 128,
@@ -2679,9 +2725,12 @@
       "texto_BES": "Él respondió: «También te concedo esta petición. No destruiré la ciudad de la que hablas.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES conserva interlocutor singular; cotejar 19:17–19 y no identificar automáticamente al ángel con Dios.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-128\"><b>128</b><div>Aquí el ángel parece actuar de forma independiente; aunque hay cierto debate entre los teólogos. Algunos creen que en realidad habla en nombre de Jehová, otros creen que es, de hecho, una manifestación de éste, y otros creen que Dios ha delegado su autoridad sobre el ángel para ejecutar su juicio. <a href=\"#fnref-128\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 129,
@@ -2694,9 +2743,12 @@
       "texto_BES": "La hija menor también tuvo un hijo y lo llamó Ben-ammi. De él vienen los amonitas hasta hoy.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Moab/Ben-ammi y pueblos permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-129\"><b>129</b><div>El nombre Moab se relaciona mediante un juego de palabras con la expresión hebrea «de padre», en referencia a su origen narrado en el pasaje. Ben-ammi significa «hijo de mi pueblo» o «hijo de mi pariente». Ambos nombres sirven para explicar literariamente el origen de los moabitas y amonitas, pueblos vecinos de Israel. <a href=\"#fnref-129\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 130,
@@ -2709,9 +2761,12 @@
       "texto_BES": "La hija menor también tuvo un hijo y lo llamó Ben-ammi. De él vienen los amonitas hasta hoy.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Secuencia narrativa permanece; no confundir interpretación moral con aprobación.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-130\"><b>130</b><div>Como se ha mencionado anteriormente, estos actos podrían enmarcarse dentro de la corrupción moral de Sodoma que ha acabado contaminando la familia de Lot. Es significativo el patrón recurrente en el Génesis en el que a un gran acto de misericordia de Dios, le sigue un acto inmoral del ser humano (la embriaguez de Noé es el ejemplo más claro). <a href=\"#fnref-130\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 131,
@@ -2724,9 +2779,12 @@
       "texto_BES": "Además, ella realmente es mi hermana. Es hija de mi padre, aunque no de mi madre, y llegó a ser mi mujer.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Parentesco afirmado por Abraham permanece; conservar incertidumbre.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-131\"><b>131</b><div>En Gn 11:27-32, Sara no fue presentada como hija de Taré, eso puede significar que Abraham está mintiendo para justificarse o que ese detalle se omitió hasta ahora. Más adelante, este tipo de matrimonios entre hermanos será prohibido por Dios (Lev. 18:9, 20:17) <a href=\"#fnref-131\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 132,
@@ -2739,10 +2797,20 @@
       "texto_BES": "A Sara le dijo: «He dado a tu hermano mil piezas de plata para reparar el daño que se te hizo. Así quedará claro ante todos que no has hecho nada malo».",
       "propuesta_T1": "proponer_eliminacion",
       "justificacion_T1": "Paráfrasis redundante con BES reparación del daño e inocencia. Antes de retirar, valorar conservar nota nueva sobre metáfora hebrea velo de ojos; decisión T6, preservar ID.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "proponer_retirada",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05aa"
+      "codigo_T6": "PA-05aa",
+      "decision_T6": "retirar",
+      "html_definitivo": null,
+      "aprobacion": "PA-05aa",
+      "compatibilidad": {
+        "anclas": [
+          "fn-132",
+          "fnref-132"
+        ],
+        "tratamiento": "Retirar nota visible y llamada; conservar anclas históricas no visibles vinculadas a Gn 20:16, sin renumerar."
+      }
     },
     {
       "id": 133,
@@ -2755,10 +2823,13 @@
       "texto_BES": "Sara vio al hijo de Agar la egipcia jugando con Isaac.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES jugando con Isaac; conservar contraste burlarse/jugar, revisar afirmación sobre mayoría de traducciones y fuente Onwukwe.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05ab"
+      "codigo_T6": "PA-05ab",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-133\"><b>133</b><div>Algunas versiones traducen mesaheq como “burlarse”, mientras que BES traduce “jugando con Isaac”. La expresión “con Isaac” aparece en la Septuaginta y la Vulgata, pero no en el texto masorético. En Gen 26:8 se emplea el mismo verbo con el sentido de “acariciar” o “jugar”. Al parecer, el verbo cubre una amplia gama de reacciones desde “reír de alegría” a “reírse con desprecio”, dependiendo del contexto. El problema es que el contexto aquí es ambiguo porque podría ser que efectivamente los niños estuvieran divirtiéndose y la propia Sara lo malinterpretara o lo desaprobara. <a href=\"#fnref-133\" aria-label=\"Volver al versículo\">↩</a></div><p class=\"cumplimiento-bibref\">Estudio relacionado: <a href=\"../../bibliografia/index.html#ref-61\">Onwukwe (2022)</a></p></li>",
+      "aprobacion": "PA-05ab"
     },
     {
       "id": 134,
@@ -2771,9 +2842,12 @@
       "texto_BES": "Por eso aquel lugar fue llamado Beerseba, porque allí los dos hicieron un juramento.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Beerseba y juramento permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-134\"><b>134</b><div>El nombre hebreo <em>Beʾer Ševaʿ</em>, «Beerseba», permite un juego de palabras entre <em>ševaʿ</em>, «siete», y <em>šāvaʿ</em>, «jurar». El relato relaciona así las siete corderas entregadas por Abraham con el juramento que ambos hombres realizaron junto al pozo. El topónimo puede entenderse como «pozo de los siete» o, tradicionalmente, «pozo del juramento». <a href=\"#fnref-134\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 135,
@@ -2786,9 +2860,12 @@
       "texto_BES": "Dios le dijo: «Toma a tu hijo Isaac, tu único hijo amado, y ve a la tierra de Moria. Allí ofrécelo como ofrenda quemada sobre uno de los montes que te mostraré».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Único hijo amado conserva cuestión yāḥîd.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-135\"><b>135</b><div>La expresión «tu hijo, tu único» resulta llamativa porque Abraham también era padre de Ismael. El término hebreo <em>yāḥîd</em> puede expresar la condición de hijo único, pero también la de hijo singularmente amado o especialmente valioso. En este contexto se refiere a Isaac como hijo de la promesa y heredero del pacto, sin negar la existencia de Ismael. <a href=\"#fnref-135\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 136,
@@ -2801,9 +2878,12 @@
       "texto_BES": "Cuando llegaron al lugar que Dios le había indicado, Abraham construyó un altar y acomodó la leña. Luego ató a su hijo Isaac y lo puso sobre la leña, encima del altar.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ató a Isaac permanece.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-136\"><b>136</b><div>En la tradición judía, este episodio se conoce como la <em>Aqedá</em>, «atadura» o «ligadura», por el verbo hebreo utilizado cuando Abraham ata a Isaac sobre el altar. El relato ocupa un lugar central en la reflexión judía sobre la fe, la obediencia y la relación entre Dios y Abraham. <a href=\"#fnref-136\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 137,
@@ -2816,9 +2896,12 @@
       "texto_BES": "Abraham llamó a aquel lugar «El Señor proveerá». Por eso hasta hoy se dice: «En el monte del Señor se proveerá».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "El Señor proveerá en BES; conservar YHWH yirʾeh y juego ver/proveer.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-137\"><b>137</b><div>YHWH yirʾeh,«Jehová proveerá», contiene un juego de palabras con la forma del verbo rāʾāh, «ver». Dios &quot;ve&quot; la necesidad y &quot;provee&quot; para cubrirla. <a href=\"#fnref-137\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 138,
@@ -2831,9 +2914,12 @@
       "texto_BES": "«Yo soy extranjero y vivo entre ustedes. Denme una propiedad donde pueda sepultar a mi esposa».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Compra de propiedad y finalidad funeraria permanecen; mantener interpretación jurídica como hipótesis.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-138\"><b>138</b><div>Abraham, como jefe de un clan nómada, no poseía tierra en propiedad. Esta adquisición no es un hecho improvisado fruto de una necesidad sobrevenida y apremiante (la muerte de Sara); sino que tiene una intencionalidad muy concreta: establecer la conexión de Abraham, su clan y su desccendencia, con Canaán,. Hasta entonces habían sido extranjeros de paso por esa tierra pero a partir de ese momento, podrán reclamar derecho de residencia gracias al único espacio que un pueblo móvil podía mantener: su tumba. Esto se ve claramente en el hecho de que Abraham no adquiere simplemente una parcela de tierra para enterrar a Sara sino que compra una cueva completa con sus aledaños que va a servir de mausoleo familiar para él y sus descendientes. Todo el intercambio que se produce en esta secuencia tiene una intención de legitimación legal sobre el derecho de asentamiento de los descendientes de Abraham en Canaán. <a href=\"#fnref-138\" aria-label=\"Volver al versículo\">↩</a></div><p class=\"cumplimiento-bibref\">Estudio relacionado: <a href=\"../../bibliografia/index.html#ref-63\">Westbrook (1971)</a></p></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 139,
@@ -2846,9 +2932,12 @@
       "texto_BES": "«Escúchanos, señor. Tú eres un hombre importante entre nosotros. Entierra a tu esposa en la mejor de nuestras sepulturas. Ninguno de nosotros te negará un lugar para sepultarla».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES hombre importante frente a príncipe de Dios; revisar inferencia jurídica sin presentarla como traducción literal.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-139\"><b>139</b><div>El primer paso de la compra-venta es la solicitud de licencia a la autoridad, la cuál se lo concede en base a la reputación de Abraham entre los heteos. Así, los cananeos aceptan considerar a Abraham como residente legal y permanente. <a href=\"#fnref-139\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 140,
@@ -2861,9 +2950,12 @@
       "texto_BES": "Pídanle que me venda la cueva de Macpela, que está al final de su campo. Que me la venda por su precio completo como propiedad para sepultura entre ustedes».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Cueva y límites del campo permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-140\"><b>140</b><div>Abraham pasa a definir los límites del terreno que quiere adquirir. <a href=\"#fnref-140\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 141,
@@ -2876,9 +2968,12 @@
       "texto_BES": "Efrón el hitita estaba sentado entre los hijos de Het. Respondió a Abraham delante de todos ellos y de los que entraban por la puerta de la ciudad:",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Negociación pública y testigos permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-141\"><b>141</b><div>Tras la autorización pública, empieza la negociación privada, enfrente de testigos. <a href=\"#fnref-141\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 142,
@@ -2891,9 +2986,12 @@
       "texto_BES": "«Señor mío, escúchame. La tierra vale cuatrocientos siclos de plata. ¿Qué es eso entre tú y yo? Sepulta allí a tu esposa».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "400 siclos permanecen; conservar reserva sobre regateo.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-142\"><b>142</b><div>Tasación del terreno de parte del vendedor. Abraham, en contra del uso habirual, no intenta regatear el precio; probablemente para evitar deslegitimaciones posteriores. <a href=\"#fnref-142\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 143,
@@ -2906,9 +3004,12 @@
       "texto_BES": "Abraham aceptó el precio que Efrón había dicho delante de los hijos de Het y le pagó cuatrocientos siclos de plata, según el peso usado por los comerciantes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Siclo de plata y peso permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-143\"><b>143</b><div>Los siclos aquí no eran una moneda sino una unidad de peso cuyo valor específico dependía de cada pueblo. <a href=\"#fnref-143\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 144,
@@ -2921,9 +3022,12 @@
       "texto_BES": "Abraham aceptó el precio que Efrón había dicho delante de los hijos de Het y le pagó cuatrocientos siclos de plata, según el peso usado por los comerciantes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Peso usado por comerciantes explícito.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-144\"><b>144</b><div>Para transacciones entre comerciantes de distintos orígines culturales, existía una medida comúnmente aceptada. <a href=\"#fnref-144\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 145,
@@ -2936,9 +3040,12 @@
       "texto_BES": "Abraham dijo al siervo principal de su casa, encargado de todo lo que tenía: «Pon tu mano debajo de mi muslo",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES siervo principal, sin edad explícita; conservar anonimato e hipótesis Eliezer, cotejar 15:2.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-145\"><b>145</b><div>El texto no identifica por nombre al criado de Abraham, aunque lo presenta como el principal administrador de su casa. Tradicionalmente se le ha identificado con Eliezer de Damasco, mencionado en Génesis 15:2. Sin embargo, la narración no confirma expresamente que se trate de la misma persona. <a href=\"#fnref-145\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 146,
@@ -2951,9 +3058,12 @@
       "texto_BES": "Entonces el siervo puso su mano debajo del muslo de Abraham, su señor, y le hizo ese juramento.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Mano bajo muslo y juramento permanecen.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-146\"><b>146</b><div>La colocación de la mano bajo el muslo era un gesto solemne vinculado al juramento, mencionado también en Génesis 47:29. Su significado exacto es discutido. Una interpretación considera que expresaba sumisión a la autoridad. Otras utilizan el término &quot;muslo&quot; como eufemismo de una parte más céntrica de la anatomía y la interpretación se relaciona con la circuncisión, señal del pacto entre Dios y Abraham, o con un juramento sobre la descendencia. Existían rituales parecidos en otras sociedades contemporáneas. <a href=\"#fnref-146\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 147,
@@ -2966,9 +3076,12 @@
       "texto_BES": "Luego sacó objetos de plata y oro y ropa, y se los dio a Rebeca. También dio regalos valiosos a su hermano y a su madre.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Objetos y ropa sustituyen alhajas y vestidos; conservar hipótesis mōhar y reserva.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-147\"><b>147</b><div>Los regalos entregados por el criado de Abraham podrían corresponder a una costumbre matrimonial habitual en el antiguo Israel y otras sociedades del Medio Oriente. Además de la dote, que aportaba la familia de la novia y podía constituir su patrimonio personal, existía el <em>mōhar</em>, una prestación que el novio o su familia entregaban a la familia de la novia para formalizar el compromiso matrimonial. Algunos investigadores interpretan los regalos a Labán y a la madre de Rebeca como esta prestación, mientras que las joyas y vestidos entregados directamente a Rebeca podrían haber formado parte de su patrimonio matrimonial. Sin embargo, el texto no identifica expresamente estos regalos con ninguna institución jurídica concreta. <a href=\"#fnref-147\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 148,
@@ -2981,9 +3094,12 @@
       "texto_BES": "Pero el hermano y la madre de Rebeca dijeron: «Que la joven se quede con nosotros unos diez días. Después podrá irse».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES unos diez días; conservar expresión hebrea días o diez y lecturas alternativas.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-148\"><b>148</b><div>La expresión hebrea utilizada en Génesis 24:55, literalmente «días o diez», es de interpretación discutida. Habitualmente se entiende que la familia solicita unos diez días, aunque la tradición rabínica la interpreta como «un año o diez meses», relacionándola con el periodo concedido a una prometida para preparar su matrimonio. Algunos investigadores consideran posible que la petición respondiera a costumbres matrimoniales que requerían tiempo entre el compromiso y la partida de la novia. Otros la interpretan como un intento de Labán de retrasar el acuerdo por intereses familiares o económicos. <a href=\"#fnref-148\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 149,
@@ -2996,9 +3112,12 @@
       "texto_BES": "Llamaron a Rebeca y le preguntaron: «¿Quieres ir con este hombre?». Ella respondió: «Sí, iré».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES quieres ir; mantener distinción entre consulta sobre partida y aceptación matrimonial, no extrapolar ausencia de consentimiento.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-149\"><b>149</b><div>Curiosamente, Rebeca no es preguntada sobre si acepta su matrimonio con Isaac pero es consultada para resolver el desacuerdo sobre la partida. <a href=\"#fnref-149\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 150,
@@ -3011,10 +3130,14 @@
       "texto_BES": "Bendijeron a Rebeca diciendo: «Hermana nuestra, que llegues a ser madre de miles y miles, y que tu descendencia venza a sus enemigos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES vencer a enemigos, 22:17 tomar ciudades; conservar paralelo hebreo y explicación de puerta sin afirmar literalidad BES.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05ac"
+      "codigo_T6": "PA-05ac",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-150\"><b>150</b><div>Literalmente \"<em>posean tus descendientes la puerta de sus enemigos</em>\". La <a class=\"term objetos\" data-entry=\"objetos/puerta\" href=\"../../apendices/objetos/puerta/index.html\">puerta</a> representaba el principal punto defensivo de una ciudad y también donde se realizaban trámites judiciales o administrativos (como la compra de Macpela), de modo que «poseer la puerta de los enemigos» significaba conquistar o dominar sus ciudades. Algunos estudiosos relacionan esta expresión con la mención de Jesús a las «puertas del Hades» de Mateo 16:18, entendiéndolo como una victoria sobre el poder de la muerte. <a href=\"#fnref-150\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05ac",
+      "decision_usuario": "Sustituir por la redacción literal facilitada por el usuario y enlazar la primera mención explicativa de puerta a objetos/puerta."
     },
     {
       "id": 151,
@@ -3027,9 +3150,12 @@
       "texto_BES": "Isaac había regresado de Beer-lahai-roi y vivía en el Neguev.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Beer-lahai-roi en BES; conservar referencia 16:14 y 25:11 y actualizar denominación.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-151\"><b>151</b><div>este es el mismo pozo nombrado por Agar en Gen 16:14 <a href=\"#fnref-151\" aria-label=\"Volver al versículo\">↩</a><p class=\"familia-bibref\">Referencias cruzadas: <a href=\"../16/index.html#gn-16-14\">Gn 16:14</a> · Gn 25:11</p></div></li>",
+      "aprobacion": "PA-05w-ad"
     },
     {
       "id": 152,
@@ -3042,10 +3168,13 @@
       "texto_BES": "Al caer la tarde, Isaac salió al campo. Levantó la vista y vio que se acercaban unos camellos.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES no explicita meditar; conservar análisis lāśûaḥ como término del original y contraste de versiones.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
-      "codigo_T6": "PA-05ad"
+      "codigo_T6": "PA-05ad",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-152\"><b>152</b><div>El verbo hebreo <em>lāśûaḥ</em>, traducido en algunas versiones como «meditar», aparece únicamente en este versículo y su significado exacto es discutido. BES dice simplemente que Isaac salió al campo. Se ha interpretado como «meditar», «orar» o «pasear». La tradición judía ha relacionado este pasaje con la oración de la tarde, mientras que algunas traducciones modernas prefieren describir simplemente a Isaac caminando por el campo. <a href=\"#fnref-152\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05ad"
     },
     {
       "id": 153,
@@ -3058,9 +3187,12 @@
       "texto_BES": "y preguntó al siervo: «¿Quién es ese hombre que viene por el campo hacia nosotros?». El siervo respondió: «Es mi señor». Entonces ella tomó su velo y se cubrió.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Velo permanece; conservar cautela sobre prenda y costumbre.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-153\"><b>153</b><div>La palabra hebrea <em>ṣāʿîf</em>, traducida como «velo», designaba una prenda que podía cubrir la cabeza y posiblemente el rostro. Aparece también en Génesis 38:14 y 38:19, cuando Tamar la utiliza para ocultar su identidad. Aunque las prendas para cubrir la cabeza eran conocidas en el Medio Oriente, no hay pruebas de que las mujeres hebreas llevasen habitualmente el rostro cubierto. El hecho de que Rebeca se cubra únicamente al reconocer a Isaac sugiere que se trataba de un gesto relacionado con las costumbres matrimoniales o de modestia ante su futuro esposo. <a href=\"#fnref-153\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05w-ad"
     }
   ],
   "publicacion": false,
@@ -3225,6 +3357,61 @@
       ],
       "ajuste": "Nota 89: retirar en lugar de adaptar.",
       "registro": "editorial/t6-genesis-1-24/lote-03-viaje-guerra-promesas.json"
+    },
+    {
+      "id": "PA-05w-ad",
+      "fecha": "2026-12-05",
+      "adaptar": [
+        112,
+        114,
+        116,
+        127,
+        133,
+        150,
+        152
+      ],
+      "retirar": [
+        132
+      ],
+      "conservar": [
+        111,
+        113,
+        115,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        128,
+        129,
+        130,
+        131,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        151,
+        153
+      ],
+      "ajuste": "Nota 150: redacción literal del usuario; enlace a objetos/puerta.",
+      "registro": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     }
   ],
   "reservas_T7": [
