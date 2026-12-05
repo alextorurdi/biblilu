@@ -57,6 +57,7 @@ def stage():
         copy=BeautifulSoup(str(p),'html.parser')
         for em in copy.select('em'):em.replace_with('*'+em.get_text()+'*')
         e=dict(bib_by_id.get(id,{}));e.update({'id':id,'apa':copy.get_text().strip(),'categories':a['data-categories'].split('|'),'legacy_aliases':[int(x['id'][4:]) for x in a.select('[id^="ref-"]')],'enlaces_fuente':links,'fuente_editorial':e.get('fuente_editorial','PA-08b')})
+        if id in bib_by_id and id!='bib-day-2012-giants':e['apa']=bib_by_id[id]['apa']
         if id not in bib_by_id:e.update({'legacy':None,'citation_label':'Ter Haar Romeny y De Hoop, 2026'})
         bib.append(e)
     assert len(bib)==223 and len({e['id'] for e in bib})==223
