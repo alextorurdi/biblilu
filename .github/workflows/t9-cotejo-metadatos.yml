@@ -1,0 +1,56 @@
+name: T9 · Cotejo final de metadatos APA
+on:
+  push:
+    branches: [publicacion-t9-genesis-bes2026]
+    paths: ['.github/workflows/t9-cotejo-metadatos.yml']
+permissions:
+  contents: write
+jobs:
+  cotejo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          python3 - <<'PY'
+          import json,subprocess,hashlib
+          from pathlib import Path
+          base='a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0'
+          p=Path('data/bibliography_apa7.json')
+          old=json.loads(subprocess.check_output(['git','show',base+':'+str(p)]))
+          new=json.loads(p.read_text())
+          by={e['id']:e for e in old['entries']}
+          corrected=[]
+          for e in new['entries']:
+              if e['id'] not in by or e['id']=='bib-day-2012-giants':continue
+              if e['apa']!=by[e['id']]['apa']:
+                  assert e['apa'].replace('Fuente bibliográfica','').strip()==by[e['id']]['apa'],e['id']
+                  e['apa']=by[e['id']]['apa'];corrected.append(e['id'])
+          assert len(corrected)==25,corrected
+          assert len(new['entries'])==223
+          assert next(e for e in new['entries'] if e['id']=='bib-day-2012-giants')['apa'].endswith('https://doi.org/10.1628/219222712805363944')
+          assert not any('Fuente bibliográfica' in e['apa'] for e in new['entries'])
+          p.write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n')
+          m=Path('editorial/t9-genesis-bes2026/release-manifest.json')
+          d=json.loads(m.read_text())
+          d['sha256_metadatos'][str(p)]=hashlib.sha256(p.read_bytes()).hexdigest()
+          m.write_text(json.dumps(d,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
+          # Apply the same preservation rule to the staging source so future builds retain it.
+          s=Path('scripts/prepare_genesis_t9.py')
+          t=s.read_text()
+          target="        if id not in bib_by_id:e.update({'legacy':None,'citation_label':'Ter Haar Romeny y De Hoop, 2026'})"
+          assert t.count(target)==1
+          s.write_text(t.replace(target,"        if id in bib_by_id and id!='bib-day-2012-giants':e['apa']=bib_by_id[id]['apa']\n"+target))
+          print('T9 APA: 25 etiquetas auxiliares retiradas; 222 referencias previas y nueva entrada conservadas.')
+          PY
+          python3 scripts/build.py --check
+          git diff --exit-code -- docs/
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0
+          git add data/bibliography_apa7.json editorial/t9-genesis-bes2026/release-manifest.json scripts/prepare_genesis_t9.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "T9: preservar referencias APA sin etiquetas de interfaz"
+          git push origin HEAD:publicacion-t9-genesis-bes2026
+          git rev-parse HEAD
