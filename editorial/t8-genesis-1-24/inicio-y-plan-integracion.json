@@ -1,7 +1,7 @@
 {
   "fase": "T8",
   "fecha": "2026-12-05",
-  "estado": "T8_03_completada_T8_04_preparada",
+  "estado": "T8_cerrada_T9_pendiente_autorizacion",
   "base_T7": "a0982cc88e83dc520c7389104e22c1270c2cf365",
   "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
   "rama": "genesis-transicion-bes2026",
@@ -156,7 +156,28 @@
     {
       "id": "T8-04",
       "objetivo": "Resolver incidencias, cerrar control editorial y preparar solicitud de autorización T9.",
-      "estado": "preparada"
+      "estado": "completada",
+      "control": {
+        "commit": "3df5212f280aad901405d0c31025f6e7dee7e8b8",
+        "run": 47522829611,
+        "job": 145682734359,
+        "artefacto": 15933269831,
+        "artefacto_informes": 15933981604,
+        "resultado": "success",
+        "reproducible": true,
+        "archivos": 932,
+        "bytes": 189344653,
+        "altas": 8,
+        "modificados": 638,
+        "bajas": 0,
+        "zip_bytes": 180556036,
+        "zip_sha256": "2b159377af0a35f76cfa7b7b795456bb90ad2545bac9a6411ff527b5d200b39a",
+        "manifest_sha256": "88a5887a86b9a198ed9c4c8e4cd6fd73f845152cc5869716268c33f835ea6966",
+        "expira": "2027-03-05",
+        "url": "https://github.com/alextorurdi/biblilu/actions/runs/47522829611/artifacts/15933269831"
+      },
+      "cierre": "editorial/t8-genesis-1-24/cierre-t8.json",
+      "traspaso": "editorial/t8-genesis-1-24/traspaso-t9.json"
     }
   ],
   "umbrales": {
@@ -172,5 +193,7 @@
     "escenas_regresion": 19,
     "articulos": 13
   },
-  "publicacion": false
+  "publicacion": false,
+  "siguiente_fase": "T9",
+  "autorizacion_publicacion": false
 }
