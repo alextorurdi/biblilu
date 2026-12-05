@@ -168,7 +168,33 @@ for i,row in enumerate(scenes[:15],1):
 assert set(expected_text)==seen and set(expected_links)==seenlinks
 assert tot=={'escenas':15,'versiculos':659,'enlaces_entidades':1203,'notas_visibles':149,'anclas_notas_retiradas':8,'recursos':52,'anclas_historicas':114,'parrafos':307,'cortes':47},tot
 # Reuse native bibliography from T7 with all paths mapped to final locations.
-bibdest=SITE/'bibliografia/index.html';bib=soup(read(newbib));rebase(bib,newbib,bibdest);put(bibdest,bib)
+bibdest=SITE/'bibliografia/index.html';bib=soup(read(newbib));rebase(bib,newbib,bibdest)
+# PA-08: explicit bibliographic record and bidirectional uses.
+pa08=load(ROOT/'editorial/t8-genesis-1-24/propuestas-completar-objetos.json')
+newid='bib-ter-haar-romeny-de-hoop-2026-shoqet'
+assert not bib.select_one('#'+newid)
+source=pa08['propuestas'][1]['fuentes'][0]
+anchor=bib.select_one('#bib-semantics-of-ancient-hebrew-database-s-f-semantics-of-ancient-hebrew-database')
+assert anchor
+from html import escape
+newref='Ter Haar Romeny, B., &amp; De Hoop, R. (2026, 31 de marzo). <em>שֹׁ֫קֶת šṓqet – Drinking-trough</em> [Trabajo en desarrollo]. Semantics of Ancient Hebrew Database. <a class="bib-external" href="'+source['url']+'" rel="noopener noreferrer" target="_blank">'+source['url']+'</a>'
+article=soup('<article class="bib-item" data-categories="Objetos" data-search="'+escape('Ter Haar Romeny, B., De Hoop, R. 2026 shoqet drinking-trough abrevadero Semantics of Ancient Hebrew Database',quote=True)+'" id="'+newid+'"><p class="bib-reference">'+newref+'</p></article>').article
+anchor.insert_after(article)
+uses={'bib-brown-driver-briggs-1906-lexicon':['Brazalete','Abrevadero'],'bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de':['Brazalete'],'bib-semantics-of-ancient-hebrew-database-s-f-semantics-of-ancient-hebrew-database':['Brazalete'],newid:['Abrevadero']}
+for aid,names in uses.items():
+    item=bib.select_one('#'+aid);assert item,aid
+    det=item.select_one('details.bib-uses')
+    if not det:
+        det=soup('<details class="bib-uses"><summary>Fichas relacionadas · 0</summary><ul></ul></details>').details
+        item.append(det)
+    ul=det.select_one('ul')
+    for name in names:
+        href='../apendices/objetos/'+name.lower()+'/index.html'
+        if not item.select_one('a[href="'+href+'"]'):ul.append(soup('<li><a href="'+href+'">'+name+'</a></li>').li)
+    summary=det.summary
+    label=summary.get_text().split(' · ')[0]
+    summary.string=label+' · '+str(len(ul.select('li')))
+put(bibdest,bib)
 # Native map catalog and map viewer preserve existing public routes.
 mapcat=load(T5/'recursos/catalogo-mapas-candidato.json');assert len(mapcat)==26
 for m in mapcat:assert (SITE/'assets'/m['asset']).is_file(),m['id']
