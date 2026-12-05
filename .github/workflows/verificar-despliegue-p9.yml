@@ -1,21 +1,18 @@
-name: P9 - verificar despliegue publico de Genesis
+name: Histórico P9 - verificación de la edición mixta (retirado de ejecución automática)
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'docs/**'
-      - '.github/workflows/verificar-despliegue-p9.yml'
   workflow_dispatch:
 permissions:
   contents: read
   pages: read
 jobs:
   verificar:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, 'T9')
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+      - name: Proteger control histórico
+        run: test ! -f editorial/t9-genesis-bes2026/release-manifest.json || { echo 'Edición mixta superada; usar verificar-despliegue-t9.yml'; exit 1; }
       - name: Confirmar fuente de Pages
         env:
           GH_TOKEN: ${{ github.token }}
