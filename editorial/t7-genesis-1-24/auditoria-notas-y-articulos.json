@@ -1,7 +1,7 @@
 {
   "fase": "T7",
   "fecha": "2026-12-05",
-  "estado": "propuestas_aprobadas",
+  "estado": "PA07a_d_integradas_y_generacion_verificada",
   "totales": {
     "notas_visibles": 149,
     "citas_explicitas": 9,
@@ -105,7 +105,8 @@
       "texto": "Los cuervos se alimentan también de carroña. Según una interpretación, el cuervo pudo encontrar alimento en los cadáveres flotantes y lugares donde posarse en las cumbres que ya habían emergido. Noé lo habría enviado para comprobar si las aguas se estaban secando. (Keil y Delitzsch, 1866).",
       "evidencia": "https://godrules.net/library/delitzsch/26delitzsch_a0.htm",
       "estado": "aprobada",
-      "fecha_aprobacion": "2026-12-05"
+      "fecha_aprobacion": "2026-12-05",
+      "integracion": "aplicada_en_candidato"
     },
     {
       "id": "PA-07b",
@@ -113,7 +114,8 @@
       "accion": "Sustituir Hess 2007 por Brown et al. 1906, ya en bibliografía; conservar texto.",
       "evidencia": "https://biblehub.com/bdb/4111.htm",
       "estado": "aprobada",
-      "fecha_aprobacion": "2026-12-05"
+      "fecha_aprobacion": "2026-12-05",
+      "integracion": "aplicada_en_candidato"
     },
     {
       "id": "PA-07c",
@@ -121,18 +123,32 @@
       "accion": "Añadir DOI verificado a entrada Day 2012",
       "doi": "https://doi.org/10.1628/219222712805363944",
       "estado": "aprobada",
-      "fecha_aprobacion": "2026-12-05"
+      "fecha_aprobacion": "2026-12-05",
+      "integracion": "aplicada_en_candidato"
     },
     {
       "id": "PA-07d",
       "accion": "Conservar rutas de los tres artículos pendientes, mostrar aviso Próximamente junto a los enlaces en seis notas; no dar por publicados ni redactar sin aprobación.",
       "estado": "aprobada",
-      "fecha_aprobacion": "2026-12-05"
+      "fecha_aprobacion": "2026-12-05",
+      "integracion": "aplicada_en_candidato"
     }
   ],
   "pendientes": [
-    "Cotejo exacto Hess 1992 y Embry 2011 si se consigue acceso; reservar atribuciones",
-    "Revisión de fichas bibliográficas afectadas por transición"
+    "Revisión sustantiva de atribuciones bibliográficas en fichas (inventario-citas-fichas.json).",
+    "Decisiones PA-07e–g (segundo lote).",
+    "Cotejo de restantes atribuciones no verificadas en texto íntegro."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "integracion": {
+    "parche": "editorial/t7-genesis-1-24/parche-pa07.json",
+    "commit_parche": "9263b5687785b5ced33603a560ee4b9e637ca97c",
+    "generador": "scripts/build_t7_candidato.mjs",
+    "workflow": "https://github.com/alextorurdi/biblilu/actions/runs/47505926115",
+    "resultado": "success",
+    "job": 145630064760,
+    "notas": 8,
+    "archivos_publicados_intactos": true,
+    "alcance": "generación y comprobación git diff; no es auditoría visual de navegador"
+  }
 }
