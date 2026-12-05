@@ -1,0 +1,25 @@
+name: PA-09c · Retirar indicadores de versículo de notas
+on:
+  push:
+    branches: [correccion-pa-09c-genesis]
+    paths: ['.github/workflows/preparar-pa09c.yml','scripts/remove_genesis_note_prefixes_pa09c.py']
+permissions:
+  contents: write
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar y comprobar
+        run: |
+          python3 scripts/remove_genesis_note_prefixes_pa09c.py
+          python3 scripts/build.py --check
+          git diff --check
+      - name: Guardar candidato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ editorial/pa-09c-genesis
+          git commit -m "PA-09c: eliminar indicadores iniciales de versículo de las notas"
+          git push origin HEAD:correccion-pa-09c-genesis
