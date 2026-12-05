@@ -1,0 +1,30 @@
+name: T8 · Integración aislada
+on:
+  push:
+    branches:
+      - genesis-transicion-bes2026
+    paths:
+      - 'scripts/build_t8_fichas.py'
+      - '.github/workflows/t8-integracion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integracion:
+    if: github.ref == 'refs/heads/genesis-transicion-bes2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/build_t8_fichas.py
+      - run: git diff --exit-code -- docs/ data/ editorial/approved-pages/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biblilu-t8-informe
+          path: build/t8-reports/
+          retention-days: 14
