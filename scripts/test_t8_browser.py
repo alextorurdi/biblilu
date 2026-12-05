@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """T8-03 browser test: two viewports, candidate and baseline regression."""
-import json,re,threading,functools,hashlib
+import json,re,threading,functools,hashlib,shutil
 from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
@@ -29,7 +29,9 @@ def goto(page,path,root=url):
 def collect(page):
     return page.evaluate("""async()=>{const imgs=[...document.querySelectorAll('img')];for(const im of imgs)im.loading='eager';await Promise.all(imgs.map(im=>im.decode().catch(()=>{})));return {width:document.documentElement.scrollWidth, viewport:innerWidth, ids:[...document.querySelectorAll('[id]')].map(e=>e.id), verses:[...document.querySelectorAll('.verse-inline')].map(v=>{let b=v.querySelector('.bes-text');if(!b)return [v.id,v.textContent];b=b.cloneNode(true);b.querySelectorAll('[data-source-char]').forEach(x=>x.replaceWith(document.createTextNode(x.dataset.sourceChar)));return [v.id,b.textContent]}), images:imgs.map(im=>({src:im.getAttribute('src'),ok:im.naturalWidth>0})), links:document.querySelectorAll('article.verses a.entry-link').length,notes:document.querySelectorAll('sup.fn-marker a[data-note]').length,sidebar:!!document.querySelector('.t5-side')&&getComputedStyle(document.querySelector('.t5-side')).display!=='none', resource:[...document.querySelectorAll('.t5-figure')].map(x=>x.dataset.asset)}}""")
 with sync_playwright() as pw:
-    browser=pw.chromium.launch(headless=True,args=['--no-sandbox'])
+    chrome=shutil.which('google-chrome') or shutil.which('google-chrome-stable') or shutil.which('chromium') or shutil.which('chromium-browser')
+    if not chrome:raise RuntimeError('No hay Chrome/Chromium instalado')
+    browser=pw.chromium.launch(executable_path=chrome,headless=True,args=['--no-sandbox'])
     for label,w,h in [('escritorio',1280,900),('movil',390,844)]:
         context=browser.new_context(viewport={'width':w,'height':h},device_scale_factor=1)
         page=context.new_page()
