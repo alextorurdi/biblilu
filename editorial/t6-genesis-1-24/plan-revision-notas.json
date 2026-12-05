@@ -38,9 +38,9 @@
     "resueltas_T6": 67,
     "conservadas_literalmente_T6": 61,
     "pendientes_T6": 86,
-    "revisadas_T6": 67,
-    "pendientes_revision_T6": 86,
-    "pendientes_aprobacion_T6": 0,
+    "revisadas_T6": 81,
+    "pendientes_revision_T6": 72,
+    "pendientes_aprobacion_T6": 14,
     "adaptadas_T6": 5,
     "retiradas_T6": 1
   },
@@ -192,7 +192,7 @@
         80,
         81
       ],
-      "estado": "parcialmente_resuelto",
+      "estado": "revisado_completo_parcialmente_aprobado",
       "resueltas": [
         54,
         55,
@@ -208,7 +208,28 @@
         65,
         66,
         67
-      ]
+      ],
+      "propuestas_pendientes": {
+        "ruta": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+        "ids": [
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81
+        ],
+        "conservar": 10,
+        "adaptar": 4
+      }
     },
     {
       "lote": "T-L03",
@@ -300,7 +321,9 @@
     "notas_existentes": [
       72
     ],
-    "accion": "Incorporar explicación del orden masorético y BES, y relación con Caftor en Am 9:7 y Jer 47:4. Si no hay nota existente, proponer un nuevo ID estable sin renumerar."
+    "accion": "Incorporar explicación del orden masorético y BES, y relación con Caftor en Am 9:7 y Jer 47:4. Si no hay nota existente, proponer un nuevo ID estable sin renumerar.",
+    "estado": "redaccion_propuesta_PA-05k_pendiente_aprobacion",
+    "registro": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
   },
   "notas": [
     {
@@ -1518,7 +1541,10 @@
       "texto_BES": "Esta es la historia de los descendientes de los hijos de Noé: Sem, Cam y Jafet. Ellos tuvieron hijos después del diluvio.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar Askenaz a Asquenaz; distinguir antepasados de filiación individual en la Tabla.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "codigo_T6": "PA-05i"
     },
     {
       "id": 69,
@@ -1531,7 +1557,9 @@
       "texto_BES": "Los hijos de Javán fueron Elisa, Tarsis, Quitim y Dodanim.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Dodanim y variante Rodanim no cambian.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 70,
@@ -1544,7 +1572,9 @@
       "texto_BES": "De ellos descendieron los pueblos de las tierras junto al mar, cada uno con su propia tierra, familia e idioma.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Jafet y territorio de los pueblos permanecen; corregir grafía Jaffet solo como ajuste editorial.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 71,
@@ -1557,7 +1587,10 @@
       "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES conserva salida hacia Asiria, pero traduce Rehobot-ir como amplias calles de Nínive; sustituir referencia a versión Reina-Valera, mantener ambigüedad del sujeto hebreo.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "codigo_T6": "PA-05j"
     },
     {
       "id": 72,
@@ -1570,7 +1603,10 @@
       "texto_BES": "y de los Patrusim, Casluhim y Caftorim, de quienes vinieron los filisteos.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Fut pasa a Put; conservar hipótesis geográfica; registrar alcance de la fórmula de quienes vinieron los filisteos de 10:14.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "codigo_T6": "PA-05k"
     },
     {
       "id": 73,
@@ -1583,7 +1619,9 @@
       "texto_BES": "y de los arvadeos, zemareos y hamateos. Después, las familias de los cananeos se extendieron por todas partes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "La nota cartográfica no depende de la flexión singular/plural; preservar incertidumbre.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 74,
@@ -1596,7 +1634,9 @@
       "texto_BES": "Sem, hermano mayor de Jafet, también tuvo hijos. Fue antepasado de todos los descendientes de Heber.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Hermano mayor de Jafet permanece; conservar alternativa hebrea.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 75,
@@ -1609,7 +1649,9 @@
       "texto_BES": "Heber tuvo dos hijos. Uno se llamó Peleg, porque en su tiempo los pueblos de la tierra se separaron. Su hermano se llamó Joctán.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES pueblos de la tierra se separaron; actualizar glosa y distinguir hipótesis de reparto territorial de formulación BES.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 76,
@@ -1622,7 +1664,9 @@
       "texto_BES": "Estos fueron los descendientes de Sem, según sus familias, idiomas, tierras y naciones.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Descendientes de Sem y ramas permanecen; no fusionar Sebas homónimos.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 77,
@@ -1635,7 +1679,9 @@
       "texto_BES": "Vamos, bajemos y confundamos su idioma para que no puedan entenderse unos a otros».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Bajemos y confundamos conserva plural; mantener paralelo.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 78,
@@ -1648,7 +1694,9 @@
       "texto_BES": "Por eso la ciudad fue llamada Babel, porque allí el Señor confundió el idioma de toda la tierra y desde allí los dispersó por toda la tierra.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Babel/confundió mantiene juego de palabras.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 79,
@@ -1661,7 +1709,9 @@
       "texto_BES": "Taré tenía setenta años cuando fue padre de Abram, Nacor y Harán.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Edades y genealogía se conservan; mantener inferencia condicional.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 80,
@@ -1674,7 +1724,10 @@
       "texto_BES": "Abram y Nacor se casaron. La mujer de Abram se llamaba Sarai, y la mujer de Nacor se llamaba Milca. Milca era hija de Harán, padre de Milca e Isca.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES en 11:28 murió en presencia de su padre; conservar parentescos y cronología, distinguir inferencia de texto literal.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "codigo_T6": "PA-05l"
     },
     {
       "id": 81,
@@ -1687,7 +1740,9 @@
       "texto_BES": "Taré tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Sarai, mujer de Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero llegaron a Harán y se quedaron allí.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ur, Harán y Canaán permanecen; conservar reserva de ubicación.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     },
     {
       "id": 82,
