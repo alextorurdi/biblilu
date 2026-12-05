@@ -98,7 +98,9 @@ for i,row in enumerate(scenes[:15],1):
     dest=routes[i];src=PRE/'borradores'/f'{i:02}'/'index.html'
     draft=soup(read(src));doc=soup(read(dest))
     oldlayout=doc.select_one('.reading-layout');assert oldlayout is not None,i
-    original_notes=doc.select_one('.notes');assert original_notes is not None,i
+    original_notes=doc.select_one('.editorial-notes, .footnotes, .notes');assert original_notes is not None,i
+    notes_inside=oldlayout in original_notes.parents
+    original_notes['class']=list(dict.fromkeys(original_notes.get('class',[])+['notes']))
     verses=draft.select_one('article.verses');side=draft.select_one('.t5-side');nsec=draft.select_one('.notes')
     assert all(x is not None for x in [verses,side,nsec]),i
     rebase(verses,src,dest);rebase(side,src,dest);rebase(nsec,src,dest)
@@ -118,7 +120,9 @@ for i,row in enumerate(scenes[:15],1):
     original_notes.select_one('ol').replace_with(nsec.select_one('ol').extract())
     layout=doc.new_tag('div',attrs={'class':'reading-layout t8-layout'})
     main=doc.new_tag('div',attrs={'class':'t8-main'})
-    main.append(verses.extract());layout.append(main)
+    main.append(verses.extract())
+    if notes_inside:main.append(original_notes.extract())
+    layout.append(main)
     side['class']=list(dict.fromkeys(side.get('class',[])+['reading-art']))
     layout.append(side.extract());oldlayout.replace_with(layout)
     doc.body['class']=['reader','t8-scene']
