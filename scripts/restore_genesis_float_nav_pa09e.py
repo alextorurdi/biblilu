@@ -11,10 +11,10 @@ STYLE=r'''
 /* PA-09e: retain the common floating navigation at narrow viewport widths. */
 @media(max-width:700px){
  .scene-float-nav a{min-width:0;white-space:normal;text-align:center}
- .scene-float-nav a>span:not([aria-hidden=true]){min-width:0;overflow-wrap:normal}
+ .scene-float-nav a>span:not([aria-hidden=true]){min-width:0;overflow-wrap:anywhere}
  .scene-float-nav a>span[aria-hidden=true]{flex:none}
 }
-@media(max-width:360px){.scene-float-nav a{gap:4px;padding:7px 5px}}
+@media(max-width:360px){.scene-float-nav a{gap:4px;padding:7px 5px;font-size:11px}.scene-float-nav a>span[aria-hidden=true]{font-size:16px}}
 '''
 NAV=re.compile(r'<nav\b[^>]*class="[^"]*\bscene-float-nav\b[^"]*"[^>]*>[\s\S]*?</nav>')
 CHAPTER=re.compile(r'<nav\b[^>]*class="[^"]*\bchapter-nav\b[^"]*"[^>]*>[\s\S]*?</nav>')
