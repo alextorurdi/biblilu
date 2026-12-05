@@ -28,10 +28,10 @@ for(const u of patch.bibliografia.altas_usos)editArticle(u.id,x=>{
  return x.replace('</article>','<details class="bib-uses"><summary>Uso añadido en T7 · 1 referencia</summary><ul><li><a href="'+u.ruta+'">'+u.titulo+'</a></li></ul></details></article>');
 });
 for(const u of patch.bibliografia.bajas_usos)editArticle(u.id,x=>{
- const escaped=v=>v.replace(/[.*+?^${}()|[\]\\]/g,'\\const re=new RegExp('<li><a href="[^"]+#fn-'+u.nota+'">[^<]*</a></li>','g');');
- const re=new RegExp('<li><a href="'+(u.ruta?escaped(u.ruta):'[^"]+#fn-'+u.nota)+'">[^<]*</a></li>','g');
- assert.equal([...x.matchAll(re)].length,1);
- return x.replace(re,'').replace(/(Utilizado en BIBLILU · )(\d+)( referencias)/,(_,a,n,b)=>a+(Number(n)-1)+b);
+ const re=/<li><a href="([^"]+)">[^<]*<\/a><\/li>/g;
+ const matches=[...x.matchAll(re)].filter(m=>u.ruta?m[1]===u.ruta:m[1].endsWith('#fn-'+u.nota));
+ assert.equal(matches.length,1);
+ return x.replace(matches[0][0],'').replace(/(Utilizado en BIBLILU · )(\d+)( referencias)/,(_,a,n,b)=>a+(Number(n)-1)+b);
 });
 const routes=new Map(plan.notas.map(n=>[path.resolve(root,n.ruta),path.join(base,'borradores',String(n.escena).padStart(2,'0'),'index.html')]));
 const relative=(dir,dest,frag)=>path.relative(dir,dest).split(path.sep).map(encodeURIComponent).join('/')+(frag?'#'+frag:'');
