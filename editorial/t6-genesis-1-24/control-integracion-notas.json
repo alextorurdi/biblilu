@@ -1,7 +1,7 @@
 {
   "fase": "T6",
   "fecha": "2026-12-05",
-  "estado": "notas_integradas_y_validadas_referencias_revisadas_pendientes_PA06",
+  "estado": "T6_cerrada_editorialmente",
   "rama": "genesis-transicion-bes2026",
   "aprobaciones": {
     "ultimo_lote": "3682d52a34d0c7a34b5e2d23985ba45b62da14b5",
@@ -54,7 +54,6 @@
     "errores": 0
   },
   "reservas": [
-    "Aplicar las correcciones PA-06a–c tras aprobación; conservar referencias contextuales y rangos sin convertirlos en menciones literales.",
     "T7: verificar TRISTAN (1898), Onwukwe (2022), fuentes y disponibilidad de artículos.",
     "T8: diseño definitivo, fichas regeneradas, controles de navegación y regresión, revisión visual detallada."
   ],
@@ -70,11 +69,22 @@
       "citas_erroneas": 5,
       "retirar": 1
     },
-    "aprobaciones_pendientes": [
+    "aprobaciones_pendientes": [],
+    "estado": "aprobada_aplicada_verificada_en_catalogo_y_registro",
+    "aprobaciones": [
       "PA-06a",
       "PA-06b",
       "PA-06c"
     ],
-    "estado": "revisada_no_aplicada"
+    "commits": [
+      "b5c1521ca5b159694507fb1544171caa9b36e9e7",
+      "a41a43aac60f5b6253ebee2b4208741b09522f54",
+      "ce0eb5b0f3513c947933a532e7118685e0e101a2"
+    ],
+    "verificacion": {
+      "registros": 15,
+      "errores": 0,
+      "alcance": "JSON candidato; regeneración HTML y regresión posterior en T8"
+    }
   }
 }
