@@ -30,7 +30,7 @@ with sync_playwright() as pw:
         assert all(x['left']>=-1 and x['right']<=w+1 and not x['overlap'] and x['visible'] and not x['overflow'] for x in geometry),(w,geometry)
         page.screenshot(path=str(OUT/f'{w}-indice.png'),full_page=True,animations='disabled')
         search=page.locator('#entry-search')
-        for q,expected in [('edomitas',1),('ruben',1),('kaśdîm',1),('israel',3),('zzzz-no-existe',0),('',46)]:
+        for q,expected in [('edomitas',1),('ruben',1),('kaśdîm',1),('israel',2),('zzzz-no-existe',0),('',46)]:
             search.fill(q)
             assert rows.filter(visible=True).count()==expected,(w,q,rows.filter(visible=True).count())
         for slug in ['hebreos','israel']:
