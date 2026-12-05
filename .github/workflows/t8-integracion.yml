@@ -6,6 +6,8 @@ on:
     paths:
       - 'scripts/build_t8_fichas.py'
       - 'scripts/build_t8_escenas.py'
+      - 'scripts/test_t8_static.py'
+      - 'scripts/test_t8_browser.py'
       - 'scripts/build_t[5-7]_candidato.mjs'
       - 'scripts/build_t5_visores.mjs'
       - '.github/workflows/t8-integracion.yml'
@@ -16,7 +18,7 @@ jobs:
   integracion:
     if: github.ref == 'refs/heads/genesis-transicion-bes2026'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,7 +34,12 @@ jobs:
       - run: node scripts/build_t6_candidato.mjs
       - run: node scripts/build_t7_candidato.mjs
       - run: python scripts/build_t8_escenas.py
-      - run: git diff --exit-code -- docs/ data/ editorial/approved-pages/
+      - run: python scripts/test_t8_static.py
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install chromium
+      - run: python scripts/test_t8_browser.py
+      - if: always()
+        run: git diff --exit-code -- docs/ data/ editorial/approved-pages/
       - uses: actions/upload-artifact@v4
         if: always()
         with:
