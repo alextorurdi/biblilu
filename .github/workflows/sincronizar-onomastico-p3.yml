@@ -1,4 +1,6 @@
-name: Sincronizar Onomástico P3 · identidades aprobadas (sin publicar)
+name: Histórico P3 (Etapa I) · Sincronizar Onomástico P3 · identidades aprobadas (sin publicar)
+# Los controles de la Etapa I se conservan contra su base histórica inmutable.
+# Los controles vigentes de Génesis completo corresponden a T9.
 on:
   push:
     branches: [main]
@@ -18,6 +20,7 @@ jobs:
       - name: Obtener fuentes
         uses: actions/checkout@v7
         with:
+          ref: a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0
           persist-credentials: false
       - name: Proteger el texto de las escenas antiguas y la BES
         run: |
