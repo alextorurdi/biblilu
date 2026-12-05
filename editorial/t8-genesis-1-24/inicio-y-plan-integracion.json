@@ -1,7 +1,7 @@
 {
   "fase": "T8",
   "fecha": "2026-12-05",
-  "estado": "T8_02_generacion_verificada_T8_03_pendiente",
+  "estado": "T8_03_auditoria_estatica_superada_navegador_en_ejecucion",
   "base_T7": "a0982cc88e83dc520c7389104e22c1270c2cf365",
   "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
   "rama": "genesis-transicion-bes2026",
@@ -81,7 +81,60 @@
     {
       "id": "T8-03",
       "objetivo": "Auditar texto literal, referencias, enlaces, recursos, controles interactivos, regresión y capturas escritorio/móvil.",
-      "estado": "preparada"
+      "estado": "estatica_superada_navegador_en_ejecucion",
+      "control_estatico": {
+        "commit": "9f580059bd91a13b1599e12c5a3666774598c919",
+        "run": 47518093153,
+        "job": 145668053443,
+        "artefacto": 15932050936,
+        "baseline": {
+          "pages": 676,
+          "local_links": 19839,
+          "fragment_links": 7248,
+          "issues": 0
+        },
+        "candidate": {
+          "pages": 681,
+          "local_links": 22024,
+          "fragment_links": 8926,
+          "issues": 0
+        },
+        "new_link_issues": 0,
+        "checks": {
+          "verses": 659,
+          "entity_links": 1203,
+          "notes": 149,
+          "figure_instances": 96,
+          "regression_html": 19,
+          "entry_paths": 598,
+          "mentions_checked": 1894,
+          "approved_bodies": 13,
+          "article_placeholders": 13
+        },
+        "errors": 0
+      },
+      "navegador": {
+        "commit": "c33fb2f45e4bb8c922b59cbe1c6ee65cfe1d1d36",
+        "run": 47518203230,
+        "job": 145668394335,
+        "estado": "en_ejecucion_ultima_consulta",
+        "viewports": [
+          [
+            1280,
+            900
+          ],
+          [
+            390,
+            844
+          ]
+        ],
+        "incidencia_previa": "Playwright 1.51.0 no admite la descarga de Chromium en ubuntu26.04-x64; se utiliza Chrome instalado en el runner."
+      },
+      "reservas": [
+        "Auditoría estática comprueba destinos locales y anclajes literales, no disponibilidad externa ni revisión de todas las afirmaciones editoriales.",
+        "La comprobación de controles y modales en navegador es por escenas y casos seleccionados; las capturas requieren revisión visual antes del cierre.",
+        "El éxito de la ejecución no sustituye revisar las incidencias recogidas en los informes JSON."
+      ]
     },
     {
       "id": "T8-04",
