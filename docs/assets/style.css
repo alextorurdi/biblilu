@@ -522,3 +522,8 @@
 @media(min-width:851px){.reader section.genesis-notes>ol>li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px}.reader section.genesis-notes>ol>li>b{margin:0}}
 @media(max-width:850px){.reader section.genesis-notes>h2{font-size:25px}}
 @media print{.reader section.genesis-notes>ol{columns:1}.reader section.genesis-notes>ol>li{break-inside:avoid}}
+
+/* PA-09d: standalone notes must respect the same horizontal reading margin.
+   Notes inside a reading column already inherit its margin. */
+.reader main > section.genesis-notes{width:90%}
+@media(max-width:850px){.reader main > section.genesis-notes{width:88%}}
