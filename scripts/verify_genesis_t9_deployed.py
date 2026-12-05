@@ -18,6 +18,9 @@ from unify_genesis_notes_pa09b import OVERLAY as VISUAL
 from check_genesis_notes_pa09b_visual import check_visual
 visual=json.loads(VISUAL.read_text(encoding='utf-8')) if VISUAL.is_file() else None
 if visual:manifest.update(visual['sha256_sitio_modificado'])
+from remove_genesis_note_prefixes_pa09c import OVERLAY as PREFIXES
+prefixes=json.loads(PREFIXES.read_text(encoding='utf-8')) if PREFIXES.is_file() else None
+if prefixes:manifest.update(prefixes['sha256_sitio_modificado'])
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -71,6 +74,7 @@ with sync_playwright() as pw:
                 verses+=page.locator('[id^="gn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))")
                 notes+=page.locator('li[id^="fn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))")
                 if visual:visual_rows.append(check_visual(page,path,OUT))
+                if prefixes:assert page.locator('.p6-note-ref').count()==0,path
             ims=page.locator('img[src]').evaluate_all("""async nodes=>{for(const im of nodes)im.loading='eager';return Promise.all(nodes.map(async im=>{try{await im.decode()}catch{}return [im.getAttribute('src'),im.naturalWidth>0]}))}""")
             assert all(x[1] for x in ims),(path,[x for x in ims if not x[1]])
             if path in ('genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html'):page.screenshot(path=str(OUT/(str(w)+'-'+path.replace('/','-')+'.png')),animations='disabled')
@@ -117,6 +121,7 @@ with sync_playwright() as pw:
         assert not errors and not http,(errors,http)
         browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
         if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
+        if prefixes:browser_report[str(w)].update({'indicadores_iniciales':0})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
