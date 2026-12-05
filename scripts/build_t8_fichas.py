@@ -82,7 +82,7 @@ def update_backlinks(doc,mentions,add=False):
     p=ps[0] if ps else doc.new_tag('p')
     if not ps:b.append(p)
     p.clear()
-    p.append(soup(' · '.join(ref_link(t) for t in mentions),'html.parser'))
+    p.append(soup(' · '.join(ref_link(t) for t in mentions)))
     return True
 # Approved new cards use native production shell and the full approved T4 body.
 new_ids=set(entries)-set(old)
