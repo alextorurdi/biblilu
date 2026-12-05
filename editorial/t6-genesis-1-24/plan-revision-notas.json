@@ -35,13 +35,13 @@
       "conservar": 88,
       "proponer_eliminacion": 3
     },
-    "resueltas_T6": 67,
-    "conservadas_literalmente_T6": 61,
-    "pendientes_T6": 86,
+    "resueltas_T6": 81,
+    "conservadas_literalmente_T6": 71,
+    "pendientes_T6": 72,
     "revisadas_T6": 81,
     "pendientes_revision_T6": 72,
-    "pendientes_aprobacion_T6": 14,
-    "adaptadas_T6": 5,
+    "pendientes_aprobacion_T6": 0,
+    "adaptadas_T6": 9,
     "retiradas_T6": 1
   },
   "criterio": "Preservar literalmente las notas originales siempre que sigan siendo válidas con BES 2026. Las glosas del hebreo que coinciden con RVR60 no requieren modificación por sí solas. Proponer cambios sólo por incompatibilidad real con BES, error o pérdida de sentido, y someterlos a aprobación. Mantener numeración y anclas históricas 1–153; no renumerar 154–264. No modificar notas por normalización estilística. Disponibilidad de artículos se verificará en T7.",
@@ -192,7 +192,7 @@
         80,
         81
       ],
-      "estado": "revisado_completo_parcialmente_aprobado",
+      "estado": "cerrado_aprobado",
       "resueltas": [
         54,
         55,
@@ -207,29 +207,22 @@
         64,
         65,
         66,
-        67
-      ],
-      "propuestas_pendientes": {
-        "ruta": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
-        "ids": [
-          68,
-          69,
-          70,
-          71,
-          72,
-          73,
-          74,
-          75,
-          76,
-          77,
-          78,
-          79,
-          80,
-          81
-        ],
-        "conservar": 10,
-        "adaptar": 4
-      }
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ]
     },
     {
       "lote": "T-L03",
@@ -322,7 +315,7 @@
       72
     ],
     "accion": "Incorporar explicación del orden masorético y BES, y relación con Caftor en Am 9:7 y Jer 47:4. Si no hay nota existente, proponer un nuevo ID estable sin renumerar.",
-    "estado": "redaccion_propuesta_PA-05k_pendiente_aprobacion",
+    "estado": "redaccion_PA-05k_aprobada",
     "registro": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
   },
   "notas": [
@@ -1541,10 +1534,13 @@
       "texto_BES": "Esta es la historia de los descendientes de los hijos de Noé: Sem, Cam y Jafet. Ellos tuvieron hijos después del diluvio.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar Askenaz a Asquenaz; distinguir antepasados de filiación individual en la Tabla.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
-      "codigo_T6": "PA-05i"
+      "codigo_T6": "PA-05i",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-68\"><b>68</b><div>Este capítulo, conocido como la Tabla de las Naciones, tiene como objetivo explicar la procedencia de los pueblos y tribus conocidos por los hebreos como descendientes de un tronco común: Noé y sus hijos, los únicos supervivientes del Diluvio. Cada nombre listado representa no solo a un individuo, sino también a un pueblo o nación, y las relaciones de ascendencia y descendencia deben interpretarse como vínculos de procedencia cultural o geográfica más que como relaciones literales de padre e hijo. Por ejemplo, se acepta comúnmente que Gomer representa a los cimerios y Asquenaz a los escitas, lo que significa que “Gomer, y los cimerios fueron antepasados de Asquenaz y los escitas”. Un ejemplo similar se encuentra en el Nuevo Testamento, donde Jesús es llamado “hijo de David”, destacando su linaje como descendiente del rey David, aunque este fuera un antepasado lejano. Las identificaciónes individuales se encuentran en en el glosario onomástico. Aquí sólo daremos pautas generales. <a href=\"#fnref-68\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i"
     },
     {
       "id": 69,
@@ -1557,9 +1553,12 @@
       "texto_BES": "Los hijos de Javán fueron Elisa, Tarsis, Quitim y Dodanim.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Dodanim y variante Rodanim no cambian.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-69\"><b>69</b><div>En el texto hebreo aparece como Dodanim, mientras que en 1 Crónicas 1:7 figura Rodanim. La diferencia podría deberse a la semejanza de las letras hebreas dálet (ד) y resh (ר), fácilmente confundibles al copiar el texto. <a href=\"#fnref-69\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 70,
@@ -1572,9 +1571,12 @@
       "texto_BES": "De ellos descendieron los pueblos de las tierras junto al mar, cada uno con su propia tierra, familia e idioma.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Jafet y territorio de los pueblos permanecen; corregir grafía Jaffet solo como ajuste editorial.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-70\"><b>70</b><div>Los hijos de Jaffet se identifican con los pueblos que dieron origen a las naciones europeas. Se distribuyen por el norte del Medio Oriente desde el Mediterráneo hasta el norte de Irán, repartiéndose por las islas griegas, la actual Turquía, el Mar Negro, el Cáucaso y la estepa rusa al norte del mar Caspio. Es decir, con pueblos que habitaban al norte de Israel. <a href=\"#fnref-70\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 71,
@@ -1587,10 +1589,14 @@
       "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES conserva salida hacia Asiria, pero traduce Rehobot-ir como amplias calles de Nínive; sustituir referencia a versión Reina-Valera, mantener ambigüedad del sujeto hebreo.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
-      "codigo_T6": "PA-05j"
+      "codigo_T6": "PA-05j",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-71\"><b>71</b><div>Existe cierta controversia ya que este pasaje también se puede traducir como “De esta tierra salió Ashur y edificó...”. Es decir, Asur (hijo de Sem) que fundó las ciudades asirias, sería una persona distinta de Nimrod que fundó las ciudades de Sinar (Mesopotamia). Algunas versiones toman esta última interpretación; aunque presenta la dificultad evidente de que aún no se ha presentado a Asur ni mucho menos se ha colocado como parte de la Genealogía de Cam que se está elaborando. En cualquier caso, siguiendo la interpretación de BES 2026, asumiremos en esta obra que fue Nimrod quien fundó todas las ciudades mencionadas. <a href=\"#fnref-71\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05j",
+      "decision_usuario": "Eliminar exclusivamente la frase adicional sobre Rehoboot-ir."
     },
     {
       "id": 72,
@@ -1603,10 +1609,13 @@
       "texto_BES": "y de los Patrusim, Casluhim y Caftorim, de quienes vinieron los filisteos.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Fut pasa a Put; conservar hipótesis geográfica; registrar alcance de la fórmula de quienes vinieron los filisteos de 10:14.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
-      "codigo_T6": "PA-05k"
+      "codigo_T6": "PA-05k",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-72\"><b>72</b><div>Los hijos de Cam se suelen identificar con pueblos que habitaron en diversas área de África y Asia (en general, con aquellas que habitaron al sur de Israel). Cus y sus hijos se relacionan con areas al sur de Egipto y la península arábiga. Mizraim y sus hijos se relacionan con Egipto y tribus vasallas de éste. Put se cree que tiene relación con Libia. Finalmente, Canaán sería el antepasado de todas las tribus que habitaban la Tierra Prometida antes de la llegada de Israel.<p>En el texto masorético, la expresión «de quienes vinieron los filisteos» se sitúa después de Casluhim y antes de Caftorim. BES la coloca al final de la enumeración, lo que permite asociarla con Caftorim. Am 9:7 y Jer 47:4 relacionan a los filisteos con Caftor. El árbol genealógico conserva la relación con Casluhim siguiendo el orden del texto masorético.</p> <a href=\"#fnref-72\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05k"
     },
     {
       "id": 73,
@@ -1619,9 +1628,12 @@
       "texto_BES": "y de los arvadeos, zemareos y hamateos. Después, las familias de los cananeos se extendieron por todas partes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "La nota cartográfica no depende de la flexión singular/plural; preservar incertidumbre.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-73\"><b>73</b><div>En el mapa de Canaán, los heteos y los gergeseos habitarían la zona montañosa de la actual Cisjordania pero no se conoce su localización exacta. <a href=\"#fnref-73\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 74,
@@ -1634,9 +1646,12 @@
       "texto_BES": "Sem, hermano mayor de Jafet, también tuvo hijos. Fue antepasado de todos los descendientes de Heber.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Hermano mayor de Jafet permanece; conservar alternativa hebrea.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-74\"><b>74</b><div>La expresión hebrea traducida como «hermano mayor de Jafet» también puede interpretarse como «hermano de Jafet, el mayor», lo que convertiría a Jafet en el primogénito. <a href=\"#fnref-74\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 75,
@@ -1649,9 +1664,12 @@
       "texto_BES": "Heber tuvo dos hijos. Uno se llamó Peleg, porque en su tiempo los pueblos de la tierra se separaron. Su hermano se llamó Joctán.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES pueblos de la tierra se separaron; actualizar glosa y distinguir hipótesis de reparto territorial de formulación BES.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-75\"><b>75</b><div>El nombre hebreo <em>Péleg</em> se relaciona con el verbo <em>pālag</em>, «dividir» o «separar». Tradicionalmente se interpreta que la división de la tierra mencionada aquí hace referencia a la dispersión de los pueblos tras la confusión de las lenguas en Babel, narrada en Génesis 11:1–9. Sin embargo, también podría referirse a un reparto de territorios entre los descendientes de Noé. <a href=\"#fnref-75\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 76,
@@ -1664,9 +1682,12 @@
       "texto_BES": "Estos fueron los descendientes de Sem, según sus familias, idiomas, tierras y naciones.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Descendientes de Sem y ramas permanecen; no fusionar Sebas homónimos.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-76\"><b>76</b><div>Los hijos de Sem son los pueblos semitas repartidos por Oriente Medio. Hay 3 grupos importantes: los arameos, asentados en los contornos de Canaán, Joctán y sus hijos, asociados a las tribus árabes originales y finalmente la línea de Sala/Heber/Peleg que descenderá hasta Abraham y el pueblo de Israel. Hay que notar que existe cierto solapamiento entre las tres ramas (existiendo hasta tres Sebas). Es posible que las distintas instancias hicieran referencia al mismo pueblo a través de linajes distintos debido al mestizaje o que algunos territorios fueran habitados por distintos pueblos en distintos periodos como pasó, por ejemplo, con Canáan. <a href=\"#fnref-76\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 77,
@@ -1679,9 +1700,12 @@
       "texto_BES": "Vamos, bajemos y confundamos su idioma para que no puedan entenderse unos a otros».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Bajemos y confundamos conserva plural; mantener paralelo.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-77\"><b>77</b><div>En este pasaje Dios habla en primera persona del plural al igual que en Génesis 1:26. Podría ser una alusión a la Trinidad. También se ha propuesto que sea un plural mayestático, aunque esta explicación resulta discutida en el contexto del hebreo bíblico. <a href=\"#fnref-77\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 78,
@@ -1694,9 +1718,12 @@
       "texto_BES": "Por eso la ciudad fue llamada Babel, porque allí el Señor confundió el idioma de toda la tierra y desde allí los dispersó por toda la tierra.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Babel/confundió mantiene juego de palabras.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-78\"><b>78</b><div>Babel se asocia con la palabra hebrea &quot;balal, que significa &quot;confundir&quot; o &quot;mezclar&quot;. <a href=\"#fnref-78\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 79,
@@ -1709,9 +1736,12 @@
       "texto_BES": "Taré tenía setenta años cuando fue padre de Abram, Nacor y Harán.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Edades y genealogía se conservan; mantener inferencia condicional.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-79\"><b>79</b><div>La mención de los tres hijos de Taré no implica que nacieran a la vez ni en ese orden. Según Génesis 11:32, Taré murió a los 205 años, mientras que Génesis 12:4 indica que Abram tenía 75 años al salir de Harán. Si, como afirma Hechos 7:4, Abram partió después de la muerte de su padre, habría nacido cuando Taré tenía aproximadamente 130 años. Es posible que Abram figure primero por su importancia en el relato y no por ser el primogénito. <a href=\"#fnref-79\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 80,
@@ -1724,10 +1754,13 @@
       "texto_BES": "Abram y Nacor se casaron. La mujer de Abram se llamaba Sarai, y la mujer de Nacor se llamaba Milca. Milca era hija de Harán, padre de Milca e Isca.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES en 11:28 murió en presencia de su padre; conservar parentescos y cronología, distinguir inferencia de texto literal.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "adaptacion_minima",
       "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
-      "codigo_T6": "PA-05l"
+      "codigo_T6": "PA-05l",
+      "decision_T6": "adaptar",
+      "html_definitivo": "<li id=\"fn-80\"><b>80</b><div>Harán, hermano de Abram y Nacor, murió antes que su padre Taré, dejando al menos tres hijos: Lot, Milca e Isca. Nacor se casó con Milca, su propia sobrina. Algunas tradiciones judías identifican a Isca con Sarai, esposa de Abram, aunque el texto bíblico las presenta con nombres distintos. <a href=\"#fnref-80\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05l"
     },
     {
       "id": 81,
@@ -1740,9 +1773,12 @@
       "texto_BES": "Taré tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Sarai, mujer de Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero llegaron a Harán y se quedaron allí.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ur, Harán y Canaán permanecen; conservar reserva de ubicación.",
-      "estado": "revisada_pendiente_aprobacion",
+      "estado": "aprobada",
       "propuesta_T6": "conservar_literal",
-      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
+      "lote_T6": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json",
+      "decision_T6": "conservar_literal",
+      "html_definitivo": "<li id=\"fn-81\"><b>81</b><div>Ur de los caldeos suele identificarse con la antigua ciudad sumeria de Ur, situada en el sur de Mesopotamia (Irak); aunque existen otras propuestas que la sitúan más al norte. Según el relato, Taré salió de Ur con parte de su familia rumbo a Canaán, pero se establecieron en Harán, ciudad del norte de Mesopotamia (actual Turquía), donde murió. <a href=\"#fnref-81\" aria-label=\"Volver al versículo\">↩</a></div></li>",
+      "aprobacion": "PA-05i-l"
     },
     {
       "id": 82,
@@ -2778,6 +2814,30 @@
         67
       ],
       "registro": "editorial/t6-genesis-1-24/lote-01d-02a-adan-noe-diluvio.json"
+    },
+    {
+      "id": "PA-05i-l",
+      "fecha": "2026-12-05",
+      "adaptar": [
+        68,
+        71,
+        72,
+        80
+      ],
+      "conservar": [
+        69,
+        70,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81
+      ],
+      "ajuste": "Nota 71: suprimir frase adicional sobre Rehoboot-ir.",
+      "registro": "editorial/t6-genesis-1-24/lote-02b-d-dispersion-vanidad-noe-abram.json"
     }
   ],
   "reservas_T7": [
