@@ -24,6 +24,10 @@ if prefixes:manifest.update(prefixes['sha256_sitio_modificado'])
 from fix_genesis_note_margins_pa09d import OVERLAY as MARGINS
 margins=json.loads(MARGINS.read_text(encoding='utf-8')) if MARGINS.is_file() else None
 if margins:manifest.update(margins['sha256_sitio_modificado'])
+from restore_genesis_float_nav_pa09e import OVERLAY as NAVIGATION
+from check_genesis_float_nav_pa09e import check_navigation
+navigation=json.loads(NAVIGATION.read_text(encoding='utf-8')) if NAVIGATION.is_file() else None
+if navigation:manifest.update(navigation['sha256_sitio_modificado'])
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -66,7 +70,7 @@ with sync_playwright() as pw:
         errors=[];http=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.on('response',lambda r:http.append({'url':r.url,'status':r.status}) if r.url.startswith(base) and r.status>=400 else None)
-        verses=[];notes=[];visual_rows=[]
+        verses=[];notes=[];visual_rows=[];nav_rows=[]
         for path in ['genesis/'+r+'/index.html' for r in routes]+extras:
             r=page.goto(base+path+'?t9='+manifest[path][:16],wait_until='load',timeout=30000)
             assert r.status==200,path
@@ -76,6 +80,7 @@ with sync_playwright() as pw:
                 assert not page.locator('meta[name=robots][content*=noindex]').count(),path
                 verses+=page.locator('[id^="gn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))")
                 notes+=page.locator('li[id^="fn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))")
+                if navigation:nav_rows.append(check_navigation(page,path))
                 if visual:visual_rows.append(check_visual(page,path,OUT))
                 if prefixes:assert page.locator('.p6-note-ref').count()==0,path
             ims=page.locator('img[src]').evaluate_all("""async nodes=>{for(const im of nodes)im.loading='eager';return Promise.all(nodes.map(async im=>{try{await im.decode()}catch{}return [im.getAttribute('src'),im.naturalWidth>0]}))}""")
@@ -126,6 +131,9 @@ with sync_playwright() as pw:
         if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
         if prefixes:browser_report[str(w)].update({'indicadores_iniciales':0})
         if margins:browser_report[str(w)].update({'margenes_verificados':sum('margenes' in x for x in visual_rows),'margenes': [x['margenes'] for x in visual_rows if 'margenes' in x]})
+        if navigation:
+            assert len(nav_rows)==34 and sum(len(x['links']) for x in nav_rows)==100
+            browser_report[str(w)].update({'barras_flotantes':34,'enlaces_navegacion':100})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
