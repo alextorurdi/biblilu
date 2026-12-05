@@ -1,0 +1,23 @@
+name: RT-01 · Control visual del índice de Tribus
+on:
+  push:
+    branches: [revision-rt-tribus]
+    paths: ['.github/workflows/rt01-tribus.yml','scripts/check_rt01_tribus.py','docs/apendices/tribus/index.html']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0
+      - run: python scripts/check_rt01_tribus.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rt01-control-visual
+          path: build/rt01-visual/
