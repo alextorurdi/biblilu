@@ -215,7 +215,11 @@ for p in SITE.rglob('*.html'):
     if s!=new:put(p,new)
 p=SITE/'apendices/index.html';s=read(p);s=s.replace('104 entradas','107 entradas').replace('34 entradas','36 entradas').replace('25 mapas','26 mapas');put(p,s)
 # Compare all 19 existing BES scene files byte for byte.
-late=[SITE/r['ruta'].removeprefix('docs/') for r in scenes[15:]]
+index=soup(read(SITE/'genesis/index.html'))
+scene_links=index.select('.chapter-grid')[0].select('a[href]')
+all_routes=[SITE/'genesis'/a['href'] for a in scene_links]
+assert len(all_routes)==34 and all_routes[:15]==list(routes.values()),[str(p) for p in all_routes]
+late=all_routes[15:]
 assert len(late)==19 and all(sha(p)==sha(ROOT/'docs'/p.relative_to(SITE)) for p in late)
 report={'fase':'T8','lote':'T8-02','totales':tot,'escenas':checks,'mapas':26,'bibliografia':'integrada_T7','regresion_escenas_identicas':19,'publicacion':False,'reserva':'Control estático de integración. Navegación efectiva, recursos auxiliares, estilos y capturas se auditan en T8-03.'}
 save(OUT/'integracion-escenas.json',report);print(json.dumps(report,ensure_ascii=False))
