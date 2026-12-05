@@ -36,10 +36,13 @@ const routes=new Map(plan.notas.map(n=>[path.resolve(root,n.ruta),path.join(base
 const relative=(dir,dest,frag)=>path.relative(dir,dest).split(path.sep).map(encodeURIComponent).join('/')+(frag?'#'+frag:'');
 const rebase=(html,source,dir)=>html.replace(/(href|src)="([^"]+)"/g,(all,attr,url)=>{
  if(url.startsWith('#')||/^[a-z]+:|^\/\//i.test(url))return all;
- const [part,frag]=url.split('#');
- let dest=path.resolve(source,part);
+ const [withoutFragment,frag]=url.split('#');
+ const queryIndex=withoutFragment.indexOf('?');
+ const part=queryIndex<0?withoutFragment:withoutFragment.slice(0,queryIndex);
+ const query=queryIndex<0?'':withoutFragment.slice(queryIndex);
+ let dest=path.resolve(source,decodeURIComponent(part));
  dest=routes.get(dest)??(dest===originalBib?bibDest:dest);
- return attr+'="'+relative(dir,dest,frag)+'"';
+ return attr+'="'+relative(dir,dest,'')+query+(frag?'#'+frag:'')+'"';
 });
 await fs.mkdir(path.dirname(bibDest),{recursive:true});
 await fs.writeFile(bibDest,rebase(bib,path.dirname(originalBib),path.dirname(bibDest)));
