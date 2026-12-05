@@ -1,0 +1,90 @@
+{
+  "fase": "T6",
+  "fecha": "2026-12-05",
+  "estado": "T6_cerrada_editorialmente",
+  "rama": "genesis-transicion-bes2026",
+  "aprobaciones": {
+    "ultimo_lote": "3682d52a34d0c7a34b5e2d23985ba45b62da14b5",
+    "plan_maestro": "89e82a1e29c030bfbaf170eaf467654ab1be77db",
+    "notas_originales": 153,
+    "conservadas_literalmente": 125,
+    "adaptadas": 24,
+    "retiradas": [
+      26,
+      89,
+      101,
+      132
+    ],
+    "visibles": 149
+  },
+  "integracion": {
+    "generador": "scripts/build_t6_candidato.mjs",
+    "auditoria": "scripts/test_t5_candidato_browser.mjs",
+    "modo": "BIBLILU_T6=1",
+    "commit": "7c0c48b9cfe0afd7700b377f111e520704ea168d",
+    "run": 47502734555,
+    "job": 145620169852,
+    "resultado_pasos_generacion_y_auditoria": "success",
+    "candidato": "editorial/t5-genesis-1-24/candidato/ (salida generada por Actions, no modifica archivos publicados)",
+    "enlaces_reubicados": 20
+  },
+  "controles": {
+    "viewports": [
+      {
+        "ancho": 1280,
+        "alto": 900
+      },
+      {
+        "ancho": 390,
+        "alto": 844
+      }
+    ],
+    "versiculos_exactos_por_viewport": 659,
+    "enlaces_textuales_por_viewport": 1203,
+    "notas_visibles_por_viewport": 149,
+    "identificadores_fn_por_viewport": 153,
+    "identificadores_fnref_por_viewport": 153,
+    "retiradas_sin_llamada_visible": 4,
+    "nota150": "cursiva, enlace a objetos/puerta y retorno correctos",
+    "recursos": 52,
+    "cortes": 47,
+    "parrafos": 307,
+    "anclas_historicas": 114,
+    "visores": 2,
+    "errores": 0
+  },
+  "reservas": [
+    "T7: verificar TRISTAN (1898), Onwukwe (2022), fuentes y disponibilidad de artículos.",
+    "T8: diseño definitivo, fichas regeneradas, controles de navegación y regresión, revisión visual detallada."
+  ],
+  "publicacion": false,
+  "revision_referencias": {
+    "ruta": "editorial/t6-genesis-1-24/revision-referencias-historicas.json",
+    "commit": "daa50482ad830f37c0ff78408e2d49a4392b6294",
+    "totales": {
+      "referencias": 172,
+      "fichas": 97,
+      "conservar": 157,
+      "truncamientos": 9,
+      "citas_erroneas": 5,
+      "retirar": 1
+    },
+    "aprobaciones_pendientes": [],
+    "estado": "aprobada_aplicada_verificada_en_catalogo_y_registro",
+    "aprobaciones": [
+      "PA-06a",
+      "PA-06b",
+      "PA-06c"
+    ],
+    "commits": [
+      "b5c1521ca5b159694507fb1544171caa9b36e9e7",
+      "a41a43aac60f5b6253ebee2b4208741b09522f54",
+      "ce0eb5b0f3513c947933a532e7118685e0e101a2"
+    ],
+    "verificacion": {
+      "registros": 15,
+      "errores": 0,
+      "alcance": "JSON candidato; regeneración HTML y regresión posterior en T8"
+    }
+  }
+}

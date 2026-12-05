@@ -60,6 +60,10 @@
     "traducciones": {
       "1–24": "RVR60",
       "25–50": "BES 2026"
+    },
+    "traducciones_candidatas": {
+      "1–24": "BES 2026",
+      "25–50": "BES 2026"
     }
   },
   "fuentes": [
@@ -69,28 +73,31 @@
     "docs/assets/entries.json",
     "docs/assets/genealogias/enlaces.json",
     "docs/assets/mapas/catalogo.json",
-    "docs/assets/atlas/pentateuco.geojson"
+    "docs/assets/atlas/pentateuco.geojson",
+    "editorial/t4-genesis-1-24/consolidacion-candidata.json"
   ],
   "totales": {
-    "rutas_registradas": 593,
-    "fichas_principales": 572,
+    "rutas_registradas": 598,
+    "fichas_principales": 577,
     "remisiones": 21,
     "por_categoria": {
       "animales": 46,
       "instrumentos": 3,
-      "lugares": 104,
+      "lugares": 107,
       "materiales": 27,
       "medidas": 7,
-      "objetos": 34,
+      "objetos": 36,
       "onomastico": 325,
       "tribus": 47
     },
-    "mapas": 25,
+    "mapas": 26,
     "arboles_svg": 8,
-    "entradas_con_menciones": 469
+    "entradas_con_menciones": 562
   },
   "diagnostico": {
-    "incidencias": [],
+    "incidencias": [
+      "Cinco rutas propuestas, pendientes de generación HTML. Los datos publicados conservan RVR60 en Gn 1–24."
+    ],
     "identidades_no_fusionadas": "Se respetan las decisiones de editorial/criterios-identidades-genesis.md; no se infieren equivalencias por homonimia."
   },
   "entidades": [
@@ -172,9 +179,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/angel-de-jehova/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 16:7",
+        "Gn 16:9",
+        "Gn 16:10",
+        "Gn 16:11",
+        "Gn 21:17",
+        "Gn 22:11",
+        "Gn 22:12",
+        "Gn 22:15"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -192,9 +209,14 @@
       "ruta": "docs/apendices/animales/angeles/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 19:1",
+        "Gn 19:15",
+        "Gn 24:7",
+        "Gn 24:40",
         "Gn 28:12",
         "Gn 32:1"
       ],
@@ -214,9 +236,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/arbol-de-la-ciencia-del-bien-y-del-mal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:9",
+        "Gn 2:17"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -233,9 +259,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/arbol-de-la-vida/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:9",
+        "Gn 3:22",
+        "Gn 3:24"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -255,9 +286,14 @@
       "ruta": "docs/apendices/animales/asno/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:16",
+        "Gn 22:3",
+        "Gn 22:5",
+        "Gn 24:35",
         "Gn 30:43",
         "Gn 32:5",
         "Gn 32:15",
@@ -310,9 +346,11 @@
       "ruta": "docs/apendices/animales/aves-de-rapina/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 15:11",
         "Gn 40:17",
         "Gn 40:19"
       ],
@@ -395,9 +433,11 @@
       "ruta": "docs/apendices/animales/cabra/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 15:9",
         "Gn 27:9",
         "Gn 27:13",
         "Gn 27:14",
@@ -429,9 +469,27 @@
       "ruta": "docs/apendices/animales/camello/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:16",
+        "Gn 24:10",
+        "Gn 24:11",
+        "Gn 24:14",
+        "Gn 24:19",
+        "Gn 24:20",
+        "Gn 24:22",
+        "Gn 24:25",
+        "Gn 24:30",
+        "Gn 24:31",
+        "Gn 24:32",
+        "Gn 24:35",
+        "Gn 24:44",
+        "Gn 24:46",
+        "Gn 24:61",
+        "Gn 24:63",
+        "Gn 24:64",
         "Gn 30:43",
         "Gn 31:17",
         "Gn 31:34",
@@ -455,9 +513,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/cardo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 3:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -558,9 +619,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/cuervo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 8:7"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -577,13 +641,21 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/encina/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:6",
+        "Gn 13:18",
+        "Gn 14:13",
+        "Gn 18:1",
         "Gn 35:4",
         "Gn 35:8"
       ],
-      "relaciones_fichas": [],
+      "relaciones_fichas": [
+        "lugares/encina-de-more"
+      ],
       "genealogias": null,
       "mapas": [],
       "atlas_pueblos": null
@@ -602,9 +674,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/ganado-bovino/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 15:9",
+        "Gn 18:7",
+        "Gn 18:8"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -621,9 +698,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/higuera/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 3:7"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -763,9 +843,12 @@
       "ruta": "docs/apendices/animales/olivo/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 8:11"
+      ],
       "relaciones_fichas": [
         "materiales/aceite"
       ],
@@ -786,9 +869,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/onagro/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 16:12"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -809,9 +895,23 @@
       "ruta": "docs/apendices/animales/oveja/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 4:2",
+        "Gn 12:16",
+        "Gn 13:5",
+        "Gn 15:9",
+        "Gn 20:14",
+        "Gn 21:27",
+        "Gn 21:28",
+        "Gn 21:29",
+        "Gn 21:30",
+        "Gn 22:7",
+        "Gn 22:8",
+        "Gn 22:13",
+        "Gn 24:35",
         "Gn 26:14",
         "Gn 29:2",
         "Gn 29:3",
@@ -859,9 +959,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/paloma/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 8:8",
+        "Gn 8:9",
+        "Gn 8:10",
+        "Gn 8:11",
+        "Gn 8:12"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -918,9 +1025,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/querubin/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 3:24"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -937,9 +1047,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/serpiente/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 3:1",
+        "Gn 3:2",
+        "Gn 3:4",
+        "Gn 3:13",
+        "Gn 3:14"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -997,9 +1114,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/animales/tortola/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 15:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -1073,9 +1193,11 @@
       "ruta": "docs/apendices/animales/vid/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 9:20",
         "Gn 40:9",
         "Gn 40:10",
         "Gn 49:11"
@@ -1140,7 +1262,8 @@
       "fuentes": [
         "data/entries.json",
         "data/instrumentos_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:21",
@@ -1148,9 +1271,9 @@
         "1 S 16:23",
         "2 S 6:5",
         "Job 30:31",
+        "Sal 150:3",
         "Sal 33:2",
-        "Sal 57:8",
-        "Sal 150:3"
+        "Sal 57:8"
       ],
       "relaciones_fichas": [
         "instrumentos/tof",
@@ -1194,7 +1317,8 @@
       "ruta": "docs/apendices/instrumentos/ugab/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/instrumentos_revision.json"
+        "data/instrumentos_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:21",
@@ -1245,9 +1369,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/acad/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:10"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1270,9 +1397,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/adma/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19",
+        "Gn 14:2",
+        "Gn 14:8"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1343,9 +1475,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/asiria/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:14",
+        "Gn 10:11"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1368,16 +1504,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/astarot-carnaim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "guerra-2",
           "escena": "14",
-          "rotulo": "Astarot-carnaim (?)"
+          "rotulo": "Astarot Karnaim (?)"
         }
       ],
       "atlas_pueblos": null
@@ -1414,9 +1553,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/babel/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:10",
+        "Gn 11:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1440,9 +1583,15 @@
       "ruta": "docs/apendices/lugares/beerseba/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 21:14",
+        "Gn 21:31",
+        "Gn 21:32",
+        "Gn 21:33",
+        "Gn 22:19",
         "Gn 26:23",
         "Gn 26:33",
         "Gn 28:10",
@@ -1541,9 +1690,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/bered/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 16:14"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -1565,9 +1717,12 @@
       "ruta": "docs/apendices/lugares/bet-el/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:8",
+        "Gn 13:3",
         "Gn 28:19",
         "Gn 31:13",
         "Gn 35:1",
@@ -1587,17 +1742,17 @@
         {
           "mapa": "viaje-1",
           "escena": "12",
-          "rotulo": "Bet-el"
+          "rotulo": "Betel"
         },
         {
           "mapa": "viaje-2",
           "escena": "12",
-          "rotulo": "Bet-el"
+          "rotulo": "Betel"
         },
         {
           "mapa": "viaje-3",
           "escena": "12",
-          "rotulo": "Bet-el"
+          "rotulo": "Betel"
         },
         {
           "mapa": "p6-19-1",
@@ -1674,9 +1829,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/cala/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:11",
+        "Gn 10:12"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1699,9 +1858,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/calne/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:10"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -1719,9 +1881,17 @@
       "ruta": "docs/apendices/lugares/canaan/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 11:31",
+        "Gn 12:5",
+        "Gn 13:12",
+        "Gn 16:3",
+        "Gn 17:8",
+        "Gn 23:2",
+        "Gn 23:19",
         "Gn 31:18",
         "Gn 33:18",
         "Gn 35:6",
@@ -1819,9 +1989,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/ciudad-de-nacor/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 24:10"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1869,9 +2042,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/cus/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:13"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -1888,9 +2064,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/damasco/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:15",
+        "Gn 15:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1913,9 +2093,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/dan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:14"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -1986,9 +2169,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/eden/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:8",
+        "Gn 2:10",
+        "Gn 2:15",
+        "Gn 3:23",
+        "Gn 3:24",
+        "Gn 4:16"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -2041,9 +2232,16 @@
       "ruta": "docs/apendices/lugares/egipto/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:10",
+        "Gn 12:11",
+        "Gn 12:14",
+        "Gn 13:1",
+        "Gn 13:10",
+        "Gn 21:21",
         "Gn 25:18",
         "Gn 26:2",
         "Gn 37:25",
@@ -2153,6 +2351,35 @@
       "atlas_pueblos": null
     },
     {
+      "id": "lugares/el-paran",
+      "categoria": "lugares",
+      "nombre": "El-Parán",
+      "titulo": "El-Parán",
+      "ficha_principal": "lugares/el-paran",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/lugares/el-paran/index.html",
+      "fuentes": [
+        "editorial/t4-genesis-1-24/altas-aprobadas.json"
+      ],
+      "menciones_registradas": [
+        "Gn 14:6"
+      ],
+      "relaciones_fichas": [
+        "lugares/paran"
+      ],
+      "genealogias": null,
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "El-Parán (?)"
+        }
+      ],
+      "atlas_pueblos": null
+    },
+    {
       "id": "lugares/elam",
       "categoria": "lugares",
       "nombre": "Elam",
@@ -2163,9 +2390,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/elam/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2193,9 +2424,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/elasar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2220,9 +2455,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/en-mispat/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:7",
+        "Gn 16:14",
+        "Gn 20:1"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2262,6 +2502,30 @@
       "atlas_pueblos": null
     },
     {
+      "id": "lugares/encina-de-more",
+      "categoria": "lugares",
+      "nombre": "Encina de More",
+      "titulo": "Encina de More",
+      "ficha_principal": "lugares/encina-de-more",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/lugares/encina-de-more/index.html",
+      "fuentes": [
+        "editorial/t4-genesis-1-24/altas-aprobadas.json"
+      ],
+      "menciones_registradas": [
+        "Gn 12:6"
+      ],
+      "relaciones_fichas": [
+        "animales/encina",
+        "lugares/siquem"
+      ],
+      "genealogias": null,
+      "mapas": [],
+      "atlas_pueblos": null
+    },
+    {
       "id": "lugares/enoc",
       "categoria": "lugares",
       "nombre": "Enoc",
@@ -2272,9 +2536,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/enoc/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 4:17",
+        "Gn 4:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -2291,9 +2559,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/erec/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:10"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2341,9 +2612,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/eufrates/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:14",
+        "Gn 15:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2401,9 +2676,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/gaza/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2427,9 +2705,13 @@
       "ruta": "docs/apendices/lugares/gerar/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:19",
+        "Gn 20:1",
+        "Gn 20:2",
         "Gn 26:1",
         "Gn 26:6",
         "Gn 26:17",
@@ -2472,9 +2754,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/gihon/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:13"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -2491,9 +2776,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/goim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2516,9 +2805,20 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/gomorra/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19",
+        "Gn 13:10",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 14:10",
+        "Gn 14:11",
+        "Gn 18:20",
+        "Gn 19:24",
+        "Gn 19:28"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2584,9 +2884,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/hai/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 12:8",
+        "Gn 13:3"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -2603,9 +2907,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/ham/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2629,9 +2936,14 @@
       "ruta": "docs/apendices/lugares/haran/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 11:31",
+        "Gn 11:32",
+        "Gn 12:4",
+        "Gn 12:5",
         "Gn 27:43",
         "Gn 28:10",
         "Gn 29:4"
@@ -2681,9 +2993,11 @@
       "ruta": "docs/apendices/lugares/havila/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 2:11",
         "Gn 25:18"
       ],
       "relaciones_fichas": [],
@@ -2702,16 +3016,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/hazezontamar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:7"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "guerra-2",
           "escena": "14",
-          "rotulo": "Hazezontamar (?)"
+          "rotulo": "Hazezon-tamar (?)"
         }
       ],
       "atlas_pueblos": null
@@ -2730,9 +3047,13 @@
       "ruta": "docs/apendices/lugares/hebron/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 13:18",
+        "Gn 23:2",
+        "Gn 23:19",
         "Gn 35:27",
         "Gn 37:14"
       ],
@@ -2795,9 +3116,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/hidekel/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:14"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2820,16 +3144,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/hoba/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:15"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "guerra-3",
           "escena": "14",
-          "rotulo": "Hobá (?)"
+          "rotulo": "Hoba (?)"
         }
       ],
       "atlas_pueblos": null
@@ -2872,9 +3199,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/jehova-proveera/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 22:14"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -2892,9 +3222,12 @@
       "ruta": "docs/apendices/lugares/jordan/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 13:10",
+        "Gn 13:11",
         "Gn 32:10",
         "Gn 50:10",
         "Gn 50:11"
@@ -2926,9 +3259,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/lasa/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -2954,9 +3290,13 @@
       "ruta": "docs/apendices/lugares/macpela/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 23:9",
+        "Gn 23:17",
+        "Gn 23:19",
         "Gn 25:9",
         "Gn 49:30",
         "Gn 50:13"
@@ -3011,9 +3351,14 @@
       "ruta": "docs/apendices/lugares/mamre/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 13:18",
+        "Gn 18:1",
+        "Gn 23:17",
+        "Gn 23:19",
         "Gn 25:9",
         "Gn 35:27",
         "Gn 49:30",
@@ -3041,9 +3386,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/mar-salado/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:3"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3092,9 +3440,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/mesa/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:30"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -3112,9 +3463,12 @@
       "ruta": "docs/apendices/lugares/mesopotamia/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 24:10"
+      ],
       "relaciones_fichas": [
         "lugares/padan-aram"
       ],
@@ -3177,6 +3531,33 @@
       "atlas_pueblos": null
     },
     {
+      "id": "lugares/montes-de-ararat",
+      "categoria": "lugares",
+      "nombre": "Montes de Ararat",
+      "titulo": "Montes de Ararat",
+      "ficha_principal": "lugares/montes-de-ararat",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/lugares/montes-de-ararat/index.html",
+      "fuentes": [
+        "editorial/t4-genesis-1-24/altas-aprobadas.json"
+      ],
+      "menciones_registradas": [
+        "Gn 8:4"
+      ],
+      "relaciones_fichas": [],
+      "genealogias": null,
+      "mapas": [
+        {
+          "mapa": "ararat",
+          "escena": "6",
+          "rotulo": "Ararat / Urartu"
+        }
+      ],
+      "atlas_pueblos": null
+    },
+    {
       "id": "lugares/moriah",
       "categoria": "lugares",
       "nombre": "Moriah",
@@ -3187,16 +3568,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/moriah/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 22:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "cumplimiento",
           "escena": "20",
-          "rotulo": "Moriah (?)"
+          "rotulo": "Moria (?)"
         }
       ],
       "atlas_pueblos": null
@@ -3212,9 +3596,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/neguev/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 12:9",
+        "Gn 13:1",
+        "Gn 13:3",
+        "Gn 20:1",
+        "Gn 24:62"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3274,9 +3665,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/ninive/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:11",
+        "Gn 10:12"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3299,9 +3694,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/nod/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 4:16"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -3407,18 +3805,18 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/paran/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
-      "relaciones_fichas": [],
+      "menciones_registradas": [
+        "Gn 21:21"
+      ],
+      "relaciones_fichas": [
+        "lugares/el-paran"
+      ],
       "genealogias": null,
-      "mapas": [
-        {
-          "mapa": "guerra-2",
-          "escena": "14",
-          "rotulo": "Parán"
-        }
-      ],
+      "mapas": [],
       "atlas_pueblos": null
     },
     {
@@ -3481,9 +3879,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/pison/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 2:11"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -3503,9 +3904,12 @@
       "ruta": "docs/apendices/lugares/pozo-del-viviente-que-me-ve/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 16:14",
+        "Gn 24:62",
         "Gn 25:11"
       ],
       "relaciones_fichas": [],
@@ -3694,9 +4098,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/resen/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:12"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -3713,9 +4120,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/salem/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -3732,16 +4142,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/save/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:17"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "guerra-2",
           "escena": "14",
-          "rotulo": "Save-quiriataim (?)"
+          "rotulo": "Save Quiriataim (?)"
         }
       ],
       "atlas_pueblos": null
@@ -3757,16 +4170,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/save-quiriataim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
         {
           "mapa": "guerra-2",
           "escena": "14",
-          "rotulo": "Save-quiriataim (?)"
+          "rotulo": "Save Quiriataim (?)"
         }
       ],
       "atlas_pueblos": null
@@ -3813,9 +4229,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/sefar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:30"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3839,9 +4258,11 @@
       "ruta": "docs/apendices/lugares/seir/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:6",
         "Gn 32:3",
         "Gn 33:14",
         "Gn 33:16",
@@ -3884,9 +4305,12 @@
       "ruta": "docs/apendices/lugares/shur/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 16:7",
+        "Gn 20:1",
         "Gn 25:18"
       ],
       "relaciones_fichas": [],
@@ -3895,7 +4319,7 @@
         {
           "mapa": "legado",
           "escena": "16",
-          "rotulo": "SHUR"
+          "rotulo": "SUR"
         }
       ],
       "atlas_pueblos": null
@@ -3911,9 +4335,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/sidim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:3",
+        "Gn 14:8",
+        "Gn 14:10"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3964,9 +4393,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/sinar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:10",
+        "Gn 11:2",
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -3995,9 +4430,12 @@
       "ruta": "docs/apendices/lugares/siquem/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:6",
         "Gn 33:18",
         "Gn 35:4",
         "Gn 37:12",
@@ -4005,6 +4443,7 @@
         "Gn 37:14"
       ],
       "relaciones_fichas": [
+        "lugares/encina-de-more",
         "onomastico/siquem-hijo-de-hamor"
       ],
       "genealogias": null,
@@ -4073,9 +4512,31 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/sodoma/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19",
+        "Gn 13:10",
+        "Gn 13:12",
+        "Gn 13:13",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 14:10",
+        "Gn 14:11",
+        "Gn 14:12",
+        "Gn 14:17",
+        "Gn 14:21",
+        "Gn 14:22",
+        "Gn 18:16",
+        "Gn 18:20",
+        "Gn 18:22",
+        "Gn 18:26",
+        "Gn 19:1",
+        "Gn 19:4",
+        "Gn 19:24",
+        "Gn 19:28"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -4187,9 +4648,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/ur-de-los-caldeos/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 11:28",
+        "Gn 11:31",
+        "Gn 15:7"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -4212,9 +4678,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/zeboim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:19",
+        "Gn 14:2",
+        "Gn 14:8"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -4239,9 +4710,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/lugares/zoar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 13:10",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 19:22",
+        "Gn 19:23",
+        "Gn 19:30"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [
@@ -4288,7 +4767,9 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/agua/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 1:2",
@@ -4326,6 +4807,7 @@
         "Gn 21:25",
         "Gn 24:11",
         "Gn 24:13",
+        "Gn 24:14",
         "Gn 24:17",
         "Gn 24:19",
         "Gn 24:20",
@@ -4333,6 +4815,7 @@
         "Gn 24:43",
         "Gn 24:44",
         "Gn 24:45",
+        "Gn 24:46",
         "Gn 26:19",
         "Gn 26:20",
         "Gn 26:32",
@@ -4347,6 +4830,7 @@
         "Gn 49:4"
       ],
       "relaciones_fichas": [
+        "objetos/abrevadero",
         "objetos/cisterna",
         "objetos/pozo"
       ],
@@ -4366,18 +4850,19 @@
       "ruta": "docs/apendices/materiales/arena/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:17",
         "Gn 32:12",
         "Gn 41:49",
-        "Job 6:3",
-        "Pr 27:3",
+        "Heb 11:12",
         "Jer 5:22",
-        "Sal 139:18",
+        "Job 6:3",
         "Mt 7:26-27",
-        "Heb 11:12"
+        "Pr 27:3",
+        "Sal 139:18"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -4396,7 +4881,8 @@
       "ruta": "docs/apendices/materiales/asfalto/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:3",
@@ -4446,7 +4932,8 @@
       "ruta": "docs/apendices/materiales/bedelio/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 2:12",
@@ -4472,7 +4959,8 @@
       "ruta": "docs/apendices/materiales/brea/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 6:14",
@@ -4500,20 +4988,21 @@
       "ruta": "docs/apendices/materiales/bronce/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:22",
+        "1 R 7:13-47",
+        "1 S 17:5-6",
+        "2 R 18:4",
+        "Ap 1:15",
+        "Dt 28:23",
         "Ex 27:1-8",
         "Ex 38:8",
-        "Nm 21:8-9",
-        "Dt 28:23",
-        "1 S 17:5-6",
-        "1 R 7:13-47",
-        "2 R 18:4",
-        "Is 48:4",
         "Ez 1:7",
-        "Ap 1:15"
+        "Is 48:4",
+        "Nm 21:8-9"
       ],
       "relaciones_fichas": [
         "materiales/hierro",
@@ -4535,7 +5024,8 @@
       "ruta": "docs/apendices/materiales/gofer/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 6:14",
@@ -4561,23 +5051,24 @@
       "ruta": "docs/apendices/materiales/hierro/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:22",
-        "Dt 4:20",
-        "Dt 8:9",
-        "Dt 28:48",
-        "Jue 4:3",
+        "1 Cr 22:3",
         "1 S 13:19-22",
         "2 R 6:5-7",
-        "1 Cr 22:3",
-        "Pr 27:17",
-        "Jer 1:18",
-        "Dn 2:40",
-        "Ap 2:27",
         "Ap 12:5",
-        "Ap 19:15"
+        "Ap 19:15",
+        "Ap 2:27",
+        "Dn 2:40",
+        "Dt 28:48",
+        "Dt 4:20",
+        "Dt 8:9",
+        "Jer 1:18",
+        "Jue 4:3",
+        "Pr 27:17"
       ],
       "relaciones_fichas": [
         "materiales/bronce"
@@ -4598,15 +5089,16 @@
       "ruta": "docs/apendices/materiales/ladrillo/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:3",
         "Ex 1:14",
         "Ex 5:7-19",
-        "Is 9:9-10",
+        "Ez 4:1-3",
         "Is 65:3",
-        "Ez 4:1-3"
+        "Is 9:9-10"
       ],
       "relaciones_fichas": [
         "materiales/asfalto",
@@ -4628,7 +5120,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/leche/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 18:8",
@@ -4673,7 +5166,8 @@
       ],
       "ruta": "docs/apendices/materiales/madera/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 6:14",
@@ -4741,20 +5235,21 @@
       "ruta": "docs/apendices/materiales/onice/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/materiales_revision.json"
+        "data/materiales_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 2:12",
-        "Ex 25:7",
-        "Ex 28:9-12",
-        "Ex 28:20",
-        "Ex 35:9",
-        "Ex 35:27",
-        "Ex 39:6",
-        "Ex 39:13",
         "1 Cr 29:2",
-        "Job 28:16",
-        "Ez 28:13"
+        "Ex 25:7",
+        "Ex 28:20",
+        "Ex 28:9-12",
+        "Ex 35:27",
+        "Ex 35:9",
+        "Ex 39:13",
+        "Ex 39:6",
+        "Ez 28:13",
+        "Job 28:16"
       ],
       "relaciones_fichas": [
         "materiales/bedelio",
@@ -4777,31 +5272,37 @@
       "fuentes": [
         "data/entries.json",
         "data/materiales_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 2:11-12",
+        "Gn 2:11",
+        "Gn 2:12",
         "Gn 13:2",
         "Gn 24:22",
+        "Gn 24:35",
         "Gn 24:53",
-        "Ex 25:10-22",
-        "Ex 32:1-6",
+        "Gn 41:42",
+        "Gn 44:8",
+        "1 P 1:7",
+        "1 R 10:14-23",
         "1 R 6:20-22",
         "1 R 9:28",
-        "1 R 10:14-23",
-        "Job 28:15-19",
-        "Sal 19:10",
-        "Pr 17:3",
-        "1 P 1:7",
-        "Ap 3:17-18",
         "Ap 21:18-21",
-        "Gn 41:42",
-        "Gn 44:8"
+        "Ap 3:17-18",
+        "Ex 25:10-22",
+        "Ex 32:1-6",
+        "Gn 2:11-12",
+        "Job 28:15-19",
+        "Pr 17:3",
+        "Sal 19:10"
       ],
       "relaciones_fichas": [
         "materiales/bedelio",
         "materiales/onice",
-        "materiales/plata"
+        "materiales/plata",
+        "objetos/brazalete"
       ],
       "genealogias": null,
       "mapas": [],
@@ -4843,27 +5344,11 @@
       "fuentes": [
         "data/entries.json",
         "data/materiales_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:3",
-        "Gn 28:18-22",
-        "Gn 31:45-48",
-        "Ex 20:25",
-        "Ex 31:18",
-        "Dt 27:5-6",
-        "Jos 4:1-9",
-        "Jos 4:20-24",
-        "1 S 17:40-50",
-        "1 R 5:17",
-        "1 R 6:7",
-        "Sal 118:22",
-        "Is 28:16",
-        "Ez 36:26",
-        "Dn 2:34-35",
-        "Dn 2:44-45",
-        "Mt 21:42",
-        "1 P 2:4-8",
         "Gn 28:11",
         "Gn 28:18",
         "Gn 28:22",
@@ -4876,7 +5361,24 @@
         "Gn 31:46",
         "Gn 31:48",
         "Gn 31:51",
-        "Gn 35:14"
+        "Gn 35:14",
+        "1 P 2:4-8",
+        "1 R 5:17",
+        "1 R 6:7",
+        "1 S 17:40-50",
+        "Dn 2:34-35",
+        "Dn 2:44-45",
+        "Dt 27:5-6",
+        "Ex 20:25",
+        "Ex 31:18",
+        "Ez 36:26",
+        "Gn 28:18-22",
+        "Gn 31:45-48",
+        "Is 28:16",
+        "Jos 4:1-9",
+        "Jos 4:20-24",
+        "Mt 21:42",
+        "Sal 118:22"
       ],
       "relaciones_fichas": [
         "materiales/ladrillo"
@@ -4898,7 +5400,8 @@
       ],
       "ruta": "docs/apendices/materiales/piel-animal/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 3:21",
@@ -4925,29 +5428,34 @@
       "fuentes": [
         "data/entries.json",
         "data/materiales_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 13:2",
+        "Gn 20:16",
+        "Gn 23:15",
         "Gn 23:16",
+        "Gn 24:35",
+        "Gn 24:53",
         "Gn 37:28",
-        "Gn 44:1-2",
-        "Ex 30:11-16",
-        "Ex 38:25-27",
+        "Gn 44:2",
+        "Gn 44:8",
+        "Gn 45:22",
+        "1 P 1:18-19",
         "1 R 10:21",
         "1 R 10:27",
-        "Job 28:1",
-        "Sal 12:6",
-        "Pr 25:4",
+        "Ex 30:11-16",
+        "Ex 38:25-27",
+        "Gn 44:1-2",
         "Is 1:22",
-        "Zac 11:12-13",
+        "Job 28:1",
         "Mal 3:3",
         "Mt 26:14-16",
         "Mt 27:3-10",
-        "1 P 1:18-19",
-        "Gn 44:2",
-        "Gn 44:8",
-        "Gn 45:22"
+        "Pr 25:4",
+        "Sal 12:6",
+        "Zac 11:12-13"
       ],
       "relaciones_fichas": [
         "materiales/oro"
@@ -4967,7 +5475,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/polvo/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 2:7",
@@ -5015,7 +5524,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/sal/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 19:26"
@@ -5036,7 +5546,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/sangre/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:10",
@@ -5066,10 +5577,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/materiales/vino/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 9:21",
+        "Gn 9:24",
         "Gn 14:18",
         "Gn 19:32",
         "Gn 19:33",
@@ -5099,15 +5612,18 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/medidas/codo/index.html",
       "fuentes": [
-        "data/medidas_revision.json"
+        "data/medidas_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 6:15-16",
+        "Gn 6:15",
+        "Gn 6:16",
         "Gn 7:20",
-        "Ex 25:10",
         "1 R 6:2",
+        "Ex 25:10",
         "Ez 40:5",
-        "Ez 43:13"
+        "Ez 43:13",
+        "Gn 6:15-16"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -5125,9 +5641,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/medidas/diezmo/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:20"
+      ],
       "relaciones_fichas": [
         "medidas/quinto"
       ],
@@ -5219,15 +5738,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/medidas/sea/index.html",
       "fuentes": [
-        "data/medidas_revision.json"
+        "data/medidas_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 18:6",
-        "1 S 25:18",
         "1 R 18:32",
+        "1 S 25:18",
         "2 R 7:1, 16, 18",
-        "Mt 13:33",
-        "Lc 13:21"
+        "Lc 13:21",
+        "Mt 13:33"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -5247,19 +5767,49 @@
       "fuentes": [
         "data/entries.json",
         "data/medidas_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 23:15-16",
+        "Gn 23:15",
+        "Gn 23:16",
         "Gn 24:22",
-        "Ex 30:13",
-        "Lv 27:25",
-        "Nm 3:47",
         "2 S 14:26",
-        "Ez 45:12"
+        "Ex 30:13",
+        "Ez 45:12",
+        "Gn 23:15-16",
+        "Lv 27:25",
+        "Nm 3:47"
       ],
       "relaciones_fichas": [
         "medidas/qesita"
+      ],
+      "genealogias": null,
+      "mapas": [],
+      "atlas_pueblos": null
+    },
+    {
+      "id": "objetos/abrevadero",
+      "categoria": "objetos",
+      "nombre": "Abrevadero",
+      "titulo": "Abrevadero (šōqeṯ / rahaṭ)",
+      "ficha_principal": "objetos/abrevadero",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/objetos/abrevadero/index.html",
+      "fuentes": [
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t8-genesis-1-24/propuestas-completar-objetos.json"
+      ],
+      "menciones_registradas": [
+        "Gn 24:20",
+        "Gn 30:38",
+        "Gn 30:41"
+      ],
+      "relaciones_fichas": [
+        "materiales/agua",
+        "objetos/pozo"
       ],
       "genealogias": null,
       "mapas": [],
@@ -5278,18 +5828,24 @@
       "fuentes": [
         "data/entries.json",
         "data/objetos_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 8:20",
-        "Gn 12:7-8",
-        "Gn 13:4, 18",
-        "Gn 22:9-13",
+        "Gn 12:7",
+        "Gn 12:8",
+        "Gn 13:4",
+        "Gn 13:18",
+        "Gn 22:9",
         "Gn 26:25",
         "Gn 33:20",
-        "Gn 35:7",
         "Gn 35:1",
-        "Gn 35:3"
+        "Gn 35:3",
+        "Gn 35:7",
+        "Gn 12:7-8",
+        "Gn 13:4, 18",
+        "Gn 22:9-13"
       ],
       "relaciones_fichas": [
         "lugares/bet-el",
@@ -5342,13 +5898,36 @@
       "ruta": "docs/apendices/objetos/arca-de-noe/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/objetos_revision.json"
+        "data/objetos_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 6:14",
+        "Gn 6:16",
+        "Gn 6:18",
+        "Gn 6:19",
+        "Gn 7:1",
+        "Gn 7:7",
+        "Gn 7:9",
+        "Gn 7:13",
+        "Gn 7:15",
+        "Gn 7:16",
+        "Gn 7:17",
+        "Gn 7:18",
+        "Gn 7:23",
+        "Gn 8:1",
+        "Gn 8:4",
+        "Gn 8:6",
+        "Gn 8:9",
+        "Gn 8:13",
+        "Gn 8:16",
+        "Gn 8:19",
+        "Gn 9:1",
+        "Gn 9:10",
+        "Gn 9:18",
         "Gn 6:13-22",
         "Gn 7:1-24",
-        "Gn 8:1-19",
-        "Gn 9:1"
+        "Gn 8:1-19"
       ],
       "relaciones_fichas": [
         "materiales/brea",
@@ -5376,9 +5955,13 @@
       "ruta": "docs/apendices/objetos/arco-iris/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/objetos_revision.json"
+        "data/objetos_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 9:13",
+        "Gn 9:14",
+        "Gn 9:16",
         "Gn 9:12-17"
       ],
       "relaciones_fichas": [
@@ -5400,7 +5983,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/objetos/arco-y-flechas/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 21:16",
@@ -5425,7 +6009,9 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/objetos/aretes/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 24:22",
@@ -5433,7 +6019,9 @@
         "Gn 24:47",
         "Gn 35:4"
       ],
-      "relaciones_fichas": [],
+      "relaciones_fichas": [
+        "objetos/brazalete"
+      ],
       "genealogias": null,
       "mapas": [],
       "atlas_pueblos": null
@@ -5459,6 +6047,33 @@
       ],
       "relaciones_fichas": [
         "objetos/cetro"
+      ],
+      "genealogias": null,
+      "mapas": [],
+      "atlas_pueblos": null
+    },
+    {
+      "id": "objetos/brazalete",
+      "categoria": "objetos",
+      "nombre": "Brazalete",
+      "titulo": "Brazalete (ṣāmîḏ)",
+      "ficha_principal": "objetos/brazalete",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/objetos/brazalete/index.html",
+      "fuentes": [
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t8-genesis-1-24/propuestas-completar-objetos.json"
+      ],
+      "menciones_registradas": [
+        "Gn 24:22",
+        "Gn 24:30",
+        "Gn 24:47"
+      ],
+      "relaciones_fichas": [
+        "materiales/oro",
+        "objetos/aretes"
       ],
       "genealogias": null,
       "mapas": [],
@@ -5720,9 +6335,11 @@
       "ruta": "docs/apendices/objetos/espada-encendida/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/objetos_revision.json"
+        "data/objetos_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 3:24",
         "Gn 3:22-24"
       ],
       "relaciones_fichas": [
@@ -5826,9 +6443,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/objetos/manto/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 9:23",
         "Gn 25:25",
         "Gn 49:11"
       ],
@@ -5871,14 +6490,24 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/objetos/pozo/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/altas-aprobadas.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 16:14",
+        "Gn 21:19",
         "Gn 21:25",
         "Gn 21:30",
         "Gn 24:11",
+        "Gn 24:13",
+        "Gn 24:16",
         "Gn 24:20",
+        "Gn 24:29",
+        "Gn 24:30",
+        "Gn 24:42",
+        "Gn 24:43",
+        "Gn 24:45",
         "Gn 24:62",
         "Gn 26:15",
         "Gn 26:18",
@@ -5896,6 +6525,7 @@
       ],
       "relaciones_fichas": [
         "materiales/agua",
+        "objetos/abrevadero",
         "objetos/cisterna"
       ],
       "genealogias": null,
@@ -5915,9 +6545,19 @@
       "fuentes": [
         "data/entries.json",
         "data/objetos_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 4:7",
+        "Gn 6:16",
+        "Gn 7:16",
+        "Gn 19:6",
+        "Gn 19:9",
+        "Gn 19:10",
+        "Gn 19:11",
+        "Gn 23:10",
+        "Gn 23:18",
         "Gn 28:17",
         "Gn 34:20",
         "Gn 34:24"
@@ -6041,22 +6681,33 @@
       "fuentes": [
         "data/entries.json",
         "data/objetos_revision.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:20",
         "Gn 9:21",
+        "Gn 9:27",
         "Gn 12:8",
-        "Gn 13:3, 18",
-        "Gn 18:1-10",
+        "Gn 13:3",
+        "Gn 13:5",
+        "Gn 13:12",
+        "Gn 13:18",
+        "Gn 18:1",
+        "Gn 18:2",
+        "Gn 18:6",
+        "Gn 18:9",
+        "Gn 18:10",
         "Gn 24:67",
         "Gn 25:27",
-        "Gn 31:25",
         "Gn 26:25",
+        "Gn 31:25",
         "Gn 31:33",
         "Gn 31:34",
         "Gn 33:19",
-        "Gn 35:21"
+        "Gn 35:21",
+        "Gn 13:3, 18",
+        "Gn 18:1-10"
       ],
       "relaciones_fichas": [
         "lugares/haran",
@@ -6088,12 +6739,15 @@
       "ruta": "docs/apendices/objetos/torre-de-babel/index.html",
       "fuentes": [
         "data/entries.json",
-        "data/objetos_revision.json"
+        "data/objetos_revision.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:10",
-        "Gn 11:1-9",
-        "Gn 12:2"
+        "Gn 11:4",
+        "Gn 11:5",
+        "Gn 12:2",
+        "Gn 11:1-9"
       ],
       "relaciones_fichas": [
         "lugares/babel",
@@ -6172,7 +6826,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/objetos/velo/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 24:65",
@@ -6216,15 +6871,18 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/abel/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:2",
         "Gn 4:4",
         "Gn 4:5",
         "Gn 4:8",
-        "Mt 23:35",
-        "Heb 11:4"
+        "Gn 4:9",
+        "Gn 4:25",
+        "Heb 11:4",
+        "Mt 23:35"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -6275,9 +6933,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/abimael/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:28",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -6303,20 +6963,36 @@
       "ruta": "docs/apendices/onomastico/abimelec/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 20:1-18",
-        "Gn 21:22-34",
-        "Gn 26:1-11",
-        "Gn 26:26-31",
+        "Gn 20:2",
+        "Gn 20:3",
+        "Gn 20:4",
+        "Gn 20:8",
+        "Gn 20:9",
+        "Gn 20:14",
+        "Gn 20:15",
+        "Gn 20:17",
+        "Gn 20:18",
+        "Gn 21:22",
+        "Gn 21:25",
+        "Gn 21:26",
+        "Gn 21:27",
+        "Gn 21:29",
+        "Gn 21:32",
         "Gn 26:1",
         "Gn 26:8",
         "Gn 26:9",
         "Gn 26:10",
         "Gn 26:11",
         "Gn 26:16",
-        "Gn 26:26"
+        "Gn 26:26",
+        "Gn 20:1-18",
+        "Gn 21:22-34",
+        "Gn 26:1-11",
+        "Gn 26:26-31"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -6337,16 +7013,159 @@
       "ruta": "docs/apendices/onomastico/abraham/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 11:26",
+        "Gn 11:27",
+        "Gn 11:29",
+        "Gn 11:31",
         "Gn 11:32",
-        "Gn 25:1-6",
-        "Gn 12:1-9",
-        "Gn 18:16-33",
-        "Gn 25:8-10",
+        "Gn 12:1",
+        "Gn 12:4",
+        "Gn 12:5",
+        "Gn 12:6",
+        "Gn 12:7",
+        "Gn 12:9",
+        "Gn 12:10",
+        "Gn 12:14",
+        "Gn 12:16",
+        "Gn 12:17",
+        "Gn 12:18",
+        "Gn 12:20",
+        "Gn 13:1",
+        "Gn 13:2",
+        "Gn 13:4",
+        "Gn 13:5",
+        "Gn 13:7",
+        "Gn 13:8",
+        "Gn 13:12",
+        "Gn 13:14",
+        "Gn 13:18",
+        "Gn 14:12",
+        "Gn 14:13",
+        "Gn 14:14",
+        "Gn 14:15",
+        "Gn 14:17",
+        "Gn 14:19",
+        "Gn 14:20",
+        "Gn 14:21",
+        "Gn 14:22",
+        "Gn 14:23",
+        "Gn 15:1",
+        "Gn 15:2",
+        "Gn 15:3",
+        "Gn 15:5",
+        "Gn 15:6",
+        "Gn 15:8",
+        "Gn 15:10",
+        "Gn 15:11",
+        "Gn 15:12",
+        "Gn 15:13",
+        "Gn 15:18",
+        "Gn 16:1",
+        "Gn 16:2",
+        "Gn 16:3",
+        "Gn 16:4",
+        "Gn 16:5",
+        "Gn 16:6",
+        "Gn 16:15",
+        "Gn 16:16",
+        "Gn 17:1",
+        "Gn 17:3",
         "Gn 17:5",
-        "Gn 11:26-25",
+        "Gn 17:9",
+        "Gn 17:15",
+        "Gn 17:17",
+        "Gn 17:18",
+        "Gn 17:22",
+        "Gn 17:23",
+        "Gn 17:24",
+        "Gn 17:26",
+        "Gn 18:1",
+        "Gn 18:2",
+        "Gn 18:6",
+        "Gn 18:8",
+        "Gn 18:9",
+        "Gn 18:11",
+        "Gn 18:13",
+        "Gn 18:16",
+        "Gn 18:17",
+        "Gn 18:18",
+        "Gn 18:19",
+        "Gn 18:22",
+        "Gn 18:23",
+        "Gn 18:27",
+        "Gn 18:29",
+        "Gn 18:30",
+        "Gn 18:31",
+        "Gn 18:32",
+        "Gn 18:33",
+        "Gn 19:27",
+        "Gn 19:29",
+        "Gn 20:1",
+        "Gn 20:2",
+        "Gn 20:9",
+        "Gn 20:11",
+        "Gn 20:14",
+        "Gn 20:17",
+        "Gn 20:18",
+        "Gn 21:2",
+        "Gn 21:3",
+        "Gn 21:4",
+        "Gn 21:5",
+        "Gn 21:7",
+        "Gn 21:8",
+        "Gn 21:10",
+        "Gn 21:11",
+        "Gn 21:14",
+        "Gn 21:22",
+        "Gn 21:24",
+        "Gn 21:25",
+        "Gn 21:27",
+        "Gn 21:28",
+        "Gn 21:30",
+        "Gn 21:33",
+        "Gn 21:34",
+        "Gn 22:1",
+        "Gn 22:3",
+        "Gn 22:4",
+        "Gn 22:6",
+        "Gn 22:7",
+        "Gn 22:8",
+        "Gn 22:9",
+        "Gn 22:10",
+        "Gn 22:11",
+        "Gn 22:13",
+        "Gn 22:14",
+        "Gn 22:15",
+        "Gn 22:19",
+        "Gn 22:20",
+        "Gn 22:23",
+        "Gn 23:2",
+        "Gn 23:3",
+        "Gn 23:5",
+        "Gn 23:7",
+        "Gn 23:10",
+        "Gn 23:12",
+        "Gn 23:14",
+        "Gn 23:16",
+        "Gn 23:18",
+        "Gn 23:19",
+        "Gn 23:20",
+        "Gn 24:1",
+        "Gn 24:2",
+        "Gn 24:6",
+        "Gn 24:9",
+        "Gn 24:12",
+        "Gn 24:15",
+        "Gn 24:27",
+        "Gn 24:34",
+        "Gn 24:42",
+        "Gn 24:48",
+        "Gn 24:52",
+        "Gn 24:59",
         "Gn 25:1",
         "Gn 25:5",
         "Gn 25:7",
@@ -6372,7 +7191,12 @@
         "Gn 49:30",
         "Gn 49:31",
         "Gn 50:13",
-        "Gn 50:24"
+        "Gn 50:24",
+        "Gn 11:26-25:10",
+        "Gn 12:1-9",
+        "Gn 18:16-33",
+        "Gn 25:1-6",
+        "Gn 25:8-10"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -6472,12 +7296,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/ada/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:19",
         "Gn 4:20",
         "Gn 4:21",
+        "Gn 4:23",
         "Gn 4:19-21"
       ],
       "relaciones_fichas": [],
@@ -6534,7 +7360,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/adan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 2:7",
@@ -6542,7 +7369,14 @@
         "Gn 2:19",
         "Gn 3:6",
         "Gn 3:17",
+        "Gn 3:21",
         "Gn 3:23",
+        "Gn 4:1",
+        "Gn 4:25",
+        "Gn 5:1",
+        "Gn 5:3",
+        "Gn 5:4",
+        "Gn 5:5",
         "Gn 1:26-30"
       ],
       "relaciones_fichas": [],
@@ -6597,9 +7431,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/adoram/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:27",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -6625,13 +7461,27 @@
       "ruta": "docs/apendices/onomastico/agar/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 16:1",
+        "Gn 16:3",
+        "Gn 16:4",
+        "Gn 16:6",
+        "Gn 16:7",
+        "Gn 16:8",
+        "Gn 16:13",
+        "Gn 16:15",
+        "Gn 16:16",
+        "Gn 21:9",
+        "Gn 21:14",
+        "Gn 21:15",
+        "Gn 21:17",
+        "Gn 25:12",
         "Gn 16:1-4",
         "Gn 16:6-12",
-        "Gn 21:14-21",
-        "Gn 25:12"
+        "Gn 21:14-21"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -6739,9 +7589,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/almodad/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:26",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -6821,9 +7673,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/amrafael/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9",
         "Gn 14:1-16"
       ],
       "relaciones_fichas": [],
@@ -6903,9 +7758,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/anamim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:13",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -6924,9 +7781,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/aner/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:13",
+        "Gn 14:24",
         "Gn 14:13-24"
       ],
       "relaciones_fichas": [],
@@ -6945,7 +7805,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/aram-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:22",
@@ -6975,7 +7836,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/aram-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:21"
@@ -7082,12 +7944,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/arfaxad/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 11:10",
         "Gn 10:22",
+        "Gn 10:24",
+        "Gn 11:10",
+        "Gn 11:11",
         "Gn 11:12",
+        "Gn 11:13",
         "Gn 10:22-24"
       ],
       "relaciones_fichas": [],
@@ -7113,9 +7979,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/arioc/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -7252,7 +8122,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/askenaz/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:3",
@@ -7281,11 +8152,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/asur/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:22",
-        "Gn 10:11"
+        "Gn 10:11",
+        "Gn 10:22"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -7513,9 +8385,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/ben-ammi/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 19:38",
         "Gn 19:30-38"
       ],
       "relaciones_fichas": [],
@@ -7638,9 +8512,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/bera/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -7685,13 +8562,20 @@
       "ruta": "docs/apendices/onomastico/betuel/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 22:22-23, 24",
+        "Gn 22:22",
+        "Gn 22:23",
+        "Gn 24:15",
+        "Gn 24:24",
+        "Gn 24:47",
+        "Gn 24:50",
         "Gn 25:20",
         "Gn 28:2",
-        "Gn 28:5"
+        "Gn 28:5",
+        "Gn 22:22-23"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -7779,9 +8663,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/birsa/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -7798,7 +8685,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/buz/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:21"
@@ -7825,9 +8713,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/caftorim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:14",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -7846,17 +8736,26 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/cain/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:1",
-        "Gn 4:17",
+        "Gn 4:2",
         "Gn 4:3",
-        "Gn 4:4-5",
+        "Gn 4:5",
+        "Gn 4:6",
         "Gn 4:8",
+        "Gn 4:9",
         "Gn 4:12",
-        "Gn 4:19",
-        "Gn 1:26-30"
+        "Gn 4:13",
+        "Gn 4:15",
+        "Gn 4:16",
+        "Gn 4:17",
+        "Gn 4:24",
+        "Gn 4:25",
+        "Gn 4:4-5",
+        "Gn 4:1-25"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -7880,11 +8779,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/cainan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:9",
+        "Gn 5:10",
         "Gn 5:12",
+        "Gn 5:13",
+        "Gn 5:14",
         "Gn 5:9-12"
       ],
       "relaciones_fichas": [],
@@ -7909,13 +8812,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/cam/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:32",
+        "Gn 6:10",
+        "Gn 7:13",
+        "Gn 9:18",
+        "Gn 9:22",
+        "Gn 10:1",
         "Gn 10:6",
-        "Gn 9:20-27",
-        "Gn 5:32, 6"
+        "Gn 10:20",
+        "Gn 9:20-27"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -7940,13 +8849,20 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/canaan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 9:18",
+        "Gn 9:22",
+        "Gn 9:25",
+        "Gn 9:26",
+        "Gn 9:27",
         "Gn 10:6",
+        "Gn 10:15",
         "Gn 10:15-16",
-        "Gn 9:20-25",
-        "Gn 9:18-27"
+        "Gn 9:18-27",
+        "Gn 9:20-25"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -7997,9 +8913,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/casluhim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:14",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -8194,10 +9112,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/cus/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:6",
+        "Gn 10:7",
+        "Gn 10:8",
         "Gn 10:7-12",
         "Gn 10:7-8"
       ],
@@ -8281,10 +9202,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/dedan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:8"
+        "Gn 10:7"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -8335,9 +9257,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/dicla/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:27",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -8492,7 +9416,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/dodanim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:4"
@@ -8662,14 +9587,21 @@
       "ruta": "docs/apendices/onomastico/efron/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 23:8-20",
+        "Gn 23:8",
+        "Gn 23:10",
+        "Gn 23:13",
+        "Gn 23:14",
+        "Gn 23:16",
+        "Gn 23:17",
         "Gn 25:9",
         "Gn 49:29",
         "Gn 49:30",
-        "Gn 50:13"
+        "Gn 50:13",
+        "Gn 23:8-20"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -8714,7 +9646,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/elam/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:22"
@@ -8768,12 +9701,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/eliezer/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 15:2-3",
-        "Génesis 15:2-3",
+        "Gn 15:2",
         "Génesis 15:2",
+        "Génesis 15:2-3",
+        "Gn 15:2-3",
         "Gn 24:1-67"
       ],
       "relaciones_fichas": [],
@@ -8827,7 +9762,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/elisa/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:4"
@@ -8932,12 +9868,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/enoc-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:18",
+        "Gn 5:19",
         "Gn 5:21",
         "Gn 5:22",
+        "Gn 5:23",
         "Gn 5:24",
         "Gn 5:18-22"
       ],
@@ -8963,11 +9902,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/enos/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 4:26, 5",
+        "Gn 4:26",
+        "Gn 5:6",
+        "Gn 5:7",
         "Gn 5:9",
+        "Gn 5:10",
+        "Gn 5:11",
         "Gn 5:9-11"
       ],
       "relaciones_fichas": [],
@@ -9183,9 +10127,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/escol/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:13",
+        "Gn 14:24",
         "Gn 14:13-24"
       ],
       "relaciones_fichas": [],
@@ -9206,21 +10153,24 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/eva/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 2:23",
+        "Gn 3:6",
+        "Gn 3:16",
+        "Gn 3:20",
+        "Gn 3:23",
         "Gn 4:1",
         "Gn 4:2",
-        "Gn 4:25, 5",
+        "Gn 2:18-25",
+        "Gn 3:1-24",
         "Gn 2:21-22",
         "Gn 2:23-24",
         "Gn 3:1-5",
-        "Gn 3:6",
-        "Gn 3:16",
-        "Gn 3:23",
-        "Gn 2:23",
-        "Gn 3:20",
-        "Gn 2:18-25, 3"
+        "Gn 4:25",
+        "Gn 5:3"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -9329,10 +10279,15 @@
       "ruta": "docs/apendices/onomastico/faraon/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 12:10-20",
+        "Gn 12:15",
+        "Gn 12:16",
+        "Gn 12:17",
+        "Gn 12:18",
+        "Gn 12:20",
         "Gn 37:36",
         "Gn 39:1",
         "Gn 40:1",
@@ -9396,7 +10351,8 @@
         "Gn 47:26",
         "Gn 50:4",
         "Gn 50:6",
-        "Gn 50:7"
+        "Gn 50:7",
+        "Gn 12:10-20"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -9445,12 +10401,15 @@
       "ruta": "docs/apendices/onomastico/ficol/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 21:22",
+        "Gn 21:32",
+        "Gn 26:26",
         "Gn 21:22-34",
-        "Gn 26:26-31",
-        "Gn 26:26"
+        "Gn 26:26-31"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -9495,7 +10454,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/fut/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:6"
@@ -9556,7 +10516,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/gaham/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:24"
@@ -9666,7 +10627,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/geter/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:23"
@@ -9693,7 +10655,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/gomer/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2",
@@ -9963,13 +10926,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/haran/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:26",
-        "Gn 11:27,29",
+        "Gn 11:27",
         "Gn 11:28",
-        "Gn 11:26-28"
+        "Gn 11:29",
+        "Gn 11:31",
+        "Gn 11:26-28",
+        "Gn 11:27,29"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -9994,7 +10961,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/havila-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:7",
@@ -10022,9 +10990,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/havila-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:29",
         "Gn 10:26-29",
         "Gn 2:11-12"
       ],
@@ -10050,9 +11020,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/hazar-mavet/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:26",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -10077,7 +11049,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/hazo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:22"
@@ -10104,11 +11077,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/heber/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:21",
         "Gn 10:24",
         "Gn 10:25",
+        "Gn 11:14",
+        "Gn 11:15",
+        "Gn 11:16",
+        "Gn 11:17",
         "Gn 10:24-25"
       ],
       "relaciones_fichas": [],
@@ -10215,10 +11194,18 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/het/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:15",
+        "Gn 23:3",
+        "Gn 23:5",
+        "Gn 23:7",
+        "Gn 23:10",
+        "Gn 23:16",
+        "Gn 23:18",
+        "Gn 23:20",
         "Gn 10:16-18"
       ],
       "relaciones_fichas": [],
@@ -10349,7 +11336,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/hul/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:23"
@@ -10481,7 +11469,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/irad/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:18"
@@ -10509,12 +11498,30 @@
       "ruta": "docs/apendices/onomastico/isaac/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 21:1-7",
-        "Gn 22:1-19",
-        "Gn 17:15-35",
+        "Gn 17:19",
+        "Gn 17:21",
+        "Gn 21:3",
+        "Gn 21:4",
+        "Gn 21:5",
+        "Gn 21:9",
+        "Gn 21:10",
+        "Gn 21:12",
+        "Gn 22:2",
+        "Gn 22:3",
+        "Gn 22:6",
+        "Gn 22:7",
+        "Gn 22:9",
+        "Gn 24:4",
+        "Gn 24:14",
+        "Gn 24:62",
+        "Gn 24:63",
+        "Gn 24:64",
+        "Gn 24:66",
+        "Gn 24:67",
         "Gn 25:5",
         "Gn 25:6",
         "Gn 25:9",
@@ -10581,7 +11588,10 @@
         "Gn 48:15",
         "Gn 48:16",
         "Gn 49:31",
-        "Gn 50:24"
+        "Gn 50:24",
+        "Gn 17:15-35:29",
+        "Gn 21:1-7",
+        "Gn 22:1-19"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -10671,7 +11681,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/isca/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:29"
@@ -10699,22 +11710,30 @@
       "ruta": "docs/apendices/onomastico/ismael/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 25:12-18",
-        "Gn 16:1-16",
-        "Gn 17:23-26",
-        "Gn 21:8-21",
-        "Gn 21:20-21",
         "Gn 16:11",
+        "Gn 16:15",
+        "Gn 16:16",
+        "Gn 17:18",
+        "Gn 17:20",
+        "Gn 17:23",
+        "Gn 17:25",
+        "Gn 17:26",
         "Gn 25:9",
         "Gn 25:12",
         "Gn 25:13",
         "Gn 25:16",
         "Gn 25:17",
         "Gn 28:9",
-        "Gn 36:3"
+        "Gn 36:3",
+        "Gn 16:1-16",
+        "Gn 17:23-26",
+        "Gn 21:20-21",
+        "Gn 21:8-21",
+        "Gn 25:12-18"
       ],
       "relaciones_fichas": [
         "tribus/ismaelitas"
@@ -10853,7 +11872,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jabal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:20"
@@ -11132,13 +12152,19 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jafet/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:32",
-        "Gn 10:2",
+        "Gn 6:10",
+        "Gn 7:13",
+        "Gn 9:18",
         "Gn 9:23",
         "Gn 9:27",
+        "Gn 10:1",
+        "Gn 10:2",
+        "Gn 10:21",
         "Génesis 9:27"
       ],
       "relaciones_fichas": [],
@@ -11272,11 +12298,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jared/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:15",
+        "Gn 5:16",
         "Gn 5:18",
+        "Gn 5:19",
+        "Gn 5:20",
         "Gn 5:15-18"
       ],
       "relaciones_fichas": [],
@@ -11301,21 +12331,22 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/javan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2",
         "Gn 10:4",
         "1 Cr 1:5",
         "1 Cr 1:7",
-        "Is 66:19",
+        "Dn 10:20",
+        "Dn 11:2",
+        "Dn 8:21",
         "Ez 27:13",
         "Ez 27:19",
+        "Is 66:19",
         "Jl 3:6",
-        "Zac 9:13",
-        "Dn 8:21",
-        "Dn 10:20",
-        "Dn 11:2"
+        "Zac 9:13"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -11366,9 +12397,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jera/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:26",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -11479,7 +12512,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jidlaf/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:22"
@@ -11534,9 +12568,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jobab/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:29",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -11617,13 +12653,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/joctan/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:25",
-        "Gn 10:26-29",
+        "Gn 10:26",
+        "Gn 10:29",
         "Gn 10:30",
-        "Gn 10:25-29"
+        "Gn 10:25-29",
+        "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -11849,7 +12888,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/jubal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:21"
@@ -11963,7 +13003,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/kemuel/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:21"
@@ -11993,11 +13034,12 @@
       ],
       "ruta": "docs/apendices/onomastico/kesed/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Génesis 22:22",
-        "Gn 22:22"
+        "Gn 22:22",
+        "Génesis 22:22"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -12022,23 +13064,26 @@
       "ruta": "docs/apendices/onomastico/laban/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:23",
-        "Gn 24:15,24,29",
+        "Gn 24:29",
+        "Gn 24:31",
+        "Gn 24:32",
+        "Gn 24:33",
+        "Gn 24:50",
         "Gn 25:20",
-        "Gn 28:5",
-        "Gn 29:16",
-        "Gn 30:35",
-        "Gn 31:1",
         "Gn 27:43",
         "Gn 28:2",
+        "Gn 28:5",
         "Gn 29:5",
         "Gn 29:10",
         "Gn 29:13",
         "Gn 29:14",
         "Gn 29:15",
+        "Gn 29:16",
         "Gn 29:19",
         "Gn 29:21",
         "Gn 29:22",
@@ -12052,9 +13097,11 @@
         "Gn 30:27",
         "Gn 30:31",
         "Gn 30:34",
+        "Gn 30:35",
         "Gn 30:36",
         "Gn 30:40",
         "Gn 30:42",
+        "Gn 31:1",
         "Gn 31:2",
         "Gn 31:12",
         "Gn 31:19",
@@ -12076,7 +13123,8 @@
         "Gn 31:55",
         "Gn 32:4",
         "Gn 46:18",
-        "Gn 46:25"
+        "Gn 46:25",
+        "Gn 24:15,24,29"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -12100,7 +13148,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/lamec-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:18",
@@ -12108,6 +13157,8 @@
         "Gn 4:20",
         "Gn 4:21",
         "Gn 4:22",
+        "Gn 4:23",
+        "Gn 4:24",
         "Gn 4:18-24"
       ],
       "relaciones_fichas": [],
@@ -12132,12 +13183,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/lamec-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:25",
-        "Gn 5:28-29",
-        "Gn 5:25-29"
+        "Gn 5:26",
+        "Gn 5:28",
+        "Gn 5:30",
+        "Gn 5:31",
+        "Gn 5:25-29",
+        "Gn 5:28-29"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -12224,9 +13280,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/lehabim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:13",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -12337,16 +13395,48 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/lot/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:27",
+        "Gn 11:31",
+        "Gn 12:4",
+        "Gn 12:5",
+        "Gn 13:1",
+        "Gn 13:5",
+        "Gn 13:7",
+        "Gn 13:8",
+        "Gn 13:10",
+        "Gn 13:11",
+        "Gn 13:12",
+        "Gn 13:14",
+        "Gn 14:12",
+        "Gn 14:16",
+        "Gn 19:1",
+        "Gn 19:3",
+        "Gn 19:5",
+        "Gn 19:6",
+        "Gn 19:9",
+        "Gn 19:10",
+        "Gn 19:12",
+        "Gn 19:14",
+        "Gn 19:15",
+        "Gn 19:16",
+        "Gn 19:18",
+        "Gn 19:23",
+        "Gn 19:26",
+        "Gn 19:29",
+        "Gn 19:30",
+        "Gn 19:33",
+        "Gn 19:35",
+        "Gn 19:36",
+        "Gn 11:27-31",
         "Gn 12:4-5",
         "Gn 13:5-13",
         "Gn 14:1-16",
         "Gn 19:1-26",
-        "Gn 19:30-38",
-        "Gn 11:27-31"
+        "Gn 19:30-38"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -12401,7 +13491,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/lud/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:22"
@@ -12428,11 +13519,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/ludim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:13-14",
-        "Gn 10:13"
+        "Gn 10:13",
+        "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -12450,11 +13542,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/maaca/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Génesis 22:24",
-        "Gn 22:24"
+        "Gn 22:24",
+        "Génesis 22:24"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -12478,7 +13571,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/madai/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2"
@@ -12537,7 +13631,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/magog/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2"
@@ -12564,11 +13659,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mahalaleel/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:12",
+        "Gn 5:13",
         "Gn 5:15",
+        "Gn 5:16",
+        "Gn 5:17",
         "Gn 5:12-15"
       ],
       "relaciones_fichas": [],
@@ -12648,11 +13747,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mamre/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 14:13-24",
-        "Gn 13:18"
+        "Gn 13:18",
+        "Gn 14:13",
+        "Gn 14:24",
+        "Gn 14:13-24"
       ],
       "relaciones_fichas": [],
       "genealogias": null,
@@ -12762,7 +13864,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:23"
@@ -12839,11 +13942,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/matusalen/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:21",
+        "Gn 5:22",
         "Gn 5:25",
+        "Gn 5:26",
+        "Gn 5:27",
         "Gn 5:21-25"
       ],
       "relaciones_fichas": [],
@@ -12918,7 +14025,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mehujael/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:18"
@@ -12945,9 +14053,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/melquisedec/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:18",
         "Gn 14:18-20"
       ],
       "relaciones_fichas": [],
@@ -12993,7 +14103,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mesec/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2"
@@ -13020,7 +14131,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/metusael/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:18"
@@ -13097,10 +14209,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/milca/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:29",
+        "Gn 22:20",
+        "Gn 22:23",
+        "Gn 24:15",
+        "Gn 24:24",
+        "Gn 24:47",
         "Gn 22:20-23"
       ],
       "relaciones_fichas": [],
@@ -13185,10 +14303,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/mizraim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:6",
+        "Gn 10:13",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -13213,9 +14333,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/moab/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 19:37",
         "Gn 19:30-37"
       ],
       "relaciones_fichas": [],
@@ -13267,7 +14389,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/naama/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:22"
@@ -13321,11 +14444,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/nacor-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:22",
+        "Gn 11:23",
         "Gn 11:24",
+        "Gn 11:25",
         "Gn 11:22-24"
       ],
       "relaciones_fichas": [],
@@ -13351,12 +14477,22 @@
       "ruta": "docs/apendices/onomastico/nacor-ii/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 11:26-29",
+        "Gn 11:26",
+        "Gn 11:27",
+        "Gn 11:29",
+        "Gn 22:20",
+        "Gn 22:23",
+        "Gn 22:24",
+        "Gn 24:15",
+        "Gn 24:24",
+        "Gn 24:47",
         "Gn 29:5",
-        "Gn 31:53"
+        "Gn 31:53",
+        "Gn 11:26-29"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -13411,9 +14547,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/naftuhim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:13",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -13526,10 +14664,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/nimrod/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:7",
+        "Gn 10:8",
+        "Gn 10:9",
         "Gn 10:7-12",
         "Gn 10:8-12"
       ],
@@ -13555,16 +14695,54 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/noe/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 5:28-29",
+        "Gn 5:29",
+        "Gn 5:30",
         "Gn 5:32",
-        "Gn 6:14-21",
+        "Gn 6:8",
+        "Gn 6:9",
+        "Gn 6:10",
+        "Gn 6:13",
+        "Gn 6:22",
+        "Gn 7:1",
         "Gn 7:2",
-        "Gn 9:8-17",
+        "Gn 7:5",
+        "Gn 7:6",
+        "Gn 7:7",
+        "Gn 7:9",
+        "Gn 7:11",
+        "Gn 7:13",
+        "Gn 7:15",
+        "Gn 7:23",
+        "Gn 8:1",
+        "Gn 8:6",
+        "Gn 8:8",
+        "Gn 8:9",
+        "Gn 8:11",
+        "Gn 8:13",
+        "Gn 8:15",
+        "Gn 8:18",
+        "Gn 8:20",
+        "Gn 9:1",
+        "Gn 9:8",
+        "Gn 9:17",
+        "Gn 9:18",
+        "Gn 9:19",
+        "Gn 9:20",
+        "Gn 9:24",
+        "Gn 9:28",
+        "Gn 9:29",
+        "Gn 10:1",
+        "Gn 10:32",
+        "Gn 5:28-29",
+        "Gn 5:28-32",
+        "Gn 6:8-9:29",
+        "Gn 6:14-21",
         "Gn 9:20-26",
-        "Gn 5:28-32, 6"
+        "Gn 9:8-17"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -13588,9 +14766,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/obal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:28",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -13615,9 +14795,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/ofir/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:29",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -13757,9 +14939,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/patrusim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:14",
         "Gn 10:13-14"
       ],
       "relaciones_fichas": [],
@@ -13778,11 +14962,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/peleg/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:25",
+        "Gn 11:16",
+        "Gn 11:17",
         "Gn 11:18",
+        "Gn 11:19",
         "Génesis 10:25",
         "Génesis 11:1-9"
       ],
@@ -13809,7 +14997,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/pildas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:22"
@@ -13887,9 +15076,16 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/quedorlaomer/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:4",
+        "Gn 14:5",
+        "Gn 14:9",
+        "Gn 14:17"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -13934,7 +15130,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/quitim/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:4"
@@ -13955,11 +15152,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/raama/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:7",
         "Gn 10:7-12",
-        "Gn 10:8",
         "Gn 10:7-8"
       ],
       "relaciones_fichas": [],
@@ -14058,14 +15256,24 @@
       "ruta": "docs/apendices/onomastico/rebeca/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:23",
-        "Gn 24:15,24,29",
-        "Gn 25:19–26",
+        "Gn 24:15",
+        "Gn 24:29",
+        "Gn 24:45",
+        "Gn 24:51",
+        "Gn 24:53",
+        "Gn 24:55",
+        "Gn 24:58",
+        "Gn 24:59",
+        "Gn 24:60",
+        "Gn 24:61",
+        "Gn 24:64",
+        "Gn 24:67",
         "Gn 25:20",
-        "Gn 28:5",
         "Gn 25:21",
         "Gn 25:22",
         "Gn 25:28",
@@ -14078,9 +15286,12 @@
         "Gn 27:15",
         "Gn 27:42",
         "Gn 27:46",
+        "Gn 28:5",
         "Gn 29:12",
         "Gn 35:8",
-        "Gn 49:31"
+        "Gn 49:31",
+        "Gn 24:15,24,29",
+        "Gn 25:19–26"
       ],
       "relaciones_fichas": [
         "onomastico/debora-nodriza-rebeca"
@@ -14108,11 +15319,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/reu/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:18",
+        "Gn 11:19",
         "Gn 11:20",
+        "Gn 11:21",
         "Gn 11:18-20"
       ],
       "relaciones_fichas": [],
@@ -14168,7 +15382,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/reuma/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:24"
@@ -14195,7 +15410,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/rifat/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:3"
@@ -14294,7 +15510,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sabta/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:7",
@@ -14322,7 +15539,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sabteca/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:7",
@@ -14350,10 +15568,15 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sala/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:24"
+        "Gn 10:24",
+        "Gn 11:12",
+        "Gn 11:13",
+        "Gn 11:14",
+        "Gn 11:15"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -14434,20 +15657,64 @@
       "ruta": "docs/apendices/onomastico/sara/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 20:12",
+        "Gn 11:29",
+        "Gn 11:30",
+        "Gn 11:31",
         "Gn 12:5",
-        "Gn 12:10-20",
-        "Gn 16:1-4",
-        "Gn 21:1-7",
-        "Gn 23:1-20",
-        "Gn 17:15-16",
-        "Gn 11:29-23",
+        "Gn 12:11",
+        "Gn 12:14",
+        "Gn 12:15",
+        "Gn 12:17",
+        "Gn 16:1",
+        "Gn 16:2",
+        "Gn 16:3",
+        "Gn 16:4",
+        "Gn 16:5",
+        "Gn 16:6",
+        "Gn 16:8",
+        "Gn 17:15",
+        "Gn 17:17",
+        "Gn 17:19",
+        "Gn 17:21",
+        "Gn 18:6",
+        "Gn 18:9",
+        "Gn 18:10",
+        "Gn 18:11",
+        "Gn 18:12",
+        "Gn 18:13",
+        "Gn 18:14",
+        "Gn 18:15",
+        "Gn 20:2",
+        "Gn 20:12",
+        "Gn 20:14",
+        "Gn 20:16",
+        "Gn 20:18",
+        "Gn 21:1",
+        "Gn 21:2",
+        "Gn 21:3",
+        "Gn 21:6",
+        "Gn 21:7",
+        "Gn 21:9",
+        "Gn 21:12",
+        "Gn 23:1",
+        "Gn 23:2",
+        "Gn 23:3",
+        "Gn 23:19",
+        "Gn 24:36",
+        "Gn 24:67",
         "Gn 25:10",
         "Gn 25:12",
-        "Gn 49:31"
+        "Gn 49:31",
+        "Gn 11:29-23:20",
+        "Gn 12:10-20",
+        "Gn 16:1-4",
+        "Gn 17:15-16",
+        "Gn 21:1-7",
+        "Gn 23:1-20"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -14578,7 +15845,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/seba-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:7",
@@ -14606,10 +15874,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/seba-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
-        "Gn 10:8"
+        "Gn 10:7"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -14633,9 +15902,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/seba-iii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:28",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -14748,9 +16019,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/selef/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:26",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -14775,13 +16048,23 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sem/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 5:32",
-        "Gn 10:22",
+        "Gn 6:10",
+        "Gn 7:13",
+        "Gn 9:18",
         "Gn 9:23",
         "Gn 9:26",
+        "Gn 9:27",
+        "Gn 10:1",
+        "Gn 10:21",
+        "Gn 10:22",
+        "Gn 10:31",
+        "Gn 11:10",
+        "Gn 11:11",
         "Génesis 11:10-26"
       ],
       "relaciones_fichas": [],
@@ -14808,9 +16091,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/semeber/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -14881,11 +16167,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/serug/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:20",
+        "Gn 11:21",
         "Gn 11:22",
+        "Gn 11:23",
         "Gn 11:20-22"
       ],
       "relaciones_fichas": [],
@@ -14910,11 +16199,17 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/set/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:25",
-        "Gn 4:26"
+        "Gn 4:26",
+        "Gn 5:3",
+        "Gn 5:4",
+        "Gn 5:6",
+        "Gn 5:7",
+        "Gn 5:8"
       ],
       "relaciones_fichas": [],
       "genealogias": {
@@ -14939,10 +16234,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sidon/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:15",
+        "Gn 10:19",
         "Gn 10:16-18"
       ],
       "relaciones_fichas": [],
@@ -15063,9 +16360,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/sinab/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:2"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -15227,7 +16527,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tahas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:24"
@@ -15292,11 +16593,14 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tare/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 11:24",
+        "Gn 11:25",
         "Gn 11:26",
+        "Gn 11:27",
         "Gn 11:28",
         "Gn 11:31",
         "Gn 11:32",
@@ -15325,7 +16629,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tarsis/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:4"
@@ -15352,7 +16657,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/teba/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:24"
@@ -15438,9 +16744,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tidal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -15513,7 +16823,8 @@
       "ruta": "docs/apendices/onomastico/tiras/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p8-genesis-25-50/cotejo-bibliografico-lote-05-20261204.json"
+        "editorial/p8-genesis-25-50/cotejo-bibliografico-lote-05-20261204.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2"
@@ -15540,7 +16851,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/togarma/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:3"
@@ -15594,7 +16906,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tubal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:2"
@@ -15621,7 +16934,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/tubal-cain/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:22"
@@ -15674,7 +16988,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/uz-i/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 10:23"
@@ -15701,7 +17016,8 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/uz-ii/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 22:21"
@@ -15728,9 +17044,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/uzal/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:27",
         "Gn 10:26-29"
       ],
       "relaciones_fichas": [],
@@ -16011,12 +17329,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/zila/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
         "Gn 4:19",
-        "Gn 4:23",
         "Gn 4:22",
+        "Gn 4:23",
         "Gn 4:19-23"
       ],
       "relaciones_fichas": [],
@@ -16105,9 +17424,11 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/onomastico/zohar/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 23:8",
         "Gn 46:10"
       ],
       "relaciones_fichas": [],
@@ -16154,9 +17475,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/amalecitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:7"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16178,9 +17502,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/amonitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 19:38"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16224,9 +17551,15 @@
       "ruta": "docs/apendices/tribus/amorreos/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:16",
+        "Gn 14:7",
+        "Gn 14:13",
+        "Gn 15:16",
+        "Gn 15:21",
         "Gn 48:22"
       ],
       "relaciones_fichas": [],
@@ -16250,9 +17583,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/araceo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:17"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16274,9 +17610,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/arvadeo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16344,9 +17683,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/cadmoneos/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 15:19"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16393,9 +17735,17 @@
       "ruta": "docs/apendices/tribus/cananeo/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:18",
+        "Gn 10:19",
+        "Gn 12:6",
+        "Gn 13:7",
+        "Gn 15:21",
+        "Gn 24:3",
+        "Gn 24:37",
         "Gn 34:30",
         "Gn 38:2"
       ],
@@ -16420,9 +17770,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/ceneos/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 15:19"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16444,9 +17797,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/cenezeos/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 15:19"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16539,9 +17895,12 @@
       "ruta": "docs/apendices/tribus/egipcios/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 12:12",
+        "Gn 12:14",
         "Gn 41:55",
         "Gn 41:56",
         "Gn 43:32",
@@ -16597,9 +17956,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/emitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16621,9 +17983,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/ferezeo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 13:7",
+        "Gn 15:20"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16646,9 +18012,13 @@
       "ruta": "docs/apendices/tribus/filisteos/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:14",
+        "Gn 21:32",
+        "Gn 21:34",
         "Gn 26:1",
         "Gn 26:8",
         "Gn 26:14",
@@ -16699,9 +18069,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/gergeseo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:16",
+        "Gn 15:21"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16723,9 +18097,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/hamateo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -16767,9 +18144,12 @@
       "ruta": "docs/apendices/tribus/heteo/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 15:20",
+        "Gn 23:10",
         "Gn 25:9",
         "Gn 25:10",
         "Gn 26:34",
@@ -16802,9 +18182,11 @@
       "ruta": "docs/apendices/tribus/heveo/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 10:17",
         "Gn 34:2",
         "Gn 36:2"
       ],
@@ -16830,9 +18212,11 @@
       "ruta": "docs/apendices/tribus/horeos/index.html",
       "fuentes": [
         "data/entries.json",
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:6",
         "Gn 36:21",
         "Gn 36:29",
         "Gn 36:30"
@@ -16932,9 +18316,11 @@
       ],
       "ruta": "docs/apendices/tribus/israelitas/index.html",
       "fuentes": [
-        "editorial/p4-genesis-25-50/catalogo.json"
+        "editorial/p4-genesis-25-50/catalogo.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
       "menciones_registradas": [
+        "Gn 14:13",
         "Gn 32:32",
         "Gn 34:7",
         "Gn 36:31",
@@ -16968,9 +18354,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/jebuseo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:16",
+        "Gn 15:21"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17082,9 +18472,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/moabitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 19:37"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17129,9 +18522,13 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/refaitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5",
+        "Gn 15:20"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17219,9 +18616,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/sineo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:17"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17266,9 +18666,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/zemareo/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 10:18"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17290,9 +18693,12 @@
       "variantes_aprobadas": [],
       "ruta": "docs/apendices/tribus/zuzitas/index.html",
       "fuentes": [
-        "data/entries.json"
+        "data/entries.json",
+        "editorial/t4-genesis-1-24/diagnostico-y-propuestas-pa03.json"
       ],
-      "menciones_registradas": [],
+      "menciones_registradas": [
+        "Gn 14:5"
+      ],
       "relaciones_fichas": [],
       "genealogias": null,
       "mapas": [],
@@ -17302,6 +18708,17 @@
         "representacion_geografica": false,
         "fuente": "docs/assets/atlas/pentateuco.geojson"
       }
+    }
+  ],
+  "estado": "consolidado_T9",
+  "relaciones_cartograficas_contextuales": [
+    {
+      "id": "lugares/encina-de-more",
+      "mapa": "viaje-1",
+      "referencia": "Siquem",
+      "tipo": "entorno",
+      "texto": "La encina de More se sitúa en las proximidades de Siquem (Gn 12:6). Su ubicación exacta es desconocida; el rótulo Siquem no identifica el árbol.",
+      "representacion": "Texto visible en mapa y entrada contextual del buscador, sin resaltado de punto. Pendiente aplicar a ficha HTML definitiva en integración."
     }
   ]
 }

@@ -1,0 +1,917 @@
+{
+  "fase": "T1",
+  "fecha": "2026-12-04",
+  "estado": "cerrada_tecnicamente",
+  "alcance": "Cotejo y revisión editorial preliminar de Gn 1–24, sin modificar texto, fichas, notas o recursos de producción; las propuestas se transfieren a sus fases de decisión.",
+  "base": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
+  "aprobacion_previa": {
+    "id": "PA-01",
+    "fecha": "2026-12-04",
+    "decision": "Apruebo el cierre de T0, la fuente BES 2026 y la base de trabajo. Registra la decisión y comienza T1.",
+    "estado": "aprobada"
+  },
+  "totales": {
+    "escenas": 15,
+    "versiculos": 659,
+    "versiculos_modificados": 657,
+    "versiculos_identicos": 2,
+    "notas": 153,
+    "notas_conservar": 88,
+    "notas_adaptar": 62,
+    "notas_posible_retirada": 3,
+    "enlaces": 930,
+    "enlaces_textuales": 861,
+    "enlaces_textuales_sin_coincidencia": 51,
+    "otros_enlaces_inventariados": 69,
+    "candidatos_lexicos": 71,
+    "incidencias_complementarias_lotes": 105,
+    "ilustraciones": 28,
+    "arboles": 8,
+    "mapas": 15
+  },
+  "lotes": [
+    {
+      "id": "T-L01",
+      "archivo": "editorial/t1-genesis-1-24/revision-lote-01.json",
+      "notas": 53,
+      "incidencias": 18,
+      "candidatos": 6,
+      "estado": "revision_editorial_preliminar_lote_completada"
+    },
+    {
+      "id": "T-L02",
+      "archivo": "editorial/t1-genesis-1-24/revision-lote-02.json",
+      "notas": 28,
+      "incidencias": 26,
+      "candidatos": 4,
+      "estado": "revision_editorial_preliminar_lote_completada"
+    },
+    {
+      "id": "T-L03",
+      "archivo": "editorial/t1-genesis-1-24/revision-lote-03.json",
+      "notas": 29,
+      "incidencias": 23,
+      "candidatos": 16,
+      "estado": "revision_editorial_preliminar_lote_completada"
+    },
+    {
+      "id": "T-L04",
+      "archivo": "editorial/t1-genesis-1-24/revision-lote-04.json",
+      "notas": 43,
+      "incidencias": 38,
+      "candidatos": 45,
+      "estado": "revision_editorial_preliminar_lote_completada"
+    }
+  ],
+  "candidatos_balance": {
+    "rechazar": 5,
+    "aceptar_candidata": 60,
+    "revisar": 1,
+    "reasignar": 4,
+    "desambiguar": 1
+  },
+  "enlaces_reasignacion": [
+    {
+      "ref": "2:9",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "animales/arbol-de-la-vida",
+      "termino_rvr": "árbol de vida",
+      "tipo": "reasignar_forma",
+      "forma_bes": "árbol de la vida",
+      "destino": "animales/arbol-de-la-vida",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:9",
+      "escena": 2,
+      "ordinal": 2,
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "termino_rvr": "árbol de la ciencia del bien y del mal",
+      "tipo": "reasignar_forma",
+      "forma_bes": "árbol del conocimiento del bien y del mal",
+      "destino": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:14",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "lugares/hidekel",
+      "termino_rvr": "Hidekel",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Tigris",
+      "destino": "lugares/hidekel",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:19",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:19",
+      "escena": 2,
+      "ordinal": 2,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:20",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:20",
+      "escena": 2,
+      "ordinal": 2,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:21",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:23",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:23",
+      "escena": 2,
+      "ordinal": 2,
+      "id": "onomastico/varona",
+      "termino_rvr": "Varona",
+      "tipo": "referencia_etimologica",
+      "destino": "onomastico/varona",
+      "forma_bes": "mujer",
+      "criterio": "No enlazar indiscriminadamente mujer; decidir ficha histórica y nota 17.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "2:25",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "3:20",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "onomastico/adan",
+      "termino_rvr": "Adán",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/adan",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "3:24",
+      "escena": 2,
+      "ordinal": 1,
+      "id": "objetos/espada-encendida",
+      "termino_rvr": "espada encendida",
+      "tipo": "reasignar_forma",
+      "forma_bes": "espada de fuego",
+      "destino": "objetos/espada-encendida",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:3",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "onomastico/askenaz",
+      "termino_rvr": "Askenaz",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Asquenaz",
+      "destino": "onomastico/askenaz",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:6",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "onomastico/fut",
+      "termino_rvr": "Fut",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Put",
+      "destino": "onomastico/fut",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:12",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "lugares/resen",
+      "termino_rvr": "Resén",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Resen",
+      "destino": "lugares/resen",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:16",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "tribus/jebuseo",
+      "termino_rvr": "jebuseo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "jebuseos",
+      "destino": "tribus/jebuseo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:16",
+      "escena": 6,
+      "ordinal": 2,
+      "id": "tribus/amorreos",
+      "termino_rvr": "amorreo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "amorreos",
+      "destino": "tribus/amorreos",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:16",
+      "escena": 6,
+      "ordinal": 3,
+      "id": "tribus/gergeseo",
+      "termino_rvr": "gergeseo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "gergeseos",
+      "destino": "tribus/gergeseo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:17",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "tribus/heveo",
+      "termino_rvr": "heveo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "heveos",
+      "destino": "tribus/heveo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:17",
+      "escena": 6,
+      "ordinal": 2,
+      "id": "tribus/araceo",
+      "termino_rvr": "araceo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "araceos",
+      "destino": "tribus/araceo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:17",
+      "escena": 6,
+      "ordinal": 3,
+      "id": "tribus/sineo",
+      "termino_rvr": "sineo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "sineos",
+      "destino": "tribus/sineo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:18",
+      "escena": 6,
+      "ordinal": 1,
+      "id": "tribus/arvadeo",
+      "termino_rvr": "arvadeo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "arvadeos",
+      "destino": "tribus/arvadeo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:18",
+      "escena": 6,
+      "ordinal": 2,
+      "id": "tribus/zemareo",
+      "termino_rvr": "zemareo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "zemareos",
+      "destino": "tribus/zemareo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "10:18",
+      "escena": 6,
+      "ordinal": 3,
+      "id": "tribus/hamateo",
+      "termino_rvr": "hamateo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "hamateos",
+      "destino": "tribus/hamateo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "11:3",
+      "escena": 7,
+      "ordinal": 1,
+      "id": "materiales/ladrillo",
+      "termino_rvr": "ladrillo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "ladrillos",
+      "destino": "materiales/ladrillo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "11:3",
+      "escena": 7,
+      "ordinal": 2,
+      "id": "materiales/ladrillo",
+      "termino_rvr": "ladrillo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "ladrillos",
+      "destino": "materiales/ladrillo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "12:8",
+      "escena": 9,
+      "ordinal": 1,
+      "id": "lugares/bet-el",
+      "termino_rvr": "Bet-el",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Betel",
+      "destino": "lugares/bet-el",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "12:8",
+      "escena": 9,
+      "ordinal": 2,
+      "id": "lugares/bet-el",
+      "termino_rvr": "Bet-el",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Betel",
+      "destino": "lugares/bet-el",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "13:3",
+      "escena": 9,
+      "ordinal": 1,
+      "id": "lugares/bet-el",
+      "termino_rvr": "Bet-el",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Betel",
+      "destino": "lugares/bet-el",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "13:3",
+      "escena": 9,
+      "ordinal": 2,
+      "id": "lugares/bet-el",
+      "termino_rvr": "Bet-el",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Betel",
+      "destino": "lugares/bet-el",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "16:7",
+      "escena": 12,
+      "ordinal": 1,
+      "id": "lugares/shur",
+      "termino_rvr": "Shur",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Sur",
+      "destino": "lugares/shur",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "16:14",
+      "escena": 12,
+      "ordinal": 1,
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "termino_rvr": "Pozo del Viviente-que-me-ve",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Beer-lahai-roi",
+      "destino": "lugares/pozo-del-viviente-que-me-ve",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "18:1",
+      "escena": 13,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puerta",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "entrada",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "18:2",
+      "escena": 13,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puerta",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "entrada",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "18:7",
+      "escena": 13,
+      "ordinal": 1,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "18:10",
+      "escena": 13,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puerta",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "entrada",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "19:1",
+      "escena": 13,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puerta",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "entrada",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "20:1",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "lugares/shur",
+      "termino_rvr": "Shur",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Sur",
+      "destino": "lugares/shur",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "20:10",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/abimelec",
+      "termino_rvr": "Abimelec",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abimelec",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "20:10",
+      "escena": 14,
+      "ordinal": 2,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "21:8",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/isaac",
+      "termino_rvr": "Isaac",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/isaac",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "21:9",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "21:12",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "21:29",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "21:33",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "animales/tamarisco",
+      "termino_rvr": "tamarisco",
+      "tipo": "referencia_hebrea_no_literal",
+      "destino": "animales/tamarisco",
+      "forma_bes": "árbol",
+      "fase": "T3/T4",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "22:5",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "onomastico/abraham",
+      "termino_rvr": "Abraham",
+      "tipo": "referencia_contextual",
+      "destino": "onomastico/abraham",
+      "criterio": "No enlazar pronombre o sujeto omitido como nombre literal; comprobar reglas editoriales.",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "22:17",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puertas",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "ciudades / vencer a enemigos",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "23:10",
+      "escena": 14,
+      "ordinal": 1,
+      "id": "tribus/heteo",
+      "termino_rvr": "heteo",
+      "tipo": "reasignar_forma",
+      "forma_bes": "hitita",
+      "destino": "tribus/heteo",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "24:60",
+      "escena": 15,
+      "ordinal": 1,
+      "id": "objetos/puerta",
+      "termino_rvr": "puerta",
+      "tipo": "referencia_contextual",
+      "destino": "objetos/puerta",
+      "forma_bes": "ciudades / vencer a enemigos",
+      "criterio": "Distinguir abertura, puerta urbana y metáfora; no contar literalidad inexistente.",
+      "fase": "T3/T4/T6",
+      "estado": "propuesta_no_aprobada"
+    },
+    {
+      "ref": "24:62",
+      "escena": 15,
+      "ordinal": 1,
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "termino_rvr": "pozo del Viviente-que-me-ve",
+      "tipo": "reasignar_forma",
+      "forma_bes": "Beer-lahai-roi",
+      "destino": "lugares/pozo-del-viviente-que-me-ve",
+      "fase": "T3",
+      "estado": "propuesta_no_aprobada"
+    }
+  ],
+  "notas_posible_retirada": [
+    {
+      "id": 26,
+      "ref": "4:7",
+      "escena": 3,
+      "estado": "propuesta_no_aprobada",
+      "propuesta": "proponer_eliminacion",
+      "justificacion": "Paráfrasis redundante con BES; si se retira, conservar ID o redirección; no renumerar 27–264."
+    },
+    {
+      "id": 101,
+      "ref": "14:22",
+      "escena": 10,
+      "estado": "propuesta_no_aprobada",
+      "propuesta": "proponer_eliminacion",
+      "justificacion": "Nota He jurado ante Dios resulta redundante con BES He jurado al Señor; conservar ID histórico o redirección si se aprueba retirar."
+    },
+    {
+      "id": 132,
+      "ref": "20:16",
+      "escena": 14,
+      "estado": "propuesta_no_aprobada",
+      "propuesta": "proponer_eliminacion",
+      "justificacion": "Paráfrasis redundante con BES reparación del daño e inocencia. Antes de retirar, valorar conservar nota nueva sobre metáfora hebrea velo de ojos; decisión T6, preservar ID."
+    }
+  ],
+  "recursos_inventario": [
+    {
+      "escena": 1,
+      "ilustraciones": [
+        "creacion.jpg"
+      ],
+      "arboles": [],
+      "mapas": []
+    },
+    {
+      "escena": 2,
+      "ilustraciones": [
+        "eden.jpg",
+        "espada.jpg",
+        "tentación.png"
+      ],
+      "arboles": [],
+      "mapas": []
+    },
+    {
+      "escena": 3,
+      "ilustraciones": [
+        "crueldad.png",
+        "instrumentos.svg"
+      ],
+      "arboles": [
+        "genealogias/01.svg"
+      ],
+      "mapas": []
+    },
+    {
+      "escena": 4,
+      "ilustraciones": [
+        "enoc.svg"
+      ],
+      "arboles": [
+        "genealogias/02.svg"
+      ],
+      "mapas": []
+    },
+    {
+      "escena": 5,
+      "ilustraciones": [
+        "diluvio-arcoiris.webp",
+        "diluvio-construccion.webp",
+        "diluvio-medidas.svg",
+        "diluvio-paloma.webp",
+        "diluvio-tormenta.webp"
+      ],
+      "arboles": [],
+      "mapas": []
+    },
+    {
+      "escena": 6,
+      "ilustraciones": [],
+      "arboles": [
+        "genealogias/03.svg",
+        "genealogias/04.svg",
+        "genealogias/05.svg"
+      ],
+      "mapas": [
+        "jafet",
+        "cam",
+        "sem"
+      ]
+    },
+    {
+      "escena": 7,
+      "ilustraciones": [
+        "babel-manuscrito-v05.webp"
+      ],
+      "arboles": [],
+      "mapas": []
+    },
+    {
+      "escena": 8,
+      "ilustraciones": [],
+      "arboles": [
+        "genealogias/06.svg"
+      ],
+      "mapas": [
+        "ur-haran"
+      ]
+    },
+    {
+      "escena": 9,
+      "ilustraciones": [
+        "nomadas-v06.webp"
+      ],
+      "arboles": [],
+      "mapas": [
+        "viaje-1",
+        "viaje-2",
+        "viaje-3"
+      ]
+    },
+    {
+      "escena": 10,
+      "ilustraciones": [
+        "batalla-v06.webp"
+      ],
+      "arboles": [],
+      "mapas": [
+        "guerra-1",
+        "guerra-2",
+        "guerra-3"
+      ]
+    },
+    {
+      "escena": 11,
+      "ilustraciones": [
+        "estrellas-promesas-v07.webp"
+      ],
+      "arboles": [],
+      "mapas": [
+        "promesas"
+      ]
+    },
+    {
+      "escena": 12,
+      "ilustraciones": [
+        "legado-agar-angel.webp",
+        "legado-instrumento.webp"
+      ],
+      "arboles": [],
+      "mapas": [
+        "legado"
+      ]
+    },
+    {
+      "escena": 13,
+      "ilustraciones": [
+        "perdicion-mujer-lot.webp",
+        "perdicion-visita.webp"
+      ],
+      "arboles": [],
+      "mapas": [
+        "perdicion"
+      ]
+    },
+    {
+      "escena": 14,
+      "ilustraciones": [
+        "cumplimiento-agar.webp",
+        "cumplimiento-macpela.webp",
+        "cumplimiento-obediencia.webp",
+        "cumplimiento-siete-corderas.webp"
+      ],
+      "arboles": [
+        "genealogias/07.svg"
+      ],
+      "mapas": [
+        "cumplimiento"
+      ]
+    },
+    {
+      "escena": 15,
+      "ilustraciones": [
+        "familia-encuentro.webp",
+        "familia-juramento.webp",
+        "familia-partida.webp",
+        "familia-pozo.webp"
+      ],
+      "arboles": [
+        "genealogias/19.svg"
+      ],
+      "mapas": [
+        "familia"
+      ]
+    }
+  ],
+  "controles": {
+    "referencias_659": true,
+    "notas_153": true,
+    "candidatos_71": true,
+    "enlaces_51": true,
+    "otros_69": true,
+    "total_930": true
+  },
+  "traspaso": {
+    "T2": "Sustitución literal y formato BES; preservar 659 anclas y 112 históricos, revisar redistribución Gn 2:4–5, citas anidadas, voces divinas y angélicas.",
+    "T3": "Reconciliar 861 enlaces, 51 cambios y 71 candidatos; revisar 69 restantes y nuevas denominaciones ajenas al registro; PA-02 si identidades ambiguas.",
+    "T4": "Propuestas de altas, aliases, referencias y actualizaciones de fichas; PA-03.",
+    "T5": "Inspección visual y adaptación de 28 ilustraciones, 8 árboles, 15 mapas solo donde proceda; 22 SVG cotejados textualmente en T1 (lotes 02–04).",
+    "T6": "Revisar 153 notas, redactar 62 adaptaciones y valorar 26, 101, 132; preservar numeración/IDs y solicitar aprobación por lotes.",
+    "T7": "Cruce de artículos y bibliografía; confirmar referencias y disponibilidad.",
+    "T8": "Controles de navegador, anclas de otras páginas, regresión Gn 25–50.",
+    "T9": "Publicación solo con autorización expresa."
+  },
+  "reservas": [
+    "No se ha hecho auditoría filológica independiente del hebreo ni aprobado interpretaciones nuevas; cotejo RVR60/BES es editorial preliminar.",
+    "Cribado léxico de 565 formas no detecta todas las entidades nuevas o variantes desconocidas; revisión contextual de lotes detecta candidatas adicionales, reconciliación exhaustiva se completa en T3.",
+    "Las referencias no textuales se inventariaron por estructura HTML; la asociación candidata a nota requiere confirmación.",
+    "Inspección raster y renderizado de SVG pendientes en T5; no afirmar compatibilidad visual.",
+    "Los 105 grupos complementarios pueden solaparse con los 30 grupos preliminares y no son 135 incidencias únicas."
+  ],
+  "publicacion": false
+}

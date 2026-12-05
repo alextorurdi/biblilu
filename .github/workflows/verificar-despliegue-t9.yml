@@ -1,0 +1,37 @@
+name: T9 · Verificar despliegue público BES 2026
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/verificar-despliegue-t9.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  verificar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirmar fuente y manifiesto
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}; print("Pages:",p["html_url"],p["status"],p["source"])'
+          python3 scripts/build.py --check
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0
+      - run: google-chrome --version
+      - run: python scripts/verify_genesis_t9_deployed.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biblilu-t9-verificacion-publica
+          path: build/t9-public/
+          retention-days: 90

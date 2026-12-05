@@ -1,0 +1,37 @@
+name: T6 · Integración y control de notas BES
+on:
+  push:
+    branches:
+      - genesis-transicion-bes2026
+    paths:
+      - '.github/workflows/t6-candidato-browser.yml'
+      - 'scripts/build_t6_candidato.mjs'
+      - 'editorial/t6-genesis-1-24/plan-revision-notas.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    if: github.ref == 'refs/heads/genesis-transicion-bes2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build_t5_visores.mjs
+      - run: node scripts/build_t5_candidato.mjs
+      - run: node scripts/build_t6_candidato.mjs
+      - run: node scripts/test_t5_candidato_browser.mjs
+        env:
+          BIBLILU_T6: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biblilu-t6-notas-browser
+          path: |
+            build/t6-browser/
+            editorial/t5-genesis-1-24/candidato/
+          retention-days: 14
+      - run: git diff --exit-code -- docs/ data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/

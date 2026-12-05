@@ -1,0 +1,83 @@
+{
+  "fase": "T2",
+  "fecha": "2026-12-04",
+  "estado": "cerrada_tecnicamente_para_T3",
+  "base_t1": "9278a37fb3491c4608acc9854c93c27200b9e84f",
+  "commit_validado": "f60add94113c33d4e943caf1cffafcab0d696ca2",
+  "fuente": "data/genesis_1_24_bes.json",
+  "formato": "data/genesis_1_24_bes_formato.json",
+  "borradores": "editorial/t2-genesis-1-24/borradores/",
+  "controles": {
+    "escenas": 15,
+    "versiculos": 659,
+    "recuperacion_literal_json": 659,
+    "recuperacion_literal_html": 659,
+    "anclas_canonicas": 659,
+    "anclas_historicas": 114,
+    "notas_reservadas": 153,
+    "parrafos": 307,
+    "recursos_reservados": 51,
+    "puntos_insercion": 47,
+    "rayas": 185,
+    "incisos": 8,
+    "nombres_divinos_candidatos": 266,
+    "nombres_divinos_confirmados_para_marcado": 263,
+    "tratamiento_humano": 1,
+    "tratamientos_ambiguos_sin_rojo": 2,
+    "duplicados": 0,
+    "href_locales_sin_destino": 0
+  },
+  "navegador": {
+    "run": 47395310628,
+    "job": 145259163940,
+    "conclusion": "success",
+    "commit": "f60add94113c33d4e943caf1cffafcab0d696ca2",
+    "artifact": 15873510458,
+    "artifact_name": "biblilu-t2-maquetas-browser",
+    "capturas": 30,
+    "viewports": [
+      {
+        "ancho": 1280,
+        "alto": 900
+      },
+      {
+        "ancho": 390,
+        "alto": 844
+      }
+    ],
+    "errores": [],
+    "inspeccion_visual": "Se descargó el ZIP y se comprobó su informe y las 30 capturas mediante montajes de primeras pantallas y páginas completas. Control de composición general, no lectura individual de cada imagen ni validación del diseño publicado."
+  },
+  "incidencia_resuelta": {
+    "run": 47395056184,
+    "motivo": "Falló instalación Playwright; no ejecutó la prueba de navegador.",
+    "solucion": "Chrome instalado y CDP sin dependencias externas."
+  },
+  "reservas": [
+    {
+      "ref": "18:3; 19:18",
+      "criterio": "Tratamientos de referente ambiguo sin rojo; revisar en T6 si procede."
+    },
+    {
+      "ref": "18:10",
+      "criterio": "Voz de visitante sin identificación explícita en ese versículo, cursiva sin rojo provisional."
+    },
+    {
+      "ref": "16:8–11; 21:17–18; 22:11–12",
+      "criterio": "Mensajeros en cursiva sin rojo según criterio P2; no se impone identificación teológica."
+    },
+    {
+      "ref": "22:16–18",
+      "criterio": "Rojo en declaración explícita del Señor, no en introducción angélica."
+    }
+  ],
+  "pendientes_transferidos": {
+    "T3": "Reconciliar menciones y enlaces de ocho apéndices; resolver PA-02 si procede.",
+    "T5": "Integrar recursos reales y diseño definitivo con control de escritorio y móvil.",
+    "T6": "Revisión editorial individual y aprobación de escenas y notas; mantener revisado=false hasta aprobación.",
+    "T8": "Controles de regresión e integración definitiva."
+  },
+  "publicacion": false,
+  "main_preservado": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
+  "siguiente_fase": "T3"
+}

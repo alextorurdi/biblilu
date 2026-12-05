@@ -1,0 +1,91 @@
+{
+  "fase": "T7",
+  "fecha": "2026-12-05",
+  "estado": "cerrada_editorialmente_con_reservas_documentales",
+  "rama": "genesis-transicion-bes2026",
+  "aprobaciones": [
+    "PA-07a",
+    "PA-07b",
+    "PA-07c",
+    "PA-07d",
+    "PA-07e",
+    "PA-07f",
+    "PA-07g",
+    "PA-07h",
+    "PA-07i",
+    "PA-07j"
+  ],
+  "totales": {
+    "notas_visibles": 149,
+    "notas_modificadas_T7": 10,
+    "enlaces_bibliograficos_notas": 9,
+    "anclas_ausentes": 0,
+    "fichas_examinadas": 291,
+    "fichas_con_citas_detectadas_en_inventario_inicial": 52,
+    "citas_inventario_inicial": 72,
+    "citas_identificadas_en_catalogo": 72,
+    "fichas_modificadas_T7": 13,
+    "fichas_Hess_conservadas": 2,
+    "articulos_existentes_pendientes": 13,
+    "enlaces_a_articulos_senalizados": 6,
+    "aprobaciones_pendientes": 0
+  },
+  "registros": {
+    "inicio": "inicio-y-control-bibliografico.json",
+    "auditoria": "auditoria-notas-y-articulos.json",
+    "inventario": "inventario-citas-fichas.json",
+    "segundo_lote": "propuestas-segundo-lote.json",
+    "tercer_lote": "propuestas-tercer-lote.json",
+    "parche_integral": "parche-pa07.json"
+  },
+  "integracion": {
+    "commit": "df79e8691ca61979a9c06b7311798eba83cb1281",
+    "workflow_run": 47514205113,
+    "job": 145655981187,
+    "artefacto": 15929838499,
+    "resultado": "success",
+    "datos_candidatos": "editorial/t4-genesis-1-24/candidato/entries.json",
+    "salida_generada": "editorial/t5-genesis-1-24/candidato/",
+    "docs_y_fuentes_publicadas_intactas": true
+  },
+  "reservas": [
+    {
+      "id": "T7-R01",
+      "asunto": "Hess 1992",
+      "alcance": "Nota 56: cotejo mediante adaptación publicada por el autor, no facsímil de la entrada de 1992. Distinguir de Hess 2007."
+    },
+    {
+      "id": "T7-R02",
+      "asunto": "Embry 2011",
+      "alcance": "Nota 67: redacción limitada al sentido de la tesis constatada en resumen; no se afirma cotejo íntegro."
+    },
+    {
+      "id": "T7-R03",
+      "asunto": "Onwukwe 2022 y Westbrook 1971",
+      "alcance": "Mantener como estudios relacionados; metadatos y pertinencia temática, sin afirmar cotejo íntegro de todas las afirmaciones."
+    },
+    {
+      "id": "T7-R04",
+      "asunto": "Tristram 1898",
+      "alcance": "Referencia no cotejada retirada de nota 65 por PA-07a; no se añade a bibliografía."
+    },
+    {
+      "id": "T7-R05",
+      "asunto": "Inventario de fichas",
+      "alcance": "Correspondencia autor-año de citas detectadas y revisión de incidencias específicas; no constituye verificación de cada afirmación de 291 fichas ni de toda bibliografía histórica."
+    },
+    {
+      "id": "T7-R06",
+      "asunto": "Artículos",
+      "alcance": "Las 13 páginas existen y muestran Próximamente. No redactar ni presentar como publicadas; seis enlaces señalizados en candidato."
+    }
+  ],
+  "traspaso_T8": [
+    "Regenerar las fichas HTML y catálogo modal a partir de datos candidatos corregidos T4/T6/T7.",
+    "Integrar bibliografía candidata con usos y DOI, preservando rutas y anclajes; revisar navegación de ida y vuelta.",
+    "Verificar 15 escenas BES, 659 versículos, enlaces, recursos gráficos, notas, fichas, artículos y regresión Gn 25–50 en escritorio y móvil.",
+    "Realizar control visual definitivo y registrar incidencias antes de solicitar autorización de publicación."
+  ],
+  "publicacion": false,
+  "siguiente_fase": "T8"
+}

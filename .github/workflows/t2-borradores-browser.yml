@@ -1,0 +1,31 @@
+name: T2 · Auditoría de navegador de borradores BES
+on:
+  push:
+    branches:
+      - genesis-transicion-bes2026
+    paths:
+      - '.github/workflows/t2-borradores-browser.yml'
+      - 'scripts/test_t2_borradores_browser.mjs'
+      - 'editorial/t2-genesis-1-24/borradores/**'
+      - 'data/genesis_1_24_bes_formato.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    if: github.ref == 'refs/heads/genesis-transicion-bes2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test_t2_borradores_browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biblilu-t2-maquetas-browser
+          path: build/t2-browser/
+          retention-days: 14
+      - run: git diff --exit-code -- docs/ data/genesis.json data/genesis_25_50_bes.json data/genesis_25_50_bes_formato.json editorial/approved-pages/

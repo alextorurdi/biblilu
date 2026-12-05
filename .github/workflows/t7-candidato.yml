@@ -1,0 +1,32 @@
+name: T7 · Control candidato de bibliografía
+on:
+  push:
+    branches:
+      - genesis-transicion-bes2026
+    paths:
+      - '.github/workflows/t7-candidato.yml'
+      - 'scripts/build_t7_candidato.mjs'
+      - 'editorial/t7-genesis-1-24/parche-pa07.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidato:
+    if: github.ref == 'refs/heads/genesis-transicion-bes2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build_t5_visores.mjs
+      - run: node scripts/build_t5_candidato.mjs
+      - run: node scripts/build_t6_candidato.mjs
+      - run: node scripts/build_t7_candidato.mjs
+      - run: git diff --exit-code -- docs/ data/ editorial/approved-pages/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biblilu-t7-candidato
+          path: editorial/t5-genesis-1-24/candidato/
+          retention-days: 14
