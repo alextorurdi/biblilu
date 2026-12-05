@@ -1,0 +1,28 @@
+name: PA-09a · Preparar corrección editorial
+on:
+  push:
+    branches: [correccion-pa-09a-genesis]
+    paths: ['.github/workflows/preparar-pa09a.yml', 'scripts/renumber_genesis_pa09a.py']
+permissions:
+  contents: write
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Renumerar y verificar
+        run: |
+          python3 scripts/renumber_genesis_pa09a.py
+          python3 scripts/build.py --check
+          git diff --check
+          git diff --stat
+      - name: Guardar candidato en rama de corrección
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ editorial/pa-09a-genesis
+          git commit -m "PA-09a: renumerar 235 notas y certificar secuencia 1–260"
+          git push origin HEAD:correccion-pa-09a-genesis

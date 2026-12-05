@@ -10,7 +10,10 @@ OUT=ROOT/'build/t9-public'
 OUT.mkdir(parents=True,exist_ok=True)
 m=json.loads((ROOT/'editorial/t9-genesis-bes2026/release-manifest.json').read_text(encoding='utf-8'))
 base='https://alextorurdi.github.io/biblilu/'
-manifest=m['sha256_sitio']
+manifest=dict(m['sha256_sitio'])
+from renumber_genesis_pa09a import OVERLAY,NEW
+correction=json.loads(OVERLAY.read_text(encoding='utf-8')) if OVERLAY.is_file() else None
+if correction:manifest.update(correction['sha256_sitio_modificado'])
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -67,6 +70,22 @@ with sync_playwright() as pw:
             if path in ('genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html'):page.screenshot(path=str(OUT/(str(w)+'-'+path.replace('/','-')+'.png')),animations='disabled')
         assert len(verses)==len(set(verses))==1533,(w,len(verses))
         assert len(notes)==len(set(notes))==260,(w,len(notes))
+        if correction:
+            assert notes==[f'fn-{n}' for n in NEW],(w,notes)
+            # Check every call and destination in the actual rendered pages.
+            calls=[]
+            for route in routes:
+                path='genesis/'+route+'/index.html'
+                page.goto(base+path+'?pa09a='+manifest[path][:16],wait_until='load')
+                links=page.locator('a.fn-link').evaluate_all('''nodes=>nodes.map(a=>[a.textContent.trim(),a.dataset.note,a.getAttribute('href'),!!document.getElementById(a.getAttribute('href').slice(1))])''')
+                assert all(n==d and href=='#fn-'+n and ok for n,d,href,ok in links),(route,links)
+                calls.extend(int(n) for n,d,href,ok in links)
+                for marker in ([page.locator('a.fn-link').first,page.locator('a.fn-link').last] if links else []):
+                    n=marker.get_attribute('data-note');marker.click()
+                    d=page.locator('#note-dialog');d.wait_for(state='visible')
+                    assert d.locator('#note-dialog-content > div').inner_html()==page.locator('#fn-'+n+' > div').inner_html(),(route,n)
+                    d.locator('.close').click()
+            assert len(calls)==261 and list(dict.fromkeys(calls))==NEW,(w,calls)
         page.goto(base+'genesis/24/index.html')
         assert page.locator('#chapter-select option').count()==34
         page.locator('.chapter-nav a[href="../25/index.html"]').click()
@@ -86,7 +105,7 @@ with sync_playwright() as pw:
         page.goto(base+'apendices/mapas/index.html#mapa=ararat&lugar=lugares/montes-de-ararat')
         page.wait_for_function("document.querySelector('#map-select option') && document.querySelectorAll('#map-select option').length===26 && document.querySelector('#map-status').textContent.includes('Ararat')")
         assert not errors and not http,(errors,http)
-        browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0}
+        browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
