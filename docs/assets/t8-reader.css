@@ -1,0 +1,24 @@
+/* T8: approved responsive layout, restricted to migrated scenes. */
+.t8-scene .t8-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,70px);align-items:start;max-width:1370px}
+.t8-scene .t8-main{min-width:0}
+.t8-scene .t5-side{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;min-width:0;max-width:none;width:100%;margin:0;align-self:start}
+.t8-scene .t5-figure{margin:0 0 1.5rem;width:100%;min-width:0}
+.t8-scene .t5-figure img{display:block;width:100%;max-height:70vh;object-fit:contain;background:#efede5;border-radius:4px}
+.t8-scene .t5-figure figcaption{font:13px/1.5 system-ui,sans-serif;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+.t8-scene .resource-slot{margin:1.5rem 0;border:0;padding:0}
+.t8-scene .resource-slot:empty,.t8-scene .resource-slot:not(:has(.t5-inline:not(.t5-mobile-only))){margin:0}
+.t8-scene .t5-mobile-only{display:none}
+.t8-scene .t5-side [hidden]{display:none!important}
+.t8-scene .t5-side-nav{font:13px system-ui,sans-serif;display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.t8-scene .t5-side-nav button{font:inherit;border:1px solid var(--line);background:var(--paper);color:var(--green);border-radius:4px;padding:6px;cursor:pointer}
+.t8-scene .t5-side-nav button[aria-pressed=true]{background:var(--green);color:white}
+.t8-scene .t5-detail summary{font:15px/1.5 system-ui,sans-serif;cursor:pointer;color:var(--green)}
+.t8-scene .divine .entry-link{color:inherit}.t8-scene .entry-link .divine{color:var(--divine)}
+.t8-scene.hide-colors .verses .entry-link,.t8-scene.hide-colors .verses .entry-link .divine{color:inherit}
+.t8-scene.hide-images .t8-layout{display:block;max-width:850px}
+.t8-scene.hide-images .t5-side,.t8-scene.hide-images .resource-slot{display:none!important}
+.t8-scene .notes ol{list-style:none;padding-inline-start:0}
+.t8-scene .legacy-note-anchor{display:inline;scroll-margin-top:2rem}
+.t8-scene .verses #gn-3-1{margin-top:0}
+@media(max-width:850px){.t8-scene .t8-layout{display:block}.t8-scene .t5-side{display:none}.t8-scene .t5-mobile-only{display:block}.t8-scene .t5-figure img{max-height:none}.t8-scene .resource-slot:not(:has(.t5-inline:not(.t5-mobile-only))){margin:1.5rem 0}}
+@media print{.t8-scene .t8-layout{display:block}.t8-scene .t5-side{display:none}.t8-scene .t5-mobile-only{display:block}}
