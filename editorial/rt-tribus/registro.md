@@ -17,8 +17,8 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 | Fase | Objeto | Estado |
 |---|---|---|
 | RT-00 | Inventario y diagnóstico | Cerrado |
-| RT-01 | Unificación del índice | Candidato preparado; pendiente de revisión editorial y visual |
-| RT-02 | Encabezados y estructura | Pendiente |
+| RT-01 | Unificación del índice | Cerrado y aprobado |
+| RT-02 | Encabezados y estructura | En curso |
 | RT-03 | Revisión y ampliación de fichas antiguas | Pendiente |
 | RT-04 | Integración cartográfica en el Atlas | Pendiente |
 | RT-05 | Bibliografía, remisiones y enlaces | Pendiente |
@@ -38,3 +38,11 @@ Commit: `b73e8a4e48501f37a9020de41934359ff22b63e2`.
 - No se añaden geometrías, iconos no respaldados, fichas ni nuevos destinos. RT-04 resolverá la integración cartográfica.
 
 Controles estáticos realizados: 46 filas y rutas únicas, 44 transliteraciones, 2 remisiones, 21 iconos coincidentes con las geometrías del GeoJSON, preservación de los 46 datos de búsqueda y orden alfabético español. Pendientes: verificación visual en navegador y aprobación editorial del candidato. La rama de trabajo contiene un índice candidato y no modifica la publicación certificada de Génesis. Su manifiesto de publicación y reconstrucción se actualizará en RT-07, no se declara cerrado el control integral actual de la rama.
+
+## RT-01 — Cierre
+
+**Cerrado el 05/12/2026.** El editor aprueba el candidato RT-01 y autoriza iniciar RT-02. Verificación visual satisfactoria en Chromium a 320, 390 y 1280 px: 46 filas, 44 transliteraciones, 2 remisiones, 21 iconos, seis consultas de búsqueda y dos recorridos de remisión por tamaño. Sin desbordamientos ni errores JavaScript. [Ejecución de control](https://github.com/alextorurdi/biblilu/actions/runs/47555889880). El primer ensayo tenía una expectativa incorrecta de tres resultados para «Israel»; se corrigió a dos, sin modificar los datos de búsqueda aprobados.
+
+## RT-02 — Apertura
+
+Se inicia con la normalización de los encabezados de las 17 fichas P4 mediante la clase existente `tribe-title-secondary`, conservando las 27 fichas anteriores y las dos remisiones. Se inventariarán los apartados de las 46 páginas. El cuerpo académico y las referencias se mantienen íntegros; la reorganización de secciones no equivalentes y la ampliación de contenido se someterán a revisión editorial. No se modificará el Atlas ni las ventanas modales en esta etapa inicial.
