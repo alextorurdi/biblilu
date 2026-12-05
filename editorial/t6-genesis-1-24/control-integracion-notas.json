@@ -1,7 +1,7 @@
 {
   "fase": "T6",
   "fecha": "2026-12-05",
-  "estado": "notas_aprobadas_integradas_y_validadas_pendiente_control_referencias_fichas",
+  "estado": "notas_integradas_y_validadas_referencias_revisadas_pendientes_PA06",
   "rama": "genesis-transicion-bes2026",
   "aprobaciones": {
     "ultimo_lote": "3682d52a34d0c7a34b5e2d23985ba45b62da14b5",
@@ -54,9 +54,27 @@
     "errores": 0
   },
   "reservas": [
-    "Revisión de 172 referencias históricas en 97 fichas, separadas de menciones textuales BES; no alterar sin criterio editorial.",
+    "Aplicar las correcciones PA-06a–c tras aprobación; conservar referencias contextuales y rangos sin convertirlos en menciones literales.",
     "T7: verificar TRISTAN (1898), Onwukwe (2022), fuentes y disponibilidad de artículos.",
     "T8: diseño definitivo, fichas regeneradas, controles de navegación y regresión, revisión visual detallada."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "revision_referencias": {
+    "ruta": "editorial/t6-genesis-1-24/revision-referencias-historicas.json",
+    "commit": "daa50482ad830f37c0ff78408e2d49a4392b6294",
+    "totales": {
+      "referencias": 172,
+      "fichas": 97,
+      "conservar": 157,
+      "truncamientos": 9,
+      "citas_erroneas": 5,
+      "retirar": 1
+    },
+    "aprobaciones_pendientes": [
+      "PA-06a",
+      "PA-06b",
+      "PA-06c"
+    ],
+    "estado": "revisada_no_aplicada"
+  }
 }
