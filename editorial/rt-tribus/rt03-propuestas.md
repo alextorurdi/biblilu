@@ -152,9 +152,9 @@ Brown et al. (1906); Badre (2006, 2013).
 ## RT-03a.3–4 — Fuentes y decisiones pendientes
 
 - Arbøll, T. P. (2023). *The cuneiform texts from the Danish excavations of Ḥamā in Syria (1931–1938): Letters, administrative documents, scholarly texts, inscriptions, and seals*. The Royal Danish Academy of Sciences and Letters. https://researchprofiles.ku.dk/en/publications/the-cuneiform-texts-from-the-danish-excavations-of-%E1%B8%A5am%C4%81-in-syria-/
-- Hawkins, J. D. (2000). *Corpus of hieroglyphic Luwian inscriptions: Vol. 1. Inscriptions of the Iron Age*. Walter de Gruyter.
+- Hawkins, J. D. (2000). *Corpus of hieroglyphic Luwian inscriptions: Vol. 1. Inscriptions of the Iron Age*. Walter de Gruyter. https://doi.org/10.1515/9783110804201
 - Badre, L. (2006). Tell Kazel-Simyra: A contribution to a relative chronological history in the eastern Mediterranean during the Late Bronze Age. *Bulletin of the American Schools of Oriental Research, 343*, 65–95. https://doi.org/10.1086/BASOR25066965
-- Badre, L. (2013). Tell Kazel – Sumur et le royaume d’Amourrou. *Comptes rendus des séances de l’Académie des Inscriptions et Belles-Lettres, 157*(2). https://www.persee.fr/doc/crai_0065-0536_2013_num_157_2_95240 (paginación pendiente de confirmar antes del alta definitiva).
+- Badre, L. (2013). Tell Kazel – Sumur et le royaume d’Amourrou. *Comptes rendus des séances de l’Académie des Inscriptions et Belles-Lettres, 157*(2), 737–757. https://doi.org/10.3406/crai.2013.95240
 - Proyecto Hama: https://whitelevy.fas.harvard.edu/hama-city-upper-orontes-valley-chronology-and-material-culture (fuente complementaria, no alta bibliográfica propuesta).
 
 Brown et al. (1906) ya incluido. Pendiente aprobación de las dos nuevas redacciones y fuentes. La ficha de Zemareos cambia la ubicación propuesta de Líbano a Tell Kazel, Siria, con reserva de identificación. En RT-04 se comprobará la correspondencia de los registros del Atlas. No se ha modificado todavía ninguna de estas dos fichas ni sus datos cartográficos.
