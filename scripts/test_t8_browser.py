@@ -67,7 +67,9 @@ with sync_playwright() as pw:
                     n=a.get_attribute('data-note');a.click()
                     d=page.locator('#note-dialog');d.wait_for(state='visible',timeout=5000)
                     ck(d.locator('#note-dialog-title').inner_text()=='Nota '+n,f'{label} escena {i} nota titulo')
-                    ck(d.locator('#note-dialog-content').inner_text().strip()==page.locator('#fn-'+n+' div').inner_text().strip(),f'{label} escena {i} nota cuerpo')
+                    # Exact cloned markup, not rendered whitespace (modal layout differs).
+                    ck(d.locator('#note-dialog-content > div').inner_html()==page.locator('#fn-'+n+' > div').inner_html(),f'{label} escena {i} nota cuerpo HTML')
+                    ck(d.locator('#note-dialog-content > div').text_content()==page.locator('#fn-'+n+' > div').text_content(),f'{label} escena {i} nota texto')
                     d.locator('.close').click();result['note_tests']+=1
                 if page.locator('#toggle-images').count():
                     page.locator('#toggle-images').click()
@@ -98,6 +100,10 @@ with sync_playwright() as pw:
                 goto(page,'apendices/'+id+'/index.html')
                 ck(page.locator('.entry h1').inner_text()==entries[id]['title'],f'{label} ficha {id} título')
                 ck(page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),f'{label} ficha {id} ancho')
+                if id in ['objetos/abrevadero','objetos/brazalete']:
+                    headings=page.locator('.entry-body h2').all_text_contents()
+                    ck(all(h in headings for h in ['Características y usos','Simbolismo','Bibliografía de apoyo']),f'{label} ficha {id} secciones PA-08')
+                    ck(all(x in entries[id]['body'] for x in ['### Características y usos','### Simbolismo']),f'{label} ficha {id} catálogo PA-08')
             except Exception as e:report['errors'].append(f'{label} ficha {id}: {str(e)[:200]}')
         for hashv,phrase in [('mapa=ararat&lugar=lugares/montes-de-ararat','Ararat'),('mapa=viaje-1&contexto=lugares%2Fencina-de-more','sin punto propio'),('mapa=guerra-2&lugar=lugares/el-paran','El-Parán')]:
             try:
