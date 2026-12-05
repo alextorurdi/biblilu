@@ -1,7 +1,7 @@
 {
   "fase": "T8",
   "fecha": "2026-12-05",
-  "estado": "T8_01_generacion_verificada_T8_02_pendiente",
+  "estado": "T8_02_generacion_verificada_T8_03_pendiente",
   "base_T7": "a0982cc88e83dc520c7389104e22c1270c2cf365",
   "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
   "rama": "genesis-transicion-bes2026",
@@ -36,12 +36,52 @@
     {
       "id": "T8-02",
       "objetivo": "Integrar 15 escenas en carcasa de producción, bibliografía, recursos, visores, índices y navegación.",
-      "estado": "pendiente"
+      "estado": "generado_y_verificado_estaticamente",
+      "control": {
+        "commit": "228fd5df9826f7aec0edd4fb02fae3e6c270d3dc",
+        "run": 47517661659,
+        "job": 145666701606,
+        "artefacto": 15931721791,
+        "resultado": "success",
+        "escenas": 15,
+        "versiculos": 659,
+        "enlaces_entidades": 1203,
+        "notas_visibles": 149,
+        "anclas_notas_retiradas": 8,
+        "recursos": 52,
+        "anclas_historicas": 114,
+        "parrafos": 307,
+        "cortes": 47,
+        "mapas": 26,
+        "bibliografia": "integrada_T7",
+        "escenas_25_50_identicas_byte_a_byte": 19,
+        "docs_intacto": true
+      },
+      "incidencias_resueltas": [
+        {
+          "run": 47517488950,
+          "causa": "Selector de notas no contemplaba clases editorial-notes y footnotes.",
+          "solucion": "Conservar ambas estructuras nativas y reinsertar sección cuando era interna a la lectura.",
+          "commit": "82ed1a647315068f9a4a74be6a0cca666c736c86"
+        },
+        {
+          "run": 47517601931,
+          "causa": "Inventario T0 contiene solamente 15 escenas; no sirve para extraer las 19 restantes.",
+          "solucion": "Obtener las 34 rutas del índice de Génesis, cotejar las primeras 15 y comparar las otras 19 por SHA-256.",
+          "commit": "228fd5df9826f7aec0edd4fb02fae3e6c270d3dc"
+        }
+      ],
+      "reservas": [
+        "Control estático de integración; interacción real, estilos y capturas pendientes de T8-03.",
+        "La marca noindex de las escenas candidatas es deliberada y deberá retirarse al preparar T9.",
+        "La regresión de las 19 escenas confirma identidad de HTML; los recursos compartidos y su funcionamiento deben comprobarse en T8-03.",
+        "No se han publicado cambios."
+      ]
     },
     {
       "id": "T8-03",
       "objetivo": "Auditar texto literal, referencias, enlaces, recursos, controles interactivos, regresión y capturas escritorio/móvil.",
-      "estado": "pendiente"
+      "estado": "preparada"
     },
     {
       "id": "T8-04",
