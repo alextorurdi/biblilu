@@ -72,3 +72,7 @@ Commits: `8cb4c10b60b01a04bb8760478522b9280a5c5292` (Amalecitas) y `987d3f506f48
 ## RT-03 — Apertura
 
 El control de cierre identifica 24 fichas con 60 apartados básicos ausentes (12 Hechos bíblicos, 12 Identificación, 12 Cultura, 24 Etimología), 20 fichas con estructura básica completa y dos remisiones excluidas. Se abre RT-03 con revisión por lotes de las 27 fichas anteriores a P4, conservando las 17 fichas P4 salvo incidencias editoriales constatadas. Priorizar la información disponible y fuentes especializadas; distinguir tradición bíblica, identificación histórica y cultura del lugar de una atribución étnica demostrada. No completar por simetría con conjeturas. Las propuestas de redacción y fuentes se someten a aprobación antes de integrarlas. No se publican cambios.
+
+## RT-03a — Primeras aprobaciones
+
+El editor aprueba RT-03a.1 (Araceos), RT-03a.2 (Arvadeos) y las cuatro incorporaciones bibliográficas. Integradas las dos fichas, preservados los enlaces cartográficos y verificados los seis enlaces bibliográficos de las fichas y sus destinos. La bibliografía HTML contiene 227 entradas únicas, con contador actualizado. Las propuestas RT-03a.3 (Hamateos) y RT-03a.4 (Zemareos) quedan pendientes de aprobación en [rt03-propuestas.md](rt03-propuestas.md). No se altera el Atlas ni la edición pública. La sincronización de modales y fuentes de reconstrucción queda pendiente de RT-06/RT-07; los controles actuales son estáticos.
