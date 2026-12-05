@@ -1,0 +1,22 @@
+name: RT-02b · Consolidar estructura de referencias
+on:
+  push:
+    branches: [revision-rt-tribus]
+    paths: ['.github/workflows/rt02b-tribus.yml','scripts/prepare_rt02b_tribus.py']
+permissions:
+  contents: write
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/prepare_rt02b_tribus.py
+      - run: git diff --check
+      - name: Guardar candidato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/apendices/tribus editorial/rt-tribus/rt02b-referencias.json
+          git commit -m "RT-02b: integrar referencias y normalizar Hechos bíblicos de Edomitas"
+          git push origin HEAD:revision-rt-tribus
