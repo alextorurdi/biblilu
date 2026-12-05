@@ -1,7 +1,7 @@
 {
   "fase": "T8",
   "fecha": "2026-12-05",
-  "estado": "iniciada",
+  "estado": "T8_01_generacion_verificada_T8_02_pendiente",
   "base_T7": "a0982cc88e83dc520c7389104e22c1270c2cf365",
   "base_main": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
   "rama": "genesis-transicion-bes2026",
@@ -9,19 +9,44 @@
   "lotes": [
     {
       "id": "T8-01",
-      "objetivo": "Regenerar catálogo modal, registro maestro, menciones, fichas nuevas y cambios editoriales aprobados."
+      "objetivo": "Regenerar catálogo modal, registro maestro, menciones, fichas nuevas y cambios editoriales aprobados.",
+      "estado": "generado_y_verificado_estaticamente",
+      "control": {
+        "commit": "7d5b3ecc69b07e7cd0c3f7c2a36895a98a5193dd",
+        "run": 47514926231,
+        "job": 145658223435,
+        "artefacto": 15930651825,
+        "resultado": "success",
+        "fichas_afectadas": 291,
+        "altas": 5,
+        "fichas_T7": 13,
+        "entradas_modales": 597,
+        "rutas_registro": 598,
+        "rutas_ausentes": 0,
+        "incidencias_generador": 0,
+        "escenas_25_50_identicas_byte_a_byte": 19,
+        "docs_intacto": true
+      },
+      "reservas": [
+        "Control de generación y existencia, no de clics ni revisión visual.",
+        "Verificar correspondencia HTML/catálogo y todas las menciones y anclajes en T8-03.",
+        "Integrar bibliografía candidata, visores, índices globales y escenas BES en T8-02."
+      ]
     },
     {
       "id": "T8-02",
-      "objetivo": "Integrar 15 escenas en carcasa de producción, bibliografía, recursos, visores, índices y navegación."
+      "objetivo": "Integrar 15 escenas en carcasa de producción, bibliografía, recursos, visores, índices y navegación.",
+      "estado": "pendiente"
     },
     {
       "id": "T8-03",
-      "objetivo": "Auditar texto literal, referencias, enlaces, recursos, controles interactivos, regresión y capturas escritorio/móvil."
+      "objetivo": "Auditar texto literal, referencias, enlaces, recursos, controles interactivos, regresión y capturas escritorio/móvil.",
+      "estado": "pendiente"
     },
     {
       "id": "T8-04",
-      "objetivo": "Resolver incidencias, cerrar control editorial y preparar solicitud de autorización T9."
+      "objetivo": "Resolver incidencias, cerrar control editorial y preparar solicitud de autorización T9.",
+      "estado": "pendiente"
     }
   ],
   "umbrales": {
