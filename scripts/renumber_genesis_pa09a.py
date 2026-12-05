@@ -2,6 +2,7 @@
 """PA-09a: renumeración editorial reproducible de Génesis, sin cambiar el texto."""
 import hashlib,json,re
 from pathlib import Path
+from urllib.parse import urlsplit,unquote
 ROOT=Path(__file__).resolve().parents[1]
 HIST=ROOT/'editorial/t9-genesis-bes2026/release-manifest.json'
 OVERLAY=ROOT/'editorial/pa-09a-genesis/manifest.json'
@@ -59,6 +60,18 @@ def audit(site,expected):
     assert notes==expected,(len(notes),notes)
     assert len(refs)==261 and list(dict.fromkeys(refs))==expected,(len(refs),refs)
     return report
+def translate_external(s,mapping):
+    # The bibliography exposes visible note numbers and deep links.
+    def link(m):
+        tag,label=m.groups()
+        href=attrs(tag)['href'];frag=urlsplit(href).fragment
+        number=re.fullmatch(r'fn(?:ref)?-(\d+)(?:-\d+-\d+)?',frag)
+        assert number,href
+        old=number[1];new=str(mapping[int(old)])
+        tag=ANCHOR.sub(lambda x:x[1]+str(mapping[int(x[2])]),tag)
+        label=re.sub(r'(\bnota\s+)'+old+r'\b',lambda x:x[1]+new,label,flags=re.I)
+        return tag+label+'</a>'
+    return re.sub(r'(<a\b(?=[^>]*href="[^"]+#fn(?:ref)?-\d+[^"]*")[^>]*>)([\s\S]*?)</a>',link,s)
 def apply(site):
     audit(site,OLD)
     changed={}
@@ -74,10 +87,20 @@ def apply(site):
         assert recovered==before,rel
         if before!=after:
             p.write_bytes(after.encode('utf-8'));changed[rel]=sha(p)
-    # Detect note anchors outside the canonical scenes rather than silently breaking them.
-    for p in site.rglob('*.html'):
-        if p.relative_to(site).as_posix() not in SCENES:
-            assert not re.search(r'href="[^"]*#fn(?:ref)?-\d+',p.read_text(encoding='utf-8')),p
+    for p in sorted(site.rglob('*.html')):
+        rel=p.relative_to(site).as_posix()
+        if rel in SCENES:continue
+        before=p.read_bytes().decode('utf-8')
+        after=translate_external(before,MAPPING)
+        assert translate_external(after,{v:k for k,v in MAPPING.items()})==before,rel
+        if after!=before:
+            p.write_bytes(after.encode('utf-8'));changed[rel]=sha(p)
+        for href in re.findall(r'href="([^"]*#fn(?:ref)?-\d+[^"]*)"',after):
+            url=urlsplit(href)
+            if url.scheme or url.netloc:continue
+            dest=(p.parent/unquote(url.path)).resolve()
+            assert dest.relative_to(site.resolve()).as_posix() in SCENES,(rel,href)
+            assert f'id="{url.fragment}"' in dest.read_text(encoding='utf-8'),(rel,href)
     report=audit(site,NEW)
     return changed,report
 def prepare():
@@ -85,7 +108,8 @@ def prepare():
     site=ROOT/'docs'
     assert all(sha(site/p)==d for p,d in base['sha256_sitio'].items()),'Base T9 no coincide'
     changed,report=apply(site)
-    assert len(changed)==31,len(changed)
+    assert len(set(changed)&set(SCENES))==31,len(changed)
+    assert 'bibliografia/index.html' in changed
     assert all(sha(site/p)==changed.get(p,d) for p,d in base['sha256_sitio'].items())
     manifest={'decision':'PA-09a','fecha':'2026-12-05','estado':'candidato_validado','autorizacion':'Renumerar todas las notas de Génesis, realizar controles, publicar y verificar el despliegue.','base_commit':'f98160aef558ba33cbf5ceaf7f4020701968d991','base_manifiesto_sha256':sha(HIST),'notas':260,'llamadas':261,'notas_renumeradas':235,'saltos_eliminados':sorted(GAPS),'equivalencia':MAPPING,'sha256_sitio_modificado':changed,'escenas':report,'control':'Secuencia 1–260; 261 llamadas; anclas, retornos y reversibilidad exacta verificados.'}
     OVERLAY.parent.mkdir(parents=True,exist_ok=True)
