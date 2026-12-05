@@ -506,3 +506,19 @@
 .bib-retired{display:none;font-size:13px;line-height:1.6;margin:0}
 .bib-retired:target{display:block;background:#f5ece8;padding:12px;border:1px solid var(--line);border-radius:8px;scroll-margin-top:100px}
 @media(max-width:650px){.bib-controls{grid-template-columns:1fr;padding:15px}.bib-item{padding:16px 3px}.bib-reference{font-size:15px;padding-left:1.4em;text-indent:-1.4em}.bib-uses{margin-left:1.4em}}
+
+/* PA-09b: formato común de las notas del editor de Génesis. */
+.reader section.genesis-notes{box-sizing:border-box;max-width:1050px;width:100%;margin:42px auto 30px;padding:24px 0 0;border-top:1px solid var(--line);font:16px/1.65 Arial,Helvetica,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.reader section.genesis-notes>h2{font:400 28px/1.2 Georgia,'Times New Roman',serif;margin:0 0 20px;letter-spacing:normal;color:var(--ink)}
+.reader section.genesis-notes>p{font:13px/1.5 Arial,Helvetica,sans-serif;color:var(--muted);margin:0 0 16px}
+.reader section.genesis-notes>ol{list-style:none;padding:0;margin:0;columns:1;counter-reset:none}
+.reader section.genesis-notes>ol>li{display:block;list-style:none;padding:0;margin:0 0 18px;font:16px/1.65 Arial,Helvetica,sans-serif;break-inside:avoid;scroll-margin-top:35px;color:var(--ink)}
+.reader section.genesis-notes>ol>li::marker{content:none}
+.reader section.genesis-notes>ol>li>b{display:block;font:700 16px/1.65 Arial,Helvetica,sans-serif;color:var(--ink);margin:0 0 3px;padding:0}
+.reader section.genesis-notes>ol>li>div{font:inherit;margin:0;padding:0;min-width:0}
+.reader section.genesis-notes>ol>li:target{background:#e9f0e2}
+.reader section.genesis-notes>ol>li a:not(.term):not(.entry-link){text-decoration:underline;text-underline-offset:2px}
+.reader section.genesis-notes>ol>li a[aria-label="Volver al versículo"]{text-decoration:none}
+@media(min-width:851px){.reader section.genesis-notes>ol>li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px}.reader section.genesis-notes>ol>li>b{margin:0}}
+@media(max-width:850px){.reader section.genesis-notes>h2{font-size:25px}}
+@media print{.reader section.genesis-notes>ol{columns:1}.reader section.genesis-notes>ol>li{break-inside:avoid}}
