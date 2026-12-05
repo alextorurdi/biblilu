@@ -46,3 +46,15 @@ Controles estáticos realizados: 46 filas y rutas únicas, 44 transliteraciones,
 ## RT-02 — Apertura
 
 Se inicia con la normalización de los encabezados de las 17 fichas P4 mediante la clase existente `tribe-title-secondary`, conservando las 27 fichas anteriores y las dos remisiones. Se inventariarán los apartados de las 46 páginas. El cuerpo académico y las referencias se mantienen íntegros; la reorganización de secciones no equivalentes y la ampliación de contenido se someterán a revisión editorial. No se modificará el Atlas ni las ventanas modales en esta etapa inicial.
+
+## RT-02b — Decisiones editoriales del 05/12/2026
+
+El editor modifica la estructura normativa: se elimina «Menciones bíblicas» como apartado independiente. Las apariciones y menciones bíblicas se incluyen en «Referencias», siguiendo Caldeos. Esta decisión prevalece sobre el modelo registrado en RT-00. Estructura: introducción, Hechos bíblicos, Identificación, Cultura, Etimología, Referencias, Bibliografía de apoyo, Fichas relacionadas y Artículos relacionados cuando procedan.
+
+- RT-02b.1: aprobado con modificación. Integrar «Origen y descendencia» y «Presencia bíblica» de Edomitas en «Hechos bíblicos», sin subapartados y sin alterar los párrafos.
+- RT-02b.2: aprobado con modificación. Unificar «En la lectura disponible» y «Menciones bíblicas» en «Referencias» y eliminar duplicados. Incorporar las referencias adicionales y los retornos P6 en el mismo apartado; conservar destinos y atributos de enlace. Las referencias amplias y las menciones de versículos concretos que caen dentro de ellas no se consideran duplicados exactos; revisar la eventual consolidación de rangos en RT-05.
+- RT-02b.3: pendiente de decisión. Las únicas fichas con «Controversia» son Amalecitas y Ceneos; se presentan al editor sin modificación del texto.
+- RT-02b.4: aprobado. Redactar los apartados ausentes en RT-03.
+- RT-02b.5: aprobado. Reservar para RT-05 la revisión general de referencias, rangos, bibliografía y enlaces, sin perjuicio de eliminar ahora las duplicaciones exactas generadas por RT-02b.2.
+
+No se publica ni se cierra RT-02 hasta resolver RT-02b.3 y completar los controles correspondientes.
