@@ -49,3 +49,6 @@ La decisión en dos etapas **no equivale a haber importado o publicado el texto*
 
 ## Actualización 04/12/2026
 Etapa I completada y publicada. P0–P9 de Génesis cerradas para la Etapa I. Véase [cierre definitivo](p9-genesis-25-50/cierre-p9-20261204.json). Se mantienen las quince escenas de RVR60; Etapa II no iniciada y expresamente pospuesta.
+
+## Actualización 05/12/2026
+Etapa II (T0–T9) completada. Génesis 1–50 íntegramente en BES 2026 publicado y verificado mediante HTTP y navegador. Véase [cierre definitivo de T9](t9-genesis-bes2026/cierre-t9.json). La edición mixta anterior queda preservada en el commit a9ea8c9.
