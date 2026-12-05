@@ -58,3 +58,9 @@ El editor modifica la estructura normativa: se elimina «Menciones bíblicas» c
 - RT-02b.5: aprobado. Reservar para RT-05 la revisión general de referencias, rangos, bibliografía y enlaces, sin perjuicio de eliminar ahora las duplicaciones exactas generadas por RT-02b.2.
 
 No se publica ni se cierra RT-02 hasta resolver RT-02b.3 y completar los controles correspondientes.
+
+## RT-02b.3 — Decisión e integración
+
+**Aprobada por el editor:** integrar «Controversia» en «Identificación» en Amalecitas y Ceneos. Los párrafos completos se trasladan al final de Identificación, inmediatamente antes de Cultura, sin subapartado ni cambios de redacción, citas o enlaces. Se elimina el encabezado Controversia en ambas fichas.
+
+Commits: `8cb4c10b60b01a04bb8760478522b9280a5c5292` (Amalecitas) y `987d3f506f48c5b1f8f9751fb2c30841296ee381` (Ceneos). Se verifica la reversibilidad exacta del traslado. La comprobación académica de las afirmaciones queda para RT-03. RT-02 sigue abierta hasta su control final; no se publica.
