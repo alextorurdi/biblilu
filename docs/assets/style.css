@@ -527,3 +527,11 @@
    Notes inside a reading column already inherit its margin. */
 .reader main > section.genesis-notes{width:90%}
 @media(max-width:850px){.reader main > section.genesis-notes{width:88%}}
+
+/* PA-09e: retain the common floating navigation at narrow viewport widths. */
+@media(max-width:700px){
+ .scene-float-nav a{min-width:0;white-space:normal;text-align:center}
+ .scene-float-nav a>span:not([aria-hidden=true]){min-width:0;overflow-wrap:anywhere}
+ .scene-float-nav a>span[aria-hidden=true]{flex:none}
+}
+@media(max-width:360px){.scene-float-nav a{gap:4px;padding:7px 5px;font-size:11px}.scene-float-nav a>span[aria-hidden=true]{font-size:16px}}
