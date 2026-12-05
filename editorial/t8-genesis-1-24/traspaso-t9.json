@@ -1,0 +1,25 @@
+{
+  "fase": "T9",
+  "origen": "T8-04",
+  "fecha": "2026-12-05",
+  "estado": "preparada_sin_autorizacion",
+  "base_produccion": "a9ea8c9d0c54f37b19d7d91df71c9bfc48a2e6d0",
+  "rama_candidata": "genesis-transicion-bes2026",
+  "autorizacion_publicacion": false,
+  "criterios": [
+    "Confirmar main idéntica a la base; si cambia, detener y conciliar antes de publicar.",
+    "Regenerar candidato a partir del commit certificado y comprobar todas las huellas SHA-256 del manifiesto.",
+    "Preparar actualización de docs/ y fuentes editoriales de forma coherente; conservar respaldo del commit P9, datos históricos RVR60 y Génesis 25–50.",
+    "Retirar únicamente meta noindex de las quince escenas candidatas y verificar identificación BES, rutas y anclajes. No alterar texto aprobado.",
+    "Repetir controles estáticos y de navegador del paquete de publicación; comprobar versión completa y preservación de las 19 escenas de Gn 25–50.",
+    "Publicar solo previa autorización expresa del editor; comprobar despliegue Pages, estado HTTP y navegación en la web desplegada.",
+    "Registrar commit final, ejecución de despliegue, verificación y respaldo para reversión."
+  ],
+  "reservas": [
+    "La auditoría local no verifica todas las URL externas.",
+    "Interacción comprobada por escenas y casos seleccionados; revisión visual de 38 capturas, no todas las posiciones de lectura.",
+    "La referencia SAHD de abrevadero sigue marcada como trabajo en desarrollo.",
+    "Conservar las reservas documentales del cierre T7."
+  ],
+  "publicacion": false
+}
