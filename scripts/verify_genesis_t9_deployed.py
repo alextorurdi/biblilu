@@ -14,6 +14,10 @@ manifest=dict(m['sha256_sitio'])
 from renumber_genesis_pa09a import OVERLAY,NEW
 correction=json.loads(OVERLAY.read_text(encoding='utf-8')) if OVERLAY.is_file() else None
 if correction:manifest.update(correction['sha256_sitio_modificado'])
+from unify_genesis_notes_pa09b import OVERLAY as VISUAL
+from check_genesis_notes_pa09b_visual import check_visual
+visual=json.loads(VISUAL.read_text(encoding='utf-8')) if VISUAL.is_file() else None
+if visual:manifest.update(visual['sha256_sitio_modificado'])
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -22,6 +26,7 @@ def fetch(path):
             return {'ruta':path,'status':r.status,'sha256':digest,'coincide':r.status==200 and digest==manifest[path]}
     except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
 sentinels=['index.html','genesis/index.html','genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','genesis/50/index.html','assets/entries.json','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html']
+if visual:sentinels+=['assets/style.css','genesis/25-19/index.html']
 for attempt in range(24):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:r=list(pool.map(fetch,sentinels))
     if all(x['coincide'] for x in r):break
@@ -55,7 +60,7 @@ with sync_playwright() as pw:
         errors=[];http=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.on('response',lambda r:http.append({'url':r.url,'status':r.status}) if r.url.startswith(base) and r.status>=400 else None)
-        verses=[];notes=[]
+        verses=[];notes=[];visual_rows=[]
         for path in ['genesis/'+r+'/index.html' for r in routes]+extras:
             r=page.goto(base+path+'?t9='+manifest[path][:16],wait_until='load',timeout=30000)
             assert r.status==200,path
@@ -65,11 +70,16 @@ with sync_playwright() as pw:
                 assert not page.locator('meta[name=robots][content*=noindex]').count(),path
                 verses+=page.locator('[id^="gn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^gn-\\d+-\\d+$/.test(x))")
                 notes+=page.locator('li[id^="fn-"]').evaluate_all("(a)=>a.map(x=>x.id).filter(x=>/^fn-\\d+$/.test(x))")
+                if visual:visual_rows.append(check_visual(page,path,OUT))
             ims=page.locator('img[src]').evaluate_all("""async nodes=>{for(const im of nodes)im.loading='eager';return Promise.all(nodes.map(async im=>{try{await im.decode()}catch{}return [im.getAttribute('src'),im.naturalWidth>0]}))}""")
             assert all(x[1] for x in ims),(path,[x for x in ims if not x[1]])
             if path in ('genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html'):page.screenshot(path=str(OUT/(str(w)+'-'+path.replace('/','-')+'.png')),animations='disabled')
         assert len(verses)==len(set(verses))==1533,(w,len(verses))
         assert len(notes)==len(set(notes))==260,(w,len(notes))
+        if visual:
+            assert len(visual_rows)==34 and sum(x['notas'] for x in visual_rows)==260
+            sigs=[x['estilo'] for x in visual_rows if x['notas']]
+            assert len(sigs)==33 and all(x==sigs[0] for x in sigs),(w,sigs)
         if correction:
             assert notes==[f'fn-{n}' for n in NEW],(w,notes)
             # Check every call and destination in the actual rendered pages.
@@ -106,6 +116,7 @@ with sync_playwright() as pw:
         page.wait_for_function("document.querySelector('#map-select option') && document.querySelectorAll('#map-select option').length===26 && document.querySelector('#map-status').textContent.includes('Ararat')")
         assert not errors and not http,(errors,http)
         browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
+        if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
