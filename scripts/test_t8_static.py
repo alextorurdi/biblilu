@@ -97,6 +97,25 @@ for f in patch['fichas']:
 for p in pages:
     if p.startswith('articulos/') and p.count('/')==2:
         if 'Próximamente' in pages[p].get_text():tot['article_placeholders']+=1
+# Verify exact approved additions, not merely the headings.
+for f in load(OUT/'integracion-pa08.json'):
+    id=f['id'];d=pages['apendices/'+id+'/index.html'];body=d.select_one('.entry-body')
+    if entries[id]['body']!=f['definitivo']:errors.append({'kind':'PA08_catalog','id':id})
+    for heading in f['secciones']:
+        hs=[h for h in body.select('h2') if h.get_text(strip=True)==heading]
+        if len(hs)!=1:errors.append({'kind':'PA08_heading','id':id,'heading':heading});continue
+        proposed=next(x for x in load(ROOT/'editorial/t8-genesis-1-24/propuestas-completar-objetos.json')['propuestas'] if x['ficha']==id)['secciones'][heading]
+        got=[]
+        for p in hs[0].next_siblings:
+            if getattr(p,'name',None)=='h2':break
+            if getattr(p,'name',None)=='p':got.append(p.get_text())
+        if got!=proposed:errors.append({'kind':'PA08_text','id':id,'heading':heading,'got':got})
+        else:tot['pa08_sections']+=1
+    for a in body.select('a[href*="bibliografia/index.html#"]'):
+        anchor=a['href'].split('#')[-1]
+        bib=pages['bibliografia/index.html'].select_one('#'+anchor)
+        if not bib or not bib.select_one('a[href="../apendices/'+id+'/index.html"]'):errors.append({'kind':'PA08_bib_return','id':id,'anchor':anchor})
+    tot['pa08_cards']+=1
 report={'fase':'T8','lote':'T8-03','baseline':{'pages':len(base),**bc,'issues':len(bi)},'candidate':{'pages':len(pages),**cc,'issues':len(ci)},'new_link_issues':new,'baseline_issues_remaining':len(ci)-len(new),'checks':dict(tot),'errors':errors,'publicacion':False}
 write(OUT/'auditoria-estatica.json',report)
 print(json.dumps({**report,'new_link_issues':new[:35],'errors':errors[:35],'new_link_issue_count':len(new),'error_count':len(errors)},ensure_ascii=False))
