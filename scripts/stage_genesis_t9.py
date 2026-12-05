@@ -8,6 +8,7 @@ from renumber_genesis_pa09a import OVERLAY,apply as apply_pa09a,audit as audit_p
 from unify_genesis_notes_pa09b import OVERLAY as VISUAL,apply as apply_pa09b
 from remove_genesis_note_prefixes_pa09c import OVERLAY as PREFIXES,apply as apply_pa09c
 from fix_genesis_note_margins_pa09d import OVERLAY as MARGINS,apply as apply_pa09d
+from restore_genesis_float_nav_pa09e import OVERLAY as NAVIGATION,apply as apply_pa09e,check as check_pa09e
 def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def inv(root):return {p.relative_to(root).as_posix():sha(p) for p in sorted(root.rglob('*')) if p.is_file()}
@@ -37,9 +38,15 @@ def regenerate(check=False):
         margins=json.loads(MARGINS.read_text(encoding='utf-8'))
         assert prefixes and margins['base_pa09c_sha256']==sha(PREFIXES)
         expected.update(margins['sha256_sitio_modificado'])
+    navigation=None
+    if NAVIGATION.is_file():
+        navigation=json.loads(NAVIGATION.read_text(encoding='utf-8'))
+        assert margins and navigation['base_pa09d_sha256']==sha(MARGINS)
+        expected.update(navigation['sha256_sitio_modificado'])
     if check:
         assert inv(ROOT/'docs')==expected,'docs/ no coincide con el manifiesto vigente'
         if correction:audit_pa09a(ROOT/'docs',NEW)
+        if navigation:assert check_pa09e(ROOT/'docs')==navigation['escenas']
     else:
         # Keep the immutable T8 source and historical P9 base. Never run the old P9
         # generator against the new live data or regenerate from mixed-version docs.
@@ -66,6 +73,9 @@ def regenerate(check=False):
                 if margins:
                     hashes=apply_pa09d(site)
                     assert hashes==margins['sha256_sitio_modificado']
+                if navigation:
+                    hashes,report,restored=apply_pa09e(site)
+                    assert hashes==navigation['sha256_sitio_modificado'] and report==navigation['escenas'] and restored==navigation['restauradas']
                 assert inv(site)==expected,'Reconstrucción no coincide con edición vigente'
                 shutil.copytree(site,ROOT/'docs',dirs_exist_ok=True)
                 assert inv(ROOT/'docs')==expected
