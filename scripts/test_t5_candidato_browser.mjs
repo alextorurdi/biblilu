@@ -9,7 +9,8 @@ import http from 'node:http';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const draft=path.join(root,'editorial/t5-genesis-1-24/candidato/borradores'),out=path.join(root,'build/t5-browser');
+const t6=process.env.BIBLILU_T6==='1';
+const draft=path.join(root,'editorial/t5-genesis-1-24/candidato/borradores'),out=path.join(root,t6?'build/t6-browser':'build/t5-browser');
 await fs.mkdir(out,{recursive:true});
 const load=async p=>JSON.parse(await fs.readFile(path.join(root,p),'utf8'));
 const source=await load('data/genesis_1_24_bes.json'), fmt=await load('data/genesis_1_24_bes_formato.json');
@@ -20,13 +21,14 @@ const layer=await load('editorial/t3-genesis-1-24/control-cobertura-y-capa-provi
 const expectedLinks=new Map(layer.enlaces_propuestos.map(l=>[l.ref+'|'+l.inicio+'|'+l.id,l]));
 assert.equal(expectedLinks.size,1203);
 const resourcePlan=await load('editorial/t5-genesis-1-24/plan-insercion-recursos.json');
+const approvedNotes=t6?(await load('editorial/t6-genesis-1-24/plan-revision-notas.json')).notas:[];
 const profile=await fs.mkdtemp(path.join(os.tmpdir(),'t2-chrome-'));
 const chrome=['google-chrome','google-chrome-stable','chromium','chromium-browser'].find(x=>{try{execFileSync('which',[x],{stdio:'ignore'});return true}catch{return false}});
 if(!chrome)throw Error('No se encontró Chrome/Chromium instalado');
 const proc=spawn(chrome,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--remote-debugging-port=9222','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const base='http://127.0.0.1:9222';
-const report={fase:'T5',alcance:'maquetas T5; control DOM, imágenes, paneles, destinos locales y viewport; no aprobación visual humana',browser:chrome,viewports:{},errors:[]};
+const report={fase:t6?'T6':'T5',alcance:'maquetas T5; control DOM, imágenes, paneles, destinos locales y viewport; no aprobación visual humana',browser:chrome,viewports:{},errors:[]};
 const ck=(ok,msg)=>{if(!ok)report.errors.push(msg)};
 let ws;
 try{
@@ -62,11 +64,19 @@ try{
     const badDash=dashes.filter(x=>{if(x.previousElementSibling?.classList.contains('p2-dialogue-break'))return false;const v=x.closest('.verse-inline');if(!v)return true;const t=v.querySelector('.bes-text');if(t?.textContent?.trim().startsWith('—'))return false;if(v.previousElementSibling?.classList.contains('p2-inline-narrator-mark')||v.querySelector('.p2-inline-narrator-mark'))return false;return true}).map(x=>x.closest('.verse-inline')?.id);
     const noTarget=[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash);
     const entityLinks=[...document.querySelectorAll('a.entry-link')].map(a=>{const b=a.cloneNode(true);b.querySelectorAll('[data-source-char]').forEach(x=>x.replaceWith(document.createTextNode(x.dataset.sourceChar)));return {key:a.dataset.ref+'|'+a.dataset.inicio+'|'+a.dataset.entry,text:b.textContent,nested:!!a.querySelector('a'),id:a.dataset.entry,href:a.getAttribute('href'),ref:a.closest('.verse-inline')?.id}});
-    return {figures,sidebarVisible,panelTest,entityLinks,ids,verses,badDash,noTarget,width:document.documentElement.scrollWidth,noteRefs:ids.filter(x=>/^fnref-\d+$/.test(x)).length,notes:ids.filter(x=>/^fn-\d+$/.test(x)).length,legacy:ids.filter(x=>/^v\d+(?:-\d+)?$/.test(x)).length,paragraphs:document.querySelectorAll('.prose-paragraph').length,cuts:document.querySelectorAll('.resource-slot').length,dashes:dashes.length,incisos:document.querySelectorAll('.p2-inline-narrator-mark').length,otherHrefs:[...document.querySelectorAll('a[href]:not([href^="#"])')].map(a=>a.getAttribute('href')),cases:{response:document.querySelectorAll('#gn-18-15 .speech .divine').length,prayer:document.querySelectorAll('#gn-24-12 .thought').length,prayerDash:document.querySelectorAll('#gn-24-12 .p2-spoken-dash').length,quote:document.querySelectorAll('#gn-24-7 .speech .divine').length}};
+    const noteCheck={visible:[...document.querySelectorAll('.notes li[id^="fn-"]')].map(e=>({id:Number(e.id.slice(3)),text:e.textContent,number:e.getAttribute('value'),returnLink:!!e.querySelector('a[href="#fnref-'+e.id.slice(3)+'"]')})),markers:[...document.querySelectorAll('sup.fn-marker a[id^="fnref-"]')].map(e=>({id:Number(e.id.slice(6)),ref:e.closest('.verse-inline')?.id})),retired:[...document.querySelectorAll('.legacy-note-anchor')].map(e=>({id:e.id,ref:e.closest('.verse-inline')?.id,text:e.textContent})),door:document.querySelector('#fn-150 a[data-entry="objetos/puerta"]')?.getAttribute('href'),italic:document.querySelector('#fn-150 em')?.textContent};
+    return {noteCheck,figures,sidebarVisible,panelTest,entityLinks,ids,verses,badDash,noTarget,width:document.documentElement.scrollWidth,noteRefs:ids.filter(x=>/^fnref-\d+$/.test(x)).length,notes:ids.filter(x=>/^fn-\d+$/.test(x)).length,legacy:ids.filter(x=>/^v\d+(?:-\d+)?$/.test(x)).length,paragraphs:document.querySelectorAll('.prose-paragraph').length,cuts:document.querySelectorAll('.resource-slot').length,dashes:dashes.length,incisos:document.querySelectorAll('.p2-inline-narrator-mark').length,otherHrefs:[...document.querySelectorAll('a[href]:not([href^="#"])')].map(a=>a.getAttribute('href')),cases:{response:document.querySelectorAll('#gn-18-15 .speech .divine').length,prayer:document.querySelectorAll('#gn-24-12 .thought').length,prayerDash:document.querySelectorAll('#gn-24-12 .p2-spoken-dash').length,quote:document.querySelectorAll('#gn-24-7 .speech .divine').length}};
     })();
    });
    const plan=resourcePlan.recursos.filter(x=>x.escena===i);const keys=new Set(r.figures.map(x=>x.asset));ck(keys.size===plan.length&&plan.every(x=>keys.has(x.asset)),label+' escena '+i+' cobertura recursos');ck(r.figures.every(x=>x.ok&&x.alt),label+' escena '+i+' imagen no cargada o sin alt');for(const fig of r.figures){const ex=plan.find(x=>x.asset===fig.asset);ck(!!ex&&fig.after===ex.despues&&path.resolve(path.dirname(file),decodeURIComponent(fig.src))===path.resolve(root,ex.fuente),label+' recurso '+fig.asset+' ruta o posición');}ck(r.sidebarVisible===(label==='escritorio')&&r.panelTest,label+' panel lateral '+i);
    ck(r.ids.length===new Set(r.ids).size,label+' escena '+i+' IDs duplicados');
+   if(t6){const exp=approvedNotes.filter(n=>n.escena===i),visible=exp.filter(n=>n.decision_T6!=='retirar'),retired=exp.filter(n=>n.decision_T6==='retirar');const nc=r.noteCheck;
+    ck(nc.visible.length===visible.length&&nc.markers.length===visible.length,label+' escena '+i+' notas visibles');
+    for(const n of visible){const a=nc.visible.find(x=>x.id===n.id),m=nc.markers.find(x=>x.id===n.id);ck(!!a&&a.number===String(n.id)&&a.returnLink&&!!m&&m.ref==='gn-'+n.ref.replace(':','-'),label+' nota '+n.id+' numeración/retorno/referencia');}
+    ck(nc.retired.length===retired.length*2,label+' escena '+i+' anclas retiradas');
+    for(const n of retired)for(const id of ['fn-'+n.id,'fnref-'+n.id])ck(nc.retired.some(a=>a.id===id&&a.ref==='gn-'+n.ref.replace(':','-')&&a.text===''),label+' ancla retirada '+id);
+    if(i===15)ck(nc.door?.endsWith('objetos/puerta/index.html')&&nc.italic==='posean tus descendientes la puerta de sus enemigos',label+' nota 150 cursiva y ficha');
+   }
    ck(r.width<=width+1,label+' escena '+i+' overflow '+r.width);
    ck(!r.badDash.length,label+' escena '+i+' rayas sin salto o inciso '+r.badDash.join(','));
    ck(!r.noTarget.length,label+' escena '+i+' ancla ausente '+r.noTarget.join(','));
@@ -86,7 +96,7 @@ try{
   totals.recursos=resourcePlan.recursos.length;
   ck(seen.size===659&&[...expected.keys()].every(k=>seen.has(k)),label+' cobertura');
   for(const [k,v] of Object.entries({versiculos:659,exactos:659,anclas_historicas:114,notas:153,destinos_notas:153,parrafos:307,cortes:47,rayas:185,href_sin_destino:0}))ck(totals[k]===v,label+' '+k+'='+totals[k]+' esperado '+v);
-  report.viewports[label]={totales:totals,escenas:per};
+  if(t6){totals.notas_visibles=149;totals.notas_retiradas=4;}report.viewports[label]={totales:totals,escenas:per};
  }
  const navigate=async (url,fn)=>{await call('Page.navigate',{url});for(let i=0;i<120;i++){try{if(await evaluate(fn))return true}catch{}await sleep(50)}return false};
  await call('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
