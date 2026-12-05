@@ -1,0 +1,3442 @@
+{
+  "fase": "T6",
+  "fecha": "2026-12-05",
+  "estado": "revision_completa_propuestas_pendientes",
+  "fuentes": [
+    {
+      "path": "editorial/t4-genesis-1-24/consolidacion-candidata.json",
+      "sha": "4eb168f2abe962adb569b2181399718b60ce7c3f"
+    },
+    {
+      "path": "editorial/t4-genesis-1-24/candidato/entries.json",
+      "sha": "58016a3f94d1543528726f0e93aa159e10497e3a"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "editorial/t3-genesis-1-24/control-cobertura-y-capa-provisional.json",
+      "sha": "1318d5948813e7da3b7f9b9dd67558ecced75963"
+    }
+  ],
+  "totales": {
+    "referencias": 172,
+    "fichas": 97,
+    "conservar_contexto": 44,
+    "conservar_intervalo_o_lista": 113,
+    "reparar_truncamiento_indice": 9,
+    "corregir_cita_erronea": 5,
+    "retirar_referencia_ajena": 1
+  },
+  "criterio": "Conservar referencias contextuales y rangos legítimos; no fabricar enlaces literales. Recuperar citas completas del cuerpo original y separar correcciones sustantivas. No modificar producción.",
+  "decisiones": [
+    {
+      "id": "PA-06a",
+      "accion": "reparar_truncamientos_de_indice",
+      "registros": 9
+    },
+    {
+      "id": "PA-06b",
+      "accion": "corregir_citas_erroneas_en_cuerpo_e_indice",
+      "registros": 5
+    },
+    {
+      "id": "PA-06c",
+      "accion": "depurar_bloque_final_copiado_en_Cain",
+      "registros": 1,
+      "propuesta": "Sustituir el bloque final copiado de Adán por Gn 4:1-25; conservar referencias específicas de los hechos, y no atribuir a Caín Rom 5:12-14 ni 1 Co 15:22."
+    }
+  ],
+  "referencias": [
+    {
+      "id": "materiales/agua",
+      "referencia_original": "Gn 6:17",
+      "versiculos_BES_1_24": [
+        "6:17"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 6:17"
+      ],
+      "motivo": "El diluvio implica agua, aunque BES no emplea el sustantivo."
+    },
+    {
+      "id": "materiales/gofer",
+      "referencia_original": "Gn 6:15-22",
+      "versiculos_BES_1_24": [
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20",
+        "6:21",
+        "6:22"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 6:15-22"
+      ],
+      "motivo": "Contexto de construcción del arca, no menciones adicionales de gofer."
+    },
+    {
+      "id": "materiales/oro",
+      "referencia_original": "Gn 2:11-12",
+      "versiculos_BES_1_24": [
+        "2:11",
+        "2:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "2:11",
+        "2:12"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 2:11-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "materiales/sangre",
+      "referencia_original": "Gn 9:6",
+      "versiculos_BES_1_24": [
+        "9:6"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 9:6"
+      ],
+      "motivo": "Derramamiento de sangre en el hebreo; BES expresa homicidio sin el sustantivo."
+    },
+    {
+      "id": "medidas/codo",
+      "referencia_original": "Gn 6:15-16",
+      "versiculos_BES_1_24": [
+        "6:15",
+        "6:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "6:15",
+        "6:16"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 6:15-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "medidas/siclo",
+      "referencia_original": "Gn 23:15-16",
+      "versiculos_BES_1_24": [
+        "23:15",
+        "23:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "23:15",
+        "23:16"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 23:15-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/altar",
+      "referencia_original": "Gn 12:7-8",
+      "versiculos_BES_1_24": [
+        "12:7",
+        "12:8"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "12:7",
+        "12:8"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 12:7-8"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/altar",
+      "referencia_original": "Gn 13:4, 18",
+      "versiculos_BES_1_24": [
+        "13:4",
+        "13:18"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "13:4",
+        "13:18"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 13:4, 18"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/altar",
+      "referencia_original": "Gn 22:9-13",
+      "versiculos_BES_1_24": [
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:12",
+        "22:13"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "22:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 22:9-13"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "referencia_original": "Gn 6:13-22",
+      "versiculos_BES_1_24": [
+        "6:13",
+        "6:14",
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20",
+        "6:21",
+        "6:22"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "6:14",
+        "6:16",
+        "6:18",
+        "6:19"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 6:13-22"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "referencia_original": "Gn 7:1-24",
+      "versiculos_BES_1_24": [
+        "7:1",
+        "7:2",
+        "7:3",
+        "7:4",
+        "7:5",
+        "7:6",
+        "7:7",
+        "7:8",
+        "7:9",
+        "7:10",
+        "7:11",
+        "7:12",
+        "7:13",
+        "7:14",
+        "7:15",
+        "7:16",
+        "7:17",
+        "7:18",
+        "7:19",
+        "7:20",
+        "7:21",
+        "7:22",
+        "7:23",
+        "7:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "7:1",
+        "7:7",
+        "7:9",
+        "7:13",
+        "7:15",
+        "7:16",
+        "7:17",
+        "7:18",
+        "7:23"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 7:1-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "referencia_original": "Gn 8:1-19",
+      "versiculos_BES_1_24": [
+        "8:1",
+        "8:2",
+        "8:3",
+        "8:4",
+        "8:5",
+        "8:6",
+        "8:7",
+        "8:8",
+        "8:9",
+        "8:10",
+        "8:11",
+        "8:12",
+        "8:13",
+        "8:14",
+        "8:15",
+        "8:16",
+        "8:17",
+        "8:18",
+        "8:19"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "8:1",
+        "8:4",
+        "8:6",
+        "8:9",
+        "8:13",
+        "8:16",
+        "8:19"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 8:1-19"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "referencia_original": "Gn 9:1",
+      "versiculos_BES_1_24": [
+        "9:1"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 9:1"
+      ],
+      "motivo": "Contexto posterior al desembarco."
+    },
+    {
+      "id": "objetos/arco-iris",
+      "referencia_original": "Gn 9:12-17",
+      "versiculos_BES_1_24": [
+        "9:12",
+        "9:13",
+        "9:14",
+        "9:15",
+        "9:16",
+        "9:17"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:13",
+        "9:14",
+        "9:16"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:12-17"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/arco-y-flechas",
+      "referencia_original": "Gn 21:20",
+      "versiculos_BES_1_24": [
+        "21:20"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 21:20"
+      ],
+      "motivo": "Arquero implica uso de arco."
+    },
+    {
+      "id": "objetos/espada-encendida",
+      "referencia_original": "Gn 3:22-24",
+      "versiculos_BES_1_24": [
+        "3:22",
+        "3:23",
+        "3:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "3:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 3:22-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/pozo",
+      "referencia_original": "Gn 16:14",
+      "versiculos_BES_1_24": [
+        "16:14"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 16:14"
+      ],
+      "motivo": "Beer-lahai-roi, denominado fuente por BES."
+    },
+    {
+      "id": "objetos/pozo",
+      "referencia_original": "Gn 24:62",
+      "versiculos_BES_1_24": [
+        "24:62"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 24:62"
+      ],
+      "motivo": "Beer-lahai-roi, sin sustantivo pozo en BES."
+    },
+    {
+      "id": "objetos/tienda",
+      "referencia_original": "Gn 13:3, 18",
+      "versiculos_BES_1_24": [
+        "13:3",
+        "13:18"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "13:3",
+        "13:18"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 13:3, 18"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/tienda",
+      "referencia_original": "Gn 18:1-10",
+      "versiculos_BES_1_24": [
+        "18:1",
+        "18:2",
+        "18:3",
+        "18:4",
+        "18:5",
+        "18:6",
+        "18:7",
+        "18:8",
+        "18:9",
+        "18:10"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "18:1",
+        "18:2",
+        "18:6",
+        "18:9",
+        "18:10"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 18:1-10"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "referencia_original": "Gn 10:10",
+      "versiculos_BES_1_24": [
+        "10:10"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 10:10"
+      ],
+      "motivo": "Babel como lugar del reino de Nimrod, antecedente del episodio."
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "referencia_original": "Gn 11:1-9",
+      "versiculos_BES_1_24": [
+        "11:1",
+        "11:2",
+        "11:3",
+        "11:4",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:8",
+        "11:9"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:4",
+        "11:5"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:1-9"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "referencia_original": "Gn 12:2",
+      "versiculos_BES_1_24": [
+        "12:2"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 12:2"
+      ],
+      "motivo": "Paralelo literario entre hacerse un nombre y la promesa a Abram; explicado en ficha."
+    },
+    {
+      "id": "onomastico/abel",
+      "referencia_original": "Gn 4:5",
+      "versiculos_BES_1_24": [
+        "4:5"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:5"
+      ],
+      "motivo": "Contexto de ofrenda y reacción de Caín."
+    },
+    {
+      "id": "onomastico/abimael",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/abimelec",
+      "referencia_original": "Gn 20:1-18",
+      "versiculos_BES_1_24": [
+        "20:1",
+        "20:2",
+        "20:3",
+        "20:4",
+        "20:5",
+        "20:6",
+        "20:7",
+        "20:8",
+        "20:9",
+        "20:10",
+        "20:11",
+        "20:12",
+        "20:13",
+        "20:14",
+        "20:15",
+        "20:16",
+        "20:17",
+        "20:18"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "20:2",
+        "20:3",
+        "20:4",
+        "20:8",
+        "20:9",
+        "20:14",
+        "20:15",
+        "20:17",
+        "20:18"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 20:1-18"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/abimelec",
+      "referencia_original": "Gn 21:22-34",
+      "versiculos_BES_1_24": [
+        "21:22",
+        "21:23",
+        "21:24",
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:28",
+        "21:29",
+        "21:30",
+        "21:31",
+        "21:32",
+        "21:33",
+        "21:34"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "21:22",
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:29",
+        "21:32"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 21:22-34"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/abraham",
+      "referencia_original": "Gn 11:32",
+      "versiculos_BES_1_24": [
+        "11:32"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 11:32"
+      ],
+      "motivo": "Cronología de Taré utilizada en reconstrucción del nacimiento de Abram."
+    },
+    {
+      "id": "onomastico/abraham",
+      "referencia_original": "Gn 12:1-9",
+      "versiculos_BES_1_24": [
+        "12:1",
+        "12:2",
+        "12:3",
+        "12:4",
+        "12:5",
+        "12:6",
+        "12:7",
+        "12:8",
+        "12:9"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "12:1",
+        "12:4",
+        "12:5",
+        "12:6",
+        "12:7",
+        "12:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 12:1-9"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/abraham",
+      "referencia_original": "Gn 18:16-33",
+      "versiculos_BES_1_24": [
+        "18:16",
+        "18:17",
+        "18:18",
+        "18:19",
+        "18:20",
+        "18:21",
+        "18:22",
+        "18:23",
+        "18:24",
+        "18:25",
+        "18:26",
+        "18:27",
+        "18:28",
+        "18:29",
+        "18:30",
+        "18:31",
+        "18:32",
+        "18:33"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "18:16",
+        "18:17",
+        "18:18",
+        "18:19",
+        "18:22",
+        "18:23",
+        "18:27",
+        "18:29",
+        "18:30",
+        "18:31",
+        "18:32",
+        "18:33"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 18:16-33"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/abraham",
+      "referencia_original": "Gn 11:26-25",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 11:26-25:10"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "). (Gn 11:26-25:10"
+      ]
+    },
+    {
+      "id": "onomastico/ada",
+      "referencia_original": "Gn 4:21",
+      "versiculos_BES_1_24": [
+        "4:21"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:21"
+      ],
+      "motivo": "Nacimiento de Jubal, hijo de Ada por contexto."
+    },
+    {
+      "id": "onomastico/ada",
+      "referencia_original": "Gn 4:19-21",
+      "versiculos_BES_1_24": [
+        "4:19",
+        "4:20",
+        "4:21"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "4:19",
+        "4:20"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 4:19-21"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 2:7",
+      "versiculos_BES_1_24": [
+        "2:7"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:7"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 2:8",
+      "versiculos_BES_1_24": [
+        "2:8"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:8"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 2:19",
+      "versiculos_BES_1_24": [
+        "2:19"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:19"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 3:6",
+      "versiculos_BES_1_24": [
+        "3:6"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:6"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 3:23",
+      "versiculos_BES_1_24": [
+        "3:23"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:23"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/adan",
+      "referencia_original": "Gn 1:26-30",
+      "versiculos_BES_1_24": [
+        "1:26",
+        "1:27",
+        "1:28",
+        "1:29",
+        "1:30"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 1:26-30"
+      ],
+      "motivo": "Contexto de creación de la humanidad; no nombre propio."
+    },
+    {
+      "id": "onomastico/adoram",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:27"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/agar",
+      "referencia_original": "Gn 16:1-4",
+      "versiculos_BES_1_24": [
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:4"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "16:1",
+        "16:3",
+        "16:4"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 16:1-4"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/agar",
+      "referencia_original": "Gn 16:6-12",
+      "versiculos_BES_1_24": [
+        "16:6",
+        "16:7",
+        "16:8",
+        "16:9",
+        "16:10",
+        "16:11",
+        "16:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "16:6",
+        "16:7",
+        "16:8"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 16:6-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/agar",
+      "referencia_original": "Gn 21:14-21",
+      "versiculos_BES_1_24": [
+        "21:14",
+        "21:15",
+        "21:16",
+        "21:17",
+        "21:18",
+        "21:19",
+        "21:20",
+        "21:21"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "21:14",
+        "21:15",
+        "21:17"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 21:14-21"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/almodad",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/amrafael",
+      "referencia_original": "Gn 14:1-16",
+      "versiculos_BES_1_24": [
+        "14:1",
+        "14:2",
+        "14:3",
+        "14:4",
+        "14:5",
+        "14:6",
+        "14:7",
+        "14:8",
+        "14:9",
+        "14:10",
+        "14:11",
+        "14:12",
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:1",
+        "14:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:1-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/anamim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:13"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/aner",
+      "referencia_original": "Gn 14:13-24",
+      "versiculos_BES_1_24": [
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16",
+        "14:17",
+        "14:18",
+        "14:19",
+        "14:20",
+        "14:21",
+        "14:22",
+        "14:23",
+        "14:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:13",
+        "14:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:13-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/aram-i",
+      "referencia_original": "Gn 24:10",
+      "versiculos_BES_1_24": [
+        "24:10"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 24:10"
+      ],
+      "motivo": "Aram-Naharaim en hebreo; BES traduce Mesopotamia. Referencia geográfica, no mención del personaje."
+    },
+    {
+      "id": "onomastico/aram-i",
+      "referencia_original": "Gn 10:22-23",
+      "versiculos_BES_1_24": [
+        "10:22",
+        "10:23"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:22",
+        "10:23"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:22-23"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/arfaxad",
+      "referencia_original": "Gn 10:22-24",
+      "versiculos_BES_1_24": [
+        "10:22",
+        "10:23",
+        "10:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:22",
+        "10:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:22-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/asur",
+      "referencia_original": "Gn 10:11",
+      "versiculos_BES_1_24": [
+        "10:11"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 10:11"
+      ],
+      "motivo": "BES lee Asiria como destino de Nimrod; alternativa histórica explicada en nota 71."
+    },
+    {
+      "id": "onomastico/ben-ammi",
+      "referencia_original": "Gn 19:30-38",
+      "versiculos_BES_1_24": [
+        "19:30",
+        "19:31",
+        "19:32",
+        "19:33",
+        "19:34",
+        "19:35",
+        "19:36",
+        "19:37",
+        "19:38"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "19:38"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 19:30-38"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/betuel",
+      "referencia_original": "Gn 22:22-23, 24",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 22:22-23",
+        "Gn 24:15"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        " significa \"morada de Dios\". (Gn 22:22-23, 24:15"
+      ]
+    },
+    {
+      "id": "onomastico/caftorim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:14"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cain",
+      "referencia_original": "Gn 4:4-5",
+      "versiculos_BES_1_24": [
+        "4:4",
+        "4:5"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "4:5"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 4:4-5"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cain",
+      "referencia_original": "Gn 4:12",
+      "versiculos_BES_1_24": [
+        "4:12"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:12"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/cain",
+      "referencia_original": "Gn 4:19",
+      "versiculos_BES_1_24": [
+        "4:19"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "corregir_cita_erronea",
+      "propuesta": [
+        "Gn 4:17"
+      ],
+      "motivo": "La fundación de la ciudad de Enoc se narra en 4:17; 4:19 trata de Lamec."
+    },
+    {
+      "id": "onomastico/cain",
+      "referencia_original": "Gn 1:26-30",
+      "versiculos_BES_1_24": [
+        "1:26",
+        "1:27",
+        "1:28",
+        "1:29",
+        "1:30"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "retirar_referencia_ajena",
+      "propuesta": [],
+      "motivo": "Contexto de creación de la humanidad; no trata de Caín. El bloque final de referencias de su ficha coincide con el de Adán; revisar como copia accidental."
+    },
+    {
+      "id": "onomastico/cainan",
+      "referencia_original": "Gn 5:9-12",
+      "versiculos_BES_1_24": [
+        "5:9",
+        "5:10",
+        "5:11",
+        "5:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:9",
+        "5:10",
+        "5:12"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:9-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cam",
+      "referencia_original": "Gn 9:20-27",
+      "versiculos_BES_1_24": [
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:22"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:20-27"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cam",
+      "referencia_original": "Gn 5:32, 6",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 5:32",
+        "Gn 6:10"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "Noé y hermano de Sem y Jafet (Gn 5:32",
+        " tiene una etimología clara. (Gn 5:32, 6:10, 9:18-27, 10:6-20"
+      ]
+    },
+    {
+      "id": "onomastico/canaan",
+      "referencia_original": "Gn 10:15-16",
+      "versiculos_BES_1_24": [
+        "10:15",
+        "10:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:15"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:15-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/canaan",
+      "referencia_original": "Gn 9:20-25",
+      "versiculos_BES_1_24": [
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:22",
+        "9:25"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:20-25"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/canaan",
+      "referencia_original": "Gn 9:18-27",
+      "versiculos_BES_1_24": [
+        "9:18",
+        "9:19",
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:18",
+        "9:22",
+        "9:25",
+        "9:26",
+        "9:27"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:18-27"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/casluhim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:14"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cus",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7",
+        "10:8"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/cus",
+      "referencia_original": "Gn 10:7-8",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7",
+        "10:8"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-8"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/dedan",
+      "referencia_original": "Gn 10:8",
+      "versiculos_BES_1_24": [
+        "10:8"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "corregir_cita_erronea",
+      "propuesta": [
+        "Gn 10:7"
+      ],
+      "motivo": "Dedán, hijo de Raama, se nombra en 10:7."
+    },
+    {
+      "id": "onomastico/dicla",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:27"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/efron",
+      "referencia_original": "Gn 23:8-20",
+      "versiculos_BES_1_24": [
+        "23:8",
+        "23:9",
+        "23:10",
+        "23:11",
+        "23:12",
+        "23:13",
+        "23:14",
+        "23:15",
+        "23:16",
+        "23:17",
+        "23:18",
+        "23:19",
+        "23:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "23:8",
+        "23:10",
+        "23:13",
+        "23:14",
+        "23:16",
+        "23:17"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 23:8-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/eliezer",
+      "referencia_original": "Gn 15:2-3",
+      "versiculos_BES_1_24": [
+        "15:2",
+        "15:3"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "15:2"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 15:2-3"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/eliezer",
+      "referencia_original": "Gn 24:1-67",
+      "versiculos_BES_1_24": [
+        "24:1",
+        "24:2",
+        "24:3",
+        "24:4",
+        "24:5",
+        "24:6",
+        "24:7",
+        "24:8",
+        "24:9",
+        "24:10",
+        "24:11",
+        "24:12",
+        "24:13",
+        "24:14",
+        "24:15",
+        "24:16",
+        "24:17",
+        "24:18",
+        "24:19",
+        "24:20",
+        "24:21",
+        "24:22",
+        "24:23",
+        "24:24",
+        "24:25",
+        "24:26",
+        "24:27",
+        "24:28",
+        "24:29",
+        "24:30",
+        "24:31",
+        "24:32",
+        "24:33",
+        "24:34",
+        "24:35",
+        "24:36",
+        "24:37",
+        "24:38",
+        "24:39",
+        "24:40",
+        "24:41",
+        "24:42",
+        "24:43",
+        "24:44",
+        "24:45",
+        "24:46",
+        "24:47",
+        "24:48",
+        "24:49",
+        "24:50",
+        "24:51",
+        "24:52",
+        "24:53",
+        "24:54",
+        "24:55",
+        "24:56",
+        "24:57",
+        "24:58",
+        "24:59",
+        "24:60",
+        "24:61",
+        "24:62",
+        "24:63",
+        "24:64",
+        "24:65",
+        "24:66",
+        "24:67"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 24:1-67"
+      ],
+      "motivo": "Identificación tradicional del siervo anónimo, no confirmada por texto."
+    },
+    {
+      "id": "onomastico/enoc-ii",
+      "referencia_original": "Gn 5:18-22",
+      "versiculos_BES_1_24": [
+        "5:18",
+        "5:19",
+        "5:20",
+        "5:21",
+        "5:22"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:18",
+        "5:19",
+        "5:21",
+        "5:22"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:18-22"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/enos",
+      "referencia_original": "Gn 4:26, 5",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 4:26",
+        "Gn 5:6"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        " de Set, nieto de Adán y Eva (Gn 4:26, 5:6"
+      ]
+    },
+    {
+      "id": "onomastico/enos",
+      "referencia_original": "Gn 5:9-11",
+      "versiculos_BES_1_24": [
+        "5:9",
+        "5:10",
+        "5:11"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:9",
+        "5:10",
+        "5:11"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:9-11"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/escol",
+      "referencia_original": "Gn 14:13-24",
+      "versiculos_BES_1_24": [
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16",
+        "14:17",
+        "14:18",
+        "14:19",
+        "14:20",
+        "14:21",
+        "14:22",
+        "14:23",
+        "14:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:13",
+        "14:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:13-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 4:2",
+      "versiculos_BES_1_24": [
+        "4:2"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:2"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 4:25, 5",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 4:25",
+        "Gn 5:3"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "), Abel (Gn 4:2 ) y Set (Gn 4:25, 5:3",
+        "dre de todos los vivientes». (Gn 2:18-25, 3:1-24, 4:1-2, 4:25"
+      ]
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 2:21-22",
+      "versiculos_BES_1_24": [
+        "2:21",
+        "2:22"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:21-22"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 2:23-24",
+      "versiculos_BES_1_24": [
+        "2:23",
+        "2:24"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:23-24"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 3:1-5",
+      "versiculos_BES_1_24": [
+        "3:1",
+        "3:2",
+        "3:3",
+        "3:4",
+        "3:5"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:1-5"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 3:6",
+      "versiculos_BES_1_24": [
+        "3:6"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:6"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 3:16",
+      "versiculos_BES_1_24": [
+        "3:16"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:16"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 3:23",
+      "versiculos_BES_1_24": [
+        "3:23"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 3:23"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 2:23",
+      "versiculos_BES_1_24": [
+        "2:23"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:23"
+      ],
+      "motivo": "Referencia al personaje por parentesco, pronombre o relato contextual; mantener sin crear enlace nominal artificial."
+    },
+    {
+      "id": "onomastico/eva",
+      "referencia_original": "Gn 2:18-25, 3",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 2:18-25",
+        "Gn 3:1-24"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "dre de todos los vivientes». (Gn 2:18-25, 3:1-24, 4:1-2, 4:25"
+      ]
+    },
+    {
+      "id": "onomastico/faraon",
+      "referencia_original": "Gn 12:10-20",
+      "versiculos_BES_1_24": [
+        "12:10",
+        "12:11",
+        "12:12",
+        "12:13",
+        "12:14",
+        "12:15",
+        "12:16",
+        "12:17",
+        "12:18",
+        "12:19",
+        "12:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "12:15",
+        "12:16",
+        "12:17",
+        "12:18",
+        "12:20"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 12:10-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/ficol",
+      "referencia_original": "Gn 21:22-34",
+      "versiculos_BES_1_24": [
+        "21:22",
+        "21:23",
+        "21:24",
+        "21:25",
+        "21:26",
+        "21:27",
+        "21:28",
+        "21:29",
+        "21:30",
+        "21:31",
+        "21:32",
+        "21:33",
+        "21:34"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "21:22",
+        "21:32"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 21:22-34"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/gomer",
+      "referencia_original": "Gn 10:2-3",
+      "versiculos_BES_1_24": [
+        "10:2",
+        "10:3"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:2",
+        "10:3"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:2-3"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/haran",
+      "referencia_original": "Gn 11:27,29",
+      "versiculos_BES_1_24": [
+        "11:27",
+        "11:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:27",
+        "11:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:27,29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/haran",
+      "referencia_original": "Gn 11:26-28",
+      "versiculos_BES_1_24": [
+        "11:26",
+        "11:27",
+        "11:28"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:26",
+        "11:27",
+        "11:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:26-28"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/havila-i",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/havila-ii",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/havila-ii",
+      "referencia_original": "Gn 2:11-12",
+      "versiculos_BES_1_24": [
+        "2:11",
+        "2:12"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 2:11-12"
+      ],
+      "motivo": "Topónimo Havila, asociación geográfica hipotética con el personaje."
+    },
+    {
+      "id": "onomastico/hazar-mavet",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/heber",
+      "referencia_original": "Gn 10:24-25",
+      "versiculos_BES_1_24": [
+        "10:24",
+        "10:25"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:24",
+        "10:25"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:24-25"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/het",
+      "referencia_original": "Gn 10:16-18",
+      "versiculos_BES_1_24": [
+        "10:16",
+        "10:17",
+        "10:18"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 10:16-18"
+      ],
+      "motivo": "Descendientes de Canaán junto a Het (10:15)."
+    },
+    {
+      "id": "onomastico/isaac",
+      "referencia_original": "Gn 21:1-7",
+      "versiculos_BES_1_24": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:5",
+        "21:6",
+        "21:7"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "21:3",
+        "21:4",
+        "21:5"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 21:1-7"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/isaac",
+      "referencia_original": "Gn 22:1-19",
+      "versiculos_BES_1_24": [
+        "22:1",
+        "22:2",
+        "22:3",
+        "22:4",
+        "22:5",
+        "22:6",
+        "22:7",
+        "22:8",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:12",
+        "22:13",
+        "22:14",
+        "22:15",
+        "22:16",
+        "22:17",
+        "22:18",
+        "22:19"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "22:2",
+        "22:3",
+        "22:6",
+        "22:7",
+        "22:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 22:1-19"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/isaac",
+      "referencia_original": "Gn 17:15-35",
+      "versiculos_BES_1_24": [
+        "17:15",
+        "17:16",
+        "17:17",
+        "17:18",
+        "17:19",
+        "17:20",
+        "17:21",
+        "17:22",
+        "17:23",
+        "17:24",
+        "17:25",
+        "17:26",
+        "17:27"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "17:19",
+        "17:21"
+      ],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 17:15-35:29"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "la alegría por su nacimiento (Gn 17:15-35:29,18:12-15"
+      ]
+    },
+    {
+      "id": "onomastico/ismael",
+      "referencia_original": "Gn 16:1-16",
+      "versiculos_BES_1_24": [
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:4",
+        "16:5",
+        "16:6",
+        "16:7",
+        "16:8",
+        "16:9",
+        "16:10",
+        "16:11",
+        "16:12",
+        "16:13",
+        "16:14",
+        "16:15",
+        "16:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "16:11",
+        "16:15",
+        "16:16"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 16:1-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/ismael",
+      "referencia_original": "Gn 17:23-26",
+      "versiculos_BES_1_24": [
+        "17:23",
+        "17:24",
+        "17:25",
+        "17:26"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "17:23",
+        "17:25",
+        "17:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 17:23-26"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/ismael",
+      "referencia_original": "Gn 21:8-21",
+      "versiculos_BES_1_24": [
+        "21:8",
+        "21:9",
+        "21:10",
+        "21:11",
+        "21:12",
+        "21:13",
+        "21:14",
+        "21:15",
+        "21:16",
+        "21:17",
+        "21:18",
+        "21:19",
+        "21:20",
+        "21:21"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 21:8-21"
+      ],
+      "motivo": "Expulsión de Agar e Ismael; el muchacho aparece sin nombre propio."
+    },
+    {
+      "id": "onomastico/ismael",
+      "referencia_original": "Gn 21:20-21",
+      "versiculos_BES_1_24": [
+        "21:20",
+        "21:21"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 21:20-21"
+      ],
+      "motivo": "El muchacho y su madre, contexto de Ismael."
+    },
+    {
+      "id": "onomastico/jared",
+      "referencia_original": "Gn 5:15-18",
+      "versiculos_BES_1_24": [
+        "5:15",
+        "5:16",
+        "5:17",
+        "5:18"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:15",
+        "5:16",
+        "5:18"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:15-18"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/jera",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/jobab",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/joctan",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:26",
+        "10:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/joctan",
+      "referencia_original": "Gn 10:30",
+      "versiculos_BES_1_24": [
+        "10:30"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 10:30"
+      ],
+      "motivo": "Territorio de sus descendientes."
+    },
+    {
+      "id": "onomastico/joctan",
+      "referencia_original": "Gn 10:25-29",
+      "versiculos_BES_1_24": [
+        "10:25",
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:25",
+        "10:26",
+        "10:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:25-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/laban",
+      "referencia_original": "Gn 22:23",
+      "versiculos_BES_1_24": [
+        "22:23"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 22:23"
+      ],
+      "motivo": "Contexto genealógico: Betuel y Rebeca, padre y hermana; Labán no aparece."
+    },
+    {
+      "id": "onomastico/laban",
+      "referencia_original": "Gn 24:15,24,29",
+      "versiculos_BES_1_24": [
+        "24:15",
+        "24:24",
+        "24:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "24:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 24:15,24,29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lamec-i",
+      "referencia_original": "Gn 4:20",
+      "versiculos_BES_1_24": [
+        "4:20"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:20"
+      ],
+      "motivo": "Jabal, hijo de Ada y Lamec por contexto."
+    },
+    {
+      "id": "onomastico/lamec-i",
+      "referencia_original": "Gn 4:21",
+      "versiculos_BES_1_24": [
+        "4:21"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:21"
+      ],
+      "motivo": "Jubal, hijo de Ada y Lamec por contexto."
+    },
+    {
+      "id": "onomastico/lamec-i",
+      "referencia_original": "Gn 4:22",
+      "versiculos_BES_1_24": [
+        "4:22"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 4:22"
+      ],
+      "motivo": "Tubal-caín y Naama, hijos de Zila y Lamec por contexto."
+    },
+    {
+      "id": "onomastico/lamec-i",
+      "referencia_original": "Gn 4:18-24",
+      "versiculos_BES_1_24": [
+        "4:18",
+        "4:19",
+        "4:20",
+        "4:21",
+        "4:22",
+        "4:23",
+        "4:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "4:18",
+        "4:19",
+        "4:23",
+        "4:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 4:18-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lamec-ii",
+      "referencia_original": "Gn 5:28-29",
+      "versiculos_BES_1_24": [
+        "5:28",
+        "5:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:28-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lamec-ii",
+      "referencia_original": "Gn 5:25-29",
+      "versiculos_BES_1_24": [
+        "5:25",
+        "5:26",
+        "5:27",
+        "5:28",
+        "5:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:25",
+        "5:26",
+        "5:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:25-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lehabim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:13"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 12:4-5",
+      "versiculos_BES_1_24": [
+        "12:4",
+        "12:5"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "12:4",
+        "12:5"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 12:4-5"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 13:5-13",
+      "versiculos_BES_1_24": [
+        "13:5",
+        "13:6",
+        "13:7",
+        "13:8",
+        "13:9",
+        "13:10",
+        "13:11",
+        "13:12",
+        "13:13"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "13:5",
+        "13:7",
+        "13:8",
+        "13:10",
+        "13:11",
+        "13:12"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 13:5-13"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 14:1-16",
+      "versiculos_BES_1_24": [
+        "14:1",
+        "14:2",
+        "14:3",
+        "14:4",
+        "14:5",
+        "14:6",
+        "14:7",
+        "14:8",
+        "14:9",
+        "14:10",
+        "14:11",
+        "14:12",
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:12",
+        "14:16"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:1-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 19:1-26",
+      "versiculos_BES_1_24": [
+        "19:1",
+        "19:2",
+        "19:3",
+        "19:4",
+        "19:5",
+        "19:6",
+        "19:7",
+        "19:8",
+        "19:9",
+        "19:10",
+        "19:11",
+        "19:12",
+        "19:13",
+        "19:14",
+        "19:15",
+        "19:16",
+        "19:17",
+        "19:18",
+        "19:19",
+        "19:20",
+        "19:21",
+        "19:22",
+        "19:23",
+        "19:24",
+        "19:25",
+        "19:26"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "19:1",
+        "19:3",
+        "19:5",
+        "19:6",
+        "19:9",
+        "19:10",
+        "19:12",
+        "19:14",
+        "19:15",
+        "19:16",
+        "19:18",
+        "19:23",
+        "19:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 19:1-26"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 19:30-38",
+      "versiculos_BES_1_24": [
+        "19:30",
+        "19:31",
+        "19:32",
+        "19:33",
+        "19:34",
+        "19:35",
+        "19:36",
+        "19:37",
+        "19:38"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "19:30",
+        "19:33",
+        "19:35",
+        "19:36"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 19:30-38"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/lot",
+      "referencia_original": "Gn 11:27-31",
+      "versiculos_BES_1_24": [
+        "11:27",
+        "11:28",
+        "11:29",
+        "11:30",
+        "11:31"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:27",
+        "11:31"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:27-31"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/ludim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:13"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/mahalaleel",
+      "referencia_original": "Gn 5:12-15",
+      "versiculos_BES_1_24": [
+        "5:12",
+        "5:13",
+        "5:14",
+        "5:15"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:12",
+        "5:13",
+        "5:15"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:12-15"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/mamre",
+      "referencia_original": "Gn 14:13-24",
+      "versiculos_BES_1_24": [
+        "14:13",
+        "14:14",
+        "14:15",
+        "14:16",
+        "14:17",
+        "14:18",
+        "14:19",
+        "14:20",
+        "14:21",
+        "14:22",
+        "14:23",
+        "14:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:13",
+        "14:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:13-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/mamre",
+      "referencia_original": "Gn 13:18",
+      "versiculos_BES_1_24": [
+        "13:18"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 13:18"
+      ],
+      "motivo": "Topónimo encinas de Mamre; no mención inequívoca del personaje."
+    },
+    {
+      "id": "onomastico/matusalen",
+      "referencia_original": "Gn 5:21-25",
+      "versiculos_BES_1_24": [
+        "5:21",
+        "5:22",
+        "5:23",
+        "5:24",
+        "5:25"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:21",
+        "5:22",
+        "5:25"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:21-25"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/melquisedec",
+      "referencia_original": "Gn 14:18-20",
+      "versiculos_BES_1_24": [
+        "14:18",
+        "14:19",
+        "14:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "14:18"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 14:18-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/milca",
+      "referencia_original": "Gn 22:20-23",
+      "versiculos_BES_1_24": [
+        "22:20",
+        "22:21",
+        "22:22",
+        "22:23"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "22:20",
+        "22:23"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 22:20-23"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/mizraim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:13"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/moab",
+      "referencia_original": "Gn 19:30-37",
+      "versiculos_BES_1_24": [
+        "19:30",
+        "19:31",
+        "19:32",
+        "19:33",
+        "19:34",
+        "19:35",
+        "19:36",
+        "19:37"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "19:37"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 19:30-37"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/nacor-i",
+      "referencia_original": "Gn 11:22-24",
+      "versiculos_BES_1_24": [
+        "11:22",
+        "11:23",
+        "11:24"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:22",
+        "11:23",
+        "11:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:22-24"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/nacor-ii",
+      "referencia_original": "Gn 11:26-29",
+      "versiculos_BES_1_24": [
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:26",
+        "11:27",
+        "11:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/naftuhim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:13"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/nimrod",
+      "referencia_original": "Gn 10:7",
+      "versiculos_BES_1_24": [
+        "10:7"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "corregir_cita_erronea",
+      "propuesta": [
+        "Gn 10:8"
+      ],
+      "motivo": "La filiación de Nimrod se expresa en 10:8."
+    },
+    {
+      "id": "onomastico/nimrod",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:8",
+        "10:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/nimrod",
+      "referencia_original": "Gn 10:8-12",
+      "versiculos_BES_1_24": [
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:8",
+        "10:9"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:8-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 5:28-29",
+      "versiculos_BES_1_24": [
+        "5:28",
+        "5:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "5:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 5:28-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 6:14-21",
+      "versiculos_BES_1_24": [
+        "6:14",
+        "6:15",
+        "6:16",
+        "6:17",
+        "6:18",
+        "6:19",
+        "6:20",
+        "6:21"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 6:14-21"
+      ],
+      "motivo": "Mandatos dirigidos a Noé por contexto."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 7:2",
+      "versiculos_BES_1_24": [
+        "7:2"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 7:2"
+      ],
+      "motivo": "Mandato dirigido a Noé por contexto."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 9:8-17",
+      "versiculos_BES_1_24": [
+        "9:8",
+        "9:9",
+        "9:10",
+        "9:11",
+        "9:12",
+        "9:13",
+        "9:14",
+        "9:15",
+        "9:16",
+        "9:17"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:8",
+        "9:17"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:8-17"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 9:20-26",
+      "versiculos_BES_1_24": [
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "9:20",
+        "9:24"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 9:20-26"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/noe",
+      "referencia_original": "Gn 5:28-32, 6",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 5:28-32",
+        "Gn 6:8-9:29"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        " es consolado”. [Hess, 2007] (Gn 5:28-32, 6:8-9:29"
+      ]
+    },
+    {
+      "id": "onomastico/obal",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/ofir",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/patrusim",
+      "referencia_original": "Gn 10:13-14",
+      "versiculos_BES_1_24": [
+        "10:13",
+        "10:14"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:14"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:13-14"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/raama",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/raama",
+      "referencia_original": "Gn 10:8",
+      "versiculos_BES_1_24": [
+        "10:8"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "corregir_cita_erronea",
+      "propuesta": [
+        "Gn 10:7"
+      ],
+      "motivo": "La paternidad de Raama se expresa en 10:7."
+    },
+    {
+      "id": "onomastico/raama",
+      "referencia_original": "Gn 10:7-8",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-8"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/rebeca",
+      "referencia_original": "Gn 24:15,24,29",
+      "versiculos_BES_1_24": [
+        "24:15",
+        "24:24",
+        "24:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "24:15",
+        "24:29"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 24:15,24,29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/reu",
+      "referencia_original": "Gn 11:18-20",
+      "versiculos_BES_1_24": [
+        "11:18",
+        "11:19",
+        "11:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:18",
+        "11:19",
+        "11:20"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:18-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sabta",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sabteca",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 20:12",
+      "versiculos_BES_1_24": [
+        "20:12"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 20:12"
+      ],
+      "motivo": "Abraham habla de Sara sin nombrarla."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 12:10-20",
+      "versiculos_BES_1_24": [
+        "12:10",
+        "12:11",
+        "12:12",
+        "12:13",
+        "12:14",
+        "12:15",
+        "12:16",
+        "12:17",
+        "12:18",
+        "12:19",
+        "12:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "12:11",
+        "12:14",
+        "12:15",
+        "12:17"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 12:10-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 16:1-4",
+      "versiculos_BES_1_24": [
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:4"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:4"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 16:1-4"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 21:1-7",
+      "versiculos_BES_1_24": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:4",
+        "21:5",
+        "21:6",
+        "21:7"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "21:1",
+        "21:2",
+        "21:3",
+        "21:6",
+        "21:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 21:1-7"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 23:1-20",
+      "versiculos_BES_1_24": [
+        "23:1",
+        "23:2",
+        "23:3",
+        "23:4",
+        "23:5",
+        "23:6",
+        "23:7",
+        "23:8",
+        "23:9",
+        "23:10",
+        "23:11",
+        "23:12",
+        "23:13",
+        "23:14",
+        "23:15",
+        "23:16",
+        "23:17",
+        "23:18",
+        "23:19",
+        "23:20"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "23:1",
+        "23:2",
+        "23:3",
+        "23:19"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 23:1-20"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 17:15-16",
+      "versiculos_BES_1_24": [
+        "17:15",
+        "17:16"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "17:15"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 17:15-16"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sara",
+      "referencia_original": "Gn 11:29-23",
+      "versiculos_BES_1_24": [],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "reparar_truncamiento_indice",
+      "propuesta": [
+        "Gn 11:29-23:20"
+      ],
+      "motivo": "Recuperar la referencia completa que figura en el cuerpo de la ficha; extracción anterior truncó el límite de capítulo.",
+      "evidencia_cuerpo": [
+        "). (Gn 11:29-23:20"
+      ]
+    },
+    {
+      "id": "onomastico/seba-i",
+      "referencia_original": "Gn 10:7-12",
+      "versiculos_BES_1_24": [
+        "10:7",
+        "10:8",
+        "10:9",
+        "10:10",
+        "10:11",
+        "10:12"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:7"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:7-12"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/seba-ii",
+      "referencia_original": "Gn 10:8",
+      "versiculos_BES_1_24": [
+        "10:8"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "corregir_cita_erronea",
+      "propuesta": [
+        "Gn 10:7"
+      ],
+      "motivo": "Seba, hijo de Raama, se nombra en 10:7."
+    },
+    {
+      "id": "onomastico/seba-iii",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:28"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/selef",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:26"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/serug",
+      "referencia_original": "Gn 11:20-22",
+      "versiculos_BES_1_24": [
+        "11:20",
+        "11:21",
+        "11:22"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:20",
+        "11:21",
+        "11:22"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:20-22"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/sidon",
+      "referencia_original": "Gn 10:16-18",
+      "versiculos_BES_1_24": [
+        "10:16",
+        "10:17",
+        "10:18"
+      ],
+      "versiculos_con_enlace_exacto": [],
+      "clasificacion": "conservar_contexto",
+      "propuesta": [
+        "Gn 10:16-18"
+      ],
+      "motivo": "Descendientes de Canaán junto a Sidón (10:15)."
+    },
+    {
+      "id": "onomastico/tare",
+      "referencia_original": "Gn 11:24-32",
+      "versiculos_BES_1_24": [
+        "11:24",
+        "11:25",
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:29",
+        "11:30",
+        "11:31",
+        "11:32"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "11:24",
+        "11:25",
+        "11:26",
+        "11:27",
+        "11:28",
+        "11:31",
+        "11:32"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 11:24-32"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/uzal",
+      "referencia_original": "Gn 10:26-29",
+      "versiculos_BES_1_24": [
+        "10:26",
+        "10:27",
+        "10:28",
+        "10:29"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "10:27"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 10:26-29"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    },
+    {
+      "id": "onomastico/zila",
+      "referencia_original": "Gn 4:19-23",
+      "versiculos_BES_1_24": [
+        "4:19",
+        "4:20",
+        "4:21",
+        "4:22",
+        "4:23"
+      ],
+      "versiculos_con_enlace_exacto": [
+        "4:19",
+        "4:22",
+        "4:23"
+      ],
+      "clasificacion": "conservar_intervalo_o_lista",
+      "propuesta": [
+        "Gn 4:19-23"
+      ],
+      "motivo": "Referencia válida de episodio o lista: incluye menciones enlazadas; no equivale a mención literal en todos sus versículos."
+    }
+  ],
+  "publicacion": false
+}
