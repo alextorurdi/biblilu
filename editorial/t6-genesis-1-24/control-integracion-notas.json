@@ -1,0 +1,62 @@
+{
+  "fase": "T6",
+  "fecha": "2026-12-05",
+  "estado": "notas_aprobadas_integradas_y_validadas_pendiente_control_referencias_fichas",
+  "rama": "genesis-transicion-bes2026",
+  "aprobaciones": {
+    "ultimo_lote": "3682d52a34d0c7a34b5e2d23985ba45b62da14b5",
+    "plan_maestro": "89e82a1e29c030bfbaf170eaf467654ab1be77db",
+    "notas_originales": 153,
+    "conservadas_literalmente": 125,
+    "adaptadas": 24,
+    "retiradas": [
+      26,
+      89,
+      101,
+      132
+    ],
+    "visibles": 149
+  },
+  "integracion": {
+    "generador": "scripts/build_t6_candidato.mjs",
+    "auditoria": "scripts/test_t5_candidato_browser.mjs",
+    "modo": "BIBLILU_T6=1",
+    "commit": "7c0c48b9cfe0afd7700b377f111e520704ea168d",
+    "run": 47502734555,
+    "job": 145620169852,
+    "resultado_pasos_generacion_y_auditoria": "success",
+    "candidato": "editorial/t5-genesis-1-24/candidato/ (salida generada por Actions, no modifica archivos publicados)",
+    "enlaces_reubicados": 20
+  },
+  "controles": {
+    "viewports": [
+      {
+        "ancho": 1280,
+        "alto": 900
+      },
+      {
+        "ancho": 390,
+        "alto": 844
+      }
+    ],
+    "versiculos_exactos_por_viewport": 659,
+    "enlaces_textuales_por_viewport": 1203,
+    "notas_visibles_por_viewport": 149,
+    "identificadores_fn_por_viewport": 153,
+    "identificadores_fnref_por_viewport": 153,
+    "retiradas_sin_llamada_visible": 4,
+    "nota150": "cursiva, enlace a objetos/puerta y retorno correctos",
+    "recursos": 52,
+    "cortes": 47,
+    "parrafos": 307,
+    "anclas_historicas": 114,
+    "visores": 2,
+    "errores": 0
+  },
+  "reservas": [
+    "Revisión de 172 referencias históricas en 97 fichas, separadas de menciones textuales BES; no alterar sin criterio editorial.",
+    "T7: verificar TRISTAN (1898), Onwukwe (2022), fuentes y disponibilidad de artículos.",
+    "T8: diseño definitivo, fichas regeneradas, controles de navegación y regresión, revisión visual detallada."
+  ],
+  "publicacion": false
+}
