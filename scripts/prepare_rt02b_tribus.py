@@ -108,7 +108,10 @@ def process(path):
     if s!=before:path.write_bytes(s.encode('utf-8'))
     return {'ruta':str(path.relative_to(BASE)),'modificada':s!=before,'bloques_integrados':len(blocks),'menciones_unicas':len(linked),'duplicados_eliminados':occurrences-len(linked),'sha256_anterior':digest(before),'sha256_candidato':digest(s),'apartados':re.findall(r'<h2[^>]*>([\s\S]*?)</h2>',s)}
 def main():
-    report=[process(p) for p in sorted(BASE.glob('*/index.html'))]
+    index=(BASE/'index.html').read_text(encoding='utf-8')
+    routes=re.findall(r'<a class="entry-row tribus"[^>]*href="([^"]+)"',index)
+    assert len(routes)==len(set(routes))==46,routes
+    report=[process(BASE/r) for r in routes]
     assert len(report)==46
     assert sum('Referencias' in x['apartados'] for x in report)==44
     assert sum('Controversia' in x['apartados'] for x in report)==2
