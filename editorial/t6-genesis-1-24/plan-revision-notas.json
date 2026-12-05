@@ -1,7 +1,7 @@
 {
   "fase": "T6",
   "fecha": "2026-12-04",
-  "estado": "T6_en_revision_con_criterio_de_intervencion_minima",
+  "estado": "revision_completa_pendiente_ultimo_lote_e_integracion",
   "fuentes": [
     {
       "path": "editorial/t6-genesis-1-24/inventario-notas-historicas.json",
@@ -38,9 +38,9 @@
     "resueltas_T6": 110,
     "conservadas_literalmente_T6": 90,
     "pendientes_T6": 43,
-    "revisadas_T6": 110,
-    "pendientes_revision_T6": 43,
-    "pendientes_aprobacion_T6": 0,
+    "revisadas_T6": 153,
+    "pendientes_revision_T6": 0,
+    "pendientes_aprobacion_T6": 43,
     "adaptadas_T6": 17,
     "retiradas_T6": 3
   },
@@ -337,7 +337,58 @@
         152,
         153
       ],
-      "estado": "pendiente_redaccion"
+      "estado": "revisado_completo_pendiente_aprobacion",
+      "propuestas_pendientes": {
+        "ruta": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+        "ids": [
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153
+        ],
+        "conservar": 35,
+        "adaptar": 7,
+        "retirar": 1
+      }
     }
   ],
   "traspaso_PA04a": {
@@ -2369,7 +2420,9 @@
       "texto_BES": "Sarai dijo a Abram: «Mira, el Señor no me ha permitido tener hijos. Únete a mi sierva; quizá pueda formar una familia por medio de ella». Abram hizo lo que Sarai le dijo.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Sierva y unión para descendencia se conservan; mantener contexto jurídico con cautela.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 112,
@@ -2382,7 +2435,10 @@
       "texto_BES": "Un ángel del Señor encontró a Agar junto a una fuente de agua en el desierto, en el camino a Sur.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Sur en BES, Shur como variante histórica; conservar incertidumbre geográfica.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05w"
     },
     {
       "id": 113,
@@ -2395,7 +2451,9 @@
       "texto_BES": "El ángel del Señor también le dijo: «Estás embarazada y tendrás un hijo. Lo llamarás Ismael, porque el Señor ha escuchado tu aflicción.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ismael y escuchado conservan juego.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 114,
@@ -2408,7 +2466,10 @@
       "texto_BES": "Será como un asno salvaje entre los hombres. Estará contra todos, y todos estarán contra él; y vivirá frente a todos sus hermanos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES explicita asno salvaje; conservar explicación de pereʾ ʾādām y distinguir de asno doméstico.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05x"
     },
     {
       "id": 115,
@@ -2421,7 +2482,9 @@
       "texto_BES": "Agar dio este nombre al Señor que hablaba con ella: «Tú eres un Dios que se deja ver», porque dijo: «¿De verdad he visto aquí al que me ve y sigo viva?».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Dios que se deja ver frente a Dios que ve; conservar ambigüedad El Roʾí, distinguir ángel y narrador.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 116,
@@ -2434,7 +2497,10 @@
       "texto_BES": "Cuando Abram tenía noventa y nueve años, el Señor se le apareció y le dijo: «Yo soy Dios, el que gobierna sobre todo. Camina en mis caminos y vive con rectitud.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Dios, el que gobierna sobre todo en BES; Dios Todopoderoso como glosa interversional.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05y"
     },
     {
       "id": 117,
@@ -2447,7 +2513,9 @@
       "texto_BES": "Ya no te llamarás Abram. Tu nombre será Abraham, porque te he hecho padre de muchas naciones.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Abram/Abraham y padre de muchas naciones conservan juego.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 118,
@@ -2460,7 +2528,9 @@
       "texto_BES": "Dios también dijo a Abraham: «En cuanto a Sarai, tu mujer, ya no la llamarás Sarai. Su nombre será Sara.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Sarai/Sara se conservan.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 119,
@@ -2473,7 +2543,9 @@
       "texto_BES": "Dios respondió: «No. Sara, tu mujer, tendrá un hijo y lo llamarás Isaac. Estableceré mi pacto con él y con su descendencia como pacto eterno.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Isaac y motivo de la risa se conservan.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 120,
@@ -2486,7 +2558,9 @@
       "texto_BES": "En cuanto a Ismael, he escuchado tu petición. Lo bendeciré, haré que tenga muchos descendientes y que aumente mucho. Será padre de doce jefes, y haré de él una gran nación.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Escuchado permanece.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 121,
@@ -2499,7 +2573,9 @@
       "texto_BES": "En cuanto a Ismael, he escuchado tu petición. Lo bendeciré, haré que tenga muchos descendientes y que aumente mucho. Será padre de doce jefes, y haré de él una gran nación.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Doce jefes permanecen; mantener tradición como tal.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 122,
@@ -2512,7 +2588,9 @@
       "texto_BES": "Abraham levantó la vista y vio a tres hombres de pie cerca de él. Cuando los vio, corrió desde la entrada de la tienda a recibirlos y se inclinó rostro en tierra.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Actualizar tres hombres y Ángel del Señor, conservar interpretaciones de identidad sin resolverlas por traducción.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 123,
@@ -2525,7 +2603,9 @@
       "texto_BES": "Sara tuvo miedo y dijo: «Yo no me reí». Pero él respondió: «Sí, te reíste».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Isaac y risa permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 124,
@@ -2538,7 +2618,9 @@
       "texto_BES": "Finalmente Abraham dijo: «No se enoje el Señor. Hablaré solo una vez más. ¿Y si hay diez?». El Señor respondió: «No la destruiré por causa de los diez».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Intercesión y diez justos permanecen; mantener interpretación cristiana como tradición.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 125,
@@ -2551,7 +2633,9 @@
       "texto_BES": "Llamaron a Lot y le dijeron: «¿Dónde están los hombres que vinieron a tu casa esta noche? Sácalos para que tengamos relaciones sexuales con ellos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES explicita relaciones sexuales; conservar explicación eufemística del hebreo y carácter de amenaza de agresión.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 126,
@@ -2564,7 +2648,9 @@
       "texto_BES": "Tengo dos hijas que nunca han estado con un hombre. Se las sacaré y podrán hacer con ellas lo que quieran. Pero no hagan nada a estos hombres, porque han venido bajo la protección de mi techo».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ofrecimiento y falta de aprobación narrativa permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 127,
@@ -2577,7 +2663,10 @@
       "texto_BES": "Lot salió y habló con sus yernos, que estaban casados con sus hijas. Les dijo: «Levántense y salgan de este lugar, porque el Señor está a punto de destruir la ciudad». Pero sus yernos pensaron que estaba bromeando.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES yernos casados, RVR60 los que habían de tomar; distinguir traducciones y posibilidad de prometidos u otras hijas, no afirmar solución.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05z"
     },
     {
       "id": 128,
@@ -2590,7 +2679,9 @@
       "texto_BES": "Él respondió: «También te concedo esta petición. No destruiré la ciudad de la que hablas.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES conserva interlocutor singular; cotejar 19:17–19 y no identificar automáticamente al ángel con Dios.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 129,
@@ -2603,7 +2694,9 @@
       "texto_BES": "La hija menor también tuvo un hijo y lo llamó Ben-ammi. De él vienen los amonitas hasta hoy.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Moab/Ben-ammi y pueblos permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 130,
@@ -2616,7 +2709,9 @@
       "texto_BES": "La hija menor también tuvo un hijo y lo llamó Ben-ammi. De él vienen los amonitas hasta hoy.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Secuencia narrativa permanece; no confundir interpretación moral con aprobación.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 131,
@@ -2629,7 +2724,9 @@
       "texto_BES": "Además, ella realmente es mi hermana. Es hija de mi padre, aunque no de mi madre, y llegó a ser mi mujer.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Parentesco afirmado por Abraham permanece; conservar incertidumbre.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 132,
@@ -2642,7 +2739,10 @@
       "texto_BES": "A Sara le dijo: «He dado a tu hermano mil piezas de plata para reparar el daño que se te hizo. Así quedará claro ante todos que no has hecho nada malo».",
       "propuesta_T1": "proponer_eliminacion",
       "justificacion_T1": "Paráfrasis redundante con BES reparación del daño e inocencia. Antes de retirar, valorar conservar nota nueva sobre metáfora hebrea velo de ojos; decisión T6, preservar ID.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "proponer_retirada",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05aa"
     },
     {
       "id": 133,
@@ -2655,7 +2755,10 @@
       "texto_BES": "Sara vio al hijo de Agar la egipcia jugando con Isaac.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES jugando con Isaac; conservar contraste burlarse/jugar, revisar afirmación sobre mayoría de traducciones y fuente Onwukwe.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05ab"
     },
     {
       "id": 134,
@@ -2668,7 +2771,9 @@
       "texto_BES": "Por eso aquel lugar fue llamado Beerseba, porque allí los dos hicieron un juramento.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Beerseba y juramento permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 135,
@@ -2681,7 +2786,9 @@
       "texto_BES": "Dios le dijo: «Toma a tu hijo Isaac, tu único hijo amado, y ve a la tierra de Moria. Allí ofrécelo como ofrenda quemada sobre uno de los montes que te mostraré».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Único hijo amado conserva cuestión yāḥîd.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 136,
@@ -2694,7 +2801,9 @@
       "texto_BES": "Cuando llegaron al lugar que Dios le había indicado, Abraham construyó un altar y acomodó la leña. Luego ató a su hijo Isaac y lo puso sobre la leña, encima del altar.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Ató a Isaac permanece.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 137,
@@ -2707,7 +2816,9 @@
       "texto_BES": "Abraham llamó a aquel lugar «El Señor proveerá». Por eso hasta hoy se dice: «En el monte del Señor se proveerá».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "El Señor proveerá en BES; conservar YHWH yirʾeh y juego ver/proveer.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 138,
@@ -2720,7 +2831,9 @@
       "texto_BES": "«Yo soy extranjero y vivo entre ustedes. Denme una propiedad donde pueda sepultar a mi esposa».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Compra de propiedad y finalidad funeraria permanecen; mantener interpretación jurídica como hipótesis.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 139,
@@ -2733,7 +2846,9 @@
       "texto_BES": "«Escúchanos, señor. Tú eres un hombre importante entre nosotros. Entierra a tu esposa en la mejor de nuestras sepulturas. Ninguno de nosotros te negará un lugar para sepultarla».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES hombre importante frente a príncipe de Dios; revisar inferencia jurídica sin presentarla como traducción literal.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 140,
@@ -2746,7 +2861,9 @@
       "texto_BES": "Pídanle que me venda la cueva de Macpela, que está al final de su campo. Que me la venda por su precio completo como propiedad para sepultura entre ustedes».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Cueva y límites del campo permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 141,
@@ -2759,7 +2876,9 @@
       "texto_BES": "Efrón el hitita estaba sentado entre los hijos de Het. Respondió a Abraham delante de todos ellos y de los que entraban por la puerta de la ciudad:",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Negociación pública y testigos permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 142,
@@ -2772,7 +2891,9 @@
       "texto_BES": "«Señor mío, escúchame. La tierra vale cuatrocientos siclos de plata. ¿Qué es eso entre tú y yo? Sepulta allí a tu esposa».",
       "propuesta_T1": "conservar",
       "justificacion_T1": "400 siclos permanecen; conservar reserva sobre regateo.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 143,
@@ -2785,7 +2906,9 @@
       "texto_BES": "Abraham aceptó el precio que Efrón había dicho delante de los hijos de Het y le pagó cuatrocientos siclos de plata, según el peso usado por los comerciantes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Siclo de plata y peso permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 144,
@@ -2798,7 +2921,9 @@
       "texto_BES": "Abraham aceptó el precio que Efrón había dicho delante de los hijos de Het y le pagó cuatrocientos siclos de plata, según el peso usado por los comerciantes.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Peso usado por comerciantes explícito.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 145,
@@ -2811,7 +2936,9 @@
       "texto_BES": "Abraham dijo al siervo principal de su casa, encargado de todo lo que tenía: «Pon tu mano debajo de mi muslo",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES siervo principal, sin edad explícita; conservar anonimato e hipótesis Eliezer, cotejar 15:2.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 146,
@@ -2824,7 +2951,9 @@
       "texto_BES": "Entonces el siervo puso su mano debajo del muslo de Abraham, su señor, y le hizo ese juramento.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Mano bajo muslo y juramento permanecen.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 147,
@@ -2837,7 +2966,9 @@
       "texto_BES": "Luego sacó objetos de plata y oro y ropa, y se los dio a Rebeca. También dio regalos valiosos a su hermano y a su madre.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Objetos y ropa sustituyen alhajas y vestidos; conservar hipótesis mōhar y reserva.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 148,
@@ -2850,7 +2981,9 @@
       "texto_BES": "Pero el hermano y la madre de Rebeca dijeron: «Que la joven se quede con nosotros unos diez días. Después podrá irse».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES unos diez días; conservar expresión hebrea días o diez y lecturas alternativas.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 149,
@@ -2863,7 +2996,9 @@
       "texto_BES": "Llamaron a Rebeca y le preguntaron: «¿Quieres ir con este hombre?». Ella respondió: «Sí, iré».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES quieres ir; mantener distinción entre consulta sobre partida y aceptación matrimonial, no extrapolar ausencia de consentimiento.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 150,
@@ -2876,7 +3011,10 @@
       "texto_BES": "Bendijeron a Rebeca diciendo: «Hermana nuestra, que llegues a ser madre de miles y miles, y que tu descendencia venza a sus enemigos».",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES vencer a enemigos, 22:17 tomar ciudades; conservar paralelo hebreo y explicación de puerta sin afirmar literalidad BES.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05ac"
     },
     {
       "id": 151,
@@ -2889,7 +3027,9 @@
       "texto_BES": "Isaac había regresado de Beer-lahai-roi y vivía en el Neguev.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "Beer-lahai-roi en BES; conservar referencia 16:14 y 25:11 y actualizar denominación.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     },
     {
       "id": 152,
@@ -2902,7 +3042,10 @@
       "texto_BES": "Al caer la tarde, Isaac salió al campo. Levantó la vista y vio que se acercaban unos camellos.",
       "propuesta_T1": "adaptar",
       "justificacion_T1": "BES no explicita meditar; conservar análisis lāśûaḥ como término del original y contraste de versiones.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "adaptacion_minima",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json",
+      "codigo_T6": "PA-05ad"
     },
     {
       "id": 153,
@@ -2915,7 +3058,9 @@
       "texto_BES": "y preguntó al siervo: «¿Quién es ese hombre que viene por el campo hacia nosotros?». El siervo respondió: «Es mi señor». Entonces ella tomó su velo y se cubrió.",
       "propuesta_T1": "conservar",
       "justificacion_T1": "Velo permanece; conservar cautela sobre prenda y costumbre.",
-      "estado": "pendiente_revision_T6"
+      "estado": "revisada_pendiente_aprobacion",
+      "propuesta_T6": "conservar_literal",
+      "lote_T6": "editorial/t6-genesis-1-24/lote-04-legado-perdicion-cumplimiento-familia.json"
     }
   ],
   "publicacion": false,
