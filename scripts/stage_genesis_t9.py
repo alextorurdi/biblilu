@@ -7,6 +7,7 @@ M=ROOT/'editorial/t9-genesis-bes2026/release-manifest.json'
 from renumber_genesis_pa09a import OVERLAY,apply as apply_pa09a,audit as audit_pa09a,NEW
 from unify_genesis_notes_pa09b import OVERLAY as VISUAL,apply as apply_pa09b
 from remove_genesis_note_prefixes_pa09c import OVERLAY as PREFIXES,apply as apply_pa09c
+from fix_genesis_note_margins_pa09d import OVERLAY as MARGINS,apply as apply_pa09d
 def sha(p):
     with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def inv(root):return {p.relative_to(root).as_posix():sha(p) for p in sorted(root.rglob('*')) if p.is_file()}
@@ -31,6 +32,11 @@ def regenerate(check=False):
         prefixes=json.loads(PREFIXES.read_text(encoding='utf-8'))
         assert visual and prefixes['base_pa09b_sha256']==sha(VISUAL)
         expected.update(prefixes['sha256_sitio_modificado'])
+    margins=None
+    if MARGINS.is_file():
+        margins=json.loads(MARGINS.read_text(encoding='utf-8'))
+        assert prefixes and margins['base_pa09c_sha256']==sha(PREFIXES)
+        expected.update(margins['sha256_sitio_modificado'])
     if check:
         assert inv(ROOT/'docs')==expected,'docs/ no coincide con el manifiesto vigente'
         if correction:audit_pa09a(ROOT/'docs',NEW)
@@ -57,6 +63,9 @@ def regenerate(check=False):
                 if prefixes:
                     hashes,report=apply_pa09c(site)
                     assert hashes==prefixes['sha256_sitio_modificado'] and report==prefixes['indicadores_retirados']
+                if margins:
+                    hashes=apply_pa09d(site)
+                    assert hashes==margins['sha256_sitio_modificado']
                 assert inv(site)==expected,'Reconstrucción no coincide con edición vigente'
                 shutil.copytree(site,ROOT/'docs',dirs_exist_ok=True)
                 assert inv(ROOT/'docs')==expected

@@ -21,6 +21,9 @@ if visual:manifest.update(visual['sha256_sitio_modificado'])
 from remove_genesis_note_prefixes_pa09c import OVERLAY as PREFIXES
 prefixes=json.loads(PREFIXES.read_text(encoding='utf-8')) if PREFIXES.is_file() else None
 if prefixes:manifest.update(prefixes['sha256_sitio_modificado'])
+from fix_genesis_note_margins_pa09d import OVERLAY as MARGINS
+margins=json.loads(MARGINS.read_text(encoding='utf-8')) if MARGINS.is_file() else None
+if margins:manifest.update(margins['sha256_sitio_modificado'])
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -122,6 +125,7 @@ with sync_playwright() as pw:
         browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
         if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
         if prefixes:browser_report[str(w)].update({'indicadores_iniciales':0})
+        if margins:browser_report[str(w)].update({'margenes_verificados':sum('margenes' in x for x in visual_rows),'margenes': [x['margenes'] for x in visual_rows if 'margenes' in x]})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
