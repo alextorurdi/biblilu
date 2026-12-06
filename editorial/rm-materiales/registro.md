@@ -52,8 +52,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-00 | Inventario, diagnóstico y aprobación del modelo | Cerrado y aprobado |
 | RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrado y aprobado |
 | RM-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrado y aprobado |
-| RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | En curso |
-| RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Pendiente |
+| RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Cerrado y aprobado |
+| RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | En curso |
 | RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
 | RM-06 | Homogeneización y paridad de ventanas modales | Pendiente |
 | RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
@@ -144,3 +144,13 @@ Aprobadas RM-03c.1–4, transliteración de Plata y tres altas bibliográficas. 
 ## RM-03 — Control integral
 
 Script scripts/check_rm03_materiales.py (35be3be) y workflow 6654972. Base certificada RM-02. Verifica las 27 fichas, preservación de enlaces, imágenes, anclas, 9 redirecciones y retornos P6, bibliografía y reciprocidad de las nuevas relaciones, destinos internos, navegación y Chromium a 320/390/1280 px, búsqueda de ambas transliteraciones y regresión RM-01. Ejecución 47697769744 en curso. Sincronización de fuentes de reconstrucción y modales reservadas para RM-05–07. No se publica.
+
+## RM-03 — Cierre
+
+Ejecución [47697769744](https://github.com/alextorurdi/biblilu/actions/runs/47697769744), trabajo 146234599708, candidato 66549722e54a3c75f8bdea359afdda0d86297ce3: éxito. Verificado el registro de resultados: 27 fichas con Simbolismo y Bibliografía de apoyo; 271 registros bibliográficos únicos, 27 relaciones ficha-obra recíprocas en las doce fichas revisadas; 189 destinos internos sin incidencias, 52 retornos P6, 9 redirecciones intactas, 17 fichas con relacionadas. Chromium a 320/390/1280 px: 81 comprobaciones de fichas, sin desbordamientos ni errores JS, búsqueda de kesep̄ y keseph y regresión RM-01 superadas. Capturas generadas, no inspeccionadas individualmente. RM-03 cerrado conforme a aprobación; la revisión no constituye auditoría integral de todas las obras ni de sus licencias gráficas. Sincronización de fuentes de reconstrucción y modales en RM-05–07. Sin publicación.
+
+## RM-04 — Apertura e inventario gráfico
+
+Auditadas las etiquetas HTML de las 27 fichas: 23 imágenes, una por ficha ilustrada. Ocho fotografías antiguas enlazadas mediante Wikimedia Commons Special:FilePath (Arena, Asfalto, Bronce, Hierro, Ladrillo, Oro, Piedra, Plata), quince imágenes locales P5 (Aceite, Agua, Bálsamo, Leche, Lino, Madera, Miel, Mirra, Perfume, Piel animal, Polvo, Rocío, Sal, Sangre, Vino). Entre estas últimas, 14 fotografías y una ilustración botánica (Bálsamo); clasificación provisional a partir de pies y metadatos HTML, pendiente cotejo individual de originales/licencias. Sin imagen: Bedelio, Brea, Gofer, Ónice. Ocho marcadores en índice, todos correspondientes al primer grupo. Las imágenes locales tienen pies y alternativas heterogéneos, algunos reproducen nombres de archivo y atribuciones automáticas. No se cambian imágenes ni licencias sin comprobación.
+
+Plan RM-04: RM-04a inventario y modelo de presentación (icono genérico de ficha ilustrada, si se aprueba; tipo explícito en pie); RM-04b cotejo de fuentes, licencias y leyendas de 23 imágenes; RM-04c propuestas documentales para las cuatro carencias, sin identificación taxativa de Bedelio, Gofer u Ónice; RM-04d integración aprobada y controles. Pendiente aprobación de modelo y criterios, sin publicación.
