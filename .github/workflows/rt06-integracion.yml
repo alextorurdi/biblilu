@@ -1,0 +1,23 @@
+name: RT-06 · Integración aprobada
+on:
+  push:
+    branches: [revision-rt-tribus]
+    paths: ['.github/workflows/rt06-integracion.yml','scripts/apply_rt06.py']
+permissions:
+  contents: write
+jobs:
+  integrar:
+    if: github.ref == 'refs/heads/revision-rt-tribus'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python scripts/apply_rt06.py
+      - run: node --check docs/assets/app.js
+      - run: |
+          git config user.name "BIBLILU editorial"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/assets/entries.json data/entries.json data/registro_maestro.json editorial/rt-tribus/rt06-modelo-integrado.json
+          git commit -m "RT-06: sincronizar modales y metadatos aprobados"
+          git push origin HEAD:revision-rt-tribus

@@ -196,3 +196,7 @@ Cerrada editorial y técnicamente el 06/12/2026, candidato `e0b1eeae674a395337ae
 ## RT-06 — Apertura
 
 Autorizada tras cierre RT-05. Se adopta el inventario del prediagnóstico como punto de partida: 44 modales principales, 2 remisiones visibles y redirección histórica Amorreo; 597 registros modales globales. Se formalizan propuestas RT-06a–c de contenido, diseño, remisiones y sincronización, y control RT-06d. Pendientes de aprobación las propuestas de integración. No se alteran recursos operativos ni la edición pública.
+
+## RT-06a–c — Aprobaciones
+
+Aprobadas RT-06a, RT-06b y RT-06c. Se integra el modelo de introducción literal, título y transliteración, acceso a ficha y Atlas según estado real, remisiones canónicas y sincronización de fuentes y registro maestro. Se conservan las 47 rutas históricas y los 597 registros modales, así como las menciones preexistentes y las categorías ajenas a Tribus. Se distingue contenido íntegro de fuente de la introducción modal. Se prepara control estático y visual RT-06d. Sin publicación.

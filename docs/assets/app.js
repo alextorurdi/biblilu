@@ -1,20 +1,25 @@
 (() => {
   const base=document.body.dataset.base||'';
   const dialog=document.querySelector('#entry-dialog');
-  let entriesPromise;
+  let entriesPromise, modalOrigin, requestSerial=0;
   document.addEventListener('click',async event=>{
     const link=event.target.closest('a[data-entry]');
     if(!link||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||event.button!==0)return;
+    if(!dialog)return;
     event.preventDefault();
+    const request=++requestSerial;
     try{
       entriesPromise ||= fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
-      const entry=(await entriesPromise)[link.dataset.entry];if(!entry)throw Error('entrada');
+      const entry=(await entriesPromise)[link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
+      const tribe=entry.tribe_modal;
+      modalOrigin=link;
       const content=document.querySelector('#dialog-content');content.replaceChildren();
       const cat=document.createElement('p');cat.className='eyebrow';cat.textContent=entry.category;
-      const title=document.createElement('h2');title.id='dialog-title';title.textContent=entry.title;
+      const title=document.createElement('h2');title.id='dialog-title';title.textContent=tribe?tribe.name:entry.title;
+      if(tribe?.transliteration){const sub=document.createElement('span');sub.className='tribe-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.textContent=tribe.transliteration;title.append(sub);}
       const text=document.createElement('p');text.className='dialog-text';text.textContent=entry.body;
-      const full=document.createElement('a');full.href=link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
-      content.append(cat,title,text,full);dialog.showModal();dialog.scrollTop=0;
+      const full=document.createElement('a');full.href=tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
+      content.append(cat,title,text,full);if(!dialog.open)dialog.showModal();dialog.scrollTop=0;dialog.querySelector('.close')?.focus();
       if(link.dataset.entry.startsWith('lugares/')){
         fetch(base+'assets/mapas/catalogo.json').then(r=>{if(!r.ok)throw Error('mapas');return r.json()}).then(maps=>{
           if(!title.isConnected||!dialog.open)return;
@@ -29,8 +34,8 @@
       if(link.dataset.entry.startsWith('tribus/')){
         const group=document.createElement('div');group.className='map-links';
         const heading=document.createElement('strong');heading.textContent='En el Atlas de Pueblos';group.append(heading);
-        const a=document.createElement('a');a.href=base+'apendices/atlas-pueblos/index.html#pueblo='+encodeURIComponent(link.dataset.entry);
-        a.textContent='Mostrar ubicación o estado de identificación ↗';group.append(a);content.append(group);
+        const a=document.createElement('a');a.href=base+'apendices/atlas-pueblos/index.html#pueblo='+encodeURIComponent(tribe?.canonical||link.dataset.entry);
+        a.textContent=tribe?.atlas_label||'Mostrar ubicación o estado de identificación ↗';group.append(a);content.append(group);
       }
       if(link.dataset.entry.startsWith('onomastico/')){
         const slug=link.dataset.entry.split('/')[1];
@@ -44,8 +49,9 @@
           content.appendChild(group);
         }).catch(()=>{});
       }
-    }catch{location.href=link.href}
+    }catch{if(request===requestSerial)location.href=link.href}
   });
+  dialog?.addEventListener('close',()=>{requestSerial++;modalOrigin?.focus();modalOrigin=null;});
   dialog?.querySelector('.close').addEventListener('click',()=>dialog.close());
   dialog?.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
   let size=21;try{size=Number(localStorage.getItem('biblilu-font'))||21}catch{}size=Math.min(29,Math.max(17,size));
