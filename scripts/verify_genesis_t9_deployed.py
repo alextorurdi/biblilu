@@ -32,7 +32,10 @@ if navigation:manifest.update(navigation['sha256_sitio_modificado'])
 rt_manifest=ROOT/'editorial/rt-tribus/rt07-candidato.json'
 if rt_manifest.is_file():
     from stage_genesis_rt import main as check_rt
-    check_rt(rebuild=False)
+    # NAV-01 is validated by build.py --check before this public verification.
+    from normalize_navigation import normalize
+    normalize(ROOT/'docs',check=True)
+    check_rt(rebuild=False,check_public=False)
     manifest={p.relative_to(ROOT/'docs').as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'docs').rglob('*') if p.is_file()}
 def fetch(path):
     try:
