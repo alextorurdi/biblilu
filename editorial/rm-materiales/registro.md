@@ -54,8 +54,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrado y aprobado |
 | RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Cerrado y aprobado |
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Cerrado y aprobado |
-| RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | En curso |
-| RM-06 | Homogeneización y paridad de ventanas modales | Pendiente |
+| RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Cerrado y aprobado |
+| RM-06 | Homogeneización y paridad de ventanas modales | En curso |
 | RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
 
 Mantener cuatro enlaces superiores NAV-01, edición BES 2026, rutas, anclas, notas, referencias y manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
@@ -234,3 +234,11 @@ Ejecución [47705864311](https://github.com/alextorurdi/biblilu/actions/runs/477
 ## RM-05e.4 — Aprobación e integración
 
 Aprobadas RM-05e.4a–c. Commit c00fd7da4ebcf543d0d38a44e3c44dd130bbc62e: tres inserciones exactas de enlaces en Gn 28:14 (Polvo), 37:25 (Perfume) y 49:25 (Agua), tres retornos específicos y dos hipervínculos de las referencias principales. Conservadas las once exclusiones aprobadas y el contenido BES. RM-05e integrada, cierre técnico condicionado a RM-05f. Se abre RM-05f: check_rm05f_materiales.py (d11335f), check_rm05f_scenes.py (e2c0096), workflow 9b83280. Ejecución [47707989184](https://github.com/alextorurdi/biblilu/actions/runs/47707989184): control de diferencias exactas de escenas, balance 156 enlaces / 145 pares, once exclusiones, 55 retornos, 27 fichas e imágenes, bibliografía y paridad APA, regresión a 320/390/1280 px. No se publica.
+
+## RM-05f — Incidencia resuelta y cierre definitivo
+
+Ejecución 47707989184: las pruebas de preservación exacta de escenas, auditoría de Génesis y once exclusiones fueron satisfactorias; el comprobador de bibliografía falló en la línea 42 porque buscaba JSTOR en apa, no en enlaces_fuente. Corrección del comprobador 661d5f1be7b1a9bc9c9e0f282e2c8780b17ebca4: valida subtítulo y DOI en apa, URL JSTOR en enlaces_fuente y enlace visible en HTML. No modifica bibliografía. Ejecución [47708467667](https://github.com/alextorurdi/biblilu/actions/runs/47708467667), job 146268340582, éxito: 27 fichas e imágenes locales, 27 iconos, 27 apartados de relacionadas, 271 entradas únicas con paridad de identificadores APA/HTML, 27 relaciones bibliográficas revisadas, 214 destinos internos válidos, 55 retornos P6, nueve redirecciones conservadas. Tres inserciones exactas en escenas, restantes escenas idénticas a la base, 1533 versículos, 156 enlaces a Materiales, 145 pares ficha-versículo, 11 exclusiones aprobadas, cero enlaces fuera de cobertura, no léxicos o inválidos. Chromium 320/390/1280: 81 comprobaciones de fichas, 27 imágenes cargadas a cada resolución, sin desbordamientos ni errores JS. Capturas generadas, no inspeccionadas individualmente. RM-05e y RM-05f cerradas; **RM-05 cerrada definitivamente**. Base certificada: 661d5f1be7b1a9bc9c9e0f282e2c8780b17ebca4. No se publica.
+
+## RM-06 — Apertura
+
+Se abre la fase de homogeneización de ventanas modales tomando como modelo RT-06 y como fuente editorial las 27 fichas completas certificadas. Diagnóstico inicial: docs/assets/entries.json contiene 597 entradas, 27 de Materiales; las 27 contienen sintaxis Markdown que el JS presenta como texto literal y cuerpos extensos de 289–1331 palabras. El título modal y las fuentes de Plata conservan keseph en lugar del kesep̄ aprobado. La presentación de Tribus ya dispone de título y transliteración en líneas separadas. RM-06 debe preservar otras categorías, referencias y menciones, y mantener diferenciados los datos de ficha completa, ventana modal, registro maestro y reconstrucción. No se modifica la presentación hasta aprobar el modelo. Sin publicación.
