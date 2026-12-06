@@ -212,3 +212,7 @@ RT-06 cerrada técnica y editorialmente en el alcance aprobado. Candidato contro
 ## RT-07 — Apertura y candidato preliminar
 
 Autorizada la preparación de RT-07. Base pública `48a0b5480fe36d775817e5957a9ab7b6c5ff307d`, candidato de revisión `11405a5ffda911b87250ca3aebedf6f645886694`, sin divergencias de main. Se preservan las escenas BES 2026 byte a byte; preparación de reconstrucción T9/PA-09a–e en worktree separado y aplicación del diff de docs entre commits inmutables. Se valida inventario de blobs completo, metadatos seleccionados y cobertura de enlaces reales, diferenciando incidencias nuevas/preexistentes. Se repiten controles RT-01,02,04,05,06. No se activa publicación ni se modifican escenas. Pendientes resultados y decisiones de cobertura.
+
+### Primer ensayo de RT-07
+
+Reconstrucción de 932 archivos superada en 47681723699, 52 archivos docs modificados (sin escenas), 7 metadatos comprobados. El auditor inicial confundió seis rutas históricas de redirección de capítulos con las 34 escenas; se corrige el recuento distinguiendo rutas con versículos y rutas sin versículos, sin modificar datos ni relajar controles de 1533 versículos/260 notas/261 llamadas. Se repite el control integral.

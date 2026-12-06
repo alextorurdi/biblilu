@@ -21,10 +21,13 @@ def main():
     OUT.mkdir(parents=True,exist_ok=True)
     data=json.loads(read(D/'assets/entries.json'));model=json.loads(read(R/'editorial/rt-tribus/rt06-modelo-integrado.json'))['model']
     paths=sorted((D/'genesis').glob('*/index.html'))
-    verses={};allnotes=set();calls=0;direct=collections.Counter();details={};unresolved=[]
+    verses={};allnotes=set();calls=0;direct=collections.Counter();details={};unresolved=[];scenes=[];redirects=[]
     for p in paths:
         s=read(p);assert s==prior(p),p
-        doc=soup(s);allnotes.update(x['id'] for x in doc.select('li[id^="fn-"]'));calls+=len(doc.select('a.fn-link'))
+        doc=soup(s)
+        if doc.select_one('[id^="gn-"]'):scenes.append(str(p.relative_to(D)))
+        else:redirects.append(str(p.relative_to(D)))
+        allnotes.update(x['id'] for x in doc.select('li[id^="fn-"]'));calls+=len(doc.select('a.fn-link'))
         for el in doc.select('[id^="gn-"]'):
             if not re.fullmatch(r'gn-\d+-\d+',el['id']):continue
             ref=el['id'][3:].replace('-',':')
@@ -34,7 +37,7 @@ def main():
                 if a['id'].startswith('tribus/'):direct[a['id']]+=1
                 if a['id'] not in data:unresolved.append({'ref':ref,'entry':a['id']})
             verses[ref]={'escena':str(p.relative_to(D)),'links':links,'texto':el.get_text(' ',strip=True)}
-    assert len(paths)==34 and len(verses)==1533 and len(allnotes)==260 and calls==261
+    assert len(scenes)==34 and len(redirects)==6 and len(verses)==1533 and len(allnotes)==260 and calls==261,(len(scenes),len(redirects),len(verses),len(allnotes),calls)
     # Match unlinked explicit ethnonyms in canonical BES text. Preserve existing
     # person/place phrases; contextual candidates are not automatic replacements.
     corpus=json.loads(read(R/'data/genesis_1_24_bes.json'))+json.loads(read(R/'data/genesis_25_50_bes.json'))
@@ -72,7 +75,7 @@ def main():
         try:old=broken_in(p,soup(prior(p)))
         except subprocess.CalledProcessError:old=[]
         for h in cur:broken.append({'pagina':str(p.relative_to(D)),'href':h,'preexistente':h in old})
-    report={'escenas':len(paths),'versiculos':len(verses),'notas':len(allnotes),'llamadas_notas':calls,'disparadores_tribales':dict(direct),'sin_disparador_real':sorted(k for k in data if k.startswith('tribus/') and k not in direct),'coincidencias_sin_enlace_directo':missing,'contextos':details,'entradas_no_resueltas':unresolved,'html':len(pages),'destinos_comprobados':checked,'incidencias':broken,'incidencias_nuevas':sum(not x['preexistente'] for x in broken)}
+    report={'escenas':len(scenes),'rutas_historicas':redirects,'versiculos':len(verses),'notas':len(allnotes),'llamadas_notas':calls,'disparadores_tribales':dict(direct),'sin_disparador_real':sorted(k for k in data if k.startswith('tribus/') and k not in direct),'coincidencias_sin_enlace_directo':missing,'contextos':details,'entradas_no_resueltas':unresolved,'html':len(pages),'destinos_comprobados':checked,'incidencias':broken,'incidencias_nuevas':sum(not x['preexistente'] for x in broken)}
     (OUT/'cobertura.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print('RT07 AUDIT',json.dumps({k:v for k,v in report.items() if k not in ('contextos','incidencias','disparadores_tribales')},ensure_ascii=False))
     print('RT07 LINKS',json.dumps(broken,ensure_ascii=False))
