@@ -214,3 +214,11 @@ Revisada la integración efectiva de las tres precisiones RM-05a en JSON y HTML.
 ## RM-05b–d — Aprobación e integración
 
 Aprobadas RM-05b.1–4, RM-05c.1 y RM-05d.1. Script scripts/apply_rm05_references.py (565eb0a) consolida las 27 listas conservando cobertura por libro/capítulo/versículo, atributos y destinos anteriores, cualificadores de Gofer, 52 retornos P6 exactos, y aplica la lista aprobada de Sangre y eliminación exacta de dos párrafos residuales de Vino. No se altera el HTML exterior a Referencias. Control scripts/check_rm05bcd.py (f783505), con regresión de imágenes locales, bibliografía, redirecciones, navegación, enlaces y Chromium 320/390/1280 px. La integración se registrará en la rama únicamente si el control es satisfactorio. Sin publicación.
+
+## RM-05b–d — Cierre certificado
+
+Ejecución [47705402651](https://github.com/alextorurdi/biblilu/actions/runs/47705402651), job 146258686595, éxito. Commit integrado 592be1ee0e239a37e04b185553d94c5da5e1c5a0, manifiesto rm05bcd-integracion.json. 27 listas consolidadas; cobertura y atributos de enlace preservados, 52 retornos P6 intactos, 189 destinos internos válidos, 9 redirecciones conservadas, 271 entradas bibliográficas, 27 imágenes locales cargadas a 320/390/1280 px, 81 comprobaciones de fichas sin desbordamientos ni errores JS. Verificada eliminación de los dos residuos en Vino, reconstrucción de la lista de Sangre y distinción de contexto en Gofer. Las capturas se generaron sin revisión manual individual. RM-05b, c y d cerradas.
+
+## RM-05e — Apertura y diagnóstico inicial
+
+Cotejo léxico rm05e-cotejo-lexico.json (15b615d): 1533 versículos BES, 27 materiales, 156 pares ficha-versículo coincidentes, 9 fuera de referencias, ocho homónimos verbales y una expresión específica de Ónice. Propuestas rm05e-propuestas.md (177ce0a): RM-05e.1 completar diez fichas sin relacionadas; RM-05e.2 ampliar relaciones de diez fichas con apartado existente; RM-05e.3 no enlazar automáticamente homónimos ni desdoblar la piedra de ónice; RM-05e.4 auditoría de enlaces efectivos en escenas. Script audit_rm05e_materiales.py (95c60a6) preparado, sin cambios en escenas. Se requiere aprobación expresa de nuevas relaciones y de cualquier modificación de enlaces tras revisión contextual. Sin publicación.
