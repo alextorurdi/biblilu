@@ -53,8 +53,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrado y aprobado |
 | RM-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrado y aprobado |
 | RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Cerrado y aprobado |
-| RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | En curso |
-| RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
+| RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Cerrado y aprobado |
+| RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | En curso |
 | RM-06 | Homogeneización y paridad de ventanas modales | Pendiente |
 | RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
 
@@ -184,3 +184,13 @@ Control específico scripts/check_rm04_materiales.py (0535a13), workflow 8a1d999
 ### Incidencia del primer control RM-04
 
 Ejecución 47699281898: fallo del comprobador en Arena (línea 77), por tratar espacios codificados y guiones bajos del título de Commons como nombres distintos. Se preserva el archivo; corrección 5c379ff080153ea84a2a51a06ab7e910c2312aca, normalización de ambas representaciones al comprobar el original. Nueva ejecución 47699388633, pendiente de resultado.
+
+## RM-04 — Cierre definitivo
+
+La ejecución 47699388633 confirmó todos los controles estáticos (27 fichas, 15 huellas P5, 189 destinos internos, 52 retornos P6) y la geometría de las tres resoluciones, pero falló en la carga de las doce imágenes remotas de Commons. Se resolvió sin sustituir recursos: cache_rm04_materiales.py (6944116), check_rm04_local.py (8169eb8) y workflow 9516f27. Las imágenes se descargaron de sus fuentes aprobadas, se convirtieron a PNG proporcional de hasta 1200 px, sin recorte ni ampliación, con créditos y licencia conservados; Ónice mantiene 400 × 193. Manifiesto rm04-imagenes-locales.json: 12 registros con huellas originales y locales, dimensiones, URL y transformación. Las 15 copias P5 conservan sus huellas aprobadas.
+
+Certificación [47700489130](https://github.com/alextorurdi/biblilu/actions/runs/47700489130), trabajo 146243179939, éxito. Resultado: 27 figuras, 27 iconos, 27 imágenes cargadas a cada uno de 320/390/1280 px (81/81); 0 fallos de carga, desbordamientos o errores JS; 189 destinos válidos, 52 retornos P6, 9 redirecciones conservadas, 271 entradas bibliográficas, 27 relaciones bibliográficas revisadas. Verificada conservación del HTML no gráfico. Commit certificado 6ac4fdf7c0725d65b08d4408cf4274728afda7b9 y presencia de los 12 PNG y el manifiesto en la rama. Capturas generadas, no inspeccionadas individualmente. **RM-04 cerrado**. Sin publicación.
+
+## RM-05 — Apertura
+
+Se abre RM-05 siguiendo el prediagnóstico rm05-prediagnostico.md (625185f). Base certificada RM-04: 6ac4fdf7. Comenzar por cotejo bibliográfico y consistencia de las 27 fichas; preservar identificadores, enlaces anteriores y retornos P6. La fuente APA7 aún contiene 261 registros frente a 271 en el candidato HTML. Se comprobarán metadatos de las diez altas antes de sincronizar; las correcciones editoriales no autorizadas se propondrán por separado. Sin modificación de la publicación.
