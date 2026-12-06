@@ -35,7 +35,7 @@ for route,label in rows:
         assert ref,route
         links=REFLINK.findall(ref[1]);assert len(links)==len(set(links)),route
     old=subprocess.check_output(['git','show','48a0b5480fe36d775817e5957a9ab7b6c5ff307d:'+p.relative_to(ROOT).as_posix()]).decode()
-    assert set(ANCHOR.findall(old))==set(ANCHOR.findall(s)),(route,'link destinations')
+    assert set(ANCHOR.findall(old))<=set(ANCHOR.findall(s)),(route,'lost link destinations')
     for href in set(ANCHOR.findall(s)):
         u=urlsplit(href)
         if u.scheme or u.netloc:continue

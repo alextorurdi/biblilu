@@ -124,3 +124,7 @@ Control completado sobre `3eba50832f430c26d19e46fb58fc6dd132f62e27`: 46 entradas
 ## RT-04 — Candidato cartográfico preparado
 
 Se conserva intacto el Atlas actual. Candidato separado: `rt04-atlas-candidato.geojson`, 44 registros, 37 con geometría, seis desconocidos y Levitas sin territorio compacto, 19 anclajes regionales P5 para 16 fichas. Sin nuevos polígonos; coordenadas P5 pendientes de aprobación explícita. Plan: `rt04-propuestas.md`. No se modifica la publicación ni se integra el visor hasta aprobación.
+
+## RT-04d — Integración aprobada
+
+Aprobadas RT-04a–c, incluidas las coordenadas de los 19 anclajes regionales. Integrado catálogo de 44 registros (37 representados), filtros temáticos, rótulos sin símbolos de asentamiento, tratamiento de Levitas, 37 iconos y enlaces de las 17 fichas P4. Commits `c1305b9c2b8f9c4c51b76bdd9829c853f7a60f73`, `ca72e949dca7d27dabc247cf095f42e09961f4f2`, `f07ea70f07733193da98bc62170bf05021bfe442`. Se incorpora control estático y visual específico de RT-04, y una capa de reconstrucción posterior a RT-03; no se declara reproducibilidad integral de la edición hasta RT-07. Pendiente resultado de los controles. Sin publicación.

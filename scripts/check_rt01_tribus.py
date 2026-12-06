@@ -22,7 +22,7 @@ with sync_playwright() as pw:
         rows=page.locator('.entry-row.tribus')
         assert rows.count()==46 and rows.filter(visible=True).count()==46
         assert rows.locator('.tribe-index-original em').count()==44
-        assert rows.locator('.tribe-index-mark').count()==21
+        assert rows.locator('.tribe-index-mark').count()==37
         names=rows.locator('strong').evaluate_all("a=>a.map(x=>x.firstChild.textContent.trim())")
         assert page.evaluate("(a)=>a.every((x,i)=>i===0||a[i-1].localeCompare(x,'es')<=0)",names)
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),w
@@ -41,7 +41,7 @@ with sync_playwright() as pw:
             page.locator('.entry-body a[href$="/tribus/israelitas/index.html"]').click()
             assert page.url.endswith('/tribus/israelitas/index.html')
         assert not errors,errors
-        report[str(w)]={'filas':46,'transliteraciones':44,'remisiones':2,'iconos':21,'busquedas':6,'remisiones_comprobadas':2,'desbordamientos':0,'errores_js':0}
+        report[str(w)]={'filas':46,'transliteraciones':44,'remisiones':2,'iconos':37,'busquedas':6,'remisiones_comprobadas':2,'desbordamientos':0,'errores_js':0}
         page.close()
     browser.close()
 server.shutdown()

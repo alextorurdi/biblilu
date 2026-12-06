@@ -12,6 +12,11 @@ DOCS=ROOT/'docs'
 AP=DOCS/'apendices'
 ATLAS=json.loads((ROOT/'assets/atlas/pentateuco.geojson').read_text(encoding='utf-8'))
 FEATURES=ATLAS['features']
+# RT-04 es una capa posterior a las fichas P4 y RT-03; no regenerar con el modelo histórico.
+if len(FEATURES)==44:
+ import runpy
+ runpy.run_path(str(ROOT/'scripts/apply_rt04_atlas.py'),run_name='__main__')
+ raise SystemExit(0)
 BY_ID={f['properties']['id']:f for f in FEATURES}
 OLD=[e for e in json.loads((ROOT/'data/entries.json').read_text(encoding='utf-8')) if e['category']=='tribus' and e['id']!='tribus/amorreo']
 NEW=json.loads((ROOT/'data/tribus_nuevas.json').read_text(encoding='utf-8'))['new_entries']
