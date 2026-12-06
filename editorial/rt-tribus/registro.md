@@ -116,3 +116,11 @@ Revisión de Caldeos, Elamitas y Sidonios, con especial atención a respaldo bib
 ## RT-03f — Cierre del lote
 
 Aprobadas RT-03f.1–3 (Caldeos, Elamitas y Sidonios) y cuatro incorporaciones bibliográficas el 06/12/2026. Integradas las tres fichas y la bibliografía candidata (261 registros únicos). Se conservan las referencias bíblicas, los accesos al Atlas y la estructura aprobada. **RT-03f cerrado editorialmente; 27/27 fichas RT-03 integradas.** Pendiente control final de RT-03.
+
+## RT-03 — Cierre editorial y control estático
+
+Control completado sobre `3eba50832f430c26d19e46fb58fc6dd132f62e27`: 46 entradas de índice, 44 fichas principales con todos los apartados básicos y bibliografía de apoyo, 2 remisiones a Israelitas; 261 registros bibliográficos únicos y 359 enlaces bibliográficos con anclas y retornos recíprocos verificados, sin incidencias internas en dichos enlaces. Las 27 fichas RT-03 tienen acceso al Atlas. **RT-03 cerrado editorialmente y validado estáticamente.** Cotejo completo de otros enlaces y fuentes, control visual y reconstrucción quedan en RT-05–07.
+
+## RT-04 — Candidato cartográfico preparado
+
+Se conserva intacto el Atlas actual. Candidato separado: `rt04-atlas-candidato.geojson`, 44 registros, 37 con geometría, seis desconocidos y Levitas sin territorio compacto, 19 anclajes regionales P5 para 16 fichas. Sin nuevos polígonos; coordenadas P5 pendientes de aprobación explícita. Plan: `rt04-propuestas.md`. No se modifica la publicación ni se integra el visor hasta aprobación.
