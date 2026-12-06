@@ -21,7 +21,7 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 | RT-02 | Encabezados y estructura | Cerrado y verificado |
 | RT-03 | Revisión y ampliación de fichas antiguas | Cerrado y verificado |
 | RT-04 | Integración cartográfica en el Atlas | Cerrado y verificado |
-| RT-05 | Bibliografía, remisiones y enlaces | Pendiente |
+| RT-05 | Bibliografía, remisiones y enlaces | En curso |
 | RT-06 | Homogeneización de ventanas modales | Pendiente |
 | RT-07 | Control integral y publicación | Pendiente |
 
@@ -136,3 +136,7 @@ El control de destinos originales detectó ocho retornos bíblicos P6 perdidos d
 ## RT-04 — Cierre técnico y editorial
 
 **Cerrada y validada el 06/12/2026.** Candidato controlado `4d200b1817268c8b314c3a12e68e2756142adab6`. Control específico [RT-04](https://github.com/alextorurdi/biblilu/actions/runs/47632422989), trabajo 146027781629, artefacto 15980546115: 44 registros, 37 representados, 19 anclajes P5 idénticos, 27 geometrías originales conservadas, 44 enlaces desde ficha, 37 iconos, paridad de recursos, sintaxis JS correcta. Chromium a 320/390/1280 px: búsqueda, filtros (31 asociados a Génesis y 14 posteriores, Israelitas en ambas), selección Dan/Israelitas, Levitas/Zuzitas, zoom y retorno a ficha; sin desbordamientos ni errores JS. Control [RT-01](https://github.com/alextorurdi/biblilu/actions/runs/47632309989) superado con 37 iconos. Control de regresión [RT-02](https://github.com/alextorurdi/biblilu/actions/runs/47632422953), trabajo 146027781447, artefacto 15979584256: 46 entradas y 44 títulos y Referencias uniformes en tres resoluciones, 272 destinos internos verificados, ninguna incidencia y ningún apartado básico ausente. Restaurados los ocho retornos P6 detectados durante la primera prueba. Capturas generadas por Chromium; no se declara inspección humana individual de las imágenes. La reconstrucción completa del sitio y la publicación quedan reservadas a RT-07. RT-05 es la siguiente fase, pendiente de apertura.
+
+## RT-05 — Apertura y diagnóstico
+
+Autorizado el inicio el 06/12/2026. Base `2a405d537114a920813b5c746f19bb40bb58a685`. Lectura de Referencias de las 44 fichas: 15 con párrafos adicionales que requieren consolidación o reordenación, residuo de borrador en Zabulón; preservar distinciones de referencias relacionadas y todos los enlaces P6. Bibliografía HTML 261, fuente APA7 223, 38 altas RT-03 no sincronizadas, catálogo legado 69. Primer cotejo de Marriner, Potts, Beaulieu y Sader. Propuestas `rt05-propuestas.md` e inventario `rt05-inventario.json`. Sin modificaciones a fichas o Atlas; pendiente aprobación de RT-05a.1–3 y RT-05b.1, y cotejo bibliográfico RT-05c.
