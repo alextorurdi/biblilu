@@ -39,7 +39,11 @@ catalog=json.loads((ROOT/'data/bibliography_apa7.json').read_text(encoding='utf-
 assert len(catalog['entries'])==271 and {x['id'] for x in catalog['entries']}=={a['id'] for a in bibitems}
 assert '27*(4), 557' in next(x['apa'] for x in catalog['entries'] if x['id']=='bib-erb-satullo-2019-iron')
 assert '10.1093/oxfordhb/9780195376142.013.0039' in next(x['apa'] for x in catalog['entries'] if x['id']=='bib-muhly-2011-metals-metallurgy')
-assert 'www.jstor.org/stable/jj.40478829.8' in next(x['apa'] for x in catalog['entries'] if x['id']=='bib-muthukumaran-2025-bdellium')
+muthu=next(x for x in catalog['entries'] if x['id']=='bib-muthukumaran-2025-bdellium')
+assert 'held in Berlin on 6th August 2022' in muthu['apa']
+assert 'https://www.jstor.org/stable/jj.40478829.8' in muthu['enlaces_fuente']
+assert bib.find(id=muthu['id']).select_one('a[href="https://www.jstor.org/stable/jj.40478829.8"]')
+assert '10.2307/jj.40478829.8' in muthu['apa']
 old_bib=old(DOCS/'bibliografia/index.html')
 assert {a['id'] for a in old_bib.select('article.bib-item')} <= {a['id'] for a in bibitems}
 reviewed={'arena','asfalto','bedelio','brea','bronce','gofer','hierro','ladrillo','onice','oro','piedra','plata'}
