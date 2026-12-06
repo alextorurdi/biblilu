@@ -136,3 +136,11 @@ Aprobadas RM-03b.1–4 y las tres altas bibliográficas. Integraciones: Bronce 3
 ## RM-03c — Apertura
 
 Propuestas completas en [rm03c-propuestas.md](rm03c-propuestas.md), commit 28695cd9a5033eda1554cd5d03ea6fcdfd6618c7. Ónice, Oro, Piedra y Plata; propuestas de tres altas (Naudé y Miller-Naudé 2020, Moorey 1994, Powell 1996). Corrección filológica de keseph a kesep̄ propuesta para aprobación expresa, conservando variante de búsqueda y rutas; sincronización modal en RM-06. Pendiente cotejo BES de los pasajes añadidos al integrar, aprobación de las cuatro propuestas y control integral de RM-03. No se modifican las cuatro fichas ni se publica antes de aprobación.
+
+## RM-03c — Integración aprobada
+
+Aprobadas RM-03c.1–4, transliteración de Plata y tres altas bibliográficas. Integraciones: Ónice 41d6c32; Oro 1928796; Piedra c545598; Plata 3faa35e; índice c0fa738 (kesep̄ visible; keseph se mantiene como alias). Bibliografía a0e7b53: 271 registros, tres altas (Naudé y Miller-Naudé 2020, Moorey 1994, Powell 1996), reutilizado Brown et al. Cotejados Gn 2:12, 29:2-10, 37:28 y 41:42 con BES 2026; en Oro se emplea cadena de oro alrededor del cuello en vez de collar, conforme al texto, y en Piedra se precisa que Jacob retira la piedra. Se preservaron todas las etiquetas de enlaces originales en las cuatro fichas. Sin cambio de imágenes o modales. 12/12 fichas antiguas integradas.
+
+## RM-03 — Control integral
+
+Script scripts/check_rm03_materiales.py (35be3be) y workflow 6654972. Base certificada RM-02. Verifica las 27 fichas, preservación de enlaces, imágenes, anclas, 9 redirecciones y retornos P6, bibliografía y reciprocidad de las nuevas relaciones, destinos internos, navegación y Chromium a 320/390/1280 px, búsqueda de ambas transliteraciones y regresión RM-01. Ejecución 47697769744 en curso. Sincronización de fuentes de reconstrucción y modales reservadas para RM-05–07. No se publica.
