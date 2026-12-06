@@ -18,7 +18,25 @@ if __name__ == '__main__':
   if sys.argv[1:] not in ([],['--check']):
    raise SystemExit('Usar scripts/build.py [--check] o un modo de candidato explícito.')
   from stage_genesis_rt import main as _regenerate_rt
-  _regenerate_rt(rebuild=True,restore='--check' not in sys.argv[1:])
+  # NAV-01 is a separate, deterministic presentation layer over the certified RT snapshot.
+  from normalize_navigation import normalize as _normalize_nav
+  import tempfile as _tempfile, shutil as _shutil, filecmp as _filecmp
+  _root=_Path(__file__).resolve().parents[1]
+  if '--check' in sys.argv[1:]:
+   # Reconstruct the historical candidate without comparing the normalized docs
+   # to its historical byte hashes. Validate the normalized reconstruction instead.
+   _regenerate_rt(rebuild=True,restore=False,check_public=False)
+   with _tempfile.TemporaryDirectory() as _td:
+    _target=_Path(_td)/'docs'
+    _shutil.copytree(_root/'build/rt07-site',_target)
+    _normalize_nav(_target)
+    _actual={p.relative_to(_root/'docs'):p.read_bytes() for p in (_root/'docs').rglob('*') if p.is_file()}
+    _expected={p.relative_to(_target):p.read_bytes() for p in _target.rglob('*') if p.is_file()}
+    assert _actual==_expected, 'NAV-01: reconstrucción distinta de docs'
+    _normalize_nav(_root/'docs',check=True)
+  else:
+   _regenerate_rt(rebuild=True,restore=True)
+   _normalize_nav(_root/'docs')
   raise SystemExit(0)
  _t9_manifest=_Path(__file__).resolve().parents[1]/'editorial/t9-genesis-bes2026/release-manifest.json'
  if _t9_manifest.is_file():
