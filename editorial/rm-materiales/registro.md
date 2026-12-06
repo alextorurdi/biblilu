@@ -98,3 +98,11 @@ Pendiente integración de RM-02b y control de regresión integral. No se declara
 ## RM-02b — Aprobación editorial
 
 El editor aprueba RM-02b.1, RM-02b.2, RM-02b.3 y RM-02b.4 y autoriza cerrar RM-02 e iniciar RM-03 únicamente si los controles técnicos y visuales son satisfactorios. Se preservarán las referencias, destinos y atributos P6; no se amplían los contenidos académicos ni se publica.
+
+## RM-02b — Integración
+
+Candidato estructural 41d78aa6665c5c4c5d7ff61026e822c4a3b145c0. Revisadas 27 fichas, 26 modificadas (Mirra no requería cambios estructurales). Integradas 20 secciones Menciones bíblicas (rectificación del inventario inicial: Sangre también la tenía), tres Referencias adicionales y 15 bloques P6 dentro de Referencias. Eliminadas 90 entradas redundantes mediante coincidencia exacta de enlace o texto; conservados rangos y versículos concretos, y variantes de enlace con atributos P6 diferentes. Unificadas 11 navegaciones de fichas relacionadas al formato h2/lista; renombrado encabezado de Ónice. Comparación estática durante transformación de las 27 fichas: conjunto de etiquetas de enlace completas idéntico antes/después, una sección Referencias y ausencia de encabezados y navegaciones obsoletos. No se altera el texto académico, las imágenes ni los modales.
+
+Incidencias reservadas a revisión: Vino contiene dos párrafos residuales de borradores de Tribus; Sangre tiene una referencia principal reducida a Gn 37:22 pese al contenido más extenso. No se retiran ni amplían en esta integración; proponer en RM-03/RM-05. Tres fichas sin Simbolismo y doce sin Bibliografía de apoyo quedan pendientes de las fases aprobadas.
+
+Control independiente: script db3003e5318ee2eab65690d888d5fcd27d1c7309 y workflow e7cf5e656052ab7a8b588581c5bfc09a3524a08d. Verificación de destinos, preservación de enlaces y P6, estructura y visualización de 27 fichas a 320/390/1280 px y regresión RM-01. Pendiente resultado; no se cierra RM-02 ni se inicia RM-03 antes de certificación. Sin publicación.
