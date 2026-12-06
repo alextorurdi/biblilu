@@ -164,3 +164,7 @@ Tanner integrado `ed7e4e47313141f4f2bd41d113008184f3661f80`; relaciones integrad
 ### Control del primer lote de relaciones
 
 Control RT-05 `47635138208` superado en `e7a99d133135cec3a4757d42a60535e82b36c649`, tras adaptar las invariantes a las dos decisiones aprobadas (Tanner y relaciones). RT-02 `47634870542` y RT-04 `47634870568` superados en el commit que completa las relaciones. No se altera producción. RT-05c.4 y RT-05e.2 pendientes de aprobación; comprobación semántica bíblica restante y cierre RT-05f pendientes.
+
+## RT-05c.4 / RT-05e.2 — Aprobaciones
+
+Aprobadas el 06/12/2026: sustitución del enlace de Na’aman (2014) por DOI oficial 10.2143/BIB.95.4.3186127, con conservación de ID, autor, año, título, páginas y retornos; 38 relaciones de las 15 fichas restantes. Integración en rama de revisión, sin publicación.
