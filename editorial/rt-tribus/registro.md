@@ -128,3 +128,7 @@ Se conserva intacto el Atlas actual. Candidato separado: `rt04-atlas-candidato.g
 ## RT-04d — Integración aprobada
 
 Aprobadas RT-04a–c, incluidas las coordenadas de los 19 anclajes regionales. Integrado catálogo de 44 registros (37 representados), filtros temáticos, rótulos sin símbolos de asentamiento, tratamiento de Levitas, 37 iconos y enlaces de las 17 fichas P4. Commits `c1305b9c2b8f9c4c51b76bdd9829c853f7a60f73`, `ca72e949dca7d27dabc247cf095f42e09961f4f2`, `f07ea70f07733193da98bc62170bf05021bfe442`. Se incorpora control estático y visual específico de RT-04, y una capa de reconstrucción posterior a RT-03; no se declara reproducibilidad integral de la edición hasta RT-07. Pendiente resultado de los controles. Sin publicación.
+
+### Incidencia detectada en el control de regresión RT-02
+
+El control de destinos originales detectó ocho retornos bíblicos P6 perdidos durante RT-03e (cinco de Filisteos y tres de Horeos). Se restauran sus anclas y atributos originales dentro de Referencias, sin alterar la redacción aprobada. Se mantiene la comprobación de preservación de destinos y se repite el control.
