@@ -50,8 +50,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | Fase | Objeto | Estado |
 |---|---|---|
 | RM-00 | Inventario, diagnóstico y aprobación del modelo | Cerrado y aprobado |
-| RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | En curso |
-| RM-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
+| RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrado y aprobado |
+| RM-02 | Encabezados y estructura; integración de menciones en Referencias | En curso |
 | RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Pendiente |
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Pendiente |
 | RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
@@ -73,3 +73,11 @@ Normalizar las 27 filas con el formato de título secundario ya existente en Mat
 Candidato del índice: `a58f15981486830342ad14c5e657a9b6e8718af8`. Comprobación estática realizada antes del commit: 27 filas, 27 rutas únicas, 27 títulos secundarios con transliteración literal del data-search original, 27 columnas de acceso, 8 iconos originales conservados, orden alfabético español, 27 valores data-search y rutas sin cambios, navegación superior idéntica. Se añade una explicación de los iconos existentes. No se modifican las fichas individuales, imágenes, bibliografía, modales ni edición pública.
 
 Control de navegador preparado en `scripts/check_rm01_materiales.py` (f5c6d41474233f31795bdd4c643d7d58321fab96); workflow de solo lectura `.github/workflows/rm01-materiales.yml` (22de827d44464420c13a8d38662755207b08b5ab). Comprueba índice y geometría a 320/390/1280 px, 6 búsquedas y 3 accesos por resolución, cuatro enlaces superiores, errores JS y capturas. Consultada la ejecución de push: aún no se devuelve ninguna ejecución. No se certifica el control visual ni se cierra RM-01 hasta verificar resultado y obtener aprobación editorial del candidato. La reconstrucción ordinaria queda para RM-07.
+
+## RM-01 — Cierre editorial y técnico
+
+El editor aprueba el candidato RM-01 y autoriza cerrar la fase si los controles son satisfactorios e iniciar RM-02. Control [47694553254](https://github.com/alextorurdi/biblilu/actions/runs/47694553254), trabajo 146224453476, artefacto 16005814708, SHA 22de827d44464420c13a8d38662755207b08b5ab: todos los pasos superados. Chromium a 320/390/1280 px: 27 filas, 27 transliteraciones, 8 iconos, 6 búsquedas y 3 accesos por resolución; cuatro enlaces superiores, sin desbordamientos ni errores JS. Capturas generadas, no inspeccionadas individualmente. RM-01 cerrado; sin publicación.
+
+## RM-02 — Apertura
+
+Normalizar encabezados de las 27 fichas siguiendo el formato de título secundario ya presente en las 12 antiguas. Integrar menciones y referencias adicionales dentro de Referencias sin perder texto, destinos, atributos ni anclas. Revisar Ónice para integrar identificación en Características y usos, conservando el texto. No completar contenidos académicos ausentes hasta RM-03; diferir consolidación semántica y bibliografía a RM-05. Mantener navegación NAV-01, ilustraciones y modales existentes. Control estático y visual antes de cierre.
