@@ -1,0 +1,35 @@
+name: RM-04 · Recursos locales y certificación
+on:
+  push:
+    branches: [revision-rm-materiales]
+    paths: ['.github/workflows/rm04-local.yml','scripts/cache_rm04_materiales.py','scripts/check_rm04_local.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4 pillow
+      - run: python scripts/cache_rm04_materiales.py
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rm04_local.py
+      - name: Registrar únicamente candidato certificado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rm-materiales
+          git add docs/assets/rm04-materiales/ docs/apendices/materiales/ editorial/rm-materiales/rm04-imagenes-locales.json
+          git -c user.name='BIBLILU editorial CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RM-04: conservar localmente los doce recursos documentales certificados'
+          git push origin HEAD:refs/heads/revision-rm-materiales
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm04-local-control
+          path: |
+            build/rm04-local-control/
+            editorial/rm-materiales/rm04-imagenes-locales.json
