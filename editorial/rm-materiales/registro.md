@@ -106,3 +106,7 @@ Candidato estructural 41d78aa6665c5c4c5d7ff61026e822c4a3b145c0. Revisadas 27 fic
 Incidencias reservadas a revisión: Vino contiene dos párrafos residuales de borradores de Tribus; Sangre tiene una referencia principal reducida a Gn 37:22 pese al contenido más extenso. No se retiran ni amplían en esta integración; proponer en RM-03/RM-05. Tres fichas sin Simbolismo y doce sin Bibliografía de apoyo quedan pendientes de las fases aprobadas.
 
 Control independiente: script db3003e5318ee2eab65690d888d5fcd27d1c7309 y workflow e7cf5e656052ab7a8b588581c5bfc09a3524a08d. Verificación de destinos, preservación de enlaces y P6, estructura y visualización de 27 fichas a 320/390/1280 px y regresión RM-01. Pendiente resultado; no se cierra RM-02 ni se inicia RM-03 antes de certificación. Sin publicación.
+
+## RM-02 — Incidencia del primer control independiente
+
+Ejecución 47695582009, trabajo 146227674189: fallo en línea 27 del script por contar todos los directorios con index.html, incluidos destinos históricos que no figuran en las 27 entradas del índice. No se alcanzaron las pruebas de las fichas ni el navegador. Corrección a030cab2ad9ea5ae3ef4dac33bdbd9571703b74f: obtener el inventario del índice oficial, exigir 27 destinos únicos existentes y comprobar que las demás rutas históricas se conservan literalmente respecto a la base; cachear las anclas de destinos HTML. Sin cambios en contenido editorial. Nueva ejecución [47695724379](https://github.com/alextorurdi/biblilu/actions/runs/47695724379), pendiente de resultado.
