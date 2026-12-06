@@ -51,8 +51,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 |---|---|---|
 | RM-00 | Inventario, diagnóstico y aprobación del modelo | Cerrado y aprobado |
 | RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrado y aprobado |
-| RM-02 | Encabezados y estructura; integración de menciones en Referencias | En curso |
-| RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Pendiente |
+| RM-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrado y aprobado |
+| RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | En curso |
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Pendiente |
 | RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
 | RM-06 | Homogeneización y paridad de ventanas modales | Pendiente |
@@ -110,3 +110,11 @@ Control independiente: script db3003e5318ee2eab65690d888d5fcd27d1c7309 y workflo
 ## RM-02 — Incidencia del primer control independiente
 
 Ejecución 47695582009, trabajo 146227674189: fallo en línea 27 del script por contar todos los directorios con index.html, incluidos destinos históricos que no figuran en las 27 entradas del índice. No se alcanzaron las pruebas de las fichas ni el navegador. Corrección a030cab2ad9ea5ae3ef4dac33bdbd9571703b74f: obtener el inventario del índice oficial, exigir 27 destinos únicos existentes y comprobar que las demás rutas históricas se conservan literalmente respecto a la base; cachear las anclas de destinos HTML. Sin cambios en contenido editorial. Nueva ejecución [47695724379](https://github.com/alextorurdi/biblilu/actions/runs/47695724379), pendiente de resultado.
+
+## RM-02 — Cierre editorial y técnico
+
+Control independiente [47695724379](https://github.com/alextorurdi/biblilu/actions/runs/47695724379) concluido con éxito; trabajo 146228126296, artefacto 16007466296, SHA a030cab2ad9ea5ae3ef4dac33bdbd9571703b74f. Verificado el registro de resultados: 27 fichas indexadas y 9 redirecciones históricas intactas; 179 destinos internos únicos sin incidencias, 52 retornos P6 preservados, 17 fichas con sección de relacionadas. Se mantienen los enlaces completos, anclas, imágenes y navegación. Chromium 320/390/1280 px: 81 comprobaciones de fichas, encabezados y Referencias, cero desbordamientos y errores JS; regresión RM-01 superada, 18 búsquedas, 9 accesos y 8 iconos por resolución. Capturas generadas, no inspeccionadas individualmente. RM-02 cerrado conforme a autorización editorial previa; no se publica.
+
+## RM-03 — Apertura
+
+Revisión académica prioritaria de las doce fichas antiguas sin Bibliografía de apoyo. Se organiza en tres lotes de cuatro: RM-03a (Arena, Asfalto, Bedelio, Brea), RM-03b (Bronce, Gofer, Hierro, Ladrillo), RM-03c (Ónice, Oro, Piedra, Plata). Se auditarán definición, hechos bíblicos, características y usos, simbolismo, etimología y respaldo documental; se conservará la distinción entre identificación cierta, plausible y desconocida, y se evitará crear simbolismo artificial. Se priorizan las carencias de Asfalto, Bedelio y Gofer. Las propuestas deberán incluir fuentes identificables y pasar aprobación antes de integración. Las incidencias de Sangre y Vino se reservan a RM-05 según registro previo. No se modificarán modales, imágenes ni rama pública en esta fase. RM-03a iniciado con diagnóstico de sus cuatro fichas.
