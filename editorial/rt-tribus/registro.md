@@ -172,3 +172,7 @@ Aprobadas el 06/12/2026: sustitución del enlace de Na’aman (2014) por DOI ofi
 ## RT-05c.4 / RT-05e.2 — Integración
 
 DOI integrado en `26b76abe5a67398c7373302e704f0ebe0c400805`. Segundo lote integrado en `0319064fb1a8b54a2e2dab380e277a831ce08713` y `c93323b00733a5840db42de301aebe7ef1db4e9e`. Se amplía la invariancia de RT-05 exclusivamente a estas aprobaciones: 44 fichas con relaciones y 84 destinos, 261 obras y sus retornos preservados. Control pendiente de ejecución. Sin publicación.
+
+## RT-05c.4 / RT-05e.2 — Control y continuación RT-05f
+
+Control RT-05 [47635488617](https://github.com/alextorurdi/biblilu/actions/runs/47635488617) superado en `7a142fe331d799f7491de9de05ae1012ea79e3cb`, trabajo 146037542758; 44 fichas, 212 enlaces a Génesis, 359 bibliográficos, 84 relaciones. RT-02 47635456445 y RT-04 47635456449 superados. Se cierran las integraciones c.4 y e.2. Se sincronizan los estados de cotejo de 34 obras con los registros anteriores, conservando las reservas y las referencias APA. RT-05f: contraste léxico de 44 fichas contra los 1533 versículos de Génesis BES 2026, con propuestas de ampliación RT-05a.4 (gentilicios y genealogías) y RT-05a.5 (referencias geográficas relacionadas); todas las nuevas anclas comprobadas. Se mantienen pendientes la aprobación de propuestas y la revisión semántica integral de otros libros. No se afirma que la búsqueda léxica sea cotejo exhaustivo de todas las referencias. Sin publicación.
