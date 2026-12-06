@@ -28,7 +28,11 @@ def validate_bibliography(page):
     assert all(by[k]==v for k,v in oldby.items())
     assert len(set(by)-set(oldby))==38
     assert all(items[k][0]==e['apa'] and set(items[k][1])==set(e['categories']) for k,e in by.items()),[k for k,e in by.items() if items[k][0]!=e['apa'] or set(items[k][1])!=set(e['categories'])]
-    assert all(olditems[k][2]<=items[k][2] for k in olditems)
+    for k in olditems:
+        preserved=olditems[k][2]
+        if k=='bib-tanner-2008-amalek':
+            preserved=preserved-{'https://www.die-bibel.de/stichwort/13085'}|{'https://bibelwissenschaft.de/stichwort/13085/'}
+        assert preserved<=items[k][2],k
     assert set(re.findall(r'\bid="ref-(\d+)"',b))==set(re.findall(r'\bid="ref-(\d+)"',prior(D/'bibliografia/index.html')))
     assert '1514–1535' in items['bib-marriner-2006-sidon'][0] and '10.1017/CBO9781316148501' in items['bib-potts-2016-elam'][0]
     assert b==read(E/'rt05-bibliografia-template.html')
@@ -44,7 +48,15 @@ def validate():
             continue
         a=re.search(r'(<h2>Referencias</h2>)([\s\S]*?)(?=<h2>)',s)
         b=re.search(r'(<h2>Referencias</h2>)([\s\S]*?)(?=<h2>)',old)
-        assert s[:a.start(2)]==old[:b.start(2)] and s[a.end(2):]==old[b.end(2):],route
+        approved=json.loads(read(E/'rt05e-enlaces-propuestos.json'))['fichas']
+        expected=old[b.end(2):]
+        slug=route.split('/')[0]
+        if slug in approved:
+            sec='<h2>Fichas relacionadas</h2><ul>'+''.join('<li><a href="../../../apendices/'+p+'/index.html">'+html.escape(label,quote=False)+'</a></li>' for p,label in approved[slug])+'</ul>'
+            assert expected.count('</div></article>')==1,route
+            expected=expected.replace('</div></article>',sec+'</div></article>',1)
+            counts['relaciones_lote1']+=len(approved[slug])
+        assert s[:a.start(2)]==old[:b.start(2)] and s[a.end(2):]==expected,route
         assert links(old)<=links(s),route
         assert len(re.findall('<p>',a[2]))==1
         counts['fichas']+=1
@@ -67,7 +79,9 @@ def validate():
                 related.append({'ficha':route,'apartado':label,'destinos':sorted(links(m[1]))})
         if route=='zabulon/index.html':assert 'Fichas nuevas 106–132' not in s
     assert counts['fichas']==44 and counts['enlaces_gn']==212 and counts['enlaces_gn_anteriores']==111
-    result={'fase':'RT-05','controles':dict(counts),'bibliografia':len(items),'enlaces_originales_conservados':True,'redaccion_fuera_de_referencias_identica':True,'incidencias_internas':0,'inventario_relacionados':related}
+    assert counts['Fichas relacionadas']==29 and counts['relaciones_lote1']==28
+    assert sum(len(x['destinos']) for x in related if x['apartado']=='Fichas relacionadas')==46
+    result={'fase':'RT-05','controles':dict(counts),'bibliografia':len(items),'enlaces_originales_conservados':True,'redaccion_academica_identica_salvo_relaciones_aprobadas':True,'incidencias_internas':0,'inventario_relacionados':related}
     (R/'build/rt05-control').mkdir(parents=True,exist_ok=True)
     (R/'build/rt05-control/resultado.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
     print('RT05 CONTROL',json.dumps(result,ensure_ascii=False))

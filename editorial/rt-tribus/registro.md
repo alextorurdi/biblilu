@@ -156,3 +156,7 @@ Control independiente [47634172761](https://github.com/alextorurdi/biblilu/actio
 ## RT-05c.3 y RT-05e.1 — Aprobaciones
 
 Aprobadas el 06/12/2026. Se sustituye el enlace de Tanner en HTML, JSON APA7 y plantilla de reconstrucción, sin alterar ID, autor, título, año ni retornos. Se autoriza añadir las 28 relaciones de las 12 fichas del primer lote. Integración por lotes, sin publicación.
+
+## RT-05c.3 / RT-05e.1 — Integración y continuación
+
+Tanner integrado `ed7e4e47313141f4f2bd41d113008184f3661f80`; relaciones integradas `aaae4ec1b3764ac06aa6ec3dce2efb3f16d2179d` y `7183c0b7ea766133704757ccf92cf0729046ae74`. 29 fichas con relaciones, 46 enlaces previstos (28 nuevos). Control actualizado para admitir exclusivamente el enlace externo y las relaciones aprobadas. Cotejo de las 15 obras restantes completado en metadatos fundamentales; sumado al registro de 23 del lote anterior (no revalidado hoy), 38/38 con registro de contraste. Propuesta RT-05c.4: DOI oficial de Na’aman; RT-05e.2: 38 enlaces para las 15 fichas restantes. No se declaran verificadas todas las afirmaciones ni todos los pasajes bíblicos. Pendiente aprobación de ambas propuestas y resultado de control. Sin publicación.
