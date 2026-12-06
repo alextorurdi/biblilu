@@ -166,3 +166,7 @@ Cotejadas las páginas individuales de Commons de los 23 archivos existentes. Do
 ## RM-04b — Aprobación editorial
 
 El editor aprueba las 23 propuestas RM-04b.01–23 y ordena continuar con RM-04c (06/12/2026). Los pies, alternativas, créditos y licencias declaradas quedan aprobados conforme al documento rm04b-auditoria.md. Su integración se reserva a RM-04d, junto con la comprobación de las transformaciones P5 y la carga efectiva. Se abre RM-04c para seleccionar imágenes documentales de Bedelio, Brea, Gofer y Ónice, preservando la incertidumbre de identificación; ninguna imagen nueva se integrará sin aprobación. Sin publicación.
+
+## RM-04c — Candidatos documentales
+
+Cuatro propuestas en [rm04c-propuestas.md](rm04c-propuestas.md), commit 47b5cbc09f2872f9418b950ff5b70d0761093faa. Bedelio: Jacopo188, CC BY-SA 3.0, resina sin especie confirmada. Brea: Mohammad Shajahan, CC BY-SA 4.0, construcción naval tradicional moderna. Gofer: Al*from*Lig, CC BY-SA 4.0, sección de cedro del Líbano como hipótesis. Ónice: Victor Slyotov, permiso de reutilización con atribución, ónice agático, resolución 400 × 193. Cotejadas fichas de origen y declaraciones de licencia; sin comprobación local de píxeles o carga. Selección pendiente de aprobación; RM-04d integrará únicamente imágenes aprobadas y pies de RM-04b. No se modifica la publicación.
