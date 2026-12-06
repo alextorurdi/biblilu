@@ -206,3 +206,7 @@ El editor aprueba RM-05a.1, RM-05a.2 y RM-05a.3. Integradas las precisiones en d
 ## RM-05b — Apertura y diagnóstico
 
 Inventariados los bloques Referencias de las 27 fichas. Propuestas RM-05b.1–4 registradas en [rm05b-propuestas.md](rm05b-propuestas.md), 05723b3. Modelo RT-05: fusión de listas sin pérdida de cobertura ni enlaces, accesos específicos en rangos, conservación de 52 retornos P6. Sangre y residuo editorial de Vino reservados para RM-05c/d. Sin modificación de las referencias antes de aprobación; sin publicación.
+
+## RM-05b — Revalidación de estado y preparación de incidencias
+
+Revisada la integración efectiva de las tres precisiones RM-05a en JSON y HTML. Contrastados los bloques Referencias de las 27 fichas: 17 con párrafos adicionales susceptibles de fusión, nueve sin segundo párrafo y Sangre como caso específico; preservación obligatoria de 52 retornos P6. Actualizada propuesta RM-05b (83eff31): incluir expresamente Gn 1:20–22 en Agua y conservar el orden canónico ya correcto de Hierro. Preparadas RM-05c.1 y RM-05d.1 en rm05cd-propuestas.md (1c8f048): lista de Sangre derivada de las citas del cuerpo y accesos existentes; supresión exacta de dos párrafos residuales de Vino. RM-05b–d pendientes de aprobación explícita; no se han modificado fichas ni publicado. La indicación de revisar estado y seguir se interpreta como continuación de auditoría, no como aprobación de propuestas editoriales pendientes.
