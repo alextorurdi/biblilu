@@ -1,19 +1,7 @@
 {
   "type": "FeatureCollection",
-  "metadata": {
-    "title": "Atlas de Pueblos · Pentateuco",
-    "revision": "1.0",
-    "scope": "Pueblos mencionados en el Pentateuco; no representa un único momento histórico",
-    "precision": "Localizaciones y contornos editoriales orientativos, no fronteras históricas ni identificación arqueológica garantizada",
-    "projection": "WGS84 (EPSG:4326)",
-    "legend": {
-      "nucleo": "Núcleo documentado o propuesto",
-      "nucleos": "Varios núcleos narrativos",
-      "aproximada": "Área geográfica aproximada",
-      "difusa": "Área amplia o difusa",
-      "desconocida": "Sin localización representable"
-    }
-  },
+  "estado": "aprobado_editorialmente_RT04",
+  "nota": "Las 27 geometrías originales se conservan. Los 19 anclajes P5 son posiciones de rótulos, no localidades ni límites históricos. Las coordenadas de los rótulos fueron aprobadas en RT-04b. Los filtros agrupan asociaciones temáticas, no constituyen una reconstrucción sincrónica.",
   "features": [
     {
       "type": "Feature",
@@ -24,7 +12,10 @@
         "note": "Regiones del Néguev y del Sinaí; extensión desconocida. No representa fronteras ni la época de Abraham.",
         "refs": "Gn 14:7; 36:12; Ex 17:8",
         "era": "Tradiciones del éxodo y relatos posteriores",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -67,7 +58,10 @@
         "note": "Entorno de Rabá, al este del Jordán. Delimitación esquemática, no frontera política.",
         "refs": "Gn 19:38",
         "era": "Edad del Hierro",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -110,7 +104,10 @@
         "note": "Denominación empleada para distintas poblaciones de Canaán y Transjordania. Se muestran dos áreas orientativas, no territorios simultáneos.",
         "refs": "Gn 10:16; 14:7,13; 15:16",
         "era": "Tradiciones patriarcales y conquista",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -179,7 +176,10 @@
         "note": "Identificación tradicional con Arqa, en el norte del actual Líbano.",
         "refs": "Gn 10:17",
         "era": "Antigüedad; centro urbano",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -198,7 +198,10 @@
         "note": "Arvad, isla frente a la costa de la actual Siria.",
         "refs": "Gn 10:18",
         "era": "Antigüedad; centro urbano",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -217,7 +220,10 @@
         "note": "El nombre podría referirse a pueblos orientales; no existe localización verificable.",
         "refs": "Gn 15:19",
         "era": "Época narrativa de Abraham",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -230,7 +236,10 @@
         "note": "Área cultural y geográfica de Canaán, no una nación con límites exactos; puede superponerse a otros pueblos.",
         "refs": "Gn 10:15-19; 12:6",
         "era": "Segundo milenio a. C. (referencia general)",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -277,7 +286,10 @@
         "note": "Poblaciones vinculadas al sur de Canaán y el Néguev; asignación territorial muy incierta.",
         "refs": "Gn 15:19; Jue 1:16",
         "era": "Tradiciones patriarcales y posteriores",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -316,7 +328,10 @@
         "note": "La relación con Edom o con Cenaz no ofrece una ubicación territorial segura.",
         "refs": "Gn 15:19",
         "era": "Época narrativa de Abraham",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -329,7 +344,10 @@
         "note": "Se representa el valle y el delta del Nilo, no las fronteras cambiantes de Egipto.",
         "refs": "Gn 10:6; 12:10; 39–50",
         "era": "Egipto faraónico; múltiples épocas",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -398,7 +416,10 @@
         "note": "Población anterior a los moabitas; se señala solo su región general al este del mar Muerto.",
         "refs": "Gn 14:5; Dt 2:10-11",
         "era": "Anterior al establecimiento de Moab",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -437,7 +458,10 @@
         "note": "Sin localización independiente comprobada; no se dibuja una zona hipotética.",
         "refs": "Gn 13:7; 15:20",
         "era": "Tradiciones patriarcales",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -450,7 +474,10 @@
         "note": "Concentración histórica de ciudades filisteas de la Edad del Hierro. No representa necesariamente los filisteos de los relatos patriarcales.",
         "refs": "Gn 10:14; 21:34; 26:1",
         "era": "Edad del Hierro (desde c. 1200 a. C.)",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -497,7 +524,10 @@
         "note": "No existe identificación territorial suficientemente fundamentada.",
         "refs": "Gn 10:16; 15:21",
         "era": "Tradiciones de Canaán",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -510,7 +540,10 @@
         "note": "Centro histórico de Hamat, en el valle del Orontes; no indica la extensión de su reino.",
         "refs": "Gn 10:18",
         "era": "Antigüedad; centro urbano",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -529,7 +562,10 @@
         "note": "Hebrón, escenario de la compraventa de Macpela. No identifica a estos heteos con el territorio del Imperio hitita de Anatolia.",
         "refs": "Gn 10:15; 23:3-20",
         "era": "Narraciones patriarcales",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -548,7 +584,10 @@
         "note": "Se resaltan Siquem y Gabaón, donde son mencionados, y una referencia al entorno del Hermón; no un territorio continuo.",
         "refs": "Gn 10:17; 34:2; Jos 9:7",
         "era": "Relatos patriarcales y conquista",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "MultiPoint",
@@ -577,7 +616,10 @@
         "note": "Población antigua del monte Seir; contorno orientativo, anterior al dominio edomita.",
         "refs": "Gn 14:6; 36:20",
         "era": "Anterior al establecimiento de Edom",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -616,7 +658,10 @@
         "note": "Jerusalén/Jebús, núcleo principal relacionado con los jebuseos; no se representa un territorio mayor.",
         "refs": "Gn 10:16; Jos 15:63",
         "era": "Edad del Bronce y del Hierro",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -635,7 +680,10 @@
         "note": "Meseta oriental del mar Muerto, en la actual Jordania. No representa una frontera fija.",
         "refs": "Gn 19:37",
         "era": "Edad del Hierro",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -674,7 +722,10 @@
         "note": "Una de las regiones mencionadas para los refaítas es Basán; el nombre también se usa en otros territorios y sentidos.",
         "refs": "Gn 14:5; 15:20",
         "era": "Poblaciones antiguas; cronología no fijada",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -713,7 +764,10 @@
         "note": "Las propuestas de identificación en Egipto o el Levante septentrional son inciertas.",
         "refs": "Gn 10:17",
         "era": "Tradiciones de Génesis 10",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -726,7 +780,10 @@
         "note": "Identificación propuesta con Sumur/Simira, en la costa siriofenicia; emplazamiento debatido.",
         "refs": "Gn 10:18",
         "era": "Antigüedad; identificación propuesta",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -745,7 +802,10 @@
         "note": "La ubicación de Ham es incierta; la relación con los zamzumitas no está demostrada.",
         "refs": "Gn 14:5",
         "era": "Época narrativa de Abraham",
-        "aliases": "zamzumitas zamzummim"
+        "aliases": "zamzumitas zamzummim",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": null
     },
@@ -758,7 +818,10 @@
         "note": "Sidón, ciudad fenicia de la costa del actual Líbano; no representa todos los posibles usos amplios del gentilicio.",
         "refs": "Gn 10:15,19",
         "era": "Antigüedad; centro urbano",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Point",
@@ -777,7 +840,10 @@
         "note": "Suroeste del actual Irán; Elam comprendió regiones diversas y sus límites variaron.",
         "refs": "Gn 10:22; 14:1",
         "era": "Elam histórico; distintas épocas",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -820,7 +886,10 @@
         "note": "Sur de Babilonia. Identificación documentada desde el siglo IX a. C.; no se proyecta retrospectivamente sin reservas sobre la época de Abraham.",
         "refs": "Gn 11:28,31; 15:7",
         "era": "Primer milenio a. C.",
-        "aliases": ""
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ]
       },
       "geometry": {
         "type": "Polygon",
@@ -847,6 +916,969 @@
               32.15
             ]
           ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/aser",
+        "name": "Aser",
+        "kind": "rotulo",
+        "note": "Franja costera de Galilea occidental; zona de Aco y hasta el entorno de Tiro según el texto.",
+        "refs": "Jos 19:24–31",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Galilea occidental",
+            "coordinates": [
+              35.19,
+              32.96
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:24–31",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.19,
+          32.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/benjamin",
+        "name": "Benjamín",
+        "kind": "rotulo",
+        "note": "Montañas al norte de Jerusalén, Betel y corredor hacia Jericó.",
+        "refs": "Jos 18:11–28",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Montañas de Benjamín",
+            "coordinates": [
+              35.25,
+              31.94
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 18:11–28",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.25,
+          31.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/dan",
+        "name": "Dan",
+        "kind": "rotulo",
+        "note": "Dos referencias cronológicas: asignación occidental (Sora/Ajalón) y asentamiento septentrional posterior en Lais/Dan.",
+        "refs": "Jos 19:40–48; Jue 18",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Dan · asignación occidental",
+            "coordinates": [
+              34.98,
+              31.8
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:40–48; Jue 18",
+            "ordinal": 1
+          },
+          {
+            "rotulo": "Dan · asentamiento posterior",
+            "coordinates": [
+              35.65,
+              33.25
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:40–48; Jue 18",
+            "ordinal": 2
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            34.98,
+            31.8
+          ],
+          [
+            35.65,
+            33.25
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/edomitas",
+        "name": "Edomitas",
+        "kind": "rotulo",
+        "note": "Sur de Transjordania, montañas de Seir; extensión histórica variable, incluidos indicios occidentales posteriores.",
+        "refs": "Gn 36:8–9; MacDonald (2000), pp. 187–191",
+        "era": "Relato de Génesis y testimonios o tradiciones posteriores, diferenciados",
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Seir / Edom",
+            "coordinates": [
+              35.6,
+              30.55
+            ],
+            "coleccion": "genesis",
+            "referencia": "Gn 36:8–9; MacDonald (2000), pp. 187–191",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-bartlett-1989-edom-and-the-edomites-jsot",
+          "bib-beit-arieh-1995-horvat-qitmit-an-edomite-shrine",
+          "bib-bienkowski-1992-early-edom-and-moab-the",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-eph-al-1982-the-ancient-arabs-nomads-on",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-hoyland-2001-arabia-and-the-arabs-from",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-sawyer-1983-midian-moab-and-edom-the",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6,
+          30.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/efrain",
+        "name": "Efraín",
+        "kind": "rotulo",
+        "note": "Montañas centrales, región de Efraín; no proyectar fronteras posteriores sobre Génesis.",
+        "refs": "Jos 16:1–10",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Montañas centrales",
+            "coordinates": [
+              35.19,
+              32.1
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 16:1–10",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.19,
+          32.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/gad",
+        "name": "Gad",
+        "kind": "rotulo",
+        "note": "Transjordania central, entorno de Galaad y valle oriental del Jordán.",
+        "refs": "Jos 13:24–28",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Galaad central",
+            "coordinates": [
+              35.77,
+              32.16
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 13:24–28",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.77,
+          32.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/isacar",
+        "name": "Isacar",
+        "kind": "rotulo",
+        "note": "Valle de Jezreel y áreas adyacentes.",
+        "refs": "Jos 19:17–23",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Valle de Jezreel",
+            "coordinates": [
+              35.3,
+              32.59
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:17–23",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3,
+          32.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/ismaelitas",
+        "name": "Ismaelitas",
+        "kind": "rotulo",
+        "note": "Grupos móviles vinculados al norte de Arabia y rutas comerciales; no un único territorio cerrado.",
+        "refs": "Gn 25:12–18; Gn 37:25–28; Eph‘al (1982); Hoyland (2001)",
+        "era": "Relato de Génesis y testimonios o tradiciones posteriores, diferenciados",
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Norte de Arabia · referencia difusa",
+            "coordinates": [
+              38.2,
+              30
+            ],
+            "coleccion": "genesis",
+            "referencia": "Gn 25:12–18; Gn 37:25–28; Eph‘al (1982); Hoyland (2001)",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-bartlett-1989-edom-and-the-edomites-jsot",
+          "bib-beit-arieh-1995-horvat-qitmit-an-edomite-shrine",
+          "bib-bienkowski-1992-early-edom-and-moab-the",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-eph-al-1982-the-ancient-arabs-nomads-on",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-hoyland-2001-arabia-and-the-arabs-from",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-sawyer-1983-midian-moab-and-edom-the",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2,
+          30
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/israelitas",
+        "name": "Israelitas",
+        "kind": "rotulo",
+        "note": "Gosén en el relato de Génesis; tierras altas de Canaán y Transjordania según tradiciones y períodos posteriores; no dibujar un Estado patriarcal.",
+        "refs": "Gn 47:27; Jos 13–19; Faust (2006)",
+        "era": "Relato de Génesis y testimonios o tradiciones posteriores, diferenciados",
+        "aliases": "Israel Hebreos",
+        "colecciones": [
+          "genesis",
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Gosén · relato de Génesis",
+            "coordinates": [
+              31.96,
+              30.55
+            ],
+            "coleccion": "genesis",
+            "referencia": "Gn 47:27; Jos 13–19; Faust (2006)",
+            "ordinal": 1
+          },
+          {
+            "rotulo": "Canaán · tradiciones posteriores",
+            "coordinates": [
+              35.35,
+              32.14
+            ],
+            "coleccion": "posterior",
+            "referencia": "Gn 47:27; Jos 13–19; Faust (2006)",
+            "ordinal": 2
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            31.96,
+            30.55
+          ],
+          [
+            35.35,
+            32.14
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/juda",
+        "name": "Judá",
+        "kind": "rotulo",
+        "note": "Montañas meridionales, Sefela y Néguev conforme a las listas de Josué.",
+        "refs": "Jos 15",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Montañas meridionales",
+            "coordinates": [
+              35.12,
+              31.45
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 15",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.12,
+          31.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/levitas",
+        "name": "Levitas",
+        "kind": "sin_territorio",
+        "note": "Ciudades dispersas en territorios de otras tribus; sin territorio continuo.",
+        "refs": "Jos 21; Nm 35:1–8",
+        "era": "Distribución textual posterior",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "no_aplica",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/madianitas",
+        "name": "Madianitas",
+        "kind": "rotulo",
+        "note": "Noroeste de Arabia y sur de Transjordania en las tradiciones; dispersión y movilidad, no frontera política.",
+        "refs": "Gn 25:2; Gn 37:28; Sawyer & Clines (1983)",
+        "era": "Relato de Génesis y testimonios o tradiciones posteriores, diferenciados",
+        "aliases": "",
+        "colecciones": [
+          "genesis"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Noroeste de Arabia · referencia difusa",
+            "coordinates": [
+              35.5,
+              28.75
+            ],
+            "coleccion": "genesis",
+            "referencia": "Gn 25:2; Gn 37:28; Sawyer & Clines (1983)",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-bartlett-1989-edom-and-the-edomites-jsot",
+          "bib-beit-arieh-1995-horvat-qitmit-an-edomite-shrine",
+          "bib-bienkowski-1992-early-edom-and-moab-the",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-eph-al-1982-the-ancient-arabs-nomads-on",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-hoyland-2001-arabia-and-the-arabs-from",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-sawyer-1983-midian-moab-and-edom-the",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5,
+          28.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/manases",
+        "name": "Manasés",
+        "kind": "rotulo",
+        "note": "Dos áreas: montañas centrales occidentales y Basán/Galaad al este del Jordán.",
+        "refs": "Jos 13:29–31; Jos 17",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Manasés occidental",
+            "coordinates": [
+              35.26,
+              32.35
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 13:29–31; Jos 17",
+            "ordinal": 1
+          },
+          {
+            "rotulo": "Manasés oriental",
+            "coordinates": [
+              35.9,
+              32.75
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 13:29–31; Jos 17",
+            "ordinal": 2
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            35.26,
+            32.35
+          ],
+          [
+            35.9,
+            32.75
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/neftali",
+        "name": "Neftalí",
+        "kind": "rotulo",
+        "note": "Galilea oriental y zonas al oeste del lago de Galilea y del alto Jordán.",
+        "refs": "Jos 19:32–39",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Galilea oriental",
+            "coordinates": [
+              35.5,
+              32.98
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:32–39",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5,
+          32.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/ruben",
+        "name": "Rubén",
+        "kind": "rotulo",
+        "note": "Meseta transjordana al este del mar Muerto, zona de Medeba y Dibón.",
+        "refs": "Jos 13:15–23",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Meseta de Medeba",
+            "coordinates": [
+              35.77,
+              31.55
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 13:15–23",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.77,
+          31.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/simeon",
+        "name": "Simeón",
+        "kind": "rotulo",
+        "note": "Néguev y Beerseba, localidades dentro de la heredad de Judá.",
+        "refs": "Jos 19:1–9",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Entorno de Beerseba",
+            "coordinates": [
+              34.79,
+              31.2
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:1–9",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.79,
+          31.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tribus/zabulon",
+        "name": "Zabulón",
+        "kind": "rotulo",
+        "note": "Baja Galilea, al norte del valle de Jezreel. No inferir salida marítima solo a partir de Gn 49:13.",
+        "refs": "Jos 19:10–16",
+        "era": "Distribución textual de Josué y Jueces, no época patriarcal",
+        "aliases": "",
+        "colecciones": [
+          "posterior"
+        ],
+        "anclajes": [
+          {
+            "rotulo": "Baja Galilea",
+            "coordinates": [
+              35.29,
+              32.73
+            ],
+            "coleccion": "posterior",
+            "referencia": "Jos 19:10–16",
+            "ordinal": 1
+          }
+        ],
+        "aprobacion_region": "P5-AP-03",
+        "estado_coordenadas": "aprobadas_RT04b",
+        "bibliografia": [
+          "bib-aharoni-1979-the-land-of-the-bible",
+          "bib-albertz-1994-a-history-of-israelite-religion",
+          "bib-bromiley-1979-the-international-standard-bible-encyclopedia",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-de-vaux-1961-ancient-israel-its-life-and",
+          "bib-dever-2003-who-were-the-early-israelites",
+          "bib-dever-2017-beyond-the-texts-an-archaeological",
+          "bib-faust-2006-israel-s-ethnogenesis-settlement-interaction",
+          "bib-finkelstein-1988-the-archaeology-of-the-israelite",
+          "bib-finkelstein-2001-the-bible-unearthed-archaeology-s",
+          "bib-finkelstein-2013-the-forgotten-kingdom-the-archaeology",
+          "bib-freedman-1992-the-anchor-bible-dictionary-vols",
+          "bib-gottwald-1979-the-tribes-of-yahweh-a",
+          "bib-koehler-l-baumgartner-1994-45",
+          "bib-noth-1958-the-history-of-israel-s",
+          "bib-smith-2001-the-origins-of-biblical-monotheism",
+          "bib-smith-2002-the-early-history-of-god",
+          "bib-van-der-toorn-1999-dictionary-of-deities-and-demons"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.29,
+          32.73
         ]
       }
     }

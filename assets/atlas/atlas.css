@@ -100,3 +100,10 @@
 /* Marca de los pueblos situados en el atlas: grupo de personas en violeta. */
 .tribe-index-mark{display:inline-flex;align-items:center;color:var(--tribus)}
 .tribe-index-mark svg{display:block}
+
+/* RT-04: rótulos regionales, sin símbolo de asentamiento. */
+.atlas-sidebar select{width:100%;padding:9px 10px;border:1px solid #b9bcb7;border-radius:8px;background:white;margin:0 0 12px;color:var(--ink);font:inherit;font-size:13px}
+.atlas-region-label{fill:#4c2388;font-family:Arial,Helvetica,sans-serif;font-weight:700;paint-order:stroke;stroke:#fff9ed;stroke-width:3px;vector-effect:non-scaling-stroke;stroke-linejoin:round;cursor:pointer}
+.atlas-feature.active .atlas-region-label,.atlas-feature:focus-visible .atlas-region-label{fill:#32155d;stroke:#fff;stroke-width:4px;text-decoration:underline}
+.atlas-swatch.region{width:auto;border:0;background:none;color:#4c2388;font-weight:700}
+.atlas-swatch.no-territory{border:0;background:none;color:#704d29;width:auto;font-weight:700}
