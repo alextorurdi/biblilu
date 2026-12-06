@@ -180,3 +180,7 @@ Control RT-05 [47635488617](https://github.com/alextorurdi/biblilu/actions/runs/
 ## RT-05f — Reanudación y complemento del cotejo
 
 Verificado estado de la rama en `3067d555096f69afad4f4cfff28efcd92306ae4c`: RT-05c.4 y RT-05e.2 integradas y controles superados; no repetir cambios. Continúan pendientes a.4 y a.5. Segunda pasada de 31 gentilicios sobre 1533 versículos BES: se detectan cuatro menciones femeninas adicionales de Cananeos (Gn 28:1,6,8; 46:10), con anclas comprobadas. Propuesta RT-05a.6 registrada en `rt05f-cotejo-gentilicios.json` y `rt05f-propuestas.md`. No se modifica ninguna ficha. Se propone RT-05f.1, reserva explícita del cotejo semántico extragenésico para incorporación de los demás libros. Pendiente aprobación editorial de a.4–6 y alcance de cierre. No se publica.
+
+## RT-06 — Prediagnóstico técnico mientras RT-05 espera aprobación
+
+Verificada la rama en `95888a131081236df63ea5fff5e661852b15df40`: no constan aprobaciones adicionales de a.4–6 y f.1. Se adelanta diagnóstico estático sin alterar fichas, datos operativos ni recursos. 46 modales de Tribus (44 principales y 2 remisiones); 47 entradas de fuente y registro maestro debido a redirección histórica `tribus/amorreo`. 17 cuerpos con Markdown literal, 27 antiguos RT-03, cinco con residuos por patrón. Propuestas preliminares de homogeneización, identidad canónica, sincronización y controles en `rt06-prediagnostico.md` y `rt06-prediagnostico.json`. No se abre formalmente RT-06 ni se cierra RT-05; no se publica.
