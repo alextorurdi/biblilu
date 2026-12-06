@@ -18,17 +18,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
       - name: Confirmar fuente y manifiesto
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
           python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}; print("Pages:",p["html_url"],p["status"],p["source"])'
-          python3 scripts/build.py --check
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install playwright==1.51.0
+          python scripts/build.py --check
       - run: google-chrome --version
       - run: python scripts/verify_genesis_t9_deployed.py
       - uses: actions/upload-artifact@v4
