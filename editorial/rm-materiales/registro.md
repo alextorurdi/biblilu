@@ -198,3 +198,11 @@ Se abre RM-05 siguiendo el prediagnóstico rm05-prediagnostico.md (625185f). Bas
 ## RM-05a — Sincronización inicial y cotejo
 
 Fuente APA 7 actualizada en 954295ff: 271 registros únicos; paridad de identificadores 271/271 con el HTML; los 261 registros anteriores se conservan íntegros, incluidos alias. Cotejo de metadatos de las diez obras registrado en [rm05a-cotejo.md](rm05a-cotejo.md), d0694b2. Pendientes las propuestas de precisión RM-05a.1 (fascículo Erb-Satullo), .2 (DOI Muhly), .3 (título completo del volumen y enlace JSTOR de Muthukumaran). La plantilla histórica RT-05 no se altera; queda pendiente la capa de reconstrucción posterior y la revisión integral de referencias/enlaces. RM-05a en curso, sin publicación.
+
+## RM-05a — Cierre
+
+El editor aprueba RM-05a.1, RM-05a.2 y RM-05a.3. Integradas las precisiones en data/bibliography_apa7.json (68dbd99) y docs/bibliografia/index.html (ba1c9d8). Erb-Satullo: fascículo 4 confirmado por el repositorio de Oxford. Muhly: DOI 10.1093/oxfordhb/9780195376142.013.0039 confirmado en página OUP, enlace editorial anterior conservado. Muthukumaran: título completo del volumen y enlace JSTOR añadido; DOI 10.2307/jj.40478829.8 conservado por figurar explícitamente en la página del capítulo JSTOR, aunque la apertura directa del DOI no estuvo disponible en el entorno. Verificada paridad 271/271 identificadores únicos, URLs de las tres entradas y retornos de Hierro, Bronce y Bedelio. RM-05a cerrado editorialmente. Capa de reconstrucción posterior pendiente de RM-07.
+
+## RM-05b — Apertura y diagnóstico
+
+Inventariados los bloques Referencias de las 27 fichas. Propuestas RM-05b.1–4 registradas en [rm05b-propuestas.md](rm05b-propuestas.md), 05723b3. Modelo RT-05: fusión de listas sin pérdida de cobertura ni enlaces, accesos específicos en rangos, conservación de 52 retornos P6. Sangre y residuo editorial de Vino reservados para RM-05c/d. Sin modificación de las referencias antes de aprobación; sin publicación.
