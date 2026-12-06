@@ -67,3 +67,9 @@ El 06/12/2026 el editor aprueba RM-00, el plan y el modelo editorial propuesto, 
 ## RM-01 — Apertura
 
 Normalizar las 27 filas con el formato de título secundario ya existente en Materiales, conservar literalmente rutas y data-search, mantener el orden alfabético español y los ocho iconos de fotografía existentes. No extender el icono a imágenes cuya naturaleza y licencia aún no se han auditado (RM-04). Añadir explicación del icono y uniformar la columna de acceso. Preservar navegación NAV-01. Controles estáticos y visuales antes del cierre; no modificar fichas individuales ni fuentes históricas de reconstrucción en esta fase.
+
+## RM-01 — Candidato integrado y controles
+
+Candidato del índice: `a58f15981486830342ad14c5e657a9b6e8718af8`. Comprobación estática realizada antes del commit: 27 filas, 27 rutas únicas, 27 títulos secundarios con transliteración literal del data-search original, 27 columnas de acceso, 8 iconos originales conservados, orden alfabético español, 27 valores data-search y rutas sin cambios, navegación superior idéntica. Se añade una explicación de los iconos existentes. No se modifican las fichas individuales, imágenes, bibliografía, modales ni edición pública.
+
+Control de navegador preparado en `scripts/check_rm01_materiales.py` (f5c6d41474233f31795bdd4c643d7d58321fab96); workflow de solo lectura `.github/workflows/rm01-materiales.yml` (22de827d44464420c13a8d38662755207b08b5ab). Comprueba índice y geometría a 320/390/1280 px, 6 búsquedas y 3 accesos por resolución, cuatro enlaces superiores, errores JS y capturas. Consultada la ejecución de push: aún no se devuelve ninguna ejecución. No se certifica el control visual ni se cierra RM-01 hasta verificar resultado y obtener aprobación editorial del candidato. La reconstrucción ordinaria queda para RM-07.
