@@ -170,3 +170,7 @@ El editor aprueba las 23 propuestas RM-04b.01–23 y ordena continuar con RM-04c
 ## RM-04c — Candidatos documentales
 
 Cuatro propuestas en [rm04c-propuestas.md](rm04c-propuestas.md), commit 47b5cbc09f2872f9418b950ff5b70d0761093faa. Bedelio: Jacopo188, CC BY-SA 3.0, resina sin especie confirmada. Brea: Mohammad Shajahan, CC BY-SA 4.0, construcción naval tradicional moderna. Gofer: Al*from*Lig, CC BY-SA 4.0, sección de cedro del Líbano como hipótesis. Ónice: Victor Slyotov, permiso de reutilización con atribución, ónice agático, resolución 400 × 193. Cotejadas fichas de origen y declaraciones de licencia; sin comprobación local de píxeles o carga. Selección pendiente de aprobación; RM-04d integrará únicamente imágenes aprobadas y pies de RM-04b. No se modifica la publicación.
+
+## RM-04c — Aprobación editorial y apertura RM-04d
+
+Aprobadas RM-04c.1–4; el editor autoriza integrar las cuatro imágenes y las 23 propuestas aprobadas de RM-04b. Se preservarán las 15 copias PNG aprobadas P5, los ocho originales externos y las fuentes de Commons; los cuatro nuevos recursos se enlazarán a los archivos exactos aprobados. Se aplicará figure.material-photo con crédito, tipo, fuente y licencia. El script histórico de P5 (build_genesis_p5_galeria.py) documenta transposición EXIF, miniatura hasta 800 × 800 sin recorte y conversión PNG; se contrastará la huella SHA256 de cada copia con imagenes.json. Controles de carga efectiva, índice y regresión antes de cierre; sin publicación.
