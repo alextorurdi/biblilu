@@ -1,0 +1,42 @@
+name: RM-05f · Certificación final de referencias y enlaces
+on:
+  push:
+    branches: [revision-rm-materiales]
+    paths: ['.github/workflows/rm05f.yml','scripts/check_rm05f_materiales.py','scripts/check_rm05f_scenes.py','docs/apendices/materiales/**','docs/genesis/**']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4 pillow
+      - run: python scripts/check_rm05f_scenes.py
+      - run: python scripts/audit_rm05e_materiales.py
+      - name: Comprobar balance de auditoría
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('build/rm05e-audit/scene-audit.json').read_text())
+          assert x['verse_count']==1533 and x['links_total']==156 and x['pairs_linked']==145
+          assert x['unlinked_lexical_candidates']==11 and not x['linked_outside_refs'] and not x['linked_nonlexical'] and not x['invalid_targets']
+          expected={('piedra','2:12'),('piedra','31:48'),('piedra','31:51'),('sal','8:16'),('sal','31:13'),('vino','15:1'),('vino','15:4'),('vino','19:9'),('vino','20:3'),('vino','27:35'),('vino','31:24')}
+          assert {(r['slug'],a['ref']) for r in x['records'] for a in r['matches_without_link']}==expected
+          print('RM-05f EXCLUSIONES 11/11 aprobadas')
+          PY
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rm05f_materiales.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm05f-control
+          path: |
+            build/rm05f-control/
+            build/rm05e-audit/
