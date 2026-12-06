@@ -3,7 +3,7 @@
 Apertura: 2026-12-06.
 Base de trabajo: `a24364c3e778a89e8e2cd420f8231d9d4c6753e9` (cierre NAV-01).
 Rama: `revision-rm-materiales`.
-Modelo de procedimiento: editorial/rt-tribus/registro.md. Pendiente aprobación editorial del plan y modelo RM-00. Sin modificación de fichas ni publicación.
+Modelo de procedimiento: editorial/rt-tribus/registro.md. Plan y modelo RM-00 aprobados por el editor el 2026-12-06. Sin modificación de fichas ni publicación.
 
 ## RM-00 — Inventario estático
 
@@ -49,8 +49,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 
 | Fase | Objeto | Estado |
 |---|---|---|
-| RM-00 | Inventario, diagnóstico y aprobación del modelo | Pendiente aprobación |
-| RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Pendiente |
+| RM-00 | Inventario, diagnóstico y aprobación del modelo | Cerrado y aprobado |
+| RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | En curso |
 | RM-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
 | RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Pendiente |
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Pendiente |
@@ -59,3 +59,11 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
 
 Mantener cuatro enlaces superiores NAV-01, edición BES 2026, rutas, anclas, notas, referencias y manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
+
+## RM-00 — Cierre y aprobación
+
+El 06/12/2026 el editor aprueba RM-00, el plan y el modelo editorial propuesto, y autoriza iniciar RM-01. Se cierra RM-00. No se autoriza publicación.
+
+## RM-01 — Apertura
+
+Normalizar las 27 filas con el formato de título secundario ya existente en Materiales, conservar literalmente rutas y data-search, mantener el orden alfabético español y los ocho iconos de fotografía existentes. No extender el icono a imágenes cuya naturaleza y licencia aún no se han auditado (RM-04). Añadir explicación del icono y uniformar la columna de acceso. Preservar navegación NAV-01. Controles estáticos y visuales antes del cierre; no modificar fichas individuales ni fuentes históricas de reconstrucción en esta fase.
