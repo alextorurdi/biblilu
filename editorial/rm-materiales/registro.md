@@ -1,0 +1,61 @@
+# RM — Revisión del apéndice de Materiales
+
+Apertura: 2026-12-06.
+Base de trabajo: `a24364c3e778a89e8e2cd420f8231d9d4c6753e9` (cierre NAV-01).
+Rama: `revision-rm-materiales`.
+Modelo de procedimiento: editorial/rt-tribus/registro.md. Pendiente aprobación editorial del plan y modelo RM-00. Sin modificación de fichas ni publicación.
+
+## RM-00 — Inventario estático
+
+Revisados el índice y los 27 HTML individuales. 27 fichas, sin remisiones detectadas. 12 títulos secundarios visibles en índice y 15 sin ellos; las 27 transliteraciones constan en data-search. Dos formatos de h1: 12 fichas antiguas con secundario separado y 15 con paréntesis. 8 iconos de fotografía en índice, 23 fichas con elemento img; 4 sin img (Bedelio, Brea, Gofer, Ónice). La presencia de img no acredita calidad, naturaleza fotográfica, licencia ni disponibilidad efectiva.
+
+| Ficha | Transliteración actual | Visible índice | Simbolismo | Bibliografía de apoyo | Menciones bíblicas separadas | img |
+|---|---|---|---|---|---|---|
+| Aceite | šemen | No | Sí | Sí | No | Sí |
+| Agua | mayim | No | Sí | Sí | Sí | Sí |
+| Arena | ḥôl | Sí | Sí | No | Sí | Sí |
+| Asfalto | ḥēmār | Sí | No | No | Sí | Sí |
+| Bálsamo | ṣŏrî | No | Sí | Sí | No | Sí |
+| Bedelio | bəḏōlaḥ | Sí | No | No | Sí | No |
+| Brea | kōp̄er / zép̄eṯ | Sí | Sí | No | Sí | No |
+| Bronce | nəḥōšet | Sí | Sí | No | Sí | Sí |
+| Gofer | gōfer | Sí | No | No | Sí | No |
+| Hierro | barzel | Sí | Sí | No | Sí | Sí |
+| Ladrillo | ləḇēnâ | Sí | Sí | No | Sí | Sí |
+| Leche | ḥālāḇ | No | Sí | Sí | Sí | Sí |
+| Lino | šēš | No | Sí | Sí | No | Sí |
+| Madera | ʿēṣ | No | Sí | Sí | Sí | Sí |
+| Miel | dəḇaš | No | Sí | Sí | No | Sí |
+| Mirra | mōr/lōṭ | No | Sí | Sí | No | Sí |
+| Ónice | šōham | Sí | Sí | No | Sí | No |
+| Oro | zāhāḇ | Sí | Sí | No | Sí | Sí |
+| Perfume | bōśem | No | Sí | Sí | No | Sí |
+| Piedra | ʾeḇen | Sí | Sí | No | Sí | Sí |
+| Piel animal | ʿôr | No | Sí | Sí | Sí | Sí |
+| Plata | keseph | Sí | Sí | No | Sí | Sí |
+| Polvo | ʿāp̄ār | No | Sí | Sí | Sí | Sí |
+| Rocío | ṭal | No | Sí | Sí | No | Sí |
+| Sal | melaḥ | No | Sí | Sí | Sí | Sí |
+| Sangre | dām | No | Sí | Sí | No | Sí |
+| Vino | yayin | No | Sí | Sí | Sí | Sí |
+
+Todas contienen Hechos bíblicos, Etimología y Referencias. 26 contienen Características y usos; Ónice tiene Identificación y características. 24 contienen Simbolismo; faltan Asfalto, Bedelio y Gofer. 15 presentan Bibliografía de apoyo como sección; las 12 antiguas no (Gofer sí contiene un enlace bibliográfico). 19 tienen Menciones bíblicas; Oro, Piedra y Plata también Referencias adicionales. No equiparar falta de encabezado con falta absoluta de contenido o fuentes. Pendiente inspección visual y de modales, licencias, fuentes y cobertura semántica.
+
+## Modelo propuesto
+
+Nombre castellano principal, transliteración secundaria. Introducción, Hechos bíblicos, Características y usos (integrar identificación cuando proceda), Simbolismo, Etimología, Referencias, Bibliografía de apoyo, Fichas relacionadas y Artículos relacionados cuando procedan. Integrar menciones y referencias adicionales en Referencias sin perder destinos ni atributos; evitar duplicados exactos y preservar distinciones justificadas. No inventar simbolismo ni identificaciones para llenar apartados. Revisar coherencia filológica sin alterar transliteraciones automáticamente. Conservar imágenes y distinguir fotografía, ilustración, reconstrucción e identificación hipotética.
+
+## Plan propuesto
+
+| Fase | Objeto | Estado |
+|---|---|---|
+| RM-00 | Inventario, diagnóstico y aprobación del modelo | Pendiente aprobación |
+| RM-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Pendiente |
+| RM-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
+| RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Pendiente |
+| RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Pendiente |
+| RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
+| RM-06 | Homogeneización y paridad de ventanas modales | Pendiente |
+| RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
+
+Mantener cuatro enlaces superiores NAV-01, edición BES 2026, rutas, anclas, notas, referencias y manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
