@@ -128,3 +128,11 @@ Fichas integradas: Arena 9f09d796ff55e7f50c7a914472082d6ada80a87c; Asfalto da336
 ## RM-03b — Apertura
 
 Propuestas completas en [rm03b-propuestas.md](rm03b-propuestas.md), commit 7bafd4c0e92dc53250e7496443460a5a306dfbad. Bronce, Gofer, Hierro y Ladrillo; tres altas propuestas (Muhly 2011, Erb-Satullo 2019, Oates 1990), reutilización de Brown et al., Hirsch y Hyvernat y Connan. Pendiente aprobación de las cuatro propuestas; sin integración del lote ni publicación. El alcance de los controles RM-02 queda fijado al candidato certificado anterior; las comprobaciones de contenido y reconstrucción deben adaptarse a las ampliaciones aprobadas en RM-03.
+
+## RM-03b — Cierre del lote
+
+Aprobadas RM-03b.1–4 y las tres altas bibliográficas. Integraciones: Bronce 33eedc48c999704c987d0d321eec6e8d2e58b46a; Gofer de1a51e192a2b794826490d988e2811789eaa0dd; Hierro 3ba33160e3ec3dc1487f8a8fc6e5ff2f890deb76; Ladrillo 98aa1cd01587ae18ad635e52cd3cc81b4f70a3ff. Bibliografía 25fd21174aec11eb232e3ae71eeb052e20cd862a: 268 registros únicos, tres altas (Muhly 2011, Erb-Satullo 2019, Oates 1990), reutilizadas Brown et al., Hirsch y Hyvernat y Connan. Datos editoriales cotejados con registros de las revistas/editorial y catálogo académico. Verificados los 19 enlaces bibliográficos de las cuatro fichas (9 relaciones ficha-obra), retornos recíprocos, preservación de todas las etiquetas de enlace originales y seis apartados principales. Las 27 fichas disponen ya de Simbolismo. **RM-03b cerrado editorialmente y validado estáticamente; 8/12 fichas antiguas integradas.** Sin cambios gráficos, modales ni publicación. Controles visuales y sincronización de fuentes de reconstrucción pendientes.
+
+## RM-03c — Apertura
+
+Propuestas completas en [rm03c-propuestas.md](rm03c-propuestas.md), commit 28695cd9a5033eda1554cd5d03ea6fcdfd6618c7. Ónice, Oro, Piedra y Plata; propuestas de tres altas (Naudé y Miller-Naudé 2020, Moorey 1994, Powell 1996). Corrección filológica de keseph a kesep̄ propuesta para aprobación expresa, conservando variante de búsqueda y rutas; sincronización modal en RM-06. Pendiente cotejo BES de los pasajes añadidos al integrar, aprobación de las cuatro propuestas y control integral de RM-03. No se modifican las cuatro fichas ni se publica antes de aprobación.
