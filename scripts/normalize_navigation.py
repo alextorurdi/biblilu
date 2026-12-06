@@ -4,7 +4,7 @@ import argparse
 import os
 import re
 from pathlib import Path
-from html.parser import HTMLParser
+
 
 ROOT = Path(__file__).resolve().parents[1]
 LINKS = [('Los libros','index.html#libros'),('Apéndices','apendices/index.html'),('Bibliografía','bibliografia/index.html'),('Artículos','articulos/index.html')]
@@ -35,6 +35,18 @@ def normalize(root, check=False):
             if n != 1:
                 errors.append(rel + ': missing viewer header')
                 continue
+        elif not matches and re.search(r'<header\b[^>]*class="header"[^>]*>[\s\S]*?<nav>', before):
+            after, n = re.subn(r'(<header\b[^>]*class="header"[^>]*>[\s\S]*?)<nav>[\s\S]*?</nav>', lambda m: m[1]+expected, before, count=1)
+            if n != 1:
+                errors.append(rel + ': legacy header not replaced')
+                continue
+        elif not matches and re.search(r'<meta\b[^>]*http-equiv="refresh"', before, re.I):
+            after, n = re.subn(r'<body\b[^>]*>', lambda m: m[0]+VIEW_STYLE+expected, before, count=1)
+            if n != 1:
+                errors.append(rel + ': redirect body missing')
+                continue
+        elif not matches and rel == 'apendices/cartografia-detalle/index.html':
+            after = before.replace('</style>', '</style>'+VIEW_STYLE+expected, 1)
         else:
             errors.append(rel + ': principal nav count ' + str(len(matches)))
             continue
