@@ -1,0 +1,35 @@
+name: RM-05 · Consolidación de referencias
+on:
+  push:
+    branches: [revision-rm-materiales]
+    paths: ['.github/workflows/rm05bcd.yml','scripts/apply_rm05_references.py','scripts/check_rm05bcd.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4 pillow
+      - run: python scripts/apply_rm05_references.py
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rm05bcd.py
+      - name: Registrar únicamente candidato certificado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rm-materiales
+          git add docs/apendices/materiales/ editorial/rm-materiales/rm05bcd-integracion.json
+          git -c user.name='BIBLILU editorial CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RM-05b-d: integrar referencias consolidadas y correcciones aprobadas'
+          git push origin HEAD:refs/heads/revision-rm-materiales
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm05bcd-control
+          path: |
+            build/rm05bcd-control/
+            editorial/rm-materiales/rm05bcd-integracion.json
