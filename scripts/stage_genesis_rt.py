@@ -28,12 +28,12 @@ def main(rebuild):
     changed={k for k in set(original)|set(expected) if original.get(k)!=expected.get(k)}
     assert len(original)==len(expected)==932
     assert set(original)==set(expected)
-    assert changed and all(k.startswith(('docs/apendices/tribus/','docs/apendices/atlas-pueblos/','docs/assets/atlas/','docs/bibliografia/')) or k in ('docs/assets/app.js','docs/assets/entries.json') for k in changed),changed
-    assert not any(k.startswith('docs/genesis/') for k in changed)
+    assert changed and all(k.startswith(('docs/apendices/tribus/','docs/apendices/atlas-pueblos/','docs/assets/atlas/','docs/bibliografia/','docs/genesis/')) or k in ('docs/assets/app.js','docs/assets/entries.json') for k in changed),changed
+    assert {k for k in changed if k.startswith('docs/genesis/')}=={'docs/genesis/'+n+'/index.html' for n in ('10','16','20','25','27-41','33-18','36','39','45-4')}
     compare(inventory(R/'docs','docs'),expected)
     for p in m['metadatos']:
         assert blob(R/p)==tree(candidate,p)[p],p
-    report={'base':base,'candidato':candidate,'archivos':len(expected),'archivos_modificados':sorted(changed),'escenas_intactas':True,'metadatos_verificados':len(m['metadatos']),'reconstruccion':False}
+    report={'base':base,'candidato':candidate,'archivos':len(expected),'archivos_modificados':sorted(changed),'escenas_intactas':False,'escenas_controladas_por_check_rt07':True,'metadatos_verificados':len(m['metadatos']),'reconstruccion':False}
     if rebuild:
         with tempfile.TemporaryDirectory(prefix='biblilu-rt07-') as td:
             work=Path(td)/'public-base';patch=Path(td)/'revision.patch'
