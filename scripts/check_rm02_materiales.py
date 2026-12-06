@@ -23,9 +23,15 @@ def section_nodes(h):
         if getattr(n,'name',None) in ('h2','nav'): break
         if getattr(n,'name',None): nodes.append(n)
     return nodes
-pages=sorted((DOCS/'apendices/materiales').glob('*/index.html'))
-assert len(pages)==27
-all_targets=set(); missing=[]; missing_sim=[]; no_bib=[]; p6_count=0; related_count=0
+directory=DOCS/'apendices/materiales'
+index=parse((directory/'index.html').read_text(encoding='utf-8'))
+pages=sorted((directory/a['href']).resolve() for a in index.select('a.entry-row.materiales[href]'))
+assert len(pages)==len(set(pages))==27 and all(p.is_file() for p in pages)
+legacy=sorted(set(directory.glob('*/index.html'))-set(pages))
+for p in legacy:
+    assert p.read_text(encoding='utf-8')==subprocess.check_output(['git','show',f'{BASE}:{p.relative_to(ROOT)}'],cwd=ROOT,text=True),(p,'legacy route modified')
+print('RM-02 INVENTORY',json.dumps({'indexed':len(pages),'legacy_unchanged':[p.parent.name for p in legacy]}),flush=True)
+all_targets=set(); missing=[]; target_cache={}; missing_sim=[]; no_bib=[]; p6_count=0; related_count=0
 for p in pages:
     s=parse(p.read_text(encoding='utf-8')); b=old(p)
     slug=p.parent.name
@@ -61,8 +67,9 @@ for p in pages:
         anchor=unquote(u.fragment)
         all_targets.add((str(target.relative_to(ROOT)),anchor))
         if not target.is_file(): missing.append((slug,a['href'],'file'));continue
-        if anchor and target.suffix=='.html' and not parse(target.read_text(encoding='utf-8')).find(id=anchor):
-            missing.append((slug,a['href'],'anchor'))
+        if anchor and target.suffix=='.html':
+            if target not in target_cache: target_cache[target]={i['id'] for i in parse(target.read_text(encoding='utf-8')).select('[id]')}
+            if anchor not in target_cache[target]: missing.append((slug,a['href'],'anchor'))
 assert sorted(missing_sim)==['asfalto','bedelio','gofer']
 assert len(no_bib)==12
 static={'fichas':27,'destinos':len(all_targets),'incidencias_destinos':missing,'retornos_p6':p6_count,'fichas_relacionadas':related_count,'sin_simbolismo':missing_sim,'sin_bibliografia':no_bib}
