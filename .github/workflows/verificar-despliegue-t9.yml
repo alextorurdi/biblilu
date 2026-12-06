@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'scripts/verify_genesis_t9_deployed.py'
+      - 'scripts/normalize_navigation.py'
       - '.github/workflows/verificar-despliegue-t9.yml'
   workflow_dispatch:
 permissions:
@@ -12,7 +14,7 @@ permissions:
 jobs:
   verificar:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
