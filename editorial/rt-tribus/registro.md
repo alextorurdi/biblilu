@@ -220,3 +220,7 @@ Reconstrucción de 932 archivos superada en 47681723699, 52 archivos docs modifi
 ### Criterio preliminar de cobertura RT-07a
 
 Se registra diagnóstico contextual de las diez ventanas sin disparador real y propuesta de conservar enlaces de personas y lugares, facilitar navegación relacionada y corregir el destino geográfico de Sidón en Gn 10:19. No se aplican cambios sin aprobación. Preparación de activación del constructor y verificador público reservada a candidato final de RT-07. Ver `rt07-cobertura-propuestas.md`.
+
+## RT-07 — Control preliminar y propuestas
+
+Control [47681851572](https://github.com/alextorurdi/biblilu/actions/runs/47681851572) superado en `c08dd0c91f4dc9c555a8aa38514bd0e9ce074c23`, trabajo 146184491601. Reconstrucción 932/932, 52 cambios docs, siete metadatos; 34 escenas y seis rutas históricas preservadas, 1533 versículos, 260 notas, 261 llamadas; 681 HTML y 22359 destinos estáticos comprobados, sin incidencias. Regresiones RT-01/02/04/05/06 superadas. Cotejo léxico: 13 gentilicios directos sin enlace y tres «caldeos» contenidos en enlace a Ur. Propuestas RT-07a.1 (13 enlaces), RT-07a.2 (Sidón geográfico Gn10:19), RT-07a.3 (11 accesos relacionados en modales). Aprobación pendiente. Se registra `rt07-control-preliminar.json`, reservas y propuestas; no se declara candidato final ni se publica. No inspección individual de capturas, enlaces externos no certificados. Constructor ordinario y verificador público necesitan adaptación al candidato definitivo.
