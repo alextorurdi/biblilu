@@ -28,6 +28,12 @@ from restore_genesis_float_nav_pa09e import OVERLAY as NAVIGATION
 from check_genesis_float_nav_pa09e import check_navigation
 navigation=json.loads(NAVIGATION.read_text(encoding='utf-8')) if NAVIGATION.is_file() else None
 if navigation:manifest.update(navigation['sha256_sitio_modificado'])
+# RT-07 extends the historical manifests using the independently verified local edition.
+rt_manifest=ROOT/'editorial/rt-tribus/rt07-candidato.json'
+if rt_manifest.is_file():
+    from stage_genesis_rt import main as check_rt
+    check_rt(rebuild=False)
+    manifest={p.relative_to(ROOT/'docs').as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'docs').rglob('*') if p.is_file()}
 def fetch(path):
     try:
         req=Request(base+quote(path,safe='/')+'?t9='+manifest[path][:16],headers={'User-Agent':'BIBLILU-T9-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
@@ -36,6 +42,7 @@ def fetch(path):
             return {'ruta':path,'status':r.status,'sha256':digest,'coincide':r.status==200 and digest==manifest[path]}
     except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
 sentinels=['index.html','genesis/index.html','genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','genesis/50/index.html','assets/entries.json','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html']
+if rt_manifest.is_file():sentinels+=['assets/app.js','apendices/tribus/index.html','apendices/atlas-pueblos/index.html','genesis/10/index.html','genesis/39/index.html']
 if visual:sentinels+=['assets/style.css','genesis/25-19/index.html']
 for attempt in range(24):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:r=list(pool.map(fetch,sentinels))
