@@ -216,3 +216,7 @@ Autorizada la preparación de RT-07. Base pública `48a0b5480fe36d775817e5957a9a
 ### Primer ensayo de RT-07
 
 Reconstrucción de 932 archivos superada en 47681723699, 52 archivos docs modificados (sin escenas), 7 metadatos comprobados. El auditor inicial confundió seis rutas históricas de redirección de capítulos con las 34 escenas; se corrige el recuento distinguiendo rutas con versículos y rutas sin versículos, sin modificar datos ni relajar controles de 1533 versículos/260 notas/261 llamadas. Se repite el control integral.
+
+### Criterio preliminar de cobertura RT-07a
+
+Se registra diagnóstico contextual de las diez ventanas sin disparador real y propuesta de conservar enlaces de personas y lugares, facilitar navegación relacionada y corregir el destino geográfico de Sidón en Gn 10:19. No se aplican cambios sin aprobación. Preparación de activación del constructor y verificador público reservada a candidato final de RT-07. Ver `rt07-cobertura-propuestas.md`.
