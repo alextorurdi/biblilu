@@ -112,3 +112,7 @@ Aprobadas RT-03e.1–6 y seis altas bibliográficas el 06/12/2026. Integradas la
 ## RT-03f — Apertura
 
 Revisión de Caldeos, Elamitas y Sidonios, con especial atención a respaldo bibliográfico explícito, cronología y precisión histórica. Sin modificar estas fichas antes de aprobación.
+
+## RT-03f — Cierre del lote
+
+Aprobadas RT-03f.1–3 (Caldeos, Elamitas y Sidonios) y cuatro incorporaciones bibliográficas el 06/12/2026. Integradas las tres fichas y la bibliografía candidata (261 registros únicos). Se conservan las referencias bíblicas, los accesos al Atlas y la estructura aprobada. **RT-03f cerrado editorialmente; 27/27 fichas RT-03 integradas.** Pendiente control final de RT-03.
