@@ -194,3 +194,7 @@ Certificación [47700489130](https://github.com/alextorurdi/biblilu/actions/runs
 ## RM-05 — Apertura
 
 Se abre RM-05 siguiendo el prediagnóstico rm05-prediagnostico.md (625185f). Base certificada RM-04: 6ac4fdf7. Comenzar por cotejo bibliográfico y consistencia de las 27 fichas; preservar identificadores, enlaces anteriores y retornos P6. La fuente APA7 aún contiene 261 registros frente a 271 en el candidato HTML. Se comprobarán metadatos de las diez altas antes de sincronizar; las correcciones editoriales no autorizadas se propondrán por separado. Sin modificación de la publicación.
+
+## RM-05a — Sincronización inicial y cotejo
+
+Fuente APA 7 actualizada en 954295ff: 271 registros únicos; paridad de identificadores 271/271 con el HTML; los 261 registros anteriores se conservan íntegros, incluidos alias. Cotejo de metadatos de las diez obras registrado en [rm05a-cotejo.md](rm05a-cotejo.md), d0694b2. Pendientes las propuestas de precisión RM-05a.1 (fascículo Erb-Satullo), .2 (DOI Muhly), .3 (título completo del volumen y enlace JSTOR de Muthukumaran). La plantilla histórica RT-05 no se altera; queda pendiente la capa de reconstrucción posterior y la revisión integral de referencias/enlaces. RM-05a en curso, sin publicación.
