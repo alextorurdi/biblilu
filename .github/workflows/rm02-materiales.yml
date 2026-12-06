@@ -1,0 +1,29 @@
+name: RM-02 · Control de fichas de Materiales
+on:
+  push:
+    branches: [revision-rm-materiales]
+    paths: ['.github/workflows/rm02-materiales.yml','scripts/check_rm02_materiales.py','docs/apendices/materiales/**']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rm02_materiales.py
+      - run: python scripts/check_rm01_materiales.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm02-control
+          path: |
+            build/rm02-control/
+            build/rm01-visual/
