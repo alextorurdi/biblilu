@@ -74,7 +74,7 @@ for p in pages:
         asset_report.append({'slug':slug,'kind':'P5','sha256':actual})
     else:
         assert img['src'].startswith('https://commons.wikimedia.org/wiki/Special:FilePath/'),slug
-        assert unquote(img['src'].split('Special:FilePath/')[1])==unquote(fig.select_one('a.material-photo-view')['href'].split('/wiki/File:')[1]),slug
+        assert unquote(img['src'].split('Special:FilePath/')[1]).replace('_',' ')==unquote(fig.select_one('a.material-photo-view')['href'].split('/wiki/File:')[1]).replace('_',' '),slug
         asset_report.append({'slug':slug,'kind':'Commons','url':img['src']})
     for figure in s.select('figure'): figure.decompose()
     for figure in b.select('figure'): figure.decompose()
