@@ -43,6 +43,9 @@ def validate():
     items=validate_bibliography(D/'bibliografia/index.html')
     rows=re.findall(r'<a class="entry-row tribus"[^>]*href="([^"]+)"',read(D/'apendices/tribus/index.html'))
     counts=defaultdict(int); related=[]
+    final=json.loads(read(E/'rt05f-integracion-final.json'))
+    assert final['referencias_nuevas']==20 and len(final['fichas'])==8
+    assert final['decisiones']==['RT-05a.4','RT-05a.5','RT-05a.6','RT-05f.1']
     for route in rows:
         p=D/'apendices/tribus'/route;s=read(p);old=prior(p)
         if route in ('hebreos/index.html','israel/index.html'):
@@ -64,6 +67,13 @@ def validate():
         assert s[:a.start(2)]==old[:b.start(2)] and s[a.end(2):]==expected,route
         assert links(old)<=links(s),route
         assert len(re.findall('<p>',a[2]))==1
+        if slug in final['fichas']:
+            change=final['fichas'][slug]
+            assert a[2]==change['despues'],route
+            assert links(change['antes'])<=links(a[2]),route
+            expected_new={'../../../'+x.removeprefix('docs/') for x in change['nuevos_destinos']}
+            assert links(a[2])-links(change['antes'])==expected_new,route
+            counts['referencias_nuevas_RT05f']+=len(expected_new)
         counts['fichas']+=1
         counts['enlaces_gn']+=len(re.findall(r'href="[^"]*#gn-',a[2]))
         counts['enlaces_gn_anteriores']+=len(re.findall(r'href="[^"]*#gn-',b[2]))
@@ -83,7 +93,7 @@ def validate():
                 counts[label]+=1
                 related.append({'ficha':route,'apartado':label,'destinos':sorted(links(m[1]))})
         if route=='zabulon/index.html':assert 'Fichas nuevas 106–132' not in s
-    assert counts['fichas']==44 and counts['enlaces_gn']==212 and counts['enlaces_gn_anteriores']==111
+    assert counts['fichas']==44 and counts['enlaces_gn']==232 and counts['referencias_nuevas_RT05f']==20 and counts['enlaces_gn_anteriores']==111
     assert counts['Fichas relacionadas']==44 and counts['relaciones_lote1']==28 and counts['relaciones_lote2']==38
     assert sum(len(x['destinos']) for x in related if x['apartado']=='Fichas relacionadas')==84
     result={'fase':'RT-05','controles':dict(counts),'bibliografia':len(items),'enlaces_originales_conservados':True,'redaccion_academica_identica_salvo_relaciones_aprobadas':True,'incidencias_internas':0,'inventario_relacionados':related}

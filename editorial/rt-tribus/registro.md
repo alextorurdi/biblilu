@@ -184,3 +184,7 @@ Verificado estado de la rama en `3067d555096f69afad4f4cfff28efcd92306ae4c`: RT-0
 ## RT-06 — Prediagnóstico técnico mientras RT-05 espera aprobación
 
 Verificada la rama en `95888a131081236df63ea5fff5e661852b15df40`: no constan aprobaciones adicionales de a.4–6 y f.1. Se adelanta diagnóstico estático sin alterar fichas, datos operativos ni recursos. 46 modales de Tribus (44 principales y 2 remisiones); 47 entradas de fuente y registro maestro debido a redirección histórica `tribus/amorreo`. 17 cuerpos con Markdown literal, 27 antiguos RT-03, cinco con residuos por patrón. Propuestas preliminares de homogeneización, identidad canónica, sincronización y controles en `rt06-prediagnostico.md` y `rt06-prediagnostico.json`. No se abre formalmente RT-06 ni se cierra RT-05; no se publica.
+
+## RT-05a.4–6 / RT-05f.1 — Aprobación e integración
+
+Aprobadas las cuatro decisiones. Se integran 20 nuevos destinos en ocho fichas, preservando todos los enlaces y atributos previos. Moabitas y Sidonios distinguen expresamente la referencia geográfica relacionada. Se aprueba la reserva de cotejo contextual extragenésico al incorporar cada libro; no se certifica lectura íntegra de las obras. Control final pendiente.
