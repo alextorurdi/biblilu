@@ -20,10 +20,30 @@ def target(p,h):
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
     data=json.loads(read(D/'assets/entries.json'));model=json.loads(read(R/'editorial/rt-tribus/rt06-modelo-integrado.json'))['model']
+    approvals=json.loads(read(R/'editorial/rt-tribus/rt07-control-preliminar.json'))['propuestas']
     paths=sorted((D/'genesis').glob('*/index.html'))
     verses={};allnotes=set();calls=0;direct=collections.Counter();details={};unresolved=[];scenes=[];redirects=[]
     for p in paths:
-        s=read(p);assert s==prior(p),p
+        s=read(p)
+        old=prior(p)
+        # Reverse only the approved changes; require byte equality afterwards.
+        restored=s
+        for item in approvals['RT-07a.1']:
+            ref0=item['ref'];term=item['terminos'][0];entry=item['ficha']
+            marker='id="gn-'+ref0.replace(':','-')+'"'
+            if marker not in restored:continue
+            i=restored.index(marker);n=re.search(r'id="gn-\d+-\d+"',restored[i+1:]);j=i+1+n.start() if n else len(restored)
+            part=restored[i:j]
+            pattern=r'<a [^>]*data-entry="'+re.escape(entry)+r'"[^>]*>'+re.escape(term)+r'</a>'
+            part,count=re.subn(pattern,term,part)
+            assert count==1,(p,ref0,count)
+            restored=restored[:i]+part+restored[j:]
+        marker='id="gn-10-19"'
+        if marker in restored:
+            src='class="entry-link term lugares" data-entry="lugares/sidon" data-inicio="48" data-ref="10:19" href="../../apendices/lugares/sidon/index.html"'
+            assert restored.count(src)==1
+            restored=restored.replace(src,src.replace('lugares','onomastico'),1)
+        assert restored==old,p
         doc=soup(s)
         if doc.select_one('[id^="gn-"]'):scenes.append(str(p.relative_to(D)))
         else:redirects.append(str(p.relative_to(D)))
@@ -79,5 +99,7 @@ def main():
     (OUT/'cobertura.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print('RT07 AUDIT',json.dumps({k:v for k,v in report.items() if k not in ('contextos','incidencias','disparadores_tribales')},ensure_ascii=False))
     print('RT07 LINKS',json.dumps(broken,ensure_ascii=False))
+    assert not unresolved,unresolved
+    assert {(x['ref'],x['ficha']) for x in missing}=={(r,'tribus/caldeos') for r in ('11:28','11:31','15:7')},missing
     assert not report['incidencias_nuevas'],[x for x in broken if not x['preexistente']]
 if __name__=='__main__':main()
