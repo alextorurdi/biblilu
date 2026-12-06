@@ -19,8 +19,8 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 | RT-00 | Inventario y diagnóstico | Cerrado |
 | RT-01 | Unificación del índice | Cerrado y aprobado |
 | RT-02 | Encabezados y estructura | Cerrado y verificado |
-| RT-03 | Revisión y ampliación de fichas antiguas | En curso |
-| RT-04 | Integración cartográfica en el Atlas | Pendiente |
+| RT-03 | Revisión y ampliación de fichas antiguas | Cerrado y verificado |
+| RT-04 | Integración cartográfica en el Atlas | Cerrado y verificado |
 | RT-05 | Bibliografía, remisiones y enlaces | Pendiente |
 | RT-06 | Homogeneización de ventanas modales | Pendiente |
 | RT-07 | Control integral y publicación | Pendiente |
@@ -132,3 +132,7 @@ Aprobadas RT-04a–c, incluidas las coordenadas de los 19 anclajes regionales. I
 ### Incidencia detectada en el control de regresión RT-02
 
 El control de destinos originales detectó ocho retornos bíblicos P6 perdidos durante RT-03e (cinco de Filisteos y tres de Horeos). Se restauran sus anclas y atributos originales dentro de Referencias, sin alterar la redacción aprobada. Se mantiene la comprobación de preservación de destinos y se repite el control.
+
+## RT-04 — Cierre técnico y editorial
+
+**Cerrada y validada el 06/12/2026.** Candidato controlado `4d200b1817268c8b314c3a12e68e2756142adab6`. Control específico [RT-04](https://github.com/alextorurdi/biblilu/actions/runs/47632422989), trabajo 146027781629, artefacto 15980546115: 44 registros, 37 representados, 19 anclajes P5 idénticos, 27 geometrías originales conservadas, 44 enlaces desde ficha, 37 iconos, paridad de recursos, sintaxis JS correcta. Chromium a 320/390/1280 px: búsqueda, filtros (31 asociados a Génesis y 14 posteriores, Israelitas en ambas), selección Dan/Israelitas, Levitas/Zuzitas, zoom y retorno a ficha; sin desbordamientos ni errores JS. Control [RT-01](https://github.com/alextorurdi/biblilu/actions/runs/47632309989) superado con 37 iconos. Control de regresión [RT-02](https://github.com/alextorurdi/biblilu/actions/runs/47632422953), trabajo 146027781447, artefacto 15979584256: 46 entradas y 44 títulos y Referencias uniformes en tres resoluciones, 272 destinos internos verificados, ninguna incidencia y ningún apartado básico ausente. Restaurados los ocho retornos P6 detectados durante la primera prueba. Capturas generadas por Chromium; no se declara inspección humana individual de las imágenes. La reconstrucción completa del sitio y la publicación quedan reservadas a RT-07. RT-05 es la siguiente fase, pendiente de apertura.
