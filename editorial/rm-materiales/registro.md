@@ -94,3 +94,7 @@ Normalizados los h1 de Aceite, Agua, Bálsamo, Leche, Lino, Madera, Miel, Mirra,
 - RM-02b.4: tratar las ausencias de Simbolismo (Asfalto, Bedelio, Gofer) y Bibliografía de apoyo (12 antiguas) en RM-03/RM-05, sin encabezados vacíos ni contenido especulativo.
 
 Pendiente integración de RM-02b y control de regresión integral. No se declaran cerradas RM-02 ni las fases posteriores. No se modifica la rama pública.
+
+## RM-02b — Aprobación editorial
+
+El editor aprueba RM-02b.1, RM-02b.2, RM-02b.3 y RM-02b.4 y autoriza cerrar RM-02 e iniciar RM-03 únicamente si los controles técnicos y visuales son satisfactorios. Se preservarán las referencias, destinos y atributos P6; no se amplían los contenidos académicos ni se publica.
