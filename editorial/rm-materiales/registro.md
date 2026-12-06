@@ -81,3 +81,16 @@ El editor aprueba el candidato RM-01 y autoriza cerrar la fase si los controles 
 ## RM-02 — Apertura
 
 Normalizar encabezados de las 27 fichas siguiendo el formato de título secundario ya presente en las 12 antiguas. Integrar menciones y referencias adicionales dentro de Referencias sin perder texto, destinos, atributos ni anclas. Revisar Ónice para integrar identificación en Características y usos, conservando el texto. No completar contenidos académicos ausentes hasta RM-03; diferir consolidación semántica y bibliografía a RM-05. Mantener navegación NAV-01, ilustraciones y modales existentes. Control estático y visual antes de cierre.
+
+## RM-02a — Encabezados integrados
+
+Normalizados los h1 de Aceite, Agua, Bálsamo, Leche, Lino, Madera, Miel, Mirra, Perfume, Piel animal, Polvo, Rocío, Sal, Sangre y Vino mediante la clase existente material-title-secondary. Las 12 fichas antiguas ya disponían del formato. Se conservaron literalmente los nombres y transliteraciones; la sustitución afecta exclusivamente al h1 de cada página. Comparación de base 2a823ffbc3b1ad9f25f70058260abcf243300bba con candidato c8aebc145c08c9754db0613a848b3030b98ef524: 15 commits y 15 archivos de fichas, sin otros cambios. Pendiente control visual de los 27 encabezados.
+
+## RM-02b — Propuestas de integración estructural
+
+- RM-02b.1: incorporar las 19 secciones Menciones bíblicas y las tres Referencias adicionales (Oro, Piedra y Plata) al apartado Referencias de cada ficha, preservar enlaces, eliminar duplicados exactos y no suprimir versículos concretos incluidos en rangos. Integrar también los retornos P6 dentro de Referencias sin perder atributos ni destinos; reservar consolidación semántica y rangos a RM-05.
+- RM-02b.2: renombrar Identificación y características de Ónice como Características y usos, manteniendo íntegra la redacción y el grado de incertidumbre de la identificación.
+- RM-02b.3: unificar la estructura de Fichas relacionadas (actualmente lista con h2 o navegación material-related); preservar todos los enlaces y reservar su cobertura semántica a RM-05.
+- RM-02b.4: tratar las ausencias de Simbolismo (Asfalto, Bedelio, Gofer) y Bibliografía de apoyo (12 antiguas) en RM-03/RM-05, sin encabezados vacíos ni contenido especulativo.
+
+Pendiente integración de RM-02b y control de regresión integral. No se declaran cerradas RM-02 ni las fases posteriores. No se modifica la rama pública.
