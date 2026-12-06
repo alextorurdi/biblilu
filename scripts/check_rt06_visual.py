@@ -67,8 +67,23 @@ with sync_playwright() as pw:
             assert dialog.locator('#dialog-title').inner_text()==data[id]['title']
             assert dialog.locator('.dialog-text').inner_text()==data[id]['body']
             page.keyboard.press('Escape');dialog.wait_for(state='hidden')
+        # RT-07: verify every approved related link through a real scene trigger.
+        approved=json.loads((ROOT/'editorial/rt-tribus/rt07-control-preliminar.json').read_text())['propuestas']['RT-07a.3']
+        for origin,destination in approved.items():
+            path=next((p.relative_to(D).as_posix() for p in sorted((D/'genesis').glob('*/index.html')) if 'data-entry="'+origin+'"' in p.read_text()),None)
+            assert path,(origin,'no real trigger')
+            trigger,is_real=setup_trigger(page,origin,path)
+            assert is_real,origin
+            trigger.click();dialog.wait_for(state='visible')
+            related=dialog.locator('.related-tribe-links a')
+            assert related.count()==1,origin
+            assert related.get_attribute('href').endswith('apendices/'+destination+'/index.html'),origin
+            assert dialog.locator('#dialog-title').inner_text()==data[origin]['title'],origin
+            assert dialog.evaluate('(d)=>d.scrollWidth<=d.clientWidth+2'),(w,origin)
+            related.click()
+            assert page.url.endswith('/apendices/'+destination+'/index.html'),origin
         assert not errors,errors
-        report[str(w)]={'modales':46,'disparadores_reales':tested_real,'fixtures_para_no_mencionados':fixtures,'atlas_y_ficha':True,'remisiones':True,'escape_cierre_foco':True,'regresion_onomastico_lugares':True,'desbordamiento':False,'errores_js':errors}
+        report[str(w)]={'modales':46,'disparadores_reales':tested_real,'fixtures_para_no_mencionados':fixtures,'atlas_y_ficha':True,'remisiones':True,'escape_cierre_foco':True,'regresion_onomastico_lugares':True,'desbordamiento':False,'errores_js':errors,'accesos_relacionados_RT07':len(approved)}
         page.close()
     browser.close()
 server.shutdown()
