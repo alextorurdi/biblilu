@@ -168,3 +168,7 @@ Control RT-05 `47635138208` superado en `e7a99d133135cec3a4757d42a60535e82b36c64
 ## RT-05c.4 / RT-05e.2 — Aprobaciones
 
 Aprobadas el 06/12/2026: sustitución del enlace de Na’aman (2014) por DOI oficial 10.2143/BIB.95.4.3186127, con conservación de ID, autor, año, título, páginas y retornos; 38 relaciones de las 15 fichas restantes. Integración en rama de revisión, sin publicación.
+
+## RT-05c.4 / RT-05e.2 — Integración
+
+DOI integrado en `26b76abe5a67398c7373302e704f0ebe0c400805`. Segundo lote integrado en `0319064fb1a8b54a2e2dab380e277a831ce08713` y `c93323b00733a5840db42de301aebe7ef1db4e9e`. Se amplía la invariancia de RT-05 exclusivamente a estas aprobaciones: 44 fichas con relaciones y 84 destinos, 261 obras y sus retornos preservados. Control pendiente de ejecución. Sin publicación.
