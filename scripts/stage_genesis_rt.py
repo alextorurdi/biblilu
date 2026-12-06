@@ -21,7 +21,7 @@ def inventory(root,prefix):
     return {prefix+'/'+p.relative_to(root).as_posix():blob(p) for p in root.rglob('*') if p.is_file()}
 def compare(got,expected):
     assert got==expected,{'missing':sorted(set(expected)-set(got)),'extra':sorted(set(got)-set(expected)),'changed':sorted(k for k in set(got)&set(expected) if got[k]!=expected[k])}
-def main(rebuild):
+def main(rebuild, restore=False):
     m=json.loads(M.read_text());base=m['base_publica'];candidate=m['candidato']
     run('git','merge-base','--is-ancestor',base,candidate)
     original=tree(base,'docs');expected=tree(candidate,'docs')
@@ -30,7 +30,7 @@ def main(rebuild):
     assert set(original)==set(expected)
     assert changed and all(k.startswith(('docs/apendices/tribus/','docs/apendices/atlas-pueblos/','docs/assets/atlas/','docs/bibliografia/','docs/genesis/')) or k in ('docs/assets/app.js','docs/assets/entries.json') for k in changed),changed
     assert {k for k in changed if k.startswith('docs/genesis/')}=={'docs/genesis/'+n+'/index.html' for n in ('10','16','20','25','27-41','33-18','36','39','45-4')}
-    compare(inventory(R/'docs','docs'),expected)
+    if not restore:compare(inventory(R/'docs','docs'),expected)
     for p in m['metadatos']:
         assert blob(R/p)==tree(candidate,p)[p],p
     report={'base':base,'candidato':candidate,'archivos':len(expected),'archivos_modificados':sorted(changed),'escenas_intactas':False,'escenas_controladas_por_check_rt07':True,'metadatos_verificados':len(m['metadatos']),'reconstruccion':False}
@@ -49,6 +49,11 @@ def main(rebuild):
                 if out.exists():shutil.rmtree(out)
                 shutil.copytree(work/'docs',out)
                 compare(inventory(out,'docs'),expected)
+                if restore:
+                    dest=R/'docs'
+                    if dest.exists():shutil.rmtree(dest)
+                    shutil.copytree(out,dest)
+                    compare(inventory(dest,'docs'),expected)
                 report['reconstruccion']=True
                 report['sha256_patch']=hashlib.sha256(patch.read_bytes()).hexdigest()
             finally:run('git','worktree','remove','--force',str(work))
