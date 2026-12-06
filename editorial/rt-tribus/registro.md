@@ -96,3 +96,11 @@ Aprobadas RT-03c.1–4 (Ferezeos, Gergeseos, Jebuseos y Sineos) y seis altas bib
 ## RT-03d — Apertura
 
 Revisión de Amalecitas, Amonitas, Amorreos, Cadmoneos, Ceneos y Cenezeos. Se revisan los textos históricos existentes y las seis etimologías ausentes. Se detectan las referencias textuales obsoletas a «Controversia» en Amalecitas y Ceneos, y la omisión de Caleb en Cenezeos. Las propuestas se someten a aprobación antes de modificar HTML y bibliografía. Sin publicación.
+
+## RT-03d — Cierre del lote
+
+Aprobadas RT-03d.1–6 y ocho altas bibliográficas. Bibliografía: `f3f351880ea236a8318bf87fdff3d3c398ec9aae`. Fichas: `162c80bb3dfe3ed64296dded109004b67786fdd6`, `8402b3c7d334551a8fb5319bd086f957afdc1d45`, `c6eefffb1ab16de2696a4710192fdacd9699f3ef`, `d33626e6f638e5a550e4ac9ccbaba57ffd902686`, `3a4e701e8dfec459863105c368d44283f0119139`, `8401365916df23dce08e403a21ff8036e797c3b3`. Verificación estática: seis fichas con seis apartados, 14 enlaces bibliográficos con retornos, 12 destinos bíblicos anteriores conservados, seis accesos al Atlas y 251 registros bibliográficos únicos. Sin referencias obsoletas a Controversia. **RT-03d cerrado editorialmente y validado estáticamente; 18/27 fichas RT-03 integradas.**
+
+## RT-03e — Apertura
+
+Revisión de Emitas, Filisteos, Horeos, Moabitas, Refaítas y Zuzitas. Se preparan las seis etimologías ausentes y se revisan las afirmaciones de identificación y cultura, distinguiendo testimonios bíblicos de evidencia histórica. No se modificarán los HTML ni la bibliografía del nuevo lote sin aprobación. Los controles visuales globales, Atlas, modales y reconstrucción quedan pendientes de sus fases.
