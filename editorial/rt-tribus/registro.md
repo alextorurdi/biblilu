@@ -152,3 +152,7 @@ Integración `65654de94ab1935b36aef56845d9408dade79079`, ejecución 47633993669 
 ## RT-05 — Control de integración y continuación
 
 Control independiente [47634172761](https://github.com/alextorurdi/biblilu/actions/runs/47634172761), trabajo 146033330142: success. 44 fichas, 212 enlaces a Génesis (111 conservados), 359 bibliográficos y retornos, 261 IDs APA7, ninguna incidencia interna, redacción fuera de Referencias idéntica, generación bibliográfica sin diferencias Git. RT-05a/b/d cerradas técnicamente en el alcance aprobado. El cotejo semántico completo de los pasajes y la reconstrucción general no se certifican. RT-05c: 23/38 obras cotejadas en metadatos fundamentales (incluye Marriner/Potts), 15 pendientes. RT-05e: 17 apartados existentes, 18 enlaces, primer lote propuesto de 12 fichas. Pendientes aprobación RT-05c.3 y RT-05e.1; ver `rt05c-cotejo-01.json` y `rt05-continuacion.md`. Sin publicar.
+
+## RT-05c.3 y RT-05e.1 — Aprobaciones
+
+Aprobadas el 06/12/2026. Se sustituye el enlace de Tanner en HTML, JSON APA7 y plantilla de reconstrucción, sin alterar ID, autor, título, año ni retornos. Se autoriza añadir las 28 relaciones de las 12 fichas del primer lote. Integración por lotes, sin publicación.
