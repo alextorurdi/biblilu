@@ -140,3 +140,7 @@ El control de destinos originales detectó ocho retornos bíblicos P6 perdidos d
 ## RT-05 — Apertura y diagnóstico
 
 Autorizado el inicio el 06/12/2026. Base `2a405d537114a920813b5c746f19bb40bb58a685`. Lectura de Referencias de las 44 fichas: 15 con párrafos adicionales que requieren consolidación o reordenación, residuo de borrador en Zabulón; preservar distinciones de referencias relacionadas y todos los enlaces P6. Bibliografía HTML 261, fuente APA7 223, 38 altas RT-03 no sincronizadas, catálogo legado 69. Primer cotejo de Marriner, Potts, Beaulieu y Sader. Propuestas `rt05-propuestas.md` e inventario `rt05-inventario.json`. Sin modificaciones a fichas o Atlas; pendiente aprobación de RT-05a.1–3 y RT-05b.1, y cotejo bibliográfico RT-05c.
+
+## RT-05 — Aprobaciones
+
+Aprobadas RT-05a.1–3, RT-05b.1, RT-05c.1–2 y RT-05d.1 el 06/12/2026. Se autoriza consolidar referencias sin eliminar destinos ni atributos P6, retirar los dos residuos en Zabulón, conservar referencias relacionadas, completar hipervínculos de Génesis, corregir Marriner y Potts y sincronizar las 38 altas. Se prepara integración reproducible con control de cobertura, destinos y paridad bibliográfica. No se modifica la rama de publicación.

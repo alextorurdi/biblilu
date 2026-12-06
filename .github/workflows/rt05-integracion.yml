@@ -1,0 +1,23 @@
+name: RT-05 · Integración aprobada
+on:
+  push:
+    branches: [revision-rt-tribus]
+    paths: ['.github/workflows/rt05-integracion.yml','scripts/apply_rt05.py']
+permissions:
+  contents: write
+jobs:
+  integrar:
+    if: github.ref == 'refs/heads/revision-rt-tribus'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python scripts/apply_rt05.py
+      - run: |
+          git diff --stat
+          git config user.name "BIBLILU editorial"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/apendices/tribus docs/bibliografia/index.html data/bibliography_apa7.json editorial/rt-tribus/rt05-integracion.json editorial/rt-tribus/rt05-bibliografia-template.html
+          git commit -m "RT-05: integrar referencias y bibliografía aprobadas"
+          git push origin HEAD:revision-rt-tribus
