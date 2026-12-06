@@ -88,3 +88,11 @@ Aprobadas RT-03b.1–4 (Cananeos, Egipcios, Heteos y Heveos) y seis nuevas obras
 ## RT-03c — Apertura y propuestas
 
 Se presentan Ferezeos, Gergeseos, Jebuseos y Sineos en [rt03c-propuestas.md](rt03c-propuestas.md), commit `ea6e185a32d5a4eb81d7916f51f4a15765088f04`. Se proponen seis obras nuevas y reutilizar Brown et al. (1906). Se mantiene cautela respecto de las identificaciones inciertas y de las inferencias culturales; no se modifican las cuatro fichas, el Atlas ni la bibliografía antes de la aprobación. Pendiente aprobación de RT-03c.1–4. Los controles visuales globales, datos modales y reconstrucción se mantienen pendientes de las fases correspondientes.
+
+## RT-03c — Cierre del lote
+
+Aprobadas RT-03c.1–4 (Ferezeos, Gergeseos, Jebuseos y Sineos) y seis altas bibliográficas. Bibliografía: `164d39a1f47c90812b0c67015ecb97eb82e87ca9`. Fichas: `63c760fc19300d5ea149aa2ee0e67d7e9987e1b7`, `984e4c6156dd8921bcd6ae98e37d1bbe3f1bd7ce`, `ac0cb7f8f7e5f74352f9f835324402136b4c1b70`, `612828fdc97b5ac246855c53790eb71124905e5c`. Verificación estática: cuatro fichas con seis apartados, diez enlaces bibliográficos con retornos, siete destinos bíblicos anteriores conservados, cuatro accesos al Atlas y 243 registros bibliográficos únicos. **RT-03c cerrado editorialmente y validado estáticamente; 12/27 fichas RT-03 integradas.**
+
+## RT-03d — Apertura
+
+Revisión de Amalecitas, Amonitas, Amorreos, Cadmoneos, Ceneos y Cenezeos. Se revisan los textos históricos existentes y las seis etimologías ausentes. Se detectan las referencias textuales obsoletas a «Controversia» en Amalecitas y Ceneos, y la omisión de Caleb en Cenezeos. Las propuestas se someten a aprobación antes de modificar HTML y bibliografía. Sin publicación.
