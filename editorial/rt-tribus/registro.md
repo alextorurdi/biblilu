@@ -104,3 +104,11 @@ Aprobadas RT-03d.1–6 y ocho altas bibliográficas. Bibliografía: `f3f351880ea
 ## RT-03e — Apertura
 
 Revisión de Emitas, Filisteos, Horeos, Moabitas, Refaítas y Zuzitas. Se preparan las seis etimologías ausentes y se revisan las afirmaciones de identificación y cultura, distinguiendo testimonios bíblicos de evidencia histórica. No se modificarán los HTML ni la bibliografía del nuevo lote sin aprobación. Los controles visuales globales, Atlas, modales y reconstrucción quedan pendientes de sus fases.
+
+## RT-03e — Cierre del lote
+
+Aprobadas RT-03e.1–6 y seis altas bibliográficas el 06/12/2026. Integradas las seis fichas y la bibliografía HTML candidata (257 registros únicos); preservados accesos al Atlas y destinos bíblicos anteriores. Fuente del Louvre conservada como complemento, sin alta bibliográfica independiente. **RT-03e cerrado editorialmente; 24/27 fichas RT-03 integradas.** Controles estáticos de estructura, enlaces y unicidad; verificación visual y reconstrucción pendientes en fases posteriores.
+
+## RT-03f — Apertura
+
+Revisión de Caldeos, Elamitas y Sidonios, con especial atención a respaldo bibliográfico explícito, cronología y precisión histórica. Sin modificar estas fichas antes de aprobación.
