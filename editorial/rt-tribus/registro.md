@@ -23,7 +23,7 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 | RT-04 | Integración cartográfica en el Atlas | Cerrado y verificado |
 | RT-05 | Bibliografía, remisiones y enlaces | Cerrado y verificado |
 | RT-06 | Homogeneización de ventanas modales | Cerrado y verificado |
-| RT-07 | Control integral y publicación | Pendiente |
+| RT-07 | Control integral y publicación | En curso |
 
 ## RT-01 — Candidato
 
@@ -208,3 +208,7 @@ Integración automatizada 47667212607 superada, commit `01d658a930eab50945f579b9
 ## RT-06d — Control y cierre
 
 RT-06 cerrada técnica y editorialmente en el alcance aprobado. Candidato controlado `b53301c3ad492dd93ebc4a1446b305de85c469e1`, integración `01d658a930eab50945f579b9c60362ae9808145b`, control [47667400864](https://github.com/alextorurdi/biblilu/actions/runs/47667400864), trabajo 146138423842, artefacto 15994777725. Control estático y regresión RT-05 superados; 44 modales principales, 2 remisiones visibles, 47 rutas fuente y registro, 597 modales totales, 232 enlaces de referencia y 84 relaciones. Chromium en 320/390/1280 px: 46 modales por tamaño, 36 disparadores reales y 10 enlaces de prueba inyectados solo en navegador; cierre/Escape/foco, acceso a ficha y Atlas, estado Levitas/Zuzitas, remisiones y regresión de Onomástico/Lugares correctos, sin errores JavaScript ni desbordamiento. Capturas automáticas, no inspeccionadas individualmente. Los diez registros sin disparador real en escenas se conservan; revisar cobertura en RT-07, sin confundir referencias con menciones ni modificar escenas sin decisión editorial. Reconstrucción integral y publicación pendientes de RT-07. No se publica.
+
+## RT-07 — Apertura y candidato preliminar
+
+Autorizada la preparación de RT-07. Base pública `48a0b5480fe36d775817e5957a9ab7b6c5ff307d`, candidato de revisión `11405a5ffda911b87250ca3aebedf6f645886694`, sin divergencias de main. Se preservan las escenas BES 2026 byte a byte; preparación de reconstrucción T9/PA-09a–e en worktree separado y aplicación del diff de docs entre commits inmutables. Se valida inventario de blobs completo, metadatos seleccionados y cobertura de enlaces reales, diferenciando incidencias nuevas/preexistentes. Se repiten controles RT-01,02,04,05,06. No se activa publicación ni se modifican escenas. Pendientes resultados y decisiones de cobertura.
