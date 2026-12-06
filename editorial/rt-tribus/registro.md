@@ -144,3 +144,7 @@ Autorizado el inicio el 06/12/2026. Base `2a405d537114a920813b5c746f19bb40bb58a6
 ## RT-05 — Aprobaciones
 
 Aprobadas RT-05a.1–3, RT-05b.1, RT-05c.1–2 y RT-05d.1 el 06/12/2026. Se autoriza consolidar referencias sin eliminar destinos ni atributos P6, retirar los dos residuos en Zabulón, conservar referencias relacionadas, completar hipervínculos de Génesis, corregir Marriner y Potts y sincronizar las 38 altas. Se prepara integración reproducible con control de cobertura, destinos y paridad bibliográfica. No se modifica la rama de publicación.
+
+## RT-05 — Integración inicial
+
+Integración `65654de94ab1935b36aef56845d9408dade79079`, ejecución 47633993669 superada. 44 fichas, 1533 anclas reales de Génesis, 111→212 enlaces a versículos, destinos y atributos P6 preservados, 38 nuevas obras en JSON APA7 (261 en total). Eliminados residuos de Zabulón y corregidos Marriner/Potts. Las 25 diferencias previas HTML/JSON se deben únicamente al rótulo auxiliar Fuente bibliográfica. Las restantes 36 altas se sincronizan sin declarar cotejo académico exhaustivo. Se adaptan generador y controles bibliográficos; la reconstrucción con manifiesto T9 queda para RT-07, no modificar manifiestos históricos certificados. RT-05c/e: cotejo de fuentes y enlaces relacionados pendiente. Se retira el permiso de escritura del workflow tras la integración.

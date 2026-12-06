@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 CATALOG = json.loads((ROOT / "data/bibliography_apa7.json").read_text(encoding="utf-8"))
 BOOKS = CATALOG["entries"]
+if CATALOG.get("estado") == "indice_consolidado_RT05":
+    import runpy
+    runpy.run_path(str(ROOT / "scripts/apply_rt05_bibliography.py"), run_name="__main__")
+    raise SystemExit(0)
 assert len(BOOKS) == 69, "Se esperan 69 referencias APA 7 (67 + 2 de Askenaz)"
 assert len({b["id"] for b in BOOKS}) == 69
 assert len({b["legacy"] for b in BOOKS}) == 69

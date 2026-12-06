@@ -8,6 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 catalog = json.loads((ROOT / "data/bibliography_apa7.json").read_text(encoding="utf-8"))
 items = catalog["entries"]
+if catalog.get("estado") == "indice_consolidado_RT05":
+    from check_rt05 import validate_bibliography
+    validate_bibliography(DOCS / "bibliografia/index.html")
+    print("Bibliografía RT-05: 261 registros, 38 altas y compatibilidad histórica comprobada.")
+    raise SystemExit(0)
 assert len(items) == 69, "Deben existir 69 fuentes normalizadas"
 assert len({x["id"] for x in items}) == len(items), "Identificadores bibliográficos repetidos"
 assert len({x["legacy"] for x in items}) == len(items), "Números de compatibilidad repetidos"
