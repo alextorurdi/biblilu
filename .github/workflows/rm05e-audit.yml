@@ -1,0 +1,23 @@
+name: RM-05e · Auditoría de enlaces de Materiales
+on:
+  push:
+    branches: [revision-rm-materiales]
+    paths: ['.github/workflows/rm05e-audit.yml','scripts/audit_rm05e_materiales.py','editorial/rm-materiales/rm05e-cotejo-lexico.json']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
+      - run: python scripts/audit_rm05e_materiales.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rm05e-audit
+          path: build/rm05e-audit/
