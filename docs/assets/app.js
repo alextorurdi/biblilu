@@ -20,6 +20,14 @@
       const text=document.createElement('p');text.className='dialog-text';text.textContent=entry.body;
       const full=document.createElement('a');full.href=tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
       content.append(cat,title,text,full);if(!dialog.open)dialog.showModal();dialog.scrollTop=0;dialog.querySelector('.close')?.focus();
+      const relatedTribes={"lugares/ur-de-los-caldeos":"tribus/caldeos","onomastico/elam":"tribus/elamitas","lugares/elam":"tribus/elamitas","onomastico/sidon":"tribus/sidonios","lugares/sidon":"tribus/sidonios","onomastico/efrain":"tribus/efrain","onomastico/manases":"tribus/manases","onomastico/ruben":"tribus/ruben","onomastico/simeon":"tribus/simeon","onomastico/levi":"tribus/levitas","onomastico/jacob":"tribus/israelitas"};
+      const related=relatedTribes[link.dataset.entry];
+      if(related){
+        const group=document.createElement('div');group.className='map-links related-tribe-links';
+        const heading=document.createElement('strong');heading.textContent='Pueblo o tribu relacionado';group.append(heading);
+        const a=document.createElement('a');a.href=base+'apendices/'+related+'/index.html';
+        a.textContent='Consultar '+((await entriesPromise)[related]?.title||related.split('/')[1])+' ↗';group.append(a);content.append(group);
+      }
       if(link.dataset.entry.startsWith('lugares/')){
         fetch(base+'assets/mapas/catalogo.json').then(r=>{if(!r.ok)throw Error('mapas');return r.json()}).then(maps=>{
           if(!title.isConnected||!dialog.open)return;
