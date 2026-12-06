@@ -21,8 +21,8 @@ Modelo aprobado: nombre castellano principal, transliteración secundaria; intro
 | RT-02 | Encabezados y estructura | Cerrado y verificado |
 | RT-03 | Revisión y ampliación de fichas antiguas | Cerrado y verificado |
 | RT-04 | Integración cartográfica en el Atlas | Cerrado y verificado |
-| RT-05 | Bibliografía, remisiones y enlaces | En curso |
-| RT-06 | Homogeneización de ventanas modales | Pendiente |
+| RT-05 | Bibliografía, remisiones y enlaces | Cerrado y verificado |
+| RT-06 | Homogeneización de ventanas modales | En curso |
 | RT-07 | Control integral y publicación | Pendiente |
 
 ## RT-01 — Candidato
@@ -188,3 +188,11 @@ Verificada la rama en `95888a131081236df63ea5fff5e661852b15df40`: no constan apr
 ## RT-05a.4–6 / RT-05f.1 — Aprobación e integración
 
 Aprobadas las cuatro decisiones. Se integran 20 nuevos destinos en ocho fichas, preservando todos los enlaces y atributos previos. Moabitas y Sidonios distinguen expresamente la referencia geográfica relacionada. Se aprueba la reserva de cotejo contextual extragenésico al incorporar cada libro; no se certifica lectura íntegra de las obras. Control final pendiente.
+
+## RT-05 — Cierre definitivo de fase
+
+Cerrada editorial y técnicamente el 06/12/2026, candidato `e0b1eeae674a395337aeba77fb05e2d82e31069c`. Aprobadas e integradas las decisiones a.4–6 y f.1: 20 nuevos destinos, total 232 enlaces a Génesis, 44 fichas, 261 obras sincronizadas, 359 enlaces bibliográficos y 84 relaciones. Controles RT-02 47648065053, RT-04 47648065038 y RT-05 47648065083 superados, regeneración bibliográfica sin diferencias, cero incidencias internas. Reserva extragenésica aprobada; no se declara lectura íntegra de las fuentes ni reconstrucción integral de la web. Sin publicación.
+
+## RT-06 — Apertura
+
+Autorizada tras cierre RT-05. Se adopta el inventario del prediagnóstico como punto de partida: 44 modales principales, 2 remisiones visibles y redirección histórica Amorreo; 597 registros modales globales. Se formalizan propuestas RT-06a–c de contenido, diseño, remisiones y sincronización, y control RT-06d. Pendientes de aprobación las propuestas de integración. No se alteran recursos operativos ni la edición pública.
