@@ -1,0 +1,24 @@
+name: RO-01 · Control visual del índice de Objetos
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro01-objetos.yml','scripts/check_ro01_objetos.py','docs/apendices/objetos/index.html']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_ro01_objetos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ro01-control-visual
+          path: build/ro01-visual/
