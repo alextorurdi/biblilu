@@ -1,0 +1,41 @@
+name: RO-05c · Integrar decisiones y certificar correspondencia
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro05c-integracion.yml','scripts/prepare_ro05c_objetos.py','scripts/check_ro05c_integrado_objetos.py']
+permissions:
+  contents: write
+jobs:
+  integrate:
+    if: github.ref == 'refs/heads/revision-ro-objetos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: revision-ro-objetos
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python scripts/prepare_ro05c_objetos.py
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_ro05c_integrado_objetos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ro05c-integrado-control
+          path: |
+            build/ro05c-integrado-control/
+            editorial/ro-objetos/ro05c-integracion.json
+      - name: Integrar candidato certificado
+        run: |
+          git config user.name "BIBLILU editorial"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/apendices/objetos docs/bibliografia/index.html data/bibliography_apa7.json editorial/ro-objetos/ro05c-integracion.json
+          git diff --cached --stat
+          test -z "$(git diff --cached --name-only | grep -vE '^docs/apendices/objetos/[^/]+/index.html$|^docs/bibliografia/index.html$|^data/bibliography_apa7.json$|^editorial/ro-objetos/ro05c-integracion.json$')"
+          git commit -m "RO-05c: integrar decisiones bibliográficas aprobadas y controles"
+          git push origin HEAD:refs/heads/revision-ro-objetos
+          git rev-parse HEAD
