@@ -106,3 +106,11 @@ Revisión académica de las siete fichas antiguas, con prioridad para incorporar
 ## RO-03a — Propuestas académicas
 
 Revisadas las fichas Altar y Puerta y la bibliografía existente. Propuestas RO-03a.1 y RO-03a.2 (incluidas 2a y 2b), y RO-03a.BIB documentadas en [ro03a-propuestas.md](ro03a-propuestas.md). Reutilizar Brown et al. (1906); proponer cuatro obras nuevas: Aharoni (1974), Biran (1981), Danker (2000), Frese (2020). Corrección de referencia RVR60 en Gn 7:16 y distinción pýlē/pylṓn. Verificados registros editoriales y extractos accesibles, no lectura íntegra de todas las obras. Pendiente aprobación editorial; no se modifican fichas, bibliografía, modales ni publicación.
+
+## RO-03a — Aprobación, integración y cierre del lote
+
+Aprobadas RO-03a.1, RO-03a.2, RO-03a.2a, RO-03a.2b y RO-03a.BIB. Altar integrado 8f3d7286713a08b7eddc4058e820f6eda4d1f374 (Señor según BES local Gn 8:20 y 13:4); Puerta 7ebf81bef5f6a198890c6a8cfe773d4dcf12627f. Bibliografía HTML 318719fdc423b484e70a500d082b8d2bb4fed6b6 y catálogo JSON 60e0902542d5f1e1b171fd7dc35b959c10b8b6ad: 275 IDs únicos concordantes, cuatro altas, Brown et al. reutilizado. Control estático de 7 enlaces de apoyo y sus retornos recíprocos, 7 retornos P6, cuatro enlaces superiores por ficha y conservación de destinos originales. RO-03a cerrado editorialmente; controles visuales integrales pendientes de RO-03f, sincronización de modales y reconstrucción reservadas a RO-06/07. Sin publicación.
+
+## RO-03b — Apertura
+
+Revisar Arca de Noé y Torre de Babel, con distinción entre relato bíblico, comparación con testimonios literarios mesopotámicos y contexto arqueológico, sin atribuir identificación histórica demostrada a estructuras concretas. Presentar cambios y bibliografía para aprobación antes de integrar.
