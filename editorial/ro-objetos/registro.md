@@ -1,0 +1,29 @@
+# RO — Revisión del apéndice de Objetos y símbolos
+
+Apertura: 2026-12-07.
+Base: edición consolidada tras RM, `f0b92cb11df4f7c1f194930348e2e06c5465b557`.
+Rama: `revision-ro-objetos`.
+Precedentes: RT y RM. Sin publicación ni modificación de fichas.
+
+## RO-00 — Inventario estático
+
+Índice y 36 fichas individuales inspeccionados. 36 entradas principales, sin remisiones detectadas. 7 títulos secundarios normalizados en índice y h1; 28 h1 con transliteración entre paréntesis y Majano sin transliteración en h1 ni data-search, aunque Etimología contiene gal (גַּל). Abrevadero y Brazalete muestran paréntesis en índice y contienen cuerpos extensos en data-search. Espada encendida precede a Espada. 7 iconos de ficha ilustrada; 33 fichas con img, 3 sin img (Abrevadero, Brazalete, Escalera de Jacob); 35 elementos img en total. La presencia de imagen no acredita calidad, naturaleza, licencia ni carga efectiva. Todas las fichas contienen Hechos bíblicos, Simbolismo, Etimología y Referencias. 35 contienen Características y usos; falta Escalera de Jacob, cuya naturaleza visionaria requiere tratamiento específico sin inventar datos físicos. 29 presentan Bibliografía de apoyo; faltan las 7 fichas antiguas (Altar, Arca de Noé, Arco iris, Espada encendida, Puerta, Tienda, Torre de Babel). 14 contienen Menciones bíblicas; Altar, Puerta y Tienda contienen Referencias adicionales. Pendiente inspección visual, de modales, licencias, fuentes y cobertura semántica. No equiparar falta de encabezado con falta absoluta de contenido o fuentes.
+
+## Modelo propuesto
+
+Nombre castellano principal, transliteración secundaria. Introducción, Hechos bíblicos, Características y usos, Simbolismo, Etimología, Referencias, Bibliografía de apoyo, Fichas relacionadas y Artículos relacionados cuando procedan. Para objetos visionarios y señales, adaptar contenido a su naturaleza; no inventar características físicas ni simbolismo. Integrar menciones, referencias adicionales y retornos P6 en Referencias sin perder destinos ni atributos; evitar duplicados exactos y preservar distinciones justificadas. Revisar transliteraciones con aprobación expresa, incluida gal en Majano. Distinguir fotografía arqueológica, fotografía comparativa, ilustración y reconstrucción hipotética; preservar licencias y procedencia.
+
+## Plan propuesto
+
+| Fase | Objeto | Estado |
+|---|---|---|
+| RO-00 | Inventario, diagnóstico y aprobación del modelo | Abierta; pendiente aprobación |
+| RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Pendiente |
+| RO-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
+| RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | Pendiente |
+| RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | Pendiente |
+| RO-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
+| RO-06 | Homogeneización y paridad de ventanas modales | Pendiente |
+| RO-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
+
+Preservar NAV-01 (cuatro enlaces superiores), BES 2026, rutas, anclas, notas, revisiones RT y RM y sus manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales e inspección individual de capturas. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
