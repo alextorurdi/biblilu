@@ -333,3 +333,8 @@ Examinadas 573 rutas de las siete categorías externas de fichas, 12 redireccion
 ## RO-05e — Comprobación de estado y precotejo del tercer lote
 
 Se recuperan acta de lote 2 y auditoría de entradas ya registradas; comparación con candidato 37cd04f5bbac0178a065bb422968a3eb1d56b505 confirma que desde él solo se modificaron los tres documentos editoriales. Relectura actual de 15 fichas: Cuervo, Paloma, Codo, Camello, Siclo, Arca de Noé, Abrevadero, Aretes, Brazalete, Anillo, Túnica, Lino, Madera, Sangre y Asfalto. Confirmado el respaldo contextual de las quince nuevas direcciones propuestas en RO-05e.12–15 y la ausencia actual de esos destinos en Fichas relacionadas, así como la distinción de Asfalto y Brea, y el carácter contextual de Anillo/Lino. Se mantienen los criterios y reservas de RO-05e.16; no se da por aprobada ninguna propuesta de este lote por la orden de revisar estado. No se repiten escrituras del lote 2. RO-05e abierta a la espera de aprobación de RO-05e.12–16; sin publicación.
+
+
+## RO-05e — Aprobación del tercer lote
+
+Aprobación expresa del 7 de diciembre de 2026 de RO-05e.12–16. Integrar 15 direcciones y conservar las relaciones dirigidas y reservas aprobadas. Realizar controles finales y, si son satisfactorios, cerrar RO-05e y abrir RO-05f. Sin publicación.
