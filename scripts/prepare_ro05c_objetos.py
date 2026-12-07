@@ -104,7 +104,9 @@ for p in sorted(O.glob('*/index.html')):
         h=supp(h,[sa],[(new[1][0],'Korpel (2021)')])
     if n=='brazalete':h=supp(h,[sa])
     if n=='copa':
-        h=replace_par(h,'Características y usos','Algunos investigadores han relacionado','En Génesis 44:5, 15 se menciona la adivinación. El relato no describe el procedimiento de adivinación ni permite establecer si se practicaba alguna modalidad de lecanomancia.')
+        h=swap(h,'Algunos investigadores han relacionado esta práctica con la copa de José, aunque su documentación en el Egipto faraónico es problemática y Génesis no describe el procedimiento empleado.','El relato no describe el procedimiento de adivinación ni permite establecer si se practicaba alguna modalidad de lecanomancia.')
+    if n=='yugo':
+        h=sect(h,'Características y usos',lambda x:x.replace('Imperio Medio','Reino Medio'))
     if n=='estela':
         h=addp(h,'Características y usos','En particular, '+cite('avner-2001','Avner (2001)')+' estudia piedras erguidas en instalaciones religiosas del Néguev y del Sinaí; ese estudio no acredita por sí solo todos los tipos funerarios y conmemorativos.')
     if n=='idolo':
@@ -118,7 +120,7 @@ for p in sorted(O.glob('*/index.html')):
         h=swap(h,'entre ellas las prostitutas.','entre ellas las prostitutas ('+cite('roth-1997','Roth, 1997, Leyes medioasirias A §40, pp. 167–169')+', referencia corroborada indirectamente).')
         h=replace_par(h,'Características y usos','John Huddlestun',cite('huddlestun-2001','Huddlestun (2001)')+' cuestiona que el velo fuera un distintivo de prostitución y propone que su función en el relato consistía en ocultar la identidad de Tamar.')
     if n=='tunica':
-        h=swap(h,'E. A. Speiser,','E. A. Speiser '+cite('speiser-1964','(1964, pp. 287, 289–290)')+',')
+        h=swap(h,'E. A. Speiser,','E. A. Speiser '+cite('speiser-1964','(1964, pp. 287, 289–290)')+' (pasaje reproducido en una fuente académica),')
     if n=='escalera-de-jacob':h=supp(h,[wal])
     if n=='abrevadero':
         def f(x):
