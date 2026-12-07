@@ -1,6 +1,6 @@
 {
   "fase": "RM-07",
-  "estado": "candidato_certificado_rm06_pendiente_control_integral",
+  "estado": "certificado_prepublicacion_pendiente_autorizacion",
   "base_publica": "a24364c3e778a89e8e2cd420f8231d9d4c6753e9",
   "candidato": "9dfee56558456f90e490c38f657264a4446ecb8e",
   "metodo": "Reconstrucción independiente del estado NAV-01 en worktree inmutable, seguida de diff binario limitado a docs desde commits inmutables. Verificación de todos los blobs, metadatos sincronizados y navegación. El generador histórico de Materiales permanece como fuente de la capa histórica, no fuente del candidato final.",
@@ -22,5 +22,37 @@
     "37",
     "47-27"
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "certificacion": {
+    "ejecucion": 47778458992,
+    "trabajo": 146491333641,
+    "commit_controlado": "b5b7aff2032593d106fb7787d7c9110edaf39103",
+    "resultado": "success",
+    "sha256_patch": "93fda8ad037454e57c644c5b92370f8ec43c1f7e1e87a2240dfb72ad75fa645f",
+    "archivos_reconstruidos": 944,
+    "html": 681,
+    "destinos_comprobados": 23238,
+    "incidencias": 0,
+    "metadatos_verificados": 6,
+    "versiculos": 1533,
+    "enlaces_escenas": 156,
+    "pares_ficha_versiculo": 145,
+    "exclusiones_aprobadas": 11,
+    "retornos_p6": 55,
+    "referencias_enlazadas": 151,
+    "relaciones": 70,
+    "bibliografia": 271,
+    "modales": 27,
+    "pruebas_modales": 81,
+    "disparadores_reales_por_resolucion": 26,
+    "disparador_prueba": "materiales/mirra",
+    "resoluciones": [
+      320,
+      390,
+      1280
+    ],
+    "errores_js": 0,
+    "desbordamientos": 0,
+    "capturas_inspeccionadas_individualmente": false
+  }
 }
