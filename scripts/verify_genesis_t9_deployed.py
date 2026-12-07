@@ -30,7 +30,14 @@ navigation=json.loads(NAVIGATION.read_text(encoding='utf-8')) if NAVIGATION.is_f
 if navigation:manifest.update(navigation['sha256_sitio_modificado'])
 # RT-07 extends the historical manifests using the independently verified local edition.
 rt_manifest=ROOT/'editorial/rt-tribus/rt07-candidato.json'
-if rt_manifest.is_file():
+rm_manifest=ROOT/'editorial/rm-materiales/rm07-candidato.json'
+if rm_manifest.is_file():
+    # The production workflow already verifies the independently rebuilt RM edition.
+    rm=json.loads(rm_manifest.read_text())
+    assert rm['publicacion_autorizada']
+    manifest={p.relative_to(ROOT/'docs').as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'docs').rglob('*') if p.is_file()}
+    assert len(manifest)==944
+elif rt_manifest.is_file():
     from stage_genesis_rt import main as check_rt
     # NAV-01 is validated by build.py --check before this public verification.
     from normalize_navigation import normalize
@@ -46,6 +53,7 @@ def fetch(path):
     except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
 sentinels=['index.html','genesis/index.html','genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','genesis/50/index.html','assets/entries.json','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html']
 if rt_manifest.is_file():sentinels+=['assets/app.js','apendices/tribus/index.html','apendices/atlas-pueblos/index.html','genesis/10/index.html','genesis/39/index.html']
+if rm_manifest.is_file():sentinels+=['apendices/materiales/index.html','apendices/materiales/plata/index.html','apendices/materiales/sangre/index.html','assets/rm04-materiales/onice.png','genesis/27-41/index.html','genesis/37/index.html','genesis/47-27/index.html']
 if visual:sentinels+=['assets/style.css','genesis/25-19/index.html']
 for attempt in range(24):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:r=list(pool.map(fetch,sentinels))
@@ -56,7 +64,12 @@ else:raise RuntimeError('No se confirmó la versión pública esperada')
 paths=sorted(k for k in manifest if k.endswith(('.html','.json','.js','.css','.svg','.geojson')))
 images=sorted(k for k in manifest if k.endswith(('.webp','.png','.jpg','.jpeg')))
 sample=images[::max(1,len(images)//32)]
-paths=sorted(set(paths+sample))
+if rm_manifest.is_file():
+    paths=sorted(k for k in manifest if k!='.nojekyll')
+    sample=images
+    assert len(paths)==943
+else:
+    paths=sorted(set(paths+sample))
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(fetch,paths))
 failed=[x for x in results if not x['coincide']]
 if failed:
@@ -136,6 +149,34 @@ with sync_playwright() as pw:
         assert d.locator('#note-dialog-content > div').inner_html()==page.locator('#fn-1 > div').inner_html()
         page.goto(base+'apendices/mapas/index.html#mapa=ararat&lugar=lugares/montes-de-ararat')
         page.wait_for_function("document.querySelector('#map-select option') && document.querySelectorAll('#map-select option').length===26 && document.querySelector('#map-status').textContent.includes('Ararat')")
+        if rm_manifest.is_file():
+            model=json.loads((ROOT/'editorial/rm-materiales/rm06-modelo-integrado.json').read_text())['model']
+            page.goto(base+'apendices/materiales/index.html?rm='+manifest['apendices/materiales/index.html'][:16],wait_until='domcontentloaded')
+            assert page.locator('.entry-row.materiales').count()==27
+            assert page.locator('.material-index-mark').count()==27
+            for id,x in model.items():
+                path='apendices/'+id+'/index.html'
+                r=page.goto(base+path+'?rm='+manifest[path][:16],wait_until='domcontentloaded')
+                assert r.status==200,id
+                assert page.locator('h1 .material-title-secondary').inner_text()==x['transliteration'],id
+                assert page.locator('nav[aria-label="Principal"] a').count()==4,id
+                im=page.locator('figure.material-photo img')
+                im.scroll_into_view_if_needed()
+                page.wait_for_function("() => {let i=document.querySelector('figure.material-photo img');return i.complete && i.naturalWidth>0}")
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),id
+            for scene,ref,id in [('27-41','28-14','materiales/polvo'),('37','37-25','materiales/perfume'),('47-27','49-25','materiales/agua')]:
+                path='genesis/'+scene+'/index.html'
+                page.goto(base+path+'?rm='+manifest[path][:16],wait_until='domcontentloaded')
+                trigger=page.locator('#gn-'+ref+' a[data-entry="'+id+'"]')
+                assert trigger.count()==1
+                trigger.click()
+                dlg=page.locator('#entry-dialog');dlg.wait_for(state='visible')
+                x=model[id]
+                assert dlg.locator('.material-title-secondary').inner_text()==x['transliteration']
+                assert dlg.locator('.dialog-text').all_inner_texts()==x['paragraphs']
+                page.keyboard.press('Escape');dlg.wait_for(state='hidden')
+                assert trigger.evaluate('(a)=>document.activeElement===a')
+            print('RM PUBLICO NAVEGADOR',w,'27 fichas, 27 imágenes, 3 nuevos enlaces y modales',flush=True)
         assert not errors and not http,(errors,http)
         browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
         if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
@@ -144,6 +185,7 @@ with sync_playwright() as pw:
         if navigation:
             assert len(nav_rows)==34 and sum(len(x['links']) for x in nav_rows)==100
             browser_report[str(w)].update({'barras_flotantes':34,'enlaces_navegacion':100})
+        if rm_manifest.is_file():browser_report[str(w)].update({'materiales_fichas':27,'materiales_imagenes':27,'materiales_modales_nuevos':3})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

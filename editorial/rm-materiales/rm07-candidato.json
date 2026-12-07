@@ -1,6 +1,6 @@
 {
   "fase": "RM-07",
-  "estado": "certificado_prepublicacion_pendiente_autorizacion",
+  "estado": "publicacion_autorizada_pendiente_despliegue",
   "base_publica": "a24364c3e778a89e8e2cd420f8231d9d4c6753e9",
   "candidato": "9dfee56558456f90e490c38f657264a4446ecb8e",
   "metodo": "Reconstrucción independiente del estado NAV-01 en worktree inmutable, seguida de diff binario limitado a docs desde commits inmutables. Verificación de todos los blobs, metadatos sincronizados y navegación. El generador histórico de Materiales permanece como fuente de la capa histórica, no fuente del candidato final.",
@@ -22,7 +22,7 @@
     "37",
     "47-27"
   ],
-  "publicacion_autorizada": false,
+  "publicacion_autorizada": true,
   "certificacion": {
     "ejecucion": 47778458992,
     "trabajo": 146491333641,
@@ -54,5 +54,9 @@
     "errores_js": 0,
     "desbordamientos": 0,
     "capturas_inspeccionadas_individualmente": false
+  },
+  "autorizacion": {
+    "fecha": "2026-12-07",
+    "candidato_autorizado": "a7e508acbd518e0cfcc4a28d174405e7b618a2e0"
   }
 }
