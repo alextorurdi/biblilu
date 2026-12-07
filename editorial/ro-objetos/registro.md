@@ -17,8 +17,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 
 | Fase | Objeto | Estado |
 |---|---|---|
-| RO-00 | Inventario, diagnóstico y aprobación del modelo | Abierta; pendiente aprobación |
-| RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Pendiente |
+| RO-00 | Inventario, diagnóstico y aprobación del modelo | Cerrada y aprobada |
+| RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | En curso |
 | RO-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
 | RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | Pendiente |
 | RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | Pendiente |
@@ -27,3 +27,11 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RO-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
 
 Preservar NAV-01 (cuatro enlaces superiores), BES 2026, rutas, anclas, notas, revisiones RT y RM y sus manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales e inspección individual de capturas. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
+
+## RO-00 — Cierre y aprobación
+
+El editor aprueba RO-00, el plan y el modelo editorial propuesto el 07/12/2026 y autoriza comenzar RO-01. RO-00 queda cerrada. Sin autorización de publicación.
+
+## RO-01 — Apertura
+
+Normalizar filas con la clase object-index-original existente, conservar los 36 atributos data-search literalmente y las rutas, ordenar alfabéticamente en español y conservar los siete iconos actuales. Majano queda sin título secundario hasta decisión expresa sobre gal (RO-02/03); no añadir iconos antes de RO-04. Unificar columna de acceso y explicar el icono. Controles estáticos y de navegador a 320/390/1280 px; sin cambios en fichas ni publicación.
