@@ -115,7 +115,7 @@ for p in sorted(O.glob('*/index.html')):
     if n=='terafin':
         h=swap(h,'Karel van der Toorn ha relacionado','Karel van der Toorn '+cite('van-der-toorn-1990','(1990)')+' ha relacionado')
         h=swap(h,'Moshe Greenberg cuestionó','Moshe Greenberg '+cite('greenberg-1962','(1962)')+' cuestionó')
-        h=swap(h,'forma singular independiente en el hebreo bíblico.</p>','forma singular independiente en el hebreo bíblico. Su etimología última es discutida; se ha propuesto una relación con el hitita tarpiš'+parent('hoffner-1968','Hoffner, 1968')+', sin que esta comparación haya establecido de manera concluyente el origen del término.</p>')
+        h=swap(h,'forma singular independiente en el hebreo bíblico.','forma singular independiente en el hebreo bíblico. Su etimología última es discutida; se ha propuesto una relación con el hitita tarpiš'+parent('hoffner-1968','Hoffner, 1968')+', sin que esta comparación haya establecido de manera concluyente el origen del término.')
     if n=='velo':
         h=swap(h,'entre ellas las prostitutas.','entre ellas las prostitutas ('+cite('roth-1997','Roth, 1997, Leyes medioasirias A §40, pp. 167–169')+', referencia corroborada indirectamente).')
         h=replace_par(h,'Características y usos','John Huddlestun',cite('huddlestun-2001','Huddlestun (2001)')+' cuestiona que el velo fuera un distintivo de prostitución y propone que su función en el relato consistía en ocultar la identidad de Tamar.')
