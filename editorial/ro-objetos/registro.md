@@ -300,3 +300,8 @@ Inventario ro05e-inventario-inicial.md (c9b34a3a725a08f77f94223daa591fdd3ad730d4
 ## RO-05e — Cotejo de relaciones y primer lote
 
 Cotejadas 36 fichas y 38 destinos distintos de otros apéndices. Inventario rectificado: 83 enlaces temáticos/contextuales (78 del apartado, cinco fuera de él), 81 a fichas, dos a Génesis; 26 fichas con enlaces temáticos. Internos Objetos: 25 direcciones, 12 pares recíprocos y una relación dirigida etimológica Torre de Babel→Puerta. Pozo↔Abrevadero ya existe (retorno en Etimología). Externos: 56 asociaciones, 12 retornos localizados y 44 no localizados, no errores automáticos. Índice de 13 artículos Próximamente; sin enlaces de Objetos a artículos. Propuestas RO-05e.1–6 en ro05e-propuestas-iniciales.md (748ba1d8f08f77f0465975c9cbc8694a370014ad): homogeneizar enlaces existentes, conservar relación etimológica dirigida, Espada/Espada encendida y Cama/Bastón, primer lote Materiales, reubicar explicaciones contextuales, aplazar enlaces a artículos. Pendientes aprobación, segundo lote y auditoría global de enlaces entrantes. Sin modificaciones de contenido ni publicación; sin nueva ejecución Actions. RO-05e abierta.
+
+
+## RO-05e — Aprobación del primer lote
+
+Aprobación expresa del 7 de diciembre de 2026 de RO-05e.1–6. Integrar únicamente las relaciones y reubicaciones autorizadas, reservar los artículos y conservar la certificación de RO-05d. Sin publicación.
