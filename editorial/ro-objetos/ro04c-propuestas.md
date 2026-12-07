@@ -1,0 +1,12 @@
+# RO-04c — Propuestas de cobertura gráfica y resolución de reserva
+Fecha 2026-12-07. Preparadas durante RO-04b.5; aprobación de nuevos recursos pendiente, apertura formal condicionada al control de integración. No publicación.
+## RO-04c.1 — Abrevadero
+Recipiente de caliza entre dos pilares, procedente de Meguido, Edad del Hierro II, siglo IX a. C., conservado en Museo Rockefeller. La ficha de fuente lo identifica como posible comedero o abrevadero; no asegurar función ni asociación patriarcal. Fotografía Marsupium, 13 septiembre 2018, CC0 1.0. Fuente https://commons.wikimedia.org/wiki/File:Feeding_or_water_trough_from_Megiddo_-_Rockefeller_Museum.jpeg ; original 3264×2448.
+## RO-04c.2 — Brazalete
+Brazalete de Hepy, oro y lapislázuli, XII dinastía, ca. 1950–1885 a. C., Lisht Sur, Egipto. Metropolitan Museum of Art, Rogers Fund 1934, número 34.1.156a–e; imagen declarada de dominio público, Open Access CC0. Fuente https://www.metmuseum.org/art/collection/search/545151 . Ejemplo comparativo, no brazalete de Rebeca identificado.
+## RO-04c.3 — Escalera de Jacob
+Reutilizar recurso original aprobado en P6, docs/assets/p6-final/19-2.webp; enlace ampliación 19-2.png y escena docs/genesis/27-41/index.html#gn-28-12. HTML de escena confirma recurso 19-2 y alt Jacob dormido sobre la piedra y la escalera con los ángeles al fondo. Representación artística del sueño, no reconstrucción de objeto material. Autoría BIBLILU, sin nueva licencia abierta. 
+## RO-04c.4 — Velo
+Proponer sustituir fotografía de Frank Hurley por imagen histórica publicada en A. B. De Guerville, New Egypt (1906), p.148, autor desconocido, archivo TIMEA, Commons licencia CC BY-SA 2.5. Fuente https://commons.wikimedia.org/wiki/File:Veiled_Woman_(1906)_-_TIMEA.jpg ; original 832×1024; archivo https://hdl.handle.net/1911/20914 (identificador de fuente a cotejar antes de integrar). Analogía histórica, no prueba de costumbres patriarcales. Alternativa propuesta porque Commons declara PD Australia para Hurley pero solicita justificación EE.UU.; art.199 LPI España permite plazo del país de origen bajo condiciones, no resuelve distribución mundial. Mantener original hasta aprobación de sustitución.
+## Controles
+Si se aprueban candidatos, descargar y cotejar imagen y licencia, usar formato local sin recortes, máximo 1600 px, respetar crédito y licencia, documentar hashes, dimensiones y cambios; no duplicar recurso existente P6. Actualizar iconos en RO-04d. Pendiente cotejo visual individual de copias P5. 
