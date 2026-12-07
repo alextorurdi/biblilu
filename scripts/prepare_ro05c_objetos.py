@@ -78,7 +78,18 @@ for p in sorted(O.glob('*/index.html')):
     if n in lex:
         word,num=lex[n]
         # An explicit restricted gloss reference avoids attaching BDB to Greek, archaeology or later hypotheses.
-        h=addp(h,'Etimología','Para la acepción básica del término hebreo '+esc(word)+', véase '+link(bdb,'Brown et al. (1906)')+' ('+ext('https://biblehub.com/bdb/'+str(num)+'.htm','entrada lexicográfica')+').')
+        def lexnote(x):
+            ss=soup(x); items=ss.select('p,li')
+            candidates=[p for p in items if word.casefold() in txt(p).casefold()]
+            # Match the first Hebrew definition; use Hebrew-script fallback, never Greek.
+            if not candidates:
+                candidates=[p for p in items if re.search(r'[\u0590-\u05ff]',txt(p))]
+            assert candidates,(n,word)
+            el=candidates[0]; old=str(el); assert old in x
+            note=' Para la acepción básica de '+esc(word)+', véase '+link(bdb,'Brown et al. (1906)')+' ('+ext('https://biblehub.com/bdb/'+str(num)+'.htm','entrada lexicográfica')+').'
+            end='</'+el.name+'>'
+            return x.replace(old,old[:-len(end)]+note+end,1)
+        h=sect(h,'Etimología',lexnote)
         reservas.append(n+': cita limitada a la acepción básica; restantes voces, derivados y comparaciones pendientes de cotejo exhaustivo.')
     if n in mus:h=addp(h,'Características y usos',mus[n])
     if n=='anillo':
@@ -146,6 +157,7 @@ def rebuild(k,old):
     want={'../apendices/objetos/'+n+'/index.html' for n in support.get(k,[])}
     prev={x['href'] for x in a.select('details.bib-uses a[href]')}
     obj={x for x in prev if x.startswith('../apendices/objetos/')}
+    if old and obj-want:assert k in (sa,wal),(k,obj-want)
     if old and k not in changed and obj==want:return old
     if not old:a['id']=k;a['data-categories']='|'.join(en['categories'])
     if k in changed:
