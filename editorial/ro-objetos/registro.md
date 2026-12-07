@@ -35,3 +35,7 @@ El editor aprueba RO-00, el plan y el modelo editorial propuesto el 07/12/2026 y
 ## RO-01 — Apertura
 
 Normalizar filas con la clase object-index-original existente, conservar los 36 atributos data-search literalmente y las rutas, ordenar alfabéticamente en español y conservar los siete iconos actuales. Majano queda sin título secundario hasta decisión expresa sobre gal (RO-02/03); no añadir iconos antes de RO-04. Unificar columna de acceso y explicar el icono. Controles estáticos y de navegador a 320/390/1280 px; sin cambios en fichas ni publicación.
+
+## RO-01 — Candidato integrado y control preparado
+
+Índice candidato 9919fa67a20a94d8b9e30ba1be7e3aeae729a3bd. Control estático previo a escritura: 36 filas y rutas únicas, 35 títulos secundarios (Majano reservado), 36 atributos data-search preservados literalmente, 36 columnas de acceso, siete iconos originales, orden alfabético español y navegación superior idéntica. Explicación del icono añadida. Script scripts/check_ro01_objetos.py (6ea84bad) y workflow .github/workflows/ro01-objetos.yml (641b857f) preparados para comprobar geometría, seis consultas y tres accesos por resolución a 320/390/1280 px, cuatro enlaces superiores, errores JS y capturas. No se certifica el control visual hasta comprobar la ejecución. Sin modificación de fichas, fuentes ni publicación; cierre de RO-01 condicionado a controles satisfactorios y aprobación editorial.
