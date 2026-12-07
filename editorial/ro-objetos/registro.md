@@ -190,3 +190,11 @@ Propuestas RO-04b.1–5 en [ro04b-propuestas.md](ro04b-propuestas.md): presentac
 ## RO-04b — Integración parcial de decisiones aprobadas
 
 Aprobadas RO-04b.1–5. Normalizadas las figuras de las 33 fichas ilustradas (último commit 6eb89a9e0d7cf27a876a92389ea41611f5a1a60f): clases de presentación, pies y alt en castellano, clasificación gráfica, créditos y reservas, enlace museístico de flecha y formulación LOC de Pozo/Yugo. Conservadas las 35 imágenes originales, sin nuevos recursos ni publicación. Pendientes: verificación de identidad visual de P5, resolución de licencia de Túnica y Velo, alojamiento local de seis imágenes externas y controles integrales. RO-04b permanece abierta; RO-04c aún no abierta formalmente.
+
+## RO-04b — Cierre de integración
+
+Aprobadas RO-04b.1–5. Segunda ejecución de integración 47881355200, trabajo 146869326171, artefacto 16088689366, éxito: 35 imágenes locales existentes y decodificadas, cero externas y cero fallos. Commit efectivamente integrado 11b594e86923935abe5ebf5d08864aa8676ef45f. Primera ejecución falló exclusivamente por actualización concurrente; resuelta sin sobrescribir trabajo. Túnica: CC BY 2.0 confirmada mediante revisión Flickr 17/05/2022, commit 20282acb9f1588229b00398b320754741b774885. Velo: reserva territorial pendiente de eliminación mediante sustitución aprobada en RO-04c.4. Cotejo visual individual de copias P5 reservado al control gráfico final, no certificado todavía. RO-04b cerrada en cuanto a integración de las cinco decisiones; reservas explícitas trasladadas al control de RO-04. Sin publicación.
+
+## RO-04c — Aprobación y apertura de integración
+
+Aprobadas expresamente RO-04c.1 Abrevadero de Meguido, RO-04c.2 Brazalete de Hepy, RO-04c.3 reutilización de ilustración P6 19-2 y RO-04c.4 sustitución de Velo. Documento ro04c-propuestas.md. Integrar exclusivamente estos cuatro recursos, preservar contenido académico y fuentes, optimizar las tres nuevas imágenes locales, reutilizar la existente P6 sin duplicación. Certificar 36 fichas y 38 imágenes locales decodificadas. No publicar. Iconos de índice reservados a RO-04d.
