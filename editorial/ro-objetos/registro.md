@@ -18,8 +18,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | Fase | Objeto | Estado |
 |---|---|---|
 | RO-00 | Inventario, diagnóstico y aprobación del modelo | Cerrada y aprobada |
-| RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | En curso |
-| RO-02 | Encabezados y estructura; integración de menciones en Referencias | Pendiente |
+| RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrada y aprobada |
+| RO-02 | Encabezados y estructura; integración de menciones en Referencias | En curso |
 | RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | Pendiente |
 | RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | Pendiente |
 | RO-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
@@ -39,3 +39,11 @@ Normalizar filas con la clase object-index-original existente, conservar los 36 
 ## RO-01 — Candidato integrado y control preparado
 
 Índice candidato 9919fa67a20a94d8b9e30ba1be7e3aeae729a3bd. Control estático previo a escritura: 36 filas y rutas únicas, 35 títulos secundarios (Majano reservado), 36 atributos data-search preservados literalmente, 36 columnas de acceso, siete iconos originales, orden alfabético español y navegación superior idéntica. Explicación del icono añadida. Script scripts/check_ro01_objetos.py (6ea84bad) y workflow .github/workflows/ro01-objetos.yml (641b857f) preparados para comprobar geometría, seis consultas y tres accesos por resolución a 320/390/1280 px, cuatro enlaces superiores, errores JS y capturas. No se certifica el control visual hasta comprobar la ejecución. Sin modificación de fichas, fuentes ni publicación; cierre de RO-01 condicionado a controles satisfactorios y aprobación editorial.
+
+## RO-01 — Cierre editorial y técnico
+
+El editor autoriza cerrar RO-01 e iniciar RO-02 tras controles satisfactorios. Ejecución [47781010291](https://github.com/alextorurdi/biblilu/actions/runs/47781010291), trabajo 146499694653, artefacto 16042388328, commit de control 641b857f1b63d7f8c16f488d61208361e1d496ac: éxito. Chromium a 320/390/1280 px: 36 filas, 35 transliteraciones, 7 iconos, seis búsquedas y tres accesos por resolución, cuatro enlaces superiores, cero desbordamientos y errores JS. Capturas generadas, no inspeccionadas individualmente. Aviso no bloqueante de obsolescencia de Node.js en Actions. Sin correcciones necesarias. **RO-01 cerrada definitivamente.** Sin publicación.
+
+## RO-02 — Apertura
+
+Normalizar los 28 h1 con transliteración entre paréntesis usando object-title-secondary; preservar los siete ya normalizados. Majano queda reservado a decisión expresa. Inventariar y proponer integración de menciones, referencias adicionales y retornos P6 en Referencias, sin perder destinos, anclas ni atributos; eliminar únicamente duplicados exactos. Reservar ampliaciones académicas a RO-03 y revisión semántica de enlaces a RO-05. Mantener NAV-01, BES 2026, RT, RM, imágenes y modales. Sin publicación.
