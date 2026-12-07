@@ -21,7 +21,7 @@ def commons(title):
 a,am=commons('Feeding or water trough from Megiddo - Rockefeller Museum.jpeg')
 v,vm=commons('Veiled Woman (1906) - TIMEA.jpg')
 def meta(m,k):return BeautifulSoup(m.get(k,{}).get('value',''),'html.parser').get_text(' ',strip=True)
-assert 'CC0' in meta(am,'LicenseShortName'),am
+assert ('CC0' in meta(am,'LicenseShortName') or (meta(am,'LicenseShortName')=='Public domain' and 'CC-Zero' in meta(am,'Categories').split('|') and meta(am,'Copyrighted').lower()=='false' and 'Marsupium' in meta(am,'Artist'))),am
 assert 'CC BY-SA 2.5' in meta(vm,'LicenseShortName'),vm
 met=json.loads(get('https://collectionapi.metmuseum.org/public/collection/v1/objects/545151'))
 assert met['isPublicDomain'] and 'bracelet' in met['title'].lower(),met
