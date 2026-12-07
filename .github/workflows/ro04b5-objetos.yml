@@ -1,0 +1,30 @@
+name: RO-04b.5 · Preparar recursos locales
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro04b5-objetos.yml']
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/prepare_ro04b5_objetos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ro04b5-candidate
+          path: |
+            docs/assets/ro04-objetos/
+            docs/apendices/objetos/altar/index.html
+            docs/apendices/objetos/arco-iris/index.html
+            docs/apendices/objetos/espada-encendida/index.html
+            docs/apendices/objetos/puerta/index.html
+            docs/apendices/objetos/tienda/index.html
+            docs/apendices/objetos/torre-de-babel/index.html
+            editorial/ro-objetos/ro04b5-manifiesto.json
