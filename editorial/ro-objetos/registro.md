@@ -82,3 +82,7 @@ Candidato 9087659f7ef1f62faf30bea4d4bd673bea8a9db7; comparación con 23401df8c66
 - RO-02d.2: mantener las 16 secciones h2 ya existentes, revisar coherencia estructural y situarlas después de Referencias y Bibliografía de apoyo cuando exista; mantener Artículos relacionados separado. No crear secciones vacías ni nuevas relaciones; la cobertura, reciprocidad y normalización de rótulos se reservan a RO-05.
 
 RO-02c.1–2 y RO-02d.1–2 pendientes de aprobación. Sin cambios en casos especiales o relaciones por estas propuestas. RO-02e pendiente.
+
+## RO-02c/d — Aprobación editorial
+
+Aprobadas RO-02c.1, RO-02c.2, RO-02d.1 y RO-02d.2. Integrar gal en Majano, el párrafo aprobado de Características y usos de Escalera de Jacob y el formato convencional de Fichas relacionadas; continuar con RO-02e. Sin autorización de publicación.
