@@ -62,3 +62,7 @@ Candidato f6d55be7ff312bd0e129938072fce53cf877f85d. Comparación con 5dcab709d22
 - RO-02b.4: mantener un único encabezado Referencias por ficha, retirar solo contenedores vacíos resultantes y conservar anclas, enlaces de navegación, referencias externas, textos y orden de las restantes secciones. Reservar la revisión de cobertura y consolidación semántica de rangos a RO-05.
 
 Pendiente aprobación de RO-02b.1–4 antes de integrar los traslados. No se modifican referencias, fichas relacionadas, imágenes, modales ni edición pública en esta actuación.
+
+## RO-02b — Aprobación editorial
+
+Aprobadas RO-02b.1, RO-02b.2, RO-02b.3 y RO-02b.4. Integrar menciones, referencias adicionales y retornos P6 según el precedente RM, manteniendo el párrafo de referencias generales (incluidas citas abreviadas y rangos), eliminando duplicaciones exactas de los bloques suplementarios y conservando los retornos agrupados y sus atributos. RO-02c y RO-02d quedan abiertas para propuestas. Sin publicación.
