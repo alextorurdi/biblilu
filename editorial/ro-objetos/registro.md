@@ -138,3 +138,7 @@ Aprobadas RO-03c.1a–d, RO-03c.2a–d y RO-03c.BIB. Arco iris integrado en 163b
 ## RO-03d — Apertura
 
 Revisar Tienda, última de las siete fichas antiguas: terminología hebrea y distinción entre tienda doméstica, nomadismo pastoril y tienda cultual; materiales, estructura, usos y contexto histórico, diferenciando testimonios bíblicos, analogías etnográficas y evidencias arqueológicas. Comprobar bibliografía existente, proponer fuentes especializadas y someter toda modificación académica a aprobación antes de integrarla. Sin publicación.
+
+## RO-03d — Propuestas académicas
+
+Revisada Tienda y catálogo de 286 obras. Propuestas RO-03d.1a–b, RO-03d.2a–c, RO-03d.3, RO-03d.4a–b y RO-03d.BIB documentadas en [ro03d-propuestas.md](ro03d-propuestas.md). Ampliación de Hechos bíblicos y organización familiar, distinción entre evidencia arqueológica y analogía etnográfica, precisión léxica hebrea y griega; conservar Simbolismo. Reutilizar Brown y Danker; dos altas propuestas (Hendrix 1992 y Rosen y Saidel 2010). Pendiente aprobación. Sin cambios en ficha, catálogo, imágenes ni publicación.
