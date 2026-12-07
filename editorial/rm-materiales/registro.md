@@ -56,7 +56,7 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Cerrado y aprobado |
 | RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Cerrado y aprobado |
 | RM-06 | Homogeneización y paridad de ventanas modales | Cerrado y aprobado |
-| RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Certificada; pendiente autorización y despliegue |
+| RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Cerrado y publicado |
 
 Mantener cuatro enlaces superiores NAV-01, edición BES 2026, rutas, anclas, notas, referencias y manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
 
@@ -266,3 +266,7 @@ Ejecución [47778458992](https://github.com/alextorurdi/biblilu/actions/runs/477
 ## RM-07d — Autorización de publicación (07/12/2026)
 
 Publicación definitiva expresamente autorizada por el editor. Candidato de contenido 9dfee56558456f90e490c38f657264a4446ecb8e, prepublicación certificada a7e508acbd518e0cfcc4a28d174405e7b618a2e0. Main comprobado en a24364c3e778a89e8e2cd420f8231d9d4c6753e9. Adaptación exclusivamente del verificador público T9: reconocer capa RM certificada, comprobar los 943 recursos públicos por SHA256 (excluido .nojekyll, fichero de configuración), 27 fichas/imágenes y tres nuevos disparadores de escena a 390/1280 px, además de las pruebas históricas. Integración fast-forward sin modificar contenido ni datos certificados. Cierre condicionado a verificación HTTP y navegador del despliegue real.
+
+## RM-07e — Verificación pública y cierre definitivo (07/12/2026)
+
+Despliegue del commit 5f2e02bfc4af334e1e60059e1033192556683504 certificado mediante [ejecución 47779356480](https://github.com/alextorurdi/biblilu/actions/runs/47779356480), trabajo 146494276347, éxito. Logs comprobados: 943/943 recursos públicos coincidentes por SHA256, 681 HTML y 183 imágenes, cero errores HTTP. Chromium a 390 y 1280 px: 27 fichas, 27 imágenes, cuatro enlaces superiores en cada ficha, tres nuevos disparadores de escena (Polvo Gn 28:14, Perfume Gn 37:25, Agua Gn 49:25), modales y restitución de foco correctos; cero errores JS/HTTP. Regresión histórica: 34 escenas, 1.533 versículos, 260 notas y 100 enlaces de navegación por resolución. Reconstrucción independiente de 944 archivos confirmada. Evidencia: [artefacto 16041099028](https://github.com/alextorurdi/biblilu/actions/runs/47779356480/artifacts/16041099028). Se conservan las reservas documentales de RM-06/07: capturas de prepublicación no inspeccionadas individualmente y Mirra comprobada mediante disparador de prueba; no constituyen incidencias bloqueantes. Cierre expresamente solicitado por el editor. **RM-07 y la revisión de Materiales (RM) cerradas definitivamente, publicadas y verificadas.** Sin cambios en contenido, datos certificados ni constructor.
