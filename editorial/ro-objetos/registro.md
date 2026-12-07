@@ -66,3 +66,19 @@ Pendiente aprobación de RO-02b.1–4 antes de integrar los traslados. No se mod
 ## RO-02b — Aprobación editorial
 
 Aprobadas RO-02b.1, RO-02b.2, RO-02b.3 y RO-02b.4. Integrar menciones, referencias adicionales y retornos P6 según el precedente RM, manteniendo el párrafo de referencias generales (incluidas citas abreviadas y rangos), eliminando duplicaciones exactas de los bloques suplementarios y conservando los retornos agrupados y sus atributos. RO-02c y RO-02d quedan abiertas para propuestas. Sin publicación.
+
+## RO-02b — Integración realizada
+
+Candidato 9087659f7ef1f62faf30bea4d4bd673bea8a9db7; comparación con 23401df8c663133423e86fee51696eed33b15290: 35 commits, 35 fichas modificadas, Cabaña no requería cambios, ningún archivo ajeno. Las 36 fichas se procesaron comprobando encabezado de Referencias, ausencia de encabezados suplementarios y conservación de todos los destinos href originales. Se integraron 14 secciones Menciones bíblicas, 3 Referencias adicionales y 29 bloques P6 con 117 enlaces; los bloques P6 se conservaron literalmente dentro del apartado Referencias. Se eliminaron duplicados exactos de los suplementos frente a enlaces del párrafo general o retornos P6 y las referencias adicionales no enlazadas ya representadas por un enlace equivalente. Se mantuvo intacto el párrafo de referencias generales, incluyendo citas abreviadas y rangos, y se conservaron atributos y agrupación P6; la duplicación semántica residual se revisará en RO-05. Controles de navegador, validación de destinos y comparación integral pendientes de RO-02e. Sin publicación.
+
+## RO-02c — Casos especiales (propuestas)
+
+- RO-02c.1: Majano. Incorporar gal como título secundario en índice y h1 y añadirlo al data-search sin retirar los términos existentes. Es el término ya consignado en la Etimología (גַּל); conservar redacción y fuentes. La comprobación filológica exhaustiva corresponde a RO-03.
+- RO-02c.2: Escalera de Jacob. Añadir el encabezado Características y usos con un párrafo que delimite la descripción visionaria, sin atribuirle existencia material ni inventar dimensiones o uso: «La escalera de Jacob no se presenta como un objeto material, sino como una estructura contemplada en un sueño. El relato describe su extensión desde la tierra hasta el cielo y el movimiento de los ángeles por ella (Gn 28:12), pero no precisa su forma, sus materiales ni sus dimensiones. La identificación como escalera, escalinata o rampa se examina en Etimología.» Conservar Hechos bíblicos, Simbolismo y Etimología. Ampliaciones comparativas académicas reservadas a RO-03.
+
+## RO-02d — Fichas relacionadas (propuestas)
+
+- RO-02d.1: convertir los siete bloques nav.object-related (Altar, Arca de Noé, Arco iris, Espada encendida, Puerta, Tienda y Torre de Babel) en un h2 Fichas relacionadas seguido de lista de enlaces, siguiendo el modelo RM. Mantener etiquetas, destinos y orden; preservar todos los párrafos explicativos que acompañen a las relaciones.
+- RO-02d.2: mantener las 16 secciones h2 ya existentes, revisar coherencia estructural y situarlas después de Referencias y Bibliografía de apoyo cuando exista; mantener Artículos relacionados separado. No crear secciones vacías ni nuevas relaciones; la cobertura, reciprocidad y normalización de rótulos se reservan a RO-05.
+
+RO-02c.1–2 y RO-02d.1–2 pendientes de aprobación. Sin cambios en casos especiales o relaciones por estas propuestas. RO-02e pendiente.
