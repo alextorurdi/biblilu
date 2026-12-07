@@ -1,0 +1,37 @@
+name: RO-06 · Integración y control de ventanas modales
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro06-integracion.yml','scripts/apply_ro06.py','scripts/check_ro06_visual.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4
+      - run: python scripts/apply_ro06.py
+      - run: python scripts/check_ro05f_objetos.py
+      - run: node --check assets/app.js
+      - name: Registrar candidato integrado tras controles estáticos
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-ro-objetos
+          git add assets/app.js assets/style.css docs/assets/app.js docs/assets/style.css docs/assets/entries.json data/entries.json data/registro_maestro.json editorial/ro-objetos/ro06-modelo-integrado.json
+          git -c user.name='BIBLILU editorial CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RO-06a/c: integrar 36 ventanas y datos aprobados'
+          git push origin HEAD:refs/heads/revision-ro-objetos
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_ro06_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ro06-control
+          path: |
+            build/ro06-control/
+            editorial/ro-objetos/ro06-modelo-integrado.json
