@@ -55,8 +55,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RM-03 | Revisión académica por lotes de las 12 fichas antiguas; revisar las 15 recientes si hay incidencias | Cerrado y aprobado |
 | RM-04 | Homogeneización del material gráfico, pies, licencias y accesos; sustituye la fase cartográfica RT-04 | Cerrado y aprobado |
 | RM-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Cerrado y aprobado |
-| RM-06 | Homogeneización y paridad de ventanas modales | En curso |
-| RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
+| RM-06 | Homogeneización y paridad de ventanas modales | Cerrado y aprobado |
+| RM-07 | Integración reproducible, controles y publicación solo con autorización expresa | En curso |
 
 Mantener cuatro enlaces superiores NAV-01, edición BES 2026, rutas, anclas, notas, referencias y manifiestos históricos certificados. Controlar reconstrucción, enlaces, búsqueda, iconos, páginas y modales en Chromium a 320/390/1280 px; distinguir controles estáticos de visuales. Registrar decisiones, commits, incidencias y ejecución verificable por fase. Ninguna ampliación académica, modificación semántica de enlaces, nueva imagen ni publicación se da por aprobada por este diagnóstico.
 
@@ -246,3 +246,11 @@ Se abre la fase de homogeneización de ventanas modales tomando como modelo RT-0
 ## RM-06a–c — Aprobación y preparación de integración
 
 Aprobadas RM-06a, RM-06b y RM-06c. Script apply_rm06.py (0764020): cuatro correcciones ortotipográficas exactas, extracción de todos los párrafos introductorios (incluidos cinco dobles), sincronización de 27 entradas modales, fuente y registro maestro; conservar menciones históricas, incorporar las tres nuevas aprobadas solo si faltan, mantener keseph como variante. El cuerpo académico estructurado se conserva en fuente, separado del modal y de referencias/relaciones; HTML aprobado sigue siendo autoridad para enlaces y formato. JS compartido idéntico assets/app.js y docs/assets/app.js, commit 8577388: rama material_modal con título secundario, párrafos independientes y acceso a ficha completa. Control estático check_rm06.py (1168f7d) y visual check_rm06_visual.py (aac78ba). Integración de datos y páginas condicionada a certificación de la ejecución de RM-06d. La reconstrucción completa y sincronización de capas históricas se reservan a RM-07. Sin publicación.
+
+## RM-06d — Cierre definitivo
+
+Ejecución [47777713895](https://github.com/alextorurdi/biblilu/actions/runs/47777713895), trabajo 146488874781, éxito; candidato incorporado 9dfee56558456f90e490c38f657264a4446ecb8e. 27 modales sincronizados, 597 totales y 598 registros fuente y maestro, cinco introducciones dobles, 21–76 palabras, 151 referencias enlazadas, 70 relaciones, 55 retornos P6 y 156 enlaces en escenas. Menciones añadidas de Gn 49:25 (Agua) y 37:25 (Perfume) en los tres catálogos; Gn 28:14 (Polvo) ya constaba. Cuatro puntos duplicados corregidos. A 320/390/1280 px: 27 modales, 26 disparadores reales y uno de prueba (Mirra), 27 accesos a ficha, cierre y foco, regresión de cinco categorías con disparadores reales; sin desbordamientos ni errores JS. Capturas generadas, no inspeccionadas individualmente. Datos ajenos a Materiales intactos y escenas idénticas. **RM-06 cerrada definitivamente.**
+
+## RM-07 — Apertura
+
+Se abre la fase de integración reproducible, comparación con main y controles previos a publicación tomando como base el candidato certificado 9dfee565. Auditar el procedimiento histórico RT-07 y la reconstrucción actual, identificar capas pendientes y preparar un candidato reproducible sin sobrescribir las revisiones publicadas de Tribus, BES y navegación. Publicación únicamente tras autorización expresa.
