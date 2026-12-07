@@ -162,3 +162,7 @@ Aprobadas RO-03e.1a–b, 2a–d, 3a–d y BIB. Integradas las 19 fichas prevista
 ## RO-03f — Apertura y certificación
 
 Candidata académica de las 36 fichas. Script scripts/check_ro03_objetos.py (2301027c16ce9d77f51d85c3cf4d9e757c10ec29) y workflow .github/workflows/ro03-objetos.yml (21e291421cb8e38f570a65e1d2d8e6daf3c4bc6c). Ejecución [47819650658](https://github.com/alextorurdi/biblilu/actions/runs/47819650658) en curso al consultar. Verificar estructura, bibliografía, conservación de destinos, IDs, imágenes y retornos P6, residuos editoriales, navegación, navegador Chromium a 320/390/1280 y capturas. Las carencias históricas de reciprocidad se registrarán para RO-05; las nuevas de RO-03e deberán estar resueltas. Cierre definitivo condicionado al resultado satisfactorio y corrección de incidencias. No se publica.
+
+## RO-03f — Primera incidencia y corrección
+
+Ejecución 47819650658, trabajo 146630568878: fallo estático por puntuación duplicada en Ídolo (línea 71 del control), antes de las pruebas Chromium. Barrido complementario del tramo restante detectó el mismo defecto en Pozo y Saco. Corregidos exclusivamente los puntos duplicados: Ídolo d4c2ee33c184026d042ef88de25fb9757dea9ff2, Pozo e338d56b595ab47ebe211d3f31e6acda27b2bbac, Saco e187463476a2e93231d3c2cdef1a93e7afc3bf03. Sin cambios académicos adicionales. Certificación pendiente de nueva ejecución satisfactoria; RO-04 no abierta todavía. Sin publicación.
