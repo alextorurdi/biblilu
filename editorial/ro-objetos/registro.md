@@ -281,3 +281,8 @@ Leídos los apartados Referencias de las 36 fichas y los 34 HTML de escenas. Inv
 ## RO-05d — Cotejo de enlaces completado y propuestas
 
 Cotejadas las 34 escenas (1.533 anclas de versículos, cero duplicadas dentro de escena), sus notas y los apartados Referencias de las 36 fichas. Rectificación del recuento inicial: 79 pares de cuerpo Gn 1–24 más Puerta en nota 146, total 80; Gn 25–50: 115 de cuerpo más Pozo nota 214 y Cilicio nota 218, total 117. Excluido el enlace gráfico a Majano tras Gn 31:55. De 197 pares, 196 tienen retorno por ancla, falta Puerta Gn 24:60. Siete destinos repetidos en Altar, Arca de Noé y Tienda. Propuestas RO-05d.1–6 documentadas en ro05d-propuestas.md (eb69ad9d9ba43440b194ec3bc342813407d75ed5): Cabaña, Abrevadero, Arco y flechas, Puerta, normalización y distinción de contexto, rótulo BES del índice. Objetivo tras aprobación: 202 asociaciones (81 + 121), 121 retornos P6, cero pares sin retorno, preservación del texto y notas, imágenes, catálogo y navegación. Pendiente aprobación, integración y control técnico posterior. No se certifica exhaustivamente el sentido de todos los pasajes contextuales ni las referencias extragenésicas. No se modifica la publicación ni se lanza Actions. RO-05d abierta.
+
+
+## RO-05d — Aprobación
+
+Aprobadas expresamente RO-05d.1–6 el 7 de diciembre de 2026. Integración directa por lotes, sin workflow redundante; comprobar preservación de texto BES, notas, destinos y reciprocidad antes del cierre. No publicar.
