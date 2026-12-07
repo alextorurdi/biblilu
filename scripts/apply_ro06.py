@@ -120,10 +120,11 @@ def integrate():
             ("full.href=material?base+'apendices/'+material.canonical+'/index.html':","full.href=object?base+'apendices/'+object.canonical+'/index.html':material?base+'apendices/'+material.canonical+'/index.html':")]
         for f,t in replacements:assert a.count(f)==1,f;a=a.replace(f,t)
         js.write_text(a);pub.write_text(a)
-    css=R/'assets/style.css';pubcss=D/'assets/style.css';a=css.read_text();assert a==pubcss.read_text()
-    if '#entry-dialog .object-title-secondary' not in a:
-        a+='\n#entry-dialog .object-title-secondary{display:block;margin-top:7px;color:var(--muted);font:italic 400 .65em/1.45 Arial,Helvetica,sans-serif;letter-spacing:normal;overflow-wrap:anywhere}\n'
-        css.write_text(a);pubcss.write_text(a)
+    # Preserve pre-existing public PA-09 CSS additions; append identical scoped rule.
+    rule='\n#entry-dialog .object-title-secondary{display:block;margin-top:7px;color:var(--muted);font:italic 400 .65em/1.45 Arial,Helvetica,sans-serif;letter-spacing:normal;overflow-wrap:anywhere}\n'
+    for css in (R/'assets/style.css',D/'assets/style.css'):
+        a=css.read_text()
+        if '#entry-dialog .object-title-secondary' not in a:css.write_text(a+rule)
 def static():
     mp=D/'assets/entries.json';sp=R/'data/entries.json';rp=R/'data/registro_maestro.json'
     m=model();manifest=load(E/'ro06-modelo-integrado.json');assert m==manifest['model']
@@ -157,7 +158,10 @@ def static():
             assert cur[key]==expected,(id,key)
     assert m['objetos/majano']['transliteration']=='gal'
     assert (R/'assets/app.js').read_bytes()==(D/'assets/app.js').read_bytes()
-    assert (R/'assets/style.css').read_bytes()==(D/'assets/style.css').read_bytes()
+    for css in (R/'assets/style.css',D/'assets/style.css'):
+        prior=old(css);current=css.read_text()
+        assert current.startswith(prior) and current[len(prior):].strip().startswith('#entry-dialog .object-title-secondary{'),css
+    assert (R/'assets/style.css').read_text().split('#entry-dialog .object-title-secondary')[-1]==(D/'assets/style.css').read_text().split('#entry-dialog .object-title-secondary')[-1]
     real={}
     for p in sorted((D/'genesis').glob('*/index.html')):
         soup=parse(p.read_text())
