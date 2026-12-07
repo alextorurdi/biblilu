@@ -19,8 +19,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 |---|---|---|
 | RO-00 | Inventario, diagnóstico y aprobación del modelo | Cerrada y aprobada |
 | RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrada y aprobada |
-| RO-02 | Encabezados y estructura; integración de menciones en Referencias | En curso |
-| RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | Pendiente |
+| RO-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrada y aprobada |
+| RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | En curso |
 | RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | Pendiente |
 | RO-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
 | RO-06 | Homogeneización y paridad de ventanas modales | Pendiente |
@@ -94,3 +94,11 @@ Majano: gal añadido al índice, data-search (sin suprimir términos previos) y 
 ## RO-02e — Control integral iniciado
 
 Script scripts/check_ro02_objetos.py (f50c93c) y workflow .github/workflows/ro02-objetos.yml (7505cb7). Comparación estática con base RO-01 5dcab70: 36 encabezados y cinco apartados básicos, 36 Referencias únicas, 29 bloques P6/117 retornos exactos, 23 secciones relacionadas, conservación de destinos, IDs, navegación e imágenes; comprobación de archivos y anclas internos. Chromium 320/390/1280 px: índice, búsqueda gal, 36 fichas por resolución, cuatro enlaces superiores, apertura/cierre de retornos P6, desbordamientos y errores JS; capturas de índice y seis fichas por resolución. Pendiente resultado de ejecución, no se declara certificación ni cierre hasta comprobarlo. Sin publicación.
+
+## RO-02 — Cierre definitivo
+
+El editor autoriza cierre condicionado a controles satisfactorios e inicio de RO-03. Ejecución [47783740758](https://github.com/alextorurdi/biblilu/actions/runs/47783740758), trabajo 146508707355, artefacto 16044230165, commit controlado 7505cb746e80f7613b682331e466cc28451f2c5c: éxito. 36 fichas y encabezados, 36 apartados únicos de Referencias, 29 bloques P6 y 117 retornos preservados, 23 secciones Fichas relacionadas, 322 destinos internos y cero incidencias. Chromium a 320/390/1280 px: 36 fichas por resolución, cero desbordamientos y errores JS. Capturas generadas, no inspeccionadas individualmente. Aviso no bloqueante de obsolescencia de Node.js. No se requieren correcciones. **RO-02 cerrada definitivamente.** Sin publicación.
+
+## RO-03 — Apertura
+
+Revisión académica de las siete fichas antiguas, con prioridad para incorporar bibliografía de apoyo verificable y revisar el contenido ya publicado; conservar redacción respaldada, separar descripción textual, identificación arqueológica e interpretación teológica, y someter ampliaciones y nuevas fuentes a aprobación editorial. Lotes propuestos: RO-03a Altar y Puerta; RO-03b Arca de Noé y Torre de Babel; RO-03c Arco iris y Espada encendida; RO-03d Tienda; RO-03e revisión de las otras 29 fichas, incluyendo la filología de Majano y Escalera de Jacob, y comprobación de incidencias; RO-03f control final y cierre. Verificar bibliografía APA 7 y enlaces, evitar duplicaciones de obras existentes. Reservar imágenes y licencias a RO-04, cobertura semántica y reciprocidad a RO-05, modales a RO-06 y reconstrucción/publicación a RO-07. Ninguna ampliación académica queda aprobada por la apertura. Sin publicación.
