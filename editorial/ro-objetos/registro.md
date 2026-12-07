@@ -319,3 +319,12 @@ Cotejado el contenido de destinos ya conocidos. Propuestas RO-05e.7–11 registr
 ## RO-05e — Aprobación del segundo lote
 
 Aprobación expresa del 7 de diciembre de 2026 de RO-05e.7–11. Integrar 15 direcciones y aclaración de Asfalto; conservar las reservas documentales, referencias bíblicas y navegación. Sin publicación.
+
+
+## RO-05e — Segundo lote integrado y controlado
+
+Integradas RO-05e.7–11, quince nuevas direcciones y aclaración Asfalto→Arca de Noé; 12 fichas modificadas, candidato 37cd04f5bbac0178a065bb422968a3eb1d56b505. Acta ro05e-integracion-lote2.md (b440db4cc6469b4b36b8c222f0f37a50b11b7694). Comprobación reversible de inserciones y lectura posterior de 12 fichas. Se alcanzó el límite de llamadas en la primera ejecución de escritura después de ocho commits; completadas únicamente las cuatro pendientes, sin duplicados. Recuento directo de las 36 fichas: 29 con Fichas relacionadas, 92 salidas (31 internas, 61 externas), 15 pares internos recíprocos y una dirección etimológica, 28 retornos externos. Cero destinos repetidos. Escenas, bibliografía y recursos gráficos intactos. Sin nuevo Chromium ni Actions.
+
+## RO-05e — Auditoría de entradas y tercer lote
+
+Examinadas 573 rutas de las siete categorías externas de fichas, 12 redirecciones separadas, 561 páginas sin redirección detectada. 34 asociaciones entrantes desde fichas, 28 recíprocas, seis sin dirección inversa; 33 salidas sin retorno. Leídas las 13 páginas de artículos: Próximamente; Vida nómada ya enlaza Tienda y Pozo, sin retorno deliberado. Inventario y propuestas RO-05e.12–16 en ro05e-auditoria-entrantes.md (bcfce2e5a5714b1c9f80c0398d8c6f0257636ac2). Propuestos tres retornos de Materiales y seis pares recíprocos nuevos: Arca/Cuervo, Paloma, Codo; Abrevadero/Camello; Aretes y Brazalete/Siclo. Confirmar reservas de relaciones dirigidas. Objetivo 101 salidas de Objetos, 70 externas con 37 retornos, 40 entradas de otras categorías. Pendientes aprobación, integración y cierre RO-05e; no se ha modificado la publicación.
