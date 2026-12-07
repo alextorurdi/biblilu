@@ -118,3 +118,11 @@ Revisar Arca de Noé y Torre de Babel, con distinción entre relato bíblico, co
 ## RO-03b — Propuestas académicas
 
 Revisadas Arca de Noé y Torre de Babel y catálogo de 275 obras. Propuestas RO-03b.1a–e y RO-03b.2a–e y RO-03b.BIB registradas en [ro03b-propuestas.md](ro03b-propuestas.md). Correcciones de RVR60, duración de construcción, ṣōhar y etimología Bāḇel; ampliaciones mesopotámicas y Etemenanki con distinción entre vestigios y testimonios escritos. Reutilizar Brown et al. y Walton; seis altas propuestas. Fechas de volumen George 2005–2006 y Pedersén 2023 registradas con variantes editoriales. Pendiente aprobación; sin modificaciones a fichas, catálogo ni publicación.
+
+## RO-03b — Aprobación, integración y cierre del lote
+
+Aprobadas RO-03b.1a–e, RO-03b.2a–e y RO-03b.BIB. Arca de Noé integrada en 8effb613df9cbc6be99858990bfa379c2d6ed832; Torre de Babel en b4ec31536b95edfabdf5878c1415d8b0a4e2ebe4. Bibliografía HTML 5ef05b855b8479c2ae099bc1a30d87e3f0fc7ebf y catálogo APA 7 JSON 3b457c38f5cd6933406a3e7f15581c83b05bcd54: seis altas, reutilización de Brown y Walton, 281 identificadores únicos concordantes. Comprobados nueve enlaces de apoyo y sus retornos recíprocos, conservación de todos los destinos href originales de ambas fichas, tres imágenes intactas, cuatro enlaces superiores por ficha y ausencia de menciones RVR60 en ambas. RO-03b cerrado editorialmente. Controles visuales integrales pendientes de RO-03f; revisión gráfica y modales reservadas a RO-04/06. No se verificó nuevamente el acceso externo a todas las fuentes en esta integración. Sin publicación.
+
+## RO-03c — Apertura
+
+Revisar Arco iris y Espada encendida, distinguiendo léxico hebreo, descripción del fenómeno o imagen narrativa, contexto cultural y simbolismo bíblico. Examinar qeshet como arco y arco iris, y la expresión hebrea de Gn 3:24, sin convertir la imagen narrativa en una reconstrucción material demostrada. Verificar fuentes existentes, proponer bibliografía especializada adicional y someter las modificaciones a aprobación antes de integrarlas. Sin publicación.
