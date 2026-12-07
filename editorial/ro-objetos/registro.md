@@ -86,3 +86,11 @@ RO-02c.1–2 y RO-02d.1–2 pendientes de aprobación. Sin cambios en casos espe
 ## RO-02c/d — Aprobación editorial
 
 Aprobadas RO-02c.1, RO-02c.2, RO-02d.1 y RO-02d.2. Integrar gal en Majano, el párrafo aprobado de Características y usos de Escalera de Jacob y el formato convencional de Fichas relacionadas; continuar con RO-02e. Sin autorización de publicación.
+
+## RO-02c/d — Integración realizada
+
+Majano: gal añadido al índice, data-search (sin suprimir términos previos) y h1, commits d1798a2 y afd7ffd. Escalera de Jacob: párrafo aprobado íntegro antes de Simbolismo, commit 1c26066. Siete bloques nav.object-related convertidos a h2 y ul conservando literalmente 55 enlaces, etiquetas y orden; candidato 0a452c81c8de603eff761799e5da3222e21e48db. Las 16 secciones convencionales comprobadas ya tenían orden correcto y no precisaron cambios. Total 23 secciones Fichas relacionadas; no se crean relaciones nuevas. Artículos relacionados intactos.
+
+## RO-02e — Control integral iniciado
+
+Script scripts/check_ro02_objetos.py (f50c93c) y workflow .github/workflows/ro02-objetos.yml (7505cb7). Comparación estática con base RO-01 5dcab70: 36 encabezados y cinco apartados básicos, 36 Referencias únicas, 29 bloques P6/117 retornos exactos, 23 secciones relacionadas, conservación de destinos, IDs, navegación e imágenes; comprobación de archivos y anclas internos. Chromium 320/390/1280 px: índice, búsqueda gal, 36 fichas por resolución, cuatro enlaces superiores, apertura/cierre de retornos P6, desbordamientos y errores JS; capturas de índice y seis fichas por resolución. Pendiente resultado de ejecución, no se declara certificación ni cierre hasta comprobarlo. Sin publicación.
