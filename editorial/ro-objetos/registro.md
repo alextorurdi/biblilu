@@ -126,3 +126,7 @@ Aprobadas RO-03b.1a–e, RO-03b.2a–e y RO-03b.BIB. Arca de Noé integrada en 8
 ## RO-03c — Apertura
 
 Revisar Arco iris y Espada encendida, distinguiendo léxico hebreo, descripción del fenómeno o imagen narrativa, contexto cultural y simbolismo bíblico. Examinar qeshet como arco y arco iris, y la expresión hebrea de Gn 3:24, sin convertir la imagen narrativa en una reconstrucción material demostrada. Verificar fuentes existentes, proponer bibliografía especializada adicional y someter las modificaciones a aprobación antes de integrarlas. Sin publicación.
+
+## RO-03c — Propuestas académicas
+
+Revisadas las fichas Arco iris y Espada encendida y el catálogo de 281 obras. Propuestas RO-03c.1a–d, RO-03c.2a–d y RO-03c.BIB documentadas en [ro03c-propuestas.md](ro03c-propuestas.md). Correcciones de terminología BES y morfología hebrea, ampliación física del arco secundario y contraste de interpretaciones del arco divino y la espada del Edén. Reutilizar Brown y Danker; cinco altas propuestas, incluida fuente meteorológica institucional. Pendiente aprobación editorial. No se modifican fichas, bibliografía, imágenes ni publicación.
