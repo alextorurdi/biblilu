@@ -1,0 +1,24 @@
+name: RO-04a · Inventario gráfico y carga
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro04a-objetos.yml','scripts/check_ro04a_objetos.py']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_ro04a_objetos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ro04a-control
+          path: build/ro04a-control/
