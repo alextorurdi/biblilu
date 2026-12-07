@@ -11,16 +11,17 @@
     try{
       entriesPromise ||= fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
       const entry=(await entriesPromise)[link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
-      const tribe=entry.tribe_modal, material=entry.material_modal;
+      const tribe=entry.tribe_modal, material=entry.material_modal, object=entry.object_modal;
       modalOrigin=link;
       const content=document.querySelector('#dialog-content');content.replaceChildren();
       const cat=document.createElement('p');cat.className='eyebrow';cat.textContent=entry.category;
-      const title=document.createElement('h2');title.id='dialog-title';title.textContent=material?material.name:tribe?tribe.name:entry.title;
+      const title=document.createElement('h2');title.id='dialog-title';title.textContent=object?object.name:material?material.name:tribe?tribe.name:entry.title;
       if(tribe?.transliteration){const sub=document.createElement('span');sub.className='tribe-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.textContent=tribe.transliteration;title.append(sub);}
       if(material?.transliteration){const sub=document.createElement('span');sub.className='material-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.style.fontStyle='italic';sub.textContent=material.transliteration;title.append(sub);}
-      const paragraphs=material?material.paragraphs:[entry.body];
+      if(object?.transliteration){const sub=document.createElement('span');sub.className='object-title-secondary';sub.textContent=object.transliteration;title.append(sub);}
+      const paragraphs=object?object.paragraphs:material?material.paragraphs:[entry.body];
       const texts=paragraphs.map(body=>{const p=document.createElement('p');p.className='dialog-text';p.textContent=body;return p;});
-      const full=document.createElement('a');full.href=material?base+'apendices/'+material.canonical+'/index.html':tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
+      const full=document.createElement('a');full.href=object?base+'apendices/'+object.canonical+'/index.html':material?base+'apendices/'+material.canonical+'/index.html':tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
       content.append(cat,title,...texts,full);if(!dialog.open)dialog.showModal();dialog.scrollTop=0;dialog.querySelector('.close')?.focus();
       const relatedTribes={"lugares/ur-de-los-caldeos":"tribus/caldeos","onomastico/elam":"tribus/elamitas","lugares/elam":"tribus/elamitas","onomastico/sidon":"tribus/sidonios","lugares/sidon":"tribus/sidonios","onomastico/efrain":"tribus/efrain","onomastico/manases":"tribus/manases","onomastico/ruben":"tribus/ruben","onomastico/simeon":"tribus/simeon","onomastico/levi":"tribus/levitas","onomastico/jacob":"tribus/israelitas"};
       const related=relatedTribes[link.dataset.entry];
