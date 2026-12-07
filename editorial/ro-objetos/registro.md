@@ -286,3 +286,12 @@ Cotejadas las 34 escenas (1.533 anclas de versículos, cero duplicadas dentro de
 ## RO-05d — Aprobación
 
 Aprobadas expresamente RO-05d.1–6 el 7 de diciembre de 2026. Integración directa por lotes, sin workflow redundante; comprobar preservación de texto BES, notas, destinos y reciprocidad antes del cierre. No publicar.
+
+
+## RO-05d — Cierre definitivo
+
+Integradas RO-05d.1–6. Candidato de contenido bb9d99039018827cc7ec4ca1ce13f33f95996470; acta ro05d-acta-cierre.md (236c4a8a7564a2686a15aaa4f03e92334f0af101). Controles directos de 34 escenas y 36 fichas: 1533 anclas, 81 asociaciones en Gn 1–24, 121 en Gn 25–50, 202/202 con retorno, 121 retornos P6, cero rutas erróneas o destinos repetidos en Referencias. 38 imágenes, 299 registros de catálogo, 106 asociaciones bibliográficas de apoyo, 110 citas enlazadas, cuatro enlaces superiores. Texto BES y notas preservados; pie del índice corregido y 34 escenas sin el rótulo antiguo. No se repitió Chromium; se reserva certificación visual integral para RO-07. Sin publicación. RO-05d cerrada.
+
+## RO-05e — Apertura e inventario preliminar
+
+Inventario ro05e-inventario-inicial.md (c9b34a3a725a08f77f94223daa591fdd3ad730d4): 23 fichas con enlaces en Fichas relacionadas; 78 enlaces, 76 a fichas y 2 a Génesis. 22 asociaciones internas a Objetos (10 pares recíprocos y dos direcciones sin retorno en dicho bloque: Pozo→Abrevadero, Torre de Babel→Puerta). 54 enlaces a otros apéndices: 26 Onomástico, 15 Lugares, 10 Materiales, 3 Seres vivos. Pendiente comprobar contexto, reciprocidad de enlaces externos, enlaces inline, entrantes y artículos; formular propuestas. No presumir que todo vínculo temático requiere retorno. Sin modificación de fichas o escenas por RO-05e, sin publicación. RO-05e abierta.
