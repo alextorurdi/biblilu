@@ -55,7 +55,7 @@ for slug in SCENES:
             assert target(p,a['href'])[0]==O/obj/'index.html'
             pairs.add((obj,slug,v['id']))
         for marker in v.select('a[id^="fnref-"]'):
-            note=s.find(id=marker['id'].replace('fnref-','fn-',1));assert note,marker['id']
+            note=s.find(id=urlsplit(marker['href']).fragment);assert note,marker['id']
             for a in note.select('a[href]'):
                 t=target(p,a['href'])
                 if t is None:continue
