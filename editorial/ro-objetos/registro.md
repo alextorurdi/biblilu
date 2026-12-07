@@ -314,3 +314,8 @@ Integradas RO-05e.1–6, 13 fichas de Objetos y 2 de Materiales; candidato 02c3e
 ## RO-05e — Segundo lote de propuestas
 
 Cotejado el contenido de destinos ya conocidos. Propuestas RO-05e.7–11 registradas en ro05e-propuestas-lote2.md (8b588fcaa2c47594623e7dc48fce2ef7f940715a): Aretes↔Oro y aclaración Asfalto→Arca de Noé; Noé→Arca de Noé y Arco iris, Jabal→Tienda; Mamre→Altar y Tienda, Bet-el→Altar, Bet-el↔Escalera de Jacob, Babel→Torre de Babel; Querubín y Árbol de la Vida→Espada encendida; Escalera de Jacob↔Puerta. 15 direcciones nuevas propuestas, un rótulo aclaratorio. Pendiente aprobación, integración y auditoría global de entradas desde todos los apéndices. No se fuerzan relaciones contextuales ni se amplían las fichas antiguas sin aprobación. RO-05e abierta. Sin publicación.
+
+
+## RO-05e — Aprobación del segundo lote
+
+Aprobación expresa del 7 de diciembre de 2026 de RO-05e.7–11. Integrar 15 direcciones y aclaración de Asfalto; conservar las reservas documentales, referencias bíblicas y navegación. Sin publicación.
