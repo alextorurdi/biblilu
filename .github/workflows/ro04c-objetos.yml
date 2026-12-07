@@ -1,0 +1,110 @@
+name: RO-04c · Integrar cobertura gráfica aprobada
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro04c-objetos.yml']
+permissions:
+  contents: write
+jobs:
+  integrate:
+    if: github.ref == 'refs/heads/revision-ro-objetos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: revision-ro-objetos
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python scripts/prepare_ro04c_objetos.py
+      - name: Verificar preservación editorial y cobertura
+        run: |
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          from urllib.parse import urlsplit
+          names=['abrevadero','brazalete','escalera-de-jacob','velo']
+          for n in names:
+              p=Path('docs/apendices/objetos')/n/'index.html'
+              before=BeautifulSoup(subprocess.check_output(['git','show','HEAD:'+str(p)],text=True),'html.parser')
+              after=BeautifulSoup(p.read_text(),'html.parser')
+              assert len(after.select('figure.object-photo img'))==1
+              for s in (before,after):
+                  for f in s.select('figure'):f.decompose()
+              assert before==after,n
+          print('RO-04c: cuatro fichas preservadas fuera de sus figuras')
+          PY
+      - run: python -m playwright install --with-deps chromium
+      - name: Comprobar carga gráfica y navegador
+        run: |
+          python - <<'PY'
+          import json,threading,functools
+          from pathlib import Path
+          from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+          from playwright.sync_api import sync_playwright
+          from bs4 import BeautifulSoup
+          docs=Path('docs')
+          folder=docs/'apendices/objetos'
+          paths=[p for p in sorted(folder.glob('*/index.html'))]
+          assert len(paths)==36
+          count=0
+          for p in paths:
+              s=BeautifulSoup(p.read_text(),'html.parser')
+              imgs=s.select('figure img')
+              assert imgs,p
+              for i in imgs:
+                  assert i.get('alt','').strip()
+                  assert (p.parent/i['src']).resolve().is_file(),(p,i['src'])
+              count+=len(imgs)
+          assert count==38,count
+          out=Path('build/ro04c-control');out.mkdir(parents=True,exist_ok=True)
+          http=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(SimpleHTTPRequestHandler,directory=str(docs)))
+          threading.Thread(target=http.serve_forever,daemon=True).start()
+          results=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(headless=True)
+              for width in [320,390,1280]:
+                  page=browser.new_page(viewport={'width':width,'height':900})
+                  errors=[]
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  loaded=0
+                  for p in paths:
+                      page.goto('http://127.0.0.1:'+str(http.server_port)+'/'+str(p.relative_to(docs)),wait_until='domcontentloaded')
+                      figures=page.locator('figure img')
+                      for i in range(figures.count()):
+                          im=figures.nth(i);im.scroll_into_view_if_needed()
+                          im.evaluate('(i)=>i.decode()')
+                          assert im.evaluate('(i)=>i.complete && i.naturalWidth>0'),str(p)
+                          loaded+=1
+                      assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),(width,str(p))
+                      if p.parent.name in ['abrevadero','brazalete','escalera-de-jacob','velo']:
+                          page.screenshot(path=str(out/f'{width}-{p.parent.name}.png'),full_page=True)
+                  assert loaded==38 and not errors,(width,loaded,errors)
+                  results.append({'width':width,'fichas':36,'loaded':loaded,'errors':errors})
+                  page.close()
+              browser.close()
+          http.shutdown()
+          (out/'resultado.json').write_text(json.dumps(results,indent=2))
+          print('RO-04c CONTROL',json.dumps(results),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ro04c-control
+          path: |
+            build/ro04c-control/
+            editorial/ro-objetos/ro04c-manifiesto.json
+      - name: Integrar exclusivamente los recursos aprobados
+        run: |
+          git config user.name "BIBLILU editorial"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/assets/ro04-objetos/{abrevadero,brazalete,velo}.webp
+          git add docs/apendices/objetos/{abrevadero,brazalete,escalera-de-jacob,velo}/index.html
+          git add editorial/ro-objetos/ro04c-manifiesto.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 8
+          git commit -m "RO-04c: integrar cuatro imágenes aprobadas y verificadas"
+          git push origin HEAD:refs/heads/revision-ro-objetos
+          git rev-parse HEAD
