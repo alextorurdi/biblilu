@@ -47,3 +47,18 @@ El editor autoriza cerrar RO-01 e iniciar RO-02 tras controles satisfactorios. E
 ## RO-02 — Apertura
 
 Normalizar los 28 h1 con transliteración entre paréntesis usando object-title-secondary; preservar los siete ya normalizados. Majano queda reservado a decisión expresa. Inventariar y proponer integración de menciones, referencias adicionales y retornos P6 en Referencias, sin perder destinos, anclas ni atributos; eliminar únicamente duplicados exactos. Reservar ampliaciones académicas a RO-03 y revisión semántica de enlaces a RO-05. Mantener NAV-01, BES 2026, RT, RM, imágenes y modales. Sin publicación.
+
+## RO-02a — Encabezados integrados
+
+Candidato f6d55be7ff312bd0e129938072fce53cf877f85d. Comparación con 5dcab709d22cc3734f02f697c790dde5d36f4ae9: 28 commits y exactamente 28 HTML individuales modificados, sin otros archivos. Sustitución exclusiva del h1 con paréntesis por el formato object-title-secondary, preservando nombre y transliteración literal. Siete encabezados anteriores intactos; Majano reservado. 35/36 normalizados; certificación visual conjunta pendiente de RO-02e.
+
+## RO-02b — Inventario y propuestas pendientes de aprobación
+
+14 secciones Menciones bíblicas: Abrevadero, Altar, Arca de Noé, Arco iris, Arco y flechas, Aretes, Brazalete, Espada encendida, Manto, Pozo, Puerta, Tienda, Torre de Babel y Velo. Tres Referencias adicionales: Altar, Puerta y Tienda. 29 fichas con details.p6-backlinks, 117 enlaces de retorno P6 (inventario estático). Se detectan duplicados exactos y coexistencia de rangos con versículos concretos. Hay 7 navegaciones object-related y 16 secciones h2 Fichas relacionadas; su normalización se reserva a RO-02d.
+
+- RO-02b.1: trasladar las 14 secciones Menciones bíblicas a Referencias, conservando todos los destinos y atributos. Eliminar únicamente duplicados exactos, conservando la variante enlazada frente a la no enlazada y los atributos de retorno. Ejemplo: Gn 8:20 de Altar; conservar Gn 12:7-8 y los versículos 12:7 y 12:8 hasta RO-05.
+- RO-02b.2: integrar Referencias adicionales de Altar (Gn 35:1, 3), Puerta (Gn 28:17; 34:20, 24) y Tienda (Gn 26:25; 31:33, 34; 33:19; 35:21), preservando la forma enlazada existente cuando coincida exactamente; no eliminar referencias diferentes o ampliar rangos.
+- RO-02b.3: incorporar los 29 bloques de retornos P6 dentro de Referencias, preservando los 117 enlaces, atributos data-p6-backref y agrupación por escena; conservar el mecanismo de retorno y evitar duplicaciones visuales sin perder atributos. No crear nuevos destinos en esta fase.
+- RO-02b.4: mantener un único encabezado Referencias por ficha, retirar solo contenedores vacíos resultantes y conservar anclas, enlaces de navegación, referencias externas, textos y orden de las restantes secciones. Reservar la revisión de cobertura y consolidación semántica de rangos a RO-05.
+
+Pendiente aprobación de RO-02b.1–4 antes de integrar los traslados. No se modifican referencias, fichas relacionadas, imágenes, modales ni edición pública en esta actuación.
