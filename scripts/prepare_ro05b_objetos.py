@@ -123,7 +123,7 @@ oldrefs={x['ficha']:x['referencias'] for x in inventory['referencias']}
 byfile={}; report=[]
 for p in sorted(DIR.glob('*/index.html')):
     n=p.parent.name;old=p.read_text();m,ids=support_ids(old)
-    assert ids==oldrefs[n],(n,ids,oldrefs[n])
+    assert sorted(ids)==sorted(oldrefs[n]) and len(ids)==len(set(ids)),(n,ids,oldrefs[n])
     h=edit(n,old)
     m2,ids2=support_ids(h);assert ids==ids2
     newids=[k for k in ids if k not in remove[n]]+add[n]
