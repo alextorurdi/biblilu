@@ -356,3 +356,7 @@ Acta ro05f-acta-cierre.md (ff22a46a610e4c36749807674174a6a6c1d3b821). Control di
 ## RO-06 — Apertura y prediagnóstico
 
 Propuestas ro06-propuestas.md (3b48fd1fbfa988a08f840bce69077802ef22afa3). 597 modales, 598 registros fuente y maestro, 36 Objetos en cada conjunto; 36 modales con Markdown, 327–1303 palabras; 35 títulos con paréntesis y Majano sin gal. Introducciones HTML de 16–86 palabras, 35 de un párrafo y Puerta de dos, 29 no coinciden literalmente en cotejo básico del texto inicial modal. Dos menciones exactas faltantes (Cabaña Gn 33:17, Arco y flechas Gn 49:23); tres ya presentes. Relaciones aprobadas externas pendientes de sincronización de metadatos. RO-06a contenido y datos; RO-06b presentación; RO-06c menciones y relaciones aprobadas; RO-06d controles estáticos y Chromium 320/390/1280. Pendiente aprobación RO-06a–c. Sin modificación de fichas, datos, JS ni publicación por RO-06.
+
+## RO-06 — Aprobación editorial
+
+Aprobación expresa del 8 de diciembre de 2026 de RO-06a, RO-06b y RO-06c. Integrar exclusivamente el modelo aprobado: 36 introducciones y transliteraciones, cuerpo académico separado, dos menciones exactas, relaciones de Objetos y retornos externos autorizados, tratamiento modal compartido. RO-06d: controles estáticos y Chromium 320/390/1280, distinguir disparadores reales y fixtures, generar capturas. No modificar fichas completas, escenas ni bibliografía, no publicar. Cierre sujeto a resultados comprobados.
