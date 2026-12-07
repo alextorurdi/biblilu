@@ -186,3 +186,7 @@ Ejecución 47822779109, trabajo 146641276065, artefacto 16060918286: éxito; 36 
 ## RO-04b — Apertura y propuestas
 
 Propuestas RO-04b.1–5 en [ro04b-propuestas.md](ro04b-propuestas.md): presentación, pies y alt, clasificación, créditos y licencias, alojamiento local optimizado de seis imágenes externas. Pendientes de aprobación editorial; no se modifican imágenes, fichas ni publicación.
+
+## RO-04b — Integración parcial de decisiones aprobadas
+
+Aprobadas RO-04b.1–5. Normalizadas las figuras de las 33 fichas ilustradas (último commit 6eb89a9e0d7cf27a876a92389ea41611f5a1a60f): clases de presentación, pies y alt en castellano, clasificación gráfica, créditos y reservas, enlace museístico de flecha y formulación LOC de Pozo/Yugo. Conservadas las 35 imágenes originales, sin nuevos recursos ni publicación. Pendientes: verificación de identidad visual de P5, resolución de licencia de Túnica y Velo, alojamiento local de seis imágenes externas y controles integrales. RO-04b permanece abierta; RO-04c aún no abierta formalmente.
