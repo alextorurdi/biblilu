@@ -114,3 +114,7 @@ Aprobadas RO-03a.1, RO-03a.2, RO-03a.2a, RO-03a.2b y RO-03a.BIB. Altar integrado
 ## RO-03b — Apertura
 
 Revisar Arca de Noé y Torre de Babel, con distinción entre relato bíblico, comparación con testimonios literarios mesopotámicos y contexto arqueológico, sin atribuir identificación histórica demostrada a estructuras concretas. Presentar cambios y bibliografía para aprobación antes de integrar.
+
+## RO-03b — Propuestas académicas
+
+Revisadas Arca de Noé y Torre de Babel y catálogo de 275 obras. Propuestas RO-03b.1a–e y RO-03b.2a–e y RO-03b.BIB registradas en [ro03b-propuestas.md](ro03b-propuestas.md). Correcciones de RVR60, duración de construcción, ṣōhar y etimología Bāḇel; ampliaciones mesopotámicas y Etemenanki con distinción entre vestigios y testimonios escritos. Reutilizar Brown et al. y Walton; seis altas propuestas. Fechas de volumen George 2005–2006 y Pedersén 2023 registradas con variantes editoriales. Pendiente aprobación; sin modificaciones a fichas, catálogo ni publicación.
