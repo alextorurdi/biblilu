@@ -130,3 +130,11 @@ Revisar Arco iris y Espada encendida, distinguiendo léxico hebreo, descripción
 ## RO-03c — Propuestas académicas
 
 Revisadas las fichas Arco iris y Espada encendida y el catálogo de 281 obras. Propuestas RO-03c.1a–d, RO-03c.2a–d y RO-03c.BIB documentadas en [ro03c-propuestas.md](ro03c-propuestas.md). Correcciones de terminología BES y morfología hebrea, ampliación física del arco secundario y contraste de interpretaciones del arco divino y la espada del Edén. Reutilizar Brown y Danker; cinco altas propuestas, incluida fuente meteorológica institucional. Pendiente aprobación editorial. No se modifican fichas, bibliografía, imágenes ni publicación.
+
+## RO-03c — Aprobación, integración y cierre del lote
+
+Aprobadas RO-03c.1a–d, RO-03c.2a–d y RO-03c.BIB. Arco iris integrado en 163b27a4df7a699c5b6a1d0262dc6fefcd1165f0; Espada encendida en 2055083549c1ea5407ca7dd088c362d9bb5a9f7c. Bibliografía HTML fa843b9b7d91e67264f8f07a43f1ce9a0febfbf0 y catálogo APA 7 JSON 959d2c6dcd1573ce3692a70d8d772e6c8c4f97da: cinco altas, reutilización de Brown y Danker, 286 identificadores únicos concordantes. Comprobados ocho enlaces de apoyo y sus retornos recíprocos, conservación de todos los destinos href originales, dos imágenes intactas, cuatro enlaces superiores por ficha y ausencia de menciones Jehová, RVR60 o Reina-Valera 1960 en ambas. RO-03c cerrado editorialmente. Controles visuales integrales pendientes de RO-03f; imágenes y modales reservados a RO-04/06. No se verificó nuevamente el acceso externo a todas las fuentes en esta integración. Sin publicación.
+
+## RO-03d — Apertura
+
+Revisar Tienda, última de las siete fichas antiguas: terminología hebrea y distinción entre tienda doméstica, nomadismo pastoril y tienda cultual; materiales, estructura, usos y contexto histórico, diferenciando testimonios bíblicos, analogías etnográficas y evidencias arqueológicas. Comprobar bibliografía existente, proponer fuentes especializadas y someter toda modificación académica a aprobación antes de integrarla. Sin publicación.
