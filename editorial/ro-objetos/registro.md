@@ -154,3 +154,11 @@ Completada la revisión académica de las siete fichas antiguas. Revisar las 29 
 ## RO-03e — Propuestas académicas
 
 Inventariadas las 29 fichas restantes. Revisión selectiva de contenido y fuentes, no cotejo exhaustivo de todos los versículos ni de todas las obras. Propuestas RO-03e.1a–b, 2a–d, 3a–d y BIB registradas en [ro03e-propuestas.md](ro03e-propuestas.md). Detectadas incidencias de terminología BES, residuos de edición, equivalencias invertidas de Bastón y transliteración de Manto, entre otras precisiones. Una alta bibliográfica propuesta (Avner 2023), catálogo 288→289. Pendiente aprobación. Sin cambios en fichas, catálogo, imágenes ni publicación.
+
+## RO-03e — Aprobación, integración y cierre del lote
+
+Aprobadas RO-03e.1a–b, 2a–d, 3a–d y BIB. Integradas las 19 fichas previstas y, tras barrido de las diez restantes, corregido punto duplicado de Terafín conforme a 1b (b4d6cf952e08cfde706d5fa650172eda372d61cd). Balance: 29 examinadas, 20 modificadas, 9 conservadas. Túnica conserva RVR1960 en comparación explícita. Bibliografía HTML 2cf78ed119e45ca1fbb432e9a3e481f38e3bdabe y catálogo APA 7 JSON 180c81dc657f9a2465a0e0b16af9acf958fed501: 289 identificadores únicos concordantes; una alta Avner (2023), retornos de Noonan y Avner incorporados. Conservación de destinos originales comprobada durante cada modificación sustantiva. RO-03e cerrado editorialmente. No se repitió comprobación externa de todas las fuentes.
+
+## RO-03f — Apertura y certificación
+
+Candidata académica de las 36 fichas. Script scripts/check_ro03_objetos.py (2301027c16ce9d77f51d85c3cf4d9e757c10ec29) y workflow .github/workflows/ro03-objetos.yml (21e291421cb8e38f570a65e1d2d8e6daf3c4bc6c). Ejecución [47819650658](https://github.com/alextorurdi/biblilu/actions/runs/47819650658) en curso al consultar. Verificar estructura, bibliografía, conservación de destinos, IDs, imágenes y retornos P6, residuos editoriales, navegación, navegador Chromium a 320/390/1280 y capturas. Las carencias históricas de reciprocidad se registrarán para RO-05; las nuevas de RO-03e deberán estar resueltas. Cierre definitivo condicionado al resultado satisfactorio y corrección de incidencias. No se publica.
