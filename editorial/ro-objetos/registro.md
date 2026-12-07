@@ -338,3 +338,12 @@ Se recuperan acta de lote 2 y auditoría de entradas ya registradas; comparació
 ## RO-05e — Aprobación del tercer lote
 
 Aprobación expresa del 7 de diciembre de 2026 de RO-05e.12–16. Integrar 15 direcciones y conservar las relaciones dirigidas y reservas aprobadas. Realizar controles finales y, si son satisfactorios, cerrar RO-05e y abrir RO-05f. Sin publicación.
+
+
+## RO-05e — Cierre definitivo
+
+Integradas RO-05e.12–16 (15 nuevas direcciones, 11 fichas), candidato 020ad87c5a98b9385ff9dcae21d1a5c3eafe0feb. Acta ro05e-acta-cierre.md (5a8b5fc0abf6489d560e3231fe4b6c4e29dd715a). Relectura de 36 fichas y 27 receptoras: 101 salidas (31 internas, 70 externas), 40 entradas, 15 pares internos y 37 externos recíprocos, cero destinos temáticos repetidos, 29 fichas con apartado. Reservas de 33 salidas y tres entradas dirigidas y dos entradas de Vida nómada aceptadas. Preservados 121 P6, 202 asociaciones bíblicas por ausencia de cambios en escenas y referencias, 38 imágenes, 106 apoyos, 110 citas, 299 registros, NAV-01. Controles estáticos satisfactorios; RO-05e cerrada. Sin publicación.
+
+## RO-05f — Apertura y control inicial
+
+Control inicial ro05f-control-inicial.md (d1c1adfe1eea01a0afd2a11a670b1fb1e2e7d132). Cotejadas 106 asociaciones únicas de apoyo/retorno en 36 fichas: cero faltantes o ajenas. Detectados 90 href repetidos en bibliografía (BDB 89, Ryken 1; 27 de Objetos), debidos a bloques secundarios totalmente redundantes; corregidos en 19d8d84fa3eb676d895dbb7f2a325fa6b35943f6 con preservación del conjunto de destinos en cada fuente. Relectura posterior: 106 retornos efectivos, 48 fuentes, 299 IDs HTML/JSON, cero duplicados de retorno en las 299 fuentes. Decisión estrictamente técnica, sin modificación académica ni catálogo. Pendiente control integral reproducible de escenas, anclas, rutas y preservación de revisiones, coordinación con RO-06/07 para Chromium. RO-05f abierta; sin publicación.
