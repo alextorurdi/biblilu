@@ -20,8 +20,8 @@ Nombre castellano principal, transliteración secundaria. Introducción, Hechos 
 | RO-00 | Inventario, diagnóstico y aprobación del modelo | Cerrada y aprobada |
 | RO-01 | Unificación de índice, búsqueda, títulos secundarios e iconos | Cerrada y aprobada |
 | RO-02 | Encabezados y estructura; integración de menciones en Referencias | Cerrada y aprobada |
-| RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | En curso |
-| RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | Pendiente |
+| RO-03 | Revisión académica por lotes de las 7 fichas antiguas y revisión de incidencias en las 29 restantes | Cerrada y aprobada |
+| RO-04 | Homogeneización del material gráfico, pies, licencias y accesos | En curso |
 | RO-05 | Bibliografía, referencias, enlaces internos y cobertura de menciones BES 2026 | Pendiente |
 | RO-06 | Homogeneización y paridad de ventanas modales | Pendiente |
 | RO-07 | Integración reproducible, controles y publicación solo con autorización expresa | Pendiente |
@@ -166,3 +166,11 @@ Candidata académica de las 36 fichas. Script scripts/check_ro03_objetos.py (230
 ## RO-03f — Primera incidencia y corrección
 
 Ejecución 47819650658, trabajo 146630568878: fallo estático por puntuación duplicada en Ídolo (línea 71 del control), antes de las pruebas Chromium. Barrido complementario del tramo restante detectó el mismo defecto en Pozo y Saco. Corregidos exclusivamente los puntos duplicados: Ídolo d4c2ee33c184026d042ef88de25fb9757dea9ff2, Pozo e338d56b595ab47ebe211d3f31e6acda27b2bbac, Saco e187463476a2e93231d3c2cdef1a93e7afc3bf03. Sin cambios académicos adicionales. Certificación pendiente de nueva ejecución satisfactoria; RO-04 no abierta todavía. Sin publicación.
+
+## RO-03 — Cierre definitivo
+
+El editor autoriza cierre condicionado a controles satisfactorios e inicio de RO-04. Ejecución [47821007895](https://github.com/alextorurdi/biblilu/actions/runs/47821007895), trabajo 146635201730, artefacto 16060315956, candidato e187463476a2e93231d3c2cdef1a93e7afc3bf03: éxito. 36 fichas y encabezados normalizados, 36 apartados de Referencias y Bibliografía de apoyo, 289 identificadores bibliográficos únicos concordantes, 95 enlaces de apoyo sin retornos pendientes, 29 bloques P6 y 117 retornos preservados, 23 apartados de fichas relacionadas, 341 destinos internos y cero incidencias. Chromium a 320/390/1280 px: 36 fichas por resolución, cero desbordamientos y errores JS. Capturas generadas, no inspeccionadas individualmente. Avisos no bloqueantes de obsolescencia Node.js y punycode. RO-02 también superado en ejecución 47821007732 del mismo candidato. No se requiere corrección adicional. Revisión externa integral de fuentes reservada a RO-05. **RO-03 cerrada definitivamente.** Sin publicación.
+
+## RO-04 — Apertura
+
+Homogeneización del material gráfico de las 36 fichas. Inventario inicial RO-00: 33 fichas con imágenes, 35 elementos img, tres sin imagen (Abrevadero, Brazalete, Escalera de Jacob), siete iconos de ficha ilustrada. RO-03 preservó imágenes originales; estas cifras se verificarán de nuevo en el inventario gráfico. Subfases propuestas: RO-04a inventario de imágenes, rutas, autores, procedencia, licencias, pies, alt, naturaleza y estado de carga; RO-04b propuestas de homogeneización de clasificación, pies y créditos, diferenciando fotografía arqueológica, analogía etnográfica, ilustración, reconstrucción e imagen visionaria; RO-04c propuestas de cobertura para las tres fichas sin imagen y cualquier carencia justificada; no incorporar ni generar imágenes sin aprobación expresa; RO-04d coherencia de iconos del índice y acceso a imágenes/fuentes, conservación de atributos y destinos; RO-04e integración de decisiones aprobadas y controles estáticos y visuales Chromium 320/390/1280 px, inspección de capturas y registro de reservas documentales o de carga; cierre condicionado a resultados. Preservar contenidos académicos certificados, navegación NAV-01, BES 2026 y retornos; reservar cobertura semántica y auditoría bibliográfica a RO-05, modales a RO-06 y publicación a RO-07 con autorización expresa. Sin publicación.
