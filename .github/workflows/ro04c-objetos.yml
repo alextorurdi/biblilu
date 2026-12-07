@@ -2,7 +2,7 @@ name: RO-04c · Integrar cobertura gráfica aprobada
 on:
   push:
     branches: [revision-ro-objetos]
-    paths: ['.github/workflows/ro04c-objetos.yml']
+    paths: ['.github/workflows/ro04c-objetos.yml','scripts/prepare_ro04c_objetos.py']
 permissions:
   contents: write
 jobs:
