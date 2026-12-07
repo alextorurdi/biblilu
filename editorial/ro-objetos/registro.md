@@ -210,3 +210,11 @@ Inventario del índice actual: 36 entradas, siete iconos triangulares existentes
 ## RO-04d — Aprobación e integración preparada
 
 Aprobadas RO-04d.1–3. Índice actualizado e93a6a75be586d616cb3348af44fc67e37dd9f68: 36 iconos y leyenda, conservación literal del resto del índice. Procedimiento prepare_ro04d_objetos.py 5809d6377982618c242790370eda3f28ace9aade, control check_ro04d_objetos.py d84f149cb0569c1b5c53e8cb18dcfcdc46aa3a80. Workflow de integración en rama de revisión, condicionado a controles satisfactorios; no modificar las certificaciones históricas. RO-04d queda abierta hasta verificar ejecución y commit efectivo. RO-04e pendiente: control gráfico final y cotejo visual individual P5, preservación de licencias, rutas y manifiestos. Sin publicación.
+
+## RO-04d — Cierre definitivo
+
+Ejecución 47892569680, trabajo 146886437050, artefacto 16091758031: éxito en todos los pasos. Commit integrado bcbce523291231bff64fc7495e05c154bf6151e0. Control: 36 fichas, 36 iconos, 38 accesos locales, 36 encabezados y referencias, 29 bloques P6 y 117 retornos, 23 fichas relacionadas, 378 destinos, 289 entradas bibliográficas, 95 enlaces de apoyo, cero retornos bibliográficos pendientes e incidencias. Chromium 320/390/1280: 38/38 imágenes decodificadas por resolución, cero desbordamientos y errores JS; destinos de ampliación HTTP comprobados. Pies preservados; capturas generadas, no inspeccionadas individualmente. RO-04d cerrada. Sin publicación.
+
+## RO-04e — Apertura
+
+Auditar los 38 recursos locales y manifiestos RO-04b.5/RO-04c, cotejar las 26 copias P5 todavía utilizadas con las fuentes originales concretas (no confundir coincidencia de catálogo y coincidencia de fotografía), registrar metadatos de licencia, autor y créditos, generar pares visuales para comparación individual y documentar excepciones de acceso o recorte. Comprobar pies, alt y enlaces, preservar las 36 fichas ilustradas y controles RO-04d. Los indicadores automáticos de similitud son evidencia auxiliar, no sustituyen inspección visual; mantener reservas explícitas hasta resolución. No sustituir recursos sin aprobación editorial, no publicar. RO-04e abierta.
