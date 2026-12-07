@@ -150,3 +150,7 @@ Aprobadas RO-03d.1a–b, RO-03d.2a–c, RO-03d.3, RO-03d.4a–b y RO-03d.BIB. Ti
 ## RO-03e — Apertura
 
 Completada la revisión académica de las siete fichas antiguas. Revisar las 29 restantes mediante inventario de contenido y fuentes: coherencia de hechos bíblicos con BES 2026, identificación y terminología, respaldo de afirmaciones históricas o arqueológicas, límites de las analogías y reconstrucciones, distinción entre hechos e interpretación y ausencia de afirmaciones no respaldadas. Priorizar incidencias ya documentadas de Majano y Escalera de Jacob, y las ampliaciones de Abrevadero y Brazalete; examinar todas las restantes sin imponer reescrituras innecesarias. Clasificar hallazgos por ficha y presentar propuestas numeradas, incluidas correcciones bibliográficas, para aprobación editorial. Reservar auditoría de imágenes a RO-04, enlaces a RO-05, modales a RO-06 y certificación integral a RO-03f/RO-07. Sin publicación.
+
+## RO-03e — Propuestas académicas
+
+Inventariadas las 29 fichas restantes. Revisión selectiva de contenido y fuentes, no cotejo exhaustivo de todos los versículos ni de todas las obras. Propuestas RO-03e.1a–b, 2a–d, 3a–d y BIB registradas en [ro03e-propuestas.md](ro03e-propuestas.md). Detectadas incidencias de terminología BES, residuos de edición, equivalencias invertidas de Bastón y transliteración de Manto, entre otras precisiones. Una alta bibliográfica propuesta (Avner 2023), catálogo 288→289. Pendiente aprobación. Sin cambios en fichas, catálogo, imágenes ni publicación.
