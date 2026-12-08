@@ -1,0 +1,26 @@
+name: RSV-01 · Homogeneización del índice
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv01-indice.yml','scripts/check_rsv01.py','docs/apendices/animales/index.html']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rsv01.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv01-indice
+          path: build/rsv01/
