@@ -356,3 +356,7 @@ Comprobada integración c.7–11: ejecución 48080576378, informe rsv05c711-inte
 ## RSV-05c.12–21 — Aprobación editorial
 
 Aprobadas expresamente las diez propuestas c.12–21. Integrar exclusivamente los textos, enlaces y accesos aprobados; contar accesos efectivamente nuevos, conservar reservas y asociaciones, verificar controles y continuar el cotejo. Sin publicación.
+
+## RSV-05c.12–21 — Integración certificada
+
+Ejecución [48095360619](https://github.com/alextorurdi/biblilu/actions/runs/48095360619), trabajo 147579865853: integración, auditoría, NAV-01 (681 páginas, 0 errores), artefacto y commit confirmados por informe y logs. Candidato c893f42d26935dcc3879cd316ce0d3f4d7b8895e. Artefacto 16184550125 sha256:a6c761382e9bb9a8b493cf0f97946e8000bfaddf8c6b526e3d40eca63cd10b46. Seis fichas (Plátano oriental, Encina, Zarzal, Lobo, Camello, Onagro), 16 registros y 63 accesos nuevos, sin duplicados de URL preexistentes; cuatro citas adicionales, 85 citas, 112 pares apoyo/retorno, 47 fuentes, 325 registros, 46 rutas, 99 P6, 177 pares entrantes y 209 retornos bíblicos, 0 incidencias. Se preservan imágenes, iconos, escenas y otros apéndices por alcance de cambios. Reservas de los lotes 4 y 5 conservadas, incluida no inspección visual Zohary, Koops/Zarzal y Musselman/Tamarisco, acceso parcial de fuentes de domesticación. Sin publicación.
