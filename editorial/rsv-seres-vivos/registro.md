@@ -524,3 +524,7 @@ Base certificada 34c1afdcb57815051406defa81dc0c6a9d1dcf14. Examinar denominacion
 ## RSV-05e.4a — Cotejo de aves y propuestas
 
 Cotejados los 24 pares del inventario con BDB H5775, H5861, H6833 y concordancias de H5775/H6833. Matriz rsv05e4a-matriz.json y propuestas rsv05e4a-propuestas.md. Conservar 21 sin enlace (20 genéricos y Gn 15:10 sacrificial), conservar Gn 15:11 (ʿayiṭ). Proponer retirar enlaces P6 Gn 40:17 y 40:19 (ʿôp̄ genérico), retirar retorno 40:17 y convertir 40:19 en retorno contextual ordinario, corregir referencia al sueño del panadero y distinguir ʿôp̄/ṣippôr/ʿayiṭ en ficha; añadir accesos BDB H5775/H6833 a registro existente, H5861 ya presente. Previsión 208 entradas, 244 retornos, 36 sin entrada exacta, cero entradas sin retorno, 99 P6 con dos retiradas trazadas, 111 pares ficha-fuente, 325 registros. Pendiente aprobación explícita. No se han modificado escenas/fichas ni publicado.
+
+## RSV-05e.4a.1–4 — Aprobación editorial
+
+Aprobadas expresamente las cuatro decisiones. Integrar retiradas P6, referencia contextual Gn 40:19, redacción y accesos BDB aprobados. Cierre condicionado a controles. Sin publicación.
