@@ -13,6 +13,13 @@ if __name__ == '__main__':
  # Tras P9, el constructor ordinario usa el manifiesto consolidado,
  # sin volver a generar Génesis 1–24 a partir de la antigua canalización.
  from pathlib import Path as _Path
+ _ro_manifest=_Path(__file__).resolve().parents[1]/'editorial/ro-objetos/ro07-candidato.json'
+ if _ro_manifest.is_file():
+  if sys.argv[1:] not in ([],['--check']):
+   raise SystemExit('Usar scripts/build.py [--check] o un modo de candidato explícito.')
+  from stage_genesis_ro import main as _regenerate_ro
+  _regenerate_ro(check='--check' in sys.argv[1:],restore='--check' not in sys.argv[1:])
+  raise SystemExit(0)
  _rm_manifest=_Path(__file__).resolve().parents[1]/'editorial/rm-materiales/rm07-candidato.json'
  if _rm_manifest.is_file():
   if sys.argv[1:] not in ([],['--check']):
