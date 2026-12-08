@@ -230,3 +230,11 @@ Documento rsv04b-arte-propuestas.md (56bedb51a7cbb53a7d739944edf464f95c392530), 
 ## RSV-04b.4–5 — Selección parcial aprobada y E3
 
 Decisiones del usuario 08/12/2026: A2, B3, D2 reasignada a Serpiente sobrenatural, D1 Árbol del Conocimiento, F1; Nefilim sin ilustración ni icono en índice (excepción única, preservar ficha, ruta y búsqueda). Localizada nueva alternativa E3 Ignacio de Ries, El Árbol de la Vida (1653), Commons PDM 1.0, 2736×3648, procedencia Catedral de Segovia, cotejo institucional: alegoría de fugacidad y conversión, no representación literal del Edén. Pendiente aprobación E3 y pie propuesto. Véase rsv04b-arte-seleccion.md. Integración y excepción de icono pendientes RSV-04c, junto a b.1–3 aprobadas. Sin cambios en fichas ni publicación.
+
+## RSV-04b — Cierre definitivo
+
+Aprobada E3, El Árbol de la Vida de Ignacio de Ries (1653), y su pie de imagen el 08/12/2026. Se consolida la selección A2, B3, D2 (Serpiente sobrenatural), D1, E3 y F1; Nefilim sin ilustración ni icono. Quedan aprobadas todas las intervenciones b.1–3 y la selección artística revisada. RSV-04b cerrada.
+
+## RSV-04c — Apertura e integración por lotes
+
+c.1: 11 PNG locales, optimización WebP y pies, preservar originales. c.2: 18 fotografías remotas y sustitución Arbustos por Choresh 1.JPG, descarga y comprobación de metadatos/bytes. c.3: seis obras de arte seleccionadas y retirada del icono Nefilim, cotejar reproducciones exactas y licencias. c.4: consolidación y controles de integración previos a RSV-04d. Todos los lotes exclusivamente en revision-rsv-seres-vivos; no publicar. Conservar 46 rutas, texto académico, retornos P6, originales y escenas. Registrar cualquier incidencia de procedencia o calidad; no sustituir otra obra sin aprobación.
