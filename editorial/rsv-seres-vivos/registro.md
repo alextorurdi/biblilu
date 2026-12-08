@@ -284,3 +284,11 @@ Ejecución [48051368733](https://github.com/alextorurdi/biblilu/actions/runs/480
 Incidencia confirmada: 27 pares ficha-fuente con retornos duplicados en HTML de bibliografía. BDB 1906: 11 bloques details y 26 pares de Seres Vivos repetidos 11 veces (260 ocurrencias excedentes); Keil y Delitzsch 1866: dos bloques details y retorno Cuervo duplicado (una ocurrencia excedente). Comprobación directa del HTML. Total 261 ocurrencias excedentes dentro del apéndice; preparar normalización en RSV-05b y verificar usos de otros apéndices antes de tocar bloques compartidos; no eliminar asociaciones válidas. No se corrigen todavía.
 
 Cobertura: 34 escenas, 1533 versículos, 177 pares ficha/escena/versículo entrantes desde texto/notas, todos con retorno, 209 pares de retorno bíblico, 32 retornos sin enlace entrante exacto (candidatos de revisión, no errores automáticos), 99 P6 preservados, 0 enlaces de escena sin versículo asignado. 42 relaciones salientes distinguidas por sección, 13 relaciones entrantes desde otros apéndices, 563 otras rutas examinadas. Revisar reciprocidad y pertinencia en RSV-05d/e, no añadir enlaces por mera diferencia de conjuntos. Reservas heredadas: Álamo/Zohary-Lawrence, Mandrágora/geografía y edición original, Gn 40:17,19, Gn 25:34, Vid/Viña y Almendro/Almendra, apellido Lindberg Møller/Møller. Verificación bibliográfica individual de ediciones, páginas, DOI/URLs, respaldo de citas y APA7 pendiente en b/c; no se certifica lectura íntegra. Inventario estático ejecutado y preservado; pendiente aprobación de resultados antes de propuestas RSV-05b. Sin cambios en contenido, enlaces públicos ni publicación.
+
+## RSV-05a — Cierre definitivo
+
+Aprobados expresamente los resultados del inventario el 08/12/2026. Cierre definitivo de RSV-05a sobre ejecución 48051368733 e inventario b5433d4d; incidencias y reservas trasladadas a b–e. Sin publicación.
+
+## RSV-05b — Apertura
+
+Autorizadas propuestas de normalización APA 7, corrección de retornos duplicados y resolución documental. Cotejar 47 registros, etiquetas de apoyo/citas, metadatos y accesos, preservar IDs y asociaciones, verificar bloques compartidos y presentar decisiones numeradas. No integrar cambios bibliográficos ni publicar hasta aprobación expresa.
