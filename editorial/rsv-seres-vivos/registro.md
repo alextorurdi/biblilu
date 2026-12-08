@@ -408,3 +408,11 @@ Documento rsv05c-reservas-finales.md (fa2d25dbeaa51f43fb93a45775c9e9a278a72a51).
 ## RSV-05c.40–43 — Aprobación editorial
 
 Aprobadas expresamente c.40–43: trasladar cita Day y precisar postura; conservar Gordon/Rendsburg con corroboración indirecta; incorporar cita Musselman; retirar exclusivamente el apoyo y retorno Koops/Zarzal. Mantener Hess conforme a validación editorial previa. Consolidar 111 pares vigentes y traza del retirado, comprobar controles y cerrar RSV-05c si son satisfactorios; iniciar RSV-05d. Sin publicación.
+
+## RSV-05c.40–43 — Integración certificada y cierre definitivo de RSV-05c
+
+Ejecución [48124996316](https://github.com/alextorurdi/biblilu/actions/runs/48124996316), trabajo 147685492467, éxito de integración, auditoría, NAV-01, artefacto y commit. Candidato d15dfb065553a50400338b5706de0b95c81592d8. Artefacto 16197226290 sha256:e7c3f4d7795f6cf795324a6b96be25a48048a1ebf8ca5f48f433bed357837c5d. Tres fichas modificadas y un registro de retornos (Koops); 89 citas, 111 pares apoyo/retorno, 47 fuentes con acceso, 325 registros, 46 rutas, 99 P6, 177 pares entrantes y 209 retornos bíblicos, cero incidencias estructurales. Matriz final rsv05c-matriz-final.json cotejada contra inventario efectivo: 109 respaldos pertinentes de grados diversos, una validación editorial del responsable (Hess), una reserva indirecta aceptada (Gordon/Rendsburg), un par retirado con traza (Koops/Zarzal), cero reservas pendientes de decisión. No se certifica facsímil ni lectura íntegra de obras no recuperadas; reservas de lotes anteriores conservadas. Nefilim y gráficos preservados, catálogo APA intacto. RSV-05c cerrada definitivamente con reservas aceptadas. Sin publicación.
+
+## RSV-05d — Apertura
+
+Base certificada d15dfb065553a50400338b5706de0b95c81592d8. Inventariar referencias bíblicas y contrastar su pertinencia semántica con BES 2026 y, cuando proceda, texto hebreo; examinar 32 retornos sin entrante exacto sin tratarlos automáticamente como errores, conservar 99 retornos P6. Examinar remisiones, agrupaciones de rangos, distinción de menciones literales, explicaciones en notas y referencias de contexto; identificar propuestas de corrección y cobertura antes de modificar enlaces de escenas en RSV-05e. Preservar navegación, notas, 34 escenas/1533 versículos y decisiones editoriales previas. Sin publicación.
