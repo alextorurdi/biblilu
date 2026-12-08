@@ -1,6 +1,6 @@
 {
   "fase": "RO-07",
-  "estado": "certificado_pendiente_autorizacion",
+  "estado": "publicacion_autorizada_pendiente_verificacion",
   "base_publica": "f0b92cb11df4f7c1f194930348e2e06c5465b557",
   "candidato": "bd07e9ca4da9c334f6a09fe0f45f3875788c4d07",
   "metodo": "Reconstrucción independiente de RM en worktree inmutable, seguida de diff binario de docs entre commits certificados; cotejo de blobs y metadatos. data/objetos_revision.json permanece como fuente histórica.",
@@ -89,7 +89,7 @@
     "docs/assets/ro04-objetos/velo.webp"
   ],
   "eliminados": [],
-  "publicacion_autorizada": false,
+  "publicacion_autorizada": true,
   "archivos_base": 944,
   "archivos_candidato": 953,
   "archivos_modificados": 61,
@@ -142,5 +142,9 @@
     "capturas": 108,
     "capturas_inspeccionadas_individualmente": false,
     "artefacto": 16120160456
+  },
+  "autorizacion": {
+    "fecha": "2026-12-08",
+    "candidato_autorizado": "dff44141a07b5e2297996c863e84e809e58b9898"
   }
 }
