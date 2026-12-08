@@ -484,3 +484,11 @@ Base certificada 6ec7accc16b55187789ebb8cc10e3ed022921cc1. Documento rsv05e3-pro
 ## RSV-05e.3a–g — Aprobación editorial
 
 Aprobadas expresamente las siete propuestas. Integrar cinco enlaces en notas existentes y dos nuevas notas con retornos bibliográficos; conservar literal BES, notas preexistentes y navegación. Renumerar de modo reversible según PA-09a, con secuencia continua. Mantener RSV-05e.3 abierta para restantes notas. Sin publicación.
+
+## RSV-05e.3a–g — Integración certificada
+
+Ejecución [48180721886](https://github.com/alextorurdi/biblilu/actions/runs/48180721886), trabajo 147882628773, integración y NAV-01 satisfactorias; candidato 36181d6978c09735681d3d7b2aa57025921f81e9; artefacto 16225658624 sha256:8ed9a57a233a0d8e7f2771688e2aaacf53cf85efd7973157b513c2fe610a7aad. Cinco enlaces añadidos a notas existentes y dos nuevas notas (131 Tamarisco, 157 Lentejas), dos retornos bibliográficos nuevos al registro BDB; 262 notas, 263 llamadas, 130 notas antiguas renumeradas, equivalencia guardada en rsv05e3a-integracion.json. Actualización reversible de numeración y control de anclas internas; 190 entradas, 225 retornos ordinarios (35 sin entrada exacta), 0 entradas sin retorno, 101 P6, 111 pares ficha-fuente, 325 registros, 34 escenas/1533 versículos, 46 fichas, 0 incidencias estructurales. Literal BES, gráficos y texto de notas antiguas preservados. No se ha comprobado interacción visual de los nuevos enlaces en navegador; reservar para RSV-06 junto con sincronización de generadores. Enlaces externos antiguos por número de nota pueden verse afectados; conservar equivalencia. Sin publicación.
+
+## RSV-05e.3h–n — Segundo lote de propuestas
+
+Documento rsv05e3-segundo-lote.md: 13 pares nuevos de entrada/retorno ordinario contextual, todos sin entrada ni retorno exacto en el control certificado. Diferenciar Serpiente natural/sobrenatural, interpretaciones de Ángeles, referencias de Cordero, Oveja, León, Asno, Cabra y Olivo; criterios de no duplicación y no equiparación de genéricos. 203 entradas y 238 retornos previstos, 35 sin entrada exacta, 101 P6, 262 notas, ninguna nueva numeración. Pendiente aprobación explícita. Restan notas contextuales y control de cobertura final; e.3 abierta. Sin publicación.
