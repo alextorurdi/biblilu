@@ -21,7 +21,7 @@ def row(scene,ref,slug,needle,word,offset=None):
     y=x[:start]+new+x[end:]
     a,b=soup(x),soup(y);assert a.get_text()==b.get_text()
     el=[t for t in b.find(id=v).select('a[data-entry]') if t['data-entry']=='animales/'+slug and t.get_text()==soup(word).get_text()][0]
-    el.unwrap();assert a==b,(scene,ref)
+    el.unwrap();a.smooth();b.smooth();assert a==b,(scene,ref)
     p.write_text(y)
 # offsets derived from adjacent existing BES anchors (original quotation markers retained)
 row('2','3:18','centaurea','producirá espinos y ','espinos',20)
