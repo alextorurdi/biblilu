@@ -31,7 +31,13 @@ if navigation:manifest.update(navigation['sha256_sitio_modificado'])
 # RT-07 extends the historical manifests using the independently verified local edition.
 rt_manifest=ROOT/'editorial/rt-tribus/rt07-candidato.json'
 rm_manifest=ROOT/'editorial/rm-materiales/rm07-candidato.json'
-if rm_manifest.is_file():
+ro_manifest=ROOT/'editorial/ro-objetos/ro07-candidato.json'
+if ro_manifest.is_file():
+    ro=json.loads(ro_manifest.read_text())
+    assert ro['publicacion_autorizada'] and ro['certificacion']['resultado']=='success'
+    manifest={p.relative_to(ROOT/'docs').as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'docs').rglob('*') if p.is_file()}
+    assert len(manifest)==953
+elif rm_manifest.is_file():
     # The production workflow already verifies the independently rebuilt RM edition.
     rm=json.loads(rm_manifest.read_text())
     assert rm['publicacion_autorizada']
@@ -54,6 +60,7 @@ def fetch(path):
 sentinels=['index.html','genesis/index.html','genesis/1/index.html','genesis/24/index.html','genesis/25/index.html','genesis/50/index.html','assets/entries.json','bibliografia/index.html','apendices/objetos/brazalete/index.html','apendices/objetos/abrevadero/index.html']
 if rt_manifest.is_file():sentinels+=['assets/app.js','apendices/tribus/index.html','apendices/atlas-pueblos/index.html','genesis/10/index.html','genesis/39/index.html']
 if rm_manifest.is_file():sentinels+=['apendices/materiales/index.html','apendices/materiales/plata/index.html','apendices/materiales/sangre/index.html','assets/rm04-materiales/onice.png','genesis/27-41/index.html','genesis/37/index.html','genesis/47-27/index.html']
+if ro_manifest.is_file():sentinels+=['apendices/objetos/index.html','apendices/objetos/majano/index.html','assets/ro04-objetos/altar.webp','genesis/20/index.html','genesis/30-25/index.html','genesis/32/index.html']
 if visual:sentinels+=['assets/style.css','genesis/25-19/index.html']
 for attempt in range(24):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:r=list(pool.map(fetch,sentinels))
@@ -67,7 +74,7 @@ sample=images[::max(1,len(images)//32)]
 if rm_manifest.is_file():
     paths=sorted(k for k in manifest if k!='.nojekyll')
     sample=images
-    assert len(paths)==943
+    assert len(paths)==(952 if ro_manifest.is_file() else 943)
 else:
     paths=sorted(set(paths+sample))
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(fetch,paths))
@@ -141,7 +148,11 @@ with sync_playwright() as pw:
             page.goto(base+'genesis/24/index.html')
             page.locator('a[data-entry="'+id+'"]:visible').first.click()
             d=page.locator('#entry-dialog');d.wait_for(state='visible')
-            assert 'Características y usos' in d.inner_text() and 'Simbolismo' in d.inner_text(),id
+            if ro_manifest.is_file():
+                x=json.loads((ROOT/'editorial/ro-objetos/ro06-modelo-integrado.json').read_text())['model'][id]
+                assert d.locator('.object-title-secondary').inner_text()==x['transliteration']
+                assert d.locator('.dialog-text').all_inner_texts()==x['paragraphs']
+            else:assert 'Características y usos' in d.inner_text() and 'Simbolismo' in d.inner_text(),id
             d.locator('.close').click()
         page.goto(base+'genesis/1/index.html')
         page.locator('sup.fn-marker a[data-note]').first.click()
@@ -177,6 +188,50 @@ with sync_playwright() as pw:
                 page.keyboard.press('Escape');dlg.wait_for(state='hidden')
                 assert trigger.evaluate('(a)=>document.activeElement===a')
             print('RM PUBLICO NAVEGADOR',w,'27 fichas, 27 imágenes, 3 nuevos enlaces y modales',flush=True)
+        if ro_manifest.is_file():
+            from bs4 import BeautifulSoup
+            model=json.loads((ROOT/'editorial/ro-objetos/ro06-modelo-integrado.json').read_text())['model']
+            # Find actual visible links using the same ordered fallback as RO-07.
+            import re
+            real={}; fallback={}
+            for p in sorted((ROOT/'docs/genesis').glob('*/index.html')):
+                soup=BeautifulSoup(p.read_text(),'html.parser')
+                path=p.relative_to(ROOT/'docs').as_posix()
+                for a in soup.select('a[data-entry^="objetos/"]'):
+                    id=a['data-entry']
+                    fallback.setdefault(id,[]).append(path)
+                    if not a.find_parent(['details']) and not a.find_parent(id=re.compile(r'^fn-')):
+                        real.setdefault(id,path)
+            images_ro=0
+            for id,x in model.items():
+                paths_ro=list(dict.fromkeys(([real[id]] if id in real else [])+fallback.get(id,[])))
+                for path in paths_ro:
+                    page.goto(base+path+'?ro='+manifest[path][:16],wait_until='domcontentloaded')
+                    t=page.locator('a[data-entry="'+id+'"]:visible').first
+                    if t.count():break
+                else:raise AssertionError(('sin disparador real',id))
+                t.click();dlg=page.locator('#entry-dialog');dlg.wait_for(state='visible')
+                assert dlg.locator('#dialog-title').evaluate('(n)=>n.firstChild.textContent')==x['name'],id
+                assert dlg.locator('.object-title-secondary').inner_text()==x['transliteration'],id
+                assert dlg.locator('.dialog-text').all_inner_texts()==x['paragraphs'],id
+                assert dlg.locator('img,figure,.map-links,.genealogy-person-links').count()==0,id
+                assert dlg.evaluate('(d)=>d.scrollWidth<=d.clientWidth+2'),id
+                assert dlg.evaluate('(d)=>{let r=d.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1}'),id
+                dlg.locator('.close').click();dlg.wait_for(state='hidden')
+                assert t.evaluate('(a)=>document.activeElement===a'),id
+                t.click();dlg.wait_for(state='visible');page.keyboard.press('Escape');dlg.wait_for(state='hidden')
+                assert t.evaluate('(a)=>document.activeElement===a'),id
+                t.click();dlg.wait_for(state='visible');dlg.locator('a.button').click()
+                page.wait_for_url('**/apendices/'+id+'/index.html')
+                assert page.locator('h1 .object-title-secondary').inner_text()==x['transliteration'],id
+                assert page.locator('nav[aria-label="Principal"] a').count()==4,id
+                for im in page.locator('article figure img').all():
+                    im.scroll_into_view_if_needed();im.evaluate("(i)=>{i.loading='eager'}");im.evaluate("(i)=>i.decode()")
+                    assert im.evaluate("(i)=>i.complete&&i.naturalWidth>0"),id
+                    images_ro+=1
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),id
+            assert len(model)==36 and images_ro==38
+            print('RO PUBLICO NAVEGADOR',w,'36 fichas/modales, 38 imágenes, disparadores reales, cierre y foco',flush=True)
         assert not errors and not http,(errors,http)
         browser_report[str(w)]={'escenas':34,'versiculos':1533,'notas':260,'paginas':44,'errores_js':0,'errores_http':0,**({'numeracion':'1–260','llamadas':261} if correction else {})}
         if visual:browser_report[str(w)].update({'formato_notas':'uniforme','escenas_con_notas':33,'numeros_automaticos':0,'estilo':sigs[0]})
@@ -186,6 +241,7 @@ with sync_playwright() as pw:
             assert len(nav_rows)==34 and sum(len(x['links']) for x in nav_rows)==100
             browser_report[str(w)].update({'barras_flotantes':34,'enlaces_navegacion':100})
         if rm_manifest.is_file():browser_report[str(w)].update({'materiales_fichas':27,'materiales_imagenes':27,'materiales_modales_nuevos':3})
+        if ro_manifest.is_file():browser_report[str(w)].update({'objetos_fichas':36,'objetos_modales':36,'objetos_disparadores_reales':36,'objetos_imagenes':38})
         page.close()
     browser.close()
 (OUT/'navegador.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
