@@ -360,3 +360,7 @@ Propuestas ro06-propuestas.md (3b48fd1fbfa988a08f840bce69077802ef22afa3). 597 mo
 ## RO-06 — Aprobación editorial
 
 Aprobación expresa del 8 de diciembre de 2026 de RO-06a, RO-06b y RO-06c. Integrar exclusivamente el modelo aprobado: 36 introducciones y transliteraciones, cuerpo académico separado, dos menciones exactas, relaciones de Objetos y retornos externos autorizados, tratamiento modal compartido. RO-06d: controles estáticos y Chromium 320/390/1280, distinguir disparadores reales y fixtures, generar capturas. No modificar fichas completas, escenas ni bibliografía, no publicar. Cierre sujeto a resultados comprobados.
+
+## RO-06a–c — Integración efectiva y controles estáticos
+
+Candidato bd07e9ca4da9c334f6a09fe0f45f3875788c4d07, ejecución Actions 47949550139: pasos de integración, paridad de datos, RO-05f y sintaxis JS completados satisfactoriamente. Modelo ro06-modelo-integrado.json: 36 Objetos, 597 modales, 598 registros fuente y maestro; dos menciones exactas incorporadas en los tres conjuntos, 101 relaciones salientes, 106 apoyos, 34 disparadores directos identificados. Sin cambios en HTML de fichas, escenas o bibliografía. Incidencias técnicas: se preservó el CSS público específico PA-09 añadiendo solo regla modal en ambas copias; el comprobador RO-05f usa el href real de la nota en vez de deducirlo de la llamada repetida (nota 212). Ambos controles corregidos y superados. RO-06d continúa abierta mientras se comprueba Chromium a 320/390/1280 y sus capturas. No se publica.
