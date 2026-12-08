@@ -376,3 +376,11 @@ Documento rsv05c-cotejo-lote7.md (2a4eab95e90073841596c9948fbf6fe417a5a74b). Sei
 ## RSV-05c.27–31 — Aprobación editorial
 
 Aprobadas expresamente c.27–31: integrar las dos precisiones textuales y los nueve accesos aprobados, conservar las reservas de año Kitchener, alcance Bray y acceso Cornell/BirdLife. Verificar conservación de 88 citas, 112 pares y NAV-01. Sin publicación.
+
+## RSV-05c.27–31 — Integración certificada
+
+Primera ejecución 48113855078 detenida por coincidencia doble de cita Kitchener (narrativa y apoyo); se acotó al contexto narrativo, sin modificar apoyo. Segunda ejecución 48114105952 superó controles pero no pudo empujar candidato por avance de la rama; no se forzó escritura. Ejecución definitiva [48114150309](https://github.com/alextorurdi/biblilu/actions/runs/48114150309), trabajo 147646875110, éxito de integración, auditoría, NAV-01, artefacto y commit; candidato b148bca40fb9f287e7687ac962ce7c138f1fbf8a, artefacto 16190868993 sha256:0161fdb0666c31433b81d2417e7e2c6b0ff45374b8b012fadcac33075f2459d3. Dos fichas, cuatro registros y nueve accesos nuevos sin duplicados. 88 citas, 112 pares, 47 fuentes, 325 registros, 46 rutas, 99 P6, 177 pares entrantes y 209 retornos bíblicos preservados; cero incidencias estructurales. Reservas Kitchener (año interno 2016, edición 2017), Bray (alcance), Cornell/BirdLife (acceso limitado) conservadas. Sin publicación.
+
+## RSV-05c.32–36 — Octavo lote de propuestas
+
+Documento rsv05c-cotejo-lote8.md (1b94be4a885b8f439994f90d3fcc19b65c9ae1ae). Seis pares: c.32 Benítez/Mandrágora, manuscrito PDF pp. 3–4 inspeccionadas, cautela medicinal y etimológica confirmada; c.33 Sánchez-Pérez/Almendro, resumen Copenhague y metadatos/abstract indexados; c.34 Dong y McGovern/Vid, resumen institucional Milano-Bicocca y texto HTML PMC de McGovern, distinguir datación genética y arqueológica; c.35 FAO/Tamarisco, ficha técnica directamente recuperada; c.36 Noegel/Álamo, p. impresa 16 del PDF visualizada, juego de palabras explícito, precisar cita. Once accesos previstos y una etiqueta de cita, conservar 88 citas y 112 asociaciones. Propuestas pendientes de aprobación. Restan Angel/Walsh, Carlill, Day 2012, Hess, Ryken, Koops/Zarzal y Musselman/Tamarisco, reservas previas y consolidación matriz 112 pares. Sin integración de propuestas ni publicación.
