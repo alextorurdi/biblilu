@@ -55,11 +55,17 @@ records=[
 (Y,'Yadin-Israel, A. (2023). *Temptation transformed: The story of how the forbidden fruit became an apple*. University of Chicago Press. https://doi.org/10.7208/chicago/9780226822129.001.0001','Yadin-Israel, 2023',['https://doi.org/10.7208/chicago/9780226822129.001.0001'])]
 j=json.loads(J.read_text());ids={x['id'] for x in j['entries']};assert len(ids)==len(j['entries'])==302
 for i,apa,label,urls in records:
+    if i==L:
+        existing=next(x for x in j['entries'] if x['id']==L)
+        assert existing['apa']==apa
+        if 'Seres Vivos' not in existing['categories']:existing['categories'].append('Seres Vivos')
+        continue
     assert i not in ids
     j['entries'].append(dict(id=i,apa=apa,categories=['Estudios bíblicos','Seres Vivos'],legacy=None,legacy_aliases=[],enlaces_fuente=urls,fuente_editorial='RSV-03b aprobado',citation_label=label))
-j['total']=len(j['entries']);assert j['total']==305;J.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+j['total']=len(j['entries']);assert j['total']==304;J.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
 s=B.read_text().replace(oldname,name);assert len(soup(s).select('article.bib-item'))==302
 for i,apa,label,urls in records:
+    if i==L:continue
     escaped=re.sub(r'\*([^*]+)\*',r'<em>\1</em>',html.escape(apa))
     url=urls[0];link=f'<a class="bib-external" href="{url}" rel="noopener noreferrer" target="_blank">{url if url in escaped else "Fuente bibliográfica"}</a>'
     escaped=escaped.replace(url,link) if url in escaped else escaped+' '+link
@@ -69,11 +75,13 @@ for i,apa,label,urls in records:
     start=re.search(r'<article\b[^>]*\bid="'+re.escape(target['id'])+r'"[^>]*>',s).start()
     s=s[:start]+card+s[start:]
 # Existing sources must already contain reciprocal returns, or add one without disturbing existing uses.
-for i in [G,D13,REY]:
+for i in [G,D13,REY,L]:
     m=re.search(r'<article\b[^>]*\bid="'+re.escape(i)+r'"[^>]*>.*?</article>',s,re.S);assert m
-    card=m[0];dest='../apendices/animales/'+K+'/index.html'
+    card=m[0];slug=V if i==L else K;dest='../apendices/animales/'+slug+'/index.html'
+    if i==L:card=card.replace('data-categories="Estudios bíblicos|Objetos"','data-categories="Estudios bíblicos|Objetos|Seres Vivos"')
+    s=s[:m.start()]+card+s[m.end():];m=re.search(r'<article\b[^>]*\bid="'+re.escape(i)+r'"[^>]*>.*?</article>',s,re.S);assert m
     if not soup(card).select_one(f'a[href="{dest}"]'):
-        c=soup(card);det=c.select_one('.bib-uses');li=f'<li><a href="{dest}">{name}</a></li>'
+        c=soup(card);det=c.select_one('.bib-uses');li=f'<li><a href="{dest}">{names[slug]}</a></li>'
         if det:
             cnt=len(det.select('li'))+1;summary=det.summary.get_text(strip=True)
             new_summary=re.sub(r'\d+(?=\s*(?:referencia[s]?)?$)',str(cnt),summary)
@@ -81,8 +89,8 @@ for i in [G,D13,REY]:
             card=card.replace(str(det.summary),f'<summary>{new_summary}</summary>').replace('</ul></details>',li+'</ul></details>')
         else:card=card.replace('</article>',f'<details class="bib-uses"><summary>Fichas relacionadas · 1</summary><ul>{li}</ul></details></article>')
         s=s[:m.start()]+card+s[m.end():]
-s=rep(s,'<strong>302</strong> referencias','<strong>305</strong> referencias');s=rep(s,'>302 referencias</p>','>305 referencias</p>');B.write_text(s)
-final=soup(s);assert len(final.select('article.bib-item'))==305;assert {a['id'] for a in final.select('article.bib-item')}=={a['id'] for a in j['entries']}
+s=rep(s,'<strong>302</strong> referencias','<strong>304</strong> referencias');s=rep(s,'>302 referencias</p>','>304 referencias</p>');B.write_text(s)
+final=soup(s);assert len(final.select('article.bib-item'))==304;assert {a['id'] for a in final.select('article.bib-item')}=={a['id'] for a in j['entries']}
 for slug,refs in items.items():
     p=A/slug/'index.html';doc=soup(p.read_text())
     for i,label in refs:
@@ -93,4 +101,4 @@ for slug,refs in items.items():
         if '://' in href:continue
         rel,_,frag=href.partition('#');dest=(p.parent/rel).resolve();assert dest.is_file(),href
         if frag:assert soup(dest.read_text()).find(id=frag),href
-print('RSV03B',json.dumps({'fichas_academicas':2,'presentacion_actualizada':renamed,'nuevas_fuentes':3,'catalogo':305,'asociaciones_bibliograficas':7,'retornos_comprobados':7,'enlaces_validos':True,'ruta_preservada':True},ensure_ascii=False),flush=True)
+print('RSV03B',json.dumps({'fichas_academicas':2,'presentacion_actualizada':renamed,'nuevas_fuentes':2,'fuente_reutilizada':L,'catalogo':304,'asociaciones_bibliograficas':7,'retornos_comprobados':7,'enlaces_validos':True,'ruta_preservada':True},ensure_ascii=False),flush=True)
