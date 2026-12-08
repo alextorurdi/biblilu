@@ -564,3 +564,11 @@ Matriz rsv05e4d-matriz.json y propuestas rsv05e4d-propuestas.md. Cotejo de 30 pa
 ## RSV-05e.4d.1–4 — Aprobación editorial
 
 Aprobadas expresamente las cuatro decisiones. Conservar enlaces y referencias genéricas, ampliar Etimología de Trigo e incorporar cinco accesos BDB. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.4d — Cierre definitivo
+
+Ejecución [48189027204](https://github.com/alextorurdi/biblilu/actions/runs/48189027204), trabajo 147911654586, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato f253c5a0e104b6ebb961e76203d6fbe6d84703a3; artefacto 16230601431 sha256:13a029d60106008f6cbca1021d21c26167202fba088745890707117dc1d2c14d. Ampliación etimológica de Trigo y cinco accesos BDB, 97 citas en texto, 222 entradas, 254 retornos, 32 sin entrada exacta, cero entradas sin retorno, 106 P6, 111 pares ficha-fuente, 325 registros. Escenas intactas, 262 notas/263 llamadas, 46 fichas, 34 escenas/1533 versículos, cero incidencias estructurales. RSV-05e.4d cerrada. Sin publicación.
+
+## RSV-05e.4e — Consolidación y controles integrales
+
+Contraste de las cuatro matrices aprobadas e.4a–d con inventario y auditorías certificadas, rsv05e4e-control-final.json. 147 pares únicos/160 ocurrencias: 39 enlaces conservados, 92 pares conservados sin enlace, 14 altas y dos retiradas; 53 pares enlazados y 94 sin enlace específico al final, cero discrepancias. Casos adicionales 29:7 (incluido en inventario de Oveja), 31:41 y 37:14 sin nuevas entradas. Exactitud de diferencias de entradas y P6, conservación de notas, escenas inventariadas, relaciones, reservas, apartados, fuentes y gráficos. Once accesos BDB presentes en catálogo y biblioteca. Cuatro fichas y once escenas modificadas por las integraciones aprobadas. 35→32 retornos sin entrada exacta: cuatro reciprocidades recuperadas y una referencia contextual reclasificada (Gn 40:19); no implican errores automáticos. Todos los controles de consolidación satisfactorios. RSV-05e.4e y RSV-05e.4 cerradas definitivamente, dentro del alcance de las cuatro categorías aprobadas. Siguiente RSV-05e.5: referentes contextuales y menciones fuera del inventario, incluidos Gn 30:40, 49:6, 48:16 y 49:22, y clasificación de retornos sin entrada exacta. Generadores y controles visuales pendientes de RSV-06. Sin publicación.
