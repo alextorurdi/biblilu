@@ -1,0 +1,51 @@
+name: RSV-03c.4–7 · Ganado y remisiones
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv03c2-academica.yml','scripts/apply_rsv03c2.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/apply_rsv03c2.py
+      - run: python scripts/normalize_navigation.py --check
+      - name: Control integral de RSV-03c
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import subprocess,json
+          base='ee855d89d537821929127e126663360a37866297'
+          a=Path('docs/apendices/animales')
+          names=['asno','caballo','camello','cabra','oveja','ganado-bovino','burro','carnero','cordero','becerro','vaca']
+          allp6=0
+          for n in names:
+              p=a/n/'index.html';s=BeautifulSoup(p.read_text(),'html.parser');old=BeautifulSoup(subprocess.check_output(['git','show',base+':'+str(p)]),'html.parser')
+              assert [str(x) for x in s.select('details.p6-backlinks')]==[str(x) for x in old.select('details.p6-backlinks')],n
+              assert {x['href'] for x in old.select('a[href]')}<={x['href'] for x in s.select('a[href]')},n
+              allp6+=len(s.select('[data-p6-backref]'))
+              if n in names[:6]:assert len(s.find_all('h2',string='Características y usos'))==1,n
+          assert allp6==78,allp6
+          assert len(BeautifulSoup((a/'index.html').read_text(),'html.parser').select('a.entry-row.animales'))==46
+          assert len(json.loads(Path('data/bibliography_apa7.json').read_text())['entries'])==312
+          print('RSV03C FINAL',json.dumps({'fichas':6,'remisiones':5,'retornos_p6':allp6,'catalogo':312,'rutas_indice':46}))
+          PY
+      - name: Integrar exclusivamente el lote aprobado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rsv-seres-vivos
+          git config user.name "BIBLILU editorial"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/apendices/animales docs/bibliografia/index.html data/bibliography_apa7.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 10
+          git commit -m "RSV-03c.4–7: integrar ganado y remisiones aprobados"
+          git push origin HEAD:revision-rsv-seres-vivos
