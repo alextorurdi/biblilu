@@ -372,3 +372,7 @@ Ejecución [48097294783](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-05c.27–31 — Séptimo lote de propuestas
 
 Documento rsv05c-cotejo-lote7.md (2a4eab95e90073841596c9948fbf6fe417a5a74b). Seis pares: c.27 Kitchener PDF pp. 2 y 72 visualizadas; conservar año editorial 2017 frente a cita recomendada interna 2016, taxonomía confirmada y añadir página. c.28 Bray PDF pruebas pp. 1 y 4 visualizadas; delimitar muestras Arabia Saudí y carácter provisional de subespecie. c.29 Biton texto HTML editorial, conservar cautela. c.30 Cornell dos fichas, extractos indexados y página general de paloma; apertura directa Life History no recuperada. c.31 BirdLife evaluación 2019 indexada, ficha dinámica parcialmente recuperada; conservar categoría fechada, no certificar actualidad ni acceso completo. Dos cambios textuales, nueve accesos previstos y cero asociaciones/citas nuevas. Pendientes aprobación, restantes fuentes especializadas y reservas previas; no integración ni publicación.
+
+## RSV-05c.27–31 — Aprobación editorial
+
+Aprobadas expresamente c.27–31: integrar las dos precisiones textuales y los nueve accesos aprobados, conservar las reservas de año Kitchener, alcance Bray y acceso Cornell/BirdLife. Verificar conservación de 88 citas, 112 pares y NAV-01. Sin publicación.
