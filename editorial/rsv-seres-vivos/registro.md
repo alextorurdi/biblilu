@@ -54,3 +54,11 @@ El editor indica continuar tras los controles. Ejecución [48005577390](https://
 ## RSV-02 — Apertura
 
 Revisión estructural de 36 fichas principales y 10 remisiones. Normalizar encabezados secundarios según modelo aprobado, conservar términos originales y descriptores; inventariar los apartados de referencias suplementarias, 99 retornos P6 y relaciones existentes. Proponer tratamiento de las ausencias de Identificación y Simbolismo, Fuentes citadas y Características y usos según naturaleza de cada entrada, sin introducir afirmaciones académicas nuevas hasta aprobación. Mantener rutas, fuentes y enlaces aprobados. Sin publicación.
+
+## RSV-02a — Encabezados integrados
+
+Ejecución [48006123419](https://github.com/alextorurdi/biblilu/actions/runs/48006123419), trabajo 147272650573, éxito. Candidato 0fa8a31e: 44 fichas modificadas exclusivamente en h1, diez títulos secundarios nuevos y 34 normalizados, texto restante idéntico byte a byte; Almendra y Serpiente sobrenatural intactas. Artefacto 16143501499 contiene los 44 cambios antes/después. Sin cambio filológico, escenas, datos ni publicación. Certificación visual conjunta reservada a RSV-02e.
+
+## RSV-02b–d — Propuestas pendientes de aprobación
+
+Documento rsv02-propuestas.md (fb3353e7e26cd9b4aa9bb4de382cfb6c280fdb37). Propuestas RSV-02b.1–4: integrar 21 Menciones bíblicas, diez Referencias adicionales (ocho fichas y dos remisiones), En la lectura disponible de Carnero, 99 retornos P6 (85 en 18 fichas principales y 14 en Carnero/Vaca); preservar destinos, atributos y referencias propias. RSV-02c.1–4: unificar Fuentes citadas y Bibliografía de apoyo en Álamo y Mandrágora; remitir a RSV-03 redacciones de Identificación, Simbolismo y Características y usos con pertinencia documentada. RSV-02d.1–2: ordenar las ocho secciones de relacionadas y conservar remisiones hasta revisión semántica. No se han integrado estos cambios: requieren aprobación expresa. RSV-02e pendiente. Sin publicación.
