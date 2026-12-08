@@ -324,3 +324,7 @@ Ejecución [48075607438](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-05c.3–6 — Segundo lote de propuestas
 
 Documento rsv05c-cotejo-lote2.md (65c2947b351cb1d664b4114694f0fd70b6b0f9ee). c.3 León: autoría Nicholson et al. (2025) confirmada por cita recomendada de reproducción HTML y GBIF indexado, DOI canónico no recuperado; citar distribución actual sin afirmar evaluación más reciente. c.4 Ciervo: título hebreo 2009 y resumen institucional cotejados, JSTOR sin texto; PDF 2010 recuperado y pp. 2, 13, 19, 21 examinadas visualmente; se trata de versión posterior del estudio 2009, precisar alternativas taxonómicas y añadir accesos. c.5 Cuervo: pasaje corroborado por transcripción y autor específico Keil, mantener referencia de colección y reserva de impresión exacta. c.6 Day: año 2013 confirmado en preliminares/editorial y argumento de Serpiente en adaptación del autor; conservar reserva de merismo Day/Gordon-Rendsburg por no acceso a páginas pertinentes. Cuatro propuestas pendientes de aprobación; citas previstas 75→77, asociaciones sin cambios. Cotejo integral aún abierto; no se ha verificado exhaustivamente la totalidad de 47 fuentes/112 asociaciones. Sin publicación.
+
+## RSV-05c.3–6 — Aprobación editorial
+
+Aprobadas expresamente RSV-05c.3, c.4, c.5 y c.6. Integrar únicamente las precisiones aprobadas y sus accesos, conservar reservas documentales pendientes, verificar 77 citas y 112 asociaciones sin cambios, y continuar el cotejo. Sin publicación.
