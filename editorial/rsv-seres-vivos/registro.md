@@ -364,3 +364,11 @@ Ejecución [48095360619](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-05c.22–26 — Aprobación editorial y matriz BDB
 
 Aprobadas expresamente c.22–26. Matriz de los 30 pares restantes y textos de integración en rsv05c-cotejo-lote6.md (61eff9c5b4e663a626887bcac52381f00fbcce99). Cotejo electrónico de 36/36 asociaciones BDB (6 anteriores + 30 actuales); conservar reserva de facsímil y defectos de transcripción H6510, H6501, H1469. Integrar siete fichas y accesos al registro único BDB, mantener apoyos y retornos; tres citas adicionales previstas. No cambiar BES ni publicar.
+
+## RSV-05c.22–26 — Integración certificada y cierre del cotejo BDB
+
+Ejecución [48097294783](https://github.com/alextorurdi/biblilu/actions/runs/48097294783), trabajo 147586792729, éxito; NAV-01 satisfactorio, candidato 014203ad0a95dacaae13819da6556327b6c52ba1. Artefacto 16185220784 sha256:3cf5114fe5197640269d8c026f4afa11b17b12ba17f99af54a8bf2916da66cd2. Siete fichas modificadas, un registro BDB y 46 accesos nuevos sin duplicados preexistentes; 88 citas (+3), 112 asociaciones, 47 fuentes, 325 registros, 46 rutas, 99 P6, 177 pares entrantes y 209 retornos bíblicos preservados, 0 incidencias estructurales. BDB 36/36 pares cotejados con transcripciones, no facsímil; matriz en lote6 y reservas H6510/H6501/H1469. Cierre del cotejo lexicográfico BDB con reservas documentadas, no de RSV-05c. Sin publicación.
+
+## RSV-05c.27–31 — Séptimo lote de propuestas
+
+Documento rsv05c-cotejo-lote7.md (2a4eab95e90073841596c9948fbf6fe417a5a74b). Seis pares: c.27 Kitchener PDF pp. 2 y 72 visualizadas; conservar año editorial 2017 frente a cita recomendada interna 2016, taxonomía confirmada y añadir página. c.28 Bray PDF pruebas pp. 1 y 4 visualizadas; delimitar muestras Arabia Saudí y carácter provisional de subespecie. c.29 Biton texto HTML editorial, conservar cautela. c.30 Cornell dos fichas, extractos indexados y página general de paloma; apertura directa Life History no recuperada. c.31 BirdLife evaluación 2019 indexada, ficha dinámica parcialmente recuperada; conservar categoría fechada, no certificar actualidad ni acceso completo. Dos cambios textuales, nueve accesos previstos y cero asociaciones/citas nuevas. Pendientes aprobación, restantes fuentes especializadas y reservas previas; no integración ni publicación.
