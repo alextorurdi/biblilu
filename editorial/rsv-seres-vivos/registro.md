@@ -190,3 +190,7 @@ Documento rsv03f2-propuestas.md (8e56fb5d5966db8dfe6a349c0df702de512c5c93). f.5 
 ## RSV-03f.5–7 — Aprobación editorial
 
 Aprobadas RSV-03f.5–7 y las dos incorporaciones bibliográficas el 08/12/2026. Integrar Trigo, Vid y Viña, eliminar residuos editoriales autorizados y conservar rutas, referencias, P6 y figuras. Cierre condicionado a controles del lote completo; abrir RSV-03g. Sin publicación.
+
+## RSV-03f — Integración final y cierre
+
+Ejecución [48029727454](https://github.com/alextorurdi/biblilu/actions/runs/48029727454), trabajo 147351331614, integración y controles superados. Candidato b90423ce: exactamente cinco archivos modificados, dos fichas, una remisión, catálogo y bibliografía HTML. Dos nuevos registros, seis asociaciones comprobadas, 325 referencias. Dong 2023 autoría cotejada en KIT y ScienceOpen (primeros 19 y último autor), McGovern 2017 autoría completa de 18 autores cotejada en York. Cuatro P6 intactos en este grupo. Control integral respecto a base anterior a RSV-03f: seis principales con Características y usos, dos remisiones, seis retornos intactos, figuras y destinos previos conservados, 46 rutas, ausencia de residuos de borrador en Trigo. NAV-01 681 páginas, cero cambios y errores. Reservas de lectura íntegra, revisión visual individual, normalización pendiente RSV-05 y sincronización modal RSV-06 conservadas. RSV-03f cerrada; abrir RSV-03g, auditoría integral de 36 principales y diez remisiones. Sin publicación.
