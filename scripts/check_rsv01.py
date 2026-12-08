@@ -25,7 +25,7 @@ for k,row in b.items():
     p=P.parent/k;assert p.is_file()
     ficha=soup(p.read_text())
     body=ficha.select_one('.entry-body.animales')
-    alias=body.find('a') if body.get_text(strip=True).startswith('Ver ') and not body.find('h2') else None
+    alias=body.find('a') if body.get_text(' ',strip=True).startswith('Ver ') and not body.find('h2') else None
     labels=[x.get_text(strip=True) for x in row.select('.living-index-original') if x.get_text(strip=True).startswith('· Ver ')]
     if alias:assert len(labels)==1 and labels[0]=='· Ver '+alias.get_text(strip=True),k
     else:assert not labels,k
