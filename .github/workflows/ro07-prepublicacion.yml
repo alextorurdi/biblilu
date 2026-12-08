@@ -1,0 +1,41 @@
+name: RO-07 · Reconstrucción y certificación de prepublicación
+on:
+  push:
+    branches: [revision-ro-objetos]
+    paths: ['.github/workflows/ro07-prepublicacion.yml','scripts/stage_genesis_ro.py','scripts/check_ro07.py','scripts/check_ro07_preservation.py','scripts/check_ro07_visual.py','scripts/build.py']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.51.0 beautifulsoup4
+      - name: Reconstrucción independiente y comparación
+        run: python scripts/build.py --check
+      - name: Reconstrucción ordinaria y comparación de blobs
+        run: |
+          python scripts/build.py
+          git diff --exit-code -- docs
+      - run: python scripts/normalize_navigation.py --check
+      - run: python scripts/check_ro07.py
+      - run: python scripts/check_ro07_preservation.py
+      - run: python scripts/check_ro05f_objetos.py
+      - run: python -c "import sys; sys.path.insert(0,'scripts'); from apply_ro06 import static; static()"
+      - run: node --check assets/app.js
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_ro07_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ro07-prepublicacion
+          path: |
+            build/ro07-control/
+            build/ro06-control/static.json
+            editorial/ro-objetos/ro07-candidato.json
