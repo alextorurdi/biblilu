@@ -106,3 +106,7 @@ Documento rsv03c-propuestas.md (60749541c87bbcd25d0b76fae2fc7d15be6b9b93). RSV-0
 ## RSV-03c.1–3 — Aprobación editorial
 
 Aprobadas RSV-03c.1–3 y cinco fuentes propuestas el 08/12/2026. Integrar Asno, Caballo y Camello; conservar Burro como remisión. Normalizar autorías APA7 y corregir identificadores bibliográficos según metadatos de los artículos. No cambiar escenas, imágenes, modales ni rutas. Controles previos a integración en rama. Continuar con ganado de producción.
+
+## RSV-03c.1–3 — Integración certificada
+
+Ejecución [48013223610](https://github.com/alextorurdi/biblilu/actions/runs/48013223610), trabajo 147295943813, éxito. Candidato c98e0bc0: cinco archivos modificados (Asno, Caballo, Camello, catálogo APA7 y bibliografía HTML). Cinco fuentes nuevas y cinco retornos comprobados; catálogo 309 registros. Autorías APA7 verificadas mediante metadatos de editor/repositorios académicos (más de 20 autores: primeros 19, puntos suspensivos y último autor). Corregido DOI del artículo de Almathen: 10.1073/pnas.1519508113, 113(24), 6707–6712; el PMID 27162355 correspondía a otro registro y no se conserva. 23 retornos P6 intactos, enlaces y fragmentos válidos, h1 y figuras preservadas; NAV-01 681 páginas, cero cambios y errores. Burro permanece como remisión. Reservas de acceso al texto íntegro conservadas, sincronización de modales reservada RSV-06. RSV-03c.1–3 integradas; RSV-03c sigue abierta para ganado y remisiones. Sin publicación.
