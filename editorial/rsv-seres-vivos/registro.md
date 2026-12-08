@@ -456,3 +456,11 @@ Matriz rsv05e1-matriz.json (f6520c56d9544e9cfb308c49a610293c36b34545), propuesta
 ## RSV-05e.1a–j — Aprobación editorial
 
 Aprobadas expresamente las diez decisiones. Integrar 17 redirecciones, precisión Cordero y accesos BDB, retornos y trazabilidad P6; conservar texto BES, notas y demás enlaces. Matorral/Arbustos y Pichón se trasladan a e.2. Sin publicación.
+
+## RSV-05e.1a–j — Integración certificada y cierre de RSV-05e.1
+
+Ejecución [48177718275](https://github.com/alextorurdi/biblilu/actions/runs/48177718275), trabajo 147872097723, éxito de integración, auditoría, NAV-01, artefacto y commit. Candidato 447e1f3e9696fb012a0a54cc26d0c3b59aaedc85; artefacto 16224188615 sha256:d5bb98edc69d327eb512103e83686a25fd9f400cc9ca19e0309e8ab0b5074b61. 17 redirecciones en 16 grupos de nueve escenas, 79 ocurrencias conservadas, cinco fichas modificadas, un registro BDB ampliado con H3535 y una cita Cordero nueva. Comparación DOM de escenas: solo href/data-entry aprobados, literal BES y notas intactos. 178 pares entrantes, 223 retornos (45 sin entrada exacta), cero entradas sin retorno; 100 P6 con tres traslados trazables y uno nuevo (véase rsv05e1-integracion.json). 111 pares bibliográficos, 90 citas, 47 fuentes, 325 registros, 46 fichas, 34 escenas, 1533 versículos, 30 relaciones bidireccionales, cero incidencias estructurales. Sincronizar datos generadores/modales en RSV-06; no regenerar indiscriminadamente. RSV-05e.1 cerrada. Sin publicación.
+
+## RSV-05e.2 — Apertura
+
+Revisar menciones explícitas sin enlace: Espino, Pichón, Arbustos y otras menciones inequívocas; distinguir de términos genéricos, notas explicativas y referentes contextuales reservados a e.3–5. Base certificada 447e1f3e9696fb012a0a54cc26d0c3b59aaedc85. Propuestas antes de cambios de escenas/fichas. Sin publicación.
