@@ -424,3 +424,7 @@ Documento rsv05d-inventario-inicial.md (c0e476e3a3c91a6a5bbb489e43748ee88a84d3a8
 ## RSV-05d.1–4 — Aprobación editorial
 
 Aprobadas expresamente d.1–4: seis relaciones nuevas, preservar los 32 retornos contextuales y trasladar las decisiones de cobertura BES a e. Integrar exclusivamente lo aprobado, mantener bibliografía y escenas; continuar d con las tres relaciones restantes y referencias sin ancla. Sin publicación.
+
+## RSV-05d.1–4 — Integración certificada
+
+Ejecución [48173911105](https://github.com/alextorurdi/biblilu/actions/runs/48173911105), trabajo 147858746850, éxito de integración, auditoría, NAV-01, artefacto y commit. Candidato 2c7917a8a40921c2f77a9c76f34966aec0297e74; artefacto 16223348154 sha256:1a3d1aff2126a5b02164d59425fab69626c3898f258fb2f78dc50e2b66748bcd. Seis fichas y seis relaciones nuevas (48 salientes, 13 entrantes externos); 1057 enlaces internos, 328 destinos distintos. Preservados 111 pares bibliográficos, 47 fuentes, 325 registros, 89 citas, 99 retornos P6, 177 pares entrantes y 209 retornos bíblicos (32 sin entrante exacto), 46 rutas, escenas e imágenes; cero incidencias estructurales. Sin publicación.
