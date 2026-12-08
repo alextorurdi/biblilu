@@ -118,3 +118,7 @@ Documento rsv03c2-propuestas.md (bb9f5d6348b8c0bbbfb0ca4fb819dcc587122faf). c.4 
 ## RSV-03c.4–7 — Aprobación editorial
 
 Aprobadas RSV-03c.4–7 y sus incorporaciones bibliográficas el 08/12/2026. Integrar Cabra, Oveja, Ganado Bovino y cuatro remisiones de sexo/edad, con normalización de ʾayil, preservación de destinos y P6. Cierre condicionado a controles del lote completo; continuar con RSV-03d. Sin publicación.
+
+## RSV-03c — Integración final y cierre
+
+Ejecución [48016166114](https://github.com/alextorurdi/biblilu/actions/runs/48016166114), trabajo 147305628575, éxito. Candidato 7ec79c1d: diez archivos modificados, tres fichas principales, cuatro remisiones, índice, catálogo y bibliografía HTML. Tres nuevos registros y diez asociaciones/retornos comprobados, catálogo 312; autorías Daly 2018/2025 según metadatos de repositorios York/Cardiff y Bollongino 2012 según metadatos y texto disponible; BDB reutilizado. 55 retornos P6 intactos en este grupo. Control integral respecto de la base anterior a RSV-03c: seis fichas con Características y usos, cinco remisiones, 78 retornos P6 idénticos, destinos anteriores conservados, 46 rutas del índice. NAV-01 681 páginas, cero cambios y errores. Conservadas las reservas de lectura completa; sin revisión visual individual, escenas, imágenes ni modales. RSV-03c cerrada definitivamente; abrir RSV-03d fauna silvestre. Sin publicación.
