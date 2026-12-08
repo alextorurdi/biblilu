@@ -1,0 +1,35 @@
+name: RSV-04c.1 · Optimización de fotografías locales
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv04c1-locales.yml','scripts/apply_rsv04c1.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 Pillow==11.3.0
+      - run: python scripts/apply_rsv04c1.py
+      - run: python scripts/normalize_navigation.py --check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rsv04c1-comparativa
+          path: build/rsv04c1/
+      - name: Integrar exclusivamente el lote aprobado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rsv-seres-vivos
+          git config user.name "BIBLILU editorial"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/apendices/animales docs/assets/rsv04/animales editorial/rsv-seres-vivos/rsv04c1-manifiesto.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 22
+          test "$(git diff --cached --diff-filter=D --name-only | wc -l)" -eq 0
+          git commit -m "RSV-04c.1: optimizar once fotografías locales aprobadas"
+          git push origin HEAD:revision-rsv-seres-vivos
