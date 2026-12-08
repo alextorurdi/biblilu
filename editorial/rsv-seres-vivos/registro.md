@@ -528,3 +528,11 @@ Cotejados los 24 pares del inventario con BDB H5775, H5861, H6833 y concordancia
 ## RSV-05e.4a.1–4 — Aprobación editorial
 
 Aprobadas expresamente las cuatro decisiones. Integrar retiradas P6, referencia contextual Gn 40:19, redacción y accesos BDB aprobados. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.4a — Cierre definitivo
+
+Ejecución [48186203658](https://github.com/alextorurdi/biblilu/actions/runs/48186203658), trabajo 147901788119, éxito de integración, auditoría, NAV-01, artefacto y commit; candidato 1862850c77ff94f960e117c1e47d5f46493a4708; artefacto 16229885386 sha256:ae41d012970ba953d4c98a73723938960ddf6755deead7aca1f93e71e9bfff54. Retiradas trazables P6 Gn 40:17/19, un retorno ordinario contextual 40:19; ficha y accesos H5775/H6833 incorporados. 208 entradas, 244 retornos, 36 sin entrada exacta, cero entradas sin retorno, 99 P6, 93 citas, 111 pares bibliográficos, 325 registros, 46 fichas, 34 escenas/1533 versículos, 262 notas/263 llamadas, cero incidencias estructurales. Literal BES, gráficos, navegación y notas conservados. RSV-05e.4a cerrada. Sin publicación; generadores y controles visuales a RSV-06.
+
+## RSV-05e.4b — Cotejo y propuestas
+
+Matriz rsv05e4b-matriz.json, propuestas rsv05e4b-propuestas.md. 45 pares (47 ocurrencias), 29 sin enlace bovino, tres existentes conservados y 13 enlaces propuestos (seis en Gn 1–24, siete en Gn 25–50), cuatro retornos exactos ya existentes, nueve nuevos, siete P6. Cotejo léxico con concordancias H1241/H4735/H929/H6629/H7794/H6499 y casos interlineales particulares. Distinguir palabra de par de versículo en 46:32 y 47:17. Precisar ficha y accesos BDB H4735/H929/H6499. Previsión 221 entradas, 253 retornos, 32 sin entrada exacta, 106 P6, 95 citas, cero entradas sin retorno; mantener 111 pares ficha-fuente y 325 registros. Gn 49:6 a e.5; ganado menor a e.4c. Pendiente aprobación explícita; sin modificación de escenas/fichas ni publicación.
