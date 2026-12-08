@@ -46,3 +46,11 @@ Normalizar índice con las 46 rutas y los atributos data-search existentes, inco
 ## RSV-01 — Incidencia de formato corregida
 
 Ejecución 48005377563 falló antes de Chromium al detectar 41 transliteraciones en cursiva en vez de 44: Carnero, Matorral y Palomino conservaban paréntesis sin etiqueta em, a diferencia de las restantes. Corrección exclusiva de formato en 9642c64f6d0030e94c46b2a172d97aef2ff4db52: conservar ayil, sebak y ben yonah sin cambio filológico. Nueva ejecución [48005577390](https://github.com/alextorurdi/biblilu/actions/runs/48005577390), pendiente de resultados. No se modifican fichas ni se publica.
+
+## RSV-01 — Cierre definitivo
+
+El editor indica continuar tras los controles. Ejecución [48005577390](https://github.com/alextorurdi/biblilu/actions/runs/48005577390), trabajo 147270874555, éxito. Candidato de índice 9642c64f6d0030e94c46b2a172d97aef2ff4db52. A 320/390/1280 px: 46 entradas, 44 transliteraciones, 46 iconos, diez remisiones, ocho búsquedas y seis accesos por resolución, cuatro enlaces superiores, cero errores JS o desbordamientos. Rutas y atributos de búsqueda intactos. Artefacto 16143446296, tres capturas generadas sin inspección individual. Comparación posterior: solo registro editorial modificado. RSV-01 cerrada definitivamente; no se publica.
+
+## RSV-02 — Apertura
+
+Revisión estructural de 36 fichas principales y 10 remisiones. Normalizar encabezados secundarios según modelo aprobado, conservar términos originales y descriptores; inventariar los apartados de referencias suplementarias, 99 retornos P6 y relaciones existentes. Proponer tratamiento de las ausencias de Identificación y Simbolismo, Fuentes citadas y Características y usos según naturaleza de cada entrada, sin introducir afirmaciones académicas nuevas hasta aprobación. Mantener rutas, fuentes y enlaces aprobados. Sin publicación.
