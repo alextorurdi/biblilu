@@ -540,3 +540,11 @@ Matriz rsv05e4b-matriz.json, propuestas rsv05e4b-propuestas.md. 45 pares (47 ocu
 ## RSV-05e.4b.1–5 — Aprobación editorial
 
 Aprobadas expresamente las cinco decisiones; integrar trece enlaces, nueve pares nuevos de retorno, siete P6, definición y etimología y tres accesos BDB. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.4b — Cierre definitivo
+
+Ejecución [48187262196](https://github.com/alextorurdi/biblilu/actions/runs/48187262196), trabajo 147905519344, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato 49b943bb99d2554d80cf3011c8cdb35e5b19864e; artefacto 16229388704 sha256:253813ff01ad1018810aa9e781967c8bf7339efb00d8ffc7cd323e4ffce2293e. Trece enlaces en nueve escenas, nueve nuevos pares de retorno, siete P6, definición/etimología y tres accesos BDB. 221 entradas, 253 retornos, 32 sin entrada exacta, cero entradas sin retorno, 106 P6, 95 citas, 111 pares ficha-fuente, 325 registros, 46 fichas, 34 escenas/1533 versículos, 262 notas/263 llamadas, cero incidencias estructurales. Literal BES, gráficos, navegación y notas conservados. RSV-05e.4b cerrada. Sin publicación; generadores y controles visuales a RSV-06.
+
+## RSV-05e.4c — Cotejo y propuestas
+
+Matriz rsv05e4c-matriz.json y propuestas rsv05e4c-propuestas.md. 48 pares/57 ocurrencias; 34 enlaces existentes conservados, 13 pares sin enlace conservados, uno contextual propuesto (Gn 4:4, rebaño de Abel), un retorno ordinario nuevo. Tres casos de e.4b revisados (29:7 ya incluido, 31:41 y 37:14 adicionales): no añadir enlaces. Precisar etimología de ʿēḏer y acceso BDB H5739; H6629 ya presente. Gn 30:40 crías a e.5. Previsión 222 entradas, 254 retornos, 32 sin entrada exacta, 106 P6, 96 citas, cero entradas sin retorno. Pendiente aprobación explícita. Sin modificación de escenas/fichas ni publicación.
