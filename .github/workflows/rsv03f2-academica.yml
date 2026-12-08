@@ -1,0 +1,53 @@
+name: RSV-03f.5–7 · Trigo, Vid y Viña
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv03f2-academica.yml','scripts/apply_rsv03f2.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/apply_rsv03f2.py
+      - run: python scripts/normalize_navigation.py --check
+      - name: Control integral RSV-03f
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import subprocess,json
+          base='e4203c95df0e8e0e5dbacb4c15cd93c7ea2def06'
+          a=Path('docs/apendices/animales')
+          names=['almendro','higuera','lentejas','olivo','trigo','vid','almendra','vina']
+          allp6=0
+          for n in names:
+              p=a/n/'index.html';s=BeautifulSoup(p.read_text(),'html.parser');old=BeautifulSoup(subprocess.check_output(['git','show',base+':'+str(p)]),'html.parser')
+              assert [str(x) for x in s.select('details.p6-backlinks,figure')]==[str(x) for x in old.select('details.p6-backlinks,figure')],n
+              assert {x['href'] for x in old.select('a[href]')}<={x['href'] for x in s.select('a[href]')},n
+              allp6+=len(s.select('[data-p6-backref]'))
+              if n in names[:6]:assert len(s.find_all('h2',string='Características y usos'))==1,n
+          assert allp6==6,allp6
+          idx=BeautifulSoup((a/'index.html').read_text(),'html.parser');assert len(idx.select('a.entry-row.animales'))==46
+          assert idx.select_one('a[href="almendra/index.html"] em').get_text(strip=True)=='šāqēḏ'
+          assert len(json.loads(Path('data/bibliography_apa7.json').read_text())['entries'])==325
+          assert 'Borradores de Génesis' not in (a/'trigo/index.html').read_text()
+          print('RSV03F FINAL',json.dumps({'fichas':6,'remisiones':2,'retornos_p6':allp6,'catalogo':325,'rutas_indice':46}))
+          PY
+      - name: Integrar exclusivamente el lote aprobado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rsv-seres-vivos
+          git config user.name "BIBLILU editorial"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/apendices/animales docs/bibliografia/index.html data/bibliography_apa7.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 5
+          git commit -m "RSV-03f.5–7: integrar Trigo, Vid y Viña"
+          git push origin HEAD:revision-rsv-seres-vivos
