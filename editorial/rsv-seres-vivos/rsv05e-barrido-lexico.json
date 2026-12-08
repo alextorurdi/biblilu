@@ -1,0 +1,6244 @@
+{
+  "base": "39c1c5400458a071f0ff8cb233bb1f1a83516851",
+  "metodo": "Barrido léxico preliminar, no certificación semántica. Coincidencias genéricas, solapamientos, sinónimos/remisiones y nombres propios pueden ser falsos positivos; referencias implícitas pueden escapar. Enlaces entrantes del control anterior son la base estructural. No se modifican escenas.",
+  "resumen": {
+    "escenas": 34,
+    "versiculos": 1533,
+    "versiculos_candidatos": 248,
+    "coincidencias_texto": 332,
+    "pares_lexicos_sin_entrada_exacta": 140,
+    "retornos_sin_entrada_exacta": 43,
+    "pares_entrantes_auditados_previamente": 177,
+    "notas_asociadas_examinadas": 260,
+    "pares_detectados_en_barrido": 177,
+    "pares_previos_no_detectados": 0
+  },
+  "patrones": {
+    "alamo": "álamos?",
+    "almendra": "almendras?",
+    "almendro": "almendros?",
+    "angel-de-jehova": "ángel (?:de Jehová|del Señor|de Dios)",
+    "angeles": "ángel(?:es)?",
+    "arbol-de-la-ciencia-del-bien-y-del-mal": "árbol del conocimiento del bien y del mal",
+    "arbol-de-la-vida": "árbol de la vida",
+    "asno": "asnos?|asnas?|burros?|burras?",
+    "asno-montes": "asnos? (?:salvajes?|monteses?)",
+    "aves-de-rapina": "aves?|rapaces?",
+    "becerro": "becerr[oa]s?|terner[oa]s?|novill[oa]s?",
+    "caballo": "caballos?|yeguas?|jinetes?",
+    "cabra": "cabras?|cabritos?|cabrones?|machos cabríos",
+    "camello": "camellos?",
+    "cardo": "cardos?",
+    "carnero": "carneros?",
+    "centaurea": "espinos?",
+    "ciervo": "cierv[oa]s?",
+    "cordero": "corder[oa]s?",
+    "cuervo": "cuervos?",
+    "encina": "encinas?|robles?|terebintos?",
+    "ganado-bovino": "ganado|bueyes|buey|toros?",
+    "higuera": "higueras?|higos?",
+    "lentejas": "lentejas?",
+    "leon": "león|leones|leonas?",
+    "lobo": "lobos?",
+    "mandragora": "mandragóras?|mandrágoras?",
+    "matorral": "matorrales?|arbustos?|zarzales?",
+    "nefilim": "nefilim|gigantes|hombres de gran fuerza y tamaño",
+    "olivo": "olivos?|aceitunas?",
+    "onagro": "onagros?",
+    "oveja": "ovejas?|rebaños?|ganado menor",
+    "paloma": "palomas?",
+    "palomino": "pichones?|pichón|palominos?",
+    "platano-oriental": "plátanos?",
+    "querubin": "querubines?|querubín",
+    "serpiente": "serpientes?",
+    "tamarisco": "tamariscos?",
+    "tortola": "tórtolas?",
+    "trigo": "trigo|grano|espigas?",
+    "vaca": "vacas?",
+    "vid": "vides|vid|uvas?|racimos?",
+    "vina": "viñas?"
+  },
+  "versiculos_por_escena": {
+    "1": 34,
+    "10": 32,
+    "11": 9,
+    "11-10": 23,
+    "12": 38,
+    "14": 24,
+    "15": 21,
+    "16": 43,
+    "18": 71,
+    "2": 46,
+    "20": 96,
+    "24": 67,
+    "25": 18,
+    "25-19": 51,
+    "27": 40,
+    "27-41": 28,
+    "29": 30,
+    "29-31": 29,
+    "30-25": 74,
+    "32": 49,
+    "33-18": 34,
+    "35": 29,
+    "36": 43,
+    "37": 36,
+    "38": 30,
+    "39": 91,
+    "4": 24,
+    "41-46": 121,
+    "45-4": 71,
+    "47-13": 14,
+    "47-27": 60,
+    "5": 34,
+    "50": 26,
+    "6": 97
+  },
+  "candidatos": [
+    {
+      "escena": "1",
+      "versiculo": "gn-1-20",
+      "texto": "Dios dijo: — Que las aguas se llenen de seres vivos, y que las aves vuelen sobre la tierra, por el cielo .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 63
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-21",
+      "texto": "Dios hizo los grandes animales del mar y todos los seres vivos que se mueven y llenan las aguas , según su especie, y toda clase de aves. Y Dios vio que era bueno.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 132
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-22",
+      "texto": "Dios los bendijo y dijo: — Sean fecundos y multiplíquense. Llenen las aguas de los mares, y que las aves se multipliquen sobre la tierra .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 100
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-24",
+      "texto": "Dios dijo: — Que la tierra produzca toda clase de seres vivos: ganado, animales que se arrastran y animales salvajes, cada uno según su especie . Y así fue.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 63
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-25",
+      "texto": "Dios hizo los animales salvajes según su especie, el ganado según su especie y todos los animales que se arrastran por la tierra según su especie. Y Dios vio que era bueno.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 53
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-26",
+      "texto": "Dios dijo: — Hagamos al ser humano a nuestra imagen, semejante a nosotros. Que gobierne sobre los peces del mar, las aves del cielo, el ganado, toda la tierra y todos los animales que se mueven sobre la tierra .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 117
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 136
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-28",
+      "texto": "Dios los bendijo y les dijo: — Sean fecundos y multiplíquense. Llenen la tierra y domínenla. Gobiernen sobre los peces del mar, las aves del cielo y todos los seres vivos que se mueven sobre la tierra .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 132
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-29",
+      "texto": "Dios dijo: — Les doy todas las plantas que producen semilla sobre toda la tierra y todos los árboles que dan fruto con semilla. Todo esto será su alimento.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-7",
+          "texto": "7 Existe una controversia alrededor de este versículo ya que Dios parece dar a entender que el ser humano debe consumir sólo alimentos vegetales. En el capítulo 4 vemos a Abel criando y sacrificando ovejas  a Jehová pero no hay una mención explícita a su consumo. La autorización de comer carne aparece explícitamente sólo después del Diluvio en Gn 9:3. Por tanto, hay un cierto debate sobre si la humanidad prediluviana era vegetariana. ↩",
+          "coincidencias": [
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 199
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "1",
+      "versiculo": "gn-1-30",
+      "texto": "Y a todos los animales de la tierra, a todas las aves del cielo y a todos los seres vivos que se mueven sobre la tierra les doy toda planta verde como alimento . Y así fue.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 49
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-12-5",
+      "texto": "Abram tomó a Sarai , su mujer, a Lot , hijo de su hermano, todos los bienes que habían reunido y los siervos que habían adquirido en Harán . Salieron para ir a la tierra de Canaán y llegaron allí.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-82",
+          "texto": "82 Aunque leyendo algunos pasajes da la sensación de que Abram viaja sólo con su mujer y Lot; lo cierto es que, como líder de un clan nómada, Abram supervisaba una cantidad significativa de personal y ganado. Entre este personal se encontraban pastores de ovejas, cuidadores de ganado, arrieros de camellos y burros, administradores, comerciantes, incluso guerreros. No todo el personal era servidumbre, había profesionales a sueldo y miembros distantes de la familia del clan. Por tanto, no debe verse “adquirido” como necesariamente “comprado” sino que también puede leerse como “contratado”. ↩",
+          "coincidencias": [
+            {
+              "ficha": "asno",
+              "termino": "burros",
+              "pos": 309
+            },
+            {
+              "ficha": "camello",
+              "termino": "camellos",
+              "pos": 298
+            },
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 201
+            },
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 278
+            },
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 256
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-12-6",
+      "texto": "Abram atravesó la tierra hasta llegar a Siquem , junto a la encina de More . En ese tiempo los cananeos vivían en aquella tierra.",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encina"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encina",
+          "pos": 60
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-83",
+          "texto": "83 Con toda probabilidad, “la encina de More” era un topónimo local para el campo donde se asentó Abraham. ↩",
+          "coincidencias": [
+            {
+              "ficha": "encina",
+              "termino": "encina",
+              "pos": 30
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-12-8",
+      "texto": "Desde allí pasó a la región montañosa al oriente de Betel y levantó su tienda , con Betel al occidente y Hai al oriente. Allí construyó un altar al Señor y adoró al Señor .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-85",
+          "texto": "85 De nuevo, no debe verse como una tienda individual, sino como un campamento extenso con tiendas comunales para los trabajadores y estructuras semi-permanentes para resguardar el ganado y almacenar la comida. ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 181
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-12-16",
+      "texto": "Por causa de ella, el faraón trató bien a Abram y le dio ovejas , ganado, asnos , siervos, siervas y camellos .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        },
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 74
+        },
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 101
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 66
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 57
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-13-2",
+      "texto": "Abram era muy rico en ganado, plata y oro .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 22
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-13-5",
+      "texto": "Lot , que viajaba con Abram , también tenía ovejas , ganado y tiendas .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 53
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 44
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-13-7",
+      "texto": "Hubo una pelea entre los pastores del ganado de Abram y los pastores del ganado de Lot . En ese tiempo los cananeos y los ferezeos todavía vivían en aquella tierra.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 38
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 73
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-13-12",
+      "texto": "Abram vivió en la tierra de Canaán , mientras Lot vivió entre las ciudades de la llanura y fue levantando sus tiendas cerca de Sodoma .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-89",
+          "texto": "89 Como hemos dicho los clanes nómadas plantaban sus tiendas/campamentos cíclicamente a lo largo del año buscando pasto para su ganado. Aunque las tiendas se montaban y desmontaban cada vez, algunos marcadores y estructuras quedaban en el lugar disponibles para el regreso la siguiente temporada. ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 128
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "12",
+      "versiculo": "gn-13-18",
+      "texto": "Entonces Abram movió su tienda y fue a vivir junto a las encinas de Mamre , cerca de Hebrón . Allí construyó un altar al Señor .",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encinas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encinas",
+          "pos": 57
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "14",
+      "versiculo": "gn-14-13",
+      "texto": "Uno de los que escaparon llegó y se lo contó a Abram el hebreo . Abram vivía junto a las encinas de Mamre el amorreo , hermano de Escol y Aner , quienes eran aliados de Abram .",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encinas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encinas",
+          "pos": 89
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "15",
+      "versiculo": "gn-15-2",
+      "texto": "Abram respondió: — Señor Dios , ¿qué me darás? No tengo hijos, y Eliezer de Damasco heredará todo lo que tengo .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-101",
+          "texto": "101 La expresión hebrea ben-mešeq bêtî , traducida en RVR60 como «mayordomo de mi casa», es de interpretación discutida. BES expresa directamente que Eliezer de Damasco heredará los bienes de Abram. Tradicionalmente se ha entendido que Eliezer era el administrador de los bienes de Abram. Este sería el responsable de manejar todos los bienes del clan, incluidas las propiedades, el ganado, los sirvientes/empleados y las transacciones comerciales. Por tanto, sería entendible que fuera la persona en mejor posición para heredar todo ello en ausencia de herederos directos. Sin embargo, el texto no permite determinar si Abram había adoptado formalmente a Eliezer. Además puede existir aquí un juego de palabras entre mešeq y Dammeśeq (damasceno). ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 383
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "15",
+      "versiculo": "gn-15-9",
+      "texto": "El Señor le dijo: — Tráeme una becerra de tres años, una cabra de tres años, un carnero de tres años, una tórtola y un pichón .",
+      "enlaces": [
+        {
+          "ficha": "ganado-bovino",
+          "texto": "becerra"
+        },
+        {
+          "ficha": "cabra",
+          "texto": "cabra"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "carnero"
+        },
+        {
+          "ficha": "tortola",
+          "texto": "tórtola"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "becerro",
+          "termino": "becerra",
+          "pos": 31
+        },
+        {
+          "ficha": "cabra",
+          "termino": "cabra",
+          "pos": 57
+        },
+        {
+          "ficha": "carnero",
+          "termino": "carnero",
+          "pos": 80
+        },
+        {
+          "ficha": "palomino",
+          "termino": "pichón",
+          "pos": 119
+        },
+        {
+          "ficha": "tortola",
+          "termino": "tórtola",
+          "pos": 106
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-103",
+          "texto": "103 El término hebreo gozal, traducido aquí por BES como «pichón», significa «cría de pájaro o pollito», no necesariamente una paloma. Se distingue de ben yonah, que designa específicamente a la cría de la paloma. Dado que las aves sacrificiales mencionadas en la Biblia son tórtolas y palomas, y las primeras ya se han mencionado en este versículo, es probable que el ave elegida por Abraham fuera una paloma. ↩",
+          "coincidencias": [
+            {
+              "ficha": "aves-de-rapina",
+              "termino": "aves",
+              "pos": 227
+            },
+            {
+              "ficha": "aves-de-rapina",
+              "termino": "ave",
+              "pos": 369
+            },
+            {
+              "ficha": "paloma",
+              "termino": "paloma",
+              "pos": 127
+            },
+            {
+              "ficha": "paloma",
+              "termino": "paloma",
+              "pos": 206
+            },
+            {
+              "ficha": "paloma",
+              "termino": "palomas",
+              "pos": 286
+            },
+            {
+              "ficha": "paloma",
+              "termino": "paloma",
+              "pos": 403
+            },
+            {
+              "ficha": "palomino",
+              "termino": "pichón",
+              "pos": 58
+            },
+            {
+              "ficha": "tortola",
+              "termino": "tórtolas",
+              "pos": 275
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "15",
+      "versiculo": "gn-15-10",
+      "texto": "Abram tomó todos estos animales, los cortó por la mitad y puso cada mitad frente a la otra. Pero no cortó las aves.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 110
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "15",
+      "versiculo": "gn-15-11",
+      "texto": "Cuando las aves de rapiña bajaron sobre los cuerpos, Abram las ahuyentó.",
+      "enlaces": [
+        {
+          "ficha": "aves-de-rapina",
+          "texto": "aves de rapiña"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 11
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-7",
+      "texto": "Un ángel del Señor encontró a Agar junto a una fuente de agua en el desierto, en el camino a Sur .",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel del Señor"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel del Señor",
+          "pos": 3
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-9",
+      "texto": "El ángel le dijo: — Regresa con tu señora y ponte bajo su autoridad .",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-10",
+      "texto": "El ángel del Señor añadió: — Haré tan numerosa tu descendencia que no se podrá contar .",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel del Señor"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel del Señor",
+          "pos": 3
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-11",
+      "texto": "El ángel del Señor también le dijo: — Estás embarazada y tendrás un hijo. Lo llamarás Ismael , porque el Señor ha escuchado tu aflicción.",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel del Señor"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel del Señor",
+          "pos": 3
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-12",
+      "texto": "Será como un asno salvaje entre los hombres. Estará contra todos, y todos estarán contra él; y vivirá frente a todos sus hermanos .",
+      "enlaces": [
+        {
+          "ficha": "onagro",
+          "texto": "asno salvaje"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 13
+        },
+        {
+          "ficha": "asno-montes",
+          "termino": "asno salvaje",
+          "pos": 13
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-111",
+          "texto": "111 La expresión hebrea pereʾ ʾadam , traducida en RVR60 como «hombre fiero» y en BES como «un asno salvaje entre los hombres», significa literalmente «asno salvaje de hombre». La imagen del asno salvaje en el antiguo Oriente Próximo evocaba libertad, independencia y resistencia a la domesticación. No necesariamente implica una naturaleza violenta, aunque el resto del versículo anticipa relaciones conflictivas con otros pueblos. ↩",
+          "coincidencias": [
+            {
+              "ficha": "asno",
+              "termino": "asno",
+              "pos": 95
+            },
+            {
+              "ficha": "asno",
+              "termino": "asno",
+              "pos": 152
+            },
+            {
+              "ficha": "asno",
+              "termino": "asno",
+              "pos": 191
+            },
+            {
+              "ficha": "asno-montes",
+              "termino": "asno salvaje",
+              "pos": 95
+            },
+            {
+              "ficha": "asno-montes",
+              "termino": "asno salvaje",
+              "pos": 152
+            },
+            {
+              "ficha": "asno-montes",
+              "termino": "asno salvaje",
+              "pos": 191
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "16",
+      "versiculo": "gn-16-13",
+      "texto": "Agar dio este nombre al Señor que hablaba con ella: — Tú eres un Dios que se deja ver , porque dijo: — ¿De verdad he visto aquí al que me ve y sigo viva? .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-112",
+          "texto": "112 Agar llama a Dios El Roʾí , expresión hebrea que puede entenderse como «Dios que me ve» o «Dios de la visión». El pasaje también permite interpretar que Agar se sorprende de haber visto una manifestación divina y continuar con vida. El ángel de Jehová que aparece en 16:7 es identificado con Jehová en la narración de 16:13. ↩",
+          "coincidencias": [
+            {
+              "ficha": "angel-de-jehova",
+              "termino": "ángel de Jehová",
+              "pos": 240
+            },
+            {
+              "ficha": "angeles",
+              "termino": "ángel",
+              "pos": 240
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-18-1",
+      "texto": "El Señor se apareció a Abraham junto a las encinas de Mamre , mientras él estaba sentado a la entrada de su tienda a la hora más calurosa del día.",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encinas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encinas",
+          "pos": 43
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-18-2",
+      "texto": "Abraham levantó la vista y vio a tres hombres de pie cerca de él. Cuando los vio, corrió desde la entrada de la tienda a recibirlos y se inclinó rostro en tierra.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-119",
+          "texto": "119 La narrativa parece indicar que el Señor mismo es uno de estos tres varones;hay hay varias interpretaciones sobre la identidad de los otros visitantes. La tradición cristiana lo interpreta con una representación de la Trinidad (Padre, Hijo y Espíritu Santo). En la tradición judía, son tres ángeles; quizás con el Ángel de Jehová hablando en representación del Padre. Otra interpretación común es que se trata de una manifestación de Dios acompañado de dos ángeles. ↩",
+          "coincidencias": [
+            {
+              "ficha": "angel-de-jehova",
+              "termino": "Ángel de Jehová",
+              "pos": 318
+            },
+            {
+              "ficha": "angeles",
+              "termino": "ángeles",
+              "pos": 295
+            },
+            {
+              "ficha": "angeles",
+              "termino": "Ángel",
+              "pos": 318
+            },
+            {
+              "ficha": "angeles",
+              "termino": "ángeles",
+              "pos": 461
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-18-7",
+      "texto": "Luego corrió al ganado, escogió un ternero joven y bueno, y se lo dio a un siervo, que lo preparó rápidamente.",
+      "enlaces": [
+        {
+          "ficha": "ganado-bovino",
+          "texto": "ternero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "becerro",
+          "termino": "ternero",
+          "pos": 35
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 16
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-18-8",
+      "texto": "Abraham tomó mantequilla, leche y el ternero preparado, y los puso delante de ellos. Mientras comían, él permaneció de pie junto a ellos bajo el árbol.",
+      "enlaces": [
+        {
+          "ficha": "ganado-bovino",
+          "texto": "ternero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "becerro",
+          "termino": "ternero",
+          "pos": 37
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-19-1",
+      "texto": "Al anochecer, los dos ángeles llegaron a Sodoma . Lot estaba sentado a la entrada de la ciudad. Cuando los vio, se levantó para recibirlos y se inclinó rostro en tierra.",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángeles"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángeles",
+          "pos": 22
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-19-15",
+      "texto": "Al amanecer, los ángeles apuraron a Lot y le dijeron: — Levántate. Toma a tu mujer y a tus dos hijas que están aquí, para que no mueran en el castigo de la ciudad .",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángeles"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángeles",
+          "pos": 17
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "18",
+      "versiculo": "gn-19-21",
+      "texto": "Él respondió: — También te concedo esta petición. No destruiré la ciudad de la que hablas.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-125",
+          "texto": "125 Aquí el ángel parece actuar de forma independiente; aunque hay cierto debate entre los teólogos. Algunos creen que en realidad habla en nombre de Jehová, otros creen que es, de hecho, una manifestación de éste, y otros creen que Dios ha delegado su autoridad sobre el ángel para ejecutar su juicio. ↩",
+          "coincidencias": [
+            {
+              "ficha": "angeles",
+              "termino": "ángel",
+              "pos": 12
+            },
+            {
+              "ficha": "angeles",
+              "termino": "ángel",
+              "pos": 272
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-2-9",
+      "texto": "El Señor Dios hizo crecer de la tierra toda clase de árboles agradables a la vista y buenos para comer. En medio del jardín estaban el árbol de la vida y el árbol del conocimiento del bien y del mal .",
+      "enlaces": [
+        {
+          "ficha": "arbol-de-la-vida",
+          "texto": "árbol de la vida"
+        },
+        {
+          "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "texto": "árbol del conocimiento del bien y del mal"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "termino": "árbol del conocimiento del bien y del mal",
+          "pos": 157
+        },
+        {
+          "ficha": "arbol-de-la-vida",
+          "termino": "árbol de la vida",
+          "pos": 135
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-2-17",
+      "texto": "pero no comas del árbol del conocimiento del bien y del mal , porque el día que comas de él, ciertamente morirás .",
+      "enlaces": [
+        {
+          "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "texto": "árbol del conocimiento del bien y del mal"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "termino": "árbol del conocimiento del bien y del mal",
+          "pos": 18
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-2-19",
+      "texto": "El Señor Dios formó de la tierra todos los animales del campo y todas las aves del cielo. Luego los llevó al hombre para ver qué nombre les daría. El nombre que el hombre diera a cada ser vivo sería su nombre.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 74
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-2-20",
+      "texto": "El hombre puso nombre a todo el ganado, a las aves del cielo y a todos los animales del campo; pero no encontró a nadie como él que pudiera ayudarlo.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 46
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 32
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-1",
+      "texto": "La serpiente era más astuta que todos los animales del campo que el Señor Dios había hecho. Le dijo a la mujer: — ¿De verdad Dios les dijo que no comieran de ningún árbol del jardín?",
+      "enlaces": [
+        {
+          "ficha": "serpiente",
+          "texto": "serpiente"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 3
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-18",
+          "texto": "18 nāḥāš – «Serpiente». La asociación con Satanás es posterior y se refleja en Ap 12:9 y 20:2, donde se identifica al Diablo con «la serpiente antigua». ↩",
+          "coincidencias": [
+            {
+              "ficha": "serpiente",
+              "termino": "Serpiente",
+              "pos": 12
+            },
+            {
+              "ficha": "serpiente",
+              "termino": "serpiente",
+              "pos": 133
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-2",
+      "texto": "La mujer respondió a la serpiente : — Podemos comer del fruto de los árboles del jardín,",
+      "enlaces": [
+        {
+          "ficha": "serpiente",
+          "texto": "serpiente"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 24
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-4",
+      "texto": "La serpiente dijo a la mujer: — No morirán.",
+      "enlaces": [
+        {
+          "ficha": "serpiente",
+          "texto": "serpiente"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-7",
+      "texto": "Entonces se les abrieron los ojos y se dieron cuenta de que estaban desnudos. Cosieron hojas de higuera y se hicieron ropa para cubrirse.",
+      "enlaces": [
+        {
+          "ficha": "higuera",
+          "texto": "higuera"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "higuera",
+          "termino": "higuera",
+          "pos": 96
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-13",
+      "texto": "El Señor Dios preguntó a la mujer: — ¿Qué has hecho? Ella respondió: — La serpiente me engañó y comí .",
+      "enlaces": [
+        {
+          "ficha": "serpiente",
+          "texto": "serpiente"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 74
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-14",
+      "texto": "Entonces el Señor Dios dijo a la serpiente : — Por haber hecho esto, serás maldita entre todos los animales domésticos y salvajes. Te arrastrarás sobre tu vientre y comerás polvo todos los días de tu vida.",
+      "enlaces": [
+        {
+          "ficha": "serpiente",
+          "texto": "serpiente"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 33
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-15",
+      "texto": "Pondré enemistad entre tú y la mujer, y entre tu descendencia y la suya. Él te aplastará la cabeza, y tú le herirás el talón .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-20",
+          "texto": "20 Talón. Interpretado de forma literal, habla de la enemistad entre las serpientes y los seres humanos. Es la interpretación habitual en el judaísmo, aunque hay quien lo engloba en la lucha entre el bien y el mal. Tradicionalmente, el cristianismo señala este versículo como una referencia a la victoria de Jesús contra Satanás en la cruz. Es el llamado Protoevangelio. ↩",
+          "coincidencias": [
+            {
+              "ficha": "serpiente",
+              "termino": "serpientes",
+              "pos": 73
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-18",
+      "texto": "La tierra producirá espinos y cardos para ti, y comerás las plantas del campo.",
+      "enlaces": [
+        {
+          "ficha": "cardo",
+          "texto": "cardos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cardo",
+          "termino": "cardos",
+          "pos": 30
+        },
+        {
+          "ficha": "centaurea",
+          "termino": "espinos",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-22",
+      "texto": "El Señor Dios dijo: — Ahora el hombre se ha hecho como uno de nosotros, pues conoce el bien y el mal. Si extiende la mano y toma también del árbol de la vida , comerá y vivirá para siempre .",
+      "enlaces": [
+        {
+          "ficha": "arbol-de-la-vida",
+          "texto": "árbol de la vida"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "arbol-de-la-vida",
+          "termino": "árbol de la vida",
+          "pos": 141
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "2",
+      "versiculo": "gn-3-24",
+      "texto": "Expulsó al hombre y puso al oriente del jardín de Edén querubines y una espada de fuego que giraba en todas direcciones, para guardar el camino hacia el árbol de la vida .",
+      "enlaces": [
+        {
+          "ficha": "querubin",
+          "texto": "querubines"
+        },
+        {
+          "ficha": "arbol-de-la-vida",
+          "texto": "árbol de la vida"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "arbol-de-la-vida",
+          "termino": "árbol de la vida",
+          "pos": 153
+        },
+        {
+          "ficha": "querubin",
+          "termino": "querubines",
+          "pos": 55
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-20-14",
+      "texto": "Entonces Abimelec dio a Abraham ovejas , ganado, siervos y siervas, y le devolvió a Sara , su mujer.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 41
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 32
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-15",
+      "texto": "Cuando se acabó el agua del odre, Agar dejó al muchacho debajo de un arbusto.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "matorral",
+          "termino": "arbusto",
+          "pos": 69
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-17",
+      "texto": "Dios oyó el llanto del muchacho. Entonces el ángel de Dios llamó a Agar desde el cielo y le dijo: — Agar , ¿qué te pasa? No tengas miedo, porque Dios ha oído el llanto del muchacho allí donde está.",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel de Dios"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel de Dios",
+          "pos": 45
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 45
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-27",
+      "texto": "Entonces Abraham dio ovejas y ganado a Abimelec , y los dos hicieron un pacto.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 30
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 21
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-28",
+      "texto": "Abraham separó siete corderas del rebaño.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "corderas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cordero",
+          "termino": "corderas",
+          "pos": 21
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 34
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-29",
+      "texto": "Abimelec le preguntó: — ¿Qué significan estas siete corderas que has separado? .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "corderas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cordero",
+          "termino": "corderas",
+          "pos": 52
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-30",
+      "texto": "Abraham respondió: — Acepta estas siete corderas de mi mano como testimonio de que yo cavé este pozo .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "corderas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cordero",
+          "termino": "corderas",
+          "pos": 40
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-21-31",
+      "texto": "Por eso aquel lugar fue llamado Beerseba , porque allí los dos hicieron un juramento.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-130",
+          "texto": "130 El nombre hebreo Beʾer Ševaʿ , «Beerseba», permite un juego de palabras entre ševaʿ , «siete», y šāvaʿ , «jurar». El relato relaciona así las siete corderas entregadas por Abraham con el juramento que ambos hombres realizaron junto al pozo. El topónimo puede entenderse como «pozo de los siete» o, tradicionalmente, «pozo del juramento». ↩",
+          "coincidencias": [
+            {
+              "ficha": "cordero",
+              "termino": "corderas",
+              "pos": 152
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-3",
+      "texto": "Abraham se levantó temprano por la mañana, preparó su asno y tomó consigo a dos de sus siervos jóvenes y a su hijo Isaac . Cortó leña para la ofrenda quemada y salió hacia el lugar que Dios le había indicado.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 54
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-5",
+      "texto": "Entonces dijo a sus siervos: — Quédense aquí con el asno . El muchacho y yo iremos hasta allí para adorar, y luego volveremos .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 52
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-7",
+      "texto": "Isaac dijo: — Padre mío . Abraham respondió: — Aquí estoy, hijo mío . Isaac preguntó: — Tenemos el fuego y la leña , pero ¿dónde está el cordero para la ofrenda quemada? .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "cordero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cordero",
+          "termino": "cordero",
+          "pos": 137
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-8",
+      "texto": "Abraham respondió: — Dios mismo proveerá el cordero para la ofrenda quemada, hijo mío . Y los dos siguieron caminando juntos.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "cordero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cordero",
+          "termino": "cordero",
+          "pos": 44
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-11",
+      "texto": "Pero el ángel del Señor lo llamó desde el cielo: — ¡ Abraham , Abraham ! . Él respondió: — Aquí estoy .",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel del Señor"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel del Señor",
+          "pos": 8
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 8
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-12",
+      "texto": "El ángel dijo: — No pongas tu mano sobre el muchacho ni le hagas daño. Ahora sé que temes a Dios , porque no me has negado a tu hijo, tu único hijo .",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-13",
+      "texto": "Abraham levantó la vista y vio un carnero atrapado por los cuernos entre los arbustos. Tomó el carnero y lo ofreció como ofrenda quemada en lugar de su hijo.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "carnero"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "carnero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "carnero",
+          "termino": "carnero",
+          "pos": 34
+        },
+        {
+          "ficha": "carnero",
+          "termino": "carnero",
+          "pos": 95
+        },
+        {
+          "ficha": "matorral",
+          "termino": "arbustos",
+          "pos": 77
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "20",
+      "versiculo": "gn-22-15",
+      "texto": "El ángel del Señor llamó a Abraham por segunda vez desde el cielo",
+      "enlaces": [
+        {
+          "ficha": "angel-de-jehova",
+          "texto": "ángel del Señor"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel del Señor",
+          "pos": 3
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-7",
+      "texto": "El Señor , Dios del cielo, me sacó de la casa de mi padre y de la tierra donde nací. Él me prometió bajo juramento: “Daré esta tierra a tu descendencia” . Él enviará a su ángel delante de ti y te ayudará a encontrar allí una mujer para mi hijo.",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángel"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 171
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-10",
+      "texto": "El siervo tomó diez camellos de su señor y toda clase de regalos. Partió hacia Mesopotamia , a la ciudad de Nacor .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-11",
+      "texto": "Al atardecer hizo arrodillarse a los camellos fuera de la ciudad, junto al pozo , cuando las mujeres salían a buscar agua .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 37
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-14",
+      "texto": "Permite que la joven a quien yo diga: “Baja tu cántaro y dame de beber”, y ella responda: “Bebe, y también daré agua a tus camellos ”, sea la que has escogido para tu siervo Isaac . Así sabré que has mostrado bondad a mi señor .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 123
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-19",
+      "texto": "Cuando terminó, dijo: — También sacaré agua para tus camellos hasta que terminen de beber .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 53
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-20",
+      "texto": "Vació rápidamente el cántaro en el abrevadero , corrió otra vez al pozo y sacó agua para todos los camellos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 99
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-22",
+      "texto": "Cuando los camellos terminaron de beber, el hombre tomó un anillo de oro para la nariz que pesaba medio siclo y dos brazaletes de oro que pesaban diez siclos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 11
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-25",
+      "texto": "Y añadió: — Tenemos mucha paja y alimento para los camellos , y también lugar para que pasen la noche .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 51
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-30",
+      "texto": "Había visto el anillo y los brazaletes que llevaba su hermana, y la había oído contar lo que aquel hombre le había dicho. Cuando llegó, encontró al hombre junto a los camellos , cerca del pozo .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 167
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-31",
+      "texto": "Labán le dijo: — Ven, tú que tienes la bendición del Señor . ¿Por qué te quedas afuera? He preparado la casa y un lugar para los camellos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 129
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-32",
+      "texto": "Entonces el hombre entró en la casa. Labán descargó los camellos , les dio paja y alimento, y trajo agua para que el hombre y los que estaban con él se lavaran los pies.",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 56
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-35",
+      "texto": "El Señor ha bendecido mucho a mi señor y lo ha hecho muy rico. Le ha dado ovejas , ganado, plata , oro , siervos, siervas, camellos y asnos .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 134
+        },
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 123
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 83
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 74
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-40",
+      "texto": "Él respondió: “El Señor , en cuya presencia he vivido, enviará a su ángel contigo y hará que tu viaje tenga buen resultado. Conseguirás para mi hijo una mujer de entre mis parientes y la familia de mi padre.",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángel"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 68
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-44",
+      "texto": "Si ella responde: ‘Bebe, y también sacaré agua para tus camellos ’, que sea ella la mujer que el Señor ha escogido para el hijo de mi señor” .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 56
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-46",
+      "texto": "Ella bajó enseguida su cántaro y dijo: “Bebe, y también daré agua a tus camellos ”. Yo bebí y ella también dio agua a los camellos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        },
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 72
+        },
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 122
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-61",
+      "texto": "Rebeca y sus siervas se levantaron, montaron en los camellos y siguieron al hombre. Así el siervo tomó a Rebeca y se fue.",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 52
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-63",
+      "texto": "Al caer la tarde, Isaac salió al campo. Levantó la vista y vio que se acercaban unos camellos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 85
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "24",
+      "versiculo": "gn-24-64",
+      "texto": "Rebeca también levantó la vista y vio a Isaac . Entonces bajó del camello",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camello"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camello",
+          "pos": 66
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "25-19",
+      "versiculo": "gn-25-27",
+      "texto": "Los niños crecieron. Esaú llegó a ser un cazador experto, hombre del campo; Jacob era tranquilo y prefería vivir en tiendas .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-153",
+          "texto": "153 La expresión hebrea yōšēḇ ʾōhālîm («habitante de tiendas») alude al modo de vida nómada que ya vimos en Abraham e Isaac. Es decir, Jacob atendía el ganado y pastoreaba los rebaños (cf. Gn 4:20 ), en contraposición, Esaú era cazador  ( Ryle, 1921 ; Reyburn & Fry, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 152
+            },
+            {
+              "ficha": "oveja",
+              "termino": "rebaños",
+              "pos": 176
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "25-19",
+      "versiculo": "gn-26-14",
+      "texto": "Tenía muchas ovejas , ganado y siervos, y los filisteos le tenían envidia.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 22
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 13
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "25-19",
+      "versiculo": "gn-26-33",
+      "texto": "Isaac llamó al pozo Seba . Por eso la ciudad se llama Beerseba hasta hoy.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-160",
+          "texto": "160 El nombre del pozo Seba ( šibʿāh ) evoca tanto šebaʿ («siete») como la raíz šbʿ («jurar»), empleada en Gn 26:31 . El relato remite a Beerseba ( bəʾēr šebaʿ ), cuyo nombre ya se había relacionado con un juramento y siete corderas en Gn 21:28-31 . ↩",
+          "coincidencias": [
+            {
+              "ficha": "cordero",
+              "termino": "corderas",
+              "pos": 224
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-9",
+      "texto": "Ve al rebaño y tráeme dos buenos cabritos . Yo prepararé con ellos una comida sabrosa para tu padre, como a él le gusta.",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabritos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabritos",
+          "pos": 33
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 6
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-13",
+      "texto": "Su madre respondió: — Que esa maldición caiga sobre mí, hijo mío. Solo haz lo que te digo. Ve y tráeme los cabritos .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabritos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabritos",
+          "pos": 107
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-14",
+      "texto": "Jacob fue, tomó los cabritos y los llevó a su madre. Ella preparó una comida sabrosa, como le gustaba a su padre.",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabritos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabritos",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-16",
+      "texto": "Luego cubrió las manos y la parte lisa del cuello de Jacob con las pieles de los cabritos .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabritos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabritos",
+          "pos": 81
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-28",
+      "texto": "Que Dios te dé el rocío del cielo, la riqueza de la tierra y abundancia de grano y vino .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 75
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27",
+      "versiculo": "gn-27-37",
+      "texto": "Isaac respondió: — Lo he puesto como señor sobre ti y he hecho que todos sus hermanos sean sus siervos. Le he dado abundancia de grano y vino . ¿Qué puedo hacer ahora por ti, hijo mío? .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 129
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "27-41",
+      "versiculo": "gn-28-12",
+      "texto": "Soñó con una escalera apoyada en la tierra cuyo extremo llegaba hasta el cielo. Los ángeles de Dios subían y bajaban por ella.",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángeles"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángeles",
+          "pos": 84
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-2",
+      "texto": "Allí vio un pozo en el campo. Cerca del pozo descansaban tres rebaños de ovejas , porque de aquel pozo daban de beber a los rebaños. Una gran piedra cubría la boca del pozo .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 62
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 73
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 124
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-3",
+      "texto": "Cuando se reunían todos los rebaños, los pastores quitaban la piedra , daban agua a las ovejas y luego volvían a poner la piedra sobre la boca del pozo .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 28
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 88
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-6",
+      "texto": "Jacob preguntó: — ¿Está bien? . Ellos respondieron: — Sí, está bien. Mira, allí viene su hija Raquel con las ovejas .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 109
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-7",
+      "texto": "Jacob dijo: — Todavía es temprano y no es hora de reunir el ganado. Den agua a las ovejas y llévenlas otra vez a pastar .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 60
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 83
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-8",
+      "texto": "Ellos respondieron: — No podemos hacerlo hasta que se reúnan todos los rebaños y quiten la piedra de la boca del pozo . Entonces podremos dar agua a las ovejas .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 71
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 153
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-165",
+          "texto": "165 La costumbre de esperar a que todos los rebaños estuvieran reunidos antes de retirar la piedra del pozo podría responder tanto a la necesidad de colaboración entre los pastores como a una norma comunitaria destinada a regular el aprovechamiento del agua. La petición de Jacob ha sido interpretada como una muestra de su diligencia en las labores pastoriles (cf. Gn 31:38-40 ), aunque también se ha sugerido que podría estar urgiendo a los pastores para quedarse a solas con Raquel ( Ryle, 1921 ; Alter, 1996 ; Arnold, 2009 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "oveja",
+              "termino": "rebaños",
+              "pos": 44
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-9",
+      "texto": "Mientras Jacob todavía hablaba con ellos, llegó Raquel con las ovejas de su padre, porque ella las cuidaba.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 63
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29",
+      "versiculo": "gn-29-10",
+      "texto": "Cuando Jacob vio a Raquel , hija de Labán , hermano de su madre, y vio las ovejas de Labán , se acercó, quitó la piedra de la boca del pozo y dio agua al rebaño.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 75
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 154
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29-31",
+      "versiculo": "gn-30-14",
+      "texto": "Durante la cosecha de trigo , Rubén encontró mandrágoras en el campo y se las llevó a Lea , su madre. Raquel dijo a Lea : — Dame, por favor, algunas de las mandrágoras de tu hijo .",
+      "enlaces": [
+        {
+          "ficha": "trigo",
+          "texto": "trigo"
+        },
+        {
+          "ficha": "mandragora",
+          "texto": "mandrágoras"
+        },
+        {
+          "ficha": "mandragora",
+          "texto": "mandrágoras"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "mandragora",
+          "termino": "mandrágoras",
+          "pos": 45
+        },
+        {
+          "ficha": "mandragora",
+          "termino": "mandrágoras",
+          "pos": 156
+        },
+        {
+          "ficha": "trigo",
+          "termino": "trigo",
+          "pos": 22
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-180",
+          "texto": "180 Las mandrágoras se asociaban con la fertilidad. Raquel sigue buscando quedar embarazada ella misma. ↩",
+          "coincidencias": [
+            {
+              "ficha": "mandragora",
+              "termino": "mandrágoras",
+              "pos": 8
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "29-31",
+      "versiculo": "gn-30-15",
+      "texto": "Lea respondió: — ¿Te parece poco haberme quitado a mi esposo? ¿También quieres quitarme las mandrágoras de mi hijo? . Raquel dijo: — Entonces Jacob dormirá contigo esta noche a cambio de las mandrágoras de tu hijo .",
+      "enlaces": [
+        {
+          "ficha": "mandragora",
+          "texto": "mandrágoras"
+        },
+        {
+          "ficha": "mandragora",
+          "texto": "mandrágoras"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "mandragora",
+          "termino": "mandrágoras",
+          "pos": 92
+        },
+        {
+          "ficha": "mandragora",
+          "termino": "mandrágoras",
+          "pos": 191
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29-31",
+      "versiculo": "gn-30-16",
+      "texto": "Cuando Jacob regresó del campo al atardecer, Lea salió a recibirlo y dijo: — Esta noche estarás conmigo, porque pagué por ti con las mandrágoras de mi hijo . Jacob durmió con ella aquella noche.",
+      "enlaces": [
+        {
+          "ficha": "mandragora",
+          "texto": "mandrágoras"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "mandragora",
+          "termino": "mandrágoras",
+          "pos": 133
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "29-31",
+      "versiculo": "gn-30-22",
+      "texto": "Entonces Dios se acordó de Raquel , escuchó su oración y le permitió tener hijos.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-184",
+          "texto": "184 El texto deja explícito que fue Dios y no las mandrágoras quien le concedió un hijo a Raquel ↩",
+          "coincidencias": [
+            {
+              "ficha": "mandragora",
+              "termino": "mandrágoras",
+              "pos": 50
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-29",
+      "texto": "Jacob respondió: — Tú sabes cómo he trabajado para ti y cómo ha aumentado tu ganado bajo mi cuidado.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 77
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-31",
+      "texto": "Labán preguntó: — ¿Qué debo darte? . Jacob respondió: — No me des nada. Volveré a cuidar tus rebaños si haces esto por mí:",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 93
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-32",
+      "texto": "Hoy pasaré por todos tus rebaños y apartaré todas las ovejas manchadas o de color oscuro, y todas las cabras manchadas o moteadas. Esas serán mi pago.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "cabra",
+          "texto": "cabras"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabras",
+          "pos": 102
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 25
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 54
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-33",
+      "texto": "En adelante será fácil comprobar mi honradez. Cuando revises lo que me pertenece, si encuentras alguna cabra que no sea manchada o moteada, o alguna oveja que no sea de color oscuro, podrás considerarla robada .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabra"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "oveja"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabra",
+          "pos": 103
+        },
+        {
+          "ficha": "oveja",
+          "termino": "oveja",
+          "pos": 149
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-35",
+      "texto": "Pero aquel mismo día Labán separó los machos cabríos rayados y manchados, todas las cabras moteadas o manchadas y todas las ovejas de color oscuro. Los puso al cuidado de sus hijos",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "machos cabríos"
+        },
+        {
+          "ficha": "cabra",
+          "texto": "cabras"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "machos cabríos",
+          "pos": 38
+        },
+        {
+          "ficha": "cabra",
+          "termino": "cabras",
+          "pos": 84
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 124
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-36",
+      "texto": "y dejó tres días de camino entre ellos y Jacob . Mientras tanto, Jacob siguió cuidando el resto de los rebaños de Labán .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 103
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-37",
+      "texto": "Jacob tomó ramas verdes de álamo , almendro y plátano oriental, y quitó parte de la corteza para dejar al descubierto franjas blancas.",
+      "enlaces": [
+        {
+          "ficha": "alamo",
+          "texto": "álamo"
+        },
+        {
+          "ficha": "almendro",
+          "texto": "almendro"
+        },
+        {
+          "ficha": "platano-oriental",
+          "texto": "plátano"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "alamo",
+          "termino": "álamo",
+          "pos": 27
+        },
+        {
+          "ficha": "almendro",
+          "termino": "almendro",
+          "pos": 35
+        },
+        {
+          "ficha": "platano-oriental",
+          "termino": "plátano",
+          "pos": 46
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-186",
+          "texto": "186 El nombre Labán ( lābān , «blanco») resuena tres veces en la descripción de las varas: libneh («álamo», identificación botánica discutida), ləbānôt («blancas») y hallābān («lo blanco»). El juego subraya cómo Jacob emplea precisamente lo blanco para prosperar frente a Labán ( Noegel, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "alamo",
+              "termino": "álamo",
+              "pos": 100
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-38",
+      "texto": "Luego puso las ramas peladas frente a los animales, en los canales de agua donde los rebaños venían a beber. Los animales se apareaban cuando venían a beber.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 85
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-39",
+      "texto": "Así los animales se apareaban frente a las ramas y tenían crías rayadas, moteadas y manchadas.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-187",
+          "texto": "187 La palabra ʿăquddîm («rayados»), aplicada al ganado que nace, presenta cierta semejanza sonora con Jacob ( yaʿăqōb ). Puede entenderse como un eco secundario del contraste entre el nombre de Labán y el color blanco en Gn 30:37 , aunque su carácter intencional es menos seguro. ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 49
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-40",
+      "texto": "Jacob separaba estas crías y hacía que el resto del rebaño mirara hacia los animales rayados y oscuros de Labán . Mantuvo sus propios rebaños separados y no los mezcló con los de Labán .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 52
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 134
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-30-43",
+      "texto": "De esta manera Jacob llegó a ser muy rico. Tuvo grandes rebaños, siervos y siervas, camellos y asnos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 95
+        },
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 84
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 56
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-4",
+      "texto": "Jacob mandó llamar a Raquel y a Lea al campo, donde estaba su rebaño.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 62
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-8",
+      "texto": "Si él decía: “Las crías manchadas serán tu pago”, entonces todo el rebaño tenía crías manchadas. Y si decía: “Las rayadas serán tu pago”, entonces todo el rebaño tenía crías rayadas.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 67
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 155
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-9",
+      "texto": "Así Dios le quitó el ganado a su padre y me lo dio a mí.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 21
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-11",
+      "texto": "En el sueño, el ángel de Dios me llamó: “¡ Jacob !”. Yo respondí: “Aquí estoy”.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "angel-de-jehova",
+          "termino": "ángel de Dios",
+          "pos": 16
+        },
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 16
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-17",
+      "texto": "Entonces Jacob hizo subir a sus hijos y a sus mujeres sobre los camellos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 64
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-18",
+      "texto": "Puso en marcha todo su ganado y todos los bienes que había conseguido en Padán-aram , y se preparó para ir a Isaac , su padre, en la tierra de Canaán .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 23
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-19",
+      "texto": "Labán había ido a esquilar sus ovejas . Mientras tanto, Raquel robó los ídolos de la casa de su padre.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 31
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-34",
+      "texto": "Raquel había tomado los ídolos y los había puesto dentro de la silla del camello , y estaba sentada sobre ellos. Labán registró toda la tienda , pero no los encontró.",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camello"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camello",
+          "pos": 73
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-38",
+      "texto": "Durante estos veinte años he estado contigo. Tus ovejas y tus cabras no perdieron sus crías, y nunca comí un carnero de tus rebaños.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "cabra",
+          "texto": "cabras"
+        },
+        {
+          "ficha": "carnero",
+          "texto": "carnero"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabras",
+          "pos": 62
+        },
+        {
+          "ficha": "carnero",
+          "termino": "carnero",
+          "pos": 109
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 49
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 124
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-191",
+          "texto": "191 La expresión rəḥēlêkā («tus ovejas») contiene el mismo sustantivo que el nombre Raquel ( rāḥēl , «oveja»). Se ha señalado este eco en el discurso de Jacob, en un relato que entrelaza la historia de sus esposas y la de los rebaños de Labán ( Noegel, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 32
+            },
+            {
+              "ficha": "oveja",
+              "termino": "oveja",
+              "pos": 102
+            },
+            {
+              "ficha": "oveja",
+              "termino": "rebaños",
+              "pos": 226
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-41",
+      "texto": "Así pasé veinte años en tu casa. Trabajé catorce años por tus dos hijas y seis años por tu ganado, y cambiaste mi salario diez veces.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 91
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "30-25",
+      "versiculo": "gn-31-43",
+      "texto": "Labán respondió a Jacob : — Estas mujeres son mis hijas, estos niños son mis nietos y estos rebaños son míos. Todo lo que ves es mío. Pero ¿qué puedo hacer hoy contra mis hijas o contra los hijos que ellas han tenido?",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 92
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-1",
+      "texto": "Jacob siguió su camino, y los ángeles de Dios salieron a su encuentro.",
+      "enlaces": [
+        {
+          "ficha": "angeles",
+          "texto": "ángeles"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángeles",
+          "pos": 30
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-2",
+      "texto": "Cuando Jacob los vio, dijo: — Este es el ejército de Dios . Por eso llamó a aquel lugar Mahanaim .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-194",
+          "texto": "194 El nombre Mahanaim ( maḥănāyim ) tiene forma dual y significa «dos campamentos». Jacob acaba de identificar el grupo de ángeles como el campamento de Dios ( maḥănēh ʾĕlōhîm ). El nombre anticipa también la división de su propia comitiva en dos campamentos ( Gn 32:7-8 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "angeles",
+              "termino": "ángeles",
+              "pos": 124
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-5",
+      "texto": "Tengo ganado, asnos , ovejas , siervos y siervas. Envío este mensaje a mi señor para hallar favor ante tus ojos” .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 14
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 6
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 22
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-7",
+      "texto": "Jacob tuvo mucho miedo y se llenó de angustia. Dividió a la gente que estaba con él, junto con las ovejas , el ganado y los camellos , en dos grupos.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 124
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 111
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 99
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-14",
+      "texto": "doscientas cabras y veinte machos cabríos , doscientas ovejas y veinte carneros ,",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabras"
+        },
+        {
+          "ficha": "cabra",
+          "texto": "machos cabríos"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "carnero",
+          "texto": "carneros"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabras",
+          "pos": 11
+        },
+        {
+          "ficha": "cabra",
+          "termino": "machos cabríos",
+          "pos": 27
+        },
+        {
+          "ficha": "carnero",
+          "termino": "carneros",
+          "pos": 71
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 55
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-32-15",
+      "texto": "treinta camellas con sus crías, cuarenta vacas y diez toros , veinte asnas y diez asnos .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "toros"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnas"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnas",
+          "pos": 69
+        },
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 82
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "toros",
+          "pos": 54
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 41
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-33-13",
+      "texto": "Pero Jacob respondió: — Mi señor sabe que los niños son pequeños y que tengo ovejas y vacas que todavía alimentan a sus crías. Si las hacemos avanzar demasiado en un solo día, morirán.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 77
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 86
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-33-14",
+      "texto": "Pase mi señor delante de su siervo. Yo avanzaré poco a poco, al paso del ganado y de los niños, hasta llegar a Seir , donde está mi señor .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 73
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "32",
+      "versiculo": "gn-33-17",
+      "texto": "Jacob fue a Sucot . Allí construyó una casa para sí y refugios para su ganado. Por eso llamó Sucot a aquel lugar.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 71
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-201",
+          "texto": "201 El nombre Sucot ( sukkôt ) significa « cabañas » o «enramadas». El narrador emplea el mismo término para las estructuras que Jacob construyó para su ganado, explicando así el nombre del lugar. ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 153
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "33-18",
+      "versiculo": "gn-34-5",
+      "texto": "Jacob oyó que Siquem había deshonrado a su hija Dina . Pero como sus hijos estaban en el campo con el ganado, Jacob guardó silencio hasta que regresaron.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 102
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "33-18",
+      "versiculo": "gn-34-23",
+      "texto": "Entonces su ganado, sus bienes y todos sus animales serán nuestros. Aceptemos su condición y dejemos que vivan con nosotros .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 12
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "33-18",
+      "versiculo": "gn-34-28",
+      "texto": "Tomaron sus ovejas , su ganado, sus asnos y todo lo que había en la ciudad y en el campo.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 36
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 24
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 12
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "35",
+      "versiculo": "gn-35-4",
+      "texto": "Ellos entregaron a Jacob todos los dioses extranjeros que tenían y los aretes de sus orejas. Jacob los enterró debajo de la encina que estaba cerca de Siquem .",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encina"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encina",
+          "pos": 124
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "35",
+      "versiculo": "gn-35-8",
+      "texto": "Débora , la nodriza de Rebeca , murió y fue sepultada debajo de una encina cerca de Betel . Por eso llamaron al lugar Alón-bacut .",
+      "enlaces": [
+        {
+          "ficha": "encina",
+          "texto": "encina"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "encina",
+          "termino": "encina",
+          "pos": 68
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-207",
+          "texto": "207 Alon-bacut ( ʾallôn bākût ) significa «encina del llanto». ↩",
+          "coincidencias": [
+            {
+              "ficha": "encina",
+              "termino": "encina",
+              "pos": 43
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "36",
+      "versiculo": "gn-36-6",
+      "texto": "Esaú tomó a sus mujeres, sus hijos, sus hijas, toda la gente de su casa, su ganado, sus animales y todos los bienes que había conseguido en Canaán , y se fue lejos de su hermano Jacob .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 76
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "36",
+      "versiculo": "gn-36-7",
+      "texto": "Los dos tenían tantos bienes y tanto ganado que la tierra no era suficiente para que vivieran juntos.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 37
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "36",
+      "versiculo": "gn-36-24",
+      "texto": "Los hijos de Zibeón fueron Aja y Aná . Este Aná fue quien encontró los manantiales en el desierto mientras cuidaba los asnos de su padre Zibeón .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 119
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-2",
+      "texto": "Esta es la historia de la familia de Jacob . José tenía diecisiete años y cuidaba las ovejas con sus hermanos, los hijos de Bilha y Zilpa , mujeres de su padre. José contaba a su padre las cosas malas que hacían sus hermanos.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 86
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-7",
+      "texto": "Estábamos en el campo atando manojos de grano. De pronto mi manojo se levantó y quedó derecho, y los manojos de ustedes se reunieron alrededor del mío y se inclinaron ante él .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 40
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-12",
+      "texto": "Un día sus hermanos fueron a cuidar las ovejas de su padre cerca de Siquem .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 40
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-13",
+      "texto": "Israel dijo a José : — Tus hermanos están cuidando las ovejas en Siquem . Quiero enviarte a verlos . José respondió: — Aquí estoy .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 55
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-14",
+      "texto": "Israel le dijo: — Ve y mira si tus hermanos están bien y si el ganado está bien. Luego vuelve y cuéntame . Así lo envió desde el valle de Hebrón , y José llegó a Siquem .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 63
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-16",
+      "texto": "José respondió: — Busco a mis hermanos. Por favor, dime dónde están cuidando sus rebaños .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 81
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-25",
+      "texto": "Luego se sentaron a comer. Al levantar la vista, vieron una caravana de ismaelitas que venía de Galaad rumbo a Egipto . Sus camellos llevaban especias y perfumes .",
+      "enlaces": [
+        {
+          "ficha": "camello",
+          "texto": "camellos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "camello",
+          "termino": "camellos",
+          "pos": 124
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-31",
+      "texto": "Entonces mataron un cabrito , tomaron la túnica de José y la empaparon en sangre .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabrito"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabrito",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "37",
+      "versiculo": "gn-37-34",
+      "texto": "Jacob rasgó su ropa, se vistió de tela áspera y lloró por su hijo durante muchos días.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-218",
+          "texto": "218 La «tela áspera» de la BES 2026 corresponde al hebreo śaq, traducido « cilicio » en la RVR1960. Era un tejido basto, habitualmente de pelo de cabra, utilizado, entre otros fines, como expresión de duelo. ↩",
+          "coincidencias": [
+            {
+              "ficha": "cabra",
+              "termino": "cabra",
+              "pos": 146
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "38",
+      "versiculo": "gn-38-12",
+      "texto": "Pasó bastante tiempo y murió la mujer de Judá , hija de Súa . Después del tiempo de duelo, Judá fue a Timnat , donde estaban esquilando sus ovejas . Su amigo Hira de Adulam fue con él.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 140
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "38",
+      "versiculo": "gn-38-13",
+      "texto": "Tamar recibió la noticia: — Tu suegro va a Timnat a esquilar sus ovejas .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 65
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "38",
+      "versiculo": "gn-38-17",
+      "texto": "Judá respondió: — Te enviaré un cabrito de mi rebaño . Ella preguntó: — ¿Qué me dejarás como garantía hasta que lo envíes? .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabrito"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabrito",
+          "pos": 32
+        },
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 46
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "38",
+      "versiculo": "gn-38-20",
+      "texto": "Judá envió el cabrito por medio de su amigo Hira para recuperar lo que había dejado como garantía, pero Hira no encontró a la mujer.",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabrito"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabrito",
+          "pos": 14
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "38",
+      "versiculo": "gn-38-23",
+      "texto": "Judá respondió: — Que se quede con las cosas, para que no se rían de nosotros. Yo envié el cabrito , pero tú no la encontraste .",
+      "enlaces": [
+        {
+          "ficha": "cabra",
+          "texto": "cabrito"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cabra",
+          "termino": "cabrito",
+          "pos": 91
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-40-9",
+      "texto": "Entonces el copero principal contó su sueño a José : — En mi sueño vi una vid delante de mí.",
+      "enlaces": [
+        {
+          "ficha": "vid",
+          "texto": "vid"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vid",
+          "termino": "vid",
+          "pos": 74
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-40-10",
+      "texto": "La vid tenía tres ramas. Brotó, floreció y produjo racimos de uvas maduras.",
+      "enlaces": [
+        {
+          "ficha": "vid",
+          "texto": "vid"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vid",
+          "termino": "vid",
+          "pos": 3
+        },
+        {
+          "ficha": "vid",
+          "termino": "racimos",
+          "pos": 51
+        },
+        {
+          "ficha": "vid",
+          "termino": "uvas",
+          "pos": 62
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-40-11",
+      "texto": "Yo tenía en la mano la copa del faraón . Tomé las uvas, las exprimí en la copa y puse la copa en la mano del faraón .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "vid",
+          "termino": "uvas",
+          "pos": 50
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-40-17",
+      "texto": "En la canasta de arriba había toda clase de comida horneada para el faraón , pero las aves se la comían de la canasta que estaba sobre mi cabeza .",
+      "enlaces": [
+        {
+          "ficha": "aves-de-rapina",
+          "texto": "aves"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 86
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-40-19",
+      "texto": "Dentro de tres días, el faraón te sacará de la prisión y te colgará de un árbol. Las aves comerán tu carne .",
+      "enlaces": [
+        {
+          "ficha": "aves-de-rapina",
+          "texto": "aves"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 85
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-2",
+      "texto": "Del río salieron siete vacas hermosas y gordas, que comenzaron a comer la hierba junto al río.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 23
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-3",
+      "texto": "Después salieron del río otras siete vacas , feas y flacas, y se pusieron junto a las primeras a la orilla del río.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 37
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-4",
+      "texto": "Entonces las siete vacas feas y flacas se comieron a las siete vacas hermosas y gordas. El faraón se despertó.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 19
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 63
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-5",
+      "texto": "Volvió a dormirse y tuvo otro sueño. Vio siete espigas llenas y buenas que crecían en un solo tallo.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 47
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-6",
+      "texto": "Después brotaron siete espigas delgadas y secas por el viento del oriente.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 23
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-7",
+      "texto": "Las siete espigas delgadas se tragaron a las siete espigas llenas y buenas. Entonces el faraón se despertó y comprendió que había sido un sueño.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 10
+        },
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 51
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-18",
+      "texto": "Del río salieron siete vacas gordas y hermosas, que comenzaron a comer la hierba junto al río.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 23
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-19",
+      "texto": "Después salieron otras siete vacas muy flacas y feas. Nunca había visto vacas tan malas en toda la tierra de Egipto .",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 29
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 72
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-20",
+      "texto": "Las vacas flacas y feas se comieron a las siete vacas gordas que habían salido primero.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 4
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 48
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-22",
+      "texto": "Después tuve otro sueño. Vi siete espigas llenas y buenas que crecían en un solo tallo.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 34
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-23",
+      "texto": "Luego brotaron siete espigas secas, delgadas y quemadas por el viento del oriente.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 21
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-24",
+      "texto": "Las espigas delgadas se tragaron a las siete espigas buenas. Conté esto a los sabios, pero ninguno pudo explicármelo .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 4
+        },
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 45
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-26",
+      "texto": "Las siete vacas buenas son siete años, y las siete espigas buenas son también siete años. Los dos sueños significan lo mismo.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 51
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 10
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-27",
+      "texto": "Las siete vacas flacas y feas que salieron después son siete años, y las siete espigas vacías y quemadas por el viento del oriente son siete años de hambre.",
+      "enlaces": [
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "espigas",
+          "pos": 79
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 10
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "39",
+      "versiculo": "gn-41-35",
+      "texto": "Que ellos reúnan todo el alimento de esos buenos años y almacenen el grano bajo la autoridad del faraón en las ciudades.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 69
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "4",
+      "versiculo": "gn-4-2",
+      "texto": "Después dio a luz a Abel , hermano de Caín . Abel cuidaba ovejas , y Caín cultivaba la tierra.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 58
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "4",
+      "versiculo": "gn-4-4",
+      "texto": "Abel también llevó una ofrenda de las primeras crías de su rebaño y de la grasa de esas crías. El Señor miró con agrado a Abel y su ofrenda,",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaño",
+          "pos": 59
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "4",
+      "versiculo": "gn-4-5",
+      "texto": "pero no miró con agrado a Caín ni a su ofrenda. Caín se enojó mucho y su rostro se entristeció.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-25",
+          "texto": "25 Existe controversia sobre qué fue lo que ofendió al Señor aquel día. Un posible interpretación es que Abel sacrificó a los primogénitos de sus ovejas por fe (porque no podía saber si sus ovejas darían a luz otra vez). Mientras que Caín no debió traer de lo mejor, ni las primicias de su huerto. ↩",
+          "coincidencias": [
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 146
+            },
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 190
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "4",
+      "versiculo": "gn-4-20",
+      "texto": "Ada dio a luz a Jabal . Él fue antepasado de los que viven en tiendas y crían ganado.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 78
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-34",
+          "texto": "34 La palabra hebrea miqneh significa “ganado”, pero deriva de qanah , “adquirir”. ↩",
+          "coincidencias": [
+            {
+              "ficha": "ganado-bovino",
+              "termino": "ganado",
+              "pos": 39
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-41-49",
+      "texto": "José almacenó tanto grano como la arena del mar. Llegó un momento en que dejó de medirlo porque era imposible calcular cuánto había.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-41-56",
+      "texto": "El hambre se extendió por toda la tierra. José abrió los almacenes y vendió grano a los egipcios , porque el hambre era muy fuerte en Egipto .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 76
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-41-57",
+      "texto": "De todas las tierras venían a Egipto para comprar grano a José , porque el hambre era muy fuerte en todas partes.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 50
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-1",
+      "texto": "Cuando Jacob supo que había grano en Egipto , dijo a sus hijos: — ¿Por qué se quedan mirándose unos a otros?",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 28
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-2",
+      "texto": "He oído que hay grano en Egipto . Bajen allá y compren alimento para nosotros, para que vivamos y no muramos .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 16
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-3",
+      "texto": "Entonces diez hermanos de José bajaron a Egipto para comprar grano.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 61
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-5",
+      "texto": "Así los hijos de Israel fueron a comprar grano junto con otros que iban a Egipto , porque había hambre en la tierra de Canaán .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 41
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-6",
+      "texto": "José era el gobernador de Egipto y el que vendía grano a toda la gente. Cuando sus hermanos llegaron, se inclinaron delante de él rostro en tierra.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 49
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-19",
+      "texto": "Si son hombres honrados, que uno de ustedes quede preso aquí. Los demás pueden llevar grano para alimentar a sus familias.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 86
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-25",
+      "texto": "José ordenó que llenaran sus sacos de grano, que devolvieran el dinero de cada uno dentro de su saco y que les dieran alimento para el viaje. Así se hizo.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 38
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-26",
+      "texto": "Ellos cargaron el grano sobre sus asnos y se fueron.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 34
+        },
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 18
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-27",
+      "texto": "Cuando uno de ellos abrió su saco en el lugar donde pasaron la noche para dar alimento a su asno , vio su dinero en la boca del saco .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 92
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-42-33",
+      "texto": "Entonces el hombre que gobierna el país nos dijo: “Así sabré si son hombres honrados: dejen conmigo a uno de sus hermanos, tomen grano para sus familias y váyanse.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 129
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-43-2",
+      "texto": "Cuando se acabó el grano que habían traído de Egipto , su padre les dijo: — Vuelvan y compren un poco más de alimento .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 19
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-43-11",
+      "texto": "Entonces Israel , su padre, dijo: — Si no hay otra solución, hagan esto: lleven en sus recipientes algunos de los mejores productos de esta tierra como regalo para aquel hombre: un poco de bálsamo , miel , especias, perfume , nueces y almendras .",
+      "enlaces": [
+        {
+          "ficha": "almendro",
+          "texto": "almendras"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "almendra",
+          "termino": "almendras",
+          "pos": 235
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-43-18",
+      "texto": "Ellos tuvieron miedo porque los llevaban a la casa de José . Pensaron: — Nos han traído aquí por el dinero que volvió a nuestros sacos la primera vez. Quieren acusarnos, atacarnos y hacernos esclavos, y también quedarse con nuestros asnos .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 233
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-43-24",
+      "texto": "El hombre hizo entrar a los hermanos en la casa de José , les dio agua para lavarse los pies y alimento para sus asnos .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 113
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-44-2",
+      "texto": "Pon también mi copa de plata en la boca del saco del menor, junto con el dinero que pagó por el grano . El encargado hizo exactamente lo que José dijo.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 96
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-44-3",
+      "texto": "Al amanecer, dejaron salir a los hombres con sus asnos .",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 49
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "41-46",
+      "versiculo": "gn-44-13",
+      "texto": "Entonces ellos rasgaron su ropa en señal de dolor. Cada uno volvió a cargar su asno y regresaron a la ciudad.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 79
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-45-10",
+      "texto": "Vivirás en la tierra de Gosén , cerca de mí, tú, tus hijos, tus nietos, tus ovejas , tu ganado y todo lo que tienes.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 88
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 76
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-45-23",
+      "texto": "A su padre le envió diez asnos cargados con las mejores cosas de Egipto y diez asnas cargadas con grano, pan y alimento para el viaje.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 25
+        },
+        {
+          "ficha": "asno",
+          "termino": "asnas",
+          "pos": 79
+        },
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 98
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-46-6",
+      "texto": "También llevaron su ganado y todos los bienes que habían adquirido en la tierra de Canaán . Así Jacob y toda su familia llegaron a Egipto .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 20
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-46-32",
+      "texto": "Ellos son pastores y se dedican al ganado. Han traído sus ovejas , sus vacas y todo lo que tienen”.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 35
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 58
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 71
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-46-34",
+      "texto": "respondan: “Tus siervos hemos cuidado ganado desde nuestra juventud hasta ahora, como nuestros padres”. Así podrán vivir en la tierra de Gosén , porque los egipcios consideran detestables a los pastores .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 38
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-237",
+          "texto": "237 Aunque la ganadería constituía una actividad económica importante en el antiguo Egipto, el pastoreo de ovejas y cabras pudo estar asociado a los estratos inferiores de la sociedad y a los pueblos seminómadas procedentes de sus fronteras orientales. El rechazo hacia los pastores se ha explicado por motivos sociales, étnicos, económicos e incluso religiosos, relacionados con el culto egipcio al carnero. José, curiosamente, aprovecha esta circunstancia para favorecer el establecimiento de su familia en Gosen, apartada de las comunidades locales. Esto permitirá preservar su modo de vida y su identidad cultural ( Pinker, 2009 ; Shupak, 2020 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "cabra",
+              "termino": "cabras",
+              "pos": 116
+            },
+            {
+              "ficha": "carnero",
+              "termino": "carnero",
+              "pos": 400
+            },
+            {
+              "ficha": "oveja",
+              "termino": "ovejas",
+              "pos": 107
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-47-1",
+      "texto": "José fue a informar al faraón : — Mi padre y mis hermanos han llegado de la tierra de Canaán con sus ovejas , su ganado y todo lo que tienen. Ahora están en la tierra de Gosén .",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 113
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 101
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-47-4",
+      "texto": "También dijeron: — Hemos venido a vivir por un tiempo en esta tierra porque no hay pasto para nuestros rebaños en Canaán . El hambre es muy fuerte allí. Por favor, permite que tus siervos vivan en la tierra de Gosén .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "oveja",
+          "termino": "rebaños",
+          "pos": 103
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "45-4",
+      "versiculo": "gn-47-6",
+      "texto": "Toda la tierra de Egipto está delante de ti. Haz que tu padre y tus hermanos vivan en la mejor parte del país. Que vivan en Gosén . Y si sabes que entre ellos hay hombres capaces, ponlos a cargo de mi ganado .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 201
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-13",
+      "versiculo": "gn-47-14",
+      "texto": "José reunió todo el dinero que había en Egipto y Canaán a cambio del grano que compraban, y llevó el dinero a la casa del faraón .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 69
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-13",
+      "versiculo": "gn-47-16",
+      "texto": "José respondió: — Traigan su ganado. Si ya no tienen dinero, les daré alimento a cambio de sus animales .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 29
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-13",
+      "versiculo": "gn-47-17",
+      "texto": "Ellos llevaron su ganado a José , y él les dio alimento a cambio de sus caballos , ovejas , vacas y asnos . Así los alimentó durante aquel año a cambio de todo su ganado.",
+      "enlaces": [
+        {
+          "ficha": "caballo",
+          "texto": "caballos"
+        },
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        },
+        {
+          "ficha": "vaca",
+          "texto": "vacas"
+        },
+        {
+          "ficha": "asno",
+          "texto": "asnos"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asnos",
+          "pos": 100
+        },
+        {
+          "ficha": "caballo",
+          "termino": "caballos",
+          "pos": 72
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 18
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 163
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 83
+        },
+        {
+          "ficha": "vaca",
+          "termino": "vacas",
+          "pos": 92
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-48-16",
+      "texto": "el ángel que me ha librado de todo mal, bendiga a estos muchachos. Que mi nombre y los nombres de mis padres Abraham e Isaac continúen por medio de ellos, y que lleguen a ser muy numerosos sobre la tierra .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "angeles",
+          "termino": "ángel",
+          "pos": 3
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-9",
+      "texto": "Judá es como un cachorro de león . Hijo mío, vuelves después de cazar. Se agacha y se echa como un león . ¿Quién se atreverá a despertarlo?",
+      "enlaces": [
+        {
+          "ficha": "leon",
+          "texto": "león"
+        },
+        {
+          "ficha": "leon",
+          "texto": "león"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "leon",
+          "termino": "león",
+          "pos": 28
+        },
+        {
+          "ficha": "leon",
+          "termino": "león",
+          "pos": 99
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-11",
+      "texto": "Atará su asno a la vid y su cría a la mejor rama. Lavará su ropa en vino y su manto en la sangre de las uvas.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        },
+        {
+          "ficha": "vid",
+          "texto": "vid"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 9
+        },
+        {
+          "ficha": "vid",
+          "termino": "vid",
+          "pos": 19
+        },
+        {
+          "ficha": "vid",
+          "termino": "uvas",
+          "pos": 104
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-12",
+      "texto": "Sus ojos estarán oscuros por el vino y sus dientes blancos por la leche .",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-249",
+          "texto": "249 Las palabras de Jacob anuncian la preeminencia militar y política de la tribu de Judá sobre las demás tribus de Israel, que encontraría su principal expresión histórica en el establecimiento de la dinastía davídica (2 S 5:1-5; 7:12-16; 1 Cr 5:2). El león simboliza la fuerza y el dominio, mientras que el cetro representa la autoridad regia. La expresión hebrea šîlōh ( Gn 49:10 ), de significado discutido, ha dado lugar a distintas interpretaciones, entre ellas «hasta que venga aquel a quien pertenece el cetro» y «hasta que le sea entregado el tributo». La tradición judía antigua atribuyó al pasaje un sentido mesiánico, interpretación que el cristianismo aplica a Jesús, descendiente de Judá y de David (Heb 7:14; Ap 5:5). Las imágenes de abundancia de vino y leche de los versículos siguientes evocan la prosperidad asociada a su dominio ( De Hoop, 1999 ; Hamilton, 1995 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "leon",
+              "termino": "león",
+              "pos": 254
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-14",
+      "texto": "Isacar es como un asno fuerte que descansa entre sus cargas.",
+      "enlaces": [
+        {
+          "ficha": "asno",
+          "texto": "asno"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "asno",
+          "termino": "asno",
+          "pos": 18
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-15",
+      "texto": "Al ver que el descanso es bueno y la tierra agradable, doblará el hombro para cargar y será sometido a trabajo.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-251",
+          "texto": "251 La predicción de Jacob alude a la fertilidad del territorio que posteriormente ocuparía la tribu de Isacar, especialmente en el valle de Jezreel (Jos 19:17-23). La imagen del asno robusto representa su fortaleza y capacidad de trabajo, mientras que su sometimiento a trabajos forzados se ha interpretado como una alusión a la aceptación del dominio de las ciudades-estado cananeas a cambio de disfrutar de la prosperidad y tranquilidad de aquellas tierras. Otros autores, sin embargo, interpretan el pasaje en sentido positivo, como una exaltación de la laboriosidad agrícola de la tribu ( Ryle, 1921 ; Heck, 1986 ; Reyburn & Fry, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "asno",
+              "termino": "asno",
+              "pos": 179
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-17",
+      "texto": "Dan será como una serpiente junto al camino, una víbora junto al sendero, que muerde los talones del caballo y hace caer al jinete hacia atrás.",
+      "enlaces": [
+        {
+          "ficha": "serpiente-natural",
+          "texto": "serpiente"
+        },
+        {
+          "ficha": "caballo",
+          "texto": "caballo"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "caballo",
+          "termino": "caballo",
+          "pos": 101
+        },
+        {
+          "ficha": "caballo",
+          "termino": "jinete",
+          "pos": 124
+        },
+        {
+          "ficha": "serpiente",
+          "termino": "serpiente",
+          "pos": 18
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-252",
+          "texto": "252 La predicción comienza con un juego de palabras entre el nombre de Dan ( dān ) y el verbo «juzgar» ( yādîn ), que alude a su capacidad de ejercer justicia y defender a su pueblo en igualdad de condiciones con las demás tribus de Israel, pese a descender de una esclava de Raquel. La imagen de la serpiente que derriba al jinete mordiendo los talones de su caballo representa la capacidad de enfrentarse a enemigos militarmente superiores mediante la astucia y los ataques por sorpresa. Estas palabras se han relacionado tradicionalmente con las hazañas de Sansón frente a los filisteos (Jue 13–16) y con la expedición de los danitas contra Lais (Jue 18:27-29) ( Ryle, 1921 ; Keil & Delitzsch, 1866 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "caballo",
+              "termino": "jinete",
+              "pos": 325
+            },
+            {
+              "ficha": "caballo",
+              "termino": "caballo",
+              "pos": 360
+            },
+            {
+              "ficha": "serpiente",
+              "termino": "serpiente",
+              "pos": 300
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-20",
+      "texto": "Aser tendrá alimentos abundantes y producirá comida digna de reyes.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-254",
+          "texto": "254 La predicción de Jacob alude a la fertilidad del territorio que posteriormente ocuparía la tribu de Aser, especialmente favorable al cultivo de cereales y olivos (Jos 19:24-31). La referencia a la riqueza de sus alimentos encuentra un paralelismo en la bendición de Moisés, según la cual Aser sumergiría su pie en aceite (Dt 33:24). La expresión «manjares de reyes» destaca la calidad y abundancia de sus productos agrícolas, aunque también podría aludir al abastecimiento de las cortes de las ciudades-estado fenicias próximas a su territorio ( Reyburn & Fry, 1997 ; Lieber, 2001 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "olivo",
+              "termino": "olivos",
+              "pos": 159
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-21",
+      "texto": "Neftalí es como una cierva libre que tiene crías hermosas.",
+      "enlaces": [
+        {
+          "ficha": "ciervo",
+          "texto": "cierva"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ciervo",
+          "termino": "cierva",
+          "pos": 20
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-255",
+          "texto": "255 La imagen de la cierva en libertad representa la agilidad y la independencia de la tribu de Neftalí, cuyo territorio se extendería por las regiones montañosas de Galilea (Jos 19:32-39). Tradicionalmente se ha relacionado esta predicción con la participación de los neftalitas en la victoria de Barac sobre los cananeos y con el posterior cántico de Débora y Barac (Jue 4–5). No obstante, la expresión hebrea ʾimrê-šāper («palabras hermosas») admite también la interpretación «hermosas crías», en cuyo caso la imagen aludiría a la fecundidad y prosperidad de la tribu ( Leupold, 1942 ; Reyburn & Fry, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "ciervo",
+              "termino": "cierva",
+              "pos": 20
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "47-27",
+      "versiculo": "gn-49-27",
+      "texto": "Benjamín es como un lobo que despedaza. Por la mañana devora la presa y por la tarde reparte lo que ha tomado .",
+      "enlaces": [
+        {
+          "ficha": "lobo",
+          "texto": "lobo"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "lobo",
+          "termino": "lobo",
+          "pos": 20
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-258",
+          "texto": "258 La imagen del lobo rapaz alude al carácter guerrero de la tribu de Benjamín, cuyos integrantes se distinguirían por su destreza militar, especialmente en el manejo del arco y la honda (Jue 20:16; 1 Cr 8:40; 12:2). Esta caracterización encuentra correspondencia en las hazañas de personajes como Aod, Saúl y Jonatán (Jue 3:15-30; 1 S 14:47-48), así como en la resistencia de los benjaminitas frente a las demás tribus de Israel durante la guerra de Guibeá (Jue 20). Aunque la imagen puede interpretarse como una exaltación de su capacidad militar, también se ha entendido como una advertencia sobre las consecuencias de su agresividad ( Leupold, 1942 ; Reyburn & Fry, 1997 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "lobo",
+              "termino": "lobo",
+              "pos": 18
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "50",
+      "versiculo": "gn-50-8",
+      "texto": "además de toda la familia de José , sus hermanos y la familia de su padre. Solo dejaron en la tierra de Gosén a sus niños, sus ovejas y su ganado.",
+      "enlaces": [
+        {
+          "ficha": "oveja",
+          "texto": "ovejas"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 139
+        },
+        {
+          "ficha": "oveja",
+          "termino": "ovejas",
+          "pos": 127
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "50",
+      "versiculo": "gn-50-9",
+      "texto": "También fueron carros y jinetes. Era un grupo muy grande.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "caballo",
+          "termino": "jinetes",
+          "pos": 24
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "50",
+      "versiculo": "gn-50-10",
+      "texto": "Cuando llegaron al lugar donde se trillaba el grano en Atad , al otro lado del Jordán , hicieron allí un gran duelo. José guardó luto por su padre durante siete días.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "trigo",
+          "termino": "grano",
+          "pos": 46
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-6-2",
+      "texto": "los hijos de Dios vieron que las hijas de los hombres eran hermosas y tomaron como esposas a las que quisieron.",
+      "enlaces": [],
+      "coincidencias": [],
+      "notas": [
+        {
+          "id": "fn-53",
+          "texto": "53 La interpretación de este críptico pasaje es uno de los temas más debatidos entre los estudiosos del Génesis. Las teorías son muchas y variadas pero las más clásicas son dos: los ángeles (hijos de Dios) tuvieron relaciones con mujeres humanas (hijas del hombre) o los descendientes de Set se acercaron a las descendientes de Caín. Ambas interpretaciones tienen puntos fuertes y débiles. ↩",
+          "coincidencias": [
+            {
+              "ficha": "angeles",
+              "termino": "ángeles",
+              "pos": 182
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-6-4",
+      "texto": "En aquellos días había en la tierra hombres de gran fuerza y tamaño. También los hubo después, cuando los hijos de Dios tuvieron relaciones con las hijas de los hombres y ellas tuvieron hijos. Estos fueron los grandes hombres de la antigüedad, hombres famosos.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "nefilim",
+          "termino": "hombres de gran fuerza y tamaño",
+          "pos": 36
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-55",
+          "texto": "55 El término hebreo nefilim es de significado incierto. Tradicionalmente se traduce como «gigantes» o pueblos de gran estatura, especialmente por su aparición en Números 13:33 y por la traducción griega de la Septuaginta. Algunos estudiosos lo relacionan con la raíz hebrea npl , «caer», y lo interpretan como «los caídos». Hess entiende esta expresión como una alusión a seres destinados a morir [Hess, 1992] ; Day, en cambio, la considera una denominación retrospectiva de los gigantes, comparable a la de los refaítas de las tradiciones cananeas [Day, 2012] . También existe controversia sobre si los nefilim eran los descendientes de las uniones mencionadas en los versículos anteriores o si ya existían cuando estas tuvieron lugar. ↩",
+          "coincidencias": [
+            {
+              "ficha": "nefilim",
+              "termino": "nefilim",
+              "pos": 21
+            },
+            {
+              "ficha": "nefilim",
+              "termino": "gigantes",
+              "pos": 91
+            },
+            {
+              "ficha": "nefilim",
+              "termino": "gigantes",
+              "pos": 480
+            },
+            {
+              "ficha": "nefilim",
+              "termino": "nefilim",
+              "pos": 605
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-6-7",
+      "texto": "Entonces el Señor dijo: — Borraré de la faz de la tierra al ser humano que he creado, junto con los animales, los que se arrastran por la tierra y las aves del cielo, porque lamento haberlos hecho .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 151
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-6-20",
+      "texto": "Llevarás contigo dos de cada clase de ave, de ganado y de todo animal que se mueve sobre la tierra, para mantenerlos con vida.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "ave",
+          "pos": 38
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 46
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-7-3",
+      "texto": "También toma siete machos y siete hembras de las aves del cielo, para que su descendencia siga viviendo sobre la tierra.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 49
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-7-8",
+      "texto": "De los animales limpios y de los que no eran limpios, de las aves y de todo animal que se mueve sobre la tierra,",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 61
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-7-14",
+      "texto": "Con ellos entraron toda clase de animales salvajes y domésticos, toda clase de animales que se arrastran por la tierra y toda clase de aves.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 135
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-7-21",
+      "texto": "Murieron todos los seres vivos que se movían sobre la tierra: aves, ganado, animales salvajes, todos los animales que se movían sobre la tierra y todos los seres humanos.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 62
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 68
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-7-23",
+      "texto": "Así fueron destruidos todos los seres vivos que había sobre la faz de la tierra: seres humanos, ganado, animales que se arrastran y aves del cielo. Solo quedaron Noé y los que estaban con él en el arca .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 132
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 96
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-1",
+      "texto": "Dios se acordó de Noé y de todos los seres vivos y el ganado que estaban con él en el arca . Dios hizo pasar un viento sobre la tierra, y las aguas comenzaron a bajar.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 54
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-7",
+      "texto": "y soltó un cuervo . El cuervo iba y venía hasta que las aguas se secaron sobre la tierra.",
+      "enlaces": [
+        {
+          "ficha": "cuervo",
+          "texto": "cuervo"
+        },
+        {
+          "ficha": "cuervo",
+          "texto": "cuervo"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "cuervo",
+          "termino": "cuervo",
+          "pos": 11
+        },
+        {
+          "ficha": "cuervo",
+          "termino": "cuervo",
+          "pos": 23
+        }
+      ],
+      "notas": [
+        {
+          "id": "fn-64",
+          "texto": "64 Los cuervos se alimentan también de carroña. Según una interpretación, el cuervo pudo encontrar alimento en los cadáveres flotantes y lugares donde posarse en las cumbres que ya habían emergido. Noé lo habría enviado para comprobar si las aguas se estaban secando. ( Keil y Delitzsch, 1866 ). ↩",
+          "coincidencias": [
+            {
+              "ficha": "cuervo",
+              "termino": "cuervos",
+              "pos": 7
+            },
+            {
+              "ficha": "cuervo",
+              "termino": "cuervo",
+              "pos": 77
+            }
+          ],
+          "enlaces": []
+        }
+      ]
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-8",
+      "texto": "Después Noé soltó una paloma para ver si las aguas habían bajado de la superficie de la tierra.",
+      "enlaces": [
+        {
+          "ficha": "paloma",
+          "texto": "paloma"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "paloma",
+          "termino": "paloma",
+          "pos": 22
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-9",
+      "texto": "Pero la paloma no encontró dónde descansar y volvió al arca , porque las aguas todavía cubrían toda la tierra. Noé extendió la mano, la tomó y la metió de nuevo en el arca .",
+      "enlaces": [
+        {
+          "ficha": "paloma",
+          "texto": "paloma"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "paloma",
+          "termino": "paloma",
+          "pos": 8
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-10",
+      "texto": "Esperó otros siete días y volvió a soltar la paloma .",
+      "enlaces": [
+        {
+          "ficha": "paloma",
+          "texto": "paloma"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "paloma",
+          "termino": "paloma",
+          "pos": 45
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-11",
+      "texto": "Al atardecer la paloma regresó con una hoja de olivo en el pico. Entonces Noé supo que las aguas habían bajado sobre la tierra.",
+      "enlaces": [
+        {
+          "ficha": "paloma",
+          "texto": "paloma"
+        },
+        {
+          "ficha": "olivo",
+          "texto": "olivo"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "olivo",
+          "termino": "olivo",
+          "pos": 47
+        },
+        {
+          "ficha": "paloma",
+          "termino": "paloma",
+          "pos": 16
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-12",
+      "texto": "Esperó otros siete días y volvió a soltar la paloma , pero esta vez no regresó.",
+      "enlaces": [
+        {
+          "ficha": "paloma",
+          "texto": "paloma"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "paloma",
+          "termino": "paloma",
+          "pos": 45
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-17",
+      "texto": "Saca contigo a todos los seres vivos: las aves, el ganado y todos los animales que se mueven sobre la tierra. Que tengan descendencia, sean fecundos y se multipliquen sobre la tierra .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 42
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 51
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-19",
+      "texto": "También salieron del arca todos los animales, las aves y todos los seres vivos que se mueven sobre la tierra, cada uno según su especie.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 50
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-8-20",
+      "texto": "Noé construyó un altar al Señor . Tomó algunos de todos los animales limpios y de todas las aves limpias y los ofreció como ofrendas quemadas sobre el altar .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 92
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-9-2",
+      "texto": "Todos los animales de la tierra, las aves del cielo, todo lo que se mueve sobre la tierra y todos los peces del mar tendrán miedo de ustedes. Todos ellos quedan bajo su poder.",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 37
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-9-10",
+      "texto": "y con todos los seres vivos que están con ustedes: las aves, el ganado y todos los animales de la tierra que salieron del arca .",
+      "enlaces": [],
+      "coincidencias": [
+        {
+          "ficha": "aves-de-rapina",
+          "termino": "aves",
+          "pos": 55
+        },
+        {
+          "ficha": "ganado-bovino",
+          "termino": "ganado",
+          "pos": 64
+        }
+      ],
+      "notas": []
+    },
+    {
+      "escena": "6",
+      "versiculo": "gn-9-20",
+      "texto": "Noé comenzó a trabajar la tierra y plantó una viña .",
+      "enlaces": [
+        {
+          "ficha": "vid",
+          "texto": "viña"
+        }
+      ],
+      "coincidencias": [
+        {
+          "ficha": "vina",
+          "termino": "viña",
+          "pos": 46
+        }
+      ],
+      "notas": []
+    }
+  ],
+  "pares_lexicos_sin_entrada_exacta": [
+    [
+      "almendra",
+      "41-46",
+      "gn-43-11"
+    ],
+    [
+      "angel-de-jehova",
+      "30-25",
+      "gn-31-11"
+    ],
+    [
+      "angeles",
+      "16",
+      "gn-16-10"
+    ],
+    [
+      "angeles",
+      "16",
+      "gn-16-11"
+    ],
+    [
+      "angeles",
+      "16",
+      "gn-16-7"
+    ],
+    [
+      "angeles",
+      "16",
+      "gn-16-9"
+    ],
+    [
+      "angeles",
+      "20",
+      "gn-21-17"
+    ],
+    [
+      "angeles",
+      "20",
+      "gn-22-11"
+    ],
+    [
+      "angeles",
+      "20",
+      "gn-22-12"
+    ],
+    [
+      "angeles",
+      "20",
+      "gn-22-15"
+    ],
+    [
+      "angeles",
+      "30-25",
+      "gn-31-11"
+    ],
+    [
+      "angeles",
+      "47-27",
+      "gn-48-16"
+    ],
+    [
+      "asno",
+      "16",
+      "gn-16-12"
+    ],
+    [
+      "asno-montes",
+      "16",
+      "gn-16-12"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-20"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-21"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-22"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-26"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-28"
+    ],
+    [
+      "aves-de-rapina",
+      "1",
+      "gn-1-30"
+    ],
+    [
+      "aves-de-rapina",
+      "15",
+      "gn-15-10"
+    ],
+    [
+      "aves-de-rapina",
+      "2",
+      "gn-2-19"
+    ],
+    [
+      "aves-de-rapina",
+      "2",
+      "gn-2-20"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-6-20"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-6-7"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-7-14"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-7-21"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-7-23"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-7-3"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-7-8"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-8-17"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-8-19"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-8-20"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-9-10"
+    ],
+    [
+      "aves-de-rapina",
+      "6",
+      "gn-9-2"
+    ],
+    [
+      "becerro",
+      "15",
+      "gn-15-9"
+    ],
+    [
+      "becerro",
+      "18",
+      "gn-18-7"
+    ],
+    [
+      "becerro",
+      "18",
+      "gn-18-8"
+    ],
+    [
+      "caballo",
+      "50",
+      "gn-50-9"
+    ],
+    [
+      "carnero",
+      "15",
+      "gn-15-9"
+    ],
+    [
+      "carnero",
+      "20",
+      "gn-22-13"
+    ],
+    [
+      "centaurea",
+      "2",
+      "gn-3-18"
+    ],
+    [
+      "cordero",
+      "20",
+      "gn-21-28"
+    ],
+    [
+      "cordero",
+      "20",
+      "gn-21-29"
+    ],
+    [
+      "cordero",
+      "20",
+      "gn-21-30"
+    ],
+    [
+      "cordero",
+      "20",
+      "gn-22-7"
+    ],
+    [
+      "cordero",
+      "20",
+      "gn-22-8"
+    ],
+    [
+      "ganado-bovino",
+      "1",
+      "gn-1-24"
+    ],
+    [
+      "ganado-bovino",
+      "1",
+      "gn-1-25"
+    ],
+    [
+      "ganado-bovino",
+      "1",
+      "gn-1-26"
+    ],
+    [
+      "ganado-bovino",
+      "12",
+      "gn-12-16"
+    ],
+    [
+      "ganado-bovino",
+      "12",
+      "gn-13-2"
+    ],
+    [
+      "ganado-bovino",
+      "12",
+      "gn-13-5"
+    ],
+    [
+      "ganado-bovino",
+      "12",
+      "gn-13-7"
+    ],
+    [
+      "ganado-bovino",
+      "2",
+      "gn-2-20"
+    ],
+    [
+      "ganado-bovino",
+      "20",
+      "gn-20-14"
+    ],
+    [
+      "ganado-bovino",
+      "20",
+      "gn-21-27"
+    ],
+    [
+      "ganado-bovino",
+      "24",
+      "gn-24-35"
+    ],
+    [
+      "ganado-bovino",
+      "25-19",
+      "gn-26-14"
+    ],
+    [
+      "ganado-bovino",
+      "29",
+      "gn-29-7"
+    ],
+    [
+      "ganado-bovino",
+      "30-25",
+      "gn-30-29"
+    ],
+    [
+      "ganado-bovino",
+      "30-25",
+      "gn-31-18"
+    ],
+    [
+      "ganado-bovino",
+      "30-25",
+      "gn-31-41"
+    ],
+    [
+      "ganado-bovino",
+      "30-25",
+      "gn-31-9"
+    ],
+    [
+      "ganado-bovino",
+      "32",
+      "gn-32-15"
+    ],
+    [
+      "ganado-bovino",
+      "32",
+      "gn-32-5"
+    ],
+    [
+      "ganado-bovino",
+      "32",
+      "gn-32-7"
+    ],
+    [
+      "ganado-bovino",
+      "32",
+      "gn-33-14"
+    ],
+    [
+      "ganado-bovino",
+      "32",
+      "gn-33-17"
+    ],
+    [
+      "ganado-bovino",
+      "33-18",
+      "gn-34-23"
+    ],
+    [
+      "ganado-bovino",
+      "33-18",
+      "gn-34-28"
+    ],
+    [
+      "ganado-bovino",
+      "33-18",
+      "gn-34-5"
+    ],
+    [
+      "ganado-bovino",
+      "36",
+      "gn-36-6"
+    ],
+    [
+      "ganado-bovino",
+      "36",
+      "gn-36-7"
+    ],
+    [
+      "ganado-bovino",
+      "37",
+      "gn-37-14"
+    ],
+    [
+      "ganado-bovino",
+      "4",
+      "gn-4-20"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-45-10"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-46-32"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-46-34"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-46-6"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-47-1"
+    ],
+    [
+      "ganado-bovino",
+      "45-4",
+      "gn-47-6"
+    ],
+    [
+      "ganado-bovino",
+      "47-13",
+      "gn-47-16"
+    ],
+    [
+      "ganado-bovino",
+      "47-13",
+      "gn-47-17"
+    ],
+    [
+      "ganado-bovino",
+      "50",
+      "gn-50-8"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-6-20"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-7-21"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-7-23"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-8-1"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-8-17"
+    ],
+    [
+      "ganado-bovino",
+      "6",
+      "gn-9-10"
+    ],
+    [
+      "matorral",
+      "20",
+      "gn-21-15"
+    ],
+    [
+      "matorral",
+      "20",
+      "gn-22-13"
+    ],
+    [
+      "nefilim",
+      "6",
+      "gn-6-4"
+    ],
+    [
+      "oveja",
+      "27",
+      "gn-27-9"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-30-31"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-30-36"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-30-38"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-30-40"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-30-43"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-31-4"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-31-43"
+    ],
+    [
+      "oveja",
+      "30-25",
+      "gn-31-8"
+    ],
+    [
+      "oveja",
+      "37",
+      "gn-37-16"
+    ],
+    [
+      "oveja",
+      "38",
+      "gn-38-17"
+    ],
+    [
+      "oveja",
+      "4",
+      "gn-4-4"
+    ],
+    [
+      "oveja",
+      "45-4",
+      "gn-47-4"
+    ],
+    [
+      "palomino",
+      "15",
+      "gn-15-9"
+    ],
+    [
+      "serpiente",
+      "47-27",
+      "gn-49-17"
+    ],
+    [
+      "trigo",
+      "27",
+      "gn-27-28"
+    ],
+    [
+      "trigo",
+      "27",
+      "gn-27-37"
+    ],
+    [
+      "trigo",
+      "37",
+      "gn-37-7"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-22"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-23"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-24"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-26"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-27"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-35"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-5"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-6"
+    ],
+    [
+      "trigo",
+      "39",
+      "gn-41-7"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-41-49"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-41-56"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-41-57"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-1"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-19"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-2"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-25"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-26"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-3"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-33"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-5"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-42-6"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-43-2"
+    ],
+    [
+      "trigo",
+      "41-46",
+      "gn-44-2"
+    ],
+    [
+      "trigo",
+      "45-4",
+      "gn-45-23"
+    ],
+    [
+      "trigo",
+      "47-13",
+      "gn-47-14"
+    ],
+    [
+      "trigo",
+      "50",
+      "gn-50-10"
+    ],
+    [
+      "vid",
+      "39",
+      "gn-40-11"
+    ],
+    [
+      "vina",
+      "6",
+      "gn-9-20"
+    ]
+  ]
+}
