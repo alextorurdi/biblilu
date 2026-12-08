@@ -145,8 +145,8 @@ changes=[]
 for p in sorted(A.glob('*/index.html')):
     old=p.read_text();new=old;sl=p.parent.name
     if sl=='ciervo':
-        assert new.count('Amar, Bouchnick y Bar-Oz (')==1
-        new=new.replace('Amar, Bouchnick y Bar-Oz (','Amar et al. (')
+        assert new.count('Amar, Bouchnick y Bar-Oz (<a ')==1
+        new=new.replace('Amar, Bouchnick y Bar-Oz (<a ','Amar et al. (<a ')
     if sl=='tamarisco':
         k=key('fao-ecocrop');orig='('+anchor(k,'FAO, s. f.')+')'
         assert new.count(orig)==1
