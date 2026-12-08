@@ -552,3 +552,11 @@ Matriz rsv05e4c-matriz.json y propuestas rsv05e4c-propuestas.md. 48 pares/57 ocu
 ## RSV-05e.4c.1–4 — Aprobación editorial
 
 Aprobadas expresamente las cuatro decisiones. Integrar enlace contextual Gn 4:4 y retorno ordinario, ampliación de Etimología y acceso H5739. Conservar restantes enlaces y denominaciones. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.4c — Cierre definitivo
+
+Ejecución [48188339010](https://github.com/alextorurdi/biblilu/actions/runs/48188339010), trabajo 147909237238, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato ddaf6a09bf4b7fb40c46e71b6afb0e68d6a6dde4; artefacto 16228844744 sha256:986c7ff546b96db4f2405fe022349e86aa7889c0b3c271d8dc7fa7de3edb9f5e. Enlace contextual y retorno ordinario Gn 4:4, ampliación etimológica Oveja, acceso BDB H5739. 222 entradas, 254 retornos, 32 sin entrada exacta, cero entradas sin retorno, 106 P6, 96 citas, 111 pares ficha-fuente, 325 registros, 46 fichas, 34 escenas/1533 versículos, 262 notas/263 llamadas, cero incidencias estructurales. Literal BES, gráficos, navegación y notas conservados. RSV-05e.4c cerrada. Sin publicación; generadores y controles visuales a RSV-06.
+
+## RSV-05e.4d — Cotejo y propuestas
+
+Matriz rsv05e4d-matriz.json y propuestas rsv05e4d-propuestas.md. Cotejo de 30 pares/32 ocurrencias con BDB H2406, H1715, H1250, H7668, H7666, H7641 e interlineales Gn 37:7, 42:33 y 50:10. Conservar enlace Gn 30:14, 29 pares sin enlace a Trigo y retorno contextual Gn 41:5–7 con reserva. Proponer ampliar Etimología y añadir cinco accesos BDB, 96→97 citas. Sin cambios de entradas, retornos, P6, notas, fichas ni catálogo. Pendiente aprobación explícita; sin modificación de escenas/fichas ni publicación.
