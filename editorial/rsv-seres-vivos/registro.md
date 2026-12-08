@@ -162,3 +162,7 @@ Ejecución [48020709601](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03e.5–9 — Propuestas de vegetación arbustiva y herbácea
 
 Documento rsv03e2-propuestas.md (085c41c7a0edbb0dbed1f401db017a353f8a4e42). e.5 Cardo: identificación no exclusiva, características y usos, Os 10:8. e.6 Centáurea: propuesta Espino conforme BES, conservar ruta/ID y búsqueda anterior, normalizar qôṣ. e.7 Mandrágora: taxonomía Kew, características y usos, toxicidad y reserva geográfica Zohary pendiente RSV-05. e.8 Zarzal: propuesta Arbustos conforme BES, mantener ruta/ID, búsqueda y distinción səneh; normalizar səḇaḵ. e.9 Matorral: remisión descriptiva, transliteración normalizada y referencia propia. Nueva fuente propuesta Benítez et al. 2023, metadatos y extractos comprobados; no lectura íntegra certificada. Reutilizar fuentes existentes, sin duplicados. Pendientes aprobación expresa. Sin cambios en fichas ni publicación.
+
+## RSV-03e.5–9 — Aprobación editorial
+
+Aprobadas RSV-03e.5–9, denominaciones Espino y Arbustos, transliteraciones y Benítez et al. (2023), el 08/12/2026. Integrar cuatro fichas y Matorral, conservar rutas, búsqueda histórica, referencias, P6 y figuras. Cierre condicionado al control integral de RSV-03e; continuar RSV-03f. Sin publicación.
