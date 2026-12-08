@@ -186,3 +186,7 @@ Ejecución [48024323525](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03f.5–7 — Propuestas finales de plantas cultivadas
 
 Documento rsv03f2-propuestas.md (8e56fb5d5966db8dfe6a349c0df702de512c5c93). f.5 Trigo: domesticación, cuatro tipos, Características y usos, reserva sobre especie de espigas Gn 41:5–7, retirar doble punto y dos residuos editoriales. f.6 Vid: domesticación propuesta por Dong et al. 2023, evidencia de vino neolítico según McGovern et al. 2017, usos, sueño del copero y bendición de Judá. f.7 Viña: remisión descriptiva, referencia propia y BDB; pertinencia de enlaces Vid/Viña a revisar RSV-05. Dos fuentes nuevas propuestas, metadatos comprobados, autorías APA7 pendientes de integración; Weiss y Zohary 2011 reutilizado. Registrar variante de apellido Lindberg Møller/Møller en Sánchez-Pérez et al. para normalización RSV-05. Pendientes aprobación expresa. Controles integrales RSV-03f y RSV-03g tras aprobación. Sin cambios en fichas ni publicación.
+
+## RSV-03f.5–7 — Aprobación editorial
+
+Aprobadas RSV-03f.5–7 y las dos incorporaciones bibliográficas el 08/12/2026. Integrar Trigo, Vid y Viña, eliminar residuos editoriales autorizados y conservar rutas, referencias, P6 y figuras. Cierre condicionado a controles del lote completo; abrir RSV-03g. Sin publicación.
