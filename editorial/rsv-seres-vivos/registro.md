@@ -150,3 +150,7 @@ Ejecución [48019189987](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03e.1–4 — Propuestas de árboles silvestres
 
 Documento rsv03e1-propuestas.md (40002a95bc6213b0be826bb57861f2d0964d1071). e.1 Álamo: discrepancia de atribución Zohary/Lawrence registrada; extracto primario indexado y cita secundaria apuntan a orden inverso al artículo de Lawrence (p. 144 cotejada visualmente); acceso directo al PDF Zohary fallido, no se certifica texto primario íntegro. Proponer identificación prudente, Características y usos, Simbolismo conforme nota 186 y Noegel 1997 existente. e.2 Encina: sinónimos taxonómicos según Kew, características, hechos y léxico. e.3 Plátano oriental: características, distinción Musa, conservar reserva. e.4 Tamarisco: concordancia Gn 21:33 BES, identificación plausible, características, simbolismo contextual y retirada de categoría de conservación no respaldada. Una fuente nueva FAO EcoCrop, reutilizar fuentes existentes; cotejo directo Zohary pendiente RSV-05. Pendientes aprobación expresa. Resto de vegetación silvestre en siguiente grupo. Sin cambios en fichas ni publicación.
+
+## RSV-03e.1–4 — Aprobación editorial
+
+Aprobadas RSV-03e.1–4, la incorporación bibliográfica de FAO y la reserva documental sobre Zohary el 08/12/2026. Integrar Álamo, Encina, Plátano oriental y Tamarisco; mantener discrepancia Zohary/Lawrence para RSV-05, referencias, P6, imágenes y rutas. Continuar con vegetación arbustiva y herbácea. Sin publicación.
