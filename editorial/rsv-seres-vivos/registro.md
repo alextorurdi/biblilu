@@ -492,3 +492,7 @@ Ejecución [48180721886](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05e.3h–n — Segundo lote de propuestas
 
 Documento rsv05e3-segundo-lote.md: 13 pares nuevos de entrada/retorno ordinario contextual, todos sin entrada ni retorno exacto en el control certificado. Diferenciar Serpiente natural/sobrenatural, interpretaciones de Ángeles, referencias de Cordero, Oveja, León, Asno, Cabra y Olivo; criterios de no duplicación y no equiparación de genéricos. 203 entradas y 238 retornos previstos, 35 sin entrada exacta, 101 P6, 262 notas, ninguna nueva numeración. Pendiente aprobación explícita. Restan notas contextuales y control de cobertura final; e.3 abierta. Sin publicación.
+
+## RSV-05e.3h–n — Aprobación editorial
+
+Aprobadas expresamente las siete decisiones. Integrar 13 enlaces en notas y 13 retornos ordinarios etiquetados como notas del editor, sin nuevas notas ni renumeración; preservar literal BES, P6, bibliografía y recursos. Aplicar criterio n y continuar examen de notas restantes. Sin publicación.
