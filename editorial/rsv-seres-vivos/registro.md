@@ -404,3 +404,7 @@ Ejecución [48116006657](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05c.40–43 — Propuestas de resolución de reservas finales
 
 Documento rsv05c-reservas-finales.md (fa2d25dbeaa51f43fb93a45775c9e9a278a72a51). Day pp. 42–43 en transcripción HTML recuperada: enumera merismo, pero favorece discernimiento ético; c.40 trasladar cita al párrafo adecuado. Gordon/Rendsburg p. 36 no recuperada, testimonio secundario de Lings confirma atribución: c.41 conservar con reserva de corroboración indirecta. Musselman pp. 132–133 en reproducción HTML recuperada, confirma rasgos del género y presencia en Beerseba, no especie ni motivo de plantación: c.42 añadir cita específica, mantener acceso editorial. Koops/Zarzal sin entrada pertinente localizada; c.43 retirar par de apoyo y retorno (no registro global), conservar BDB y ficha. Dos pasajes recuperados, dos reservas sujetas a decisión; 107 respaldos anteriores + 1 validación Hess + 2 nuevos respaldos + 2 pendientes. No agregar reproducciones de derechos no confirmados. Propuestas c.40–43 pendientes de aprobación, no cerrar RSV-05c ni publicar.
+
+## RSV-05c.40–43 — Aprobación editorial
+
+Aprobadas expresamente c.40–43: trasladar cita Day y precisar postura; conservar Gordon/Rendsburg con corroboración indirecta; incorporar cita Musselman; retirar exclusivamente el apoyo y retorno Koops/Zarzal. Mantener Hess conforme a validación editorial previa. Consolidar 111 pares vigentes y traza del retirado, comprobar controles y cerrar RSV-05c si son satisfactorios; iniciar RSV-05d. Sin publicación.
