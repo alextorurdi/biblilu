@@ -1,0 +1,44 @@
+name: RSV-04d · Láminas de inspección directa
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv04d-laminas.yml']
+permissions:
+  contents: write
+jobs:
+  laminas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Crear evidencia gráfica no publicada
+        run: |
+          python - <<'PY'
+          from PIL import Image,ImageOps,ImageDraw
+          from pathlib import Path
+          import json
+          e=Path('editorial/rsv-seres-vivos');out=e/'rsv04d-laminas';out.mkdir(exist_ok=True)
+          rows=[m for i in (1,2,3) for m in json.loads((e/f'rsv04c{i}-manifiesto.json').read_text())['imagenes_detalle']]
+          for n in range(0,len(rows),6):
+              sheet=Image.new('RGB',(960,760),'white');d=ImageDraw.Draw(sheet)
+              for i,m in enumerate(rows[n:n+6]):
+                  x=(i%3)*320;y=(i//3)*380
+                  with Image.open(m['path']) as im:
+                      tile=ImageOps.contain(im.convert('RGB'),(310,345))
+                      sheet.paste(tile,(x+(320-tile.width)//2,y+25))
+                  d.text((x+5,y+5),m['ficha'][:41]+(' '+str(m.get('n',1))),fill='black')
+              sheet.save(out/f'lamina-{n//6+1}.jpg',quality=78,optimize=True)
+          PY
+      - name: Registrar láminas exclusivamente en editorial
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rsv-seres-vivos
+          git config user.name "BIBLILU editorial"
+          git config user.email "actions@users.noreply.github.com"
+          git add editorial/rsv-seres-vivos/rsv04d-laminas
+          test "$(git diff --cached --name-only | wc -l)" -eq 6
+          git commit -m "RSV-04d: láminas de inspección de los WebP finales"
+          git push origin HEAD:revision-rsv-seres-vivos
