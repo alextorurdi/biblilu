@@ -82,3 +82,7 @@ Documento rsv03a-propuestas.md (66afb442f876061231fc1ea73023eb58f62321b1). Plan 
 ## RSV-03a — Aprobación editorial
 
 Aprobadas RSV-03a.1–5 y las tres incorporaciones bibliográficas el 08/12/2026. Integrar las redacciones y referencias conforme a rsv03a-propuestas.md, mantener reservas documentales, clasificación provisional y alcance; actualizar catálogo y retornos de bibliografía sin alterar otras fichas. Cierre condicionado a controles. Continuar con RSV-03b. Sin publicación.
+
+## RSV-03a — Integración y cierre
+
+Ejecución [48009692513](https://github.com/alextorurdi/biblilu/actions/runs/48009692513), trabajo 147284353222, éxito. Candidato e58ff7bc; comparación con 55df0094: exactamente siete archivos (cinco fichas aprobadas, catálogo APA7 y bibliografía HTML). Integradas RSV-03a.1–5, tres fuentes nuevas Hundley 2016, Angel y Walsh versión 2019 y Carlill 2014, siete asociaciones de apoyo y retornos correspondientes; catálogo 302 registros. Todos los destinos previos, h1, figuras, retornos P6 y NAV-01 preservados; enlaces internos y fragmentos de las cinco fichas comprobados. NAV-01: 681 páginas, cero cambios y errores. Reservas de acceso documentales de rsv03a-propuestas.md conservadas; no se certifica acceso completo ni revisión visual individual. No se modifican escenas, iconos ni modales; paridad de datos/modales reservada a RSV-06. RSV-03a cerrada; abrir RSV-03b (dos árboles del Edén). Sin publicación.
