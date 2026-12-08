@@ -496,3 +496,11 @@ Documento rsv05e3-segundo-lote.md: 13 pares nuevos de entrada/retorno ordinario 
 ## RSV-05e.3h–n — Aprobación editorial
 
 Aprobadas expresamente las siete decisiones. Integrar 13 enlaces en notas y 13 retornos ordinarios etiquetados como notas del editor, sin nuevas notas ni renumeración; preservar literal BES, P6, bibliografía y recursos. Aplicar criterio n y continuar examen de notas restantes. Sin publicación.
+
+## RSV-05e.3h–n — Integración certificada
+
+Ejecución [48183341693](https://github.com/alextorurdi/biblilu/actions/runs/48183341693), trabajo 147891821573, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato 390ef0bbc1deb544f6126b2da917988fd049de68; artefacto 16227402239 sha256:900b244a7fd79e1fad3298803f5439f5987228e495aa69d03dd256bd483d4ff7. 13 enlaces y 13 retornos contextuales ordinarios etiquetados como nota del editor; nueve escenas y nueve fichas modificadas, 203 entradas, 238 retornos (35 sin entrada exacta), cero entradas sin retorno, 101 P6, 262 notas/263 llamadas, 46 fichas, 111 pares ficha-fuente, 325 registros, 34 escenas/1533 versículos, cero incidencias estructurales. Literal BES, redacción y numeración de notas, gráficos y bibliografía preservados. Sin publicación; control de interacción visual reservado a RSV-06.
+
+## RSV-05e.3o–r — Tercer lote de propuestas
+
+Cotejadas notas 7, 82 y 239 y clasificadas las restantes coincidencias del barrido léxico. Documentos rsv05e3-tercer-lote.md y rsv05e3-cobertura-notas.json. Siete pares nuevos propuestos (Oveja en nota 7; Oveja, Camello y Asno en nota 82; Oveja, Cabra y Carnero en nota 239), preservación de términos genéricos y topónimos y no duplicación; 38 notas distintas del inventario léxico clasificadas, más 9, 131, 157 integradas en lote anterior. Previsión 210 entradas/245 retornos, 35 sin entrada exacta, cero entradas sin retorno, 101 P6, 262 notas/263 llamadas. Pendiente aprobación y control final, incluida revisión de alusiones fuera de los patrones iniciales. RSV-05e.3 abierta. Sin publicación.
