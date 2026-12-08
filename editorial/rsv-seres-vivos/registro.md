@@ -472,3 +472,11 @@ Documento rsv05e2-propuestas.md (ac8f72432403c3a978115a104f2726458222a2c5). e.2a
 ## RSV-05e.2a–e — Aprobación editorial
 
 Aprobadas expresamente las cinco propuestas el 8 de diciembre de 2026. Integrar exclusivamente las cinco menciones, ampliación de Arbustos y acceso BDB H7880, retorno P6 de Ángel de Jehová; preservar notas, literal BES y gráficos. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.2a–e — Integración certificada y cierre de RSV-05e.2
+
+Primera ejecución [48179159165](https://github.com/alextorurdi/biblilu/actions/runs/48179159165) fallida por comparación DOM de nodos de texto adyacentes después de retirar enlace de prueba; corregida mediante normalización smooth en aef828421cfa112e77ccd3d18abcc954fba64149. Segunda ejecución [48179292671](https://github.com/alextorurdi/biblilu/actions/runs/48179292671), trabajo 147877610484, éxito de integración, auditoría, NAV-01, artefacto y commit. Candidato 6ec7accc16b55187789ebb8cc10e3ed022921cc1; artefacto 16225884026 sha256:242fec5f92fdfc1880b7077a6250f3140e595810fc978b4aa7a61f92f565f705. Cinco enlaces en cuatro escenas; dos fichas, catálogo y biblioteca modificados. 183 entradas, 225 retornos (42 sin entrada exacta), cero entradas sin retorno, 101 P6, 91 citas, 111 pares bibliográficos, 47 fuentes, 325 registros, 46 fichas, 34 escenas, 1533 versículos, cero incidencias estructurales. Literal BES, notas, gráficos y relaciones conservados. Sincronizar generadores/modales en RSV-06. RSV-05e.2 cerrada. Sin publicación.
+
+## RSV-05e.3 — Apertura y primer lote de propuestas
+
+Base certificada 6ec7accc16b55187789ebb8cc10e3ed022921cc1. Documento rsv05e3-propuestas.md. Cotejadas individualmente notas 9, 55, 103, 112 y 184 y ausencia de nota en Gn 21:33 y 25:34; siete destinos con retorno exacto confirmado. Propuestas a–e enlaces en notas existentes (Arbustos, Nefilim, Paloma, Ángel de Jehová, Mandrágora), f–g nuevas notas (Tamarisco y Lentejas), fuentes BDB H815 y H5742 cotejadas y ya en catálogo. Previsión 190 pares entrantes, 225 retornos ordinarios, 35 sin entrada exacta, cero entradas sin retorno, 101 P6 preservados. La numeración y anclas de notas nuevas requieren control específico tras aprobación. No integrar antes de aprobación; restantes notas pendientes de examen. Sin publicación.
