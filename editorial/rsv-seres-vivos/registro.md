@@ -130,3 +130,7 @@ Documento rsv03d1-propuestas.md (350f97dc2d500ed9c911a6bc8b7c2a68eedd8b2f). d.1 
 ## RSV-03d.1–4 — Aprobación editorial
 
 Aprobadas RSV-03d.1–4 y las dos incorporaciones bibliográficas el 08/12/2026. Integrar Onagro, Asno montés, Ciervo, León y Lobo; conservar rutas, referencias, P6, imágenes y escenas. Continuar con aves y serpiente natural. Sin publicación.
+
+## RSV-03d.1–4 — Integración certificada
+
+Ejecución [48017337213](https://github.com/alextorurdi/biblilu/actions/runs/48017337213), trabajo 147309499435. Pasos de integración, comprobación de enlaces y NAV-01 superados; commit 1edf1629 comprobado en rama: ocho archivos modificados, cuatro fichas principales, remisión Asno montés, índice, catálogo y bibliografía HTML. Dos fuentes nuevas Bennett et al. (2022), autoría y número 8(2) comprobados en PMID 35030024, y Amar et al. (2010), volumen 10 artículo 1. Cuatro asociaciones bibliográficas nuevas o reutilizadas comprobadas, 314 registros, tres retornos P6 intactos, 681 páginas NAV-01 sin errores ni cambios. Sin revisión visual individual; modales y escenas intactos. RSV-03d.1–4 integradas; RSV-03d abierta para aves y serpiente natural. Sin publicación.
