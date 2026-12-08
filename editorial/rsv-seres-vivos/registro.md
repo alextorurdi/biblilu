@@ -536,3 +536,7 @@ Ejecución [48186203658](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05e.4b — Cotejo y propuestas
 
 Matriz rsv05e4b-matriz.json, propuestas rsv05e4b-propuestas.md. 45 pares (47 ocurrencias), 29 sin enlace bovino, tres existentes conservados y 13 enlaces propuestos (seis en Gn 1–24, siete en Gn 25–50), cuatro retornos exactos ya existentes, nueve nuevos, siete P6. Cotejo léxico con concordancias H1241/H4735/H929/H6629/H7794/H6499 y casos interlineales particulares. Distinguir palabra de par de versículo en 46:32 y 47:17. Precisar ficha y accesos BDB H4735/H929/H6499. Previsión 221 entradas, 253 retornos, 32 sin entrada exacta, 106 P6, 95 citas, cero entradas sin retorno; mantener 111 pares ficha-fuente y 325 registros. Gn 49:6 a e.5; ganado menor a e.4c. Pendiente aprobación explícita; sin modificación de escenas/fichas ni publicación.
+
+## RSV-05e.4b.1–5 — Aprobación editorial
+
+Aprobadas expresamente las cinco decisiones; integrar trece enlaces, nueve pares nuevos de retorno, siete P6, definición y etimología y tres accesos BDB. Cierre condicionado a controles. Sin publicación.
