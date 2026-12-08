@@ -90,3 +90,7 @@ Ejecución [48009692513](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03b — Propuestas académicas
 
 Documento rsv03b-propuestas.md (6b423e8a3ca48a4d2275f605d19a4072ca897d92). RSV-03b.1: propuesta de título Árbol del Conocimiento del Bien y del Mal (mantener ruta y nombre anterior como alternativa de búsqueda); concordancia Gn 3:5 BES («como dioses»), ampliaciones de Identificación y Simbolismo, apoyo existente Gordon y Rendsburg 1997, Day 2013, Rey 2017. RSV-03b.2: concordancia Gn 3:24 («espada de fuego»), ampliaciones sobre identificación y simbolismo del Árbol de la Vida; conservar reservas y relaciones. No forzar Características y usos. RSV-03b.3: incorporar Lanfer 2012, Mettinger 2007, Yadin-Israel 2023; resúmenes y metadatos editoriales verificados, acceso completo no certificado. Propuestas pendientes de aprobación expresa, sin cambios en las dos fichas, escenas, imágenes, modales ni publicación.
+
+## RSV-03b — Aprobación editorial
+
+Aprobadas RSV-03b.1–3, incluido el título Árbol del Conocimiento del Bien y del Mal. Integrar redacciones, denominación visible y alternativa de búsqueda sin cambiar ID/ruta, fuentes y retornos. Conservar reservas documentales, escenas y recursos; sincronización de registros y modales en RSV-06. Cierre condicionado a controles. Continuar con RSV-03c. Sin publicación.
