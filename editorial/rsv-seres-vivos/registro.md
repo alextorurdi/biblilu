@@ -102,3 +102,7 @@ Primera ejecución 48010880976 detenida al comprobar que Lanfer (2012) ya estaba
 ## RSV-03c — Primer grupo de propuestas
 
 Documento rsv03c-propuestas.md (60749541c87bbcd25d0b76fae2fc7d15be6b9b93). RSV-03c.1 Asno/Burro: origen y domesticación, evidencia de Abidos, Características y usos, hechos y simbolismo de Génesis, remisión Burro conservada. RSV-03c.2 Caballo: ADN antiguo, difusión desde ca. 2200 a. C., Características y usos, Cantrell circunscrito a época monárquica. RSV-03c.3 Camello: distinción de especies, características, caravana Gn 37:25 y debate cronológico sobre domesticación y presencia significativa en Arabá; no inferir usos anteriores demostrados. Cinco fuentes propuestas Todd 2022, Rossel 2008, Librado 2021, Almathen 2016, Sapir-Hen y Ben-Yosef 2013; completar APA7 y cotejar registros antes de integración, reservas de acceso en documento. Pendientes aprobación expresa. Resto de ganado y remisiones en siguientes propuestas c.4 y ss.; Onagro/Asno montés en fauna silvestre. Sin modificación de fichas ni publicación.
+
+## RSV-03c.1–3 — Aprobación editorial
+
+Aprobadas RSV-03c.1–3 y cinco fuentes propuestas el 08/12/2026. Integrar Asno, Caballo y Camello; conservar Burro como remisión. Normalizar autorías APA7 y corregir identificadores bibliográficos según metadatos de los artículos. No cambiar escenas, imágenes, modales ni rutas. Controles previos a integración en rama. Continuar con ganado de producción.
