@@ -78,3 +78,7 @@ Revisión académica por lotes de las 36 fichas principales y diez remisiones, p
 ## RSV-03a — Propuestas académicas
 
 Documento rsv03a-propuestas.md (66afb442f876061231fc1ea73023eb58f62321b1). Plan por seis lotes temáticos y control g. RSV-03a.1 Ángel de Jehová: episodios Gn 21:17–18 y 31:11–13, distinción de expresiones y reserva de identidad. RSV-03a.2 Ángeles: Gn 24:7,40, Simbolismo. RSV-03a.3 Querubín: Identificación sin apariencia física unívoca. RSV-03a.4 Nefilim: introducción concordante BES 2026, reservas e icono provisional, Day 2012 y Hess 1992. RSV-03a.5 Serpiente sobrenatural: Identificación diferenciando relato y recepción cristiana, corrección vientre según Gn 3:14 BES, Day 2013 y exposición ampliada 2015. Propuestas de nuevas fuentes Hundley 2016, Angel y Walsh versión 2019, Carlill 2014, con reservas de acceso registradas. Las cinco propuestas y apoyos quedan pendientes de aprobación expresa. Sin cambios en fichas ni publicación.
+
+## RSV-03a — Aprobación editorial
+
+Aprobadas RSV-03a.1–5 y las tres incorporaciones bibliográficas el 08/12/2026. Integrar las redacciones y referencias conforme a rsv03a-propuestas.md, mantener reservas documentales, clasificación provisional y alcance; actualizar catálogo y retornos de bibliografía sin alterar otras fichas. Cierre condicionado a controles. Continuar con RSV-03b. Sin publicación.
