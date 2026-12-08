@@ -508,3 +508,15 @@ Cotejadas notas 7, 82 y 239 y clasificadas las restantes coincidencias del barri
 ## RSV-05e.3o–r — Aprobación editorial
 
 Aprobadas expresamente las cuatro decisiones. Integrar siete enlaces y siete retornos ordinarios, conservar las restantes coincidencias de acuerdo con r, sin renumeración. Realizar auditoría acumulada y barrido final de notas; cerrar e.3 e iniciar e.4 únicamente si procede. Sin publicación.
+
+## RSV-05e.3o–r — Integración certificada
+
+Ejecución [48183989882](https://github.com/alextorurdi/biblilu/actions/runs/48183989882), trabajo 147894082849, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato 34c1afdcb57815051406defa81dc0c6a9d1dcf14; artefacto 16228561350 sha256:64c59b1926610a13bfa201da4ea42c9282653f751263d79b15e5d8aedf92f967. Siete enlaces y siete retornos ordinarios, tres escenas y cinco fichas modificadas. 210 entradas, 245 retornos, 35 sin entrada exacta, cero entradas sin retorno, 101 P6, 262 notas/263 llamadas, 46 fichas, 111 pares ficha-fuente, 325 registros, 34 escenas/1533 versículos, cero incidencias estructurales. Sin renumeración, literal BES, notas, gráficos y bibliografía preservados. Sin publicación.
+
+## RSV-05e.3 — Controles finales y cierre definitivo
+
+Barrido ampliado rsv05e3-barrido-final.json y matriz de cierre rsv05e3-final.json: 262 notas inventariadas, 41 previamente clasificadas, 15 alertas ampliadas cotejadas y conservadas por criterios de genéricos/falsos positivos aprobados; lectura de las restantes notas del inventario. 22 notas con enlaces a Seres Vivos y 27 enlaces acumulados, 20 nuevos retornos, dos nuevas notas y dos retornos bibliográficos en BDB. No se identifica destino adicional pertinente en fichas existentes; nota 12 ya tiene entrada al Árbol de la Vida en texto, 58 hipótesis sobre madera Gofer (sin fichas de ciprés/cedro), 56 gibbôr no equivale a nefilim, 244 peces genéricos sin ficha, 258 imagen indeterminada. No crear nuevas fichas ni modificar notas sin aprobación. Examinar referentes contextuales Gn 48:16 y 49:22 en e.5. Controles de navegador y sincronización de generadores en RSV-06; equivalencia de números anteriores preservada. RSV-05e.3 cerrada definitivamente en alcance de notas y fichas existentes. Sin publicación.
+
+## RSV-05e.4 — Apertura e inventario inicial
+
+Base certificada 34c1afdcb57815051406defa81dc0c6a9d1dcf14. Examinar denominaciones genéricas y pertinencia de destinos existentes, especialmente aves, ganado, rebaños, grano y espigas; distinguir identificación hebrea y contextual de generalización. Inventario rsv05e4-inventario.json: 160 ocurrencias léxicas, 147 pares en cuatro categorías (24 aves, 45 bovino, 30 trigo, 48 oveja); 41 pares con entrada textual exacta y 106 sin ella. No considerar 106 errores. Priorizar Gn 40:17,19 (P6 Aves de rapiña), Gn 41:5–7,22–24, Gn 27:28 y 41:49 (reserva grano), Gn 47:17 y categorías ganaderas. Cotejar hebreo y fuentes cuando la identificación lo requiera; proponer antes de modificar. Mantener los 35 retornos sin entrada exacta como candidatos de e.4–5. Sin publicación.
