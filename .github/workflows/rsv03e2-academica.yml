@@ -1,0 +1,63 @@
+name: RSV-03e.5–9 · Vegetación arbustiva y herbácea
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv03e2-academica.yml','scripts/apply_rsv03e2.py']
+permissions:
+  contents: write
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/apply_rsv03e2.py
+      - run: python scripts/normalize_navigation.py --check
+      - name: Control integral RSV-03e
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import subprocess,json,unicodedata
+          base='812947966db4ef148efaaac413c0b7e82c3c4cda'
+          a=Path('docs/apendices/animales')
+          names=['alamo','encina','platano-oriental','tamarisco','cardo','centaurea','mandragora','zarzal','matorral']
+          allp6=0
+          for n in names:
+              p=a/n/'index.html';s=BeautifulSoup(p.read_text(),'html.parser');old=BeautifulSoup(subprocess.check_output(['git','show',base+':'+str(p)]),'html.parser')
+              assert [str(x) for x in s.select('details.p6-backlinks,figure')]==[str(x) for x in old.select('details.p6-backlinks,figure')],n
+              assert {x['href'] for x in old.select('a[href]')}<={x['href'] for x in s.select('a[href]')},n
+              allp6+=len(s.select('[data-p6-backref]'))
+              if n in names[:8]:assert len(s.find_all('h2',string='Características y usos'))==1,n
+          assert allp6==7,allp6
+          idx=BeautifulSoup((a/'index.html').read_text(),'html.parser');rows=idx.select('a.entry-row.animales')
+          old=BeautifulSoup(subprocess.check_output(['git','show',base+':'+str(a/'index.html')]),'html.parser')
+          previous={x['href']:x['data-search'] for x in old.select('a.entry-row.animales')}
+          assert len(rows)==46 and {x['href'] for x in rows}==set(previous)
+          assert all(previous[x['href']] in x['data-search'] for x in rows)
+          def key(x):
+              return ''.join(c for c in unicodedata.normalize('NFD',x.select_one('strong').contents[0].strip().casefold()) if not unicodedata.combining(c))
+          assert [key(x) for x in rows]==sorted(key(x) for x in rows)
+          for slug,title,tr in [('centaurea','Espino','qôṣ'),('zarzal','Arbustos','səḇaḵ'),('matorral','Matorral','səḇaḵ')]:
+              row=idx.select_one(f'a[href="{slug}/index.html"]')
+              assert row.select_one('strong').get_text(strip=True).startswith(title)
+              assert row.select_one('em').get_text(strip=True)==tr
+              assert BeautifulSoup((a/slug/'index.html').read_text(),'html.parser').h1.get_text(strip=True).startswith(title)
+          assert len(json.loads(Path('data/bibliography_apa7.json').read_text())['entries'])==320
+          print('RSV03E FINAL',json.dumps({'fichas':8,'remisiones':1,'retornos_p6':allp6,'catalogo':320,'rutas_indice':46,'orden_alfabetico':True}))
+          PY
+      - name: Integrar exclusivamente el lote aprobado
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-rsv-seres-vivos
+          git config user.name "BIBLILU editorial"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/apendices/animales docs/bibliografia/index.html data/bibliography_apa7.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 8
+          git commit -m "RSV-03e.5–9: integrar vegetación herbácea y arbustiva"
+          git push origin HEAD:revision-rsv-seres-vivos
