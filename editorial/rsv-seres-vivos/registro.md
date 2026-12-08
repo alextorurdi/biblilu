@@ -452,3 +452,7 @@ Ejecución [48175952612](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05e.1 — Cotejo de remisiones y propuestas
 
 Matriz rsv05e1-matriz.json (f6520c56d9544e9cfb308c49a610293c36b34545), propuestas rsv05e1-propuestas.md (dfc02fab4907d7d92b0e315f75ab3f756e173ae6). Diez remisiones cotejadas con sus principales: 96 ocurrencias, 89 pares entrantes; 79 ocurrencias conservadas, 17 redirecciones propuestas en 16 grupos. e.1a Almendra 43:11; b Asno montés 16:12; c Becerro 15:9 y 18:7,8; d Burro conservar remisión; e Carnero 15:9 y 22:13 (dos ocurrencias); f Cordero 21:28–30 y 22:7,8, precisar kiḇśāh y tres nuevos retornos; g Matorral/Arbustos a e.2, distinguir śîaḥ de səḇaḵ; h Pichón a e.2, conservar Paloma; i Ganado bovino para toros 32:15 y vacas 46:32/47:17 (bāqār genérico), mantener vacas lactantes 33:13 y vacas expresas; j Viña 9:20. Previsión 178 pares entrantes, 223 retornos, 45 sin entrada exacta, cero entrantes sin retorno, 100 P6 con tres traslados trazables y uno nuevo, 111 pares bibliográficos preservados. Cotejo léxico/semántico de destinos existentes, no barrido de todas las menciones ausentes. Pendiente aprobación explícita. Ninguna modificación de escenas, fichas ni publicación.
+
+## RSV-05e.1a–j — Aprobación editorial
+
+Aprobadas expresamente las diez decisiones. Integrar 17 redirecciones, precisión Cordero y accesos BDB, retornos y trazabilidad P6; conservar texto BES, notas y demás enlaces. Matorral/Arbustos y Pichón se trasladan a e.2. Sin publicación.
