@@ -1,0 +1,31 @@
+name: RSV-04d · Controles gráficos integrales
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv04d-controles.yml','scripts/check_rsv04d_*.py']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 Pillow==11.3.0 playwright==1.51.0
+      - run: python scripts/check_rsv04c4.py
+      - run: python scripts/check_rsv04d_documental.py
+      - run: python scripts/normalize_navigation.py --check
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rsv04d_visual.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv04d-controles
+          path: |
+            build/rsv04c4/
+            build/rsv04d/
