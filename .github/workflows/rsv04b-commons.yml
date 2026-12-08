@@ -1,0 +1,25 @@
+name: RSV-04b · Verificación de fuentes gráficas
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv04b-commons.yml','scripts/audit_rsv04b_commons.py']
+permissions:
+  contents: read
+jobs:
+  cotejo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/audit_rsv04b_commons.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv04b-commons
+          path: build/rsv04b/
