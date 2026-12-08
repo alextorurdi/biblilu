@@ -1,0 +1,25 @@
+name: RSV-00 · Inventario editorial de Seres Vivos
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths: ['.github/workflows/rsv00-inventario.yml','scripts/audit_rsv00.py']
+permissions:
+  contents: read
+jobs:
+  inventario:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python scripts/audit_rsv00.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv00-inventario
+          path: build/rsv00/
