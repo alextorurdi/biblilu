@@ -242,3 +242,7 @@ c.1: 11 PNG locales, optimización WebP y pies, preservar originales. c.2: 18 fo
 ## RSV-04c.1 — Fotografías locales integradas
 
 Ejecución [48037017024](https://github.com/alextorurdi/biblilu/actions/runs/48037017024), trabajo 147376261643, éxito; candidato 7b237a25. Once PNG convertidos en diez fichas, 9.915.065 → 1.731.050 bytes (82,54 % de ahorro), dimensiones y encuadres conservados, PSNR mínimo 35 dB; originales SHA256 intactos, texto fuera de figuras idéntico. Manifiesto rsv04c1-manifiesto.json y hoja comparativa en artefacto de ejecución. NAV-01 681 páginas, 0 errores. Inspección visual individual pendiente. Continuar c.2; sin publicación.
+
+## RSV-04c.2 — Fotografías externas integradas
+
+Ejecución [48037414838](https://github.com/alextorurdi/biblilu/actions/runs/48037414838), trabajo 147377634537, candidato 442a1e35. 19 originales cotejados con SHA1, tamaño y dimensiones Commons; 19 WebP locales, incluida sustitución aprobada de Arbustos (Choresh 1.JPG). 54.041.380 → 8.353.010 bytes (84,54 % de reducción), PSNR mínimo 35,5 dB; pies y atribuciones actualizados, texto fuera de figuras idéntico. Manifiesto rsv04c2-manifiesto.json, comparativa en artefacto. NAV-01 681 páginas, 0 errores. Total 30 fotografías locales, 10.084.060 bytes, superior al objetivo orientativo 4–8 MB; se prioriza detalle. Inspección visual/taxonómica individual pendiente. Continuar c.3, sin publicación.
