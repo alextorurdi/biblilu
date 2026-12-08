@@ -126,3 +126,7 @@ Ejecución [48016166114](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03d.1–4 — Propuestas de mamíferos silvestres
 
 Documento rsv03d1-propuestas.md (350f97dc2d500ed9c911a6bc8b7c2a68eedd8b2f). d.1 Onagro/Asno montés: concordancia BES Gn 16:12, evidencia genética del hemipo y kungas, Características y usos, remisión y búsqueda Asno salvaje. d.2 Ciervo: conservar tres identificaciones regionales posibles, características y caza, Gn 49:21. d.3 León: taxonomía según Kitchener 2017 con reserva histórica, Características y usos, conservar simbolismo y léxico. d.4 Lobo: matizar subespecies y añadir Características y usos. Dos fuentes nuevas propuestas Bennett et al. 2022 y Amar et al. 2010 (distinta publicación del registro hebreo 2009), reutilizar fuentes existentes con reservas de acceso y cotejo RSV-05. Pendientes aprobación expresa. Resto de fauna en siguiente grupo (aves y serpiente natural). Sin cambios en fichas ni publicación.
+
+## RSV-03d.1–4 — Aprobación editorial
+
+Aprobadas RSV-03d.1–4 y las dos incorporaciones bibliográficas el 08/12/2026. Integrar Onagro, Asno montés, Ciervo, León y Lobo; conservar rutas, referencias, P6, imágenes y escenas. Continuar con aves y serpiente natural. Sin publicación.
