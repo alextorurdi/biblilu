@@ -19,7 +19,7 @@ def change(sl,edits,extra=()):
         assert [str(t) for t in x.select(sel)]==[str(t) for t in y.select(sel)],(sl,sel)
     p.write_text(new)
 k='bib-kitchener-2017-a-revised-taxonomy-of-the';br='bib-bray-2014-genetic-variation-and-subspecific-status';bi='bib-biton-2021-snake-human-interactions';p='bib-cornell-rock-pigeon'
-change('leon',[(link(k,'Kitchener et al. (2017)'),link(k,'Kitchener et al. (2017, p. 72)'))])
+change('leon',[('Según la revisión taxonómica de '+link(k,'Kitchener et al. (2017)'),'Según la revisión taxonómica de '+link(k,'Kitchener et al. (2017, p. 72)'))])
 change('lobo',[('Los estudios genéticos respaldan la diferenciación del lobo árabe (<em>Canis lupus arabs</em>) en la península arábiga ('+link(br,'Bray et al., 2014')+').','A partir de muestras procedentes de Arabia Saudí, '+link(br,'Bray et al. (2014)')+' propusieron mantener provisionalmente el reconocimiento del lobo árabe (<em>Canis lupus arabs</em>) como subespecie.')])
 adds={
 k:[('https://fishingcat.org/wp-content/uploads/2020/10/kitchener-et-al-2016.pdf','Informe completo (PDF)'),('https://repository.si.edu/items/3d130d51-a9e7-47b0-b24a-422fbebce472','Repositorio Smithsonian'),('https://www.catsg.org/classification','Grupo de clasificación')],
