@@ -436,3 +436,11 @@ Documento rsv05d-propuestas-lote2.md (0ab91d58ffd8e375d6399c03ecf60a85eb099731).
 ## RSV-05d.5–9 — Aprobación editorial
 
 Aprobadas expresamente d.5–9, incluida la corrección excepcional de Arena y Rocío. Integrar solo las decisiones aprobadas, preservar P6 y las escenas BES, controlar relaciones y referencias, cerrar d si los resultados son satisfactorios y comenzar e. Sin publicación.
+
+## RSV-05d.5–9 — Integración certificada y cierre definitivo de RSV-05d
+
+Ejecución [48175524358](https://github.com/alextorurdi/biblilu/actions/runs/48175524358), trabajo 147864389706, éxito de integración, auditoría, NAV-01, artefacto y commit. Candidato 39c1c5400458a071f0ff8cb233bb1f1a83516851; artefacto 16224636262 sha256:129cbe1bf2c92b33bca60b62197335d123b44ee11d8ad7cb1729d45ee855ce81. 12 fichas Seres Vivos y dos de Materiales modificadas; 49 salientes y 11 entrantes externos, 60 direcciones únicas, 30 relaciones bidireccionales, ninguna unidireccional dentro del alcance inventariado. 220 pares de retorno bíblico (+11), 177 pares de entrada BES, 43 retornos sin entrada exacta (candidatos de e, no errores automáticos), 99 P6, 45 fichas con Referencias (Burro remisión pura), 111 pares bibliográficos, 89 citas, 47 fuentes, 325 registros, 46 rutas, 34 escenas y 1533 versículos. Cero incidencias estructurales. Sincronizar datos/modales Arena y Rocío en RSV-06 con alcance controlado; escenas BES y catálogo intactos. RSV-05d cerrada definitivamente. Sin publicación.
+
+## RSV-05e — Apertura
+
+Base certificada 39c1c5400458a071f0ff8cb233bb1f1a83516851. Iniciar barrido de cobertura de BES 2026 de las 34 escenas y 1533 versículos. Distinguir palabra literal, referente contextual, remisión específica, nota explicativa, denominación genérica y posibles falsos positivos; contrastar hebreo cuando afecte a la identificación. Examinar 177 pares entrantes y 43 retornos sin entrada exacta, sin imponer reciprocidad semántica. Conservar 99 P6 y atributos de enlace, texto bíblico y notas; someter toda propuesta de cambio editorial a aprobación antes de integración, incluidas correcciones de enlaces P6 con trazabilidad. Sin publicación.
