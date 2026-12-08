@@ -174,3 +174,7 @@ Ejecución [48021752525](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03f.1–4 — Propuestas de plantas cultivadas
 
 Documento rsv03f1-propuestas.md (9d9c8812890013de2c15bbecba917f49a0997e83). f.1 Almendro/Almendra: taxonomía Kew, domesticación y características, remisión descriptiva con šāqēḏ y Gn 43:11. f.2 Higuera: concordancia Gn 3:7 BES, cultivo antiguo según Tel Tsaf, características. f.3 Lentejas: Vicia lens según Kew, Lens culinaris como sinónimo, domesticación y usos; Gn 25:34 BES dice guiso, original hebreo especifica lentejas, pertinencia de enlace a revisar RSV-05. f.4 Olivo: evidencia de horticultura en Tel Tsaf, distinción formas silvestres/cultivadas, usos, no consumo directo sin preparación. Nuevas fuentes Sánchez-Pérez et al. 2019, Langgut y Garfinkel 2022, Weiss y Zohary 2011; reservas documentales registradas. Pendientes aprobación expresa. Siguiente grupo Trigo, Vid y Viña. Sin modificación de fichas ni publicación.
+
+## RSV-03f.1–4 — Aprobación editorial
+
+Aprobadas RSV-03f.1–4 y las tres incorporaciones bibliográficas el 08/12/2026. Integrar Almendro, Almendra, Higuera, Lentejas y Olivo; conservar rutas, referencias, P6 y figuras; registrar incidencia de Gn 25:34 para RSV-05. Continuar con Trigo, Vid y Viña. Sin publicación.
