@@ -392,3 +392,7 @@ Documento rsv05c-cotejo-lote9.md (9dc4ed631469be7a8ac71bd4c0d2d1d95758c90c). Cin
 ## RSV-05c — Matriz preliminar consolidada
 
 rsv05c-matriz-preliminar.json (333c3874394aac21c13c983a20f004a478f1005f), obtenida del inventario certificado de c.27–31 y los informes 1–9. 47 fuentes, 112 pares únicos, 107 con respaldo pertinente registrado de distinto alcance y cinco con reserva de pasaje específico (Day 2013 y Gordon/Rendsburg en Árbol del Conocimiento, Hess/Nefilim, Koops/Zarzal, Musselman/Tamarisco). 11 pares corresponden a propuestas c.32–39 aún no integradas. Esta matriz es preliminar, no certifica lectura íntegra ni todos los detalles; debe actualizarse al integrar y resolver las reservas mediante decisiones editoriales antes de cerrar RSV-05c. Sin publicación.
+
+## RSV-05c.32–39 — Aprobación editorial modificada
+
+Aprobadas c.32–39 con modificación expresa de c.38: mantener las dos citas narrativas de Hess (1992) y su apoyo en Nefilim, pues el responsable editorial confirma haber accedido a ellas. Registrar acceso confirmado por el responsable, no atribuirlo a comprobación directa del asistente. Añadir los 17 accesos previstos, precisar Noegel p. 16, conservar íntegra Nefilim (sin imagen ni icono). Mantener 88 citas y 112 asociaciones. Sin publicación.
