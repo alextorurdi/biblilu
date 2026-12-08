@@ -432,3 +432,7 @@ Ejecución [48173911105](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05d — Segundo lote de propuestas
 
 Documento rsv05d-propuestas-lote2.md (0ab91d58ffd8e375d6399c03ecf60a85eb099731). d.5 Cabra→Sangre por Gn 37:31, retorno P6 ya presente. d.6 Arena y Rocío: BES «grano» en Gn 41:49 y 27:28, hebreo bār/dāḡān (BDB cotejado), corregir trigo→grano y retirar relaciones a Trigo exclusivamente previa aprobación de cambios en Materiales; no afirmar especie. d.7–8: 91 grupos impresos de Génesis analizados, 76 con ancla inicial en Referencias, 13 sin ancla inicial en Referencias (ocho con destino ya en otra sección, cinco nuevos), dos rangos de capítulos preservados; proponer 13 enlaces y cautela de espigas en Trigo. d.9: añadir Referencias a Asno montés, Becerro y Cordero (seis pares nuevos), mantener Burro como remisión pura. Previsión si se aprueban todas: 49 salientes, 11 entrantes, 220 retornos bíblicos (43 sin entrante exacto, candidatos de e), 177 entrantes BES, 99 P6, 111 pares bibliográficos preservados. No se ha barrido semánticamente todo BES; d.5–9 pendientes de aprobación, no integradas. RSV-05d abierta, e no iniciada. Sin publicación.
+
+## RSV-05d.5–9 — Aprobación editorial
+
+Aprobadas expresamente d.5–9, incluida la corrección excepcional de Arena y Rocío. Integrar solo las decisiones aprobadas, preservar P6 y las escenas BES, controlar relaciones y referencias, cerrar d si los resultados son satisfactorios y comenzar e. Sin publicación.
