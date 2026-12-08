@@ -468,3 +468,7 @@ Revisar menciones explícitas sin enlace: Espino, Pichón, Arbustos y otras menc
 ## RSV-05e.2 — Propuestas elaboradas
 
 Documento rsv05e2-propuestas.md (ac8f72432403c3a978115a104f2726458222a2c5). e.2a Espino Gn 3:18 (qôṣ H6975); b Pichón Gn 15:9 (gôzāl H1469, conservar nota 103); c Arbustos Gn 22:13 (səḇaḵ H5442); d Arbusto Gn 21:15, ampliar ficha principal con śîaḥ H7880, hechos, identificación, etimología y referencias Gn 2:5/21:15 y Job 30:4,7; conservar Matorral y no enlazar directamente «plantas del campo» en Gn 2:5, nota 9 a e.3; e Ángel de Dios Gn 31:11, añadir enlace y retorno P6 conservando formato divino y episodio ya descrito. BDB cotejado electrónicamente, H7880 ausente del catálogo; los demás accesos presentes. Previsión 5 enlaces en 4 escenas, 183 pares entrantes, 225 retornos bíblicos (42 sin entrada exacta), 101 P6, 91 citas, 111 pares bibliográficos, 47 fuentes, cero entradas sin retorno. No integrar hasta aprobación. Notas, genéricos y referentes contextuales a e.3–5. Sin publicación.
+
+## RSV-05e.2a–e — Aprobación editorial
+
+Aprobadas expresamente las cinco propuestas el 8 de diciembre de 2026. Integrar exclusivamente las cinco menciones, ampliación de Arbustos y acceso BDB H7880, retorno P6 de Ángel de Jehová; preservar notas, literal BES y gráficos. Cierre condicionado a controles. Sin publicación.
