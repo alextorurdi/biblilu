@@ -238,3 +238,7 @@ Aprobada E3, El Árbol de la Vida de Ignacio de Ries (1653), y su pie de imagen 
 ## RSV-04c — Apertura e integración por lotes
 
 c.1: 11 PNG locales, optimización WebP y pies, preservar originales. c.2: 18 fotografías remotas y sustitución Arbustos por Choresh 1.JPG, descarga y comprobación de metadatos/bytes. c.3: seis obras de arte seleccionadas y retirada del icono Nefilim, cotejar reproducciones exactas y licencias. c.4: consolidación y controles de integración previos a RSV-04d. Todos los lotes exclusivamente en revision-rsv-seres-vivos; no publicar. Conservar 46 rutas, texto académico, retornos P6, originales y escenas. Registrar cualquier incidencia de procedencia o calidad; no sustituir otra obra sin aprobación.
+
+## RSV-04c.1 — Fotografías locales integradas
+
+Ejecución [48037017024](https://github.com/alextorurdi/biblilu/actions/runs/48037017024), trabajo 147376261643, éxito; candidato 7b237a25. Once PNG convertidos en diez fichas, 9.915.065 → 1.731.050 bytes (82,54 % de ahorro), dimensiones y encuadres conservados, PSNR mínimo 35 dB; originales SHA256 intactos, texto fuera de figuras idéntico. Manifiesto rsv04c1-manifiesto.json y hoja comparativa en artefacto de ejecución. NAV-01 681 páginas, 0 errores. Inspección visual individual pendiente. Continuar c.2; sin publicación.
