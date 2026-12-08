@@ -1,0 +1,3240 @@
+{
+  "base": "d46293f6f9c94a63f76f90455cdf31213e6c187e",
+  "metodo": "Contraste de 32 retornos de auditoría con BES, destinos y secciones; barrido ampliado sobre los 1533 versículos de los dos JSON BES certificados, no nueva auditoría semántica palabra por palabra del hebreo completo. Revisión de alertas fuera de inventario y de los pares léxicos no resueltos por e.4; cotejos interlineales particulares y decisiones P3 SV-18/SV-26.",
+  "patron_ampliado": "(?<![\\p{L}\\p{M}])(?:[áa]rbol(?:es)?|frutos?|ramas?|ramitas?|hojas?|cr[ií]as?|animales?|bestias?|jinetes?|p[áa]jaros?|polluelos?|v[ií]boras?|sierpes?|borregos?|carneros?|terneros?|bueyes?|novillos?|machos|hembras|ganader[ií]a|rebaños?|manadas?|pastores?|pastorear|esquil\\p{L}*|[uú]vas?|racimos?|viñedos?|viña|sarmientos?|semillas?|hierbas?|plantas?|vegetaci[oó]n|espesura|matorrales?|hijos de Dios|hombres de gran fuerza y tamaño|mensajeros?|visitantes?|seres celestiales|caza|cazar|cazador(?:es)?|corderas?|corderos?|cabritos?|cabras?|camellas?|yeguas?|asnas?|palomitas?|tortolitas?|nueces|c[eé]dros?|cipreses|acacias?|[áa]guilas?|buitres?|avestruces?|peces|reptiles?|fieras?|pieles?|leche|lana|miel|caza|caz[aó]|ramaje|ram[óo]n|brote(?:s)?|flor(?:es)?|floreci\\p{L}*|[áa]rboles frutales|p[áa]mpanos?|vara(?:s)?|ganad\\p{L}*|montura(?:s)?|domestic\\p{L}*|cabalg\\p{L}*|seres vivientes)(?![\\p{L}\\p{M}])",
+  "resumen": {
+    "versiculos": 1533,
+    "alertas_ampliadas": 177,
+    "fuera_inventario": 50,
+    "retornos_examinados": 32,
+    "retornos_conservar": 31,
+    "reciprocidad_propuesta": 1,
+    "remanentes_lexicos": 18,
+    "propuestas_enlace": 12,
+    "retornos_nuevos": 11,
+    "p6_nuevos": 6
+  },
+  "retornos": [
+    {
+      "ficha": "almendro",
+      "escena": "41-46",
+      "versiculo": "gn-43-11",
+      "texto": "Entonces Israel, su padre, dijo: «Si no hay otra solución, hagan esto: lleven en sus recipientes algunos de los mejores productos de esta tierra como regalo para aquel hombre: un poco de bálsamo, miel, especias, perfume, nueces y almendras.",
+      "motivo": "Almendra es remisión aprobada al Almendro; mantener referencia de la ficha principal al fruto.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "almendra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "angeles",
+      "escena": "2",
+      "versiculo": "gn-3-24",
+      "texto": "Expulsó al hombre y puso al oriente del jardín de Edén querubines y una espada de fuego que giraba en todas direcciones, para guardar el camino hacia el árbol de la vida.",
+      "motivo": "Querubín es destino específico; Ángeles conserva referencia de clasificación, sin equiparar indiscriminadamente.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "arbol-de-la-vida",
+          "texto"
+        ],
+        [
+          "querubin",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-2-16",
+      "texto": "El Señor Dios le dio esta orden al hombre: «Puedes comer libremente del fruto de todos los árboles del jardín,",
+      "motivo": "Inicio de rango 2:16–17; el nombre aparece enlazado en 2:17.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-1",
+      "texto": "La serpiente era más astuta que todos los animales del campo que el Señor Dios había hecho. Le dijo a la mujer: «¿De verdad Dios les dijo que no comieran de ningún árbol del jardín?»",
+      "motivo": "Inicio del episodio 3:1–5, «ningún árbol» genérico; no enlazar.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "serpiente",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-22",
+      "texto": "El Señor Dios dijo: «Ahora el hombre se ha hecho como uno de nosotros, pues conoce el bien y el mal. Si extiende la mano y toma también del árbol de la vida, comerá y vivirá para siempre».",
+      "motivo": "Consecuencia de comer del árbol; otro árbol (de la vida) explícito y enlazado.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "arbol-de-la-vida",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-6",
+      "texto": "La mujer vio que el árbol era bueno para comer, agradable a la vista y que podía darle sabiduría. Tomó de su fruto y comió. Luego dio también a su marido, que estaba con ella, y él comió.",
+      "motivo": "Árbol prohibido inequívoco por contexto; propuesta .5.2; retorno ya existe.",
+      "decision": "recuperar_reciprocidad_propuesta",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-7",
+      "texto": "Entonces se les abrieron los ojos y se dieron cuenta de que estaban desnudos. Cosieron hojas de higuera y se hicieron ropa para cubrirse.",
+      "motivo": "Consecuencia narrativa, no mención del árbol prohibido.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "higuera",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "aves-de-rapina",
+      "escena": "39",
+      "versiculo": "gn-40-19",
+      "texto": "Dentro de tres días, el faraón te sacará de la prisión y te colgará de un árbol. Las aves comerán tu carne».",
+      "motivo": "Contextual reclasificado expresamente en e.4a.3; no restaurar enlace directo.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "caballo",
+      "escena": "50",
+      "versiculo": "gn-50-9",
+      "texto": "También fueron carros y jinetes. Era un grupo muy grande.",
+      "motivo": "Pārāšîm, jinetes/caballería, no sûs; contexto de caballería válido, no enlazar una persona como animal.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "cardo",
+      "escena": "2",
+      "versiculo": "gn-3-17",
+      "texto": "A Adán le dijo: «Porque hiciste caso a tu mujer y comiste del árbol del que te ordené no comer, la tierra queda maldita por tu causa. Con duro trabajo sacarás de ella tu alimento todos los días de tu vida.",
+      "motivo": "Inicio del rango 3:17–18; cardos explícitos ya enlazados en 3:18.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "ganado-bovino",
+      "escena": "15",
+      "versiculo": "gn-15-9",
+      "texto": "El Señor le dijo: «Tráeme una becerra de tres años, una cabra de tres años, un carnero de tres años, una tórtola y un pichón».",
+      "motivo": "Becerro es destino de becerra; conservar retorno de categoría principal.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "becerro",
+          "texto"
+        ],
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "paloma",
+          "nota"
+        ],
+        [
+          "palomino",
+          "texto"
+        ],
+        [
+          "tortola",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "ganado-bovino",
+      "escena": "18",
+      "versiculo": "gn-18-8",
+      "texto": "Abraham tomó mantequilla, leche y el ternero preparado, y los puso delante de ellos. Mientras comían, él permaneció de pie junto a ellos bajo el árbol.",
+      "motivo": "Becerro es destino de ternero; categoría principal conserva retorno.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "becerro",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "ganado-bovino",
+      "escena": "39",
+      "versiculo": "gn-41-2",
+      "texto": "Del río salieron siete vacas hermosas y gordas, que comenzaron a comer la hierba junto al río.",
+      "motivo": "Vaca es destino específico del sueño; no duplicar.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "ganado-bovino",
+      "escena": "39",
+      "versiculo": "gn-41-26",
+      "texto": "Las siete vacas buenas son siete años, y las siete espigas buenas son también siete años. Los dos sueños significan lo mismo.",
+      "motivo": "Vaca es destino específico en interpretación; no duplicar.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "lentejas",
+      "escena": "25-19",
+      "versiculo": "gn-25-29",
+      "texto": "Un día Jacob estaba preparando un guiso cuando Esaú regresó del campo muy cansado y hambriento.",
+      "motivo": "Inicio del relato del guiso; nota 157 en 25:34 enlaza Lentejas; conservar SV-01.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "matorral",
+      "escena": "20",
+      "versiculo": "gn-22-13",
+      "texto": "Abraham levantó la vista y vio un carnero atrapado por los cuernos entre los arbustos. Tomó el carnero y lo ofreció como ofrenda quemada en lugar de su hijo.",
+      "motivo": "Arbustos es destino aprobado, Matorral remisión; no duplicar.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "zarzal",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "nefilim",
+      "escena": "6",
+      "versiculo": "gn-6-1",
+      "texto": "Cuando los seres humanos comenzaron a multiplicarse sobre la tierra y tuvieron hijas,",
+      "motivo": "Inicio de rango 6:1–4, nota 55 en 6:4 identifica Nefilim.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "nefilim",
+      "escena": "6",
+      "versiculo": "gn-6-2",
+      "texto": "los hijos de Dios vieron que las hijas de los hombres eran hermosas y tomaron como esposas a las que quisieron.",
+      "motivo": "Contexto interpretativo de hijos de Dios; no identificar a los hijos de Dios con Nefilim.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "angeles",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "ficha": "onagro",
+      "escena": "16",
+      "versiculo": "gn-16-12",
+      "texto": "Será como un asno salvaje entre los hombres. Estará contra todos, y todos estarán contra él; y vivirá frente a todos sus hermanos».",
+      "motivo": "Asno salvaje enlazado a Asno montés; Onagro remisión aprobada.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "asno-montes",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "15",
+      "versiculo": "gn-15-9",
+      "texto": "El Señor le dijo: «Tráeme una becerra de tres años, una cabra de tres años, un carnero de tres años, una tórtola y un pichón».",
+      "motivo": "Carnero específico; conservar retorno de categoría principal.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "becerro",
+          "texto"
+        ],
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "paloma",
+          "nota"
+        ],
+        [
+          "palomino",
+          "texto"
+        ],
+        [
+          "tortola",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-21-28",
+      "texto": "Abraham separó siete corderas del rebaño.",
+      "motivo": "Cordero específico, decisión e.4c.3; conservar retorno de categoría principal.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-21-29",
+      "texto": "Abimelec le preguntó: «¿Qué significan estas siete corderas que has separado?».",
+      "motivo": "Cordero específico; categoría principal conserva retorno.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-21-30",
+      "texto": "Abraham respondió: «Acepta estas siete corderas de mi mano como testimonio de que yo cavé este pozo».",
+      "motivo": "Cordero específico; categoría principal conserva retorno.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-22-13",
+      "texto": "Abraham levantó la vista y vio un carnero atrapado por los cuernos entre los arbustos. Tomó el carnero y lo ofreció como ofrenda quemada en lugar de su hijo.",
+      "motivo": "Carnero específico; categoría principal conserva retorno.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "zarzal",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-22-7",
+      "texto": "Isaac dijo: «Padre mío». Abraham respondió: «Aquí estoy, hijo mío». Isaac preguntó: «Tenemos el fuego y la leña, pero ¿dónde está el cordero para la ofrenda quemada?».",
+      "motivo": "Cordero específico aunque śeh es colectivo individual; conservar criterio aprobado.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "oveja",
+      "escena": "20",
+      "versiculo": "gn-22-8",
+      "texto": "Abraham respondió: «Dios mismo proveerá el cordero para la ofrenda quemada, hijo mío». Y los dos siguieron caminando juntos.",
+      "motivo": "Cordero específico aunque śeh es colectivo individual; conservar criterio aprobado.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "serpiente",
+      "escena": "2",
+      "versiculo": "gn-3-15",
+      "texto": "Pondré enemistad entre tú y la mujer, y entre tu descendencia y la suya. Él te aplastará la cabeza, y tú le herirás el talón».",
+      "motivo": "Interlocutora sobrenatural en contexto; nota 20 enlaza serpiente natural para contraste; conservar retorno simbólico sin enlazar pronombre.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "serpiente-natural",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "ficha": "serpiente",
+      "escena": "2",
+      "versiculo": "gn-3-6",
+      "texto": "La mujer vio que el árbol era bueno para comer, agradable a la vista y que podía darle sabiduría. Tomó de su fruto y comió. Luego dio también a su marido, que estaba con ella, y él comió.",
+      "motivo": "Consecuencia de tentación; no hay mención directa de serpiente.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "serpiente-natural",
+      "escena": "1",
+      "versiculo": "gn-1-24",
+      "texto": "Dios dijo: «Que la tierra produzca toda clase de seres vivos: ganado, animales que se arrastran y animales salvajes, cada uno según su especie». Y así fue.",
+      "motivo": "Animales que se arrastran no identifican serpientes específicamente.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "tamarisco",
+      "escena": "20",
+      "versiculo": "gn-21-27",
+      "texto": "Entonces Abraham dio ovejas y ganado a Abimelec, y los dos hicieron un pacto.",
+      "motivo": "Inicio del pacto 21:27–33; nota 131 en 21:33 identifica tamarisco; conservar retorno de episodio.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "ficha": "trigo",
+      "escena": "39",
+      "versiculo": "gn-41-5",
+      "texto": "Volvió a dormirse y tuvo otro sueño. Vio siete espigas llenas y buenas que crecían en un solo tallo.",
+      "motivo": "Reserva de cereal no identificado aprobada e.4d.2.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": []
+    },
+    {
+      "ficha": "vid",
+      "escena": "6",
+      "versiculo": "gn-9-20",
+      "texto": "Noé comenzó a trabajar la tierra y plantó una viña.",
+      "motivo": "Viña designa plantación, no planta individual; remisión/relación aprobada.",
+      "decision": "conservar_retorno_contextual_o_de_categoria",
+      "destinos_presentes": [
+        [
+          "vina",
+          "texto"
+        ]
+      ]
+    }
+  ],
+  "barrido": [
+    {
+      "versiculo": "gn-1-11",
+      "texto": "Dios dijo: «Que la tierra produzca hierba, plantas que den semilla y árboles frutales que den fruto con semilla, cada uno según su especie». Y así fue.",
+      "coincidencias": [
+        "hierba",
+        "plantas",
+        "semilla",
+        "árboles",
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-12",
+      "texto": "La tierra produjo hierba, plantas que daban semilla según su especie y árboles que daban fruto con semilla según su especie. Y Dios vio que era bueno.",
+      "coincidencias": [
+        "hierba",
+        "plantas",
+        "semilla",
+        "árboles",
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-21",
+      "texto": "Dios hizo los grandes animales del mar y todos los seres vivos que se mueven y llenan las aguas, según su especie, y toda clase de aves. Y Dios vio que era bueno.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-24",
+      "texto": "Dios dijo: «Que la tierra produzca toda clase de seres vivos: ganado, animales que se arrastran y animales salvajes, cada uno según su especie». Y así fue.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-25",
+      "texto": "Dios hizo los animales salvajes según su especie, el ganado según su especie y todos los animales que se arrastran por la tierra según su especie. Y Dios vio que era bueno.",
+      "coincidencias": [
+        "animales",
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-26",
+      "texto": "Dios dijo: «Hagamos al ser humano a nuestra imagen, semejante a nosotros. Que gobierne sobre los peces del mar, las aves del cielo, el ganado, toda la tierra y todos los animales que se mueven sobre la tierra».",
+      "coincidencias": [
+        "peces",
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-28",
+      "texto": "Dios los bendijo y les dijo: «Sean fecundos y multiplíquense. Llenen la tierra y domínenla. Gobiernen sobre los peces del mar, las aves del cielo y todos los seres vivos que se mueven sobre la tierra».",
+      "coincidencias": [
+        "peces"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-1-29",
+      "texto": "Dios dijo: «Les doy todas las plantas que producen semilla sobre toda la tierra y todos los árboles que dan fruto con semilla. Todo esto será su alimento.",
+      "coincidencias": [
+        "plantas",
+        "semilla",
+        "árboles",
+        "fruto"
+      ],
+      "fuera_inventario": false,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-1-30",
+      "texto": "Y a todos los animales de la tierra, a todas las aves del cielo y a todos los seres vivos que se mueven sobre la tierra les doy toda planta verde como alimento». Y así fue.",
+      "coincidencias": [
+        "animales",
+        "planta"
+      ],
+      "fuera_inventario": false,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-2-5",
+      "texto": "Cuando el Señor Dios hizo la tierra y el cielo, todavía no había plantas del campo en la tierra ni había brotado la hierba, porque el Señor Dios no había enviado lluvia sobre la tierra y no había nadie para trabajar el suelo.",
+      "coincidencias": [
+        "plantas",
+        "hierba"
+      ],
+      "fuera_inventario": true,
+      "decision": "Nota aprobada ya enlaza Arbustos/Tamarisco, conservar distinción literal.",
+      "entradas_actuales": [
+        [
+          "zarzal",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-2-9",
+      "texto": "El Señor Dios hizo crecer de la tierra toda clase de árboles agradables a la vista y buenos para comer. En medio del jardín estaban el árbol de la vida y el árbol del conocimiento del bien y del mal.",
+      "coincidencias": [
+        "árboles",
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": [
+        [
+          "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "texto"
+        ],
+        [
+          "arbol-de-la-vida",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-2-16",
+      "texto": "El Señor Dios le dio esta orden al hombre: «Puedes comer libremente del fruto de todos los árboles del jardín,",
+      "coincidencias": [
+        "fruto",
+        "árboles"
+      ],
+      "fuera_inventario": true,
+      "decision": "Árboles genéricos del jardín; no duplicar enlaces.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-2-17",
+      "texto": "pero no comas del árbol del conocimiento del bien y del mal, porque el día que comas de él, ciertamente morirás».",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "arbol-de-la-ciencia-del-bien-y-del-mal",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-2-19",
+      "texto": "El Señor Dios formó de la tierra todos los animales del campo y todas las aves del cielo. Luego los llevó al hombre para ver qué nombre les daría. El nombre que el hombre diera a cada ser vivo sería su nombre.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-2-20",
+      "texto": "El hombre puso nombre a todo el ganado, a las aves del cielo y a todos los animales del campo; pero no encontró a nadie como él que pudiera ayudarlo.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-1",
+      "texto": "La serpiente era más astuta que todos los animales del campo que el Señor Dios había hecho. Le dijo a la mujer: «¿De verdad Dios les dijo que no comieran de ningún árbol del jardín?»",
+      "coincidencias": [
+        "animales",
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Árboles genéricos del jardín; no duplicar enlaces.",
+      "entradas_actuales": [
+        [
+          "serpiente",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-2",
+      "texto": "La mujer respondió a la serpiente: «Podemos comer del fruto de los árboles del jardín,",
+      "coincidencias": [
+        "fruto",
+        "árboles"
+      ],
+      "fuera_inventario": false,
+      "decision": "Árboles genéricos del jardín; no duplicar enlaces.",
+      "entradas_actuales": [
+        [
+          "serpiente",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-3",
+      "texto": "pero Dios dijo sobre el fruto del árbol que está en medio del jardín: “No coman de él ni lo toquen, para que no mueran”».",
+      "coincidencias": [
+        "fruto",
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Referente inequívoco del árbol prohibido; propuesta .5.2.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-5",
+      "texto": "Dios sabe que el día que coman de ese fruto se les abrirán los ojos y serán como dioses, conociendo el bien y el mal».",
+      "coincidencias": [
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Fruto del árbol prohibido, pero no identificar fruto como especie ni duplicar enlace.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-6",
+      "texto": "La mujer vio que el árbol era bueno para comer, agradable a la vista y que podía darle sabiduría. Tomó de su fruto y comió. Luego dio también a su marido, que estaba con ella, y él comió.",
+      "coincidencias": [
+        "árbol",
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Referente inequívoco del árbol prohibido; propuesta .5.2.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-7",
+      "texto": "Entonces se les abrieron los ojos y se dieron cuenta de que estaban desnudos. Cosieron hojas de higuera y se hicieron ropa para cubrirse.",
+      "coincidencias": [
+        "hojas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "higuera",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-8",
+      "texto": "Oyeron al Señor Dios que caminaba por el jardín con la brisa de la tarde. Entonces el hombre y su mujer se escondieron del Señor Dios entre los árboles del jardín.",
+      "coincidencias": [
+        "árboles"
+      ],
+      "fuera_inventario": true,
+      "decision": "Árboles genéricos del jardín; no duplicar enlaces.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-11",
+      "texto": "Dios le preguntó: «¿Quién te dijo que estabas desnudo? ¿Comiste del árbol del que te ordené no comer?»",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Referente inequívoco del árbol prohibido; propuesta .5.2.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-12",
+      "texto": "El hombre respondió: «La mujer que me diste por compañera me dio del fruto del árbol, y yo comí».",
+      "coincidencias": [
+        "fruto",
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Referente inequívoco del árbol prohibido; propuesta .5.2.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-14",
+      "texto": "Entonces el Señor Dios dijo a la serpiente: «Por haber hecho esto, serás maldita entre todos los animales domésticos y salvajes. Te arrastrarás sobre tu vientre y comerás polvo todos los días de tu vida.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "serpiente",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-17",
+      "texto": "A Adán le dijo: «Porque hiciste caso a tu mujer y comiste del árbol del que te ordené no comer, la tierra queda maldita por tu causa. Con duro trabajo sacarás de ella tu alimento todos los días de tu vida.",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Referente inequívoco del árbol prohibido; propuesta .5.2.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-18",
+      "texto": "La tierra producirá espinos y cardos para ti, y comerás las plantas del campo.",
+      "coincidencias": [
+        "plantas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cardo",
+          "texto"
+        ],
+        [
+          "centaurea",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-21",
+      "texto": "El Señor Dios hizo ropa de pieles para Adán y su mujer, y los vistió.",
+      "coincidencias": [
+        "pieles"
+      ],
+      "fuera_inventario": true,
+      "decision": "Pieles sin especie; no deducir animal.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-3-22",
+      "texto": "El Señor Dios dijo: «Ahora el hombre se ha hecho como uno de nosotros, pues conoce el bien y el mal. Si extiende la mano y toma también del árbol de la vida, comerá y vivirá para siempre».",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "arbol-de-la-vida",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-3-24",
+      "texto": "Expulsó al hombre y puso al oriente del jardín de Edén querubines y una espada de fuego que giraba en todas direcciones, para guardar el camino hacia el árbol de la vida.",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "arbol-de-la-vida",
+          "texto"
+        ],
+        [
+          "querubin",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-4-3",
+      "texto": "Después de algún tiempo, Caín llevó al Señor una ofrenda del fruto de la tierra.",
+      "coincidencias": [
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-4-4",
+      "texto": "Abel también llevó una ofrenda de las primeras crías de su rebaño y de la grasa de esas crías. El Señor miró con agrado a Abel y su ofrenda,",
+      "coincidencias": [
+        "crías",
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-4-12",
+      "texto": "Cuando cultives la tierra, ya no te dará sus frutos. Serás un fugitivo y andarás de un lugar a otro por la tierra».",
+      "coincidencias": [
+        "frutos"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-4-20",
+      "texto": "Ada dio a luz a Jabal. Él fue antepasado de los que viven en tiendas y crían ganado.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-6-2",
+      "texto": "los hijos de Dios vieron que las hijas de los hombres eran hermosas y tomaron como esposas a las que quisieron.",
+      "coincidencias": [
+        "hijos de dios"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "angeles",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-6-4",
+      "texto": "En aquellos días había en la tierra hombres de gran fuerza y tamaño. También los hubo después, cuando los hijos de Dios tuvieron relaciones con las hijas de los hombres y ellas tuvieron hijos. Estos fueron los grandes hombres de la antigüedad, hombres famosos.",
+      "coincidencias": [
+        "hombres de gran fuerza y tamaño",
+        "hijos de dios"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "nefilim",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-6-7",
+      "texto": "Entonces el Señor dijo: «Borraré de la faz de la tierra al ser humano que he creado, junto con los animales, los que se arrastran por la tierra y las aves del cielo, porque lamento haberlos hecho».",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-6-20",
+      "texto": "Llevarás contigo dos de cada clase de ave, de ganado y de todo animal que se mueve sobre la tierra, para mantenerlos con vida.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-2",
+      "texto": "Toma siete machos y siete hembras de cada animal limpio, y dos de cada animal que no es limpio, un macho y una hembra.",
+      "coincidencias": [
+        "machos",
+        "hembras"
+      ],
+      "fuera_inventario": true,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-3",
+      "texto": "También toma siete machos y siete hembras de las aves del cielo, para que su descendencia siga viviendo sobre la tierra.",
+      "coincidencias": [
+        "machos",
+        "hembras"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-8",
+      "texto": "De los animales limpios y de los que no eran limpios, de las aves y de todo animal que se mueve sobre la tierra,",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-14",
+      "texto": "Con ellos entraron toda clase de animales salvajes y domésticos, toda clase de animales que se arrastran por la tierra y toda clase de aves.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-21",
+      "texto": "Murieron todos los seres vivos que se movían sobre la tierra: aves, ganado, animales salvajes, todos los animales que se movían sobre la tierra y todos los seres humanos.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-7-23",
+      "texto": "Así fueron destruidos todos los seres vivos que había sobre la faz de la tierra: seres humanos, ganado, animales que se arrastran y aves del cielo. Solo quedaron Noé y los que estaban con él en el arca.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-8-1",
+      "texto": "Dios se acordó de Noé y de todos los seres vivos y el ganado que estaban con él en el arca. Dios hizo pasar un viento sobre la tierra, y las aguas comenzaron a bajar.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-8-11",
+      "texto": "Al atardecer la paloma regresó con una hoja de olivo en el pico. Entonces Noé supo que las aguas habían bajado sobre la tierra.",
+      "coincidencias": [
+        "hoja"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "olivo",
+          "texto"
+        ],
+        [
+          "paloma",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-8-17",
+      "texto": "Saca contigo a todos los seres vivos: las aves, el ganado y todos los animales que se mueven sobre la tierra. Que tengan descendencia, sean fecundos y se multipliquen sobre la tierra».",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-8-19",
+      "texto": "También salieron del arca todos los animales, las aves y todos los seres vivos que se mueven sobre la tierra, cada uno según su especie.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-8-20",
+      "texto": "Noé construyó un altar al Señor. Tomó algunos de todos los animales limpios y de todas las aves limpias y los ofreció como ofrendas quemadas sobre el altar.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-9-2",
+      "texto": "Todos los animales de la tierra, las aves del cielo, todo lo que se mueve sobre la tierra y todos los peces del mar tendrán miedo de ustedes. Todos ellos quedan bajo su poder.",
+      "coincidencias": [
+        "animales",
+        "peces"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-9-3",
+      "texto": "Todo animal vivo que se mueve les servirá de alimento. Así como antes les di las plantas verdes, ahora les doy también estos animales.",
+      "coincidencias": [
+        "plantas",
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-9-10",
+      "texto": "y con todos los seres vivos que están con ustedes: las aves, el ganado y todos los animales de la tierra que salieron del arca.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Categorías generales de creación/Diluvio; no reducir a taxón específico.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-9-20",
+      "texto": "Noé comenzó a trabajar la tierra y plantó una viña.",
+      "coincidencias": [
+        "viña"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "vina",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-12-16",
+      "texto": "Por causa de ella, el faraón trató bien a Abram y le dio ovejas, ganado, asnos, siervos, siervas y camellos.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "camello",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-13-2",
+      "texto": "Abram era muy rico en ganado, plata y oro.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-13-5",
+      "texto": "Lot, que viajaba con Abram, también tenía ovejas, ganado y tiendas.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-13-7",
+      "texto": "Hubo una pelea entre los pastores del ganado de Abram y los pastores del ganado de Lot. En ese tiempo los cananeos y los ferezeos todavía vivían en aquella tierra.",
+      "coincidencias": [
+        "pastores",
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-13-8",
+      "texto": "Entonces Abram dijo a Lot: «No debe haber pelea entre tú y yo, ni entre tus pastores y los míos, porque somos familia.",
+      "coincidencias": [
+        "pastores"
+      ],
+      "fuera_inventario": true,
+      "decision": "Oficio pastoril, no especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-15-9",
+      "texto": "El Señor le dijo: «Tráeme una becerra de tres años, una cabra de tres años, un carnero de tres años, una tórtola y un pichón».",
+      "coincidencias": [
+        "cabra",
+        "carnero"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "becerro",
+          "texto"
+        ],
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "paloma",
+          "nota"
+        ],
+        [
+          "palomino",
+          "texto"
+        ],
+        [
+          "tortola",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-15-10",
+      "texto": "Abram tomó todos estos animales, los cortó por la mitad y puso cada mitad frente a la otra. Pero no cortó las aves.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-15-17",
+      "texto": "Cuando el sol se puso y todo quedó oscuro, apareció un fuego que echaba humo y una llama encendida que pasaron entre los animales partidos.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Animales del sacrificio enumerados en 15:9; no duplicar.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-18-4",
+      "texto": "Permitan que traigan un poco de agua para lavarles los pies. Descansen bajo el árbol.",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Árbol del lugar de Mamre; Gn 18:1 ya enlaza Encina, especie concreta del árbol no determinada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-18-7",
+      "texto": "Luego corrió al ganado, escogió un ternero joven y bueno, y se lo dio a un siervo, que lo preparó rápidamente.",
+      "coincidencias": [
+        "ganado",
+        "ternero"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "becerro",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-18-8",
+      "texto": "Abraham tomó mantequilla, leche y el ternero preparado, y los puso delante de ellos. Mientras comían, él permaneció de pie junto a ellos bajo el árbol.",
+      "coincidencias": [
+        "leche",
+        "ternero",
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Árbol del lugar de Mamre; Gn 18:1 ya enlaza Encina, especie concreta del árbol no determinada.",
+      "entradas_actuales": [
+        [
+          "becerro",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-19-25",
+      "texto": "Destruyó aquellas ciudades, toda la llanura, todos sus habitantes y toda la vegetación de la tierra.",
+      "coincidencias": [
+        "vegetación"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-20-14",
+      "texto": "Entonces Abimelec dio a Abraham ovejas, ganado, siervos y siervas, y le devolvió a Sara, su mujer.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-21-27",
+      "texto": "Entonces Abraham dio ovejas y ganado a Abimelec, y los dos hicieron un pacto.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-21-28",
+      "texto": "Abraham separó siete corderas del rebaño.",
+      "coincidencias": [
+        "corderas",
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-21-29",
+      "texto": "Abimelec le preguntó: «¿Qué significan estas siete corderas que has separado?».",
+      "coincidencias": [
+        "corderas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-21-30",
+      "texto": "Abraham respondió: «Acepta estas siete corderas de mi mano como testimonio de que yo cavé este pozo».",
+      "coincidencias": [
+        "corderas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-21-33",
+      "texto": "Abraham plantó un árbol en Beerseba y allí adoró al Señor, el Dios eterno.",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": true,
+      "decision": "Nota aprobada ya enlaza Arbustos/Tamarisco, conservar distinción literal.",
+      "entradas_actuales": [
+        [
+          "tamarisco",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-22-7",
+      "texto": "Isaac dijo: «Padre mío». Abraham respondió: «Aquí estoy, hijo mío». Isaac preguntó: «Tenemos el fuego y la leña, pero ¿dónde está el cordero para la ofrenda quemada?».",
+      "coincidencias": [
+        "cordero"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-22-8",
+      "texto": "Abraham respondió: «Dios mismo proveerá el cordero para la ofrenda quemada, hijo mío». Y los dos siguieron caminando juntos.",
+      "coincidencias": [
+        "cordero"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cordero",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-22-13",
+      "texto": "Abraham levantó la vista y vio un carnero atrapado por los cuernos entre los arbustos. Tomó el carnero y lo ofreció como ofrenda quemada en lugar de su hijo.",
+      "coincidencias": [
+        "carnero"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "zarzal",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-23-17",
+      "texto": "Así el campo de Efrón en Macpela, cerca de Mamre, junto con la cueva y todos los árboles que había dentro y alrededor del campo,",
+      "coincidencias": [
+        "árboles"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-24-35",
+      "texto": "El Señor ha bendecido mucho a mi señor y lo ha hecho muy rico. Le ha dado ovejas, ganado, plata, oro, siervos, siervas, camellos y asnos.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "camello",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-25-27",
+      "texto": "Los niños crecieron. Esaú llegó a ser un cazador experto, hombre del campo; Jacob era tranquilo y prefería vivir en tiendas.",
+      "coincidencias": [
+        "cazador"
+      ],
+      "fuera_inventario": false,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-25-28",
+      "texto": "Isaac amaba más a Esaú porque le gustaba la carne de los animales que cazaba, pero Rebeca amaba más a Jacob.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-26-14",
+      "texto": "Tenía muchas ovejas, ganado y siervos, y los filisteos le tenían envidia.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-26-20",
+      "texto": "Pero los pastores de Gerar discutieron con los pastores de Isaac y dijeron: «El agua es nuestra». Por eso Isaac llamó al pozo Esec, porque habían discutido con él.",
+      "coincidencias": [
+        "pastores"
+      ],
+      "fuera_inventario": true,
+      "decision": "Oficio pastoril, no especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-27-3",
+      "texto": "Toma tus armas, tu arco y tus flechas, y ve al campo a cazar algo para mí.",
+      "coincidencias": [
+        "cazar"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-27-5",
+      "texto": "Rebeca estaba escuchando mientras Isaac hablaba con su hijo Esaú. Cuando Esaú salió al campo para cazar algo,",
+      "coincidencias": [
+        "cazar"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-27-9",
+      "texto": "Ve al rebaño y tráeme dos buenos cabritos. Yo prepararé con ellos una comida sabrosa para tu padre, como a él le gusta.",
+      "coincidencias": [
+        "rebaño",
+        "cabritos"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-27-13",
+      "texto": "Su madre respondió: «Que esa maldición caiga sobre mí, hijo mío. Solo haz lo que te digo. Ve y tráeme los cabritos».",
+      "coincidencias": [
+        "cabritos"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-27-14",
+      "texto": "Jacob fue, tomó los cabritos y los llevó a su madre. Ella preparó una comida sabrosa, como le gustaba a su padre.",
+      "coincidencias": [
+        "cabritos"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-27-16",
+      "texto": "Luego cubrió las manos y la parte lisa del cuello de Jacob con las pieles de los cabritos.",
+      "coincidencias": [
+        "pieles",
+        "cabritos"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-27-25",
+      "texto": "Isaac dijo: «Tráeme la comida para que coma de lo que cazó mi hijo y luego te bendiga». Jacob se la llevó, y él comió. También le llevó vino, y bebió.",
+      "coincidencias": [
+        "cazó"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-27-30",
+      "texto": "Apenas Isaac terminó de bendecir a Jacob, y Jacob acababa de salir, llegó Esaú de cazar.",
+      "coincidencias": [
+        "cazar"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-27-33",
+      "texto": "Isaac comenzó a temblar con mucha fuerza y dijo: «Entonces, ¿quién fue el que cazó algo y me lo trajo? Yo comí de todo antes de que llegaras y lo bendije. Y bendecido quedará».",
+      "coincidencias": [
+        "cazó"
+      ],
+      "fuera_inventario": true,
+      "decision": "Caza sin identificación de especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-29-2",
+      "texto": "Allí vio un pozo en el campo. Cerca del pozo descansaban tres rebaños de ovejas, porque de aquel pozo daban de beber a los rebaños. Una gran piedra cubría la boca del pozo.",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-29-3",
+      "texto": "Cuando se reunían todos los rebaños, los pastores quitaban la piedra, daban agua a las ovejas y luego volvían a poner la piedra sobre la boca del pozo.",
+      "coincidencias": [
+        "rebaños",
+        "pastores"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-29-4",
+      "texto": "Jacob preguntó a los pastores: «Hermanos, ¿de dónde son?». Ellos respondieron: «De Harán».",
+      "coincidencias": [
+        "pastores"
+      ],
+      "fuera_inventario": true,
+      "decision": "Oficio pastoril, no especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-29-7",
+      "texto": "Jacob dijo: «Todavía es temprano y no es hora de reunir el ganado. Den agua a las ovejas y llévenlas otra vez a pastar».",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-29-8",
+      "texto": "Ellos respondieron: «No podemos hacerlo hasta que se reúnan todos los rebaños y quiten la piedra de la boca del pozo. Entonces podremos dar agua a las ovejas».",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-29-10",
+      "texto": "Cuando Jacob vio a Raquel, hija de Labán, hermano de su madre, y vio las ovejas de Labán, se acercó, quitó la piedra de la boca del pozo y dio agua al rebaño.",
+      "coincidencias": [
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-30-29",
+      "texto": "Jacob respondió: «Tú sabes cómo he trabajado para ti y cómo ha aumentado tu ganado bajo mi cuidado.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-31",
+      "texto": "Labán preguntó: «¿Qué debo darte?». Jacob respondió: «No me des nada. Volveré a cuidar tus rebaños si haces esto por mí:",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-32",
+      "texto": "Hoy pasaré por todos tus rebaños y apartaré todas las ovejas manchadas o de color oscuro, y todas las cabras manchadas o moteadas. Esas serán mi pago.",
+      "coincidencias": [
+        "rebaños",
+        "cabras"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-30-33",
+      "texto": "En adelante será fácil comprobar mi honradez. Cuando revises lo que me pertenece, si encuentras alguna cabra que no sea manchada o moteada, o alguna oveja que no sea de color oscuro, podrás considerarla robada».",
+      "coincidencias": [
+        "cabra"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-30-35",
+      "texto": "Pero aquel mismo día Labán separó los machos cabríos rayados y manchados, todas las cabras moteadas o manchadas y todas las ovejas de color oscuro. Los puso al cuidado de sus hijos",
+      "coincidencias": [
+        "machos",
+        "cabras"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-30-36",
+      "texto": "y dejó tres días de camino entre ellos y Jacob. Mientras tanto, Jacob siguió cuidando el resto de los rebaños de Labán.",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-37",
+      "texto": "Jacob tomó ramas verdes de álamo, almendro y plátano oriental, y quitó parte de la corteza para dejar al descubierto franjas blancas.",
+      "coincidencias": [
+        "ramas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "alamo",
+          "texto"
+        ],
+        [
+          "almendro",
+          "texto"
+        ],
+        [
+          "platano-oriental",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-30-38",
+      "texto": "Luego puso las ramas peladas frente a los animales, en los canales de agua donde los rebaños venían a beber. Los animales se apareaban cuando venían a beber.",
+      "coincidencias": [
+        "ramas",
+        "animales",
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Ramas y rebaños del episodio 30:37–42; especies de ramas ya enlazadas en 30:37; crías no individualizadas.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-39",
+      "texto": "Así los animales se apareaban frente a las ramas y tenían crías rayadas, moteadas y manchadas.",
+      "coincidencias": [
+        "animales",
+        "ramas",
+        "crías"
+      ],
+      "fuera_inventario": false,
+      "decision": "Ramas y rebaños del episodio 30:37–42; especies de ramas ya enlazadas en 30:37; crías no individualizadas.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-40",
+      "texto": "Jacob separaba estas crías y hacía que el resto del rebaño mirara hacia los animales rayados y oscuros de Labán. Mantuvo sus propios rebaños separados y no los mezcló con los de Labán.",
+      "coincidencias": [
+        "crías",
+        "rebaño",
+        "animales",
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Crías = keśeḇ, propuesta .5.5; rebaños genéricos conservados.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-41",
+      "texto": "Cada vez que se apareaban los animales más fuertes, Jacob ponía las ramas delante de ellos en los canales de agua.",
+      "coincidencias": [
+        "animales",
+        "ramas"
+      ],
+      "fuera_inventario": true,
+      "decision": "Ramas y rebaños del episodio 30:37–42; especies de ramas ya enlazadas en 30:37; crías no individualizadas.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-42",
+      "texto": "Pero cuando los animales eran débiles, no ponía las ramas. Así los animales más débiles quedaban para Labán y los más fuertes para Jacob.",
+      "coincidencias": [
+        "animales",
+        "ramas"
+      ],
+      "fuera_inventario": true,
+      "decision": "Ramas y rebaños del episodio 30:37–42; especies de ramas ya enlazadas en 30:37; crías no individualizadas.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-30-43",
+      "texto": "De esta manera Jacob llegó a ser muy rico. Tuvo grandes rebaños, siervos y siervas, camellos y asnos.",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "camello",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-31-4",
+      "texto": "Jacob mandó llamar a Raquel y a Lea al campo, donde estaba su rebaño.",
+      "coincidencias": [
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-8",
+      "texto": "Si él decía: “Las crías manchadas serán tu pago”, entonces todo el rebaño tenía crías manchadas. Y si decía: “Las rayadas serán tu pago”, entonces todo el rebaño tenía crías rayadas.",
+      "coincidencias": [
+        "crías",
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-9",
+      "texto": "Así Dios le quitó el ganado a su padre y me lo dio a mí.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-10",
+      "texto": "Cuando los animales se apareaban, tuve un sueño. Vi que los machos que cubrían a las hembras eran rayados, manchados y moteados.",
+      "coincidencias": [
+        "animales",
+        "machos",
+        "hembras"
+      ],
+      "fuera_inventario": true,
+      "decision": "Machos = ʿattûḏ, machos cabríos, propuesta .5.6.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-12",
+      "texto": "Él dijo: “Mira bien. Todos los machos que cubren a las hembras son rayados, manchados y moteados, porque he visto todo lo que Labán te ha hecho.",
+      "coincidencias": [
+        "machos",
+        "hembras"
+      ],
+      "fuera_inventario": true,
+      "decision": "Machos = ʿattûḏ, machos cabríos, propuesta .5.6.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-18",
+      "texto": "Puso en marcha todo su ganado y todos los bienes que había conseguido en Padán-aram, y se preparó para ir a Isaac, su padre, en la tierra de Canaán.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-19",
+      "texto": "Labán había ido a esquilar sus ovejas. Mientras tanto, Raquel robó los ídolos de la casa de su padre.",
+      "coincidencias": [
+        "esquilar"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-31-38",
+      "texto": "Durante estos veinte años he estado contigo. Tus ovejas y tus cabras no perdieron sus crías, y nunca comí un carnero de tus rebaños.",
+      "coincidencias": [
+        "cabras",
+        "crías",
+        "carnero",
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-31-39",
+      "texto": "Nunca te llevé un animal despedazado por una fiera. Yo mismo pagaba la pérdida. Tú me hacías responsable de todo lo robado, de día o de noche.",
+      "coincidencias": [
+        "fiera"
+      ],
+      "fuera_inventario": true,
+      "decision": "Fiera no identificada, preservar SV-23–24.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-41",
+      "texto": "Así pasé veinte años en tu casa. Trabajé catorce años por tus dos hijas y seis años por tu ganado, y cambiaste mi salario diez veces.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-31-43",
+      "texto": "Labán respondió a Jacob: «Estas mujeres son mis hijas, estos niños son mis nietos y estos rebaños son míos. Todo lo que ves es mío. Pero ¿qué puedo hacer hoy contra mis hijas o contra los hijos que ellas han tenido?",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-32-3",
+      "texto": "Jacob envió mensajeros delante de él a su hermano Esaú, a la tierra de Seir, en la región de Edom.",
+      "coincidencias": [
+        "mensajeros"
+      ],
+      "fuera_inventario": true,
+      "decision": "Mensajeros humanos, no seres celestiales.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-32-5",
+      "texto": "Tengo ganado, asnos, ovejas, siervos y siervas. Envío este mensaje a mi señor para hallar favor ante tus ojos”».",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-32-6",
+      "texto": "Los mensajeros regresaron y dijeron: «Fuimos a ver a tu hermano Esaú. Él también viene a tu encuentro con cuatrocientos hombres».",
+      "coincidencias": [
+        "mensajeros"
+      ],
+      "fuera_inventario": true,
+      "decision": "Mensajeros humanos, no seres celestiales.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-32-7",
+      "texto": "Jacob tuvo mucho miedo y se llenó de angustia. Dividió a la gente que estaba con él, junto con las ovejas, el ganado y los camellos, en dos grupos.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "camello",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-32-14",
+      "texto": "doscientas cabras y veinte machos cabríos, doscientas ovejas y veinte carneros,",
+      "coincidencias": [
+        "cabras",
+        "machos",
+        "carneros"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ],
+        [
+          "carnero",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-32-15",
+      "texto": "treinta camellas con sus crías, cuarenta vacas y diez toros, veinte asnas y diez asnos.",
+      "coincidencias": [
+        "camellas",
+        "crías",
+        "asnas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "camello",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-32-16",
+      "texto": "Entregó cada grupo de animales a sus siervos y les dijo: «Vayan delante de mí y dejen espacio entre un grupo y otro».",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Grupos mixtos de animales de regalo; especies ya enumeradas en 32:14–15.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-32-17",
+      "texto": "Al primero le ordenó: «Cuando mi hermano Esaú te encuentre y te pregunte: “¿De quién eres? ¿Adónde vas? ¿De quién son estos animales?”,",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Grupos mixtos de animales de regalo; especies ya enumeradas en 32:14–15.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-32-19",
+      "texto": "Dio las mismas instrucciones al segundo, al tercero y a todos los que iban con los animales: «Así hablarán a Esaú cuando lo encuentren.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Grupos mixtos de animales de regalo; especies ya enumeradas en 32:14–15.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-33-8",
+      "texto": "Esaú preguntó: «¿Qué querías hacer con todos esos grupos de animales que encontré?». Jacob respondió: «Quería hallar favor ante mi señor».",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Grupos mixtos de animales de regalo; especies ya enumeradas en 32:14–15.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-33-13",
+      "texto": "Pero Jacob respondió: «Mi señor sabe que los niños son pequeños y que tengo ovejas y vacas que todavía alimentan a sus crías. Si las hacemos avanzar demasiado en un solo día, morirán.",
+      "coincidencias": [
+        "crías"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ],
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-33-14",
+      "texto": "Pase mi señor delante de su siervo. Yo avanzaré poco a poco, al paso del ganado y de los niños, hasta llegar a Seir, donde está mi señor».",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-33-17",
+      "texto": "Jacob fue a Sucot. Allí construyó una casa para sí y refugios para su ganado. Por eso llamó Sucot a aquel lugar.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-34-5",
+      "texto": "Jacob oyó que Siquem había deshonrado a su hija Dina. Pero como sus hijos estaban en el campo con el ganado, Jacob guardó silencio hasta que regresaron.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-34-23",
+      "texto": "Entonces su ganado, sus bienes y todos sus animales serán nuestros. Aceptemos su condición y dejemos que vivan con nosotros».",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-34-28",
+      "texto": "Tomaron sus ovejas, su ganado, sus asnos y todo lo que había en la ciudad y en el campo.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-36-6",
+      "texto": "Esaú tomó a sus mujeres, sus hijos, sus hijas, toda la gente de su casa, su ganado, sus animales y todos los bienes que había conseguido en Canaán, y se fue lejos de su hermano Jacob.",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-36-7",
+      "texto": "Los dos tenían tantos bienes y tanto ganado que la tierra no era suficiente para que vivieran juntos.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-37-14",
+      "texto": "Israel le dijo: «Ve y mira si tus hermanos están bien y si el ganado está bien. Luego vuelve y cuéntame». Así lo envió desde el valle de Hebrón, y José llegó a Siquem.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-37-16",
+      "texto": "José respondió: «Busco a mis hermanos. Por favor, dime dónde están cuidando sus rebaños».",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-37-31",
+      "texto": "Entonces mataron un cabrito, tomaron la túnica de José y la empaparon en sangre.",
+      "coincidencias": [
+        "cabrito"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-38-12",
+      "texto": "Pasó bastante tiempo y murió la mujer de Judá, hija de Súa. Después del tiempo de duelo, Judá fue a Timnat, donde estaban esquilando sus ovejas. Su amigo Hira de Adulam fue con él.",
+      "coincidencias": [
+        "esquilando"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-38-13",
+      "texto": "Tamar recibió la noticia: «Tu suegro va a Timnat a esquilar sus ovejas».",
+      "coincidencias": [
+        "esquilar"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-38-17",
+      "texto": "Judá respondió: «Te enviaré un cabrito de mi rebaño». Ella preguntó: «¿Qué me dejarás como garantía hasta que lo envíes?».",
+      "coincidencias": [
+        "cabrito",
+        "rebaño"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-38-20",
+      "texto": "Judá envió el cabrito por medio de su amigo Hira para recuperar lo que había dejado como garantía, pero Hira no encontró a la mujer.",
+      "coincidencias": [
+        "cabrito"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-38-23",
+      "texto": "Judá respondió: «Que se quede con las cosas, para que no se rían de nosotros. Yo envié el cabrito, pero tú no la encontraste».",
+      "coincidencias": [
+        "cabrito"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-40-10",
+      "texto": "La vid tenía tres ramas. Brotó, floreció y produjo racimos de uvas maduras.",
+      "coincidencias": [
+        "ramas",
+        "floreció",
+        "racimos",
+        "uvas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "vid",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-40-11",
+      "texto": "Yo tenía en la mano la copa del faraón. Tomé las uvas, las exprimí en la copa y puse la copa en la mano del faraón».",
+      "coincidencias": [
+        "uvas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Uvas explícitas; SV-26 pendiente, propuesta .5.3.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-40-12",
+      "texto": "José dijo: «Esta es la interpretación: las tres ramas son tres días.",
+      "coincidencias": [
+        "ramas"
+      ],
+      "fuera_inventario": true,
+      "decision": "Ramas del sueño; Vid ya enlazada en 40:9–10; no duplicar.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-40-19",
+      "texto": "Dentro de tres días, el faraón te sacará de la prisión y te colgará de un árbol. Las aves comerán tu carne».",
+      "coincidencias": [
+        "árbol"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-41-2",
+      "texto": "Del río salieron siete vacas hermosas y gordas, que comenzaron a comer la hierba junto al río.",
+      "coincidencias": [
+        "hierba"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-41-18",
+      "texto": "Del río salieron siete vacas gordas y hermosas, que comenzaron a comer la hierba junto al río.",
+      "coincidencias": [
+        "hierba"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "vaca",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-43-11",
+      "texto": "Entonces Israel, su padre, dijo: «Si no hay otra solución, hagan esto: lleven en sus recipientes algunos de los mejores productos de esta tierra como regalo para aquel hombre: un poco de bálsamo, miel, especias, perfume, nueces y almendras.",
+      "coincidencias": [
+        "miel",
+        "nueces"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "almendra",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-45-10",
+      "texto": "Vivirás en la tierra de Gosén, cerca de mí, tú, tus hijos, tus nietos, tus ovejas, tu ganado y todo lo que tienes.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-45-17",
+      "texto": "Entonces el faraón dijo a José: «Di a tus hermanos: “Carguen sus animales y regresen a la tierra de Canaán.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Animales de transporte/propiedad sin especie determinada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-45-23",
+      "texto": "A su padre le envió diez asnos cargados con las mejores cosas de Egipto y diez asnas cargadas con grano, pan y alimento para el viaje.",
+      "coincidencias": [
+        "asnas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-46-6",
+      "texto": "También llevaron su ganado y todos los bienes que habían adquirido en la tierra de Canaán. Así Jacob y toda su familia llegaron a Egipto.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-46-32",
+      "texto": "Ellos son pastores y se dedican al ganado. Han traído sus ovejas, sus vacas y todo lo que tienen”.",
+      "coincidencias": [
+        "pastores",
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-46-34",
+      "texto": "respondan: “Tus siervos hemos cuidado ganado desde nuestra juventud hasta ahora, como nuestros padres”. Así podrán vivir en la tierra de Gosén, porque los egipcios consideran detestables a los pastores».",
+      "coincidencias": [
+        "ganado",
+        "pastores"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "cabra",
+          "nota"
+        ],
+        [
+          "carnero",
+          "nota"
+        ],
+        [
+          "oveja",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-47-1",
+      "texto": "José fue a informar al faraón: «Mi padre y mis hermanos han llegado de la tierra de Canaán con sus ovejas, su ganado y todo lo que tienen. Ahora están en la tierra de Gosén».",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-47-3",
+      "texto": "El faraón les preguntó: «¿A qué se dedican?». Ellos respondieron: «Tus siervos somos pastores, como lo fueron nuestros padres».",
+      "coincidencias": [
+        "pastores"
+      ],
+      "fuera_inventario": true,
+      "decision": "Oficio pastoril, no especie.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-4",
+      "texto": "También dijeron: «Hemos venido a vivir por un tiempo en esta tierra porque no hay pasto para nuestros rebaños en Canaán. El hambre es muy fuerte allí. Por favor, permite que tus siervos vivan en la tierra de Gosén».",
+      "coincidencias": [
+        "rebaños"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-6",
+      "texto": "Toda la tierra de Egipto está delante de ti. Haz que tu padre y tus hermanos vivan en la mejor parte del país. Que vivan en Gosén. Y si sabes que entre ellos hay hombres capaces, ponlos a cargo de mi ganado».",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-16",
+      "texto": "José respondió: «Traigan su ganado. Si ya no tienen dinero, les daré alimento a cambio de sus animales».",
+      "coincidencias": [
+        "ganado",
+        "animales"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-17",
+      "texto": "Ellos llevaron su ganado a José, y él les dio alimento a cambio de sus caballos, ovejas, vacas y asnos. Así los alimentó durante aquel año a cambio de todo su ganado.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "caballo",
+          "texto"
+        ],
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-47-18",
+      "texto": "Cuando terminó aquel año, volvieron a él al año siguiente y dijeron: «No podemos ocultar a nuestro señor que se acabó nuestro dinero y que nuestros animales ya pertenecen a nuestro señor. No nos queda nada para darte excepto nuestros cuerpos y nuestras tierras.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Animales de transporte/propiedad sin especie determinada.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-19",
+      "texto": "¿Por qué hemos de morir delante de ti, nosotros y nuestras tierras? Cómpranos a nosotros y nuestras tierras a cambio de alimento. Nosotros y nuestras tierras perteneceremos al faraón. Danos semilla para que podamos vivir y la tierra no quede desierta».",
+      "coincidencias": [
+        "semilla"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-47-23",
+      "texto": "Entonces José dijo al pueblo: «Hoy los he comprado a ustedes y sus tierras para el faraón. Aquí tienen semilla para sembrar la tierra.",
+      "coincidencias": [
+        "semilla"
+      ],
+      "fuera_inventario": true,
+      "decision": "Vegetación, semilla o fruto sin especie identificada; conservar enlaces específicos si ya existen.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-49-3",
+      "texto": "Rubén, tú eres mi hijo mayor, mi fuerza y el primer fruto de mi vigor. Eres primero en honor y primero en poder.",
+      "coincidencias": [
+        "fruto"
+      ],
+      "fuera_inventario": true,
+      "decision": "Fruto en sentido figurado de primogenitura humana.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-49-6",
+      "texto": "No quiero participar en sus planes ni unirme a sus reuniones, porque en su ira mataron hombres y por capricho hirieron animales.",
+      "coincidencias": [
+        "animales"
+      ],
+      "fuera_inventario": true,
+      "decision": "Animales = šôr, propuesta .5.7.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-49-9",
+      "texto": "Judá es como un cachorro de león. Hijo mío, vuelves después de cazar. Se agacha y se echa como un león. ¿Quién se atreverá a despertarlo?",
+      "coincidencias": [
+        "cazar"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "leon",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-49-11",
+      "texto": "Atará su asno a la vid y su cría a la mejor rama. Lavará su ropa en vino y su manto en la sangre de las uvas.",
+      "coincidencias": [
+        "cría",
+        "rama",
+        "uvas"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "asno",
+          "texto"
+        ],
+        [
+          "vid",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-49-12",
+      "texto": "Sus ojos estarán oscuros por el vino y sus dientes blancos por la leche.",
+      "coincidencias": [
+        "leche"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "leon",
+          "nota"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-49-17",
+      "texto": "Dan será como una serpiente junto al camino, una víbora junto al sendero, que muerde los talones del caballo y hace caer al jinete hacia atrás.",
+      "coincidencias": [
+        "víbora",
+        "jinete"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "caballo",
+          "texto"
+        ],
+        [
+          "serpiente-natural",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-49-21",
+      "texto": "Neftalí es como una cierva libre que tiene crías hermosas.",
+      "coincidencias": [
+        "crías"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ciervo",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-49-22",
+      "texto": "José es como una rama fecunda junto a una fuente, cuyas ramas pasan por encima del muro.",
+      "coincidencias": [
+        "rama",
+        "ramas"
+      ],
+      "fuera_inventario": true,
+      "decision": "Imagen poética discutida; conservar nota 258 y sin enlace; NET contempla asno salvaje como lectura alternativa.",
+      "entradas_actuales": []
+    },
+    {
+      "versiculo": "gn-50-8",
+      "texto": "además de toda la familia de José, sus hermanos y la familia de su padre. Solo dejaron en la tierra de Gosén a sus niños, sus ovejas y su ganado.",
+      "coincidencias": [
+        "ganado"
+      ],
+      "fuera_inventario": false,
+      "decision": "Conservar criterios de e.1–4: destino específico existente, denominación general sin destino o referencia ya resuelta; no añadir enlace por coincidencia ampliada.",
+      "entradas_actuales": [
+        [
+          "ganado-bovino",
+          "texto"
+        ],
+        [
+          "oveja",
+          "texto"
+        ]
+      ]
+    },
+    {
+      "versiculo": "gn-50-9",
+      "texto": "También fueron carros y jinetes. Era un grupo muy grande.",
+      "coincidencias": [
+        "jinetes"
+      ],
+      "fuera_inventario": false,
+      "decision": "Jinetes: mantener referencia contextual de Caballo; no equiparar persona con animal.",
+      "entradas_actuales": []
+    }
+  ],
+  "remanentes": [
+    {
+      "v": "gn-16-7",
+      "s": "16",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-16-9",
+      "s": "16",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-16-10",
+      "s": "16",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-16-11",
+      "s": "16",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-16-12",
+      "s": "16",
+      "f": "asno",
+      "t": "asno",
+      "decision": "conservar Asno montés"
+    },
+    {
+      "v": "gn-21-15",
+      "s": "20",
+      "f": "matorral",
+      "t": "arbusto",
+      "decision": "conservar Arbustos"
+    },
+    {
+      "v": "gn-21-17",
+      "s": "20",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-22-11",
+      "s": "20",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-22-12",
+      "s": "20",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-22-13",
+      "s": "20",
+      "f": "matorral",
+      "t": "arbustos",
+      "decision": "conservar Arbustos"
+    },
+    {
+      "v": "gn-22-15",
+      "s": "20",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-31-11",
+      "s": "30-25",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "conservar Ángel de Jehová como destino específico ya enlazado"
+    },
+    {
+      "v": "gn-40-11",
+      "s": "39",
+      "f": "vid",
+      "t": "uvas",
+      "decision": "propuesta .5.3"
+    },
+    {
+      "v": "gn-46-32",
+      "s": "45-4",
+      "f": "vaca",
+      "t": "vacas",
+      "decision": "conservar Ganado bovino por bāqār"
+    },
+    {
+      "v": "gn-47-17",
+      "s": "47-13",
+      "f": "vaca",
+      "t": "vacas",
+      "decision": "conservar Ganado bovino por bāqār"
+    },
+    {
+      "v": "gn-48-16",
+      "s": "47-27",
+      "f": "angeles",
+      "t": "ángel",
+      "decision": "propuesta .5.4: destino específico, no Ángeles"
+    },
+    {
+      "v": "gn-49-17",
+      "s": "47-27",
+      "f": "serpiente",
+      "t": "serpiente",
+      "decision": "conservar Serpiente natural"
+    },
+    {
+      "v": "gn-50-9",
+      "s": "50",
+      "f": "caballo",
+      "t": "jinetes",
+      "decision": "conservar retorno contextual"
+    }
+  ],
+  "casos_adicionales": [
+    {
+      "v": "gn-32-24",
+      "decision": "propuesta .5.8, nota 198 y Os 12:3–4; no convertir «hombre» en identificación directa"
+    },
+    {
+      "v": "gn-24-7",
+      "decision": "conservar Ángeles, enviado de Dios no identificación específica aprobada"
+    },
+    {
+      "v": "gn-24-40",
+      "decision": "conservar Ángeles"
+    },
+    {
+      "v": "gn-18-2",
+      "decision": "nota 119 ya enlaza Ángeles y Ángel de Jehová"
+    },
+    {
+      "v": "gn-6-4",
+      "decision": "nota 55 ya identifica Nefilim"
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "RSV-05e.5.2",
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-3",
+      "termino": "árbol",
+      "clase": "texto",
+      "tipo": "contextual",
+      "p6": false,
+      "retorno_existente": false,
+      "texto": "pero Dios dijo sobre el fruto del árbol que está en medio del jardín: “No coman de él ni lo toquen, para que no mueran”»."
+    },
+    {
+      "id": "RSV-05e.5.2",
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-6",
+      "termino": "árbol",
+      "clase": "texto",
+      "tipo": "contextual",
+      "p6": false,
+      "retorno_existente": true,
+      "texto": "La mujer vio que el árbol era bueno para comer, agradable a la vista y que podía darle sabiduría. Tomó de su fruto y comió. Luego dio también a su marido, que estaba con ella, y él comió."
+    },
+    {
+      "id": "RSV-05e.5.2",
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-11",
+      "termino": "árbol",
+      "clase": "texto",
+      "tipo": "contextual",
+      "p6": false,
+      "retorno_existente": false,
+      "texto": "Dios le preguntó: «¿Quién te dijo que estabas desnudo? ¿Comiste del árbol del que te ordené no comer?»"
+    },
+    {
+      "id": "RSV-05e.5.2",
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-12",
+      "termino": "árbol",
+      "clase": "texto",
+      "tipo": "contextual",
+      "p6": false,
+      "retorno_existente": false,
+      "texto": "El hombre respondió: «La mujer que me diste por compañera me dio del fruto del árbol, y yo comí»."
+    },
+    {
+      "id": "RSV-05e.5.2",
+      "ficha": "arbol-de-la-ciencia-del-bien-y-del-mal",
+      "escena": "2",
+      "versiculo": "gn-3-17",
+      "termino": "árbol",
+      "clase": "texto",
+      "tipo": "contextual",
+      "p6": false,
+      "retorno_existente": false,
+      "texto": "A Adán le dijo: «Porque hiciste caso a tu mujer y comiste del árbol del que te ordené no comer, la tierra queda maldita por tu causa. Con duro trabajo sacarás de ella tu alimento todos los días de tu vida."
+    },
+    {
+      "id": "RSV-05e.5.3",
+      "ficha": "vid",
+      "escena": "39",
+      "versiculo": "gn-40-11",
+      "termino": "uvas",
+      "clase": "texto",
+      "tipo": "SV-26 aprobado P3",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "Yo tenía en la mano la copa del faraón. Tomé las uvas, las exprimí en la copa y puse la copa en la mano del faraón»."
+    },
+    {
+      "id": "RSV-05e.5.4",
+      "ficha": "angel-de-jehova",
+      "escena": "47-27",
+      "versiculo": "gn-48-16",
+      "termino": "ángel",
+      "clase": "texto",
+      "tipo": "SV-18 aprobado P3",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "el ángel que me ha librado de todo mal, bendiga a estos muchachos. Que mi nombre y los nombres de mis padres Abraham e Isaac continúen por medio de ellos, y que lleguen a ser muy numerosos sobre la tierra»."
+    },
+    {
+      "id": "RSV-05e.5.5",
+      "ficha": "cordero",
+      "escena": "30-25",
+      "versiculo": "gn-30-40",
+      "termino": "crías",
+      "clase": "texto",
+      "tipo": "keśeḇ H3775",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "Jacob separaba estas crías y hacía que el resto del rebaño mirara hacia los animales rayados y oscuros de Labán. Mantuvo sus propios rebaños separados y no los mezcló con los de Labán."
+    },
+    {
+      "id": "RSV-05e.5.6",
+      "ficha": "cabra",
+      "escena": "30-25",
+      "versiculo": "gn-31-10",
+      "termino": "machos",
+      "clase": "texto",
+      "tipo": "ʿattûḏ H6260",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "Cuando los animales se apareaban, tuve un sueño. Vi que los machos que cubrían a las hembras eran rayados, manchados y moteados."
+    },
+    {
+      "id": "RSV-05e.5.6",
+      "ficha": "cabra",
+      "escena": "30-25",
+      "versiculo": "gn-31-12",
+      "termino": "machos",
+      "clase": "texto",
+      "tipo": "ʿattûḏ H6260",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "Él dijo: “Mira bien. Todos los machos que cubren a las hembras son rayados, manchados y moteados, porque he visto todo lo que Labán te ha hecho."
+    },
+    {
+      "id": "RSV-05e.5.7",
+      "ficha": "ganado-bovino",
+      "escena": "47-27",
+      "versiculo": "gn-49-6",
+      "termino": "animales",
+      "clase": "texto",
+      "tipo": "šôr H7794",
+      "p6": true,
+      "retorno_existente": false,
+      "texto": "No quiero participar en sus planes ni unirme a sus reuniones, porque en su ira mataron hombres y por capricho hirieron animales."
+    },
+    {
+      "id": "RSV-05e.5.8",
+      "ficha": "angeles",
+      "escena": "32",
+      "versiculo": "gn-32-24",
+      "termino": "ángel",
+      "clase": "nota",
+      "nota": 198,
+      "tipo": "paralelo Os 12:3–4, no identificación exclusiva",
+      "p6": false,
+      "retorno_existente": false,
+      "texto": "Jacob se quedó solo. Entonces un hombre luchó con él hasta el amanecer."
+    }
+  ],
+  "fuentes": [
+    "https://biblehub.com/text/genesis/30-40.htm",
+    "https://biblehub.com/text/genesis/31-10.htm",
+    "https://biblehub.com/text/genesis/31-12.htm",
+    "https://biblehub.com/text/genesis/49-6.htm",
+    "https://biblehub.com/text/genesis/48-16.htm",
+    "https://biblehub.com/text/genesis/40-11.htm",
+    "https://biblehub.com/bdb/7794.htm",
+    "https://biblehub.com/text/genesis/50-9.htm",
+    "https://classic.net.bible.org/verse.php?book=Gen&chapter=49&tab=commentaries&verse=22",
+    "https://www.biblegateway.com/passage/?search=Oseas+12%3A3-4&version=RVR1960",
+    "https://biblehub.com/bdb/3775.htm",
+    "https://biblehub.com/bdb/6260.htm",
+    "https://biblehub.com/bdb/6025.htm",
+    "https://biblehub.com/bdb/4397.htm"
+  ],
+  "prevision": {
+    "pares_entrantes_bes": 234,
+    "pares_retorno_biblico": 265,
+    "retornos_sin_entrante": 31,
+    "pares_entrantes_sin_retorno": 0,
+    "retornos_p6": 112,
+    "citas_en_texto": 102,
+    "pares_ficha_fuente": 112,
+    "pares_apoyo": 112,
+    "retornos_bibliograficos": 112,
+    "catalogo": 325,
+    "notas": 262,
+    "llamadas": 263
+  }
+}
