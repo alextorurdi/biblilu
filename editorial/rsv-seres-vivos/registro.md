@@ -480,3 +480,7 @@ Primera ejecución [48179159165](https://github.com/alextorurdi/biblilu/actions/
 ## RSV-05e.3 — Apertura y primer lote de propuestas
 
 Base certificada 6ec7accc16b55187789ebb8cc10e3ed022921cc1. Documento rsv05e3-propuestas.md. Cotejadas individualmente notas 9, 55, 103, 112 y 184 y ausencia de nota en Gn 21:33 y 25:34; siete destinos con retorno exacto confirmado. Propuestas a–e enlaces en notas existentes (Arbustos, Nefilim, Paloma, Ángel de Jehová, Mandrágora), f–g nuevas notas (Tamarisco y Lentejas), fuentes BDB H815 y H5742 cotejadas y ya en catálogo. Previsión 190 pares entrantes, 225 retornos ordinarios, 35 sin entrada exacta, cero entradas sin retorno, 101 P6 preservados. La numeración y anclas de notas nuevas requieren control específico tras aprobación. No integrar antes de aprobación; restantes notas pendientes de examen. Sin publicación.
+
+## RSV-05e.3a–g — Aprobación editorial
+
+Aprobadas expresamente las siete propuestas. Integrar cinco enlaces en notas existentes y dos nuevas notas con retornos bibliográficos; conservar literal BES, notas preexistentes y navegación. Renumerar de modo reversible según PA-09a, con secuencia continua. Mantener RSV-05e.3 abierta para restantes notas. Sin publicación.
