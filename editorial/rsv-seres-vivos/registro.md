@@ -178,3 +178,7 @@ Documento rsv03f1-propuestas.md (9d9c8812890013de2c15bbecba917f49a0997e83). f.1 
 ## RSV-03f.1–4 — Aprobación editorial
 
 Aprobadas RSV-03f.1–4 y las tres incorporaciones bibliográficas el 08/12/2026. Integrar Almendro, Almendra, Higuera, Lentejas y Olivo; conservar rutas, referencias, P6 y figuras; registrar incidencia de Gn 25:34 para RSV-05. Continuar con Trigo, Vid y Viña. Sin publicación.
+
+## RSV-03f.1–4 — Integración certificada
+
+Ejecución [48024323525](https://github.com/alextorurdi/biblilu/actions/runs/48024323525), trabajo 147333022929, éxito. Candidato 715130cb: ocho archivos modificados, cuatro fichas, remisión Almendra, índice, catálogo y bibliografía HTML. Tres nuevos registros, 11 asociaciones comprobadas, 323 referencias. Autoría y paginación Sánchez-Pérez et al. cotejadas con repositorio de Copenhague y PubMed (Science 364(6445), 1095–1098); Langgut y Garfinkel 2022 y Weiss y Zohary 2011 verificados con editores. Dos retornos P6 intactos, enlaces internos válidos, figuras preservadas; NAV-01 681 páginas, cero cambios y errores. Almendra conserva ruta y destino, nuevo título secundario y referencia propia. Gn 25:34 BES «guiso», original hebreo especifica lentejas: enlace a revisar RSV-05. Reservas de lectura íntegra, inspección visual individual y sincronización modal pendientes. RSV-03f.1–4 integradas; lote abierto para Trigo, Vid y Viña. Sin publicación.
