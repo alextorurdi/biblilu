@@ -360,3 +360,7 @@ Aprobadas expresamente las diez propuestas c.12–21. Integrar exclusivamente lo
 ## RSV-05c.12–21 — Integración certificada
 
 Ejecución [48095360619](https://github.com/alextorurdi/biblilu/actions/runs/48095360619), trabajo 147579865853: integración, auditoría, NAV-01 (681 páginas, 0 errores), artefacto y commit confirmados por informe y logs. Candidato c893f42d26935dcc3879cd316ce0d3f4d7b8895e. Artefacto 16184550125 sha256:a6c761382e9bb9a8b493cf0f97946e8000bfaddf8c6b526e3d40eca63cd10b46. Seis fichas (Plátano oriental, Encina, Zarzal, Lobo, Camello, Onagro), 16 registros y 63 accesos nuevos, sin duplicados de URL preexistentes; cuatro citas adicionales, 85 citas, 112 pares apoyo/retorno, 47 fuentes, 325 registros, 46 rutas, 99 P6, 177 pares entrantes y 209 retornos bíblicos, 0 incidencias. Se preservan imágenes, iconos, escenas y otros apéndices por alcance de cambios. Reservas de los lotes 4 y 5 conservadas, incluida no inspección visual Zohary, Koops/Zarzal y Musselman/Tamarisco, acceso parcial de fuentes de domesticación. Sin publicación.
+
+## RSV-05c.22–26 — Aprobación editorial y matriz BDB
+
+Aprobadas expresamente c.22–26. Matriz de los 30 pares restantes y textos de integración en rsv05c-cotejo-lote6.md (61eff9c5b4e663a626887bcac52381f00fbcce99). Cotejo electrónico de 36/36 asociaciones BDB (6 anteriores + 30 actuales); conservar reserva de facsímil y defectos de transcripción H6510, H6501, H1469. Integrar siete fichas y accesos al registro único BDB, mantener apoyos y retornos; tres citas adicionales previstas. No cambiar BES ni publicar.
