@@ -114,3 +114,7 @@ Ejecución [48013223610](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-03c.4–7 — Propuestas de ganado y remisiones
 
 Documento rsv03c2-propuestas.md (bb9f5d6348b8c0bbbfb0ca4fb819dcc587122faf). c.4 Cabra: domesticación neolítica, usos, hechos de Génesis, términos y retirada de categoría de conservación inespecífica. c.5 Oveja: genómica, pastoreo, esquileo, acontecimientos y términos colectivos/específicos. c.6 Ganado Bovino: origen de ganado taurino, usos, concordancia BES y sueños de faraón. c.7 Carnero, Cordero, Becerro y Vaca: conservar rutas/remisiones y 14 retornos propios, añadir descripción léxica breve, normalizar ʾayil, no crear fichas completas. Propuestas de Daly 2018, Daly 2025 y Bollongino 2012; BDB reutilizado. Reservas de lectura íntegra, autorías APA7 y duplicados a comprobar al integrar. Pendiente aprobación. Sin publicación.
+
+## RSV-03c.4–7 — Aprobación editorial
+
+Aprobadas RSV-03c.4–7 y sus incorporaciones bibliográficas el 08/12/2026. Integrar Cabra, Oveja, Ganado Bovino y cuatro remisiones de sexo/edad, con normalización de ʾayil, preservación de destinos y P6. Cierre condicionado a controles del lote completo; continuar con RSV-03d. Sin publicación.
