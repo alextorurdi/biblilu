@@ -504,3 +504,7 @@ Ejecución [48183341693](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05e.3o–r — Tercer lote de propuestas
 
 Cotejadas notas 7, 82 y 239 y clasificadas las restantes coincidencias del barrido léxico. Documentos rsv05e3-tercer-lote.md y rsv05e3-cobertura-notas.json. Siete pares nuevos propuestos (Oveja en nota 7; Oveja, Camello y Asno en nota 82; Oveja, Cabra y Carnero en nota 239), preservación de términos genéricos y topónimos y no duplicación; 38 notas distintas del inventario léxico clasificadas, más 9, 131, 157 integradas en lote anterior. Previsión 210 entradas/245 retornos, 35 sin entrada exacta, cero entradas sin retorno, 101 P6, 262 notas/263 llamadas. Pendiente aprobación y control final, incluida revisión de alusiones fuera de los patrones iniciales. RSV-05e.3 abierta. Sin publicación.
+
+## RSV-05e.3o–r — Aprobación editorial
+
+Aprobadas expresamente las cuatro decisiones. Integrar siete enlaces y siete retornos ordinarios, conservar las restantes coincidencias de acuerdo con r, sin renumeración. Realizar auditoría acumulada y barrido final de notas; cerrar e.3 e iniciar e.4 únicamente si procede. Sin publicación.
