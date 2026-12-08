@@ -254,3 +254,11 @@ Ejecución [48037877081](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-04c — Integración completa y consolidación
 
 Ejecución [48038246793](https://github.com/alextorurdi/biblilu/actions/runs/48038246793), trabajo 147380480955, controles superados. Candidato de contenido cd044be6; control b06041cf6aa50725f99b2aaebf67f1822899c4b0. Artefacto 16156969534, SHA256 cdda2f4c1440d7fdbff254783f47e892809846de9e82e312780135c3fc0422f6. 36 WebP (30 fotos, seis obras), 35/36 principales ilustradas, 10 remisiones sin imagen, 45 iconos/46 rutas, Nefilim sin icono ni imagen, cero dependencias remotas de img, 99 retornos P6 intactos, 11 PNG originales intactos. Total 13.825.606 bytes (10.084.060 fotos y 3.741.546 arte), PSNR mínimo 35 dB. 72 cambios de contenido estrictamente autorizados (36 HTML, 36 WebP); texto fuera de figuras idéntico, índice solo excepción aprobada, escenas, datos, otros activos y apéndices intactos. Manifiestos, huellas, dimensiones, pies, enlaces de ampliación y fuente comprobados; NAV-01 681 páginas, cero errores. RSV-04c completada y lista para cierre/RSV-04d. Reservas: inspección visual individual, correspondencia taxonómica, pies/licencias y presentación en navegador pendientes en d; Tissot 364×750 sin ampliación, objetivo orientativo peso fotos superado por priorización de detalle, licencias documentadas no garantía jurídica independiente. Sin publicación.
+
+## RSV-04c — Cierre definitivo
+
+Aprobados los resultados de RSV-04c el 08/12/2026. Cierre definitivo de la integración de 36 imágenes, 35 fichas ilustradas, 45 iconos y excepción Nefilim. Se mantienen las reservas de inspección visual y documentación para RSV-04d. Sin publicación.
+
+## RSV-04d — Apertura
+
+Auditar integridad y alcance, correspondencia de manifiestos y créditos/licencias, selección artística, 36 imágenes en navegador con anchos 320/390/1280, ampliación y regreso, rutas, ausencia de desbordamientos, errores y dependencias externas. Generar capturas y registrar qué inspecciones visuales directas se han podido realizar. Conservar reservas de identificación y resolución; no sustituir recursos ni publicar sin autorización.
