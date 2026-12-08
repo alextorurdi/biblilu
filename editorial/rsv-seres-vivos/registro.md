@@ -154,3 +154,7 @@ Documento rsv03e1-propuestas.md (40002a95bc6213b0be826bb57861f2d0964d1071). e.1 
 ## RSV-03e.1–4 — Aprobación editorial
 
 Aprobadas RSV-03e.1–4, la incorporación bibliográfica de FAO y la reserva documental sobre Zohary el 08/12/2026. Integrar Álamo, Encina, Plátano oriental y Tamarisco; mantener discrepancia Zohary/Lawrence para RSV-05, referencias, P6, imágenes y rutas. Continuar con vegetación arbustiva y herbácea. Sin publicación.
+
+## RSV-03e.1–4 — Integración certificada
+
+Ejecución [48020709601](https://github.com/alextorurdi/biblilu/actions/runs/48020709601), trabajo 147320807050, éxito. Candidato 2794d431: seis archivos modificados, cuatro fichas, catálogo y bibliografía HTML. Una fuente nueva FAO EcoCrop, seis asociaciones comprobadas, 319 registros. Cuatro retornos P6 intactos, enlaces internos válidos, figuras y h1 preservados; NAV-01 681 páginas, cero cambios y errores. Se conserva reserva Zohary/Lawrence en Álamo y registro para cotejo RSV-05. Sin inspección visual individual, cambios en escenas, imágenes o modales ni publicación. RSV-03e.1–4 integradas; lote abierto para vegetación arbustiva y herbácea.
