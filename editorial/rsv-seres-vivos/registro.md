@@ -312,3 +312,7 @@ Iniciar cotejo individual de 47 fuentes y 112 asociaciones: identificar obra/edi
 ## RSV-05c — Cotejo inicial de reservas botánicas
 
 Documento rsv05c-cotejo-inicial.md (commit 8e88f5df496e530218208626c6ab0c37097c6f43). Propuestas c.1 Álamo: texto indexado de Zohary pp. 118, 132 y transcripción alternativa coinciden (Populus en Gn, Styrax en Os), PDF directo no recuperado; Lawrence p. 144 inspeccionada visualmente, invierte atribución. Koops entrada Poplar corrobora Gn. c.2 Mandrágora: Zohary p. 188 indexada y transcripción corroboran objeción geográfica; Koops entrada Mandrake reproduce objeción; POWO confirma taxones y rango contemporáneo M. autumnalis hasta Irán occidental; reserva histórica permanece. Propuestas de precisión y accesos pendientes de aprobación; no integración ni publicación. Cotejo integral de 47 fuentes/112 asociaciones aún abierto, no certificadas por este primer lote.
+
+## RSV-05c.1–2 — Aprobación editorial
+
+Aprobadas RSV-05c.1 y RSV-05c.2; integrar precisiones de Álamo y Mandrágora y accesos documentales aprobados, conservar reserva taxonómica/histórica y limitación de cotejo visual Zohary, ejecutar controles y continuar cotejo integral. Sin publicación.
