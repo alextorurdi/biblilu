@@ -316,3 +316,11 @@ Documento rsv05c-cotejo-inicial.md (commit 8e88f5df496e530218208626c6ab0c37097c6
 ## RSV-05c.1–2 — Aprobación editorial
 
 Aprobadas RSV-05c.1 y RSV-05c.2; integrar precisiones de Álamo y Mandrágora y accesos documentales aprobados, conservar reserva taxonómica/histórica y limitación de cotejo visual Zohary, ejecutar controles y continuar cotejo integral. Sin publicación.
+
+## RSV-05c.1–2 — Integración certificada
+
+Ejecución [48075607438](https://github.com/alextorurdi/biblilu/actions/runs/48075607438), trabajo 147509641069, éxito; candidato 902c43e35652c8c0f38de06c1aa64228b04d2ba2. Artefacto 16173974849 sha256:67ad9fa847d2f30f75b7ed8eb46d3057127fc054310fdf5572eae45cb903b206. Cuatro archivos de contenido modificados: Álamo, Mandrágora, catálogo APA7 y bibliografía HTML. Seis accesos en tres registros; 46 rutas, 325 registros, 47 fuentes, 112 pares apoyo/retorno, 75 citas, 99 P6, 177 pares entrantes y 209 retornos bíblicos preservados; cero incidencias y NAV-01 superado. Identificación taxonómica/histórica no definitiva; Zohary texto indexado, sin inspección directa del PDF. Sin publicación.
+
+## RSV-05c.3–6 — Segundo lote de propuestas
+
+Documento rsv05c-cotejo-lote2.md (65c2947b351cb1d664b4114694f0fd70b6b0f9ee). c.3 León: autoría Nicholson et al. (2025) confirmada por cita recomendada de reproducción HTML y GBIF indexado, DOI canónico no recuperado; citar distribución actual sin afirmar evaluación más reciente. c.4 Ciervo: título hebreo 2009 y resumen institucional cotejados, JSTOR sin texto; PDF 2010 recuperado y pp. 2, 13, 19, 21 examinadas visualmente; se trata de versión posterior del estudio 2009, precisar alternativas taxonómicas y añadir accesos. c.5 Cuervo: pasaje corroborado por transcripción y autor específico Keil, mantener referencia de colección y reserva de impresión exacta. c.6 Day: año 2013 confirmado en preliminares/editorial y argumento de Serpiente en adaptación del autor; conservar reserva de merismo Day/Gordon-Rendsburg por no acceso a páginas pertinentes. Cuatro propuestas pendientes de aprobación; citas previstas 75→77, asociaciones sin cambios. Cotejo integral aún abierto; no se ha verificado exhaustivamente la totalidad de 47 fuentes/112 asociaciones. Sin publicación.
