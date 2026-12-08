@@ -62,3 +62,7 @@ Ejecución [48006123419](https://github.com/alextorurdi/biblilu/actions/runs/480
 ## RSV-02b–d — Propuestas pendientes de aprobación
 
 Documento rsv02-propuestas.md (fb3353e7e26cd9b4aa9bb4de382cfb6c280fdb37). Propuestas RSV-02b.1–4: integrar 21 Menciones bíblicas, diez Referencias adicionales (ocho fichas y dos remisiones), En la lectura disponible de Carnero, 99 retornos P6 (85 en 18 fichas principales y 14 en Carnero/Vaca); preservar destinos, atributos y referencias propias. RSV-02c.1–4: unificar Fuentes citadas y Bibliografía de apoyo en Álamo y Mandrágora; remitir a RSV-03 redacciones de Identificación, Simbolismo y Características y usos con pertinencia documentada. RSV-02d.1–2: ordenar las ocho secciones de relacionadas y conservar remisiones hasta revisión semántica. No se han integrado estos cambios: requieren aprobación expresa. RSV-02e pendiente. Sin publicación.
+
+## RSV-02b–d — Aprobación editorial
+
+Aprobadas RSV-02b.1–4, RSV-02c.1–4 y RSV-02d.1–2 el 08/12/2026. Integrar referencias, bibliografía y relaciones conforme a rsv02-propuestas.md. Mantener las diez remisiones y sus referencias propias, sin convertirlas en sinónimos estrictos. Las redacciones académicas de Identificación, Simbolismo y Características y usos se reservan expresamente a RSV-03. Realizar RSV-02e con verificación de conservación de contenido, destinos, retornos y controles visuales; no publicar.
