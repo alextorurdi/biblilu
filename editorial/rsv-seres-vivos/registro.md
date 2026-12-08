@@ -464,3 +464,7 @@ Ejecución [48177718275](https://github.com/alextorurdi/biblilu/actions/runs/481
 ## RSV-05e.2 — Apertura
 
 Revisar menciones explícitas sin enlace: Espino, Pichón, Arbustos y otras menciones inequívocas; distinguir de términos genéricos, notas explicativas y referentes contextuales reservados a e.3–5. Base certificada 447e1f3e9696fb012a0a54cc26d0c3b59aaedc85. Propuestas antes de cambios de escenas/fichas. Sin publicación.
+
+## RSV-05e.2 — Propuestas elaboradas
+
+Documento rsv05e2-propuestas.md (ac8f72432403c3a978115a104f2726458222a2c5). e.2a Espino Gn 3:18 (qôṣ H6975); b Pichón Gn 15:9 (gôzāl H1469, conservar nota 103); c Arbustos Gn 22:13 (səḇaḵ H5442); d Arbusto Gn 21:15, ampliar ficha principal con śîaḥ H7880, hechos, identificación, etimología y referencias Gn 2:5/21:15 y Job 30:4,7; conservar Matorral y no enlazar directamente «plantas del campo» en Gn 2:5, nota 9 a e.3; e Ángel de Dios Gn 31:11, añadir enlace y retorno P6 conservando formato divino y episodio ya descrito. BDB cotejado electrónicamente, H7880 ausente del catálogo; los demás accesos presentes. Previsión 5 enlaces en 4 escenas, 183 pares entrantes, 225 retornos bíblicos (42 sin entrada exacta), 101 P6, 91 citas, 111 pares bibliográficos, 47 fuentes, cero entradas sin retorno. No integrar hasta aprobación. Notas, genéricos y referentes contextuales a e.3–5. Sin publicación.
