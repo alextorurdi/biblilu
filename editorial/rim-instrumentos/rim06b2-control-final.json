@@ -1,0 +1,48 @@
+{
+  "fase": "RIM-06b.2",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_definitivamente",
+  "base": "e37c7cff1bdeedb178fddaf58595bfcd7719e985",
+  "candidato": "57e18d6a6b4e4feb75248373b86f9ae4a6223bb4",
+  "aprobadas": [
+    "RIM-06b.2.1",
+    "RIM-06b.2.2",
+    "RIM-06b.2.3",
+    "RIM-06b.2.4"
+  ],
+  "propuestas_pendientes": 0,
+  "metodo": "Relectura independiente de tres catálogos antes y después, comparación exacta de cada registro con los campos autorizados, metadatos globales, orden de IDs, hashes HTML y modelo RIM06a; compare Git desde base.",
+  "controles": {
+    "fuente": 598,
+    "maestro": 598,
+    "modal": 597,
+    "identificadores_y_orden_intactos": true,
+    "campos_exactamente_aprobados": true,
+    "metadatos_globales_maestro_intactos": true,
+    "titulos_en_paridad": 3,
+    "transliteraciones_en_paridad": 3,
+    "rutas_canonicas": 3,
+    "html_hashes_intactos": 3,
+    "registros_modificados_fuente": 3,
+    "registros_modificados_maestro": 3,
+    "registros_modificados_modal": 1,
+    "registros_ajenos_modificados": 0,
+    "archivos_operativos_modificados": 3,
+    "archivos_operativos_eliminados": 0,
+    "indice_y_BES_intactos_por_delta": true,
+    "cuerpos_menciones_bibliografia_relaciones_intactos": true,
+    "override_intacto": true
+  },
+  "commits": {
+    "fuente": "aeb4eb8d56a9b3cbf40e680c22ffd4f15fa16b37",
+    "maestro": "56a79a1c51c75c5d3a6eed61dbca433c0ab10798",
+    "modal": "dab258691ad420113f76d6f0eb37e042afb10ee2",
+    "aprobacion": "57e18d6a6b4e4feb75248373b86f9ae4a6223bb4"
+  },
+  "reservas": [
+    "Cuerpo y objeto modal completo RIM06b.3; menciones RIM06b.4; referencias, bibliografía, relaciones y renderizador RIM06b.5; override RIM06c.",
+    "No ejecución de generadores, navegador ni sondeo externo."
+  ],
+  "siguiente": "RIM-06b.3",
+  "publicacion": false
+}
