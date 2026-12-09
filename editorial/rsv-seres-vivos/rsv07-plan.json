@@ -1,6 +1,6 @@
 {
   "fase": "RSV-07",
-  "estado": "RSV-07c cerrada; RSV-07d integrada, verificación pública en curso",
+  "estado": "RSV-07 cerrada definitivamente; RSV publicada y verificada",
   "fecha": "2026-12-09",
   "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
   "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
@@ -28,7 +28,7 @@
     {
       "id": "RSV-07d",
       "objetivo": "Solo tras autorización: integrar en main con control de base, comprobar despliegue público y registrar cierre definitivo.",
-      "estado": "integrada_pendiente_verificacion_publica",
+      "estado": "cerrada",
       "ejecucion_publica": 48286909484,
       "intentos_publicos": [
         {
@@ -43,9 +43,10 @@
         },
         {
           "id": 48286909484,
-          "resultado": "en curso"
+          "resultado": "success"
         }
-      ]
+      ],
+      "control": "rsv07d-control-final.json"
     }
   ],
   "criterios": [
@@ -57,5 +58,7 @@
   "publicacion_autorizada": true,
   "commit_prepublicacion_probado": "5a53da2df615d36d6e6b647abef561a26c47e384",
   "head_autorizado": "d10c0c1b22302f62a3bb70e8899bb0dc35b712c3",
-  "commit_integrado": "5f85b0d8d76fc2961fea1cf88f0955998bdd2bc5"
+  "commit_integrado": "5f85b0d8d76fc2961fea1cf88f0955998bdd2bc5",
+  "publicacion_verificada": true,
+  "cierre_definitivo": "rsv07d-control-final.json"
 }
