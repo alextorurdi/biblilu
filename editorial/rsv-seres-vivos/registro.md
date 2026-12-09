@@ -604,3 +604,8 @@ Ejecución [48254173378](https://github.com/alextorurdi/biblilu/actions/runs/482
 ## RSV-06 — Apertura e inventario preliminar
 
 rsv06-inventario.json y rsv06-plan.json. 46 fichas y 46 modales existentes, 597 modales totales, 598 registros fuente y maestro. Cinco discrepancias de denominación en fuente y maestro, 45 cuerpos modales distintos de introducción HTML. Preparar propuestas RSV-06a–c de modelo editorial, sincronización controlada y reproducibilidad; RSV-06d controles estáticos/visuales. Preservar rutas e IDs, otras categorías, texto BES y recursos; sin regeneración indiscriminada. Sin publicación.
+
+
+## RSV-06a — Cotejo individual y propuestas
+
+[rsv06a-propuestas.md](rsv06a-propuestas.md), commit 98a0f440aad62484eba79b2e7ad2127001b02169. 46 modales cotejados con inventario y fichas HTML, 36 principales y 10 remisiones a ocho destinos. Coincidencia exacta de los cuerpos modales con inventario, 30 introducciones coincidentes tras normalizar espacios/asteriscos y 16 discrepantes (7 principales y 9 remisiones). Los 36 principales conservan apartados Markdown históricos y 31 títulos incluyen asteriscos literales. Propuestas RSV-06a.1–6: modelo living_modal, nombres y calificadores, transliteraciones, introducciones, remisiones y preservación de invariantes; matriz y texto propuesto individual de los 46. Conservar IDs y rutas, resolver fuente/maestro y paridad en RSV-06b–c, comprobación visual en RSV-06d. Pendiente aprobación explícita. Solo documentación, sin integración ni publicación.
