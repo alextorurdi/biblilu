@@ -592,3 +592,7 @@ Consolidación rsv05e-final.json: 12 controles satisfactorios; 177→234 entrada
 ## RSV-05f — Apertura y primer bloque de control
 
 Base dfddee6c25f5f478ae7ee10412732f0e73608c7b. rsv05f-inicio.json y rsv05f-matriz-documental.json. Conciliación documental inicial: 5 controles satisfactorios; 112 pares (110 con respaldo registrado, uno validado editorialmente por responsable Hess, uno reserva editorial aceptada Gordon/Rendsburg), 47 fuentes con accesos, 325 registros; coincidencia matriz c + BDB Ángel de Jehová, ningún par retirado reintroducido, apoyos y retornos concordantes. Se preservan grados de acceso y reservas. Pendiente reejecución independiente integral, comprobación de accesos y consolidación final RSV-05. Generadores/modales y navegador a RSV-06; no publicar.
+
+## RSV-05f — Auditoría independiente
+
+Autorizada reejecución integral y resolución de incidencias. Comprobar candidato, base congelada, matriz documental, accesos externos y navegación; inventario preliminar de RSV-06 sin modificar datos ni publicar. Cierre condicionado a resultados.
