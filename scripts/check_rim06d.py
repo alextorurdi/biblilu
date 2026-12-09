@@ -189,7 +189,7 @@ def rim_full_checks(page,id,x,w):
         with page.expect_popup() as pop:link.click()
         popup=pop.value
         try:
-            popup.wait_for_load_state('domcontentloaded')
+            popup.wait_for_url(url,wait_until='domcontentloaded',timeout=20000)
             assert popup.url==url,(id,popup.url,url)
             if url.endswith('.svg'):assert popup.locator('svg').count()>=1
             else:
