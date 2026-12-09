@@ -1,0 +1,46 @@
+name: RSV-06c reproducibilidad aislada
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths:
+      - 'scripts/build.py'
+      - 'scripts/build_registry.mjs'
+      - 'scripts/stage_genesis_rsv.py'
+      - 'scripts/check_rsv06c.py'
+      - 'editorial/rsv-seres-vivos/rsv06c-candidato.json'
+      - '.github/workflows/rsv06c-control.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control:
+    if: github.ref == 'refs/heads/revision-rsv-seres-vivos'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install beautifulsoup4==4.13.4 Pillow==11.3.0
+      - name: Reconstruct twice and verify no tracked changes
+        run: |
+          python scripts/build.py --check
+          cp build/rsv06c-control/reconstruccion.json /tmp/rsv-first.json
+          python scripts/build.py
+          cmp /tmp/rsv-first.json build/rsv06c-control/reconstruccion.json
+          node scripts/build_registry.mjs --check
+          node scripts/build_registry.mjs
+          node --check assets/app.js
+          python scripts/normalize_navigation.py --check
+          python scripts/check_rsv06c.py --negative
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv06c-control
+          path: build/rsv06c-control/

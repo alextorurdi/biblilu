@@ -2,6 +2,18 @@
 # La ejecución sin argumentos conserva íntegramente el generador histórico.
 if __name__ == '__main__':
  import sys
+ from pathlib import Path as _Path
+ _root_rsv=_Path(__file__).resolve().parents[1]
+ _rsv_manifest=_root_rsv/'editorial/rsv-seres-vivos/rsv06c-candidato.json'
+ _rsv_plan=_root_rsv/'editorial/rsv-seres-vivos/rsv06c-plan.json'
+ if _rsv_manifest.exists() or _rsv_manifest.is_symlink():
+  if sys.argv[1:] not in ([],['--check']):
+   raise SystemExit('RSV: usar build.py [--check]; modos históricos solo en snapshots aislados.')
+  from stage_genesis_rsv import main as _regenerate_rsv
+  _regenerate_rsv(check='--check' in sys.argv[1:],restore='--check' not in sys.argv[1:])
+  raise SystemExit(0)
+ if _rsv_plan.is_file():
+  raise SystemExit('RSV: manifiesto consolidado ausente; regeneración bloqueada.')
  if '--genesis-p9-candidate' in sys.argv[1:]:
   from build_genesis_p9 import main as _candidate_main
   _candidate_main()
