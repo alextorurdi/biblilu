@@ -153,3 +153,7 @@ El editor aprueba expresamente los resultados de RIM-04d. Certificado rim04-cont
 ## RIM-05a — Apertura (2026-12-09)
 
 Inventario de fuentes, asociaciones recíprocas, referencias bíblicas, menciones, destinos, enlaces de escenas y retornos de las tres fichas. Sin correcciones de contenido hasta aprobación específica; sin publicación.
+
+## RIM-05a — Inventario integral (2026-12-09)
+
+rim05a-inventario.json. 3 fichas; 32 unidades editoriales de referencia, 17 asociaciones recíprocas a 11 fuentes, 330 IDs únicos con paridad HTML. 79 href (65 HTML locales, 6 imágenes, 8 externos gráficos), 27 destinos HTML distintos con fragmentos, 12 archivos HTML, cero errores de destinos HTML. RIM00 barrido 34 escenas reutilizado tras cotejo Git sin cambios; dos escenas y 1533 versículos BES cotejados en fuentes, dos disparadores texto y cuatro nota, cuatro pares y dos retornos P6. Incidencias: menciones Kinnor/Tof, rango 1 Cr 25:1–3, Ez 28:13, nota 192 (P3 exigió literal incluso duplicación; requiere nueva aprobación), Koitabashi→Kinnor, accesos HALOT/Paz y URL editorial Lawergren ausente HTML, relaciones dirigidas Jubal, sincronización RIM06. Recotejadas las once fuentes con reservas, no sondeo de todos los enlaces compartidos BDB. Inventario completado pendiente aprobación; sin cambios operativos ni publicación.
