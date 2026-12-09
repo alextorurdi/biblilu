@@ -39,3 +39,8 @@ Aprobación expresa de HOM-01d.1, HOM-01d.2a, HOM-01d.2b, HOM-01d.3a, HOM-01d.3b
 ## HOM-02a — Cotejo y propuestas (2026-12-09)
 
 Cruce de 47 registros y 706 parejas con BES y OSHB fijado, catálogo histórico y evidencia HOM-01d. Propuestas {"E":152,"C":554}, 134 computables deduplicadas propuestas; 7 históricas C. H2753 en Gn 36:30 gentilicio morfológico, excepción contextual; Gn 36:22 Hori personal. Siete propuestas pendientes. No se modifican contenidos ni publicación. Cotejo semántico dirigido a casos pendientes y ratificación documental de E/C anteriores, no lectura filológica exhaustiva nueva.
+
+
+## HOM-02a — Cierre definitivo y apertura HOM-02b (2026-12-10)
+
+Aprobación expresa HOM-02a.1, HOM-02a.2, HOM-02a.3, HOM-02a.4, HOM-02a.5, HOM-02a.6, HOM-02a.7. Matriz editorial aprobada de 47 registros y 706 parejas: 152 E, 554 C, 0 D/R; 18 duplicidades de identidad excluidas del cómputo, 134 menciones globales, 99 históricas conservadas y 35 altas netas de duplicidades, 7 históricas C. Controles satisfactorios; sin propuestas pendientes. HOM-02b abierta con inventario de altas/bajas por registro; cotejo operativo y reglas pendientes, integración de producción reservada a HOM-06. Sin publicación.

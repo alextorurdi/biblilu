@@ -1,7 +1,7 @@
 {
   "fase": "HOM-02a",
   "fecha": "2026-12-09",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "cerrada_aprobada",
   "base": "8d1a74d947fc5824daa5ca94d1dec796425d2d33",
   "fuentes": {
     "BES": [
@@ -47,31 +47,38 @@
   "propuestas": [
     {
       "id": "HOM-02a.1",
-      "criterio": "Hijos de Het, seis E; filtro H2845 normalizado, mantener Gn 23:6 C."
+      "criterio": "Hijos de Het, seis E; filtro H2845 normalizado, mantener Gn 23:6 C.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.2",
-      "criterio": "Gn 38:2 E con reserva léxica; Gn 21:21 y 36:19 C."
+      "criterio": "Gn 38:2 E con reserva léxica; Gn 21:21 y 36:19 C.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.3",
-      "criterio": "Gn 36:30 Horeos E con excepción de etiquetado OSHB H2753; Gn 36:22 Hori individuo fuera de cola, no computar."
+      "criterio": "Gn 36:30 Horeos E con excepción de etiquetado OSHB H2753; Gn 36:22 Hori individuo fuera de cola, no computar.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.4",
-      "criterio": "Hebreos seis E propias, Israelitas seis C correspondientes; mantener remisión de navegación con subregistro autónomo semántico; Israel colectivo duplicados 12, 46:5 y 49:24 C."
+      "criterio": "Hebreos seis E propias, Israelitas seis C correspondientes; mantener remisión de navegación con subregistro autónomo semántico; Israel colectivo duplicados 12, 46:5 y 49:24 C.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.5",
-      "criterio": "Diez oráculos nombrados de proyección tribal E; referencias biográficas, adopciones y genealogías C."
+      "criterio": "Diez oráculos nombrados de proyección tribal E; referencias biográficas, adopciones y genealogías C.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.6",
-      "criterio": "Once D de notas pasan a C; anáfora/proyección sin recuperación inequívoca no computa."
+      "criterio": "Once D de notas pasan a C; anáfora/proyección sin recuperación inequívoca no computa.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02a.7",
-      "criterio": "Ratificar restantes E/C, conservar todas las evidencias; Amorreo seis duplicados, Israel doce; contabilizar una vez por identidad y versículo. No integrar hasta aprobación."
+      "criterio": "Ratificar restantes E/C, conservar todas las evidencias; Amorreo seis duplicados, Israel doce; contabilizar una vez por identidad y versículo. No integrar hasta aprobación.",
+      "estado": "aprobada"
     }
   ],
   "registros": [
@@ -1704,5 +1711,19 @@
     "No se modifican fuentes, fichas, filtros ni generadores; propuestas únicamente.",
     "Cotejo semántico dirigido a casos pendientes, no una nueva revisión filológica independiente de todas las E/C previas.",
     "No se reabre el universo residual de HOM-01."
-  ]
+  ],
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-02a.1",
+      "HOM-02a.2",
+      "HOM-02a.3",
+      "HOM-02a.4",
+      "HOM-02a.5",
+      "HOM-02a.6",
+      "HOM-02a.7"
+    ],
+    "literal": "Apruebo HOM-02a.1, HOM-02a.2, HOM-02a.3, HOM-02a.4, HOM-02a.5, HOM-02a.6, HOM-02a.7. Registra las decisiones aprobadas, integra las resoluciones en la matriz editorial de Tribus, realiza los controles de HOM-02a y, si son satisfactorios y no quedan propuestas pendientes, registra su cierre y continúa con HOM-02."
+  },
+  "control_cierre": "hom02a-cierre.json"
 }
