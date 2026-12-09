@@ -1,0 +1,52 @@
+{
+  "fase": "RIM-03b",
+  "fecha": "2026-12-09",
+  "estado": "cerrada",
+  "aprobaciones": [
+    "RIM-03b.1",
+    "RIM-03b.2",
+    "RIM-03b.3"
+  ],
+  "base": "901416fe7dc639c77bbecc715af137a631779d33",
+  "candidato": "836ba9ac0ed864e9e246f6d96deecb73d43bcf2a",
+  "metodo": "Cotejo independiente de blobs base/candidato, comparación literal de párrafos aprobados, IDs y destinos.",
+  "resultado": "success",
+  "controles": {
+    "archivos_operativos": [
+      "data/bibliography_apa7.json",
+      "docs/apendices/instrumentos/tof/index.html",
+      "docs/bibliografia/index.html"
+    ],
+    "parrafos_aprobados": 19,
+    "referencias_antes": 14,
+    "referencias_despues": 16,
+    "referencia_discutida": "Ez 28:13",
+    "encabezado_intacto": true,
+    "figura_intacta": true,
+    "p6_intacto": true,
+    "relaciones_intactas": true,
+    "nav_intacta": true,
+    "destinos_previos_conservados": true,
+    "catalogo_antes": 327,
+    "catalogo_despues": 329,
+    "ids_unicos": 329,
+    "paridad_html_catalogo": true,
+    "asociaciones_reciprocas": 9,
+    "registros_nuevos": [
+      "bib-koitabashi-1993-ugaritic-instruments",
+      "bib-lee-2021-tyrian-king"
+    ],
+    "registro_existente_modificado": "bib-brown-driver-briggs-1906-lexicon",
+    "articulos_existentes_modificados": [
+      "bib-brown-driver-briggs-1906-lexicon",
+      "bib-burgh-2002-music-musical-instruments"
+    ],
+    "resto_intacto": true
+  },
+  "reservas": [
+    "Cotejo estático de enlaces existentes y fragmentos bibliográficos nuevos; no nueva ejecución Chromium ni sondeo externo integral.",
+    "Reservas documentales de rim03b-propuestas.md conservadas; HALOT acceso limitado; Koitabashi resumen inglés, original japonés no cotejado íntegramente.",
+    "Nota 192 y menciones de Tof reservadas a RIM-05; modales y catálogos de entidades a RIM-06."
+  ],
+  "publicacion_autorizada": false
+}
