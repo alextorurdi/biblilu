@@ -1,0 +1,174 @@
+{
+  "fase": "HOM-01c",
+  "estado": "cotejo_lexicografico_y_depuracion_completados_revision_semantica_pendiente",
+  "totales": {
+    "registros": 156,
+    "pares_base": 861,
+    "ampliada_anterior": 7202,
+    "concordancia_curada": 830,
+    "pares_activos": 1112,
+    "pares_anteriores_no_prioritarios": 6127,
+    "pares_anteriores_conservados": 1075,
+    "pares_nuevos": 37,
+    "parejas_con_homonimos_filtrados": 545,
+    "construcciones_ocurrencias": 20,
+    "sin_concordancia_curada": 3,
+    "manuales": 187
+  },
+  "por_categoria": {
+    "tribus": {
+      "registros": 47,
+      "pares_base": 234,
+      "ampliada_anterior": 4559,
+      "concordancia_curada": 166,
+      "pares_activos": 294,
+      "pares_anteriores_no_prioritarios": 4277,
+      "pares_anteriores_conservados": 282,
+      "pares_nuevos": 12,
+      "parejas_con_homonimos_filtrados": 299,
+      "construcciones_ocurrencias": 0,
+      "sin_concordancia_curada": 2,
+      "manuales": 56
+    },
+    "materiales": {
+      "registros": 27,
+      "pares_base": 151,
+      "ampliada_anterior": 364,
+      "concordancia_curada": 166,
+      "pares_activos": 204,
+      "pares_anteriores_no_prioritarios": 160,
+      "pares_anteriores_conservados": 204,
+      "pares_nuevos": 0,
+      "parejas_con_homonimos_filtrados": 19,
+      "construcciones_ocurrencias": 0,
+      "sin_concordancia_curada": 0,
+      "manuales": 24
+    },
+    "objetos": {
+      "registros": 36,
+      "pares_base": 218,
+      "ampliada_anterior": 1249,
+      "concordancia_curada": 223,
+      "pares_activos": 276,
+      "pares_anteriores_no_prioritarios": 975,
+      "pares_anteriores_conservados": 274,
+      "pares_nuevos": 2,
+      "parejas_con_homonimos_filtrados": 41,
+      "construcciones_ocurrencias": 3,
+      "sin_concordancia_curada": 1,
+      "manuales": 39
+    },
+    "animales": {
+      "registros": 46,
+      "pares_base": 258,
+      "ampliada_anterior": 1030,
+      "concordancia_curada": 275,
+      "pares_activos": 338,
+      "pares_anteriores_no_prioritarios": 715,
+      "pares_anteriores_conservados": 315,
+      "pares_nuevos": 23,
+      "parejas_con_homonimos_filtrados": 186,
+      "construcciones_ocurrencias": 17,
+      "sin_concordancia_curada": 0,
+      "manuales": 68
+    }
+  },
+  "clasificaciones_preliminares": {
+    "E_candidata": 553,
+    "C": 87,
+    "C_o_D": 125,
+    "E": 38,
+    "remision_historica": 6,
+    "contextual_o_discutida": 66,
+    "D_o_R": 130,
+    "D_colectivo_o_proyeccion": 58,
+    "D": 20,
+    "E_remision": 25,
+    "R": 2,
+    "E_o_R": 2
+  },
+  "sin_concordancia_curada": [
+    "tribus/sidonios",
+    "tribus/elamitas",
+    "objetos/mesa"
+  ],
+  "fichas_previamente_sin_semillas": 16,
+  "fuentes": {
+    "lexico": {
+      "repo": "openscriptures/HebrewLexicon",
+      "commit": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+      "path": "HebrewStrong.xml",
+      "blob": "6ea1abdaf8c095a634097014dea43428ea5f358f"
+    },
+    "corpus": {
+      "repo": "openscriptures/morphhb",
+      "commit": "6a5db284c715c18b239422e57bb89684e6a19f00",
+      "path": "wlc/Gen.xml",
+      "blob": "dcc8be362134981d3054e9b64d3a465d08492a33"
+    }
+  },
+  "controles": {
+    "base_861_preservada": true,
+    "cobertura_156": true,
+    "sin_duplicados_por_ficha_versiculo": true,
+    "particion_7202_completa": true,
+    "numeracion_MT_preservada": true,
+    "sin_modificacion_operativa": true
+  },
+  "limites": [
+    "E/R y D/C son valoraciones preliminares, no aprobación de nuevas menciones. La evidencia lexicográfica se ha cotejado por ficha; las decisiones exhaustivas de acepción, referencias abreviadas y remisiones se harán por categoría HOM-02–05.",
+    "Las coincidencias no prioritarias siguen conservadas para detectar omisiones o paráfrasis; no son bajas de menciones.",
+    "Las reglas semánticas específicas y los 16 casos se han leído individualmente; la correspondencia automática BES no sustituye la lectura contextual."
+  ],
+  "fecha": "2026-12-09",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "ejecucion": {
+    "id": 48357049652,
+    "trabajo": 148493044835,
+    "commit": "a487534b1d831b843a53a483395c11f471e81403",
+    "resultado": "success",
+    "artefacto": 16310712213,
+    "digest": "sha256:6016b173d047e7bf7feeedde056ed912987fd35bef705994396ccf5c6adc1106",
+    "archivos": [
+      "matriz-depurada.json",
+      "tribus.json",
+      "materiales.json",
+      "objetos.json",
+      "animales.json",
+      "resumen.json"
+    ]
+  },
+  "documentos": {
+    "lemas": "hom01c1-lemas.json",
+    "cotejo_16": "hom01c2-cotejo-16.json",
+    "concordancia_permanente": "hom01c3-concordancia.json",
+    "script": "scripts/check_hom01c.py",
+    "workflow": ".github/workflows/hom01c-control.yml"
+  },
+  "control_independiente": {
+    "commit": "c7ccb370e5e9974b180af0f678f2274d5bbed46d",
+    "registros": 156,
+    "pares_concordancia": 830,
+    "pares_homonimos": 545,
+    "discrepancias": 0,
+    "metodo": "Segundo parser JS sobre corpus original, paridad de recuentos por cada ficha con ejecución Python."
+  },
+  "recuento_lexemas": {
+    "nucleo": 234,
+    "condicionados": 42,
+    "construcciones": 8,
+    "asignaciones_por_ficha_no_lemas_globales": true
+  },
+  "pendientes": {
+    "pares_activos": 1112,
+    "justificacion_manual_individual": 187,
+    "sin_justificacion_manual_individual": 925,
+    "referencias_complejas_historicas": 16,
+    "referencias_extragenesicas_historicas": 87,
+    "diferencias_conjuntos_retornos": 13,
+    "actuacion": "HOM-01c.4: revisión de sentidos y referencias pendientes por lotes; no considerar E_candidata aprobación; revisar paráfrasis y evidencia no prioritaria cuando haya indicios."
+  },
+  "publicacion_autorizada": false,
+  "modificacion_menciones_operativas": false,
+  "cierre_HOM01c": false
+}
