@@ -1,0 +1,38 @@
+name: HOM-01 matriz unificada de evidencia
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - 'scripts/check_hom01.py'
+      - '.github/workflows/hom01-control.yml'
+      - 'editorial/hom-menciones/hom01-matriz-base.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cotejo:
+    if: github.ref == 'refs/heads/revision-hom-menciones'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Fetch immutable OSHB WLC corpus
+        run: |
+          mkdir -p build/hom01-source
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/openscriptures/morphhb/6a5db284c715c18b239422e57bb89684e6a19f00/wlc/Gen.xml' -o build/hom01-source/Gen.xml
+          test "$(git hash-object build/hom01-source/Gen.xml)" = dcc8be362134981d3054e9b64d3a465d08492a33
+      - run: |
+          python scripts/check_hom01.py --oshb build/hom01-source/Gen.xml
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom01-evidencia
+          path: build/hom01/
+          retention-days: 90
