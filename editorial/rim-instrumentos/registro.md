@@ -349,3 +349,7 @@ Ejecución 48346543127 sobre 0284e73: ambos trabajos success (148455086466 / 148
 ## RIM-07c — Candidato definitivo certificado (2026-12-09)
 
 Candidato c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98, base dd65f0018e8c5acdde1c3a752192bdf93c5b03e3, SHA-256 del parche ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3. Certificación rim07bc-certificacion.json; manifiesto de contenido congelado sin cambios. Diferencias posteriores a CI exclusivamente editoriales. Cierre RIM07c, pendiente autorización expresa para RIM07d; main intacta, no publicado. Reservas bibliográficas y HOM-MENCIONES conservadas.
+
+## RIM-07d — Autorización de publicación (2026-12-09)
+
+El editor autoriza expresamente la publicación definitiva de Instrumentos musicales. Base main dd65f00 idéntica a la certificada; diferencias respecto al commit probado 0284e73 exclusivamente documentales antes de la preparación de RIM07d. Se añade control de publicación de solo lectura para contrastar por HTTP los bytes de los archivos afectados, 34 escenas e índices de regresión; sin alterar docs ni los 17 metadatos certificados. Cierre condicionado al éxito del despliegue y verificación pública.
