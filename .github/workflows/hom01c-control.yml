@@ -1,0 +1,63 @@
+name: HOM-01c concordancias curadas y matriz depurada
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - 'scripts/check_hom01c.py'
+      - 'editorial/hom-menciones/hom01c1-lemas.json'
+      - 'editorial/hom-menciones/hom01c2-cotejo-16.json'
+      - '.github/workflows/hom01c-control.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cotejo:
+    if: github.ref == 'refs/heads/revision-hom-menciones'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Fetch and verify immutable original and dictionary
+        run: |
+          mkdir -p build/hom01-source
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/openscriptures/morphhb/6a5db284c715c18b239422e57bb89684e6a19f00/wlc/Gen.xml' -o build/hom01-source/Gen.xml
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/openscriptures/HebrewLexicon/21c9add13bc727d3a951361778e97e3ff7afd1ce/HebrewStrong.xml' -o build/hom01-source/HebrewStrong.xml
+          test "$(git hash-object build/hom01-source/Gen.xml)" = dcc8be362134981d3054e9b64d3a465d08492a33
+          test "$(git hash-object build/hom01-source/HebrewStrong.xml)" = 6ea1abdaf8c095a634097014dea43428ea5f358f
+      - name: Verify all selected lexeme identifiers
+        run: |
+          python - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          o=json.loads(Path('editorial/hom-menciones/hom01c1-lemas.json').read_text())
+          root=ET.parse('build/hom01-source/HebrewStrong.xml').getroot()
+          d={e.attrib['id']:e for e in root.findall('{*}entry')}
+          pairs=set()
+          for f in o['filas']:
+              assert f['id'] not in pairs
+              pairs.add(f['id'])
+              for v in f['lemas_nucleo']+f['lemas_condicionados']:
+                  w=d[v['strong']].find('{*}w')
+                  assert ''.join(w.itertext()).strip()==v['forma'],(f['id'],v['strong'])
+              for c in f.get('construcciones',[]):
+                  assert all(k in d for k in c['codigos_consecutivos'])
+          assert len(pairs)==156
+          print('HOM01C LEXICON OK',len(pairs),len(d))
+          PY
+      - name: Reproduce original broad matrix and apply curated concordances
+        run: |
+          python scripts/check_hom01.py --oshb build/hom01-source/Gen.xml
+          python scripts/check_hom01c.py
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom01c-matriz-depurada
+          path: build/hom01c/
+          retention-days: 90
