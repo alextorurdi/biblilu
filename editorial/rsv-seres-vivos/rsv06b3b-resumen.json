@@ -1,0 +1,142 @@
+{
+  "fase": "RSV-06b.3b",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "b0bd213a480741d56f9106bb54dd8ae43b58257c",
+  "totales": {
+    "fichas": 36,
+    "divergentes": 36,
+    "apartados_diferentes": 112,
+    "apartados_ausentes": 78,
+    "apartados_solo_fuente": 0,
+    "figuras": 36,
+    "imagenes": 36,
+    "bloques_details": 19,
+    "enlaces_totales": 653,
+    "enlaces_bibliografia": 194,
+    "enlaces_genesis": 315,
+    "enlaces_p6": 98,
+    "enlaces_apendices": 39,
+    "enlaces_externos": 69,
+    "enlaces_recursos_otros": 36,
+    "caracteres_body_anterior": 90551,
+    "caracteres_body_propuesto": 147240,
+    "prefijos_text_obsoletos": 4
+  },
+  "apartados": {
+    "Introducción": {
+      "coincide": 29,
+      "difiere": 7,
+      "nuevo en HTML": 0,
+      "solo fuente": 0
+    },
+    "Hechos bíblicos": {
+      "coincide": 11,
+      "difiere": 25,
+      "nuevo en HTML": 0,
+      "solo fuente": 0
+    },
+    "Identificación": {
+      "coincide": 3,
+      "difiere": 30,
+      "nuevo en HTML": 3,
+      "solo fuente": 0
+    },
+    "Etimología": {
+      "coincide": 17,
+      "difiere": 19,
+      "nuevo en HTML": 0,
+      "solo fuente": 0
+    },
+    "Referencias": {
+      "coincide": 14,
+      "difiere": 22,
+      "nuevo en HTML": 0,
+      "solo fuente": 0
+    },
+    "Características y usos": {
+      "coincide": 0,
+      "difiere": 0,
+      "nuevo en HTML": 29,
+      "solo fuente": 0
+    },
+    "Simbolismo": {
+      "coincide": 25,
+      "difiere": 9,
+      "nuevo en HTML": 2,
+      "solo fuente": 0
+    },
+    "Bibliografía de apoyo": {
+      "coincide": 0,
+      "difiere": 0,
+      "nuevo en HTML": 36,
+      "solo fuente": 0
+    },
+    "Fichas relacionadas": {
+      "coincide": 0,
+      "difiere": 0,
+      "nuevo en HTML": 8,
+      "solo fuente": 0
+    }
+  },
+  "controles": {
+    "filas_unicas": true,
+    "fuente_coincide": true,
+    "sin_remisiones": true,
+    "orden": true,
+    "sin_enlaces_vacios": true,
+    "sin_script_ni_handlers": true,
+    "nefilim_sin_figura": true,
+    "nefilim_hess": true,
+    "sin_texto_residual": true
+  },
+  "matrices": [
+    {
+      "path": "editorial/rsv-seres-vivos/rsv06b3b-matriz-01.json",
+      "sha": "b75f9d0493e524931b40a3dbdf9dcf584a7fdf7d",
+      "filas": 12
+    },
+    {
+      "path": "editorial/rsv-seres-vivos/rsv06b3b-matriz-02.json",
+      "sha": "d329271235d56dd39897d3c4a6905fbda9f7d8fb",
+      "filas": 12
+    },
+    {
+      "path": "editorial/rsv-seres-vivos/rsv06b3b-matriz-03.json",
+      "sha": "a014aabd2839c09eb25733b524f424e1804acd26",
+      "filas": 12
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "RSV-06b.3b.1",
+      "titulo": "Lote 1",
+      "accion": "Aceptar la sincronización íntegra de las fichas 1–12, conforme a matriz 01."
+    },
+    {
+      "id": "RSV-06b.3b.2",
+      "titulo": "Lote 2",
+      "accion": "Aceptar la sincronización íntegra de las fichas 13–24, conforme a matriz 02, incluidas las citas de Hess aprobadas y Nefilim sin ilustración."
+    },
+    {
+      "id": "RSV-06b.3b.3",
+      "titulo": "Lote 3",
+      "accion": "Aceptar la sincronización íntegra de las fichas 25–36, conforme a matriz 03."
+    },
+    {
+      "id": "RSV-06b.3b.4",
+      "titulo": "Modelo fuente sin pérdida",
+      "accion": "Proponer entry_html como fragmento exacto posterior a h1 del artículo aprobado, autoridad de renderizado de estas 36 fichas; body y text serán derivados de bloques académicos con títulos Markdown en línea propia, enlaces explícitos y prefijo castellano aprobado. No incluir cabecera/footer ni duplicar figuras/details P6 en body; se conservan íntegros en entry_html. Conservar living_modal y modal_body sin cambios. No confiar en Markdown histórico para reproducir HTML. En RSV-06c adaptar generador para usar fragmento aprobado sin reinsertar figuras, referencias, bibliografía o retornos duplicados; prueba de paridad de contenido y atributos, resolver rutas con contexto fijo y validar HTML de fuente de confianza. No ejecutar generador antes de esa adaptación."
+    },
+    {
+      "id": "RSV-06b.3b.5",
+      "titulo": "Preservación y secuencia",
+      "accion": "Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones; aprobar los valores exactos de las matrices, pero aplazar integración de body/text/entry_html a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación."
+    }
+  ],
+  "limites": [
+    "Cotejo textual normalizado por bloques, no revisión exegética ni fuentes remotas.",
+    "entry_html exacto preserva estructura y atributos; body/text derivados no reproducen figuras/details.",
+    "No ejecutar generador ni publicar hasta controles posteriores.",
+    "Integración aplazada a 3e tras 3c/3d."
+  ]
+}

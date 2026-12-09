@@ -632,3 +632,8 @@ Aprobadas RSV-06b.2.1–5. Candidato 66794500667b7bee3a8c7da88aaae0d6683ecc2e. I
 ## RSV-06b.3 — Apertura y diagnóstico inicial
 
 rsv06b3-inventario.json: 46 cuerpos históricos inventariados, 29 introducciones coincidentes tras normalizar y 17 divergentes (7 principales y 10 remisiones), 5 prefijos text no coinciden con nombre aprobado; 26 principales con encabezados en línea propia y 10 con marcas incrustadas. Cotejo inicial, no certificación del contenido íntegro. Próximo: cotejo individual contra HTML aprobado y propuestas. Riesgo generador: body se reutiliza para catálogo modal y selección contextual contiene nombre histórico del árbol; corregir en RSV-06c, no regenerar todavía. Sin cambios sustantivos adicionales.
+
+
+## RSV-06b.3b — Cotejo integral de 36 fichas principales y propuestas
+
+Base b0bd213a480741d56f9106bb54dd8ae43b58257c. Tres matrices de doce fichas (rsv06b3b-matriz-01/02/03.json), rsv06b3b-propuestas.md y rsv06b3b-resumen.json. 36/36 divergentes; 112 apartados diferentes y 78 ausentes de fuente, ninguno exclusivo de fuente. 36 figuras/imágenes, 653 ocurrencias de enlaces (194 bibliográficos, 315 Génesis incluidos 98 P6, 39 apéndices, 69 externos, 36 recursos), 19 details. Propuesta de fragmento entry_html exacto como autoridad de renderizado, body/text derivados sin duplicar figuras/details; generador en RSV-06c, no ejecutar ahora. Nefilim sin figura y citas Hess conservadas. Propuestas RSV-06b.3b.1–5 pendientes de aprobación; integrar tras 3c/3d en 3e. Solo documentación, sin publicación.
