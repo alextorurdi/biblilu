@@ -40,9 +40,31 @@
     }
   ],
   "controles_integrales": {
-    "publico": 48348058418,
-    "reconstruccion": 48348058520,
-    "estado": "en_curso"
+    "publico_http": {
+      "ejecucion": 48348058418,
+      "trabajo": 148460579408,
+      "artefacto": 16306527210,
+      "resultado": "success",
+      "archivos_publicos": 991,
+      "html": 681,
+      "coincidencias": 991,
+      "errores": 0,
+      "exclusion": ".nojekyll (archivo de configuración no público)"
+    },
+    "reconstruccion": {
+      "ejecucion": 48348058520,
+      "trabajo": 148460579700,
+      "resultado": "success"
+    },
+    "publico_browser": {
+      "ejecucion": 48348058418,
+      "resultado": "failure",
+      "causa": "popup.url todavía vacío antes de navegación real; asset esperado confirmado por HTTP",
+      "correccion": "acf9e1a3bbb0209dbb487bc799891cd8e8318c4a",
+      "workflow": "fa17b0c3fe37dae157f2a74db430794ee96b161b",
+      "nueva_ejecucion": 48348501986,
+      "estado": "en_curso"
+    }
   },
   "hom_menciones_pendiente": true,
   "cierre_definitivo": false
