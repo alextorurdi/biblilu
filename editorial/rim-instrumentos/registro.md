@@ -69,3 +69,7 @@ Primera ejecución 48290397936 (job 148256038996) falló por comparación de tex
 ## RIM-03 — Apertura (2026-12-09)
 
 Plan rim03-plan.md. RIM-03a Kinnor, RIM-03b Tof, RIM-03c Ugab, RIM-03d auditoría académica conjunta. Cotejar BES y hebreo, hechos, identificación organológica, evidencia histórica y arqueológica, usos, simbolismo, etimología y fuentes; propuestas concretas con reservas de acceso para aprobación expresa antes de integrar. RIM-03a abierta; aún no se han realizado propuestas académicas documentadas ni cambios de contenido. Sin publicación.
+
+## RIM-03a — Propuestas académicas de Kinnor (2026-12-09)
+
+rim03a-propuestas.md: RIM-03a.1 concordancia BES y hechos bíblicos, cuatro referencias añadidas propuestas (1 Cr 15:16; 25:1–3; Job 21:12; Sal 137:2); RIM-03a.2 identificación como lira, contexto iconográfico, materiales y reservas de número de cuerdas/ejecución; RIM-03a.3 simbolismo, etimología y cuatro asociaciones bibliográficas propuestas (Brown et al. y Braun reutilizados; Lawergren 1998 y Burgh 2002 nuevos). BDB y Burgh consultados en texto; Lawergren resumen editorial, Braun vista parcial/metadatos; no se acredita lectura completa de ambos ni HALOT/Josefo. Se preservan rutas, imagen, enlaces, relaciones, notas y texto BES; propuestas pendientes de aprobación, sin modificaciones académicas ni publicación.
