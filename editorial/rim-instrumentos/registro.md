@@ -125,3 +125,7 @@ El editor aprueba expresamente los resultados del inventario rim04a-inventario.j
 ## RIM-04b — Propuestas (2026-12-09)
 
 Documento rim04b-propuestas.md. Nueve opciones de conservación y ampliación, seis alternativas documentales CC0 y criterios de integración. Pendientes de selección y aprobación. Sin cambios en imágenes ni publicación.
+
+## RIM-04b — Aprobación y cierre definitivo (2026-12-09)
+
+El editor aprueba K0, K1, T0, T1, U0, U2, sus pies y RIM-04b.4. Se excluyen K2, T2 y U1. Se cierra RIM-04b y abre RIM-04c para integrar exclusivamente la selección. Las tres fichas institucionales del Met se han cotejado nuevamente; las imágenes directas verificadas son IIIF 546960/1206390, 241236/526936 y 889769/2229391. Sin publicación.
