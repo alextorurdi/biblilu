@@ -88,7 +88,37 @@
     {
       "id": "HOM-01",
       "objetivo": "Matriz unificada de evidencia: normalización, cotejo individual de 156 fichas HTML, concordancias originales y BES, localización de omisiones. Separar pares, ocurrencias, notas, retornos y referencias.",
-      "estado": "en_curso"
+      "estado": "en_curso",
+      "matriz_base": "editorial/hom-menciones/hom01-matriz-base.json",
+      "script": "scripts/check_hom01.py",
+      "ejecucion": {
+        "id": 48352297905,
+        "commit": "41989cbede095079042361bd02acdc462b9092d0",
+        "estado_observado": "in_progress"
+      },
+      "subfases": [
+        {
+          "id": "HOM-01a",
+          "objetivo": "Unión y normalización de evidencia histórica, enlaces y retornos",
+          "estado": "completada",
+          "pares": 861
+        },
+        {
+          "id": "HOM-01b",
+          "objetivo": "Cotejo documental de 156 fichas HTML, BES, notas y corpus OSHB",
+          "estado": "en_ejecucion"
+        },
+        {
+          "id": "HOM-01c",
+          "objetivo": "Validación individual de lemas, sentidos y concordancias, resolución de referencias abreviadas y candidatos de omisión",
+          "estado": "pendiente"
+        },
+        {
+          "id": "HOM-01d",
+          "objetivo": "Controles de cobertura y consolidación de matriz, sin decisiones de cambio operativas",
+          "estado": "pendiente"
+        }
+      ]
     },
     {
       "id": "HOM-02",
