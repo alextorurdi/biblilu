@@ -1,0 +1,3729 @@
+{
+  "fase": "HOM-01c.1",
+  "fecha": "2026-12-09",
+  "estado": "seleccion_lexicografica_individual_registrada",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": {
+    "lexico": {
+      "repo": "openscriptures/HebrewLexicon",
+      "commit": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+      "path": "HebrewStrong.xml",
+      "blob": "6ea1abdaf8c095a634097014dea43428ea5f358f"
+    },
+    "corpus": {
+      "repo": "openscriptures/morphhb",
+      "commit": "6a5db284c715c18b239422e57bb89684e6a19f00",
+      "path": "wlc/Gen.xml",
+      "blob": "dcc8be362134981d3054e9b64d3a465d08492a33"
+    }
+  },
+  "metodo": "Selección individual a partir de denominaciones y etimologías de las fichas aprobadas; verificación de códigos contra entradas Strong y recuento en OSHB. Núcleo es lema pertinente a la ficha, condicionado requiere construcción o sentido; incluso núcleo no certifica ocurrencia válida. Se preserva sublema OSHB y contexto en la matriz posterior.",
+  "totales": {
+    "tribus": {
+      "fichas": 47,
+      "lemas_nucleo": 49,
+      "condicionados": 11,
+      "sin_ocurrencias": []
+    },
+    "materiales": {
+      "fichas": 27,
+      "lemas_nucleo": 39,
+      "condicionados": 8,
+      "sin_ocurrencias": []
+    },
+    "objetos": {
+      "fichas": 36,
+      "lemas_nucleo": 73,
+      "condicionados": 10,
+      "sin_ocurrencias": [
+        "objetos/mesa"
+      ]
+    },
+    "animales": {
+      "fichas": 46,
+      "lemas_nucleo": 72,
+      "condicionados": 14,
+      "sin_ocurrencias": [
+        "animales/becerro"
+      ]
+    }
+  },
+  "filas": [
+    {
+      "id": "tribus/amalecitas",
+      "nombre": "Amalecitas",
+      "principal": "tribus/amalecitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6003",
+          "forma": "עֲמָלֵקִי",
+          "glosa": "an Amalekite (or collectively the Amalekites) or descendants of Amalek",
+          "usos": "Amalekite(-s).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H6002",
+          "forma": "עֲמָלֵק",
+          "glosa": "Amalek, a descendant of Esau; also his posterity and their country",
+          "usos": "Amalek.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "criterio": "Amalec colectivo frente a antepasado individual; genealogía no basta.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/amonitas",
+      "nombre": "Amonitas",
+      "principal": "tribus/amonitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5984",
+          "forma": "עַמּוֹנִי",
+          "glosa": "an Ammonite or (the adjective) Ammonitish",
+          "usos": "Ammonite(-s).",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H5983",
+          "forma": "עַמּוֹן",
+          "glosa": "Ammon, a son of Lot; also his posterity and their country",
+          "usos": "Ammon, Ammonites.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Amón pueblo frente a nombre o territorio; ben-Ammi H1151 es antecedente, no gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/amorreo",
+      "nombre": "Amorreo",
+      "principal": "tribus/amorreos",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H567",
+          "forma": "אֱמֹרִי",
+          "glosa": "an Emorite, one of the Canaanitish tribes",
+          "usos": "Amorite.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Ruta histórica: remisión a Amorreos, sin cómputo autónomo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/amorreos",
+      "nombre": "Amorreos",
+      "principal": "tribus/amorreos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H567",
+          "forma": "אֱמֹרִי",
+          "glosa": "an Emorite, one of the Canaanitish tribes",
+          "usos": "Amorite.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio colectivo, distinguir referencias a personas.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/araceo",
+      "nombre": "Araceos",
+      "principal": "tribus/araceo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6208",
+          "forma": "עַרְקִי",
+          "glosa": "an Arkite or inhabitant of Erek",
+          "usos": "Arkite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio de la lista de pueblos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/arvadeo",
+      "nombre": "Arvadeos",
+      "principal": "tribus/arvadeo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H721",
+          "forma": "אַרְוָדִי",
+          "glosa": "an Arvadite or citizen of Arvad",
+          "usos": "Arvadite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio de la lista de pueblos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/cadmoneos",
+      "nombre": "Cadmoneos",
+      "principal": "tribus/cadmoneos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6935",
+          "forma": "קַדְמֹנִי",
+          "glosa": "Kadmonite (collectively), the name of a tribe in Palestine",
+          "usos": "Kadmonites.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Pueblo, no otros términos derivados de oriente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/cananeo",
+      "nombre": "Cananeos",
+      "principal": "tribus/cananeo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3669",
+          "forma": "כְּנַעַנִי",
+          "glosa": "a Kenaanite or inhabitant of Kenaan; by implication, a pedlar (the Canaanites standing for their neighbors the Ishmaelites, who conducted mercantile caravans)",
+          "usos": "Canaanite, merchant, trafficker.",
+          "versiculos_genesis": 11
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H3667",
+          "forma": "כְּנַעַן",
+          "glosa": "Kenaan, a son a Ham; also the country inhabited by him",
+          "usos": "Canaan, merchant, traffick.",
+          "versiculos_genesis": 45
+        }
+      ],
+      "criterio": "Distinguir gentilicio, comerciante, Canaán persona y territorio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/ceneos",
+      "nombre": "Ceneos",
+      "principal": "tribus/ceneos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7017",
+          "forma": "קֵינִי",
+          "glosa": "a Kenite or member of the tribe of Kajin",
+          "usos": "Kenite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio; no Caín ni Kenaz.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/cenezeos",
+      "nombre": "Cenezeos",
+      "principal": "tribus/cenezeos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7074",
+          "forma": "קְנִזִּי",
+          "glosa": "a Kenizzite or descendant of Kenaz",
+          "usos": "Kenezite, Kenizzites.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio; Kenaz individual no equivale.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/egipcios",
+      "nombre": "Egipcios",
+      "principal": "tribus/egipcios",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4713",
+          "forma": "מִצְרִי",
+          "glosa": "a Mitsrite, or inhabitant of Mitsrajim",
+          "usos": "Egyptian, of Egypt.",
+          "versiculos_genesis": 18
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H4714",
+          "forma": "מִצְרַיִם",
+          "glosa": "Mitsrajim, i.e. Upper and Lower Egypt",
+          "usos": "Egypt, Egyptians, Mizraim.",
+          "versiculos_genesis": 75
+        }
+      ],
+      "criterio": "Mizraim/Egipto solo si designa personas o colectividad, no territorio ni antepasado.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/emitas",
+      "nombre": "Emitas",
+      "principal": "tribus/emitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H368",
+          "forma": "אֵימִים",
+          "glosa": "Emim, an early Canaanitish (or Maobitish) tribe",
+          "usos": "Emims.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio; preservar identificación discutida.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "nombre": "Ferezeos",
+      "principal": "tribus/ferezeo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6522",
+          "forma": "פְּרִזִּי",
+          "glosa": "a Perizzite, one of the Canaanitish tribes",
+          "usos": "Perizzite.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/filisteos",
+      "nombre": "Filisteos",
+      "principal": "tribus/filisteos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6430",
+          "forma": "פְּלִשְׁתִּי",
+          "glosa": "a Pelishtite or inhabitant of Pelesheth",
+          "usos": "Philistine.",
+          "versiculos_genesis": 8
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio; no Filistea ni otros topónimos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/gergeseo",
+      "nombre": "Gergeseos",
+      "principal": "tribus/gergeseo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1622",
+          "forma": "גִּרְגָּשִׁי",
+          "glosa": "a Girgashite, one of the native tribes of Canaan",
+          "usos": "Girgashite, Girgasite.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/hamateo",
+      "nombre": "Hamateos",
+      "principal": "tribus/hamateo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2577",
+          "forma": "חֲמָתִי",
+          "glosa": "a Chamathite or native of Chamath",
+          "usos": "Hamathite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio, no ciudad de Hamat.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/heteo",
+      "nombre": "Heteos",
+      "principal": "tribus/heteo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2850",
+          "forma": "חִתִּי",
+          "glosa": "a Chittite, or descendant of Cheth",
+          "usos": "Hittite, Hittities.",
+          "versiculos_genesis": 8
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H2845",
+          "forma": "חֵת",
+          "glosa": "Cheth, an aboriginal Canaanite",
+          "usos": "Heth.",
+          "versiculos_genesis": 11
+        }
+      ],
+      "criterio": "Het individual excluido; hijos de Het requiere lectura del sintagma colectivo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/heveo",
+      "nombre": "Heveos",
+      "principal": "tribus/heveo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2340",
+          "forma": "חִוִּי",
+          "glosa": "a Chivvite, one of the aboriginal tribes of Palestine",
+          "usos": "Hivite.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/horeos",
+      "nombre": "Horeos",
+      "principal": "tribus/horeos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2752",
+          "forma": "חֹרִי",
+          "glosa": "a Chorite or aboriginal Idumaean",
+          "usos": "Horims, Horites.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio; no homónimo personal.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/jebuseo",
+      "nombre": "Jebuseos",
+      "principal": "tribus/jebuseo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2983",
+          "forma": "יְבוּסִי",
+          "glosa": "a Jebusite or inhabitant of Jebus",
+          "usos": "Jebusite(-s).",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/moabitas",
+      "nombre": "Moabitas",
+      "principal": "tribus/moabitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4125",
+          "forma": "מוֹאָבִי",
+          "glosa": "a Moabite or Moabitess, i.e. a descendant from Moab",
+          "usos": "(woman) of Moab, Moabite(-ish, -ss).",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H4124",
+          "forma": "מוֹאָב",
+          "glosa": "Moab, an incestuous son of Lot; also his territory and descendants",
+          "usos": "Moab.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "criterio": "Moab pueblo frente a fundador o territorio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/refaitas",
+      "nombre": "Refaítas",
+      "principal": "tribus/refaitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7497",
+          "forma": "רָפָא",
+          "glosa": "a giant",
+          "usos": "giant, Rapha, Rephaim(-s). See also 1051.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Distinguir pueblo de otros sentidos (muertos, gigantes).",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/sineo",
+      "nombre": "Sineos",
+      "principal": "tribus/sineo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5513",
+          "forma": "סִינִי",
+          "glosa": "a Sinite, or descendant of one of the sons of Canaan",
+          "usos": "Sinite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio, no Sinaí.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/zemareo",
+      "nombre": "Zemareos",
+      "principal": "tribus/zemareo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6786",
+          "forma": "צְמָרִי",
+          "glosa": "a Tsemarite or branch of the Canaanites",
+          "usos": "Zemarite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/zuzitas",
+      "nombre": "Zuzitas",
+      "principal": "tribus/zuzitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2104",
+          "forma": "זוּזִים",
+          "glosa": "Zuzites, an aboriginal tribe of Palestine",
+          "usos": "Zuzims.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/sidonios",
+      "nombre": "Sidonios",
+      "principal": "tribus/sidonios",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6722",
+          "forma": "צִידֹנִי",
+          "glosa": "a Tsidonian or inhabitant of Tsidon",
+          "usos": "Sidonian, of Sidon, Zidonian.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H6721",
+          "forma": "צִידוֹן",
+          "glosa": "Tsidon, the name of a son of Canaan, and of a place in Palestine",
+          "usos": "Sidon, Zidon.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "criterio": "Sidón como fundador o ciudad no equivale a sidonios.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/elamitas",
+      "nombre": "Elamitas",
+      "principal": "tribus/elamitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5867",
+          "forma": "עֵילָם",
+          "glosa": "Elam, a son of Shem and his descendants, with their country; also of six Israelites",
+          "usos": "Elam.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Elam colectivo frente a fundador o región.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/caldeos",
+      "nombre": "Caldeos",
+      "principal": "tribus/caldeos",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3778",
+          "forma": "כַּשְׂדִּי",
+          "glosa": "a Kasdite, or descendant of Kesed; by implication, a Chaldaean (as if so descended); also an astrologer (as if proverbial of that people",
+          "usos": "Chaldeans, Chaldees, inhabitants of Chaldea.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Gentilicio o grupo; no atribuir a ciudad ni a otro sentido.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/aser",
+      "nombre": "Aser",
+      "principal": "tribus/aser",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H836",
+          "forma": "אָשֵׁר",
+          "glosa": "Asher, a son of Jacob, and the tribe descended from him, with its territory; also a place in Palestine",
+          "usos": "Asher",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: solo tribu/colectividad, no hijo de Jacob como individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/benjamin",
+      "nombre": "Benjamín",
+      "principal": "tribus/benjamin",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1144",
+          "forma": "בִּנְיָמִין",
+          "glosa": "Binjamin, youngest son of Jacob; also the tribe descended from him, and its territory",
+          "usos": "Benjamin.",
+          "versiculos_genesis": 16
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: solo tribu/colectividad.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/dan",
+      "nombre": "Dan",
+      "principal": "tribus/dan",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1835",
+          "forma": "דָּן",
+          "glosa": "Dan, one of the sons of Jacob; also the tribe descended from him, and its territory; likewise a place in Palestine colonized by them",
+          "usos": "Daniel",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no persona ni ciudad.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/edomitas",
+      "nombre": "Edomitas",
+      "principal": "tribus/edomitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H130",
+          "forma": "אֱדֹמִי",
+          "glosa": "an Edomite, or descendants from (or inhabitants of) Edom",
+          "usos": "Edomite.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H123",
+          "forma": "אֱדֹם",
+          "glosa": "Edom, the elder twin-brother of Jacob; hence the region (Idumaea) occupied by him",
+          "usos": "Edom, Edomites, Idumea.",
+          "versiculos_genesis": 12
+        }
+      ],
+      "criterio": "Edom colectivo frente a Esaú o territorio; jefes y genealogías no automáticos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/efrain",
+      "nombre": "Efraín",
+      "principal": "tribus/efrain",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H669",
+          "forma": "אֶפְרַיִם",
+          "glosa": "Ephrajim, a son of Joseph; also the tribe descended from him, and its territory",
+          "usos": "Ephraim, Ephraimites.",
+          "versiculos_genesis": 9
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/gad",
+      "nombre": "Gad",
+      "principal": "tribus/gad",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1410",
+          "forma": "גָּד",
+          "glosa": "Gad, a son of Jacob, including his tribe and its territory; also a prophet",
+          "usos": "Gad.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/isacar",
+      "nombre": "Isacar",
+      "principal": "tribus/isacar",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3485",
+          "forma": "יִשָּׂשכָר",
+          "glosa": "Jissaskar, a son of Jacob",
+          "usos": "Issachar.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "nombre": "Ismaelitas",
+      "principal": "tribus/ismaelitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3459",
+          "forma": "יִשְׁמָעֵאלִי",
+          "glosa": "a Jishmaelite or descendant of Jishmael",
+          "usos": "Ishmaelite.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H3458",
+          "forma": "יִשְׁמָעֵאל",
+          "glosa": "Jishmael, the name of Abraham's oldest son, and of five Israelites",
+          "usos": "Ishmael.",
+          "versiculos_genesis": 15
+        }
+      ],
+      "criterio": "Ismael individual no equivale a ismaelitas.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/israelitas",
+      "nombre": "Israelitas",
+      "principal": "tribus/israelitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3478",
+          "forma": "יִשְׂרָאֵל",
+          "glosa": "he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his posterity",
+          "usos": "Israel.",
+          "versiculos_genesis": 40
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H5680",
+          "forma": "עִבְרִי",
+          "glosa": "an Eberite (i.e. Hebrew) or descendant of Eber",
+          "usos": "Hebrew(-ess, woman).",
+          "versiculos_genesis": 6
+        }
+      ],
+      "criterio": "Israel colectivo, hijos de Israel y hebreos; excluir Jacob individual y evitar duplicación de remisiones.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/juda",
+      "nombre": "Judá",
+      "principal": "tribus/juda",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3063",
+          "forma": "יְהוּדָה",
+          "glosa": "Jehudah (or Judah), the name of five Israelites; also of the tribe descended from the first, and of its territory",
+          "usos": "Judah.",
+          "versiculos_genesis": 26
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/levitas",
+      "nombre": "Levitas",
+      "principal": "tribus/levitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3881",
+          "forma": "לֵוִיִּי",
+          "glosa": "a Levite or descendant of Levi",
+          "usos": "Leviite.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H3878",
+          "forma": "לֵוִי",
+          "glosa": "Levi, a son of Jacob",
+          "usos": "Levi. See also 3879, 3881.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "criterio": "Leví individuo no equivale a levitas; distinguir descendencia colectiva.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/madianitas",
+      "nombre": "Madianitas",
+      "principal": "tribus/madianitas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4084",
+          "forma": "מִדְיָנִי",
+          "glosa": "a Midjanite or descendant (native) of Midjan",
+          "usos": "Midianite. Compare 4092.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H4092",
+          "forma": "מְדָנִי",
+          "glosa": "",
+          "usos": "Midianite.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H4080",
+          "forma": "מִדְיָן",
+          "glosa": "Midjan, a son of Abraham; also his country and (collectively) his descendants",
+          "usos": "Midian, Midianite.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "criterio": "Madianitas/medanitas según identificación aprobada; Madián individual/territorio no basta.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/manases",
+      "nombre": "Manasés",
+      "principal": "tribus/manases",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4519",
+          "forma": "מְנַשֶּׁה",
+          "glosa": "Menashsheh, a grandson of Jacob, also the tribe descended from him, and its territory",
+          "usos": "Manasseh.",
+          "versiculos_genesis": 9
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/neftali",
+      "nombre": "Neftalí",
+      "principal": "tribus/neftali",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5321",
+          "forma": "נַפְתָּלִי",
+          "glosa": "Naphtali, a son of Jacob, with the tribe descended from him, and its territory",
+          "usos": "Naphtali.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/ruben",
+      "nombre": "Rubén",
+      "principal": "tribus/ruben",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7205",
+          "forma": "רְאוּבֵן",
+          "glosa": "Reuben, a son of Jacob",
+          "usos": "Reuben.",
+          "versiculos_genesis": 13
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/simeon",
+      "nombre": "Simeón",
+      "principal": "tribus/simeon",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8095",
+          "forma": "שִׁמְעוֹן",
+          "glosa": "Shimon, one of Jacob's sons, also the tribe descended from him",
+          "usos": "Simeon.",
+          "versiculos_genesis": 10
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/zabulon",
+      "nombre": "Zabulón",
+      "principal": "tribus/zabulon",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2074",
+          "forma": "זְבוּלוּן",
+          "glosa": "Zebulon, a son of Jacob; also his territory and tribe",
+          "usos": "Zebulun.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/israel",
+      "nombre": "Israel",
+      "principal": "tribus/israelitas",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H3478",
+          "forma": "יִשְׂרָאֵל",
+          "glosa": "he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his posterity",
+          "usos": "Israel.",
+          "versiculos_genesis": 40
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Remisión visible: Israel colectivo, no Jacob; coordinar con Israelitas.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "tribus/hebreos",
+      "nombre": "Hebreos",
+      "principal": "tribus/israelitas",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H5680",
+          "forma": "עִבְרִי",
+          "glosa": "an Eberite (i.e. Hebrew) or descendant of Eber",
+          "usos": "Hebrew(-ess, woman).",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Remisión visible: gentilicio hebreo, no Heber individual; coordinar con Israelitas.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/arena",
+      "nombre": "Arena",
+      "principal": "materiales/arena",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2344",
+          "forma": "חוֹל",
+          "glosa": "sand (as round or whirling particles)",
+          "usos": "sand.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Arena; no homógrafo de profanidad.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/asfalto",
+      "nombre": "Asfalto",
+      "principal": "materiales/asfalto",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2564",
+          "forma": "חֵמָר",
+          "glosa": "bitumen (as rising to the surface)",
+          "usos": "slime(-pit).",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Bitumen; excluir zepet y kofer, que pertenecen a Brea.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/bedelio",
+      "nombre": "Bedelio",
+      "principal": "materiales/bedelio",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H916",
+          "forma": "בְּדֹלַח",
+          "glosa": "something in pieces, i.e. bdellium, a (fragrant) gum (perhaps amber); others a pearl",
+          "usos": "bdellium.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lema inequívoco; identificación material reservada.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/brea",
+      "nombre": "Brea",
+      "principal": "materiales/brea",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3724",
+          "forma": "כֹּפֶר",
+          "glosa": "properly, a cover, i.e. (literally) a village (as covered in); (specifically) bitumen (as used for coating), and the henna plant (as used for dyeing); figuratively, a redemption-price",
+          "usos": "bribe, camphire, pitch, ransom, satisfaction, sum of money, village.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H2203",
+          "forma": "זֶפֶת",
+          "glosa": "asphalt (from its tendency to soften in the sun)",
+          "usos": "pitch.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Kofer solo recubrimiento, no rescate/alheña; zepet no tiene ocurrencia en Gn.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/bronce",
+      "nombre": "Bronce",
+      "principal": "materiales/bronce",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5178",
+          "forma": "נְחֹשֶׁת",
+          "glosa": "copper, hence, something made of that metal, i.e. coin, a fetter; figuratively, base (as compared with gold or silver)",
+          "usos": "brasen, brass, chain, copper, fetter (of brass), filthiness, steel.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Metal cobre/bronce; no serpiente H5175.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/gofer",
+      "nombre": "Gofer",
+      "principal": "materiales/gofer",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1613",
+          "forma": "גֹּפֶר",
+          "glosa": "a kind of tree or wood (as used for building), apparently the cypress",
+          "usos": "gopher.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lema de Gn 6:14, no kofer.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/hierro",
+      "nombre": "Hierro",
+      "principal": "materiales/hierro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1270",
+          "forma": "בַּרְזֶל",
+          "glosa": "iron (as cutting); by extension, an iron implement",
+          "usos": "(ax) head, iron.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Hierro/objeto de hierro según referente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/ladrillo",
+      "nombre": "Ladrillo",
+      "principal": "materiales/ladrillo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3843",
+          "forma": "לְבֵנָה",
+          "glosa": "a brick (from the whiteness of the clay)",
+          "usos": "(altar of) brick, tile.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sustantivo ladrillo; verbo blanquear/fabricar no cuenta por sí solo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/piedra",
+      "nombre": "Piedra",
+      "principal": "materiales/piedra",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H68",
+          "forma": "אֶבֶן",
+          "glosa": "a stone",
+          "usos": "carbuncle,   mason,   plummet, (chalk-, hail-, head-, sling-) stone(-ny), (divers) weight(-s).",
+          "versiculos_genesis": 13
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H6697",
+          "forma": "צוּר",
+          "glosa": "properly, a cliff (or sharp rock, as compressed); generally, a rock or boulder; figuratively, a refuge; also an edge (as precipitous)",
+          "usos": "edge, × (mighty) God (one), rock, × sharp, stone, × strength, × strong. See also 1049.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H5553",
+          "forma": "סֶלַע",
+          "glosa": "a craggy rock, literally or figuratively (a fortress)",
+          "usos": "(ragged) rock, stone(-ny), strong hold.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "criterio": "Piedra material, no automáticamente topónimos ni términos rocosos; evaluar ónice/majano como enlace específico.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/onice",
+      "nombre": "Ónice",
+      "principal": "materiales/onice",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7718",
+          "forma": "שֹׁהַם",
+          "glosa": "a gem, probably the beryl (from its pale green color)",
+          "usos": "onyx.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lema de gema, identificación mineral reservada.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/oro",
+      "nombre": "Oro",
+      "principal": "materiales/oro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2091",
+          "forma": "זָהָב",
+          "glosa": "gold, figuratively, something gold-colored (i.e. yellow), as oil, a clear sky",
+          "usos": "gold(-en), fair weather.",
+          "versiculos_genesis": 8
+        },
+        {
+          "strong": "H6337",
+          "forma": "פָּז",
+          "glosa": "pure (gold); hence, gold itself (as refined)",
+          "usos": "fine (pure) gold.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3800",
+          "forma": "כֶּתֶם",
+          "glosa": "properly, something carved out, i.e. ore; hence, gold (pure as originally mined)",
+          "usos": "((most) fine, pure) gold(-en wedge).",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Oro y vocablos de oro fino; no palabras relacionadas sin sentido material.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/plata",
+      "nombre": "Plata",
+      "principal": "materiales/plata",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3701",
+          "forma": "כֶּסֶף",
+          "glosa": "silver (from its pale color); by implication, money",
+          "usos": "money, price, silver(-ling).",
+          "versiculos_genesis": 32
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Plata frente a dinero/precio; valorar expresión explícita BES y nota.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/aceite",
+      "nombre": "Aceite",
+      "principal": "materiales/aceite",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8081",
+          "forma": "שֶׁמֶן",
+          "glosa": "grease, especially liquid (as from the olive, often perfumed); figuratively, richness",
+          "usos": "anointing, × fat (things), × fruitful, oil(-ed), ointment, olive,   pine.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H3323",
+          "forma": "יִצְהָר",
+          "glosa": "oil (as producing light); figuratively, anointing",
+          "usos": "anointed oil.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Aceite frente a gordura, abundancia figurada y perfume contextual.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/agua",
+      "nombre": "Agua",
+      "principal": "materiales/agua",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4325",
+          "forma": "מַיִם",
+          "glosa": "water; figuratively, juice; by euphemism, urine, semen",
+          "usos": "piss, wasting, water(-ing, (-course, -flood, -spring)).",
+          "versiculos_genesis": 46
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Agua/aguas; excluir sentidos eufemísticos y otros líquidos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/balsamo",
+      "nombre": "Bálsamo",
+      "principal": "materiales/balsamo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6875",
+          "forma": "צְרִי",
+          "glosa": "distillation, i.e. balsam",
+          "usos": "balm.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Resina, no besem genérico.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/leche",
+      "nombre": "Leche",
+      "principal": "materiales/leche",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2461",
+          "forma": "חָלָב",
+          "glosa": "milk (as the richness of kine)",
+          "usos": "cheese, milk, sucking.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H2529",
+          "forma": "חֶמְאָה",
+          "glosa": "curdled milk or cheese",
+          "usos": "butter.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "Leche; cuajada como candidato distinto, grasa H2459 excluida.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/lino",
+      "nombre": "Lino",
+      "principal": "materiales/lino",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8336",
+          "forma": "שֵׁשׁ",
+          "glosa": "bleached stuff, i.e. white linen or (by analogy) marble",
+          "usos": "× blue, fine (twined) linen, marble, silk.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H6593",
+          "forma": "פִּשְׁתֶּה",
+          "glosa": "linen (i.e. the thread, as carded)",
+          "usos": "flax, linen.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H6594",
+          "forma": "פִּשְׁתָּה",
+          "glosa": "flax; by implication, a wick",
+          "usos": "flax, tow.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H906",
+          "forma": "בַּד",
+          "glosa": "flaxen thread or yarn; hence, a linen garment",
+          "usos": "linen.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H948",
+          "forma": "בּוּץ",
+          "glosa": "probably cotton (of some sort)",
+          "usos": "fine (white) linen.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lino/textil pertinente; distinguir seis H8337 y sentidos minerales; otros tejidos solo si identificados.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/madera",
+      "nombre": "Madera",
+      "principal": "materiales/madera",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6086",
+          "forma": "עֵץ",
+          "glosa": "a tree (from its firmness); hence, wood (plural sticks)",
+          "usos": "carpenter, gallows, helve,   pine, plank, staff, stalk, stick, stock, timber, tree, wood.",
+          "versiculos_genesis": 25
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Árbol vivo frente a madera/leña/objeto de madera.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/miel",
+      "nombre": "Miel",
+      "principal": "materiales/miel",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1706",
+          "forma": "דְּבַשׁ",
+          "glosa": "honey (from its stickiness); by analogy, syrup",
+          "usos": "honey(-comb).",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H5317",
+          "forma": "נֹפֶת",
+          "glosa": "a dripping i.e. of honey (from the comb)",
+          "usos": "honeycomb.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Miel/jarabe; no otras sustancias.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/mirra",
+      "nombre": "Mirra",
+      "principal": "materiales/mirra",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4753",
+          "forma": "מֹר",
+          "glosa": "myrrh (as distilling in drops, and also as bitter)",
+          "usos": "myrrh.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3910",
+          "forma": "לֹט",
+          "glosa": "a gum (from its sticky nature), probably ladanum",
+          "usos": "myrrh.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Mor mirra; lot ládano en Gn, identificación no equivalente automática.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/perfume",
+      "nombre": "Perfume",
+      "principal": "materiales/perfume",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1314",
+          "forma": "בֶּשֶׂם",
+          "glosa": "fragrance; by implication, spicery; also the balsam plant",
+          "usos": "smell, spice, sweet (odour).",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H5219",
+          "forma": "נְכֹאת",
+          "glosa": "properly, a smiting, i.e. (concretely) an aromatic gum (perhaps styrax) (as powdered)",
+          "usos": "spicery(-ces).",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H3910",
+          "forma": "לֹט",
+          "glosa": "a gum (from its sticky nature), probably ladanum",
+          "usos": "myrrh.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H8081",
+          "forma": "שֶׁמֶן",
+          "glosa": "grease, especially liquid (as from the olive, often perfumed); figuratively, richness",
+          "usos": "anointing, × fat (things), × fruitful, oil(-ed), ointment, olive,   pine.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "criterio": "Aromático/mezcla; no atribuir todos los aceites o resinas a perfume.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/piel-animal",
+      "nombre": "Piel animal",
+      "principal": "materiales/piel-animal",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5785",
+          "forma": "עוֹר",
+          "glosa": "skin (as naked); by implication, hide, leather",
+          "usos": "hide, leather, skin.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Piel/cuero animal frente a piel humana; no inferir material.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/polvo",
+      "nombre": "Polvo",
+      "principal": "materiales/polvo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6083",
+          "forma": "עָפָר",
+          "glosa": "dust (as powdered or gray); hence, clay, earth, mud",
+          "usos": "ashes, dust, earth, ground, morter, powder, rubbish.",
+          "versiculos_genesis": 7
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Polvo frente a tierra/barro en sentido distinto.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/rocio",
+      "nombre": "Rocío",
+      "principal": "materiales/rocio",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2919",
+          "forma": "טַל",
+          "glosa": "dew (as covering vegetation)",
+          "usos": "dew.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Rocío; no homógrafos ni lluvia.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/sal",
+      "nombre": "Sal",
+      "principal": "materiales/sal",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4417",
+          "forma": "מֶלַח",
+          "glosa": "properly, powder, i.e. (specifically) salt (as easily pulverized and dissolved)",
+          "usos": "salt(-pit).",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sustantivo sal; distinguir nombre geográfico compuesto y verbo salir en BES.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/sangre",
+      "nombre": "Sangre",
+      "principal": "materiales/sangre",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1818",
+          "forma": "דָּם",
+          "glosa": "blood (as that which when shed causes death) of man or an animal; by analogy, the juice of the grape; figuratively (especially in the plural) bloodshed (i.e. drops of blood)",
+          "usos": "blood(-y, -guiltiness, (-thirsty),   innocent.",
+          "versiculos_genesis": 10
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sangre, incluidos usos figurados con referente explícito; no inferir derramamiento sin término.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "materiales/vino",
+      "nombre": "Vino",
+      "principal": "materiales/vino",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3196",
+          "forma": "יַיִן",
+          "glosa": "wine (as fermented); by implication, intoxication",
+          "usos": "banqueting, wine, wine(-bibber).",
+          "versiculos_genesis": 10
+        },
+        {
+          "strong": "H8492",
+          "forma": "תִּירוֹשׁ",
+          "glosa": "must or fresh grape-juice (as just squeezed out); by implication (rarely) fermented wine",
+          "usos": "(new, sweet) wine.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H6071",
+          "forma": "עָסִיס",
+          "glosa": "must or fresh grape-juice (as just trodden out)",
+          "usos": "juice, new (sweet) wine.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H7941",
+          "forma": "שֵׁכָר",
+          "glosa": "an intoxicant, i.e. intensely alcoholic liquor",
+          "usos": "strong drink,   drunkard, strong wine.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H2558",
+          "forma": "חֹמֶץ",
+          "glosa": "vinegar",
+          "usos": "vinegar.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "criterio": "Vino/mosto según sentido; bebida fuerte y vinagre no equivalen automáticamente; verbo venir excluido.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/altar",
+      "nombre": "Altar",
+      "principal": "objetos/altar",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4196",
+          "forma": "מִזְבֵּחַ",
+          "glosa": "an altar",
+          "usos": "altar.",
+          "versiculos_genesis": 11
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Altar, no verbo sacrificar sin objeto.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "nombre": "Arca de Noé",
+      "principal": "objetos/arca-de-noe",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8392",
+          "forma": "תֵּבָה",
+          "glosa": "a box",
+          "usos": "ark.",
+          "versiculos_genesis": 23
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Solo arca de Noé; otras tebot fuera de Gn; no arôn.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/arco-iris",
+      "nombre": "Arco iris",
+      "principal": "objetos/arco-iris",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7198",
+          "forma": "קֶשֶׁת",
+          "glosa": "a bow, for shooting (hence, figuratively, strength) or the iris",
+          "usos": "× arch(-er),   arrow, bow(-man, -shot).",
+          "versiculos_genesis": 7
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Solo arco de Gn 9:13,14,16; excluir arma.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/espada-encendida",
+      "nombre": "Espada encendida",
+      "principal": "objetos/espada-encendida",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3858",
+          "forma": "לַהַט",
+          "glosa": "a blaze; also (from the idea of enwrapping) magic (as covert)",
+          "usos": "flaming, enchantment.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H2719",
+          "forma": "חֶרֶב",
+          "glosa": "drought; also a cutting instrument (from its destructive effect), as a knife, sword, or other sharp implement",
+          "usos": "axe, dagger, knife, mattock, sword, tool.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Expresión conjunta Gn 3:24, no cualquier espada o llama.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/tienda",
+      "nombre": "Tienda",
+      "principal": "objetos/tienda",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H168",
+          "forma": "אֹהֶל",
+          "glosa": "a tent (as clearly conspicuous from a distance)",
+          "usos": "covering, (dwelling) (place), home, tabernacle, tent.",
+          "versiculos_genesis": 19
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H4907",
+          "forma": "מִשְׁכַּן",
+          "glosa": "residence",
+          "usos": "habitation.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "criterio": "Tienda; residencia/tabernáculo solo si referente concreto.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "nombre": "Torre de Babel",
+      "principal": "objetos/torre-de-babel",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4026",
+          "forma": "מִגְדָּל",
+          "glosa": "a tower (from its size or height); by analogy, a rostrum; figuratively, a (pyramidal) bed of flowers",
+          "usos": "castle, flower, tower. Compare the names following.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H894",
+          "forma": "בָּבֶל",
+          "glosa": "Babel (i.e. Babylon), including Babylonia and the Babylonian empire",
+          "usos": "Babel, Babylon.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Expresión/referente narrativo Gn 11; Babel topónimo solo no cuenta.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/puerta",
+      "nombre": "Puerta",
+      "principal": "objetos/puerta",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8179",
+          "forma": "שַׁעַר",
+          "glosa": "an opening, i.e. door or gate",
+          "usos": "city, door, gate, port (× -er).",
+          "versiculos_genesis": 8
+        },
+        {
+          "strong": "H6607",
+          "forma": "פֶּתַח",
+          "glosa": "an opening (literally), i.e. door (gate) or entrance way",
+          "usos": "door, entering (in), entrance (-ry), gate, opening, place.",
+          "versiculos_genesis": 9
+        },
+        {
+          "strong": "H1817",
+          "forma": "דֶּלֶת",
+          "glosa": "something swinging, i.e. the valve of a door",
+          "usos": "door (two-leaved), gate, leaf, lid. (Psalm 141:3).",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Puerta/entrada/gate; evaluar si es objeto o expresión identificada, p.ej. Gn 24:60.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/anillo",
+      "nombre": "Anillo",
+      "principal": "objetos/anillo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2885",
+          "forma": "טַבַּעַת",
+          "glosa": "properly, a seal (as sunk into the wax), i.e. signet (for sealing); hence (generally) a ring of any kind",
+          "usos": "ring.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H2368",
+          "forma": "חוֹתָם",
+          "glosa": "a signature-ring",
+          "usos": "seal, signet.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H5141",
+          "forma": "נֶזֶם",
+          "glosa": "a nose-ring",
+          "usos": "earring, jewel.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "criterio": "Anillo frente a sello o arete; identificar forma.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/arco-y-flechas",
+      "nombre": "Arco y flechas",
+      "principal": "objetos/arco-y-flechas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7198",
+          "forma": "קֶשֶׁת",
+          "glosa": "a bow, for shooting (hence, figuratively, strength) or the iris",
+          "usos": "× arch(-er),   arrow, bow(-man, -shot).",
+          "versiculos_genesis": 7
+        },
+        {
+          "strong": "H2671",
+          "forma": "חֵץ",
+          "glosa": "properly, a piercer, i.e. an arrow; by implication, a wound; figuratively, (of God) thunder-bolt; the shaft of a spear",
+          "usos": "archer, arrow, dart, shaft, staff, wound.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H7199",
+          "forma": "קַשָּׁת",
+          "glosa": "a bowman",
+          "usos": "× archer.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Arma/arquería; excluir arco iris y usos no pertinentes.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/aretes",
+      "nombre": "Aretes",
+      "principal": "objetos/aretes",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5141",
+          "forma": "נֶזֶם",
+          "glosa": "a nose-ring",
+          "usos": "earring, jewel.",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H5694",
+          "forma": "עָגִיל",
+          "glosa": "something round, i.e. a ring (for the ears)",
+          "usos": "earring.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Aro de oreja/nariz según ficha; distinguir anillo y brazalete.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/baston",
+      "nombre": "Bastón",
+      "principal": "objetos/baston",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4294",
+          "forma": "מַטֶּה",
+          "glosa": "a branch (as extending); figuratively, a tribe; also a rod, whether for chastising (figuratively, correction), ruling (a sceptre), throwing (a lance), or walking (a staff; figuratively, a support of life, e.g. bread)",
+          "usos": "rod, staff, tribe.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H4731",
+          "forma": "מַקֵּל",
+          "glosa": "a shoot, i.e. stick (with leaves on, or for walking, striking, guiding, divining)",
+          "usos": "rod, (hand-)staff.",
+          "versiculos_genesis": 5
+        },
+        {
+          "strong": "H4938",
+          "forma": "מִשְׁעֵנָה",
+          "glosa": "support (abstractly), i.e. (figuratively) sustenance or (concretely) a walking-stick",
+          "usos": "staff.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H7626",
+          "forma": "שֵׁבֶט",
+          "glosa": "a scion, i.e. (literally) a stick (for punishing, writing, fighting, ruling, walking, etc.) or (figuratively) a clan",
+          "usos": "× correction, dart, rod, sceptre, staff, tribe.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "criterio": "Bastón frente a tribu, cetro, soporte abstracto; no cama H4296.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/cabana",
+      "nombre": "Cabaña",
+      "principal": "objetos/cabana",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5521",
+          "forma": "סֻכָּה",
+          "glosa": "a hut or lair",
+          "usos": "booth, cottage, covert, pavilion, tabernacle, tent.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Refugio/cabaña, no topónimo Sucot H5523.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/cama",
+      "nombre": "Cama",
+      "principal": "objetos/cama",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4296",
+          "forma": "מִטָּה",
+          "glosa": "a bed (as extended) for sleeping or eating; by analogy, a sofa, litter or bier",
+          "usos": "bed(-chamber), bier.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H4904",
+          "forma": "מִשְׁכָּב",
+          "glosa": "a bed (figuratively, a bier); abstractly, sleep; by euphemism, carnal intercourse",
+          "usos": "bed(-chamber), couch, lieth (lying) with.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H6210",
+          "forma": "עֶרֶשׂ",
+          "glosa": "a couch (properly, with a canopy)",
+          "usos": "bed(-stead), couch.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3326",
+          "forma": "יָצוּעַ",
+          "glosa": "spread, i.e. a bed; (architecture) an extension, i.e. wing or lean-to (a single story or collectively)",
+          "usos": "bed, chamber, couch.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cama/lecho; distinguir acto sexual o arquitectura.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/canasta",
+      "nombre": "Canasta",
+      "principal": "objetos/canasta",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5536",
+          "forma": "סַל",
+          "glosa": "properly, a willow twig (as pendulous), i.e. an osier; but only as woven into a basket",
+          "usos": "basket.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H2935",
+          "forma": "טֶנֶא",
+          "glosa": "a basket (of interlaced osiers)",
+          "usos": "basket.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H1731",
+          "forma": "דּוּד",
+          "glosa": "a pot (for boiling); also (by resemblance of shape) a basket",
+          "usos": "basket, caldron, kettle, (seething) pot.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3619",
+          "forma": "כְּלוּב",
+          "glosa": "a bird-trap (as furnished with a clap-stick or treadle to spring it); hence, a basket (as resembling a wicker cage)",
+          "usos": "basket, cage.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Recipiente/canasta; no olla/trampa si sentido diferente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/carro",
+      "nombre": "Carro",
+      "principal": "objetos/carro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4818",
+          "forma": "מֶרְכָּבָה",
+          "glosa": "a chariot",
+          "usos": "chariot. See also 1024.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H5699",
+          "forma": "עֲגָלָה",
+          "glosa": "something revolving, i.e. a wheeled vehicle",
+          "usos": "cart, chariot, wagon",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H7393",
+          "forma": "רֶכֶב",
+          "glosa": "a vehicle; by implication, a team; by extension, cavalry; by analogy a rider, i.e. the upper millstone",
+          "usos": "chariot, (upper) millstone, multitude (from the margin), wagon.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Vehículo, no caballería o piedra de molino.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/cetro",
+      "nombre": "Cetro",
+      "principal": "objetos/cetro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7626",
+          "forma": "שֵׁבֶט",
+          "glosa": "a scion, i.e. (literally) a stick (for punishing, writing, fighting, ruling, walking, etc.) or (figuratively) a clan",
+          "usos": "× correction, dart, rod, sceptre, staff, tribe.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H4294",
+          "forma": "מַטֶּה",
+          "glosa": "a branch (as extending); figuratively, a tribe; also a rod, whether for chastising (figuratively, correction), ruling (a sceptre), throwing (a lance), or walking (a staff; figuratively, a support of life, e.g. bread)",
+          "usos": "rod, staff, tribe.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H8275",
+          "forma": "שַׁרְבִיט",
+          "glosa": "a rod of empire",
+          "usos": "sceptre.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Insignia de autoridad, no tribu o bastón ordinario.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/cilicio",
+      "nombre": "Cilicio",
+      "principal": "objetos/cilicio",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8242",
+          "forma": "שַׂק",
+          "glosa": "properly, a mesh (as allowing a liquid to run through), i.e. coarse loose cloth or sacking (used in mourning and for bagging); hence, a bag (for grain, etc.)",
+          "usos": "sack(-cloth, -clothes).",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Tejido de duelo, no saco contenedor.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/cisterna",
+      "nombre": "Cisterna",
+      "principal": "objetos/cisterna",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H953",
+          "forma": "בּוֹר",
+          "glosa": "a pit hole (especially one used as a cistern or a prison)",
+          "usos": "cistern, dungeon, fountain, pit, well.",
+          "versiculos_genesis": 7
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cisterna/foso según referente aprobado; no pozo H875.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/copa",
+      "nombre": "Copa",
+      "principal": "objetos/copa",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3563",
+          "forma": "כּוֹס",
+          "glosa": "a cup (as a container), often figuratively, a lot (as if a potion); also some unclean bird, probably an owl (perhaps from the cup-like cavity of its eye)",
+          "usos": "cup, (small) owl. Compare 3599.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H1375",
+          "forma": "גְּבִיעַ",
+          "glosa": "a goblet; by analogy, the calyx of a flower",
+          "usos": "house, cup, pot.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Recipiente, no búho/cáliz botánico o sentido no pertinente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/escalera-de-jacob",
+      "nombre": "Escalera de Jacob",
+      "principal": "objetos/escalera-de-jacob",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5551",
+          "forma": "סֻלָּם",
+          "glosa": "a stair-case",
+          "usos": "ladder.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Escalera de Gn 28:12, no raíz verbal.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/espada",
+      "nombre": "Espada",
+      "principal": "objetos/espada",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2719",
+          "forma": "חֶרֶב",
+          "glosa": "drought; also a cutting instrument (from its destructive effect), as a knife, sword, or other sharp implement",
+          "usos": "axe, dagger, knife, mattock, sword, tool.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H4380",
+          "forma": "מְכֵרָה",
+          "glosa": "a sword",
+          "usos": "habitation.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "Espada ordinaria; H4380 Gn 49:5 discutido; distinguir espada encendida.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/estela",
+      "nombre": "Estela",
+      "principal": "objetos/estela",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4676",
+          "forma": "מַצֵּבָה",
+          "glosa": "something stationed, i.e. a column or (memorial stone); by analogy, an idol",
+          "usos": "garrison, (standing) image, pillar.",
+          "versiculos_genesis": 8
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Piedra erigida, no ídolo o monumento distinto sin identificación.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/idolo",
+      "nombre": "Ídolo",
+      "principal": "objetos/idolo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6459",
+          "forma": "פֶּסֶל",
+          "glosa": "an idol",
+          "usos": "carved (graven) image.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H6091",
+          "forma": "עָצָב",
+          "glosa": "an (idolatrous) image",
+          "usos": "idol, image.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H457",
+          "forma": "אֱלִיל",
+          "glosa": "good for nothing, by analogy vain or vanity; specifically an idol",
+          "usos": "idol, no value, thing of nought.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H4541",
+          "forma": "מַסֵּכָה",
+          "glosa": "properly, a pouring over, i.e. fusion of metal (especially a cast image); by implication, a libation, i.e. league; concretely a coverlet (as if poured out)",
+          "usos": "covering, molten (image), vail.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H8655",
+          "forma": "תְּרָפִים",
+          "glosa": "Teraphim (singular or plural) a family idol",
+          "usos": "idols(-atry), images, teraphim.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H430",
+          "forma": "אֱלֹהִים",
+          "glosa": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
+          "usos": "angels, × exceeding, God (gods) (-dess, -ly), × (very) great, judges, × mighty.",
+          "versiculos_genesis": 190
+        },
+        {
+          "strong": "H5236",
+          "forma": "נֵכָר",
+          "glosa": "foreign, or (concretely) a foreigner, or (abstractly) heathendom",
+          "usos": "alien, strange (  -er).",
+          "versiculos_genesis": 4
+        }
+      ],
+      "criterio": "Ídolo material; dioses extranjeros o terafines solo según referente expreso; no contar toda mención de Elohim.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/majano",
+      "nombre": "Majano",
+      "principal": "objetos/majano",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1530",
+          "forma": "גַּל",
+          "glosa": "something rolled, i.e. a heap of stone or dung (plural ruins), by analogy, a spring of water (plural waves)",
+          "usos": "billow, heap, spring, wave.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Montón de piedras, no ola/fuente ni raíz rodar.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/manto",
+      "nombre": "Manto",
+      "principal": "objetos/manto",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H155",
+          "forma": "אַדֶּרֶת",
+          "glosa": "something ample (as a large vine, a wide dress)",
+          "usos": "garment, glory, goodly, mantle, robe.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H4598",
+          "forma": "מְעִיל",
+          "glosa": "a robe (i.e. upper and outer garment)",
+          "usos": "cloke, coat, mantle, robe.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H8071",
+          "forma": "שִׂמְלָה",
+          "glosa": "a dress, especially a mantle",
+          "usos": "apparel, cloth(-es, -ing), garment, raiment. Compare 8008.",
+          "versiculos_genesis": 6
+        },
+        {
+          "strong": "H5497",
+          "forma": "סוּת",
+          "glosa": "covering, i.e. clothing",
+          "usos": "clothes.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H4594",
+          "forma": "מַעֲטֶה",
+          "glosa": "a vestment",
+          "usos": "garment.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Manto/cubierta de vestir, no cualquier ropa, vid o gloria.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/mesa",
+      "nombre": "Mesa",
+      "principal": "objetos/mesa",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H7979",
+          "forma": "שֻׁלְחָן",
+          "glosa": "a table (as spread out); by implication, a meal",
+          "usos": "table.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Mesa explícita; comida por sí sola no prueba objeto.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/pozo",
+      "nombre": "Pozo",
+      "principal": "objetos/pozo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H875",
+          "forma": "בְּאֵר",
+          "glosa": "a pit; especially a well",
+          "usos": "pit, well.",
+          "versiculos_genesis": 19
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H953",
+          "forma": "בּוֹר",
+          "glosa": "a pit hole (especially one used as a cistern or a prison)",
+          "usos": "cistern, dungeon, fountain, pit, well.",
+          "versiculos_genesis": 7
+        }
+      ],
+      "criterio": "Pozo, no cisterna ni foso de asfalto automáticamente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/saco",
+      "nombre": "Saco",
+      "principal": "objetos/saco",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8242",
+          "forma": "שַׂק",
+          "glosa": "properly, a mesh (as allowing a liquid to run through), i.e. coarse loose cloth or sacking (used in mourning and for bagging); hence, a bag (for grain, etc.)",
+          "usos": "sack(-cloth, -clothes).",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H572",
+          "forma": "אַמְתַּחַת",
+          "glosa": "properly, something expansive, i.e. a bag",
+          "usos": "sack.",
+          "versiculos_genesis": 12
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Recipiente de transporte, no cilicio de duelo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/sello-y-cordon",
+      "nombre": "Sello y Cordón",
+      "principal": "objetos/sello-y-cordon",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2368",
+          "forma": "חוֹתָם",
+          "glosa": "a signature-ring",
+          "usos": "seal, signet.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H6616",
+          "forma": "פָּתִיל",
+          "glosa": "twine",
+          "usos": "bound, bracelet, lace, line, ribband, thread, wire.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sello y cordón; distinguir anillo y otros usos de cuerda.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/terafin",
+      "nombre": "Terafín",
+      "principal": "objetos/terafin",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8655",
+          "forma": "תְּרָפִים",
+          "glosa": "Teraphim (singular or plural) a family idol",
+          "usos": "idols(-atry), images, teraphim.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Terafines; no todo ídolo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/tumba",
+      "nombre": "Tumba",
+      "principal": "objetos/tumba",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6913",
+          "forma": "קֶבֶר",
+          "glosa": "a sepulchre",
+          "usos": "burying place, grave, sepulchre.",
+          "versiculos_genesis": 7
+        },
+        {
+          "strong": "H6900",
+          "forma": "קְבוּרָה",
+          "glosa": "sepulture; (concretely) a sepulchre",
+          "usos": "burial, burying place, grave, sepulchre.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sepulcro/tumba; acto de enterrar no basta.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/tunica",
+      "nombre": "Túnica",
+      "principal": "objetos/tunica",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3801",
+          "forma": "כְּתֹנֶת",
+          "glosa": "a shirt",
+          "usos": "coat, garment, robe.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Túnica, no ropa genérica; distinguir material.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/velo",
+      "nombre": "Velo",
+      "principal": "objetos/velo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6809",
+          "forma": "צָעִיף",
+          "glosa": "a veil",
+          "usos": "vail.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H6777",
+          "forma": "צַמָּה",
+          "glosa": "a veil",
+          "usos": "locks.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H4533",
+          "forma": "מַסְוֶה",
+          "glosa": "a veil",
+          "usos": "vail.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H7289",
+          "forma": "רָדִיד",
+          "glosa": "a veil (as expanded)",
+          "usos": "vail, veil.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H6532",
+          "forma": "פֹּרֶכֶת",
+          "glosa": "a separatrix, i.e. (the sacred) screen",
+          "usos": "vail.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Velo; distinguir cabellera o cortina no pertinente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/yugo",
+      "nombre": "Yugo",
+      "principal": "objetos/yugo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5923",
+          "forma": "עֹל",
+          "glosa": "a yoke (as imposed on the neck), literally or figuratively",
+          "usos": "yoke.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H4133",
+          "forma": "מוֹטָה",
+          "glosa": "a pole; by implication, an ox-bow; hence, a yoke (either literal or figurative)",
+          "usos": "bands, heavy, staves, yoke.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H6776",
+          "forma": "צֶמֶד",
+          "glosa": "a yoke or team (i.e. pair); hence, an acre (i.e. day's task for a yoke of cattle to plough)",
+          "usos": "acre, couple, × together, two (donkeys), yoke (of oxen).",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Yugo objeto o metáfora explícita, no par de animales automáticamente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/abrevadero",
+      "nombre": "Abrevadero",
+      "principal": "objetos/abrevadero",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8268",
+          "forma": "שֹׁקֶת",
+          "glosa": "a trough (for watering)",
+          "usos": "trough.",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H7298",
+          "forma": "רַהַט",
+          "glosa": "a channel or watering-box; by resemblance a ringlet of hair (as forming parallel lines)",
+          "usos": "gallery, gutter, trough.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Canales/abrevadero, no cabello o pozo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "objetos/brazalete",
+      "nombre": "Brazalete",
+      "principal": "objetos/brazalete",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6781",
+          "forma": "צָמִיד",
+          "glosa": "a bracelet or arm-clasp; generally, a lid",
+          "usos": "bracelet, covering.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H5141",
+          "forma": "נֶזֶם",
+          "glosa": "a nose-ring",
+          "usos": "earring, jewel.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "criterio": "Brazalete frente a aro nasal/oreja y cubierta.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "nombre": "Árbol del Conocimiento del Bien y del Mal",
+      "principal": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6086",
+          "forma": "עֵץ",
+          "glosa": "a tree (from its firmness); hence, wood (plural sticks)",
+          "usos": "carpenter, gallows, helve,   pine, plank, staff, stalk, stick, stock, timber, tree, wood.",
+          "versiculos_genesis": 25
+        },
+        {
+          "strong": "H1847",
+          "forma": "דַּעַת",
+          "glosa": "knowledge",
+          "usos": "cunning, (ig-) norantly, know(-ledge), (un-) awares (wittingly).",
+          "versiculos_genesis": 2
+        },
+        {
+          "strong": "H2896",
+          "forma": "טוֹב",
+          "glosa": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
+          "usos": "beautiful, best, better, bountiful, cheerful, at ease, × fair (word), (be in) favour, fine, glad, good (deed, -lier, -liest, -ly, -ness, -s), graciously, joyful, kindly, kindness, liketh (best), loving, merry, × most, pleasant,   pleaseth, pleasure, precious, prosperity, ready, sweet, wealth, welfare, (be) well(-favoured).",
+          "versiculos_genesis": 39
+        },
+        {
+          "strong": "H7451",
+          "forma": "רַע",
+          "glosa": "bad or (as noun) evil (natural or moral)",
+          "usos": "adversity, affliction, bad, calamity,   displease(-ure), distress, evil((-favouredness), man, thing),   exceedingly, × great, grief(-vous), harm, heavy, hurt(-ful), ill (favoured),   mark, mischief(-vous), misery, naught(-ty), noisome,   not please, sad(-ly), sore, sorrow, trouble, vex, wicked(-ly, -ness, one), worse(-st), wretchedness, wrong. (Incl. feminine raaah; as adjective or noun.).",
+          "versiculos_genesis": 34
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sintagma/referente narrativo Gn 2–3, no cualquier árbol, bien o mal.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/asno",
+      "nombre": "Asno",
+      "principal": "animales/asno",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2543",
+          "forma": "חֲמוֹר",
+          "glosa": "a male ass (from its dun red)",
+          "usos": "(he) ass.",
+          "versiculos_genesis": 17
+        },
+        {
+          "strong": "H860",
+          "forma": "אָתוֹן",
+          "glosa": "a female donkey (from its docility)",
+          "usos": "(she) ass.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Asno doméstico, no onagro; coordinar Burro.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "nombre": "Árbol de la Vida",
+      "principal": "animales/arbol-de-la-vida",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6086",
+          "forma": "עֵץ",
+          "glosa": "a tree (from its firmness); hence, wood (plural sticks)",
+          "usos": "carpenter, gallows, helve,   pine, plank, staff, stalk, stick, stock, timber, tree, wood.",
+          "versiculos_genesis": 25
+        },
+        {
+          "strong": "H2416",
+          "forma": "חַי",
+          "glosa": "alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun, especially in the feminine singular and masculine plural) life (or living thing), whether literally or figuratively",
+          "usos": "age, alive, appetite, (wild) beast, company, congregation, life(-time), live(-ly), living (creature, thing), maintenance,   merry, multitude,   (be) old, quick, raw, running, springing, troop.",
+          "versiculos_genesis": 56
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sintagma/referente narrativo Gn 2–3, no cualquier árbol o vida.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/becerro",
+      "nombre": "Becerro",
+      "principal": "animales/ganado-bovino",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H5695",
+          "forma": "עֵגֶל",
+          "glosa": "a (male) calf (as frisking round), especially one nearly grown (i.e. a steer)",
+          "usos": "bullock, calf.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cría bovina; evitar traslados automáticos a Ganado Bovino.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/burro",
+      "nombre": "Burro",
+      "principal": "animales/asno",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H2543",
+          "forma": "חֲמוֹר",
+          "glosa": "a male ass (from its dun red)",
+          "usos": "(he) ass.",
+          "versiculos_genesis": 17
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Remisión a Asno; decidir pareja según denominación, no duplicación global.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/cabra",
+      "nombre": "Cabra",
+      "principal": "animales/cabra",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5795",
+          "forma": "עֵז",
+          "glosa": "a she-goat (as strong), but masculine in plural (which also is used elliptically for goat's hair)",
+          "usos": "(she) goat, kid.",
+          "versiculos_genesis": 11
+        },
+        {
+          "strong": "H1423",
+          "forma": "גְּדִי",
+          "glosa": "a young goat (from browsing)",
+          "usos": "kid.",
+          "versiculos_genesis": 5
+        },
+        {
+          "strong": "H8163",
+          "forma": "שָׂעִיר",
+          "glosa": "shaggy; as noun, a he-goat; by analogy, a faun",
+          "usos": "devil, goat, hairy, kid, rough, satyr.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H6260",
+          "forma": "עַתּוּד",
+          "glosa": "prepared, i.e. full grown; spoken only (in plural) of he-goats, or (figuratively) leaders of the people",
+          "usos": "chief one, (he) goat, ram.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cabra/cabrito/macho cabrío; excluir pelo como inferencia y persona velluda/líder.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/camello",
+      "nombre": "Camello",
+      "principal": "animales/camello",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1581",
+          "forma": "גָּמָל",
+          "glosa": "a camel",
+          "usos": "camel.",
+          "versiculos_genesis": 22
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Camello; no verbo homónimo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/cardo",
+      "nombre": "Cardo",
+      "principal": "animales/cardo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1863",
+          "forma": "דַּרְדַּר",
+          "glosa": "a thorn",
+          "usos": "thistle.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cardo, no espino H6975.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/carnero",
+      "nombre": "Carnero",
+      "principal": "animales/oveja",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H352",
+          "forma": "אַיִל",
+          "glosa": "properly, strength; hence, anything strong; specifically a chief (politically); also a ram (from his strength); a pilaster (as a strong support); an oak or other strong tree",
+          "usos": "mighty (man), lintel, oak, post, ram, tree.",
+          "versiculos_genesis": 4
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Carnero animal, no árbol/poste/personaje.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/centaurea",
+      "nombre": "Espino",
+      "principal": "animales/centaurea",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6975",
+          "forma": "קוֹץ",
+          "glosa": "a thorn",
+          "usos": "thorn.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Espino, no cardo H1863.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/cordero",
+      "nombre": "Cordero",
+      "principal": "animales/oveja",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H7716",
+          "forma": "שֶׂה",
+          "glosa": "a member of a flock, i.e. a sheep or goat",
+          "usos": "(lesser, small) cattle, ewe, goat, lamb, sheep. Compare 2089.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H3532",
+          "forma": "כֶּבֶשׂ",
+          "glosa": "a ram (just old enough to butt)",
+          "usos": "lamb, sheep.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3775",
+          "forma": "כֶּשֶׂב",
+          "glosa": "a young sheep",
+          "usos": "lamb.",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H2089",
+          "forma": "זֶה",
+          "glosa": "a sheep",
+          "usos": "lamb.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cordero/oveja joven; sheh puede ser cabra, no automático.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/cuervo",
+      "nombre": "Cuervo",
+      "principal": "animales/cuervo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6158",
+          "forma": "עֹרֵב",
+          "glosa": "a raven (from its dusky hue)",
+          "usos": "raven.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Cuervo animal, no nombre propio ni tarde.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/higuera",
+      "nombre": "Higuera",
+      "principal": "animales/higuera",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8384",
+          "forma": "תְּאֵן",
+          "glosa": "the fig (tree or fruit)",
+          "usos": "fig (tree).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Higuera/higo según alcance de ficha.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/nefilim",
+      "nombre": "Nefilim",
+      "principal": "animales/nefilim",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5303",
+          "forma": "נְפִיל",
+          "glosa": "properly, a feller, i.e. a bully or tyrant",
+          "usos": "giant.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Nefilim Gn 6:4, identificación de seres discutida; no raíz caer.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/olivo",
+      "nombre": "Olivo",
+      "principal": "animales/olivo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2132",
+          "forma": "זַיִת",
+          "glosa": "an olive (as yielding illuminating oil), the tree, the branch or the berry",
+          "usos": "olive (tree, -yard), Olivet.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Árbol/fruto, no aceite sin término.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/oveja",
+      "nombre": "Oveja",
+      "principal": "animales/oveja",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6629",
+          "forma": "צֹאן",
+          "glosa": "a collective name for a flock (of sheep or goats); also figuratively (of men)",
+          "usos": "(small) cattle, flock (  -s), lamb (  -s), sheep(-cote, -fold, -shearer, -herds).",
+          "versiculos_genesis": 52
+        },
+        {
+          "strong": "H7353",
+          "forma": "רָחֵל",
+          "glosa": "a ewe [the females being the predominant element of a flock] (as a good traveller)",
+          "usos": "ewe, sheep.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H352",
+          "forma": "אַיִל",
+          "glosa": "properly, strength; hence, anything strong; specifically a chief (politically); also a ram (from his strength); a pilaster (as a strong support); an oak or other strong tree",
+          "usos": "mighty (man), lintel, oak, post, ram, tree.",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H3532",
+          "forma": "כֶּבֶשׂ",
+          "glosa": "a ram (just old enough to butt)",
+          "usos": "lamb, sheep.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3775",
+          "forma": "כֶּשֶׂב",
+          "glosa": "a young sheep",
+          "usos": "lamb.",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H7716",
+          "forma": "שֶׂה",
+          "glosa": "a member of a flock, i.e. a sheep or goat",
+          "usos": "(lesser, small) cattle, ewe, goat, lamb, sheep. Compare 2089.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H5739",
+          "forma": "עֵדֶר",
+          "glosa": "an arrangement, i.e. muster (of animals)",
+          "usos": "drove, flock, herd.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "criterio": "Oveja o ganado menor; rebaño mixto no equivale automáticamente, distinguir remisiones.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/paloma",
+      "nombre": "Paloma",
+      "principal": "animales/paloma",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3123",
+          "forma": "יוֹנָה",
+          "glosa": "a dove (apparently from the warmth of their mating)",
+          "usos": "dove, pigeon.",
+          "versiculos_genesis": 5
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H1469",
+          "forma": "גּוֹזָל",
+          "glosa": "a nestling (as being comparatively nude of feathers)",
+          "usos": "young (pigeon).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "Paloma; gozal cría genérica, no automáticamente paloma.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/palomino",
+      "nombre": "Pichón",
+      "principal": "animales/paloma",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H1469",
+          "forma": "גּוֹזָל",
+          "glosa": "a nestling (as being comparatively nude of feathers)",
+          "usos": "young (pigeon).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H1121",
+          "forma": "בֵּן",
+          "glosa": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
+          "usos": "afflicted, age, (Ahoh-) (Ammon-) (Hachmon-) (Lev-) ite, (anoint-) ed one, appointed to, ( ) arrow, (Assyr-) (Babylon-) (Egypt-) (Grec-) ian, one born, bough, branch, breed,   (young) bullock,   (young) calf, × came up in, child, colt, × common, × corn, daughter, × of first,   firstborn, foal,   very fruitful,   postage, × in,   kid,   lamb, ( ) man, meet,   mighty,   nephew, old, ( ) people,   rebel,   robber, × servant born, × soldier, son,   spark,   steward,   stranger, × surely, them of,   tumultuous one,   valiant(-est), whelp, worthy, young (one), youth.",
+          "versiculos_genesis": 306
+        },
+        {
+          "strong": "H3123",
+          "forma": "יוֹנָה",
+          "glosa": "a dove (apparently from the warmth of their mating)",
+          "usos": "dove, pigeon.",
+          "versiculos_genesis": 5
+        }
+      ],
+      "criterio": "Pichón: gozal o expresión hijo de paloma; no cualquier hijo/ave.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/querubin",
+      "nombre": "Querubín",
+      "principal": "animales/querubin",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3742",
+          "forma": "כְּרוּב",
+          "glosa": "a cherub or imaginary figure",
+          "usos": "cherub, (plural) cherubims.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Querubín, no ángel genérico.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/ganado-bovino",
+      "nombre": "Ganado Bovino",
+      "principal": "animales/ganado-bovino",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1241",
+          "forma": "בָּקָר",
+          "glosa": "a beeve or an animal of the ox family of either gender (as used for plowing); collectively, a herd",
+          "usos": "beeve, bull (  -ock),   calf,   cow, great (cattle),   heifer, herd, kine, ox.",
+          "versiculos_genesis": 16
+        },
+        {
+          "strong": "H7794",
+          "forma": "שׁוֹר",
+          "glosa": "a bullock (as a traveller)",
+          "usos": "bull(-ock), cow, ox, wall (by mistake for 7791).",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H5695",
+          "forma": "עֵגֶל",
+          "glosa": "a (male) calf (as frisking round), especially one nearly grown (i.e. a steer)",
+          "usos": "bullock, calf.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H6510",
+          "forma": "פָּרָה",
+          "glosa": "a heifer",
+          "usos": "cow, heifer, kine.",
+          "versiculos_genesis": 9
+        },
+        {
+          "strong": "H6499",
+          "forma": "פַּר",
+          "glosa": "a bullock (apparently as breaking forth in wild strength, or perhaps as dividing the hoof)",
+          "usos": "(  young) bull(-ock), calf, ox.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "Bovino; excluir ganado genérico behemah/miqneh y ganado menor; coordinar remisiones.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/serpiente",
+      "nombre": "Serpiente",
+      "principal": "animales/serpiente",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5175",
+          "forma": "נָחָשׁ",
+          "glosa": "a snake (from its hiss)",
+          "usos": "serpent.",
+          "versiculos_genesis": 6
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Ser sobrenatural Gn 3; no serpientes ordinarias.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/tortola",
+      "nombre": "Tórtola",
+      "principal": "animales/tortola",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H8449",
+          "forma": "תּוֹר",
+          "glosa": "a ring-dove, often (figuratively) as a term of endearment",
+          "usos": "(turtle) dove.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Tórtola, no turno/orden.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/vaca",
+      "nombre": "Vaca",
+      "principal": "animales/ganado-bovino",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H6510",
+          "forma": "פָּרָה",
+          "glosa": "a heifer",
+          "usos": "cow, heifer, kine.",
+          "versiculos_genesis": 9
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Vaca/heifer; distinguir genérico bovino.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/vid",
+      "nombre": "Vid",
+      "principal": "animales/vid",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1612",
+          "forma": "גֶּפֶן",
+          "glosa": "a vine (as twining), especially the grape",
+          "usos": "vine, tree.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H6025",
+          "forma": "עֵנָב",
+          "glosa": "a grape",
+          "usos": "(ripe) grape, wine.",
+          "versiculos_genesis": 3
+        },
+        {
+          "strong": "H3754",
+          "forma": "כֶּרֶם",
+          "glosa": "a garden or vineyard",
+          "usos": "vines, (increase of the) vineyard(-s), vintage. See also 1021.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "Vid, fruto uva y viña relacionados pero no duplicar sin decisión.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/vina",
+      "nombre": "Viña",
+      "principal": "animales/vid",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H3754",
+          "forma": "כֶּרֶם",
+          "glosa": "a garden or vineyard",
+          "usos": "vines, (increase of the) vineyard(-s), vintage. See also 1021.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Viña/viñedo, no vid individual.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/aves-de-rapina",
+      "nombre": "Aves de rapiña",
+      "principal": "animales/aves-de-rapina",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5861",
+          "forma": "עַיִט",
+          "glosa": "a hawk or other bird of prey",
+          "usos": "bird, fowl, ravenous (bird).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Rapaz, no ave genérica.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "nombre": "Ángel de Jehová",
+      "principal": "animales/angel-de-jehova",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4397",
+          "forma": "מַלְאָךְ",
+          "glosa": "a messenger; specifically, of God, i.e. an angel (also a prophet, priest or teacher)",
+          "usos": "ambassador, angel, king, messenger.",
+          "versiculos_genesis": 17
+        },
+        {
+          "strong": "H3068",
+          "forma": "יְהֹוָה",
+          "glosa": "(the) self-Existent or Eternal; Jeho-vah, Jewish national name of God",
+          "usos": "Jehovah, the Lord. Compare 3050, 3069.",
+          "versiculos_genesis": 141
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Sintagma mensajero de YHWH; no cualquier ángel o Jehová.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/angeles",
+      "nombre": "Ángeles",
+      "principal": "animales/angeles",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H4397",
+          "forma": "מַלְאָךְ",
+          "glosa": "a messenger; specifically, of God, i.e. an angel (also a prophet, priest or teacher)",
+          "usos": "ambassador, angel, king, messenger.",
+          "versiculos_genesis": 17
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Mensajeros celestiales, no humanos; distinguir Ángel de Jehová.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/tamarisco",
+      "nombre": "Tamarisco",
+      "principal": "animales/tamarisco",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H815",
+          "forma": "אֵשֶׁל",
+          "glosa": "a tamarisk tree; by extension, a grove of any kind",
+          "usos": "grove, tree.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Tamarisco, identificación botánica reservada.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/matorral",
+      "nombre": "Matorral",
+      "principal": "animales/zarzal",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H5442",
+          "forma": "סְבָךְ",
+          "glosa": "a copse",
+          "usos": "thick(-et).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Remisión a Arbustos; distinguir espesura de término genérico.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/zarzal",
+      "nombre": "Arbustos",
+      "principal": "animales/zarzal",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5442",
+          "forma": "סְבָךְ",
+          "glosa": "a copse",
+          "usos": "thick(-et).",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H7880",
+          "forma": "שִׂיחַ",
+          "glosa": "a shoot (as if uttered or put forth), i.e. (generally) shrubbery",
+          "usos": "bush, plant, shrub.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Arbustos/matorral; no habla/meditación homónima.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/serpiente-natural",
+      "nombre": "Serpiente",
+      "principal": "animales/serpiente-natural",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5175",
+          "forma": "נָחָשׁ",
+          "glosa": "a snake (from its hiss)",
+          "usos": "serpent.",
+          "versiculos_genesis": 6
+        },
+        {
+          "strong": "H8207",
+          "forma": "שְׁפִיפֹן",
+          "glosa": "a kind of serpent (as snapping), probably the cerastes or horned adder",
+          "usos": "adder.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Serpiente natural/víbora; excluir Gn 3 y reptiles genéricos H7431.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/lentejas",
+      "nombre": "Lentejas",
+      "principal": "animales/lentejas",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5742",
+          "forma": "עָדָשׁ",
+          "glosa": "a lentil",
+          "usos": "lentile.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lentejas.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/onagro",
+      "nombre": "Onagro",
+      "principal": "animales/onagro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6501",
+          "forma": "פֶּרֶא",
+          "glosa": "the onager",
+          "usos": "wild (ass).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Asno salvaje, no asno doméstico; coordinar remisión.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/asno-montes",
+      "nombre": "Asno montés",
+      "principal": "animales/onagro",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H6501",
+          "forma": "פֶּרֶא",
+          "glosa": "the onager",
+          "usos": "wild (ass).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Remisión a Onagro, expresión explícita o figurada pertinente.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/alamo",
+      "nombre": "Álamo",
+      "principal": "animales/alamo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3839",
+          "forma": "לִבְנֶה",
+          "glosa": "some sort of whitish tree, perhaps the storax",
+          "usos": "poplar.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Álamo/liḇneh, no raíz blanco ni ladrillo; identificación botánica reservada.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/almendro",
+      "nombre": "Almendro",
+      "principal": "animales/almendro",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H3869",
+          "forma": "לוּז",
+          "glosa": "some kind of nut-tree, perhaps the almond",
+          "usos": "hazel.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H8247",
+          "forma": "שָׁקֵד",
+          "glosa": "the almond (tree or nut; as being the earliest in bloom)",
+          "usos": "almond (tree).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Luz como árbol, no topónimo; shaqed árbol frente a semilla.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/caballo",
+      "nombre": "Caballo",
+      "principal": "animales/caballo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H5483",
+          "forma": "סוּס",
+          "glosa": "a horse (as leaping); also a swallow (from its rapid flight)",
+          "usos": "crane, horse (-back, -hoof). Compare 6571.",
+          "versiculos_genesis": 2
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Caballo, no otro sentido.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/ciervo",
+      "nombre": "Ciervo",
+      "principal": "animales/ciervo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H354",
+          "forma": "אַיָּל",
+          "glosa": "a stag or male deer",
+          "usos": "hart.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H355",
+          "forma": "אַיָּלָה",
+          "glosa": "a doe or female deer",
+          "usos": "hind.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H365",
+          "forma": "אַיֶּלֶת",
+          "glosa": "a doe",
+          "usos": "hind, Aijeleth.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Ciervo/cierva; Gn 49:21 vocalización alternativa reservada.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/encina",
+      "nombre": "Encina",
+      "principal": "animales/encina",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H437",
+          "forma": "אַלּוֹן",
+          "glosa": "",
+          "usos": "oak.",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H436",
+          "forma": "אֵלוֹן",
+          "glosa": "an oak or other strong tree",
+          "usos": "plain. See also 356.",
+          "versiculos_genesis": 4
+        },
+        {
+          "strong": "H424",
+          "forma": "אֵלָה",
+          "glosa": "an oak or other strong tree",
+          "usos": "elm, oak, teil-tree.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Encina/terebinto según identificación aprobada; no árbol genérico ni nombres personales.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/leon",
+      "nombre": "León",
+      "principal": "animales/leon",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H738",
+          "forma": "אֲרִי",
+          "glosa": "a lion",
+          "usos": "(young) lion,   pierce (from the margin).",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H744",
+          "forma": "אַרְיֵה",
+          "glosa": "",
+          "usos": "lion.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3833",
+          "forma": "לָבִיא",
+          "glosa": "a lion (properly, a lioness as the fiercer (although not a roarer;))",
+          "usos": "(great, old, stout) lion, lioness, young (lion).",
+          "versiculos_genesis": 1
+        },
+        {
+          "strong": "H3715",
+          "forma": "כְּפִיר",
+          "glosa": "a village (as covered in by walls); also a young lion (perhaps as covered with a mane)",
+          "usos": "(young) lion, village. Compare 3723.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H7826",
+          "forma": "שַׁחַל",
+          "glosa": "a lion (from his characteristic roar)",
+          "usos": "(fierce) lion.",
+          "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3918",
+          "forma": "לַיִשׁ",
+          "glosa": "a lion (from his destructive blows)",
+          "usos": "(old) lion.",
+          "versiculos_genesis": 0
+        }
+      ],
+      "lemas_condicionados": [
+        {
+          "strong": "H1482",
+          "forma": "גּוּר",
+          "glosa": "a cub (as still abiding in the lair), especially of the lion",
+          "usos": "whelp, young one.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "criterio": "León; cachorro solo si referido a león; no poblado u homónimo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/lobo",
+      "nombre": "Lobo",
+      "principal": "animales/lobo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2061",
+          "forma": "זְאֵב",
+          "glosa": "a wolf",
+          "usos": "wolf.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Lobo, no nombre propio.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/mandragora",
+      "nombre": "Mandrágora",
+      "principal": "animales/mandragora",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H1736",
+          "forma": "דּוּדַי",
+          "glosa": "a boiler or basket; also the mandrake (as an aphrodisiac)",
+          "usos": "basket, mandrake.",
+          "versiculos_genesis": 3
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Mandrágora, no otros sentidos del lema ni raíz amor.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/platano-oriental",
+      "nombre": "Plátano oriental",
+      "principal": "animales/platano-oriental",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H6196",
+          "forma": "עַרְמוֹן",
+          "glosa": "the plane tree (from its smooth and shed bark)",
+          "usos": "chestnut tree.",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Árbol, identificación botánica reservada; no raíz desnudez.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/trigo",
+      "nombre": "Trigo",
+      "principal": "animales/trigo",
+      "remision": false,
+      "lemas_nucleo": [
+        {
+          "strong": "H2406",
+          "forma": "חִטָּה",
+          "glosa": "wheat, whether the grain or the plant",
+          "usos": "wheat(-en).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Trigo específico, no cereal/grano/espiga genéricos.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    },
+    {
+      "id": "animales/almendra",
+      "nombre": "Almendra",
+      "principal": "animales/almendro",
+      "remision": true,
+      "lemas_nucleo": [
+        {
+          "strong": "H8247",
+          "forma": "שָׁקֵד",
+          "glosa": "the almond (tree or nut; as being the earliest in bloom)",
+          "usos": "almond (tree).",
+          "versiculos_genesis": 1
+        }
+      ],
+      "lemas_condicionados": [],
+      "criterio": "Semilla, no árbol; no duplicar automáticamente con Almendro.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+    }
+  ]
+}
