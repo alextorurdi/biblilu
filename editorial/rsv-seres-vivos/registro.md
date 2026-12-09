@@ -659,3 +659,11 @@ Aprobadas expresamente RSV-06b.3c.1–3. Controles de los diez destinos, modelos
 ## RSV-06b.3d — Consolidación de las 46 fichas (2026-12-09)
 
 rsv06b3d-consolidado.json: 36 principales y 10 remisiones, 46 IDs únicos y cobertura exacta del modelo RSV-06a; 14 controles globales y ocho comprobaciones por ficha satisfactorios. 46 hashes HTML y valores históricos body/text coinciden, 46 modelos modales y menciones preservados, 598/598/597 registros, 715 ocurrencias de enlaces HTML y 112 P6 preservados. Nefilim sin ilustración y citas Hess, Pichón y Matorral conformes, Vaca sin sección vacía artificial. Candidato de sincronización limitado a body/text, sin entry_html; integración efectiva en RSV-06b.3e. No se modifica fuente, maestro, catálogo modal, fichas, recursos ni generadores. Sin publicación. Controles de anclas, reproducibilidad y navegador pendientes.
+
+## RSV-06b.3e — Integración, controles y cierre definitivo de RSV-06b.3 (2026-12-09)
+
+Integrados body/text de las 46 fichas (36 principales y 10 remisiones) en afd707783501a31005625e672db0fe046e392537. Relectura independiente desde GitHub: nueve controles globales y seis por ficha satisfactorios; 552 registros fuente ajenos idénticos, catálogo modal y maestro sin cambios, 46 hashes HTML intactos, 598/598/597 registros y 153199 caracteres de body. Ningún entry_html incorporado. Solo data/entries.json cambiado en la integración. rsv06b3e-control.json. RSV-06b.3 cerrada en su alcance de sincronización textual. No regeneración ni publicación; controles de anclas, reproducibilidad y navegador en etapas posteriores.
+
+## RSV-06b.4 — Apertura e inventario preliminar de menciones
+
+rsv06b4-inventario.json. 91 eventos históricos de altas/retiradas en RSV-05e, separados por texto y nota; 46 listas de menciones concordantes entre fuente, maestro y catálogo modal. Coincidencia exacta de cadena orientativa, no propuesta automática. Pendiente cotejo de rangos/contextos, decisiones de RSV-05d, cambios sucesivos y propuestas individuales. No cambios operativos adicionales ni publicación.
