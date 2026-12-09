@@ -169,3 +169,11 @@ rim05b-propuestas.md: cinco decisiones para aprobación, recotejo selectivo de m
 ## RIM-05b — Aprobación e integración (2026-12-09)
 
 El editor aprueba RIM-05b.1–5. Integración de normalización APA 7, accesos complementarios y retorno Koitabashi–Kinnor, clasificación de referencias, rótulo Tof→Kinnor y corrección de la nota 192 en HTML candidato; fuente editorial de sustitución en rim05b-decisiones.json. Se preservan históricos P4/P6/P8, texto BES y Onomástico. Riley y reservas de acceso pasan a RIM-05c; fuentes estructuradas y reproducibilidad a RIM-06. Pendiente cotejo independiente del commit. Sin publicación.
+
+## RIM-05b — Cierre definitivo (2026-12-09)
+
+Candidato af45305. Cotejo independiente de árboles y blobs satisfactorio: cinco archivos operativos y dos editoriales, cero eliminaciones; 330 IDs únicos intactos, paridad catálogo/HTML; cinco registros JSON y seis artículos HTML modificados, 88 URL de las once fuentes con paridad estática, seis accesos HTML añadidos; 18/18 asociaciones recíprocas (5/9/4), seis relaciones, dos retornos P6, seis figuras intactas. Escena Salario idéntica excepto nota 192, 74 anclas de versículo y enlaces/retorno conservados. Clasificación de referencias incorporada. Certificado rim05b-control-final.json. Reservas de acceso, paginación Riley y reproducibilidad RIM-06 explícitamente diferidas; no nuevo Chromium ni sondeo de 73 URL BDB. Main dd65f00 observado intacto. Cierre definitivo RIM-05b; sin publicación.
+
+## RIM-05c — Apertura e inicio de cotejo (2026-12-09)
+
+rim05c-inicio.json: cuatro lotes de once fuentes; cotejo inicial Riley, registro institucional confirma autor, año, título y volumen/número, paginación 23–47 corroborada secundariamente pero pendiente de cotejo de extremos en original. Ninguna nueva corrección operativa sin aprobación; sin publicación.

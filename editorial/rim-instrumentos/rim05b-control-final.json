@@ -1,0 +1,69 @@
+{
+  "fase": "RIM-05b",
+  "fecha": "2026-12-09",
+  "estado": "cerrado_definitivamente_con_reservas",
+  "base": "2b939af2b3b5a5187e42a2fe562039dd22155b37",
+  "candidato": "af45305c79b6a2e464b914ef3882c003d64b9ce4",
+  "metodo": "Relectura independiente de blobs de Git y comparación de árboles de base/candidato, validación de IDs, href, fragmentos bibliográficos y contenido de escena.",
+  "decisiones_integradas": 5,
+  "archivos_operativos_modificados": [
+    "data/bibliography_apa7.json",
+    "docs/bibliografia/index.html",
+    "docs/apendices/instrumentos/kinnor/index.html",
+    "docs/apendices/instrumentos/tof/index.html",
+    "docs/genesis/30-25/index.html"
+  ],
+  "archivos_editoriales_modificados_o_nuevos": [
+    "editorial/rim-instrumentos/registro.md",
+    "editorial/rim-instrumentos/rim05b-decisiones.json"
+  ],
+  "eliminados": 0,
+  "catalogo": {
+    "registros": 330,
+    "ids_unicos": 330,
+    "ids_conservados": true,
+    "paridad_html": true,
+    "registros_json_modificados": 5,
+    "articulos_html_modificados": 6,
+    "fuentes_RIM": 11,
+    "urls_11_registros": 88,
+    "paridad_url": true,
+    "accesos_html_anadidos": 6,
+    "accesos_json_anadidos": 5
+  },
+  "asociaciones": {
+    "kinnor": 5,
+    "tof": 9,
+    "ugab": 4,
+    "total": 18,
+    "reciprocas": 18
+  },
+  "referencias": {
+    "clasificacion_verificada": true,
+    "unidades_conservadas": 32
+  },
+  "relaciones": [
+    3,
+    1,
+    2
+  ],
+  "retornos_p6_conservados": 2,
+  "figuras_conservadas": 6,
+  "nota192": {
+    "texto_aprobado": true,
+    "enlaces_y_retorno_conservados": true,
+    "escena_fuera_de_nota_identica": true,
+    "anclas_versiculo_conservadas": 74,
+    "fuente_editorial": "editorial/rim-instrumentos/rim05b-decisiones.json"
+  },
+  "main_observado": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "reservas": [
+    "No nuevo Chromium ni auditoría de todos los destinos externos; alcance estático de integración.",
+    "HALOT: catálogo sin texto legible en recotejo, no acreditada entrada íntegra; reserva de acceso.",
+    "Paz: NDL confirma editoriales y Google Books ofrece vista parcial.",
+    "Riley: paginación 23–47 a cotejar en RIM-05c; resto de reservas RIM-05a y RIM-03 conservadas.",
+    "73 enlaces BDB conservados con paridad estática, no sondeados individualmente.",
+    "Generadores, reconstrucción y sincronización de fuente/maestro/modal diferidos expresamente a RIM-06; históricos intactos. La nueva nota queda registrada como sustitución editorial y aplicada en HTML candidato, no se afirma todavía que todos los generadores la reproduzcan."
+  ],
+  "publicacion": false
+}
