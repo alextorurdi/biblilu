@@ -37,3 +37,11 @@ Preservar RT/RM/RO/RSV, NAV-01, BES 2026, 34 escenas, 1533 versículos, 262 nota
 ## RIM-00 — Aprobación editorial (2026-12-09)
 
 El editor aprueba expresamente RIM-00, el plan y el modelo editorial y ordena completar controles pendientes, cerrar RIM-00 y comenzar RIM-01. No autoriza la publicación ni cambios académicos o iconográficos sin aprobación específica. Pendiente barrido integral de escenas.
+
+## RIM-00 — Cierre definitivo (2026-12-09)
+
+Plan y modelo aprobados. Cotejo directo de 34/34 escenas y 1533 versículos (659+874), seis enlaces a instrumentos: dos textuales y dos en nota 35 de Gn 4:21, dos en nota 192 de Gn 31:27. Cuatro pares únicos ficha/versículo con retornos existentes; dos P6. Gn 31:27 carece de mención instrumental explícita en BES, pero conserva enlaces individuales en nota 192. La afirmación preliminar de ausencia de disparador individual se precisa: ausencia en texto, presencia en nota. Duplicación «traducido como traducido» de nota 192 y mentions vacío de Tof se trasladan a RIM-05; no se modifica texto ni nota. Inventario de tres fichas, tres recursos locales y catálogos completo. Certificado rim00-control-final.json. Cierre definitivo de RIM-00 en alcance diagnóstico; no certifica licencias, fuentes académicas ni navegador. Sin publicación.
+
+## RIM-01 — Apertura y propuestas (2026-12-09)
+
+rim01-propuestas.md. RIM-01.1: tres nombres y rutas, añadir tōf en índice sin alterar filología. RIM-01.2: iconos de familia instrumental, lira existente, tambor de marco y tubo de viento hipotético, con etiquetas accesibles. RIM-01.3: búsqueda y navegación homogéneas. RIM-01.4: alcance exclusivo del índice y controles a tres resoluciones. Las propuestas quedan pendientes de aprobación expresa antes de integrar; sin modificaciones operativas ni publicación.
