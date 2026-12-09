@@ -57,3 +57,7 @@ Ejecución 48289478392, trabajo 148252854259, success; artefacto 16276561958. Co
 ## RIM-02 — Apertura y propuestas (2026-12-09)
 
 rim02-propuestas.md: RIM-02a.1 encabezados; RIM-02b.1–3 referencias de Kinnor, Tof y Ugab; RIM-02c.1 relaciones, RIM-02c.2 bibliografía y estructura académica; RIM-02d controles. Cotejo con modelos RM/RO/RSV: unificar referencias, colocar P6 dentro de Referencias, consolidar listas relacionadas, conservar contenido y destinos; no modificar imágenes, escenas ni fuentes. Pendiente aprobación específica. Sin publicación.
+
+## RIM-02 — Aprobación e integración (2026-12-09)
+
+Aprobadas RIM-02a.1, RIM-02b.1–3, RIM-02c.1–2 y RIM-02d. Integradas las tres fichas en 3dc8758, 5992817 y 9b26eec. Tres encabezados secundarios en cursiva; referencias unificadas y dos P6 bajo Referencias; seis relaciones en listas y seis enlaces bibliográficos de Tof conservados. Control independiente scripts/check_rim02.py y workflow rim02-control.yml; ajuste del comparador para evitar espacios artificiales al insertar enlaces en b7afb979. Pendiente resultado de ejecución estática y Chromium. Sin publicación.
