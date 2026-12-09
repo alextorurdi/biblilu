@@ -1,0 +1,90 @@
+{
+  "fase": "RIM-06c",
+  "fecha": "2026-12-09",
+  "estado": "abierta_inventario_preliminar",
+  "base": "a50413ae8abe691189f8935bd56b91e65740b901",
+  "objetivo": "Homogeneizar generadores y fuentes activas, reproducir el candidato certificado sin regeneración destructiva ni pérdida de decisiones.",
+  "tareas": [
+    {
+      "id": "RIM-06c.1",
+      "accion": "Inventario integral de generadores, overrides, nota 192, índice, bibliografía y rutas de construcción vigentes; precedentes RM/RO/RSV.",
+      "estado": "en_curso"
+    },
+    {
+      "id": "RIM-06c.2",
+      "accion": "Cotejo de modelos, detección de discrepancias y riesgos de regresión; determinar la ruta activa y fuentes autorizadas.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RIM-06c.3",
+      "accion": "Propuestas individuales de adaptación para aprobación.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RIM-06c.4",
+      "accion": "Integración aprobada y pruebas de reproducibilidad en candidato aislado.",
+      "estado": "pendiente"
+    }
+  ],
+  "hallazgos_preliminares": [
+    {
+      "archivo": "data/instrumentos_revision.json",
+      "blob": "b4a21c7b161c34f53e5ec46d6d4a67ea51fb6103",
+      "hallazgo": "Override histórico con titles y revised solo Kinnor/Ugab; Tof ausente; cuerpo Kinnor menciona RVR60 y pasaje 31:27 histórico."
+    },
+    {
+      "archivo": "scripts/build.py",
+      "blob": "90ad30be45025e05043246482e38c7b6b9de6fcf",
+      "hallazgo": "Línea 91 carga override; línea 566 ruta histórica serializa título/categoría/cuerpo/menciones sin instrument_modal; línea 12 delega en stage_genesis_rsv según modo."
+    },
+    {
+      "archivo": "scripts/build_registry.mjs",
+      "blob": "f42923b480d04676f2fcd28f7d23ccd875d8cb2d",
+      "hallazgo": "Líneas 13 y 37: delegación a stage_genesis_rsv y ruta histórica con override de instrumentos."
+    },
+    {
+      "archivo": "scripts/stage_genesis_rsv.py",
+      "blob": "fb1963c71364f0405a51a64597581aee1306fdc4",
+      "hallazgo": "Precedente de manifest y copia aislada; evaluar adaptación sin mutar candidato certificado RSV."
+    },
+    {
+      "archivo": "scripts/build_registry_p9.py",
+      "blob": "d3c5364b6b81501787f00ece2336f6c188223d27",
+      "hallazgo": "Ruta histórica con instantánea P9 y datos de catálogo modal; no asumir que es ruta activa."
+    },
+    {
+      "archivo": "scripts/stage_genesis_p9.py",
+      "blob": "724c3f6f283391e4ee0cbdd013699d36ff2ca7ce",
+      "hallazgo": "Aserciones históricas 593 rutas/222 referencias, evitar ejecución destructiva."
+    },
+    {
+      "archivo": "scripts/build_bibliography.py",
+      "blob": "5ae1579b7a3d257c96176f2aad124fb59d568d5f",
+      "hallazgo": "Lee catálogo APA7; preservar reciprocidad y 330 IDs."
+    },
+    {
+      "archivo": "scripts/build_t8_fichas.py",
+      "blob": "e95ab7236c70759c4e90dc56ed3fcd99ef56d38f",
+      "hallazgo": "Ruta histórica T8 usa candidato T4; evaluar alcance sin ejecutarla."
+    }
+  ],
+  "invariantes": {
+    "fichas": 3,
+    "fuente": 598,
+    "maestro": 598,
+    "modales": 597,
+    "menciones_C": 4,
+    "referencias_academicas": 32,
+    "enlaces_biblicos": 4,
+    "asociaciones_bibliograficas": 18,
+    "fuentes_distintas": 11,
+    "relaciones": 6,
+    "figuras": 6,
+    "disparadores": 6,
+    "p6": 2,
+    "catalogo": 330,
+    "hom_menciones_pendiente": true
+  },
+  "pendiente": "Localizar y verificar fuente activa de nota 192, recorrer dependencias restantes y comparar manifiestos y generadores RM/RO/RSV; no afirmar inventario completo ni adaptar hasta propuesta aprobada.",
+  "publicacion": false
+}

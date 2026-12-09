@@ -277,3 +277,15 @@ rim06b5-propuestas.json (298458c). Extracción de las tres secciones Referencias
 ## RIM-06b.5 — Aprobación e integración (2026-12-09)
 
 El editor aprueba RIM-06b.5.1–5 («apruebo todo, continúa»). Integrados los cuatro campos de referencias, enlaces, relaciones y bibliografía en fuente y maestro, con trazabilidad aditiva; cuatro sustituciones JS y regla CSS puntual en ambos recursos. Sin tocar catálogo modal, HTML, BES, generadores, otras categorías o PA09b. Pendiente relectura independiente y cierre. Sin publicación.
+
+## RIM-06b.5 — Control y cierre definitivo (2026-12-09)
+
+Candidato a50413a. Relectura independiente de datos, JS, CSS, fichas, dos escenas, catálogo y bibliografía HTML. Contrato 15/19/5; 598/598/597; tres registros fuente y maestro, cero ajenos; cuatro anclas, 18 retornos bibliográficos verificados, 11 IDs, 330 catálogo, seis relaciones, seis figuras y seis disparadores. Tres HTML y modal por blob intactos; JS idéntico tras cuatro sustituciones, CSS aditivo preserva PA09b. Seis archivos operativos y cero eliminados. Certificado rim06b5-control-final.json; cierre definitivo, sin navegador ni generadores.
+
+## RIM-06b.6 — Consolidación y cierre definitivo de RIM-06b (2026-12-09)
+
+Comparación acumulada desde ec3a39a: exclusivamente tres instrumentos en cada catálogo, cardinalidades y orden intactos; cuerpos y modal_body coinciden con RIM06b.3; siete archivos operativos, sin cambios de HTML, escenas, override o generadores. Cinco lotes previos cerrados y cero propuestas pendientes. Certificado rim06b-control-final.json; RIM06b.6 y RIM06b cerradas. Sin publicación.
+
+## RIM-06c — Apertura e inventario preliminar (2026-12-09)
+
+rim06c-plan.json. Inicio RIM06c.1 con lectura directa de ocho archivos relevantes. Override histórico de Kinnor/Ugab, Tof ausente; rutas históricas de build y registro y delegaciones RSV identificadas. Pendiente completar inventario, localizar fuente activa nota 192, cotejar precedentes y preparar propuestas. Sin cambios de generadores, sin regeneración ni publicación; HOM-MENCIONES preservado.
