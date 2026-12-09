@@ -1,0 +1,72 @@
+{
+  "fase": "RIM-02",
+  "estado": "cerrada",
+  "fecha": "2026-12-09",
+  "aprobaciones": [
+    "RIM-02a.1",
+    "RIM-02b.1",
+    "RIM-02b.2",
+    "RIM-02b.3",
+    "RIM-02c.1",
+    "RIM-02c.2",
+    "RIM-02d"
+  ],
+  "base_fase": "dbbaf5ab87bf59b5bff2505a96214bf9b0ca40dc",
+  "candidato_fichas": "9b26eecea49eed0e50c0a57a3c07a2934fa70606",
+  "commit_probado": "b7afb979eb733fefef724efa88c0dd0893dca6bc",
+  "ejecucion": 48290429666,
+  "job": 148256147495,
+  "resultado": "success",
+  "artefacto": 16276456887,
+  "digest": "sha256:5cf6a338cbe5b5fa52b23dbf7e48cf20361f66ac1f864e43b637d73bfe0e2ac0",
+  "estatico": {
+    "fichas": 3,
+    "referencias": 26,
+    "relaciones": 6,
+    "fuentes_tof": 6,
+    "retornos_p6": 2,
+    "figuras": 3,
+    "contenido_academico_intacto": true,
+    "destinos_intactos": true,
+    "indice_intacto": true
+  },
+  "navegador": {
+    "anchos": [
+      320,
+      390,
+      1280
+    ],
+    "por_ancho": {
+      "fichas": 3,
+      "retornos_p6": 2,
+      "relaciones": 6,
+      "nav": 12,
+      "desbordamientos": 0,
+      "errores_js": 0,
+      "errores_http_locales": 0
+    },
+    "totales": {
+      "fichas": 9,
+      "retornos_p6": 6,
+      "relaciones": 18,
+      "nav": 36,
+      "capturas": 9
+    }
+  },
+  "incidencias_resueltas": [
+    {
+      "ejecucion": 48290397936,
+      "job": 148256038996,
+      "causa": "El comparador get_text con separador añadía espacios artificiales al insertar enlaces en referencias de Kinnor",
+      "correccion": "b7afb979eb733fefef724efa88c0dd0893dca6bc",
+      "cambio_contenido": false
+    }
+  ],
+  "limites": [
+    "Capturas generadas, no inspeccionadas individualmente.",
+    "Los controles de relaciones verifican número y destinos locales en estático, no clic individual de las seis relaciones.",
+    "Cotejo filológico, licencias, referencias externas y reconstrucción general pendientes en sus fases correspondientes.",
+    "Aviso no bloqueante de deprecación de Node en Actions."
+  ],
+  "publicacion_autorizada": false
+}
