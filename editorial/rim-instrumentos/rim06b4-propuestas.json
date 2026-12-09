@@ -1,7 +1,7 @@
 {
   "fase": "RIM-06b.4",
   "fecha": "2026-12-09",
-  "estado": "abierta_cotejo_completado_pendiente_aprobacion",
+  "estado": "aprobado_integrado_pendiente_control",
   "base_control": "2b74ca3279ac758b0a3b0be008c3b9e846866af2",
   "criterio": "Dentro del ámbito bíblico publicado, contabilizar una sola vez cada pareja ficha–versículo cuando el referente esté atestiguado en el texto original y aparezca en la BES o se identifique de modo explícito y justificado mediante nota aclaratoria. Excluir información exclusivamente editorial, referencias académicas extragenésicas y rangos contextuales sin mención; no contar dos veces texto y nota. Mantener las capas y la evidencia de identificación; los casos discutidos requieren decisión editorial.",
   "metodo": "Relectura de los tres catálogos, matriz de 32 unidades, decisiones C y pares RIM05e, dos escenas con seis disparadores, secciones Referencias de tres HTML y retornos. Sin nueva lematización de concordancia.",
@@ -776,9 +776,16 @@
     }
   ],
   "limites": [
-    "No se han integrado cambios de menciones todavía.",
+    "Integrados solo los campos de menciones C; referencias/bibliografía/relaciones y renderizador RIM06b.5, override RIM06c.",
     "No nuevo cotejo léxico integral del hebreo ni sondeo externo; se conserva matriz RIM05d aprobada.",
-    "No ejecución de generadores o navegador."
+    "Sin ejecución de generadores o navegador."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "aprobadas": [
+    "RIM-06b.4.1",
+    "RIM-06b.4.2",
+    "RIM-06b.4.3",
+    "RIM-06b.4.4"
+  ],
+  "aprobacion_literal": "Apruebo RIM-06b.4.1, RIM-06b.4.2, RIM-06b.4.3 y RIM-06b.4.4."
 }
