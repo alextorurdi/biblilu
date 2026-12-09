@@ -697,3 +697,15 @@ rsv06b5b-inventario.json. Cotejar individualmente referencias bíblicas, enlaces
 ## RSV-06b.5b — Cotejo integral y propuestas (2026-12-09)
 
 [rsv06b5b-matriz.json](rsv06b5b-matriz.json), consolidada en 1ac388112da3d1a6c3622ab576e954a88aca8fb0, y [rsv06b5b-propuestas.md](rsv06b5b-propuestas.md) (cadc92d0dfec21da7ba921f2ccacffcf9684fdf5). 46 HTML directos concordantes, 45 fichas con referencias y bibliografía, 254 pares únicos en Referencias + 11 exclusivos de prosa = 265 retornos bíblicos; 112 P6, 185 anclas distintas en 29 escenas sin faltantes. 112 asociaciones ficha–fuente, 47 IDs, 102 citas y 112 retornos bibliográficos exactos; 23 ajustes de separación de bloques en metadatos respecto de auditoría, sin cambios semánticos. Burro vacío explícito; Vaca solo P6. Propuestas RSV-06b.5b.1–5 pendientes de aprobación: texto, enlaces, bibliografía, excepciones y controles. No se repite cotejo externo de fuentes ni pruebas de navegador. Sin modificación operativa, regeneración ni publicación.
+
+## RSV-06b.5b — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RSV-06b.5b.1–5. Precontrol: base fuente/maestro/modal y bibliografía coincidentes; diff desde base certificada exclusivamente editorial, evidencias de HTML y anclas sin cambios. Integración fuente 34c10c38b04170d8134a7aabae5daf51a8493b75 y maestro aef69409681b1b6455b58b8ae9753ed2991b58aa. 14 controles globales y ocho por ficha satisfactorios. 46/46 fichas, 254 pares de enlaces de Referencias, 112 asociaciones, 47 fuentes, 206 menciones, Burro vacío explícito, Vaca solo P6 y Hess preservado. 552 registros ajenos intactos en cada catálogo, 598/598/597, modal intacto; solo dos archivos operativos modificados. rsv06b5b-control.json (cf1bfb9e98bb2bd8b2858f37f5821cffc0c53569). Cierre definitivo de RSV-06b.5b y RSV-06b.5.
+
+## RSV-06b — Controles integrales y cierre definitivo
+
+rsv06b-control-final.json (ed7a636b02a75497a04f1bdafcd80c2c12d45d59). Base cierre RSV-06a 34b667cba69dfddfcec9d29cb6dd9428bb64af61, candidato operativo aef69409681b1b6455b58b8ae9753ed2991b58aa. 12 controles globales y ocho por ficha satisfactorios; conciliación de las seis matrices (modelo, identidad, contenido, menciones, relaciones y referencias/bibliografía), tres catálogos, 46 fichas, 60 direcciones, 30 pares, 206 menciones, 254 enlaces y 112 asociaciones. Tres excepciones fuente y dos maestro autorizadas, resto ajeno intacto, excepción Amorreo preservada. Solo tres archivos operativos modificados desde RSV-06a; HTML, escenas, gráficos, bibliografía y generadores intactos. Cierre definitivo de RSV-06b en su alcance estático. No regeneración ni publicación.
+
+## RSV-06c — Apertura
+
+rsv06c-plan.json: plan preliminar de inventario, cotejo, propuestas de adaptación y controles de reproducibilidad. No modificaciones adicionales a generadores, ni ejecución sobre candidato certificado. Pendiente diagnóstico y aprobación antes de integración. Pruebas de navegador en RSV-06d.
