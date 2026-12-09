@@ -21,6 +21,7 @@ for k,row in b.items():
     assert a[k]['data-search'].strip() in row['data-search']
     assert (P.parent/k).is_file()
     assert a[k].select_one('strong').contents[0].strip()==row.select_one('strong').contents[0].strip()
+search_values=[x['data-search'] for x in b.values()]
 for doc in (old,new):
     for row in doc.select('a.entry-row.instrumentos'):row.decompose()
 assert str(old)==str(new)
@@ -54,7 +55,8 @@ with sync_playwright() as pw:
         page.screenshot(path=str(OUT/f'{w}-indice.png'),full_page=True,animations='disabled')
         searches={}
         for q in ['kinnor','kinnôr','lira','arpa','cuerda','cordofono','tof','tōf','tambor de marco','tamborin','pandero','percusion','membranofono','ugab','ʿûḡāḇ','ʿugab','flauta','viento','aerofono','zzzz-no-existe','']:
-            expected=sum(norm(q) in norm(x['data-search']) for x in b.values())
+            expected=0 if q=='zzzz-no-existe' else 3 if not q else 1
+            assert sum(norm(q) in norm(x) for x in search_values)==expected,(q,expected)
             page.locator('#entry-search').fill(q)
             assert rs.filter(visible=True).count()==expected,(w,q,expected)
             assert page.locator('#result-count').inner_text()==(f'{expected} entrada' if expected==1 else f'{expected} entradas' if expected else 'No hay entradas que coincidan con tu búsqueda.'),(w,q)
