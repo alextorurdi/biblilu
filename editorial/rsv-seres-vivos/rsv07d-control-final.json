@@ -1,0 +1,82 @@
+{
+  "fase": "RSV-07d / RSV",
+  "estado": "cerrada_definitivamente",
+  "fecha": "2026-12-09",
+  "publicacion_autorizada": true,
+  "publicacion_verificada": true,
+  "base_anterior": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "head_autorizado": "d10c0c1b22302f62a3bb70e8899bb0dc35b712c3",
+  "commit_integrado": "5f85b0d8d76fc2961fea1cf88f0955998bdd2bc5",
+  "commit_verificacion": "20e40a1ea9e473d844bebb9dbcf2b2a66fcafb15",
+  "head_cotejado": "cf66cf68106ed733b60189ebc8ec4cd4f95a7deb",
+  "url": "https://alextorurdi.github.io/biblilu/",
+  "fuente": "main:/docs",
+  "prepublicacion": {
+    "ejecucion": 48285566689,
+    "resultado": "success"
+  },
+  "reconstruccion": {
+    "ejecucion": 48286909337,
+    "job": 148243955010,
+    "resultado": "success",
+    "archivos": 989,
+    "metadatos": 16,
+    "modificados": 82,
+    "nuevos": 36,
+    "eliminados": 0
+  },
+  "verificacion_publica": {
+    "ejecucion": 48286909484,
+    "job": 148243955601,
+    "resultado": "success",
+    "artefacto": 16274029525,
+    "digest": "sha256:2dfd1303906e05988af20e7674b1392a2c66b436d73a4b87b7c05e9367588ea9",
+    "archivos_http": 988,
+    "coincidencias": 988,
+    "html": 681,
+    "excluido": ".nojekyll",
+    "errores": [],
+    "navegador": {
+      "390": {
+        "fichas": 46,
+        "imagenes_decodificadas": 36,
+        "escenas": 34,
+        "versiculos": 1533,
+        "notas": 262,
+        "modales_reales_por_escena": 29,
+        "errores_js": 0,
+        "errores_http": 0
+      },
+      "1280": {
+        "fichas": 46,
+        "imagenes_decodificadas": 36,
+        "escenas": 34,
+        "versiculos": 1533,
+        "notas": 262,
+        "modales_reales_por_escena": 29,
+        "errores_js": 0,
+        "errores_http": 0
+      }
+    }
+  },
+  "incidencias_resueltas": [
+    {
+      "ejecucion": 48286392680,
+      "causa": "asercion RO obsoleta",
+      "correccion": "deb337906573ee07465657d3af7efd0f9b7b6bbd"
+    },
+    {
+      "ejecucion": 48286665807,
+      "causa": "lectura de rutas de inventario Git",
+      "correccion": "20e40a1ea9e473d844bebb9dbcf2b2a66fcafb15"
+    }
+  ],
+  "reservas": [
+    "La API Pages informó estado errored al comienzo de la ejecución; no se ha verificado su estado administrativo posterior. La comprobación HTTP posterior de 988/988 archivos y Chromium confirma inequívocamente la edición servida, por lo que no bloquea el cierre editorial de RSV. Registrar seguimiento de infraestructura separado.",
+    "No se volvieron a sondear los 745 destinos externos ni se realizó auditoría WCAG integral; se mantienen las reservas documentales aprobadas.",
+    "Los controles públicos de modales muestrean un disparador visible por escena; controles exhaustivos locales previos conservados."
+  ],
+  "cambios_desde_autorizacion": "Exclusivamente registro de autorización, plan, registro editorial y verificador público; ningún archivo operativo web ni fuente de contenido modificado.",
+  "resultado": "success"
+}
