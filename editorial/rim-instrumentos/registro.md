@@ -33,3 +33,7 @@ Nombre principal y transliteración secundaria en cursiva; conservar identificad
 | RIM-07 | Candidato, controles prepublicación, autorización, integración y verificación pública | Pendiente |
 
 Preservar RT/RM/RO/RSV, NAV-01, BES 2026, 34 escenas, 1533 versículos, 262 notas, rutas, anclas, fuentes y relaciones aprobadas. Auditoría independiente y Chromium 320/390/1280; verificación pública SHA-256 y navegador; distinguir pruebas automáticas de inspección individual y reservas. Base inmutable y candidato aislado; publicación solo tras autorización expresa. El barrido exhaustivo de escenas no se pudo completar en esta sesión por límite de llamadas; se mantiene como control pendiente sin certificar. RIM-00 pendiente aprobación del plan y modelo; no comenzar RIM-01 hasta aprobación.
+
+## RIM-00 — Aprobación editorial (2026-12-09)
+
+El editor aprueba expresamente RIM-00, el plan y el modelo editorial y ordena completar controles pendientes, cerrar RIM-00 y comenzar RIM-01. No autoriza la publicación ni cambios académicos o iconográficos sin aprobación específica. Pendiente barrido integral de escenas.
