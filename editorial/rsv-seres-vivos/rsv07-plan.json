@@ -29,7 +29,23 @@
       "id": "RSV-07d",
       "objetivo": "Solo tras autorización: integrar en main con control de base, comprobar despliegue público y registrar cierre definitivo.",
       "estado": "integrada_pendiente_verificacion_publica",
-      "ejecucion_publica": 48286665807
+      "ejecucion_publica": 48286909484,
+      "intentos_publicos": [
+        {
+          "id": 48286392680,
+          "resultado": "failure",
+          "causa": "asercion RO obsoleta"
+        },
+        {
+          "id": 48286665807,
+          "resultado": "failure",
+          "causa": "lectura de rutas de inventario Git"
+        },
+        {
+          "id": 48286909484,
+          "resultado": "en curso"
+        }
+      ]
     }
   ],
   "criterios": [
