@@ -137,3 +137,7 @@ Candidato integrado a762fcb73ae75e7483d0076c57435b466076192e; ejecución 4831237
 ## RIM-04c — Controles satisfactorios (2026-12-09)
 
 Ejecución 48312686489, job 148333738121, success; artefacto 16291301262. Seis hashes, tres originales intactos, seis figuras, HTML no gráfico idéntico, alcance exacto. Chromium a 320/390/1280: tres fichas y seis imágenes decodificadas, ampliaciones por teclado y comprobaciones de foco por resolución, cero desbordamientos, errores JS y HTTP locales. Nueve capturas no inspeccionadas individualmente; tres nuevas imágenes inspeccionadas directamente. Certificado rim04c-control-final.json. Integración y controles completados; resultados sujetos a aprobación editorial de cierre RIM-04c e inicio de RIM-04d. Sin publicación.
+
+## RIM-04c — Cierre definitivo (2026-12-09)
+
+El editor aprueba expresamente los resultados de rim04c-control-final.json. Cierre definitivo de RIM-04c, con las reservas registradas. Apertura RIM-04d: controles integrales técnicos, documentales y visuales del candidato a762fcb. Sin publicación.
