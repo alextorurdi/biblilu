@@ -1,0 +1,62 @@
+name: RSV-07 controles de prepublicación
+on:
+  push:
+    branches: [revision-rsv-seres-vivos]
+    paths:
+      - 'scripts/check_rsv07.py'
+      - '.github/workflows/rsv07-control.yml'
+      - 'editorial/rsv-seres-vivos/rsv07-candidato.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control:
+    if: github.ref == 'refs/heads/revision-rsv-seres-vivos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - name: Static independent prepublication and reconstruction
+        run: |
+          python scripts/build.py --check
+          node scripts/build_registry.mjs --check
+          python scripts/check_rsv06c.py
+          python scripts/check_rsv06d.py --static
+          python scripts/normalize_navigation.py --check
+          node --check docs/assets/app.js
+          python scripts/check_rsv07.py
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv07-prepublicacion
+          path: |
+            build/rsv07-control/
+            build/rsv06c-control/
+  browser:
+    if: github.ref == 'refs/heads/revision-rsv-seres-vivos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          python scripts/check_rsv06d.py --width 390
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rsv07-browser-390
+          path: build/rsv06d/

@@ -757,3 +757,7 @@ Ejecución 48283864073 finalizada success, cinco trabajos satisfactorios. Logs v
 ## RSV-07 — Apertura y consolidación preliminar (2026-12-09)
 
 rsv07-plan.json y rsv07-candidato.json. Base pública 262826d5809d36c06beac9950fb55c8f111e0c30; candidato inmutable 16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5; control 451ed48b3efc5bde841d4d8c0a5361426f5f1957. 953→989 archivos, 82 modificados, 36 nuevos, cero eliminados. Manifiesto operativo RSV-06c intacto. RSV-07a iniciada y candidato consolidado preliminarmente; controles prepublicación pendientes. Main intacta. Publicación no autorizada.
+
+## RSV-07a — Consolidación definitiva y apertura RSV-07b (2026-12-09)
+
+rsv07a-control.json: 46 fichas, 276/276 controles de concordancia con matrices; 34/34 escenas idénticas a cierre RSV-05, cuatro fuentes BES iguales a RO, 234 disparadores únicos, 265 retornos, 31 contextuales exactos, cero sin retorno, 112 P6, 112 asociaciones. 989 archivos, 82 modificados y 36 nuevos; sin cambios operativos desde snapshot. RSV-07a cerrada, RSV-07b abierta: nuevo control independiente scripts/check_rsv07.py y workflow rsv07-control.yml, con cotejo literal y de marcado, notas, enlaces, recursos, metadatos y regresión, y repetición Chromium 390. Sin autorización ni publicación.
