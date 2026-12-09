@@ -92,9 +92,11 @@
       "matriz_base": "editorial/hom-menciones/hom01-matriz-base.json",
       "script": "scripts/check_hom01.py",
       "ejecucion": {
-        "id": 48352297905,
-        "commit": "41989cbede095079042361bd02acdc462b9092d0",
-        "estado_observado": "in_progress"
+        "id": 48352567645,
+        "commit": "0e6a7527740c8f70999b96185fe80e5eb429f15e",
+        "estado_observado": "completed",
+        "conclusion": "success",
+        "artefacto": 16307158277
       },
       "subfases": [
         {
@@ -106,19 +108,20 @@
         {
           "id": "HOM-01b",
           "objetivo": "Cotejo documental de 156 fichas HTML, BES, notas y corpus OSHB",
-          "estado": "en_ejecucion"
+          "estado": "completada_cotejo_documental"
         },
         {
           "id": "HOM-01c",
           "objetivo": "Validación individual de lemas, sentidos y concordancias, resolución de referencias abreviadas y candidatos de omisión",
-          "estado": "pendiente"
+          "estado": "abierta"
         },
         {
           "id": "HOM-01d",
           "objetivo": "Controles de cobertura y consolidación de matriz, sin decisiones de cambio operativas",
           "estado": "pendiente"
         }
-      ]
+      ],
+      "control_provisional": "hom01ab-control.json"
     },
     {
       "id": "HOM-02",
