@@ -97,3 +97,11 @@ Ugab: cotejo de cuatro ocurrencias, BES, identificación organológica, hipótes
 ## RIM-03c — Propuestas (2026-12-09)
 
 Documento rim03c-propuestas.md: tres propuestas de Ugab y cuatro asociaciones bibliográficas, con reservas de acceso. Pendientes de aprobación. Sin modificaciones de contenido ni publicación.
+
+## RIM-03c — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RIM-03c.1–3. Candidato e9e6ebf. Cotejo independiente satisfactorio: 14 párrafos aprobados, cuatro referencias conservadas, cuatro asociaciones recíprocas, 330 IDs únicos con paridad catálogo/HTML. H1, figura, relaciones, NAV-01 y destinos previos intactos. Solo tres archivos operativos modificados. Certificado rim03c-control-final.json. Reservas de acceso e identificación conservadas. Sin nueva ejecución Chromium. RIM-03c cerrada definitivamente.
+
+## RIM-03d — Apertura (2026-12-09)
+
+Auditoría conjunta de las tres fichas y decisiones aprobadas, concordancia BES, fuentes, referencias, relaciones y preservación de la base. Sin publicación.
