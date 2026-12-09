@@ -580,3 +580,15 @@ Base d46293f6f9c94a63f76f90455cdf31213e6c187e. rsv05e5-matriz.json y rsv05e5-pro
 ## RSV-05e.5.1–9 — Aprobación editorial
 
 Aprobadas expresamente las nueve decisiones; integrar doce entradas, once retornos, seis P6, cinco citas, una asociación BDB, cuatro accesos y ampliación nota 198 sin renumerar. Cierre condicionado a controles. Sin publicación.
+
+## RSV-05e.5 — Integración, controles y cierre definitivo
+
+Ejecución [48253013020](https://github.com/alextorurdi/biblilu/actions/runs/48253013020), trabajo 148127797879, integración, auditoría, NAV-01, artefacto y commit satisfactorios. Candidato dfddee6c25f5f478ae7ee10412732f0e73608c7b; artefacto 16259945967 sha256:3349a1b5850e2517aab723d882abfb65b0cc4e1c6e0d5576a9981460731069a1. Doce entradas (once texto, una nota), once pares nuevos de retorno, seis P6, siete fichas y cinco escenas, cuatro accesos BDB, cinco citas y asociación bibliográfica Ángel de Jehová–BDB. Nota 198 ampliada sin renumerar. 234 entradas, 265 retornos, 31 contextuales o de categoría justificados sin entrada exacta, cero entradas sin retorno, 112 P6, 102 citas, 112 pares bibliográficos, 325 registros, 262 notas/263 llamadas, 46 fichas, 34 escenas/1533 versículos, cero incidencias estructurales. Literal BES, gráficos, relaciones y navegación conservados. RSV-05e.5 cerrada.
+
+## RSV-05e — Cierre definitivo
+
+Consolidación rsv05e-final.json: 12 controles satisfactorios; 177→234 entradas, 220→265 retornos, 43→31 retornos sin entrada exacta, 99→112 P6, 89→102 citas, 111→112 pares bibliográficos. Trazabilidad por etapa e.1–5, concordancia de matrices y retornos, 28 pares de entrada de nota, sin incidencias estructurales. Cierre dentro del alcance de fichas y criterios aprobados, no revisión exegética exhaustiva de todo hebreo. Sin publicación.
+
+## RSV-05f — Apertura y primer bloque de control
+
+Base dfddee6c25f5f478ae7ee10412732f0e73608c7b. rsv05f-inicio.json y rsv05f-matriz-documental.json. Conciliación documental inicial: 5 controles satisfactorios; 112 pares (110 con respaldo registrado, uno validado editorialmente por responsable Hess, uno reserva editorial aceptada Gordon/Rendsburg), 47 fuentes con accesos, 325 registros; coincidencia matriz c + BDB Ángel de Jehová, ningún par retirado reintroducido, apoyos y retornos concordantes. Se preservan grados de acceso y reservas. Pendiente reejecución independiente integral, comprobación de accesos y consolidación final RSV-05. Generadores/modales y navegador a RSV-06; no publicar.
