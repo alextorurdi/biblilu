@@ -45,3 +45,7 @@ Plan y modelo aprobados. Cotejo directo de 34/34 escenas y 1533 versículos (659
 ## RIM-01 — Apertura y propuestas (2026-12-09)
 
 rim01-propuestas.md. RIM-01.1: tres nombres y rutas, añadir tōf en índice sin alterar filología. RIM-01.2: iconos de familia instrumental, lira existente, tambor de marco y tubo de viento hipotético, con etiquetas accesibles. RIM-01.3: búsqueda y navegación homogéneas. RIM-01.4: alcance exclusivo del índice y controles a tres resoluciones. Las propuestas quedan pendientes de aprobación expresa antes de integrar; sin modificaciones operativas ni publicación.
+
+## RIM-01 — Aprobación e integración (2026-12-09)
+
+Aprobadas RIM-01.1–4 expresamente. Índice integrado en bd8dd255ff3626c0455a731da743dd70f93e9830: tres nombres, rutas y orden conservados; tōf añadido, tres iconos accesibles (lira conservada, tambor de marco, símbolo de viento probable), términos y variantes de búsqueda ampliados. Sin cambios en fichas, escenas, catálogos ni recursos. Control independiente scripts/check_rim01.py y workflow rim01-control.yml en 0847a13e4c1cc2cda65254b2187cc78f4f659aac; cierre condicionado a resultados estáticos y Chromium 320/390/1280. Sin publicación.
