@@ -305,3 +305,7 @@ El editor aprueba RIM-06c.3.1–6. Integrados override de tres instrumentos y re
 ## RIM-06c.4 — Integración técnica (2026-12-09)
 
 Candidato de contenido c1b15f8 congelado, base RSV dd65f00. Manifiesto 992 rutas, 9 modificaciones/3 altas/0 bajas, 17 metadatos. Constructor y registro con prioridad RIM y bloqueo sin manifiesto; reconstrucción en worktree y controles independientes, workflow RIM de solo lectura y filtro principal. Pendiente ejecución y certificación; sin publicación.
+
+## RIM-06c.4 — Control provisional y ejecución CI (2026-12-09)
+
+Ejecución 48344021446 sobre e6ffe89 iniciada; estado observado in_progress. Relectura independiente confirma inventario 992, 17 metadatos exactos, tres overrides en paridad, nota activa y cambio único de nota 192 en Salario, selectores prioritarios y cuatro fuentes BES. Main dd65f00 intacta. Certificación y cierre pendientes de resultados de ejecución y hash SHA-256 del parche; sin publicación.
