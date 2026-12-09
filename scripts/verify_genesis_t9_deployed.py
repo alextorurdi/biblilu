@@ -16,13 +16,11 @@ def verify_rsv_public():
     cert=json.loads((ROOT/'editorial/rsv-seres-vivos/rsv07bc-control-final.json').read_text())
     assert auth['publicacion_autorizada'] and cert['resultado']=='success'
     assert auth['head_autorizado']=='d10c0c1b22302f62a3bb70e8899bb0dc35b712c3'
-    tree=subprocess.check_output(['git','ls-tree','-r',auth['head_autorizado'],'docs'],cwd=ROOT,text=True)
-    expected={line.split('\t',1)[1][5:]:line.split()[2] for line in tree.splitlines()}
+    from stage_genesis_rsv import tree, inventory, compare
+    expected=tree(auth['head_autorizado'],'docs')
+    compare(inventory(ROOT/'docs'),expected)
+    assert len(expected)==989
     local={p.relative_to(ROOT/'docs').as_posix():p for p in (ROOT/'docs').rglob('*') if p.is_file()}
-    assert len(expected)==len(local)==989 and expected.keys()==local.keys()
-    for path,p in local.items():
-        data=p.read_bytes()
-        assert hashlib.sha1(('blob '+str(len(data))+'\0').encode()+data).hexdigest()==expected[path],path
     manifest={path:hashlib.sha256(p.read_bytes()).hexdigest() for path,p in local.items() if path!='.nojekyll'}
     base='https://alextorurdi.github.io/biblilu/'
     def fetch(path):
