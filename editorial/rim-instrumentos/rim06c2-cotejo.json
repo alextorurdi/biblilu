@@ -1,0 +1,87 @@
+{
+  "fase": "RIM-06c.2",
+  "estado": "cerrada_cotejo_documental",
+  "base": "0dafc43d04f73545d7b6ee605b3100c33af75887",
+  "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "main_docs_igual_manifiesto_RSV": true,
+  "main_ancestro": true,
+  "behind": 0,
+  "metadatos_RSV_divergentes": [
+    {
+      "path": "assets/app.js",
+      "expected": "0316b6291d160d66bb1665c126d327badc0ba95c",
+      "actual": "c927c24353236bbebeefb4f7c7b166af8b74067f"
+    },
+    {
+      "path": "assets/style.css",
+      "expected": "a70ec4797985fd31945d8f19396a1625ed3229c6",
+      "actual": "f2d21d12e7b1a02dee9324e415d2ab468171b0ba"
+    },
+    {
+      "path": "data/bibliography_apa7.json",
+      "expected": "69629a5420cf658cd88a1d133e9be1aab4b5d6dc",
+      "actual": "5fbe3adc8f897531c65f54dba2d86ce3b92464a6"
+    },
+    {
+      "path": "data/entries.json",
+      "expected": "6312ddb4a485af386351c8a5b24e045a9d7dcaf8",
+      "actual": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5"
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "expected": "8a68112800db4461b5fab014e215e57e467e19d8",
+      "actual": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08"
+    }
+  ],
+  "bes_hashes_iguales": true,
+  "hallazgos": [
+    {
+      "id": "G1",
+      "riesgo": "Selector build y registro aún RSV; validación del snapshot anterior falla estáticamente por 5 metadatos divergentes, 9 cambios y 3 altas.",
+      "accion": "Precedencia RIM con bloqueo sin manifiesto; no fallback a RSV."
+    },
+    {
+      "id": "G2",
+      "riesgo": "Override histórico 2/3: titles, revised, related, images; 12 menciones antiguas y cuerpos 2605/2198; Tof ausente.",
+      "accion": "Sincronizar tres identidades, campos académicos, 4 menciones y relaciones con fuente; representar dos figuras por ficha en manifiesto estructurado sin romper forma histórica."
+    },
+    {
+      "id": "G3",
+      "riesgo": "Nota 192 corregida solo en snapshot RIM; P6/overlay histórico conserva nota 194 y duplicación.",
+      "accion": "Fuente activa separada por Gn31:27 y snapshot inmutable, preservar P6/P8 histórico."
+    },
+    {
+      "id": "G4",
+      "riesgo": "Generador histórico serializa cuerpo completo sin modelo modal y aplica overrides antiguos, puede perder BES y enlaces.",
+      "accion": "Conservar rutas históricas aisladas, no acreditar generación semántica."
+    },
+    {
+      "id": "G5",
+      "riesgo": "CI principal filtra manifiesto RSV y usa build.py --check.",
+      "accion": "Añadir ruta manifiesto RIM y flujo aislado solo revisión; no publicación."
+    },
+    {
+      "id": "G6",
+      "riesgo": "README contiene estado histórico de RVR60 en Gn1–24.",
+      "accion": "Registrar como deuda documental transversal; no alterar sin aprobación de alcance."
+    }
+  ],
+  "invariantes": {
+    "fichas": 3,
+    "fuente": 598,
+    "maestro": 598,
+    "modales": 597,
+    "menciones_C": 4,
+    "referencias_academicas": 32,
+    "enlaces_biblicos": 4,
+    "asociaciones_bibliograficas": 18,
+    "fuentes_distintas": 11,
+    "relaciones": 6,
+    "figuras": 6,
+    "disparadores": 6,
+    "p6": 2,
+    "catalogo": 330,
+    "hom_menciones_pendiente": true
+  },
+  "publicacion": false
+}

@@ -289,3 +289,11 @@ Comparación acumulada desde ec3a39a: exclusivamente tres instrumentos en cada c
 ## RIM-06c — Apertura e inventario preliminar (2026-12-09)
 
 rim06c-plan.json. Inicio RIM06c.1 con lectura directa de ocho archivos relevantes. Override histórico de Kinnor/Ugab, Tof ausente; rutas históricas de build y registro y delegaciones RSV identificadas. Pendiente completar inventario, localizar fuente activa nota 192, cotejar precedentes y preparar propuestas. Sin cambios de generadores, sin regeneración ni publicación; HOM-MENCIONES preservado.
+
+## RIM-06c.1–2 — Inventario y cotejo documental (2026-12-09)
+
+Base pública dd65f00 coincide exactamente con los 989 archivos del manifiesto RSV y es ancestro de RIM. Candidato 0dafc43: 992 archivos, nueve modificaciones, tres altas WebP, cero eliminados; 980 restantes idénticos. Cuatro JSON BES intactos. Cinco metadatos divergen del manifiesto RSV, selectores todavía RSV. Override histórico de dos instrumentos, Tof ausente; nota activa corregida en Salario 192 frente a P6/overlay 194 histórico. Documentos rim06c1-inventario.json y rim06c2-cotejo.json; cierre documental, sin ejecutar.
+
+## RIM-06c.3 — Propuestas de adaptación (2026-12-09)
+
+rim06c3-propuestas.md: seis propuestas para aprobación, manifiesto aislado, selección segura y registro, override, fuente activa nota 192, índices/recursos/bibliografía y controles/CI. Sin cambios operativos ni publicación; RIM06c.4 pendiente aprobación. README histórico desactualizado registrado fuera de alcance; HOM-MENCIONES conservado.

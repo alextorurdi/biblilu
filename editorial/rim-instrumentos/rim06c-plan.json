@@ -1,24 +1,24 @@
 {
   "fase": "RIM-06c",
   "fecha": "2026-12-09",
-  "estado": "abierta_inventario_preliminar",
+  "estado": "RIM06c3_propuestas_pendientes_aprobacion",
   "base": "a50413ae8abe691189f8935bd56b91e65740b901",
   "objetivo": "Homogeneizar generadores y fuentes activas, reproducir el candidato certificado sin regeneración destructiva ni pérdida de decisiones.",
   "tareas": [
     {
       "id": "RIM-06c.1",
       "accion": "Inventario integral de generadores, overrides, nota 192, índice, bibliografía y rutas de construcción vigentes; precedentes RM/RO/RSV.",
-      "estado": "en_curso"
+      "estado": "cerrada"
     },
     {
       "id": "RIM-06c.2",
       "accion": "Cotejo de modelos, detección de discrepancias y riesgos de regresión; determinar la ruta activa y fuentes autorizadas.",
-      "estado": "pendiente"
+      "estado": "cerrada"
     },
     {
       "id": "RIM-06c.3",
       "accion": "Propuestas individuales de adaptación para aprobación.",
-      "estado": "pendiente"
+      "estado": "pendiente_aprobacion"
     },
     {
       "id": "RIM-06c.4",
@@ -85,6 +85,11 @@
     "catalogo": 330,
     "hom_menciones_pendiente": true
   },
-  "pendiente": "Localizar y verificar fuente activa de nota 192, recorrer dependencias restantes y comparar manifiestos y generadores RM/RO/RSV; no afirmar inventario completo ni adaptar hasta propuesta aprobada.",
-  "publicacion": false
+  "pendiente": "Aprobación explícita de RIM-06c.3.1–6; integración y pruebas en RIM06c.4.",
+  "publicacion": false,
+  "documentos": [
+    "editorial/rim-instrumentos/rim06c1-inventario.json",
+    "editorial/rim-instrumentos/rim06c2-cotejo.json",
+    "editorial/rim-instrumentos/rim06c3-propuestas.md"
+  ]
 }
