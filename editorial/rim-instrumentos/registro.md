@@ -185,3 +185,11 @@ rim05c-propuestas.md. Once fuentes y 18 asociaciones cotejadas individualmente c
 ## RIM-05c — Aprobación e integración (2026-12-09)
 
 El editor aprueba RIM-05c.1–4. Se integran exclusivamente las tres precisiones de Tof (HALOT, testimonios iconográficos y Ez 28:13), dos accesos complementarios Braun/Paz y las reservas documentales de rim05c-decisiones.json. Para Ez 28:13 se utiliza la redacción mostrada al editor, sin nombrar versiones castellanas no cotejadas; HALOT conserva cognados con reserva explícita. Riley 23–47 se conserva con corroboración por transcripción, no facsímil. Kinnor, Ugab y las once referencias APA se conservan; sin publicación. Pendiente cotejo independiente.
+
+## RIM-05c — Cierre definitivo (2026-12-09)
+
+Candidato 5559a33. Controles estáticos independientes satisfactorios: tres archivos operativos y dos editoriales, cero eliminaciones; tres sustituciones exactas en Tof, Kinnor/Ugab intactos; 330 IDs únicos, APA intacta, paridad JSON/HTML, dos registros y artículos bibliográficos modificados, 90 URL con paridad estática, 18/18 asociaciones recíprocas. Referencias y href Tof, escenas, BES, figuras y archivos históricos intactos. Certificado rim05c-control-final.json. Cero propuestas pendientes; se mantienen reservas de acceso, Riley sin facsímil y no sondeo individual de las 73 URL BDB. No nuevo Chromium. RIM-05c cerrada definitivamente. Main dd65f00 observado intacto; sin publicación.
+
+## RIM-05d — Apertura (2026-12-09)
+
+rim05d-inicio.json: inventario base de las tres fichas recuperado de RIM-05a; cuatro lotes de cotejo de referencias y menciones, distinción de concordancia, selección y excepciones, consolidación de 32 unidades y propuestas. No se ha realizado todavía nuevo cotejo individual de concordancia. Sin cambios operativos hasta aprobación; sin publicación.
