@@ -1,0 +1,84 @@
+{
+  "fase": "RSV-06c.4",
+  "estado": "cerrada_reproducibilidad_certificada",
+  "fecha": "2026-12-09",
+  "aprobaciones": [
+    "RSV-06c.3.1",
+    "RSV-06c.3.2",
+    "RSV-06c.3.3",
+    "RSV-06c.3.4",
+    "RSV-06c.3.5",
+    "RSV-06c.3.6"
+  ],
+  "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "commit_integracion": "6abb5f23950aefdefe32eb3df9a98ae0efe48401",
+  "commit_certificado": "097627228de900732cdd03772ef7ad7019ef0eca",
+  "ejecucion": 48282138349,
+  "trabajo": 148227212921,
+  "artefacto": 16273035743,
+  "resultado": "success",
+  "sha256_patch": "87d55292568e9c26e5b7727423cac6e97544e2d6e2b9250a4680a01a975172e2",
+  "resultados": {
+    "reconstrucciones": 2,
+    "archivos": 989,
+    "archivos_base": 953,
+    "modificados": 82,
+    "nuevos": 36,
+    "eliminados": 0,
+    "metadatos": 16,
+    "html": 681,
+    "nav_cambios": 0,
+    "nav_errores": 0,
+    "destinos_a_img": 21614,
+    "incidencias": 0,
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "catalogos": [
+      598,
+      598,
+      597
+    ],
+    "menciones": 206,
+    "referencias": 254,
+    "retornos": 265,
+    "p6": 112,
+    "asociaciones": 112,
+    "fuentes": 47,
+    "relaciones": 60,
+    "versiculos": 1533,
+    "escenas_verificadas_directamente": 34,
+    "notas_verificadas_directamente": 262,
+    "llamadas_notas_verificadas_directamente": 263,
+    "indices": {
+      "animales": 46,
+      "materiales": 27,
+      "objetos": 36
+    },
+    "negativos": {
+      "manifest": "rechazado y preservado",
+      "modified": "rechazado y preservado",
+      "extra": "rechazado y preservado",
+      "metadata": "rechazado y preservado"
+    },
+    "negativos_modos": [
+      "build.py",
+      "build.py --check"
+    ],
+    "registro_check_y_copia": true,
+    "js_syntax": true,
+    "diff_versionado_limpio": true
+  },
+  "incidencia_resuelta": {
+    "ejecucion": 48281846743,
+    "trabajo": 148226196192,
+    "causa": "Selector de versículos antiguo p.verse; la reconstrucción doble sí era correcta.",
+    "correccion": "Usar .verse-inline y cotejar IDs con JSON BES; fijar hash de parche.",
+    "commit": "097627228de900732cdd03772ef7ad7019ef0eca"
+  },
+  "alcance": "Reproducción certificada de snapshot por blobs, no nuevo generador semántico. Pruebas estáticas de destinos a[href] e img[src] relativos, navegación y preservación de archivos. Lectura directa de 34 escenas y metadatos BES. Pruebas funcionales de navegador en RSV-06d. Manifiesto de contenido congelado conserva estado nominal pendiente; certificación en este documento independiente para no cambiar el archivo controlado.",
+  "main_intacta": true,
+  "publicacion_autorizada": false,
+  "siguiente": "RSV-06d"
+}

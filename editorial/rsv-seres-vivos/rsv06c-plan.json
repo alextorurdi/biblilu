@@ -1,24 +1,28 @@
 {
   "fase": "RSV-06c",
-  "estado": "abierta_pendiente_diagnostico",
+  "estado": "cerrada_reproducibilidad_certificada",
   "base": "aef69409681b1b6455b58b8ae9753ed2991b58aa",
   "objetivo": "Reproducibilidad y paridad de generadores con RM/RO sin regeneración destructiva",
   "tareas": [
     {
       "id": "RSV-06c.1",
-      "accion": "Inventariar generadores, catálogos, dependencias, índices y búsqueda; contrastar RM/RO."
+      "accion": "Inventariar generadores, catálogos, dependencias, índices y búsqueda; contrastar RM/RO.",
+      "estado": "cerrada"
     },
     {
       "id": "RSV-06c.2",
-      "accion": "Cotejar tratamiento de body/text/modal_body/living_modal, canonical y remisiones; referencias, bibliografía y relaciones; identificar riesgos de duplicación de enlaces y pérdida P6."
+      "accion": "Cotejar tratamiento de body/text/modal_body/living_modal, canonical y remisiones; referencias, bibliografía y relaciones; identificar riesgos de duplicación de enlaces y pérdida P6.",
+      "estado": "cerrada"
     },
     {
       "id": "RSV-06c.3",
-      "accion": "Elaborar propuestas de adaptación para aprobación, con estrategia de preservación de HTML, recursos y BES."
+      "accion": "Elaborar propuestas de adaptación para aprobación, con estrategia de preservación de HTML, recursos y BES.",
+      "estado": "cerrada"
     },
     {
       "id": "RSV-06c.4",
-      "accion": "Integrar exclusivamente cambios aprobados, comprobar paridad en candidato aislado y cerrar si satisfactorio."
+      "accion": "Integrar exclusivamente cambios aprobados, comprobar paridad en candidato aislado y cerrar si satisfactorio.",
+      "estado": "cerrada"
     }
   ],
   "invariantes": {
@@ -36,5 +40,11 @@
     "fuentes": 47,
     "versiculos": 1533
   },
-  "criterio": "Plan preliminar de trabajo; no ejecutar regeneradores sobre candidato certificado ni publicar. Pruebas visuales en RSV-06d."
+  "criterio": "Plan preliminar de trabajo; no ejecutar regeneradores sobre candidato certificado ni publicar. Pruebas visuales en RSV-06d.",
+  "cierre": {
+    "fecha": "2026-12-09",
+    "documento": "rsv06c4-control-final.json",
+    "commit_certificado": "097627228de900732cdd03772ef7ad7019ef0eca",
+    "ejecucion": 48282138349
+  }
 }
