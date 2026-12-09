@@ -725,3 +725,7 @@ Aprobado por el usuario el cotejo [rsv06c2-cotejo.json](rsv06c2-cotejo.json), co
 ## RSV-06c.3 — Apertura
 
 Elaborar propuestas de adaptación del selector, reconstrucción aislada, protección de catálogos y HTML, metadatos BES, índices, búsqueda y controles de regresión, sin integrar hasta aprobación expresa. La reproducción de la edición certificada no equivale a regeneración semántica general desde datos fuente.
+
+## RSV-06c.3 — Propuestas para aprobación (2026-12-09)
+
+[rsv06c3-propuestas.md](rsv06c3-propuestas.md), commit 005be62f249eaed6878cf14b3ce87afaffb3245e. Se proponen seis decisiones: 1) manifiesto y reconstrucción aislada desde RO; 2) selector RSV y protección de docs divergente; 3) contrato de catálogos y constructor de registro independiente; 4) corrección de dos declaraciones obsoletas de RVR60 en el registro maestro; 5) preservación de índices, búsqueda, gráficos y retornos; 6) controles de reproducibilidad y flujo de certificación. Base pública ancestro confirmado 262826d; 953 a 989 archivos, 82 modificados, 36 nuevos, cero eliminados. No se modifican archivos operativos ni se ejecutan regeneradores. Pendiente aprobación explícita RSV-06c.3.1–6 antes de RSV-06c.4.
