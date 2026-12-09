@@ -1,6 +1,6 @@
 {
   "fase": "RIM-07",
-  "estado": "RIM07d_autorizada_pendiente_verificacion_publica",
+  "estado": "RIM07d_publicada_verificacion_integral_en_curso",
   "fecha": "2026-12-09",
   "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
   "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
@@ -53,12 +53,14 @@
     {
       "id": "RIM-07d",
       "objetivo": "Solo tras autorización: comprobar base main, integrar candidato, verificar despliegue público y registrar cierre definitivo.",
-      "estado": "autorizada_en_ejecucion",
+      "estado": "publicada_verificacion_integral_en_curso",
       "autorizacion": {
         "fecha": "2026-12-09",
         "texto": "Autorizo la publicación definitiva de Instrumentos musicales. Ejecuta RIM-07d, verifica el despliegue público y, si todos los controles son satisfactorios, registra el cierre definitivo de RIM."
       },
-      "workflow": ".github/workflows/rim07-publico.yml"
+      "workflow": ".github/workflows/rim07-publico.yml",
+      "integracion": "bfb38f1463554b9d676fc439bb443a9119e03887",
+      "control_provisional": "rim07d-control-provisional.json"
     }
   ],
   "control_apertura": {
@@ -74,5 +76,6 @@
     "No publicar sin autorización explícita.",
     "HOM-MENCIONES pendiente tras RIM."
   ],
-  "publicacion_autorizada": true
+  "publicacion_autorizada": true,
+  "publicacion_realizada": true
 }
