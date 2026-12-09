@@ -317,3 +317,7 @@ Ejecución 48344021446, trabajo 148446009709, artefacto 16305121845: success. Do
 ## RIM-06d — Apertura (2026-12-09)
 
 Plan rim06d-plan.json. Controles técnicos, visuales, funcionales y regresión de 155 modales anteriores, seis disparadores reales RIM en tres anchuras, seis figuras, rutas y bibliografía. Sin publicación; pruebas de navegador pendientes.
+
+## RIM-06d — Preparación de controles ejecutables (2026-12-09)
+
+Comprobador específico y workflow de solo lectura integrados, basados en RSV-06d. Tres anchuras, seis disparadores reales por anchura, tres fichas y seis figuras, rutas y bibliografía, regresión 155 modales anteriores y comparación estática de 594 modales no RIM. Pruebas pendientes de ejecución/cotejo; no se modifica contenido.

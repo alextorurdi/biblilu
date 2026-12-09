@@ -1,6 +1,6 @@
 {
   "fase": "RIM-06d",
-  "estado": "abierta_controles_preparados",
+  "estado": "abierta_controles_CI_preparados",
   "fecha": "2026-12-09",
   "base": "a0089449c7cd156cfdb5d0b56a1125ccb8165452",
   "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
@@ -17,5 +17,10 @@
     "No tocar contenido sin propuesta si hay defecto editorial; corregir comprobador si es error de prueba.",
     "Sin sondeos externos ni publicación; cierre tras evidencias satisfactorias."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "scripts": [
+    "scripts/check_rim06d.py",
+    ".github/workflows/rim06d-control.yml"
+  ],
+  "base_cierre_rim06c": "cde338a786971ae5d61b829adb6f44aea2581370"
 }
