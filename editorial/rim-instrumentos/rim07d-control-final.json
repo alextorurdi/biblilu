@@ -1,0 +1,124 @@
+{
+  "fase": "RIM-07d",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_publicada_verificada",
+  "autorizada": true,
+  "integracion": "bfb38f1463554b9d676fc439bb443a9119e03887",
+  "candidato": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
+  "base": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "sha256_patch": "ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3",
+  "main": {
+    "docs_identicos": 992,
+    "metadatos_identicos": 17
+  },
+  "publico": {
+    "url": "https://alextorurdi.github.io/biblilu/",
+    "ejecucion": 48347778024,
+    "trabajo": 148459553224,
+    "artefacto": 16305904426,
+    "digest": "sha256:b10b4ff516c6f5228136406588fe19c17e5ee1d2fe15f3b781fd1547359e2522",
+    "resultado": "success",
+    "recursos_identicos": 52,
+    "delta_completo": 12,
+    "escenas": 34,
+    "intentos": 3
+  },
+  "reconstruccion_main": {
+    "ejecucion": 48347777922,
+    "trabajo": 148459553112,
+    "resultado": "success"
+  },
+  "incidencias": [
+    {
+      "ejecucion": 48347778145,
+      "trabajo": 148459555134,
+      "resultado": "failure",
+      "causa": "Verificador histórico exigía snapshot RSV de 989 archivos; divergencias exactamente las 9 modificaciones y 3 altas de RIM.",
+      "correccion": "3edc27d57d9e8fae7db616887505e8000402e44c",
+      "nueva_ejecucion": 48348058418,
+      "estado": "resuelta_validada",
+      "validacion": 48348501986
+    }
+  ],
+  "controles_integrales": {
+    "publico_http": {
+      "ejecucion": 48348058418,
+      "trabajo": 148460579408,
+      "artefacto": 16306527210,
+      "resultado": "success",
+      "archivos_publicos": 991,
+      "html": 681,
+      "coincidencias": 991,
+      "errores": 0,
+      "exclusion": ".nojekyll (archivo de configuración no público)"
+    },
+    "reconstruccion": {
+      "ejecucion": 48348058520,
+      "trabajo": 148460579700,
+      "resultado": "success"
+    },
+    "publico_browser": {
+      "ejecucion": 48348058418,
+      "resultado": "failure",
+      "causa": "popup.url todavía vacío antes de navegación real; asset esperado confirmado por HTTP",
+      "correccion": "acf9e1a3bbb0209dbb487bc799891cd8e8318c4a",
+      "workflow": "fa17b0c3fe37dae157f2a74db430794ee96b161b",
+      "nueva_ejecucion": 48348501986,
+      "estado": "resuelta_validada",
+      "validacion": 48348501986,
+      "resultado_final": "success"
+    }
+  },
+  "hom_menciones_pendiente": true,
+  "cierre_definitivo": true,
+  "fecha_cierre": "2026-12-09",
+  "incidencias_bloqueantes": 0,
+  "resultado": "success",
+  "publicacion_realizada": true,
+  "publicacion_verificada": true,
+  "verificacion_final": {
+    "ejecucion": 48348501986,
+    "trabajo": 148462173716,
+    "commit": "fa17b0c3fe37dae157f2a74db430794ee96b161b",
+    "artefacto": 16308420640,
+    "digest": "sha256:93eb95918b2df7e0c0d743f1455f136a89d5ede1b85c23cc358b5f55a819fbca",
+    "resultado": "success",
+    "fuente_pages": {
+      "branch": "main",
+      "path": "/docs"
+    },
+    "archivos_publicos": 991,
+    "coincidencias": 991,
+    "html": 681,
+    "exclusion": ".nojekyll",
+    "errores_http": 0,
+    "navegador": [
+      {
+        "width": 390,
+        "fichas": 3,
+        "figuras": 6,
+        "busquedas": 8,
+        "disparadores_texto": 2,
+        "disparadores_nota": 4,
+        "errores_js": 0,
+        "errores_http": 0
+      },
+      {
+        "width": 1280,
+        "fichas": 3,
+        "figuras": 6,
+        "busquedas": 8,
+        "disparadores_texto": 2,
+        "disparadores_nota": 4,
+        "errores_js": 0,
+        "errores_http": 0
+      }
+    ]
+  },
+  "alcance_y_reservas": [
+    "Controles Chromium automatizados; no auditoría WCAG completa ni inspección humana individual de capturas.",
+    "769 destinos externos no sondeados y reservas documentales RIM05f vigentes.",
+    "Avisos de obsolescencia Node.js de GitHub Actions no bloqueantes; mantenimiento futuro.",
+    "HOM-MENCIONES es actuación posterior independiente."
+  ]
+}
