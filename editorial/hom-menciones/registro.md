@@ -7,3 +7,7 @@ Base pública RIM cerrada 3e6be65; rama revision-hom-menciones. Acuerdo opción 
 ## HOM-00 — Cierre definitivo (2026-12-09)
 
 Aprobación expresa HOM-00.1–7 íntegra; plan y criterios cerrados, sin propuestas pendientes. Se abre HOM-01 para matriz unificada y cotejo individual de 156 registros. Criterios E/R/C/A/X/D y conservación íntegra del contenido aprobado. Sin publicación.
+
+## HOM-01a/b — Matriz base y cotejo documental (2026-12-09)
+
+Matriz hom01-matriz-base.json: unión de 156 registros y 861 parejas ficha–versículo (RT 234, RM 151, RO 218, RSV 258), más 16 referencias históricas complejas y 87 extragenésicas separadas. Sin clasificación E/R/C/D automática ni cambios operativos. HOM01b: script check_hom01.py y workflow hom01-control.yml de solo lectura, ejecución 48352297905 sobre 41989cb. Coteja 156 HTML por blob, 34 escenas, BES, notas, retornos y fuente OSHB/WLC fijada al commit 6a5db284c715c18b239422e57bb89684e6a19f00 y blob dcc8be362134981d3054e9b64d3a465d08492a33 (Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb; CC BY 4.0 para lemas/morfología). Coincidencias candidatas no equivalen a menciones; validación semántica y concordancias individuales pendientes.
