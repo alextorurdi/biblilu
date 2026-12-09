@@ -609,3 +609,12 @@ rsv06-inventario.json y rsv06-plan.json. 46 fichas y 46 modales existentes, 597 
 ## RSV-06a — Cotejo individual y propuestas
 
 [rsv06a-propuestas.md](rsv06a-propuestas.md), commit 98a0f440aad62484eba79b2e7ad2127001b02169. 46 modales cotejados con inventario y fichas HTML, 36 principales y 10 remisiones a ocho destinos. Coincidencia exacta de los cuerpos modales con inventario, 30 introducciones coincidentes tras normalizar espacios/asteriscos y 16 discrepantes (7 principales y 9 remisiones). Los 36 principales conservan apartados Markdown históricos y 31 títulos incluyen asteriscos literales. Propuestas RSV-06a.1–6: modelo living_modal, nombres y calificadores, transliteraciones, introducciones, remisiones y preservación de invariantes; matriz y texto propuesto individual de los 46. Conservar IDs y rutas, resolver fuente/maestro y paridad en RSV-06b–c, comprobación visual en RSV-06d. Pendiente aprobación explícita. Solo documentación, sin integración ni publicación.
+
+
+## RSV-06a — Aprobación, integración y cierre
+
+Aprobadas expresamente RSV-06a.1–6. Integración del modelo living_modal y contenido en 82c74203; títulos HTML y ajustes de Burro, Carnero, Cordero y Vaca en 747afd1c, c9577999, 55f385f7 y 34b667cb. Candidato 34b667cba69dfddfcec9d29cb6dd9428bb64af61. rsv06a-control.json: 46 modales y encabezados/títulos HTML comprobados individualmente; 36 fichas y 10 remisiones a ocho destinos, 551 otras entradas de modales intactas, menciones preservadas, paridad de app.js raíz/docs, sin incidencias estáticas detectadas. Conservados IDs, rutas, escenas, bibliografía y gráficos. Cierre definitivo de RSV-06a dentro de su alcance; pruebas de ejecución y visuales pendientes de RSV-06d y paridad generadores/índice de RSV-06c. Sin publicación.
+
+## RSV-06b — Apertura e inventario inicial
+
+rsv06b-inventario.json. 46 fichas cotejadas entre fuente, registro maestro y catálogo modal. 5 nombres fuente y 5 nombres registro divergentes, 46 modelos fuente pendientes. 35 títulos fuente y 35 títulos registro divergentes; menciones y relaciones inventariadas individualmente. Conciliar con decisiones RSV-05, cambios externos limitados a Arena/Rocío autorizados, preservar otras categorías. Sin integración adicional ni publicación.
