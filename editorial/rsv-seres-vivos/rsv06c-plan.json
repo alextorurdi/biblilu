@@ -1,0 +1,40 @@
+{
+  "fase": "RSV-06c",
+  "estado": "abierta_pendiente_diagnostico",
+  "base": "aef69409681b1b6455b58b8ae9753ed2991b58aa",
+  "objetivo": "Reproducibilidad y paridad de generadores con RM/RO sin regeneración destructiva",
+  "tareas": [
+    {
+      "id": "RSV-06c.1",
+      "accion": "Inventariar generadores, catálogos, dependencias, índices y búsqueda; contrastar RM/RO."
+    },
+    {
+      "id": "RSV-06c.2",
+      "accion": "Cotejar tratamiento de body/text/modal_body/living_modal, canonical y remisiones; referencias, bibliografía y relaciones; identificar riesgos de duplicación de enlaces y pérdida P6."
+    },
+    {
+      "id": "RSV-06c.3",
+      "accion": "Elaborar propuestas de adaptación para aprobación, con estrategia de preservación de HTML, recursos y BES."
+    },
+    {
+      "id": "RSV-06c.4",
+      "accion": "Integrar exclusivamente cambios aprobados, comprobar paridad en candidato aislado y cerrar si satisfactorio."
+    }
+  ],
+  "invariantes": {
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "modales": 46,
+    "menciones": 206,
+    "notas": 28,
+    "contextuales": 31,
+    "relaciones": 60,
+    "retornos": 265,
+    "p6": 112,
+    "asociaciones": 112,
+    "fuentes": 47,
+    "versiculos": 1533
+  },
+  "criterio": "Plan preliminar de trabajo; no ejecutar regeneradores sobre candidato certificado ni publicar. Pruebas visuales en RSV-06d."
+}
