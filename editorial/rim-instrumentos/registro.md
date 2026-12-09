@@ -81,3 +81,7 @@ Aprobadas RIM-03a.1–3 y cuatro asociaciones bibliográficas. Integración en 8
 ## RIM-03b — Apertura (2026-12-09)
 
 Tof: cotejar Gn 31:27 BES y hebreo, referencias, identificación organológica, ejecución, testimonios arqueológicos, contexto de género, simbolismo, tōf/tuppîm y seis fuentes ya catalogadas. Redacciones y nuevas asociaciones requerirán aprobación expresa. Sin cambios en ficha hasta aprobación.
+
+## RIM-03b — Propuestas académicas de Tof (2026-12-09)
+
+rim03b-propuestas.md: RIM-03b.1 concordancia BES y 17 ocurrencias en 16 versículos según WLC; conservar 14 referencias, añadir Is 30:32 y Ez 28:13 como referencia discutida. RIM-03b.2 membranófono, materiales, ejecución, figurillas de Edad del Hierro y cautela sobre exclusividad femenina. RIM-03b.3 simbolismo, etimología y nueve asociaciones propuestas (seis existentes, Burgh reutilizado, Koitabashi 1993 y Lee 2021 nuevos). Cotejo BDB y Burgh en HTML, Riley mediante transcripción, Lee sección pertinente; Braun/Paz parcial, Meyers/Koitabashi resumen, HALOT acceso limitado e indexado, conservar reservas. No modificar Tof, nota 192, escenas, catálogo ni publicación hasta aprobación.
