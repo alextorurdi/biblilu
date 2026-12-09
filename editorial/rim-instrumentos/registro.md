@@ -331,3 +331,11 @@ Ejecución 48345088621: cinco trabajos success, 992 archivos, 17 metadatos, 2164
 ## RIM-07 — Apertura (2026-12-09)
 
 RIM07a iniciada con relectura independiente de árbol y manifiesto: 992 rutas y 17 metadatos exactos; base pública dd65f00 intacta. Plan rim07-plan.json, consolidación integral y prepublicación pendientes; autorización explícita requerida. HOM-MENCIONES conservado.
+
+## RIM-07a — Consolidación definitiva (2026-12-09)
+
+Candidato c1b15f8, HEAD 147cf19, base RSV dd65f00. Relectura de matrices de tres fichas y paridad fuente/maestro/modal, 32 unidades académicas, cuatro menciones C, 18 asociaciones, seis relaciones y figuras; 992 archivos y 17 metadatos exactos. 34 escenas cotejadas por blobs y certificados; 33 idénticas a RSV, Salario solo cambia nota 192 exacta a fuente activa, cuatro JSON BES idénticos. Dos disparadores texto y cuatro nota verificados directamente. Cierre RIM07a y manifiesto editorial RIM07. Sin publicación.
+
+## RIM-07b — Inicio de prepublicación (2026-12-09)
+
+Comprobador independiente y workflow de solo lectura sobre rama RIM: reconstrucción, barrido directo de 34 escenas, notas, destinos HTML/CSS/JS/recursos, paridad manifiestos, base main, regresión estática y Chromium 390. Pendiente resultado. Sin autorización ni publicación.

@@ -1,6 +1,6 @@
 {
   "fase": "RIM-07",
-  "estado": "abierta_RIM07a",
+  "estado": "abierta_RIM07b_controles_preparados",
   "fecha": "2026-12-09",
   "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
   "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
@@ -10,12 +10,15 @@
     {
       "id": "RIM-07a",
       "objetivo": "Consolidar candidato y verificar matrices, delta, cobertura de 34 escenas, cuatro fuentes BES, nota 192, excepciones y decisiones aprobadas.",
-      "estado": "en_curso"
+      "estado": "cerrada",
+      "control": "rim07a-control.json"
     },
     {
       "id": "RIM-07b",
       "objetivo": "Controles de prepublicación independientes: reconstrucción, inventario de destinos incluidos scripts/CSS/recursos, regresiones, evidencias Chromium y metadatos de publicación.",
-      "estado": "pendiente"
+      "estado": "en_curso",
+      "script": "scripts/check_rim07.py",
+      "workflow": ".github/workflows/rim07-control.yml"
     },
     {
       "id": "RIM-07c",
