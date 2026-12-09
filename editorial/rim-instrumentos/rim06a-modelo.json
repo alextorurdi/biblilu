@@ -1,0 +1,148 @@
+{
+  "fase": "RIM-06a",
+  "fecha": "2026-12-09",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "8760633104edb1bdffa4fd347487aabdfeeb836f",
+  "comparacion": {
+    "RM": {
+      "fichas": 27,
+      "estructura": "material_modal",
+      "parrafos": {
+        "1": 22,
+        "2": 5
+      },
+      "paridad_fuente_modal": 27
+    },
+    "RO": {
+      "fichas": 36,
+      "estructura": "object_modal",
+      "parrafos": {
+        "1": 35,
+        "2": 1
+      },
+      "paridad_fuente_modal": 36
+    },
+    "RSV": {
+      "fichas": 46,
+      "estructura": "living_modal",
+      "parrafos": {
+        "1": 17,
+        "2": 24,
+        "3": 5
+      },
+      "remisiones": 10,
+      "paridad_fuente_modal": 46,
+      "nota": "Las diez remisiones incluyen «Ver …» en body/modal_body y referral separado en objeto; no es discrepancia."
+    },
+    "total": 109
+  },
+  "campo_propuesto": "instrument_modal",
+  "categoria": "Instrumentos musicales",
+  "modales": {
+    "instrumentos/kinnor": {
+      "name": "Kinnor",
+      "transliteration": "kinnôr",
+      "canonical": "instrumentos/kinnor",
+      "paragraphs": [
+        "Instrumento musical de cuerda utilizado en el antiguo Israel y en otras culturas del Oriente Próximo. Generalmente identificado como una lira, la BES 2026 lo traduce como «arpa» en Génesis 4:21. Se utilizaba en celebraciones, actividades cortesanas, acompañamiento del canto y manifestaciones de alabanza religiosa."
+      ]
+    },
+    "instrumentos/tof": {
+      "name": "Tof",
+      "transliteration": "tōf",
+      "canonical": "instrumentos/tof",
+      "paragraphs": [
+        "Instrumento musical de percusión utilizado en el antiguo Israel y en otras culturas del Oriente Próximo. Generalmente identificado como un tambor de marco, aparece en la Biblia asociado a celebraciones, danzas, victorias militares y expresiones de alabanza religiosa. En Génesis 31:27, el término hebreo se incluye en la expresión «cantos y música» de la BES 2026."
+      ]
+    },
+    "instrumentos/ugab": {
+      "name": "Ugab",
+      "transliteration": "ʿûḡāḇ",
+      "canonical": "instrumentos/ugab",
+      "paragraphs": [
+        "Instrumento musical del antiguo Israel, interpretado generalmente como un instrumento de viento. La BES 2026 lo traduce como «flauta» en Génesis 4:21, aunque no se conoce con certeza su forma original. Los textos bíblicos lo asocian tanto a la alegría y la alabanza como al duelo."
+      ]
+    }
+  },
+  "diagnostico": [
+    {
+      "id": "instrumentos/kinnor",
+      "titulo_anterior": "Kinnor (kinnôr)",
+      "categoria_anterior": "Instrumentos musicales",
+      "caracteres_anteriores": 2605,
+      "caracteres_propuestos": 315,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 4:21",
+        "Gn 31:27"
+      ]
+    },
+    {
+      "id": "instrumentos/tof",
+      "titulo_anterior": "Tof",
+      "categoria_anterior": "Instrumentos Musicales",
+      "caracteres_anteriores": 3401,
+      "caracteres_propuestos": 364,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 31:27"
+      ]
+    },
+    {
+      "id": "instrumentos/ugab",
+      "titulo_anterior": "Ugab (ʿûḡāḇ)",
+      "categoria_anterior": "Instrumentos musicales",
+      "caracteres_anteriores": 2198,
+      "caracteres_propuestos": 280,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 4:21"
+      ]
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "RIM-06a.1",
+      "decision": "Modelo instrument_modal con name, transliteration, canonical y paragraphs; modal_body en fuente, body breve en recurso modal, cuerpo académico íntegro en fuente. Categoría Instrumentos musicales, nombre principal y transliteración en segunda línea cursiva; enlace Abrir la ficha completa ↗. Sin figuras, apartados, bibliografía, notas, remisiones ni contadores nuevos."
+    },
+    {
+      "id": "RIM-06a.2",
+      "decision": "Kinnor: reproducir literalmente introducción HTML aprobada, kinnôr, canonical propio."
+    },
+    {
+      "id": "RIM-06a.3",
+      "decision": "Tof: reproducir literalmente introducción HTML aprobada, tōf, canonical propio; normalizar mayúsculas de categoría y título estructurado Tof (tōf) durante RIM06b."
+    },
+    {
+      "id": "RIM-06a.4",
+      "decision": "Ugab: reproducir literalmente introducción HTML aprobada, ʿûḡāḇ, canonical propio."
+    },
+    {
+      "id": "RIM-06a.5",
+      "decision": "Adaptar exclusivamente rama instrumentos del renderizador y estilo del título secundario; preservar fallback, cierre, Escape, foco, navegación y otras categorías. JS fuente/publicado idénticos; CSS aplicar selector puntual en cada archivo sin sobrescribir reglas PA09b exclusivas de docs. Integrar datos en RIM06b y generadores en RIM06c; RIM06d probar seis disparadores reales en tres anchos, teclado, retorno de foco, enlace canónico y regresiones RM/RO/RSV/RT."
+    }
+  ],
+  "controles_previstos": {
+    "fuente": 598,
+    "maestro": 598,
+    "modal": 597,
+    "modales_rim": 3,
+    "referencias": 32,
+    "menciones_C": 4,
+    "figuras": 6,
+    "asociaciones_bibliograficas": 18,
+    "disparadores_texto": 2,
+    "disparadores_nota": 4,
+    "ancho_px": [
+      320,
+      390,
+      1280
+    ]
+  },
+  "reservas": [
+    "assets/style.css y docs/assets/style.css no son idénticos: el segundo conserva reglas PA-09b de notas; no copiar un archivo entero sobre el otro.",
+    "No se ha ejecutado Chromium ni se han generado capturas de los nuevos modales; propuestas solamente.",
+    "HOM-MENCIONES pendiente tras RIM, no intervenir en otros apéndices."
+  ],
+  "publicacion": false
+}

@@ -225,3 +225,7 @@ rim05f-control-final.json. Candidato cb2be58. Nuevo barrido directo de 34 escena
 ## RIM-06 — Apertura y diagnóstico inicial (2026-12-09)
 
 rim06-inicio.json. RIM06a iniciada con relectura de fuente, maestro, modal y tres fichas HTML: cuerpos antiguos de 2605/3401/2198 caracteres con igualdad fuente-modal; título Tof sin transliteración en datos; override Tof ausente; menciones 8/0/4 frente a 2/1/1 aprobadas. Subfases a–d para modales, sincronización, generadores y pruebas. Sin cambios operativos nuevos hasta aprobación de las propuestas, sin publicación.
+
+## RIM-06a — Cotejo de modales y propuestas (2026-12-09)
+
+rim06a-modelo.json y rim06a-propuestas.md. Cotejo de 109 modales estructurados RM/RO/RSV, paridad body/modal_body, diez remisiones RSV preservadas. Tres introducciones extraídas literalmente de HTML sin figuras: 315/364/280 caracteres frente a 2605/3401/2198; cinco encabezados históricos por modal. Se propone instrument_modal equivalente a RM/RO, tres títulos/transliteraciones y enlaces propios, categoría Instrumentos musicales; Tof normalización de título/categoría. JS idéntico, CSS no (PA09b exclusivo docs), no sobrescribir. Cinco decisiones pendientes de aprobación. RIM06b/c integración y generadores, RIM06d pruebas. Sin cambios operativos ni publicación; HOM-MENCIONES pendiente.
