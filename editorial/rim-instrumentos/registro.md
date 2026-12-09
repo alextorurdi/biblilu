@@ -301,3 +301,7 @@ rim06c3-propuestas.md: seis propuestas para aprobación, manifiesto aislado, sel
 ## RIM-06c.3 — Aprobación y apertura RIM-06c.4 (2026-12-09)
 
 El editor aprueba RIM-06c.3.1–6. Integrados override de tres instrumentos y registro activo Gn 31:27, nota 192, sin modificar HTML ni BES. Figura principal por instrumento en images y referencia explícita al manifiesto gráfico de seis figuras. Cierre de propuestas; RIM06c.4 en curso, sin publicación.
+
+## RIM-06c.4 — Integración técnica (2026-12-09)
+
+Candidato de contenido c1b15f8 congelado, base RSV dd65f00. Manifiesto 992 rutas, 9 modificaciones/3 altas/0 bajas, 17 metadatos. Constructor y registro con prioridad RIM y bloqueo sin manifiesto; reconstrucción en worktree y controles independientes, workflow RIM de solo lectura y filtro principal. Pendiente ejecución y certificación; sin publicación.

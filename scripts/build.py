@@ -4,6 +4,16 @@ if __name__ == '__main__':
  import sys
  from pathlib import Path as _Path
  _root_rsv=_Path(__file__).resolve().parents[1]
+ _rim_manifest=_root_rsv/'editorial/rim-instrumentos/rim06c-candidato.json'
+ _rim_plan=_root_rsv/'editorial/rim-instrumentos/rim06c-plan.json'
+ if _rim_manifest.exists() or _rim_manifest.is_symlink():
+  if sys.argv[1:] not in ([],['--check']):
+   raise SystemExit('RIM: usar build.py [--check]; modos históricos solo en snapshots aislados.')
+  from stage_genesis_rim import main as _regenerate_rim
+  _regenerate_rim(check='--check' in sys.argv[1:],restore='--check' not in sys.argv[1:])
+  raise SystemExit(0)
+ if _rim_plan.exists() or _rim_plan.is_symlink():
+  raise SystemExit('RIM: manifiesto consolidado ausente; regeneración bloqueada.')
  _rsv_manifest=_root_rsv/'editorial/rsv-seres-vivos/rsv06c-candidato.json'
  _rsv_plan=_root_rsv/'editorial/rsv-seres-vivos/rsv06c-plan.json'
  if _rsv_manifest.exists() or _rsv_manifest.is_symlink():

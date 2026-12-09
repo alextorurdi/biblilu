@@ -7,6 +7,13 @@ import {spawnSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 import {dirname,resolve} from "node:path";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+if(existsSync(resolve(ROOT,"editorial/rim-instrumentos/rim06c-candidato.json"))){
+  const args=process.argv.slice(2);
+  if(args.length>1 || (args.length===1 && args[0]!=="--check")) throw new Error("RIM: argumentos no admitidos");
+  const r=spawnSync("python3",[resolve(ROOT,"scripts/stage_genesis_rim.py"),"--registry",...args],{stdio:"inherit"});
+  process.exit(r.status??1);
+}
+if(existsSync(resolve(ROOT,"editorial/rim-instrumentos/rim06c-plan.json"))) throw new Error("RIM: falta manifiesto, generación bloqueada");
 if(existsSync(resolve(ROOT,"editorial/rsv-seres-vivos/rsv06c-candidato.json"))){
   const args=process.argv.slice(2);
   if(args.length>1 || (args.length===1 && args[0]!=="--check")) throw new Error("RSV: argumentos no admitidos");
