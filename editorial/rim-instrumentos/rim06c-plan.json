@@ -1,7 +1,7 @@
 {
   "fase": "RIM-06c",
   "fecha": "2026-12-09",
-  "estado": "RIM06c4_integrada_pendiente_certificacion",
+  "estado": "cerrada_reproducibilidad_certificada",
   "base": "a50413ae8abe691189f8935bd56b91e65740b901",
   "objetivo": "Homogeneizar generadores y fuentes activas, reproducir el candidato certificado sin regeneración destructiva ni pérdida de decisiones.",
   "tareas": [
@@ -23,7 +23,7 @@
     {
       "id": "RIM-06c.4",
       "accion": "Integración aprobada y pruebas de reproducibilidad en candidato aislado.",
-      "estado": "en_curso"
+      "estado": "cerrada"
     }
   ],
   "hallazgos_preliminares": [
@@ -85,7 +85,7 @@
     "catalogo": 330,
     "hom_menciones_pendiente": true
   },
-  "pendiente": "Ejecutar workflow de reproducibilidad y controles independientes; fijar hash SHA-256 del parche y certificar solo tras éxito.",
+  "pendiente": null,
   "publicacion": false,
   "documentos": [
     "editorial/rim-instrumentos/rim06c1-inventario.json",
@@ -103,8 +103,14 @@
   "ejecucion": {
     "id": 48344021446,
     "commit": "e6ffe897d13dacce1c1db375c9cbcc194283fda7",
-    "estado_observado": "in_progress",
-    "conclusion": null,
+    "estado_observado": "completed",
+    "conclusion": "success",
     "url": "https://github.com/alextorurdi/biblilu/actions/runs/48344021446"
+  },
+  "cierre": {
+    "fecha": "2026-12-09",
+    "documento": "rim06c4-control-final.json",
+    "ejecucion": 48344021446,
+    "commit_probado": "e6ffe897d13dacce1c1db375c9cbcc194283fda7"
   }
 }

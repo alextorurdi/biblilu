@@ -309,3 +309,11 @@ Candidato de contenido c1b15f8 congelado, base RSV dd65f00. Manifiesto 992 rutas
 ## RIM-06c.4 — Control provisional y ejecución CI (2026-12-09)
 
 Ejecución 48344021446 sobre e6ffe89 iniciada; estado observado in_progress. Relectura independiente confirma inventario 992, 17 metadatos exactos, tres overrides en paridad, nota activa y cambio único de nota 192 en Salario, selectores prioritarios y cuatro fuentes BES. Main dd65f00 intacta. Certificación y cierre pendientes de resultados de ejecución y hash SHA-256 del parche; sin publicación.
+
+## RIM-06c.4 — Certificación y cierre definitivo RIM-06c (2026-12-09)
+
+Ejecución 48344021446, trabajo 148446009709, artefacto 16305121845: success. Dos reconstrucciones idénticas 992 archivos, hash ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3, 17 metadatos, 9 modificaciones/3 altas/0 bajas. 681 HTML, 21644 destinos, 1533 versículos, NAV-01 0 errores/0 cambios, cinco negativos rechazados sin sobrescritura, registro y JS correctos, diff limpio. Reconstrucción encadenada RT/RM/RO/RSV. Huella fijada en manifiesto y nueva comprobación automática; cierre RIM06c.4 y RIM06c sobre ejecución exitosa. Sin publicación.
+
+## RIM-06d — Apertura (2026-12-09)
+
+Plan rim06d-plan.json. Controles técnicos, visuales, funcionales y regresión de 155 modales anteriores, seis disparadores reales RIM en tres anchuras, seis figuras, rutas y bibliografía. Sin publicación; pruebas de navegador pendientes.
