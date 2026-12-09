@@ -1,0 +1,37 @@
+{
+  "fase": "RSV-06b.2",
+  "estado": "cierre_definitivo",
+  "base": "0de8cdf18cb85276bb81d931568129d401dfbfd0",
+  "candidato": "66794500667b7bee3a8c7da88aaae0d6683ecc2e",
+  "aprobaciones": [
+    "RSV-06b.2.1",
+    "RSV-06b.2.2",
+    "RSV-06b.2.3",
+    "RSV-06b.2.4",
+    "RSV-06b.2.5"
+  ],
+  "controles": {
+    "fichas_fuente_y_registro": 46,
+    "paridad_individual": 46,
+    "modelos_fuente_iguales_catalogo": 46,
+    "body_text_intactos": 46,
+    "menciones_y_rutas_intactas": 46,
+    "otros_registros_fuente_intactos": 552,
+    "otros_registros_maestro_intactos": 552,
+    "metadatos_raiz_maestro_intactos": true,
+    "blob_catalogo_intacto": true,
+    "ids_orden_preservado": true,
+    "fuente": 598,
+    "registro": 598,
+    "modales": 597,
+    "transliteraciones_no_vacias": 45,
+    "excepcion_historica": "tribus/amorreo",
+    "incidencias_detectadas": 0
+  },
+  "verificacion": "Relectura independiente de candidato persistido, comparación exacta contra base y matriz aprobada; diff limitado a los dos JSON y acta de integración.",
+  "limites": [
+    "No se ejecutó el generador ni pruebas visuales; RSV-06c/d.",
+    "Cuerpos extensos body/text aún históricos; RSV-06b.3.",
+    "En scripts/build.py el catálogo modal se genera desde body y una selección contextual de Génesis 1–3 aún busca el nombre antiguo del árbol; resolver explícitamente en RSV-06c, no regenerar ahora."
+  ]
+}

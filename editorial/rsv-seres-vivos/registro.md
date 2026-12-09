@@ -623,3 +623,12 @@ rsv06b-inventario.json. 46 fichas cotejadas entre fuente, registro maestro y cat
 ## RSV-06b.2 — Cotejo individual y propuestas
 
 Base 954025656869e33ae52de395a5bfc3606d5e7576. rsv06b2-matriz.json y rsv06b2-propuestas.md. 46 registros cotejados por ID; 5 nombres y 35 títulos divergentes en fuente y maestro, 31 títulos con asteriscos, 46 modelos fuente ausentes, 46 modelos modales idénticos al aprobado. 45 transliteraciones no vacías, un calificador, diez remisiones y ocho destinos con rutas y remisiones entrantes concordantes. Diferencia 598/597 explicada por redirección histórica tribus/amorreo a tribus/amorreos conforme RT-06; conservar. Propuestas RSV-06b.2.1–5: nombres, títulos y transliteraciones, modelo fuente separado del cuerpo académico, identidad/remisiones/búsqueda y control transversal. Sin cambios en datos, fichas, modales ni generadores; pendiente aprobación explícita. No publicación.
+
+
+## RSV-06b.2 — Aprobación, integración y cierre definitivo
+
+Aprobadas RSV-06b.2.1–5. Candidato 66794500667b7bee3a8c7da88aaae0d6683ecc2e. Integración de cinco nombres y 35 títulos en fuente y maestro, 46 modelos fuente y campos de transliteración, un calificador. Relectura independiente: 46/46 registros coincidentes con matriz, 46 cuerpos body/text y menciones preservados, 552 registros ajenos intactos en cada archivo, 598/598/597, catálogo modal idéntico por blob, rutas e IDs intactos. Excepción Amorreo preservada. rsv06b2-control.json. Cero incidencias detectadas en alcance de la subfase. Generador y pruebas visuales pendientes RSV-06c/d; sin publicación.
+
+## RSV-06b.3 — Apertura y diagnóstico inicial
+
+rsv06b3-inventario.json: 46 cuerpos históricos inventariados, 29 introducciones coincidentes tras normalizar y 17 divergentes (7 principales y 10 remisiones), 5 prefijos text no coinciden con nombre aprobado; 26 principales con encabezados en línea propia y 10 con marcas incrustadas. Cotejo inicial, no certificación del contenido íntegro. Próximo: cotejo individual contra HTML aprobado y propuestas. Riesgo generador: body se reutiliza para catálogo modal y selección contextual contiene nombre histórico del árbol; corregir en RSV-06c, no regenerar todavía. Sin cambios sustantivos adicionales.
