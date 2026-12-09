@@ -1,0 +1,40 @@
+name: RIM-04d auditoria grafica integral
+on:
+  push:
+    branches: [revision-rim-instrumentos]
+    paths:
+      - '.github/workflows/rim04d-control.yml'
+      - 'scripts/check_rim04d.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  control:
+    if: github.ref == 'refs/heads/revision-rim-instrumentos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rim04d.py
+      - name: Conservar muestras visuales de auditoría fuera de docs
+        run: |
+          git add -- editorial/rim-instrumentos/rim04d-evidencias/
+          git diff --exit-code
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RIM-04d: conservar evidencia visual y geometría de los controles"
+          git push origin HEAD:refs/heads/revision-rim-instrumentos
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rim04d-auditoria
+          path: |
+            build/rim04d/
+            editorial/rim-instrumentos/rim04d-evidencias/
