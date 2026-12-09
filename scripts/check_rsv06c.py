@@ -68,8 +68,10 @@ def main():
     anchors={p:{a['id'] for a in doc.select('[id]')} for p,doc in docs.items()}
     for p,doc in docs.items():
         if p.parent.parent==D/'genesis':
-            verse_ids.extend(a['id'] for a in doc.select('p.verse[id^="gn-"]'))
+            verse_ids.extend(a['id'] for a in doc.select('.verse-inline[id^="gn-"]'))
     assert len(verse_ids)==len(set(verse_ids))==1533,(len(verse_ids),len(set(verse_ids)))
+    bes=read(R/'data/genesis_1_24_bes.json')+read(R/'data/genesis_25_50_bes.json')
+    assert len(bes)==1533 and set(verse_ids)=={f'gn-{v["chapter"]}-{v["verse"]}' for v in bes}
     for f in ('genesis_1_24_bes.json','genesis_25_50_bes.json','genesis_1_24_bes_formato.json','genesis_25_50_bes_formato.json'):
         assert blob(R/'data'/f)==m['metadatos']['data/'+f]
         assert tree_base_blob(m['base_publica'],'data/'+f)==blob(R/'data'/f)
