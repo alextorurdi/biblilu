@@ -32,7 +32,7 @@ for i,path in enumerate(paths):
     assert new.select_one('.eyebrow').get_text(strip=True)=='Instrumentos musicales'
     headings=[x.get_text(strip=True) for x in new.select('main h2')]
     assert headings==['Hechos bíblicos','Características y usos','Simbolismo','Etimología','Referencias']+(['Bibliografía de apoyo'] if i==1 else [])+['Fichas relacionadas'],(path,headings)
-    assert subsection(new,'Referencias').get_text(' ',strip=True)==subsection(old,'Referencias').get_text(' ',strip=True),path
+    assert subsection(new,'Referencias').get_text()==subsection(old,'Referencias').get_text(),path
     if i<2:assert subsection(new,'Referencias').find_next_sibling().get('class')==['p6-backlinks']
     related=subsection(new,'Fichas relacionadas')
     assert related.name=='ul' and len(related.select('a'))==[3,1,2][i]
