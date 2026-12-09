@@ -197,3 +197,15 @@ rim05d-inicio.json: inventario base de las tres fichas recuperado de RIM-05a; cu
 ## RIM-05d — Cotejo integral y propuestas (2026-12-09)
 
 rim05d-matriz.json y rim05d-propuestas.md. 32 unidades cotejadas individualmente, 63 ocurrencias/61 pares lema-versículo de concordancia; selección 34 ocurrencias/33 pares, un versículo contextual adicional y una lectura discutida. Nueva lectura de 1533 versículos BES y dos escenas; diferencia única vs RIM00 nota 192 ya certificada, otras escenas por hash. Datos fuente/maestro/modal: 8/0/4. Propuesta A (32 unidades; 20 altas) respeta RIM05b.4 y modelo histórico RM/RO; alternativa B (2 pares de texto; diez retiradas del índice sin pérdida de referencias) aplica semántica RSV06b.4.1. Requiere elección explícita. 4 pares Génesis, 2 disparadores texto, 4 nota, 2 P6 preservados. Sin nuevos enlaces, sin cambios operativos, sin publicación; pendiente aprobación.
+
+## RIM-05d — Opción C aprobada y cierre documental (2026-12-09)
+
+El editor aprueba C y ordena continuar RIM. Dentro del ámbito bíblico publicado, contabilizar una sola vez cada pareja ficha–versículo cuando el referente esté atestiguado en el texto original y aparezca en la BES o se identifique de modo explícito y justificado mediante nota aclaratoria. Excluir información exclusivamente editorial, referencias académicas extragenésicas y rangos contextuales sin mención; no contar dos veces texto y nota. Mantener las capas y la evidencia de identificación; los casos discutidos requieren decisión editorial. Matriz consolidada: 32 referencias conservadas; 12→4 menciones previstas, tres conservadas, una alta (Tof Gn31:27), nueve retiradas exclusivamente del índice; dos explícitas y dos recuperadas. Las cuatro corresponden a pares certificados previamente. Se mantienen los criterios y referencias de RIM05d.1–3 sin nueva intervención. Control de paridad histórica fuente/maestro/modal y recuentos satisfactorio; sincronización operativa en RIM06, no ejecutada ahora. RIM05d cerrada documentalmente; sin publicación.
+
+## Pendiente transversal — HOM-MENCIONES
+
+Por instrucción del editor, tras RIM homogeneizar RSV, RO, RM y RT conforme a C; revisar RSV06b.4.1 y proponer decisiones de cada caso antes de integrar. Registro editorial/homogeneizacion-menciones-pendiente.json. No intervenir ahora en los otros apéndices.
+
+## RIM-05e — Apertura (2026-12-09)
+
+Cotejo de destinos, referencias y retornos, cobertura de las cuatro menciones y relaciones dirigidas. Sin cambios no aprobados ni publicación.
