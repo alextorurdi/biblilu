@@ -1,0 +1,117 @@
+{
+  "fase": "RIM-07b/RIM-07c",
+  "fecha": "2026-12-09",
+  "estado": "certificado_pendiente_autorizacion",
+  "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "candidato": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
+  "commit_probado": "0284e733c12b98b4d32bbc6ee1aa5bf3177529eb",
+  "head_cotejado": "d6bf3c7f6993950ddc200d10e04f3f5d70975cbd",
+  "sha256_patch": "ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3",
+  "ejecucion": {
+    "id": 48346543127,
+    "url": "https://github.com/alextorurdi/biblilu/actions/runs/48346543127",
+    "resultado": "success",
+    "trabajos": [
+      {
+        "id": 148455086466,
+        "nombre": "control",
+        "conclusion": "success",
+        "artefacto": 16305403923,
+        "digest": "sha256:f5c5bd750e6c1d4c97108751ea4cc6c2745bc17fc2f8ac100a1f2f9e612ca36b"
+      },
+      {
+        "id": 148455087033,
+        "nombre": "browser",
+        "conclusion": "success",
+        "artefacto": 16304699085,
+        "digest": "sha256:1ffdda0bef6a7ab1e15e502a07a481cbddb1b1a0f34ee883b0f30ecf83df44d5"
+      }
+    ]
+  },
+  "tecnico": {
+    "archivos": 992,
+    "base": 989,
+    "modificados": 9,
+    "nuevos": 3,
+    "eliminados": 0,
+    "metadatos": 17,
+    "html": 681,
+    "destinos": 23806,
+    "externos_no_sondeados": 769,
+    "incidencias_destinos": 0,
+    "nav_cambios": 0,
+    "nav_errores": 0,
+    "modales_ajenos_intactos": 594,
+    "registro": "OK",
+    "reconstruccion": true,
+    "regresion": "RT/RM/RO/RSV",
+    "diff_limpio": true
+  },
+  "editorial": {
+    "escenas": 34,
+    "escenas_intactas": 33,
+    "nota192": "única intervención en Salario; coincide con fuente activa",
+    "fuentes_BES_identicas": 4,
+    "versiculos": 1533,
+    "notas": 262,
+    "llamadas": 263,
+    "disparadores_texto": 2,
+    "disparadores_nota": 4,
+    "retornos": 4,
+    "p6": 2,
+    "asociaciones": 18,
+    "unidades_academicas": 32,
+    "fichas": 3,
+    "fuentes": 11,
+    "figuras": 6,
+    "relaciones": 6
+  },
+  "navegador": {
+    "width": 390,
+    "resultado": "RIM06D VISUAL OK 390",
+    "modales": 158,
+    "reales": 142,
+    "fixtures": 16,
+    "por_categoria": {
+      "instrumentos": 3,
+      "animales": 46,
+      "materiales": 27,
+      "objetos": 36,
+      "tribus": 46
+    },
+    "figuras_RIM": 6,
+    "referencia_pruebas_previas": "rim06d-control-final.json",
+    "anchuras_previas": [
+      320,
+      390,
+      1280
+    ]
+  },
+  "incidencias": [
+    {
+      "tipo": "infraestructura_no_bloqueante",
+      "detalle": "BrokenPipeError aislado en servidor HTTP local durante ejecución browser; todos los asserts, diff y upload concluyeron con success.",
+      "accion": "Registrado, no se modifica contenido certificado."
+    },
+    {
+      "tipo": "mantenimiento_no_bloqueante",
+      "detalle": "Avisos de deprecación Node.js 20 y url.parse() de acciones.",
+      "accion": "Registrar actualización futura de dependencias, sin alterar candidato."
+    }
+  ],
+  "incidencias_bloqueantes": 0,
+  "limites": [
+    "769 destinos externos no sondeados; reservas documentales de RIM05f vigentes.",
+    "Pruebas automatizadas Chromium, sin inspección humana individual de capturas ni auditoría WCAG completa.",
+    "16 fixtures de regresión; modelos RIM con disparadores reales.",
+    "No verificación pública hasta autorización y despliegue."
+  ],
+  "hom_menciones_pendiente": true,
+  "publicacion_autorizada": false,
+  "publicacion_realizada": false,
+  "condiciones_publicacion": [
+    "Autorización editorial explícita.",
+    "Comprobar nuevamente main y huella del candidato antes de integrar.",
+    "Integrar exclusivamente candidato certificado; verificar despliegue y cerrar RIM-07d."
+  ]
+}
