@@ -1,0 +1,126 @@
+{
+  "fase": "RSV-06d",
+  "estado": "abierta_validacion_navegador_pendiente",
+  "fecha": "2026-12-09",
+  "candidato": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "commit_pruebas": "451ed48b3efc5bde841d4d8c0a5361426f5f1957",
+  "controles_estaticos": {
+    "ejecucion": 48283486875,
+    "job": 148231935350,
+    "artefacto": 16271753539,
+    "resultado": "success",
+    "archivos_web": 989,
+    "html": 681,
+    "destinos": 21614,
+    "incidencias": 0,
+    "metadatos": 16,
+    "modales_ajenos_intactos": 551,
+    "RM": 27,
+    "RO": 36,
+    "RT": 46,
+    "versiculos": 1533,
+    "retornos": 265,
+    "p6": 112,
+    "asociaciones": 112,
+    "fuentes": 47,
+    "relaciones": 60,
+    "excepciones_fuente": [
+      "materiales/arena.related",
+      "materiales/rocio.related",
+      "lugares/encina-de-more.related"
+    ],
+    "excepciones_maestro": [
+      "materiales/arena.relaciones_fichas",
+      "materiales/rocio.relaciones_fichas"
+    ]
+  },
+  "incidencias": [
+    {
+      "run": 48283486875,
+      "causa": "Playwright 1.51 no admite Ubuntu 26.04 de ubuntu-latest",
+      "resolucion": "fijar Ubuntu 24.04",
+      "commit": "1d0e7174815b55fd62d9ddc7eb7814f38b71cd3a"
+    },
+    {
+      "run": 48283635761,
+      "job": 148232435427,
+      "causa": "page.goto retorna None en navegación válida de fragmento dentro de misma escena",
+      "resolucion": "comprobar URL y mismo documento",
+      "commit": "451ed48b3efc5bde841d4d8c0a5361426f5f1957"
+    }
+  ],
+  "ejecucion_intermedia": {
+    "id": 48283635761,
+    "jobs": [
+      {
+        "id": 148232434854,
+        "name": "static",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 148232435355,
+        "name": "browser (1280)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148232435366,
+        "name": "browser (390)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148232435394,
+        "name": "browser (320)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 148232435427,
+        "name": "browser (routes)",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  "ejecucion_actual": {
+    "id": 48283864073,
+    "jobs": [
+      {
+        "id": 148233225148,
+        "name": "browser (320)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148233225658,
+        "name": "browser (390)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148233225668,
+        "name": "browser (1280)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148233225698,
+        "name": "browser (routes)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148233225808,
+        "name": "static",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "main": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "contenido_modificado": false,
+  "publicacion_autorizada": false,
+  "limite": "Sin resultado final de los trabajos de navegador al registrar el estado. No certificar ni cerrar hasta verificar logs, artefactos, cobertura y regresión; las capturas automatizadas no equivalen a inspección humana ni auditoría WCAG integral."
+}

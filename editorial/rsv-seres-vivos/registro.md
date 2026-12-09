@@ -741,3 +741,7 @@ Aprobadas RSV-06c.3.1–6. Corrección exacta de dos declaraciones obsoletas de 
 ## RSV-06d — Apertura (2026-12-09)
 
 Autorizado por el usuario el inicio de controles técnicos, visuales y funcionales integrales y regresión RM/RO/RT. Base 50b48987bbc13a9cc7976135a5ee631916ba5b0c; contenido congelado 16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5. rsv06d-plan.json. Tres viewports, pruebas reales en Chromium, fixtures declarados si no existe enlace real, controles de retornos y notas, regresión exhaustiva de modales. Sin publicación ni modificación de contenido.
+
+## RSV-06d — Control estático satisfactorio y estado provisional de navegador (2026-12-09)
+
+Control estático de ejecución 48283486875, trabajo 148231935350, éxito: 989 archivos, 681 HTML, 21614 destinos, cero incidencias, 551 modales ajenos íntegros, regresión RM/RO/RT estática satisfactoria. Únicamente diferencias de relaciones externas autorizadas. Incidencia de Playwright en Ubuntu 26.04 resuelta fijando Ubuntu 24.04 (1d0e717); incidencia del comprobador ante navegación intradocumento corregida (451ed48). Ejecución intermedia 48283635761 y nueva ejecución 48283864073; estado de trabajos en rsv06d-control-provisional.json. Sin cambios en candidato ni publicación. RSV-06d continúa abierta hasta resultado y cotejo de pruebas de navegador y capturas.
