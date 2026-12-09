@@ -265,3 +265,11 @@ El editor aprueba RIM-06b.3.1–4. Fuente f09ad76, catálogo modal 40b6483, apro
 ## RIM-06b.4 — Apertura y cotejo de menciones modelo C (2026-12-09)
 
 rim06b4-propuestas.json (38a75cb). Relectura de catálogos y decisiones C: paridad histórica 8/0/4, objetivo 2/1/1; tres conservadas, una alta y nueve retiradas solo del índice. Matriz de 32 unidades académicas conservada. Dos escenas cotejadas directamente: seis disparadores, nota 35 con dos duplicados funcionales, nota 192 con dos identificaciones justificadas del hebreo; cuatro retornos generales y dos P6 preservados. Cuatro propuestas individuales y transversales pendientes de aprobación; sin integración de menciones, cambios de escenas, generadores o publicación. HOM-MENCIONES pendiente tras RIM.
+
+## RIM-06b.4 — Aprobación, integración y cierre definitivo (2026-12-09)
+
+El editor aprueba RIM-06b.4.1–4. Fuente 9b7b14b, maestro ad81672, catálogo modal 663372e, aprobaciones 945a416. Relectura independiente antes/después: tres registros por catálogo exclusivamente, campos de menciones exactos, cardinalidades 598/598/597, claves y orden intactos, cero duplicados; 12→4 menciones, tres conservadas, una alta, nueve retiradas solo del índice. Matriz de 32 unidades intacta, tres HTML y dos escenas por hash, seis disparadores, cuatro retornos y dos P6 preservados. Cuerpos, modelos, BES, override y renderizador intactos por delta. Certificado rim06b4-control-final.json (2c9d9a6), cero propuestas pendientes. Cierre definitivo, sin generadores, navegador, nueva lematización ni publicación. HOM-MENCIONES preservado.
+
+## RIM-06b.5 — Apertura y cotejo de referencias, relaciones y renderizador (2026-12-09)
+
+rim06b5-propuestas.json (298458c). Extracción de las tres secciones Referencias, Bibliografía de apoyo y Fichas relacionadas; cuatro destinos bíblicos únicos por ficha-versículo, 18 asociaciones recíprocas en 11 IDs del catálogo de 330, seis relaciones dirigidas en orden HTML. JS fuente/publicado iguales, cuatro sustituciones puntuales propuestas con selector instrumentos; CSS distintos, añadir regla de subtítulo individualmente preservando PA09b. Cinco propuestas pendientes de aprobación; contrato 15/19/5 y pruebas estáticas tras integración; generadores RIM06c, navegador RIM06d. Sin cambios operativos nuevos ni publicación.
