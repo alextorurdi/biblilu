@@ -8,6 +8,105 @@ from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'build/t9-public'
 OUT.mkdir(parents=True,exist_ok=True)
+# RSV-07: verify the authorized edition against its immutable candidate, not RO counts.
+def verify_rsv_public():
+    import subprocess
+    from bs4 import BeautifulSoup
+    auth=json.loads((ROOT/'editorial/rsv-seres-vivos/rsv07-autorizacion.json').read_text())
+    cert=json.loads((ROOT/'editorial/rsv-seres-vivos/rsv07bc-control-final.json').read_text())
+    assert auth['publicacion_autorizada'] and cert['resultado']=='success'
+    assert auth['head_autorizado']=='d10c0c1b22302f62a3bb70e8899bb0dc35b712c3'
+    tree=subprocess.check_output(['git','ls-tree','-r',auth['head_autorizado'],'docs'],cwd=ROOT,text=True)
+    expected={line.split('\t',1)[1][5:]:line.split()[2] for line in tree.splitlines()}
+    local={p.relative_to(ROOT/'docs').as_posix():p for p in (ROOT/'docs').rglob('*') if p.is_file()}
+    assert len(expected)==len(local)==989 and expected.keys()==local.keys()
+    for path,p in local.items():
+        data=p.read_bytes()
+        assert hashlib.sha1(('blob '+str(len(data))+'\0').encode()+data).hexdigest()==expected[path],path
+    manifest={path:hashlib.sha256(p.read_bytes()).hexdigest() for path,p in local.items() if path!='.nojekyll'}
+    base='https://alextorurdi.github.io/biblilu/'
+    def fetch(path):
+        try:
+            req=Request(base+quote(path,safe='/')+'?rsv='+manifest[path][:16],headers={'User-Agent':'BIBLILU-RSV-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+            with urlopen(req,timeout=30) as resp:
+                digest=hashlib.sha256(resp.read()).hexdigest()
+                return {'ruta':path,'status':resp.status,'sha256':digest,'coincide':resp.status==200 and digest==manifest[path]}
+        except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
+    sentinels=['index.html','apendices/animales/index.html','apendices/animales/nefilim/index.html','apendices/animales/palomino/index.html','assets/entries.json','assets/app.js','assets/rsv04/animales/alamo/01.webp','genesis/1/index.html']
+    for attempt in range(24):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: sample=list(pool.map(fetch,sentinels))
+        if all(x['coincide'] for x in sample):break
+        print('RSV Pages propagation',attempt+1,[x['ruta'] for x in sample if not x['coincide']],flush=True)
+        time.sleep(15)
+    else: raise RuntimeError('RSV public sentinel mismatch')
+    paths=sorted(manifest)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(fetch,paths))
+    failed=[x for x in rows if not x['coincide']]
+    if failed:
+        time.sleep(10)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: retry={x['ruta']:x for x in pool.map(fetch,[x['ruta'] for x in failed])}
+        rows=[retry.get(x['ruta'],x) for x in rows]
+    failed=[x for x in rows if not x['coincide']]
+    report={'url':base,'commit':os.getenv('GITHUB_SHA'),'candidato_autorizado':auth['head_autorizado'],'archivos':len(paths),'html':sum(p.endswith('.html') for p in paths),'coincidencias':len(rows)-len(failed),'errores':failed,'resultados':rows}
+    (OUT/'rsv-http.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    print('RSV PUBLIC HTTP',json.dumps({k:v for k,v in report.items() if k!='resultados'},ensure_ascii=False),flush=True)
+    assert not failed,failed[:10]
+    # Exercise public UI on actual triggers; full byte parity transfers the certified static checks.
+    browser_report={}
+    with sync_playwright() as pw:
+        chrome=shutil.which('google-chrome') or shutil.which('chromium')
+        assert chrome
+        browser=pw.chromium.launch(executable_path=chrome,headless=True,args=['--no-sandbox'])
+        scenes=sorted((ROOT/'docs/genesis').glob('*/index.html'))
+        scenes=[p for p in scenes if BeautifulSoup(p.read_bytes(),'html.parser').select_one('.verse-inline[id^="gn-"]')]
+        assert len(scenes)==34
+        pages=sorted((ROOT/'docs/apendices/animales').glob('*/index.html'))
+        assert len(pages)==46
+        for width in (390,1280):
+            page=browser.new_page(viewport={'width':width,'height':900})
+            errors=[];http=[]
+            page.on('pageerror',lambda e:errors.append(str(e)))
+            page.on('response',lambda r:http.append([r.url,r.status]) if r.url.startswith(base) and r.status>=400 else None)
+            def visit(path):
+                response=page.goto(base+path+'?rsv='+manifest[path][:16],wait_until='domcontentloaded',timeout=30000)
+                assert response and response.status==200,path
+                assert page.locator('nav[aria-label="Principal"] a').count()==4,path
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),(width,path)
+            visit('apendices/animales/index.html')
+            count=0;images=0
+            for p in pages:
+                path=p.relative_to(ROOT/'docs').as_posix();visit(path)
+                assert page.locator('h1').count()==1,path
+                for im in page.locator('article figure img').all():
+                    im.evaluate("(i)=>{i.loading='eager'}")
+                    im.evaluate("(i)=>i.decode()")
+                    assert im.evaluate("(i)=>i.complete&&i.naturalWidth>0"),path
+                    images+=1
+                count+=1
+            triggers=0;verses=[];notes=[]
+            for p in scenes:
+                path=p.relative_to(ROOT/'docs').as_posix();visit(path)
+                verses+=page.locator('.verse-inline[id^="gn-"]').evaluate_all('(a)=>a.map(x=>x.id)')
+                notes+=page.locator('li[id^="fn-"]').evaluate_all('(a)=>a.map(x=>x.id)')
+                t=page.locator('a[data-entry^="animales/"]:visible').first
+                if t.count():
+                    t.click();dlg=page.locator('#entry-dialog');dlg.wait_for(state='visible')
+                    page.keyboard.press('Escape');dlg.wait_for(state='hidden')
+                    assert t.evaluate('(a)=>document.activeElement===a'),path
+                    triggers+=1
+            assert len(verses)==len(set(verses))==1533 and len(notes)==len(set(notes))==262
+            assert not errors and not http,(errors,http)
+            browser_report[str(width)]={'fichas':count,'imagenes_decodificadas':images,'escenas':len(scenes),'versiculos':len(verses),'notas':len(notes),'modales_reales_por_escena':triggers,'errores_js':0,'errores_http':0}
+            print('RSV PUBLIC BROWSER',width,json.dumps(browser_report[str(width)],ensure_ascii=False),flush=True)
+            page.close()
+        browser.close()
+    (OUT/'rsv-browser.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n')
+    print('RSV PUBLIC OK',flush=True)
+
+if (ROOT/'editorial/rsv-seres-vivos/rsv07-autorizacion.json').is_file():
+    verify_rsv_public()
+    raise SystemExit(0)
+
 m=json.loads((ROOT/'editorial/t9-genesis-bes2026/release-manifest.json').read_text(encoding='utf-8'))
 base='https://alextorurdi.github.io/biblilu/'
 manifest=dict(m['sha256_sitio'])
