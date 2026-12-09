@@ -113,7 +113,50 @@
         {
           "id": "HOM-01c",
           "objetivo": "Validación individual de lemas, sentidos y concordancias, resolución de referencias abreviadas y candidatos de omisión",
-          "estado": "abierta"
+          "estado": "cotejo_lexicografico_depuracion_completados_revision_semantica_pendiente",
+          "control": "hom01c-control.json",
+          "tareas": [
+            {
+              "id": "HOM-01c.1",
+              "objetivo": "Selección de lemas, sublemas y construcciones de los 156 registros",
+              "estado": "completada",
+              "documento": "hom01c1-lemas.json"
+            },
+            {
+              "id": "HOM-01c.2",
+              "objetivo": "Resolver 16 fichas sin semillas y casos homónimos seleccionados",
+              "estado": "completada",
+              "documento": "hom01c2-cotejo-16.json"
+            },
+            {
+              "id": "HOM-01c.3",
+              "objetivo": "Reproducir y depurar matriz, concordancia independiente por registro",
+              "estado": "completada",
+              "documento": "hom01c3-concordancia.json"
+            },
+            {
+              "id": "HOM-01c.4",
+              "objetivo": "Cotejo semántico residual, referencias abreviadas y evidencia no prioritaria relevante",
+              "estado": "abierta",
+              "pares_activos_sin_justificacion_manual_individual": 925
+            }
+          ],
+          "ejecucion": {
+            "id": 48357049652,
+            "trabajo": 148493044835,
+            "commit": "a487534b1d831b843a53a483395c11f471e81403",
+            "resultado": "success",
+            "artefacto": 16310712213,
+            "digest": "sha256:6016b173d047e7bf7feeedde056ed912987fd35bef705994396ccf5c6adc1106",
+            "archivos": [
+              "matriz-depurada.json",
+              "tribus.json",
+              "materiales.json",
+              "objetos.json",
+              "animales.json",
+              "resumen.json"
+            ]
+          }
         },
         {
           "id": "HOM-01d",
