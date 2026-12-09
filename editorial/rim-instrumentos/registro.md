@@ -121,3 +121,7 @@ Inventario rim04a-inventario.json: tres figuras (dos SVG propios derivados de in
 ## RIM-04a — Cierre definitivo (2026-12-09)
 
 El editor aprueba expresamente los resultados del inventario rim04a-inventario.json. Se cierra RIM-04a con las reservas técnicas y documentales consignadas y se abre RIM-04b para propuestas de conservación, ampliación o sustitución, licencias y pies de imagen. Sin autorización de publicación ni integración de nuevas imágenes.
+
+## RIM-04b — Propuestas (2026-12-09)
+
+Documento rim04b-propuestas.md. Nueve opciones de conservación y ampliación, seis alternativas documentales CC0 y criterios de integración. Pendientes de selección y aprobación. Sin cambios en imágenes ni publicación.
