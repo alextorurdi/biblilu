@@ -41,11 +41,9 @@
     },
     "animales": {
       "fichas": 46,
-      "lemas_nucleo": 72,
+      "lemas_nucleo": 73,
       "condicionados": 14,
-      "sin_ocurrencias": [
-        "animales/becerro"
-      ]
+      "sin_ocurrencias": []
     }
   },
   "filas": [
@@ -116,7 +114,8 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Ruta histórica: remisión a Amorreos, sin cómputo autónomo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "solo_remision_historica": true
     },
     {
       "id": "tribus/amorreos",
@@ -1334,7 +1333,12 @@
         }
       ],
       "criterio": "Leche; cuajada como candidato distinto, grasa H2459 excluida.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "sublemas": {
+        "H2529": [
+          "2529a"
+        ]
+      }
     },
     {
       "id": "materiales/lino",
@@ -1679,7 +1683,14 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Solo arco de Gn 9:13,14,16; excluir arma.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "versiculos": [
+          "Gn 9:13",
+          "Gn 9:14",
+          "Gn 9:16"
+        ]
+      }
     },
     {
       "id": "objetos/espada-encendida",
@@ -1704,7 +1715,21 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Expresión conjunta Gn 3:24, no cualquier espada o llama.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "versiculos": [
+          "Gn 3:24"
+        ]
+      },
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H3858",
+            "H2719"
+          ],
+          "descripcion": "llama de la espada"
+        }
+      ]
     },
     {
       "id": "objetos/tienda",
@@ -1755,7 +1780,15 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Expresión/referente narrativo Gn 11; Babel topónimo solo no cuenta.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "capitulos": [
+          11
+        ],
+        "requiere_alguno": [
+          "H4026"
+        ]
+      }
     },
     {
       "id": "objetos/puerta",
@@ -2648,7 +2681,28 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Sintagma/referente narrativo Gn 2–3, no cualquier árbol, bien o mal.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "capitulos": [
+          2,
+          3
+        ],
+        "requiere_alguno": [
+          "H6086"
+        ],
+        "contexto_narrativo": true
+      },
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H6086",
+            "H1847",
+            "H2896",
+            "H7451"
+          ],
+          "descripcion": "árbol del conocimiento del bien y del mal"
+        }
+      ]
     },
     {
       "id": "animales/asno",
@@ -2698,7 +2752,26 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Sintagma/referente narrativo Gn 2–3, no cualquier árbol o vida.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "capitulos": [
+          2,
+          3
+        ],
+        "requiere_alguno": [
+          "H6086"
+        ],
+        "contexto_narrativo": true
+      },
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H6086",
+            "H2416"
+          ],
+          "descripcion": "árbol de la vida"
+        }
+      ]
     },
     {
       "id": "animales/becerro",
@@ -2712,11 +2785,32 @@
           "glosa": "a (male) calf (as frisking round), especially one nearly grown (i.e. a steer)",
           "usos": "bullock, calf.",
           "versiculos_genesis": 0
+        },
+        {
+          "strong": "H5697",
+          "forma": "עֶגְלָה",
+          "glosa": "a (female) calf, especially one nearly grown (i.e. a heifer)",
+          "usos": "calf, cow, heifer.",
+          "versiculos_genesis": 1
         }
       ],
       "lemas_condicionados": [],
-      "criterio": "Cría bovina; evitar traslados automáticos a Ganado Bovino.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "criterio": "Cría bovina; evitar traslados automáticos a Ganado Bovino. Incluir ʿeglâ H5697a (becerra); ben-bāqār H1121a+H1241 solo como sintagma contiguo.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H1121",
+            "H1241"
+          ],
+          "descripcion": "ben-bāqār, ternero (Gn 18:7–8)"
+        }
+      ],
+      "sublemas": {
+        "H5697": [
+          "5697a"
+        ]
+      }
     },
     {
       "id": "animales/burro",
@@ -2827,7 +2921,12 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Carnero animal, no árbol/poste/personaje.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "sublemas": {
+        "H352": [
+          "352a"
+        ]
+      }
     },
     {
       "id": "animales/centaurea",
@@ -2880,6 +2979,13 @@
           "glosa": "a sheep",
           "usos": "lamb.",
           "versiculos_genesis": 0
+        },
+        {
+          "strong": "H3535",
+          "forma": "כִּבְשָׂה",
+          "glosa": "a ewe",
+          "usos": "(ewe) lamb.",
+          "versiculos_genesis": 3
         }
       ],
       "lemas_condicionados": [],
@@ -3014,6 +3120,13 @@
           "glosa": "an arrangement, i.e. muster (of animals)",
           "usos": "drove, flock, herd.",
           "versiculos_genesis": 6
+        },
+        {
+          "strong": "H3535",
+          "forma": "כִּבְשָׂה",
+          "glosa": "a ewe",
+          "usos": "(ewe) lamb.",
+          "versiculos_genesis": 3
         }
       ],
       "criterio": "Oveja o ganado menor; rebaño mixto no equivale automáticamente, distinguir remisiones.",
@@ -3059,24 +3172,18 @@
           "versiculos_genesis": 1
         }
       ],
-      "lemas_condicionados": [
+      "lemas_condicionados": [],
+      "criterio": "H1469 cría de ave; BES pichón Gn 15:9. H1121 y H3123 únicamente como sintagma, no por separado.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "construcciones": [
         {
-          "strong": "H1121",
-          "forma": "בֵּן",
-          "glosa": "a son (as a builder of the family name), in the widest sense (of literal and figurative relationship, including grandson, subject, nation, quality or condition, etc., (like father or brother), etc.)",
-          "usos": "afflicted, age, (Ahoh-) (Ammon-) (Hachmon-) (Lev-) ite, (anoint-) ed one, appointed to, ( ) arrow, (Assyr-) (Babylon-) (Egypt-) (Grec-) ian, one born, bough, branch, breed,   (young) bullock,   (young) calf, × came up in, child, colt, × common, × corn, daughter, × of first,   firstborn, foal,   very fruitful,   postage, × in,   kid,   lamb, ( ) man, meet,   mighty,   nephew, old, ( ) people,   rebel,   robber, × servant born, × soldier, son,   spark,   steward,   stranger, × surely, them of,   tumultuous one,   valiant(-est), whelp, worthy, young (one), youth.",
-          "versiculos_genesis": 306
-        },
-        {
-          "strong": "H3123",
-          "forma": "יוֹנָה",
-          "glosa": "a dove (apparently from the warmth of their mating)",
-          "usos": "dove, pigeon.",
-          "versiculos_genesis": 5
+          "codigos_consecutivos": [
+            "H1121",
+            "H3123"
+          ],
+          "descripcion": "ben-yônāh: pichón de paloma; no atestiguado como tal en Gn"
         }
-      ],
-      "criterio": "Pichón: gozal o expresión hijo de paloma; no cualquier hijo/ave.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      ]
     },
     {
       "id": "animales/querubin",
@@ -3138,6 +3245,13 @@
           "glosa": "a bullock (apparently as breaking forth in wild strength, or perhaps as dividing the hoof)",
           "usos": "(  young) bull(-ock), calf, ox.",
           "versiculos_genesis": 1
+        },
+        {
+          "strong": "H5697",
+          "forma": "עֶגְלָה",
+          "glosa": "a (female) calf, especially one nearly grown (i.e. a heifer)",
+          "usos": "calf, cow, heifer.",
+          "versiculos_genesis": 1
         }
       ],
       "criterio": "Bovino; excluir ganado genérico behemah/miqneh y ganado menor; coordinar remisiones.",
@@ -3159,7 +3273,12 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Ser sobrenatural Gn 3; no serpientes ordinarias.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "capitulos": [
+          3
+        ]
+      }
     },
     {
       "id": "animales/tortola",
@@ -3278,18 +3397,20 @@
           "glosa": "a messenger; specifically, of God, i.e. an angel (also a prophet, priest or teacher)",
           "usos": "ambassador, angel, king, messenger.",
           "versiculos_genesis": 17
-        },
-        {
-          "strong": "H3068",
-          "forma": "יְהֹוָה",
-          "glosa": "(the) self-Existent or Eternal; Jeho-vah, Jewish national name of God",
-          "usos": "Jehovah, the Lord. Compare 3050, 3069.",
-          "versiculos_genesis": 141
         }
       ],
       "lemas_condicionados": [],
       "criterio": "Sintagma mensajero de YHWH; no cualquier ángel o Jehová.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H4397",
+            "H3068"
+          ],
+          "descripcion": "malʾaḵ YHWH"
+        }
+      ]
     },
     {
       "id": "animales/angeles",
@@ -3393,7 +3514,12 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Serpiente natural/víbora; excluir Gn 3 y reptiles genéricos H7431.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "restriccion_corpus": {
+        "excluir_capitulos": [
+          3
+        ]
+      }
     },
     {
       "id": "animales/lentejas",
