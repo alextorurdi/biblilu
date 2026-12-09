@@ -761,3 +761,11 @@ rsv07-plan.json y rsv07-candidato.json. Base pública 262826d5809d36c06beac9950f
 ## RSV-07a — Consolidación definitiva y apertura RSV-07b (2026-12-09)
 
 rsv07a-control.json: 46 fichas, 276/276 controles de concordancia con matrices; 34/34 escenas idénticas a cierre RSV-05, cuatro fuentes BES iguales a RO, 234 disparadores únicos, 265 retornos, 31 contextuales exactos, cero sin retorno, 112 P6, 112 asociaciones. 989 archivos, 82 modificados y 36 nuevos; sin cambios operativos desde snapshot. RSV-07a cerrada, RSV-07b abierta: nuevo control independiente scripts/check_rsv07.py y workflow rsv07-control.yml, con cotejo literal y de marcado, notas, enlaces, recursos, metadatos y regresión, y repetición Chromium 390. Sin autorización ni publicación.
+
+## RSV-07b — Controles de prepublicación y cierre definitivo (2026-12-09)
+
+Ejecución 48285566689, commit probado 5a53da2df615d36d6e6b647abef561a26c47e384: dos trabajos success (148239179671 estático, 148239178820 navegador 390); artefactos 16274076000 y 16272884092. Logs cotejados: reconstrucción y registro correctos, 989 archivos, 681 HTML, 23.776 destinos internos sin incidencias, 551 modales ajenos preservados, 34 escenas, 1.533 versículos, 262 notas, 263 llamadas, 206+28 disparadores, 265 retornos, 31 contextuales, 112 P6, 112 asociaciones, 47 fuentes, 60 relaciones. Navegador: 155 modales, 139 reales y 16 fixtures, 36 imágenes, 10 remisiones, 18 búsquedas, cierre y foco 155/155; éxito. BrokenPipeError aislado del servidor HTTP local y avisos de deprecación de infraestructura no bloqueantes; sin cambios de contenido. 745 externos no sondeados, capturas no inspeccionadas individualmente. Cierre RSV-07b en rsv07bc-control-final.json.
+
+## RSV-07c — Candidato definitivo consolidado para autorización (2026-12-09)
+
+Candidato de contenido inmutable 16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5, base pública 262826d5809d36c06beac9950fb55c8f111e0c30, commit probado 5a53da2df615d36d6e6b647abef561a26c47e384. 82 archivos modificados, 36 nuevos, cero eliminados. Parche SHA-256 87d55292568e9c26e5b7727423cac6e97544e2d6e2b9250a4680a01a975172e2. Se preserva el manifiesto probado y se complementa con certificado final rsv07bc-control-final.json. Consolidación técnica y presentación completadas; autorización explícita pendiente para congelar HEAD autorizado y ejecutar RSV-07d. Main intacta; no publicación.
