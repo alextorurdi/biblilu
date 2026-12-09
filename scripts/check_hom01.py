@@ -60,16 +60,23 @@ def main():
     xml=pathlib.Path(a.oshb).read_bytes()
     assert blob(xml)=='dcc8be362134981d3054e9b64d3a465d08492a33',blob(xml)
     ns={'o':'http://www.bibletechnologies.net/2003/OSIS/namespace'}
-    corpus={}; lemma_index=collections.defaultdict(set); form_lemmas=collections.defaultdict(set)
+    corpus={}; mt_refs={}; lemma_index=collections.defaultdict(set); form_lemmas=collections.defaultdict(set)
     for v in ET.fromstring(xml).findall('.//o:verse',ns):
         m=re.fullmatch(r'Gen\.(\d+)\.(\d+)',v.get('osisID',''))
         if not m:continue
-        ref=key(*m.groups());words=[]
+        mt_ref=key(*m.groups())
+        c,vnum=map(int,m.groups())
+        # OSHB includes explicit KJV verse-number annotations for the Gen 31/32 shift.
+        ref=key(31,55) if (c,vnum)==(32,1) else key(32,vnum-1) if c==32 else mt_ref
+        if ref!=mt_ref:
+            marker='KJV:Gen.'+ref.removeprefix('Gn ').replace(':','.')
+            assert any(n.text==marker for n in v.findall('o:note',ns)),(mt_ref,ref)
+        words=[]
         assert ref not in corpus,ref
         for w in v.findall('.//o:w',ns):
             word=''.join(w.itertext()); raw=w.get('lemma','')
             # OSHB codes may include affixes and suffix letters; preserve raw attributes.
-            codes=re.findall(r'(?<!\d)\d{1,4}[a-z]?(?!\d)',raw)
+            codes=[re.sub(r'\s+','',x) for x in re.findall(r'(?<!\d)\d{1,4}(?:\s*[a-z](?![a-z]))?(?!\d)',raw)]
             words.append({'forma':word,'lemma':raw,'morfologia':w.get('morph'),'id':w.get('id')})
             for code in codes:lemma_index[code].add(ref)
             components=word.split('/')
@@ -77,7 +84,7 @@ def main():
                 form=heb(part)
                 if len(form)>=2:
                     for code in codes:form_lemmas[form].add(code)
-        corpus[ref]=words
+        corpus[ref]=words;mt_refs[ref]=mt_ref
     missing=sorted(set(bes)-set(corpus),key=sortref);extra=sorted(set(corpus)-set(bes),key=sortref)
     assert not missing and not extra,(missing,extra)
     verse_info={};note_info={};entries=collections.defaultdict(list);errors=[]
@@ -171,10 +178,10 @@ def main():
         print('HOM01 FICHA',id,len(pairs),len(actual),len(codes),flush=True)
     assert len(out)==156 and counts['pares_base']==861
     attribution='Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb'
-    summary={'fase':'HOM-01','base':base['base'],'estado':'cotejo_documental_completo_clasificacion_pendiente','totales':dict(counts),'versiculos':len(bes),'notas':len(note_info),'llamadas':263,'escenas':len(inv['escenas']),'fuente_original':{'nombre':'OSHB/WLC','commit':'6a5db284c715c18b239422e57bb89684e6a19f00','git_blob':blob(xml),'sha256':hashlib.sha256(xml).hexdigest(),'atribucion':attribution,'licencia':'CC BY 4.0 (lemas y morfología); WLC dominio público'},'incidencias':errors,'limites':['Coincidencias automáticas no son decisiones E/R/C/A/X/D. No certifica concordancia exhaustiva por ficha; validar asignación de lemas, variantes, homónimos, sentidos y referencias no expandidas.','Referencias abreviadas sin libro y rangos contextuales requieren cotejo manual.','No modifica sitio ni catálogos.']}
+    summary={'fase':'HOM-01','base':base['base'],'estado':'cotejo_documental_completo_clasificacion_pendiente','totales':dict(counts),'versiculos':len(bes),'notas':len(note_info),'llamadas':263,'escenas':len(inv['escenas']),'fuente_original':{'nombre':'OSHB/WLC','commit':'6a5db284c715c18b239422e57bb89684e6a19f00','git_blob':blob(xml),'equivalencia_numeracion':{k:v for k,v in mt_refs.items() if k!=v},'sha256':hashlib.sha256(xml).hexdigest(),'atribucion':attribution,'licencia':'CC BY 4.0 (lemas y morfología); WLC dominio público'},'incidencias':errors,'limites':['Coincidencias automáticas no son decisiones E/R/C/A/X/D. No certifica concordancia exhaustiva por ficha; validar asignación de lemas, variantes, homónimos, sentidos y referencias no expandidas.','Referencias abreviadas sin libro y rangos contextuales requieren cotejo manual.','No modifica sitio ni catálogos.']}
     save('resumen.json',summary)
     save('matriz.json',{'resumen':summary,'filas':out})
-    save('corpus.json',{'atribucion':attribution,'versiculos':{ref:{**verse_info[ref],'hebreo':corpus[ref]} for ref in bes},'notas':note_info})
+    save('corpus.json',{'atribucion':attribution,'versiculos':{ref:{**verse_info[ref],'hebreo':corpus[ref],'ref_MT':mt_refs[ref]} for ref in bes},'notas':note_info})
     print('HOM01 SUMMARY',json.dumps(summary,ensure_ascii=False),flush=True)
     assert not subprocess.check_output(['git','diff','--','docs','data'],cwd=R)
 if __name__=='__main__':main()
