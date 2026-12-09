@@ -1,0 +1,62 @@
+name: RIM-07d verificación pública
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/rim07-publico.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publico:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify published bytes against certified candidate
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, subprocess, time, urllib.request, concurrent.futures
+          r=pathlib.Path('.')
+          m=json.loads((r/'editorial/rim-instrumentos/rim06c-candidato.json').read_text())
+          p=json.loads((r/'editorial/rim-instrumentos/rim07-plan.json').read_text())
+          assert p['publicacion_autorizada'] is True
+          actual=subprocess.check_output(['git','diff','--binary','--full-index','--no-ext-diff',m['base_publica'],m['candidato'],'--','docs'])
+          assert hashlib.sha256(actual).hexdigest()==m['sha256_patch']
+          assert not subprocess.check_output(['git','diff',m['candidato'],'HEAD','--','docs'])
+          audit=json.loads((r/'editorial/rsv-seres-vivos/rsv05f-auditoria.json').read_text())
+          paths=sorted(set(m['modificados']+m['nuevos']+audit['escenas']+['docs/index.html','docs/genesis/index.html','docs/apendices/index.html','docs/apendices/tribus/index.html','docs/apendices/materiales/index.html','docs/apendices/objetos/index.html','docs/apendices/animales/index.html']))
+          for path in paths: assert (r/path).is_file(),path
+          base='https://alextorurdi.github.io/biblilu/'
+          head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          def probe(path):
+              url=base+path.removeprefix('docs/')+'?rim07='+head
+              expected=(r/path).read_bytes()
+              try:
+                  request=urllib.request.Request(url,headers={'User-Agent':'BIBLILU-release-verification/1.0','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+                  with urllib.request.urlopen(request,timeout=15) as f:
+                      got=f.read(); status=f.status
+                  return {'path':path,'status':status,'sha256':hashlib.sha256(got).hexdigest(),'expected_sha256':hashlib.sha256(expected).hexdigest(),'ok':status==200 and got==expected}
+              except Exception as e: return {'path':path,'ok':False,'error':str(e)}
+          pending=paths[:]; results={}
+          for attempt in range(10):
+              with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+                  for result in pool.map(probe,pending): results[result['path']]=result
+              pending=[path for path in paths if not results[path]['ok']]
+              print('RIM07D PUBLIC',attempt+1,'OK',len(paths)-len(pending),'TOTAL',len(paths),'PENDING',pending,flush=True)
+              if not pending: break
+              if attempt<9: time.sleep(20)
+          out=pathlib.Path('build/rim07-public');out.mkdir(parents=True,exist_ok=True)
+          (out/'report.json').write_text(json.dumps({'head':head,'candidate':m['candidato'],'base':base,'total':len(paths),'ok':len(paths)-len(pending),'results':list(results.values())},indent=2))
+          assert not pending,pending
+          print('RIM07D PUBLIC OK',len(paths),'byte-identical resources',flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rim07-public-verification
+          path: build/rim07-public/
