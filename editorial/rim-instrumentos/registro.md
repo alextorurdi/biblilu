@@ -49,3 +49,11 @@ rim01-propuestas.md. RIM-01.1: tres nombres y rutas, añadir tōf en índice sin
 ## RIM-01 — Aprobación e integración (2026-12-09)
 
 Aprobadas RIM-01.1–4 expresamente. Índice integrado en bd8dd255ff3626c0455a731da743dd70f93e9830: tres nombres, rutas y orden conservados; tōf añadido, tres iconos accesibles (lira conservada, tambor de marco, símbolo de viento probable), términos y variantes de búsqueda ampliados. Sin cambios en fichas, escenas, catálogos ni recursos. Control independiente scripts/check_rim01.py y workflow rim01-control.yml en 0847a13e4c1cc2cda65254b2187cc78f4f659aac; cierre condicionado a resultados estáticos y Chromium 320/390/1280. Sin publicación.
+
+## RIM-01 — Cierre definitivo (2026-12-09)
+
+Ejecución 48289478392, trabajo 148252854259, success; artefacto 16276561958. Control estático y Chromium 320/390/1280: tres rutas, secundarios e iconos; 21 búsquedas y contadores por ancho (63), tres accesos por ancho (9), cuatro enlaces NAV-01, cero desbordamientos y errores JS. Tres capturas generadas sin inspección individual. Tres BrokenPipeError del servidor HTTP local y aviso de deprecación Node no bloqueantes; no se registraron respuestas HTTP de subrecursos. Cotejo independiente confirma HTML fuera de las tres filas idéntico, SVG Kinnor intacto y búsquedas correctas. Desde commit probado solo registro editorial modificado antes del cierre. Certificado rim01-control-final.json. Cierre definitivo RIM-01, sin publicación.
+
+## RIM-02 — Apertura y propuestas (2026-12-09)
+
+rim02-propuestas.md: RIM-02a.1 encabezados; RIM-02b.1–3 referencias de Kinnor, Tof y Ugab; RIM-02c.1 relaciones, RIM-02c.2 bibliografía y estructura académica; RIM-02d controles. Cotejo con modelos RM/RO/RSV: unificar referencias, colocar P6 dentro de Referencias, consolidar listas relacionadas, conservar contenido y destinos; no modificar imágenes, escenas ni fuentes. Pendiente aprobación específica. Sin publicación.
