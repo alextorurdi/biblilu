@@ -61,3 +61,11 @@ rim02-propuestas.md: RIM-02a.1 encabezados; RIM-02b.1–3 referencias de Kinnor,
 ## RIM-02 — Aprobación e integración (2026-12-09)
 
 Aprobadas RIM-02a.1, RIM-02b.1–3, RIM-02c.1–2 y RIM-02d. Integradas las tres fichas en 3dc8758, 5992817 y 9b26eec. Tres encabezados secundarios en cursiva; referencias unificadas y dos P6 bajo Referencias; seis relaciones en listas y seis enlaces bibliográficos de Tof conservados. Control independiente scripts/check_rim02.py y workflow rim02-control.yml; ajuste del comparador para evitar espacios artificiales al insertar enlaces en b7afb979. Pendiente resultado de ejecución estática y Chromium. Sin publicación.
+
+## RIM-02 — Cierre definitivo (2026-12-09)
+
+Primera ejecución 48290397936 (job 148256038996) falló por comparación de texto con espacios añadidos artificialmente por BeautifulSoup en referencias de Kinnor; corregido exclusivamente el comprobador en b7afb979. Ejecución 48290429666 (job 148256147495) success, artefacto 16276456887. Estático: tres fichas, 26 referencias, seis relaciones, seis fuentes, dos P6, tres figuras, párrafos académicos y destinos conservados. Chromium 320/390/1280: tres fichas, dos retornos P6, seis relaciones contabilizadas, doce enlaces NAV-01 por resolución, cero desbordamientos, errores JS o HTTP locales. Nueve capturas no inspeccionadas individualmente. Sin modificaciones de índice, escenas, catálogos ni imágenes. Certificado rim02-control-final.json. Cierre definitivo RIM-02.
+
+## RIM-03 — Apertura (2026-12-09)
+
+Plan rim03-plan.md. RIM-03a Kinnor, RIM-03b Tof, RIM-03c Ugab, RIM-03d auditoría académica conjunta. Cotejar BES y hebreo, hechos, identificación organológica, evidencia histórica y arqueológica, usos, simbolismo, etimología y fuentes; propuestas concretas con reservas de acceso para aprobación expresa antes de integrar. RIM-03a abierta; aún no se han realizado propuestas académicas documentadas ni cambios de contenido. Sin publicación.
