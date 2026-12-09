@@ -53,10 +53,17 @@ for f in c['filas']:
                 word_checks+=1
             if field=='concordancia': assert (fid,r) in M
             evidence.setdefault((fid,r),[]).extend(q[hfield])
+            for phrase in q.get('sintagmas',[]):
+                assert len(phrase['palabras'])==len(phrase['codigos'])
+                for w,code in zip(phrase['palabras'],phrase['codigos']):
+                    assert code in codes(H[r][w['id']]) and H[r][w['id']]==w['lemma']
+                    word_checks+=1
+                evidence[(fid,r)].append(phrase)
     for r,cs in raw.items():
         if cs&selected[fid] and r not in covered: raw_gaps.append([fid,r])
 assert not raw_gaps
-assert all(evidence.get(k) for k,x in M.items() if x['clase'] in ('E','R'))
+unsupported=[k for k,x in M.items() if x['clase'] in ('E','R') and not evidence.get(k)]
+assert not unsupported, unsupported
 # Read the published scene HTML, independently recover note anchors and actual entries.
 N={};V={};entries=set()
 for path in i['escenas']:
