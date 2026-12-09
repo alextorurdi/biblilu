@@ -717,3 +717,11 @@ Aprobado por el usuario el inventario [rsv06c1-inventario.json](rsv06c1-inventar
 ## RSV-06c.2 — Apertura
 
 Cotejar tratamiento de body/text/modal_body/living_modal, canonical y remisiones, referencias, bibliografía y relaciones; identificar riesgos de duplicación de enlaces y pérdida P6. Contrastar modelos aprobados RM y RO. Mantener intactos HTML, datos, recursos y BES; no ejecutar regeneradores. Propuestas de adaptación en RSV-06c.3.
+
+## RSV-06c.2 — Aprobación y cierre (2026-12-09)
+
+Aprobado por el usuario el cotejo [rsv06c2-cotejo.json](rsv06c2-cotejo.json), commit 87569187b596dab72c9c130f5ad7d5dd64a6fa2b. 46/46 fichas, 460/460 controles estáticos, 498 enlaces Markdown, 112 retornos P6 certificados, 206 menciones, 254 referencias, 112 asociaciones documentales, 47 fuentes y 60 relaciones. Se ratifican D1–D7; la discrepancia heredada en cobertura_texto.traducciones se tratará mediante propuesta explícita. Cierre en alcance estático, sin ejecución ni cambios operativos.
+
+## RSV-06c.3 — Apertura
+
+Elaborar propuestas de adaptación del selector, reconstrucción aislada, protección de catálogos y HTML, metadatos BES, índices, búsqueda y controles de regresión, sin integrar hasta aprobación expresa. La reproducción de la edición certificada no equivale a regeneración semántica general desde datos fuente.
