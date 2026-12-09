@@ -1,0 +1,49 @@
+{
+  "fase": "RIM-07d",
+  "fecha": "2026-12-09",
+  "estado": "publicada_verificacion_integral_en_curso",
+  "autorizada": true,
+  "integracion": "bfb38f1463554b9d676fc439bb443a9119e03887",
+  "candidato": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
+  "base": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "sha256_patch": "ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3",
+  "main": {
+    "docs_identicos": 992,
+    "metadatos_identicos": 17
+  },
+  "publico": {
+    "url": "https://alextorurdi.github.io/biblilu/",
+    "ejecucion": 48347778024,
+    "trabajo": 148459553224,
+    "artefacto": 16305904426,
+    "digest": "sha256:b10b4ff516c6f5228136406588fe19c17e5ee1d2fe15f3b781fd1547359e2522",
+    "resultado": "success",
+    "recursos_identicos": 52,
+    "delta_completo": 12,
+    "escenas": 34,
+    "intentos": 3
+  },
+  "reconstruccion_main": {
+    "ejecucion": 48347777922,
+    "trabajo": 148459553112,
+    "resultado": "success"
+  },
+  "incidencias": [
+    {
+      "ejecucion": 48347778145,
+      "trabajo": 148459555134,
+      "resultado": "failure",
+      "causa": "Verificador histórico exigía snapshot RSV de 989 archivos; divergencias exactamente las 9 modificaciones y 3 altas de RIM.",
+      "correccion": "3edc27d57d9e8fae7db616887505e8000402e44c",
+      "nueva_ejecucion": 48348058418,
+      "estado": "pendiente_certificacion"
+    }
+  ],
+  "controles_integrales": {
+    "publico": 48348058418,
+    "reconstruccion": 48348058520,
+    "estado": "en_curso"
+  },
+  "hom_menciones_pendiente": true,
+  "cierre_definitivo": false
+}
