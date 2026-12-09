@@ -177,3 +177,7 @@ Candidato af45305. Cotejo independiente de árboles y blobs satisfactorio: cinco
 ## RIM-05c — Apertura e inicio de cotejo (2026-12-09)
 
 rim05c-inicio.json: cuatro lotes de once fuentes; cotejo inicial Riley, registro institucional confirma autor, año, título y volumen/número, paginación 23–47 corroborada secundariamente pero pendiente de cotejo de extremos en original. Ninguna nueva corrección operativa sin aprobación; sin publicación.
+
+## RIM-05c — Cotejo por fuentes y propuestas (2026-12-09)
+
+rim05c-propuestas.md. Once fuentes y 18 asociaciones cotejadas individualmente contra fichas aprobadas; cuatro lotes de propuestas. Se propone conservar todos los registros/asociaciones; precisar respaldo HALOT, distinguir placas y figurillas en Tof, separar respaldo Lee de comparación de traducciones, añadir accesos complementarios Braun/Paz y documentar Riley 23–47 corroborada por transcripción (inicio inferido, final visible; PDF original inaccesible). No lectura íntegra de fuentes reservadas ni sondeo de 73 URL BDB. Pendiente aprobación explícita; sin cambios operativos ni publicación.
