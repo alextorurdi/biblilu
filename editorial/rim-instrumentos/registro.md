@@ -321,3 +321,5 @@ Plan rim06d-plan.json. Controles técnicos, visuales, funcionales y regresión d
 ## RIM-06d — Preparación de controles ejecutables (2026-12-09)
 
 Comprobador específico y workflow de solo lectura integrados, basados en RSV-06d. Tres anchuras, seis disparadores reales por anchura, tres fichas y seis figuras, rutas y bibliografía, regresión 155 modales anteriores y comparación estática de 594 modales no RIM. Pruebas pendientes de ejecución/cotejo; no se modifica contenido.
+
+Ejecución RIM06d 48345088621 en curso sobre 44bc05a; revalidación de huella RIM06c 48344780740 completed (conclusión success). Sin certificación visual todavía.
