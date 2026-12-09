@@ -1,6 +1,6 @@
 {
   "fase": "RSV-06b.3b",
-  "estado": "modelo_rectificado_aprobado_lotes_y_secuencia_pendientes",
+  "estado": "aprobacion_editorial_completa_integracion_diferida_rsv06b3e",
   "base": "b0bd213a480741d56f9106bb54dd8ae43b58257c",
   "totales": {
     "fichas": 36,
@@ -111,19 +111,19 @@
       "id": "RSV-06b.3b.1",
       "titulo": "Lote 1",
       "accion": "Aceptar la sincronización íntegra de las fichas 1–12, conforme a matriz 01.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.3b.2",
       "titulo": "Lote 2",
       "accion": "Aceptar la sincronización íntegra de las fichas 13–24, conforme a matriz 02, incluidas las citas de Hess aprobadas y Nefilim sin ilustración.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.3b.3",
       "titulo": "Lote 3",
       "accion": "Aceptar la sincronización íntegra de las fichas 25–36, conforme a matriz 03.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.3b.4",
@@ -134,8 +134,8 @@
     {
       "id": "RSV-06b.3b.5",
       "titulo": "Preservación y secuencia",
-      "accion": "Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones. La aprobación de los valores de body/text de las matrices sigue pendiente; aplazar su integración a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Excluir entry_html de la integración. Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.",
-      "estado": "pendiente_aprobacion"
+      "accion": "Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones. Aprobados los valores de body/text de las matrices; aplazar su integración a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Excluir entry_html de la integración. Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.",
+      "estado": "aprobada_2026-12-09"
     }
   ],
   "limites": [
@@ -143,5 +143,14 @@
     "Fragmentos HTML de las matrices: evidencia histórica únicamente; no incorporar entry_html al modelo operativo. body/text no reproducen figuras/details, que se preservan en HTML y estructuras existentes.",
     "No ejecutar generador ni publicar hasta controles posteriores.",
     "Integración aplazada a 3e tras 3c/3d."
-  ]
+  ],
+  "condicion_modal": "Conservar intactos los 46 modelos modales aprobados en RSV-06a: categoría, nombre, transliteración o calificador cuando corresponda, exclusivamente la introducción literal y enlace a ficha completa. No incorporar apartados académicos, figuras, pies, referencias, bibliografía, P6 ni relaciones al modal. La actualización de body/text afecta exclusivamente al contenido fuente; no usar body completo como cuerpo modal. Mantener el tratamiento de las diez remisiones aprobado en RSV-06a.",
+  "control_aprobacion": {
+    "fecha": "2026-12-09",
+    "matrices_hash_coincidente": 3,
+    "filas": 36,
+    "ids_unicos": 36,
+    "integracion": "RSV-06b.3e tras 3c y 3d",
+    "alcance": "control documental de aprobación; sin integración ni pruebas de ejecución"
+  }
 }

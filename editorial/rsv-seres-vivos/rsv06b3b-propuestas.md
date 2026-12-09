@@ -1,6 +1,6 @@
 # RSV-06b.3b — Cotejo integral de 36 fichas principales
 
-Estado: RSV-06b.3b.4 rectificada y aprobada expresamente el 2026-12-09; RSV-06b.3b.1–3 y .5 pendientes de aprobación explícita. Base congelada b0bd213a480741d56f9106bb54dd8ae43b58257c. Solo documentos de propuesta; sin cambios en datos ni fichas. Se han cotejado los 36 fragmentos completos tras h1 del artículo, incluido HTML de figuras, referencias, citas, detalles P6, relaciones y bibliografía. Comparación de bloques de texto por apartado tras normalizar espacios, asteriscos y etiquetas de enlaces internos. No equivale a nueva verificación documental externa ni prueba de ejecución en navegador.
+Estado: RSV-06b.3b.1–5 aprobadas expresamente el 2026-12-09, incluida la rectificación .4. Cotejo y aprobación editorial cerrados; integración diferida a RSV-06b.3e.
 
 ## Resultados
 
@@ -63,7 +63,7 @@ Estado: RSV-06b.3b.4 rectificada y aprobada expresamente el 2026-12-09; RSV-06b.
 | 35 | Trigo (animales/trigo) | Introducción; Hechos bíblicos; Identificación; Etimología; Referencias | Características y usos; Bibliografía de apoyo |
 | 36 | Vid (animales/vid) | Hechos bíblicos; Identificación; Etimología; Referencias | Características y usos; Bibliografía de apoyo; Fichas relacionadas |
 
-## Propuestas para aprobación
+## Propuestas aprobadas
 
 ### RSV-06b.3b.1 — Lote 1
 
@@ -81,10 +81,16 @@ Aceptar la sincronización íntegra de las fichas 25–36, conforme a matriz 03.
 
 Reutilizar la arquitectura aprobada en RM-06 y RO-06: no incorporar entry_html en los datos operativos. Mantener body como contenido académico completo en Markdown, text como contenido textual derivado con el prefijo castellano aprobado, modal_body como introducción literal y living_modal como equivalente de material_modal y object_modal. Las fichas HTML aprobadas son la referencia editorial; preservar sus recursos, figuras, pies, detalles P6, enlaces, reservas y atributos sin duplicarlos en un nuevo campo HTML. Mantener referencias, bibliografía y relaciones en los campos estructurados que correspondan. Los fragmentos HTML de las matrices son exclusivamente evidencia del cotejo, no campos a integrar. En RSV-06c comprobar la paridad y adaptar los generadores al modelo común sin regeneración destructiva ni pérdida de enlaces, énfasis, recursos o estructura; no ejecutar regeneración mientras no se verifique dicha paridad.
 
-### RSV-06b.3b.5 — Preservación y secuencia (pendiente)
+### RSV-06b.3b.5 — Preservación y secuencia (aprobada)
 
-Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones. La aprobación de los valores de body/text de las matrices sigue pendiente; aplazar su integración a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Excluir entry_html de la integración. Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.
+Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones. Aprobados los valores de body/text de las matrices; aplazar su integración a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Excluir entry_html de la integración. Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.
 
 ## Límites y decisiones técnicas
 
-Los fragmentos HTML de las matrices se conservan como evidencia histórica del cotejo; la propuesta inicial de almacenarlos como entry_html queda sustituida por la rectificación aprobada. Los derivados body/text no reproducen por sí solos figuras ni details P6; los recursos permanecen en las fichas certificadas y en sus estructuras existentes. La sintaxis de enlaces requiere comprobar el generador en RSV-06c. No regenerar de forma destructiva ni publicar hasta controles posteriores. No se afirma control visual ni nueva validación externa. Solo se aprueba el modelo técnico .4, no los tres lotes de contenido ni .5.
+Los fragmentos HTML de las matrices se conservan como evidencia histórica del cotejo; la propuesta inicial de almacenarlos como entry_html queda sustituida por la rectificación aprobada. Los derivados body/text no reproducen por sí solos figuras ni details P6; los recursos permanecen en las fichas certificadas y en sus estructuras existentes. La sintaxis de enlaces requiere comprobar el generador en RSV-06c. No regenerar de forma destructiva ni publicar hasta controles posteriores. No se afirma control visual ni nueva validación externa. Aprobadas las cinco propuestas, con la rectificación .4 y la condición modal explícita siguiente.
+
+## Condición de integración aprobada
+
+Conservar intactos los 46 modelos modales aprobados en RSV-06a: categoría, nombre, transliteración o calificador cuando corresponda, exclusivamente la introducción literal y enlace a ficha completa. No incorporar apartados académicos, figuras, pies, referencias, bibliografía, P6 ni relaciones al modal. La actualización de body/text afecta exclusivamente al contenido fuente; no usar body completo como cuerpo modal. Mantener el tratamiento de las diez remisiones aprobado en RSV-06a.
+
+Control documental de aprobación: tres matrices con hashes coincidentes, doce fichas por lote y 36 IDs únicos. Sin modificar datos operativos ni publicar. Siguiente: RSV-06b.3c, cotejo de las diez remisiones; consolidación en 3d e integración en 3e.
