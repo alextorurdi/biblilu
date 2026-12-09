@@ -129,3 +129,7 @@ Documento rim04b-propuestas.md. Nueve opciones de conservación y ampliación, s
 ## RIM-04b — Aprobación y cierre definitivo (2026-12-09)
 
 El editor aprueba K0, K1, T0, T1, U0, U2, sus pies y RIM-04b.4. Se excluyen K2, T2 y U1. Se cierra RIM-04b y abre RIM-04c para integrar exclusivamente la selección. Las tres fichas institucionales del Met se han cotejado nuevamente; las imágenes directas verificadas son IIIF 546960/1206390, 241236/526936 y 889769/2229391. Sin publicación.
+
+## RIM-04c — Integración gráfica (2026-12-09)
+
+Candidato integrado a762fcb73ae75e7483d0076c57435b466076192e; ejecución 48312378731, job 148332652563, success; artefacto 16291160923. Selección exclusiva K0/K1, T0/T1, U0/U2. Tres imágenes nuevas WebP (837×1200, 1200×1200, 1058×1200; 642642 bytes en conjunto); procedencia institucional, CC0 y SHA256 origen/local en rim04c-recursos.json. Tres archivos previos conservados; T0 conserva SHA256 P5 y CC BY-SA 4.0. Cotejo directo de blobs confirma HTML ajeno a figuras idéntico en tres fichas y solo seis archivos web modificados/añadidos. Inspeccionadas visualmente las tres imágenes WebP integradas. K1 pesa más que el JPEG servido; se mantiene calidad 88 y dimensiones sin ampliación, conforme a formato aprobado, no afirmar ahorro de peso. Control independiente de navegador 48312686489 lanzado; cierre condicionado a su resultado. Capturas completas para RIM-04d. Rama main intacta. Sin publicación.
