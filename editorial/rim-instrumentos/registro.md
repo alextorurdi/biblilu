@@ -273,3 +273,7 @@ El editor aprueba RIM-06b.4.1–4. Fuente 9b7b14b, maestro ad81672, catálogo mo
 ## RIM-06b.5 — Apertura y cotejo de referencias, relaciones y renderizador (2026-12-09)
 
 rim06b5-propuestas.json (298458c). Extracción de las tres secciones Referencias, Bibliografía de apoyo y Fichas relacionadas; cuatro destinos bíblicos únicos por ficha-versículo, 18 asociaciones recíprocas en 11 IDs del catálogo de 330, seis relaciones dirigidas en orden HTML. JS fuente/publicado iguales, cuatro sustituciones puntuales propuestas con selector instrumentos; CSS distintos, añadir regla de subtítulo individualmente preservando PA09b. Cinco propuestas pendientes de aprobación; contrato 15/19/5 y pruebas estáticas tras integración; generadores RIM06c, navegador RIM06d. Sin cambios operativos nuevos ni publicación.
+
+## RIM-06b.5 — Aprobación e integración (2026-12-09)
+
+El editor aprueba RIM-06b.5.1–5 («apruebo todo, continúa»). Integrados los cuatro campos de referencias, enlaces, relaciones y bibliografía en fuente y maestro, con trazabilidad aditiva; cuatro sustituciones JS y regla CSS puntual en ambos recursos. Sin tocar catálogo modal, HTML, BES, generadores, otras categorías o PA09b. Pendiente relectura independiente y cierre. Sin publicación.
