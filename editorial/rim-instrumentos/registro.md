@@ -249,3 +249,11 @@ El editor aprueba RIM-06b.1.1–6. Inventario actualizado en f33c3fa; certificad
 ## RIM-06b.2 — Apertura y cotejo de identidad (2026-12-09)
 
 rim06b2-propuestas.json (503a4aa). Tres nombres, rutas y entradas de índice correctos; título Tof discrepante en los tres catálogos, categoría modal Tof con capitalización histórica; faltan tres transliteraciones en fuente y maestro y tres canonicals explícitos en fuente. Cuatro propuestas individuales y transversales: identidad Kinnor, Tof, Ugab y preservación de metadatos/variantes con trazabilidad; modelo modal íntegro diferido a RIM06b.3 y override a RIM06c. Pendientes aprobación e integración. Sin cambios operativos ni publicación.
+
+## RIM-06b.2 — Aprobación, integración y cierre definitivo (2026-12-09)
+
+El editor aprueba RIM-06b.2.1–4. Fuente aeb4eb8, maestro 56a79a1, catálogo modal dab2586, aprobaciones 57e18d6. Relectura independiente antes/después: exclusivamente 3/3/1 registros afectados; campos exactos, cardinalidades 598/598/597, claves y orden, metadatos globales, tres HTML y rutas intactos. Títulos y transliteraciones en paridad; cuerpos, menciones, bibliografía, relaciones, override, índice y BES sin cambios. Cierre definitivo certificado en rim06b2-control-final.json (de691fd), cero propuestas pendientes. Sin generadores ni publicación.
+
+## RIM-06b.3 — Apertura y cotejo integral de cuerpos (2026-12-09)
+
+rim06b3-propuestas.json (14ec510). Tres cuerpos históricos divergentes, 17 bloques por apartado diferentes, seis apartados ausentes y uno coincidente en texto visible (Referencias Ugab). Extracción íntegra conforme al modelo RSV: 7 encabezados por ficha, 5829/6673/4237 caracteres académicos propuestos, 315/364/280 modales aprobados; paridad de 34 enlaces académicos, 39 cursivas, 11 negritas, dos details P6 y cero residuo de HTML no procesado. Seis figuras excluidas únicamente del cuerpo textual, preservadas en fragmento HTML y manifiesto gráfico. Cuatro propuestas individuales y transversales pendientes de aprobación; sin integración de cuerpos, menciones, renderizador, generadores ni publicación. HOM-MENCIONES preservado.
