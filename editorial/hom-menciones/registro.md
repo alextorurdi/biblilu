@@ -44,3 +44,8 @@ Cruce de 47 registros y 706 parejas con BES y OSHB fijado, catálogo histórico 
 ## HOM-02a — Cierre definitivo y apertura HOM-02b (2026-12-10)
 
 Aprobación expresa HOM-02a.1, HOM-02a.2, HOM-02a.3, HOM-02a.4, HOM-02a.5, HOM-02a.6, HOM-02a.7. Matriz editorial aprobada de 47 registros y 706 parejas: 152 E, 554 C, 0 D/R; 18 duplicidades de identidad excluidas del cómputo, 134 menciones globales, 99 históricas conservadas y 35 altas netas de duplicidades, 7 históricas C. Controles satisfactorios; sin propuestas pendientes. HOM-02b abierta con inventario de altas/bajas por registro; cotejo operativo y reglas pendientes, integración de producción reservada a HOM-06. Sin publicación.
+
+
+## HOM-02b.1 — Cotejo de catálogos y modales (2026-12-10)
+
+47 registros fuente y maestro, 46 modales; Amorreo exclusión deliberada. Paridad histórica de 106 menciones; 35 altas, 7 bajas, 134 computables sin duplicados. 9 registros con cambios de listas. Cinco propuestas pendientes: sincronización, remisiones, Hebreos diferenciado, identidad semántica separada de navegación y preservación de contenidos. Campos técnicos preliminares. Sin cambios operativos ni publicación.
