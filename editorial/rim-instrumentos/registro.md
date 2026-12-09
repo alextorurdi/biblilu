@@ -141,3 +141,7 @@ Ejecución 48312686489, job 148333738121, success; artefacto 16291301262. Seis h
 ## RIM-04c — Cierre definitivo (2026-12-09)
 
 El editor aprueba expresamente los resultados de rim04c-control-final.json. Cierre definitivo de RIM-04c, con las reservas registradas. Apertura RIM-04d: controles integrales técnicos, documentales y visuales del candidato a762fcb. Sin publicación.
+
+## RIM-04d — Auditoría gráfica integral (2026-12-09)
+
+Ejecución 48319276601, job 148357045687, success; artefacto 16294470142. Seis hashes y créditos, tres originales idénticos a main, dos grupos SVG idénticos a matriz, HTML no gráfico, índice, escenas, BES y bibliografía intactos. Recotejo directo fichas Met y Commons, licencias y tres imágenes IIIF. Chromium 320/390/1280: 18 imágenes decodificadas y ampliaciones por teclado, nueve iconos, 36 enlaces superiores de fichas, cero errores JS/HTTP locales y desbordamientos. Inspeccionadas las seis láminas de evidencias (18 figuras con pie y nueve vistas generales reducidas de páginas completas), commit f780395; sin incidencias visuales bloqueantes. Certificado rim04d-control-final.json. Reservas: vistas generales reducidas, no comparación píxel a píxel JPEG T0, licencia pública individual K0/U0 no acreditada, incremento de peso K1, no auditoría WCAG ni otros motores, aviso Node. RIM-04d completada, resultados sometidos a aprobación de cierre definitivo RIM-04 e inicio RIM-05. Main intacta, sin publicación.
