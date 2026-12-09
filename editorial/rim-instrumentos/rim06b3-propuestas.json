@@ -1,7 +1,7 @@
 {
   "fase": "RIM-06b.3",
   "fecha": "2026-12-09",
-  "estado": "abierta_cotejo_completado_pendiente_aprobacion",
+  "estado": "aprobado_integrado_pendiente_control",
   "base": "57e18d6a6b4e4feb75248373b86f9ae4a6223bb4",
   "cierre_previo": "de691fdcf6467e72badbf6d05b94d93d3f4e2194",
   "criterio": "Precedente RSV06b.3b: Markdown con enlaces y énfasis literales; conservar párrafos, listas, summary/P6, excluir figuras del cuerpo textual manteniéndolas íntegras en HTML y manifiesto. body/text académico y modal_body/objeto separados. No modificar HTML ni datos operativos sin aprobación del lote.",
@@ -420,9 +420,15 @@
     }
   ],
   "limites": [
-    "Cotejo estático de HTML y cuerpos fuente; no ejecución de generadores, navegador ni sondeo externo.",
-    "La paridad de enlaces comprobada en contenido académico no incluye pies de figuras, preservados en HTML y manifiesto.",
-    "Las referencias, bibliografía y relaciones estructuradas se sincronizarán en RIM06b.5; menciones C en RIM06b.4."
+    "Integrados solo los cuerpos académicos y modelos modales aprobados; menciones C RIM06b.4, referencias/bibliografía/relaciones y renderizador RIM06b.5, override RIM06c.",
+    "Sin ejecución de generadores, navegador ni nuevo sondeo externo."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "aprobadas": [
+    "RIM-06b.3.1",
+    "RIM-06b.3.2",
+    "RIM-06b.3.3",
+    "RIM-06b.3.4"
+  ],
+  "aprobacion_literal": "Apruebo RIM-06b.3.1, RIM-06b.3.2, RIM-06b.3.3 y RIM-06b.3.4."
 }
