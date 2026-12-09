@@ -181,3 +181,7 @@ rim05c-inicio.json: cuatro lotes de once fuentes; cotejo inicial Riley, registro
 ## RIM-05c — Cotejo por fuentes y propuestas (2026-12-09)
 
 rim05c-propuestas.md. Once fuentes y 18 asociaciones cotejadas individualmente contra fichas aprobadas; cuatro lotes de propuestas. Se propone conservar todos los registros/asociaciones; precisar respaldo HALOT, distinguir placas y figurillas en Tof, separar respaldo Lee de comparación de traducciones, añadir accesos complementarios Braun/Paz y documentar Riley 23–47 corroborada por transcripción (inicio inferido, final visible; PDF original inaccesible). No lectura íntegra de fuentes reservadas ni sondeo de 73 URL BDB. Pendiente aprobación explícita; sin cambios operativos ni publicación.
+
+## RIM-05c — Aprobación e integración (2026-12-09)
+
+El editor aprueba RIM-05c.1–4. Se integran exclusivamente las tres precisiones de Tof (HALOT, testimonios iconográficos y Ez 28:13), dos accesos complementarios Braun/Paz y las reservas documentales de rim05c-decisiones.json. Para Ez 28:13 se utiliza la redacción mostrada al editor, sin nombrar versiones castellanas no cotejadas; HALOT conserva cognados con reserva explícita. Riley 23–47 se conserva con corroboración por transcripción, no facsímil. Kinnor, Ugab y las once referencias APA se conservan; sin publicación. Pendiente cotejo independiente.
