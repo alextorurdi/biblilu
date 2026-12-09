@@ -229,3 +229,11 @@ rim06-inicio.json. RIM06a iniciada con relectura de fuente, maestro, modal y tre
 ## RIM-06a — Cotejo de modales y propuestas (2026-12-09)
 
 rim06a-modelo.json y rim06a-propuestas.md. Cotejo de 109 modales estructurados RM/RO/RSV, paridad body/modal_body, diez remisiones RSV preservadas. Tres introducciones extraídas literalmente de HTML sin figuras: 315/364/280 caracteres frente a 2605/3401/2198; cinco encabezados históricos por modal. Se propone instrument_modal equivalente a RM/RO, tres títulos/transliteraciones y enlaces propios, categoría Instrumentos musicales; Tof normalización de título/categoría. JS idéntico, CSS no (PA09b exclusivo docs), no sobrescribir. Cinco decisiones pendientes de aprobación. RIM06b/c integración y generadores, RIM06d pruebas. Sin cambios operativos ni publicación; HOM-MENCIONES pendiente.
+
+## RIM-06a — Aprobación y cierre definitivo (2026-12-09)
+
+El editor aprueba RIM-06a.1–5. Modelo instrument_modal aprobado; cotejo independiente exacto de tres nombres, transliteraciones, canonicals y párrafos (315/364/280 caracteres), sin Markdown. 109 precedentes RM/RO/RSV con paridad fuente-modal, incluidas diez remisiones. Modelo C de cuatro pares cotejado con decisiones RIM05d, datos operativos aún históricos (12). 598 fuente/maestro, 597 modales; JS idéntico, CSS no idéntico por PA09b exclusivo publicado. Cero cambios operativos y propuestas pendientes. Certificado rim06a-control-final.json. Cierre definitivo en alcance editorial; integración RIM06b/c y pruebas RIM06d. Sin publicación.
+
+## RIM-06b — Apertura y diagnóstico inicial (2026-12-09)
+
+rim06b-inicio.json: seis lotes para cotejo y sincronización de campos, títulos, cuerpos, referencias, menciones C, relaciones y renderizador, con controles de alcance. Relectura inicial confirma tres cuerpos históricos, Tof sin transliteración en datos y sin override, menciones 8/0/4 frente a 2/1/1 aprobadas. No se modifican archivos operativos hasta cotejar y aprobar propuestas específicas. HOM-MENCIONES preservado; sin publicación.

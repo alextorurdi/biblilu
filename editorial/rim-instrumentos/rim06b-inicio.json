@@ -1,0 +1,86 @@
+{
+  "fase": "RIM-06b",
+  "fecha": "2026-12-09",
+  "estado": "abierta_diagnostico_inicial",
+  "base": "ec3a39a52090b889db3b0c24bbb1d1a0650065a0",
+  "objetivo": "Sincronizar las tres fichas aprobadas con fuente, maestro, recurso modal y renderizador, conservando cuerpo íntegro, introducción breve, referencias académicas y modelo C.",
+  "lotes": [
+    {
+      "id": "RIM-06b.1",
+      "alcance": "Inventario de campos y dependencias, modelo de datos y comparación RM/RO/RSV."
+    },
+    {
+      "id": "RIM-06b.2",
+      "alcance": "Cotejo y propuestas de títulos, transliteraciones, nombres y campos de las tres entradas."
+    },
+    {
+      "id": "RIM-06b.3",
+      "alcance": "Cotejo individual del cuerpo académico íntegro HTML y fuente; preservar énfasis, enlaces, reservas y referencias; separar modal_body."
+    },
+    {
+      "id": "RIM-06b.4",
+      "alcance": "Sincronizar cuatro menciones aprobadas modelo C, 32 unidades académicas y retornos; trazabilidad de nueve retiradas y una alta."
+    },
+    {
+      "id": "RIM-06b.5",
+      "alcance": "Relaciones dirigidas, referencias bíblicas, bibliografía, campos estructurados y adaptación exclusiva del renderizador modal."
+    },
+    {
+      "id": "RIM-06b.6",
+      "alcance": "Consolidación, paridad independiente y controles de alcance; preparar RIM06c sin regeneración global."
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "instrumentos/kinnor",
+      "titulo_anterior": "Kinnor (kinnôr)",
+      "categoria_anterior": "Instrumentos musicales",
+      "caracteres_anteriores": 2605,
+      "caracteres_propuestos": 315,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 4:21",
+        "Gn 31:27"
+      ],
+      "body_fuente_modal_historico_igual": true,
+      "override_instrumentos_revision": true,
+      "titulo_aprobado": "Kinnor (kinnôr)"
+    },
+    {
+      "id": "instrumentos/tof",
+      "titulo_anterior": "Tof",
+      "categoria_anterior": "Instrumentos Musicales",
+      "caracteres_anteriores": 3401,
+      "caracteres_propuestos": 364,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 31:27"
+      ],
+      "body_fuente_modal_historico_igual": true,
+      "override_instrumentos_revision": false,
+      "titulo_aprobado": "Tof (tōf)"
+    },
+    {
+      "id": "instrumentos/ugab",
+      "titulo_anterior": "Ugab (ʿûḡāḇ)",
+      "categoria_anterior": "Instrumentos musicales",
+      "caracteres_anteriores": 2198,
+      "caracteres_propuestos": 280,
+      "encabezados_markdown_anteriores": 5,
+      "referencias_menciones_aprobadas": [
+        "Gn 4:21"
+      ],
+      "body_fuente_modal_historico_igual": true,
+      "override_instrumentos_revision": true,
+      "titulo_aprobado": "Ugab (ʿûḡāḇ)"
+    }
+  ],
+  "restricciones": [
+    "No modificar fichas HTML aprobadas ni BES; conservar 598 fuente/maestro y 597 modales; no alterar categorías ajenas.",
+    "Conservar 32 referencias, 18 asociaciones y seis relaciones, seis figuras, cuatro pares de menciones; no agregar retornos de Jubal.",
+    "Preservar CSS específico PA09b; JS fuente/publicado iguales tras adaptación.",
+    "RIM06c resolverá override Tof y nota192 activa y reproducibilidad; RIM06d pruebas navegador y regresión.",
+    "HOM-MENCIONES pendiente tras RIM."
+  ],
+  "publicacion": false
+}

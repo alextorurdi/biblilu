@@ -1,0 +1,58 @@
+{
+  "fase": "RIM-06a",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_definitivamente_en_alcance_editorial",
+  "base": "ec3a39a52090b889db3b0c24bbb1d1a0650065a0",
+  "aprobadas": [
+    "RIM-06a.1",
+    "RIM-06a.2",
+    "RIM-06a.3",
+    "RIM-06a.4",
+    "RIM-06a.5"
+  ],
+  "propuestas_pendientes": 0,
+  "metodo": "Relectura independiente de las tres fichas HTML, extracción exacta de h1/transliteración y párrafos antes del primer h2 sin figuras; cotejo de modelo, rutas, datos y decisiones C; revisión de 109 modales y árboles Git.",
+  "controles": {
+    "modales_aprobados": 3,
+    "coincidencias_literal_html": 3,
+    "nombres": 3,
+    "transliteraciones": 3,
+    "canonicals_existentes": 3,
+    "parrafos": 3,
+    "caracteres": [
+      315,
+      364,
+      280
+    ],
+    "sin_markdown_literal": 3,
+    "precedentes": {
+      "RM": 27,
+      "RO": 36,
+      "RSV": 46,
+      "total": 109,
+      "paridad": 109,
+      "remisiones_RSV": 10
+    },
+    "cardinalidades": {
+      "fuente": 598,
+      "maestro": 598,
+      "modal": 597
+    },
+    "menciones_C_modelo_paridad": 4,
+    "menciones_operativas_historicas": 12,
+    "paridad_historica_3_fichas": true,
+    "js_identicos": true,
+    "css_identicos": false,
+    "css_lineas_fuente_en_publicado": true,
+    "css_PA09b_conservado": true,
+    "archivos_operativos_modificados": 0,
+    "archivos_eliminados": 0,
+    "homogeneizacion": "pendiente_posterior_a_RIM"
+  },
+  "reservas": [
+    "assets/style.css y docs/assets/style.css no son idénticos: el segundo conserva reglas PA-09b de notas; no copiar un archivo entero sobre el otro.",
+    "No se ha ejecutado Chromium ni se han generado capturas de los nuevos modales; propuestas solamente.",
+    "HOM-MENCIONES pendiente tras RIM, no intervenir en otros apéndices."
+  ],
+  "publicacion": false
+}
