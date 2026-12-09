@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM00_cerrada_HOM01_abierta",
+  "estado": "HOM01_cerrada_HOM02_abierta",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -88,7 +88,7 @@
     {
       "id": "HOM-01",
       "objetivo": "Matriz unificada de evidencia: normalización, cotejo individual de 156 fichas HTML, concordancias originales y BES, localización de omisiones. Separar pares, ocurrencias, notas, retornos y referencias.",
-      "estado": "controles_independientes_satisfactorios_cierre_propuesto_pendiente_conformidad",
+      "estado": "cerrada_definitivamente_documental",
       "matriz_base": "editorial/hom-menciones/hom01-matriz-base.json",
       "script": "scripts/check_hom01.py",
       "ejecucion": {
@@ -162,7 +162,7 @@
         {
           "id": "HOM-01d",
           "objetivo": "Controles de cobertura y consolidación de matriz, sin decisiones de cambio operativas",
-          "estado": "controles_independientes_satisfactorios_cierre_propuesto",
+          "estado": "cerrada_aprobada",
           "control": "hom01d-control.json",
           "ejecucion": {
             "id": 48365365046,
@@ -179,12 +179,14 @@
           "reservas": "232 D activas, 29 D adicionales, 6 E propuestas, remisiones y solapamientos por resolver en HOM-02–05. Preservar evidencia no prioritaria. Cierre definitivo pendiente de conformidad."
         }
       ],
-      "control_provisional": "hom01ab-control.json"
+      "control_provisional": "hom01ab-control.json",
+      "cierre": "hom01-cierre.json"
     },
     {
       "id": "HOM-02",
       "objetivo": "Propuestas RT: 47 registros; gentilicios, nombres personales/colectivos y remisiones.",
-      "estado": "pendiente"
+      "estado": "abierta_inventario_inicial",
+      "inventario": "hom02a-inventario.json"
     },
     {
       "id": "HOM-03",
