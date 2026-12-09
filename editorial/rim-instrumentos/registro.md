@@ -85,3 +85,11 @@ Tof: cotejar Gn 31:27 BES y hebreo, referencias, identificación organológica, 
 ## RIM-03b — Propuestas académicas de Tof (2026-12-09)
 
 rim03b-propuestas.md: RIM-03b.1 concordancia BES y 17 ocurrencias en 16 versículos según WLC; conservar 14 referencias, añadir Is 30:32 y Ez 28:13 como referencia discutida. RIM-03b.2 membranófono, materiales, ejecución, figurillas de Edad del Hierro y cautela sobre exclusividad femenina. RIM-03b.3 simbolismo, etimología y nueve asociaciones propuestas (seis existentes, Burgh reutilizado, Koitabashi 1993 y Lee 2021 nuevos). Cotejo BDB y Burgh en HTML, Riley mediante transcripción, Lee sección pertinente; Braun/Paz parcial, Meyers/Koitabashi resumen, HALOT acceso limitado e indexado, conservar reservas. No modificar Tof, nota 192, escenas, catálogo ni publicación hasta aprobación.
+
+## RIM-03b — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RIM-03b.1–3. Candidato 836ba9a. Cotejo independiente satisfactorio: 19 párrafos aprobados, 16 referencias (Ez 28:13 separado), nueve asociaciones recíprocas, 329 IDs únicos con paridad catálogo/HTML. H1, figura, P6, relaciones, NAV-01, destinos previos intactos. Solo tres archivos operativos modificados. Certificado rim03b-control-final.json. Reservas de acceso conservadas; no nueva ejecución Chromium. RIM-03b cerrada definitivamente.
+
+## RIM-03c — Apertura (2026-12-09)
+
+Ugab: cotejo de cuatro ocurrencias, BES, identificación organológica, hipótesis instrumentales, usos y etimología. Nuevas redacciones y asociaciones sujetas a aprobación. Sin publicación.
