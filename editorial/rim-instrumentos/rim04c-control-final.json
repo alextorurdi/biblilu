@@ -1,0 +1,74 @@
+{
+  "fase": "RIM-04c",
+  "fecha": "2026-12-09",
+  "estado": "integracion_y_controles_completados_pendiente_aprobacion_resultados",
+  "resultado": "success",
+  "seleccion": [
+    "K0",
+    "K1",
+    "T0",
+    "T1",
+    "U0",
+    "U2"
+  ],
+  "excluidos": [
+    "K2",
+    "T2",
+    "U1"
+  ],
+  "aprobacion_commit": "44b2e5368c60b8957a006a296a7001e0ba9fe7ea",
+  "candidato": "a762fcb73ae75e7483d0076c57435b466076192e",
+  "integracion": {
+    "run": 48312378731,
+    "job": 148332652563,
+    "artifact": 16291160923,
+    "digest": "sha256:76c16650b180bb7720bbe7647ff9b6477e0d0c3b7455c25135a2529a3bcc6f32"
+  },
+  "control": {
+    "commit": "ac245f2db4c5c3e1af8bafc9ffc6a19d8f5ad59a",
+    "run": 48312686489,
+    "job": 148333738121,
+    "artifact": 16291301262,
+    "digest": "sha256:28563d4c79e6df67f5832e8b6a3cd7e769f10810ff0ae498f614d07ea75824c4",
+    "conclusion": "success"
+  },
+  "estatico": {
+    "hashes": 6,
+    "originales_intactos": 3,
+    "figuras": 6,
+    "html_no_grafico_intacto": 3,
+    "archivos_web_modificados": 3,
+    "archivos_web_nuevos": 3,
+    "imagenes_webp_inspeccionadas": 3
+  },
+  "chromium": {
+    "anchos": [
+      320,
+      390,
+      1280
+    ],
+    "por_ancho": {
+      "fichas": 3,
+      "imagenes_decodificadas": 6,
+      "ampliaciones_teclado": 6,
+      "foco": 6,
+      "desbordamientos": 0,
+      "errores_js": 0,
+      "errores_http_locales": 0
+    },
+    "totales": {
+      "fichas": 9,
+      "imagenes_decodificadas": 18,
+      "ampliaciones_teclado": 18,
+      "foco": 18,
+      "capturas": 9
+    }
+  },
+  "reservas": [
+    "Capturas de página completa generadas, no inspeccionadas individualmente; auditoría integral RIM-04d pendiente.",
+    "Imágenes nuevas proceden de los endpoints IIIF enlazados en las fichas del Met, no se afirma descarga de los máximos originales de archivo. K1 creció de 270233 a 336194 bytes al convertir a WebP calidad 88; formato y tamaño dentro del criterio aprobado, sin afirmar reducción de peso.",
+    "Licencia pública individual de ilustraciones propias no acreditada; crédito BIBLILU conservado.",
+    "Aviso no bloqueante de deprecación Node.js 20. No se ejecutó una auditoría de accesibilidad completa ni se sondearon todos los enlaces externos."
+  ],
+  "publicacion_autorizada": false
+}
