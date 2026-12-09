@@ -576,3 +576,7 @@ Contraste de las cuatro matrices aprobadas e.4a–d con inventario y auditorías
 ## RSV-05e.5 — Apertura, cotejo y propuestas
 
 Base d46293f6f9c94a63f76f90455cdf31213e6c187e. rsv05e5-matriz.json y rsv05e5-propuestas.md. 32 retornos cotejados individualmente, conservar 31 y recuperar reciprocidad Gn 3:6; barrido ampliado 1533 versículos de JSON BES, 177 alertas/50 fuera del inventario inicial, 18 pares léxicos remanentes. Recuperar SV-18 (Gn 48:16 Ángel de Jehová) y SV-26 (Gn 40:11 Vid), documentados en P3. Proponer 5 enlaces contextuales al árbol prohibido; Cordero Gn 30:40, Cabra Gn 31:10,12, Ganado bovino Gn 49:6; nota 198 con paralelo Os 12:3–4 y enlace Ángeles. Conservar Gn 49:22, 50:9, resto de genéricos/remisiones/rangos y reservas. Previsión 12 altas (11 texto, 1 nota), 11 retornos, 6 P6, 5 citas en texto, un nuevo par ficha-fuente BDB a Ángel de Jehová, 4 accesos BDB. 234 entradas, 265 retornos, 31 sin entrada exacta, 112 P6, 102 citas, 112 pares bibliográficos, 325 registros, 262 notas/263 llamadas. Cotejo basado en alertas y fuentes particulares, no certificación absoluta de toda alusión del hebreo. Pendiente aprobación explícita. Sin modificar escenas ni fichas; sin publicación.
+
+## RSV-05e.5.1–9 — Aprobación editorial
+
+Aprobadas expresamente las nueve decisiones; integrar doce entradas, once retornos, seis P6, cinco citas, una asociación BDB, cuatro accesos y ampliación nota 198 sin renumerar. Cierre condicionado a controles. Sin publicación.
