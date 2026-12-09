@@ -1,6 +1,6 @@
 {
   "fase": "RIM-07",
-  "estado": "abierta_RIM07b_controles_CI_en_curso",
+  "estado": "RIM07b_y_RIM07c_cerradas_pendiente_autorizacion",
   "fecha": "2026-12-09",
   "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
   "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
@@ -16,39 +16,44 @@
     {
       "id": "RIM-07b",
       "objetivo": "Controles de prepublicación independientes: reconstrucción, inventario de destinos incluidos scripts/CSS/recursos, regresiones, evidencias Chromium y metadatos de publicación.",
-      "estado": "en_curso",
+      "estado": "cerrada",
       "script": "scripts/check_rim07.py",
       "workflow": ".github/workflows/rim07-control.yml",
       "ejecucion": {
         "id": 48346543127,
         "commit": "0284e733c12b98b4d32bbc6ee1aa5bf3177529eb",
-        "estado_observado": "in_progress",
+        "estado_observado": "completed",
         "url": "https://github.com/alextorurdi/biblilu/actions/runs/48346543127",
         "trabajos": [
           {
             "id": 148455086466,
             "nombre": "control",
-            "estado": "in_progress",
-            "conclusion": null
+            "estado": "completed",
+            "conclusion": "success",
+            "artefacto": 16305403923
           },
           {
             "id": 148455087033,
             "nombre": "browser",
-            "estado": "in_progress",
-            "conclusion": null
+            "estado": "completed",
+            "conclusion": "success",
+            "artefacto": 16304699085
           }
-        ]
-      }
+        ],
+        "conclusion": "success"
+      },
+      "control": "rim07bc-certificacion.json"
     },
     {
       "id": "RIM-07c",
       "objetivo": "Consolidar candidato certificado y solicitar autorización explícita de publicación.",
-      "estado": "pendiente"
+      "estado": "cerrada_candidato_certificado",
+      "control": "rim07bc-certificacion.json"
     },
     {
       "id": "RIM-07d",
       "objetivo": "Solo tras autorización: comprobar base main, integrar candidato, verificar despliegue público y registrar cierre definitivo.",
-      "estado": "pendiente"
+      "estado": "pendiente_autorizacion_explicita"
     }
   ],
   "control_apertura": {
