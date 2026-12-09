@@ -1,0 +1,198 @@
+{
+  "base": "8f3418b00bb4b6d04eec5e6cdd7f34edfb35c07b",
+  "base_literal": "3b802238497ad85266d256486ec663e7f250c42b",
+  "controles": [
+    {
+      "control": "Auditoría nueva coincide exactamente con candidato certificado",
+      "satisfactorio": true
+    },
+    {
+      "control": "Cero incidencias, enlaces sin versículo, entradas sin retorno",
+      "satisfactorio": true
+    },
+    {
+      "control": "112 asociaciones exactas de matriz documental",
+      "satisfactorio": true
+    },
+    {
+      "control": "1533 versículos y marcado de discurso intactos frente a base RSV-05",
+      "satisfactorio": true
+    },
+    {
+      "control": "JSON BES íntegros, cobertura de 1533 IDs",
+      "satisfactorio": true
+    },
+    {
+      "control": "262 notas y 263 llamadas, secuencia sin saltos",
+      "satisfactorio": true
+    },
+    {
+      "control": "Disparadores de ficha y destinos coinciden",
+      "satisfactorio": true
+    },
+    {
+      "control": "112 retornos P6 corresponden a disparadores P6",
+      "satisfactorio": true
+    },
+    {
+      "control": "30 relaciones bidireccionales exactas",
+      "satisfactorio": true
+    },
+    {
+      "control": "47 fuentes y 325 registros únicos",
+      "satisfactorio": true
+    },
+    {
+      "control": "Accesos del catálogo presentes en HTML",
+      "satisfactorio": true
+    }
+  ],
+  "resumen": {
+    "enlaces_internos": 1142,
+    "anclas_internas": 653,
+    "enlaces_bibliograficos": 214,
+    "citas_en_texto": 102,
+    "retornos_p6": 112,
+    "enlaces_externos": 69,
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "catalogo": 325,
+    "fuentes_distintas": 47,
+    "pares_ficha_fuente": 112,
+    "pares_apoyo": 112,
+    "retornos_bibliograficos": 112,
+    "fuentes_con_url": 47,
+    "fuentes_sin_url": 0,
+    "fichas_con_referencias": 45,
+    "fichas_con_apoyo": 45,
+    "destinos_internos_distintos": 358,
+    "pares_retorno_biblico": 265,
+    "escenas": 34,
+    "versiculos": 1533,
+    "pares_entrantes_bes": 234,
+    "pares_entrantes_sin_retorno": 0,
+    "retornos_sin_entrante": 31,
+    "enlaces_escena_sin_versiculo_asignado": 0,
+    "relaciones_salientes": 49,
+    "relaciones_entrantes_otros_apendices": 11,
+    "otras_rutas_examinadas": 563,
+    "incidencias_estructurales": {}
+  },
+  "accesos": {
+    "urls": 245,
+    "asociaciones_url": 245,
+    "estados": {
+      "200": 156,
+      "202": 1,
+      "203": 13,
+      "403": 73,
+      "no_verificado": 2
+    },
+    "fuentes_con_2xx": 38,
+    "fuentes_sin_2xx": [
+      "bib-gordon-c-1997-6",
+      "bib-lanfer-2012-remembering-eden",
+      "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+      "bib-hundley-2016-of-god-and-angels",
+      "bib-angel-walsh-2019-angels",
+      "bib-carlill-2014-cherubim-seraphim",
+      "bib-cornell-common-raven",
+      "bib-cornell-rock-pigeon",
+      "bib-weiss-zohary-2011-founder-crops"
+    ],
+    "limite": "HTTP 2xx no acredita pertinencia ni lectura completa; HTTP 403/429/timeout no prueba enlace roto; 404/410 requieren cotejo individual."
+  },
+  "reservas": [
+    "Disponibilidad y contenido remoto no equivalentes",
+    "Conservar reservas y grados de acceso de matriz documental",
+    "Sincronización de generadores y modales, inspección visual en RSV-06"
+  ],
+  "estado": "cierre_definitivo_RSV-05",
+  "candidato_certificado": "bc775cf4b728b07070e973f73fd05aa5845e5324",
+  "ejecucion": 48254173378,
+  "artefactos": [
+    {
+      "id": 16260661005,
+      "digest": "sha256:b5adf8eae2f2bccb39f0e8d98bfb68a308401036b9f6780611e68a365aa48cbc"
+    }
+  ],
+  "comprobacion_complementaria": [
+    {
+      "id": "bib-gordon-c-1997-6",
+      "url": "https://obnb.uk/p11952980-the-bible-and-the-ancient-near-east",
+      "alcance": "Registro bibliográfico; reserva p. 36 intacta",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-lanfer-2012-remembering-eden",
+      "url": "https://academic.oup.com/book/5292",
+      "alcance": "Ficha editorial y DOI coincidentes; no lectura íntegra",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+      "url": "https://powo.science.kew.org/",
+      "alcance": "Portal institucional indexado; no se acredita acceso individual a las 28 URL",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-hundley-2016-of-god-and-angels",
+      "url": "https://doi.org/10.1093/jts/flw066",
+      "alcance": "Ficha editorial, autor, volumen y páginas",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-angel-walsh-2019-angels",
+      "url": "https://academic.oup.com/reference/62341/reference-article-abstract/554099989",
+      "alcance": "Entrada editorial y DOI; conservar versión aprobada 2019",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-carlill-2014-cherubim-seraphim",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/1474225X.2014.900713",
+      "alcance": "Página editorial del artículo",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-cornell-common-raven",
+      "url": "https://www.allaboutbirds.org/guide/Common_Raven/lifehistory/",
+      "alcance": "Ficha institucional indexada",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-cornell-rock-pigeon",
+      "url": "https://www.allaboutbirds.org/guide/Rock_Pigeon/lifehistory",
+      "alcance": "Ficha institucional indexada",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    },
+    {
+      "id": "bib-weiss-zohary-2011-founder-crops",
+      "url": "https://www.journals.uchicago.edu/doi/full/10.1086/658367?mobileUi=0",
+      "alcance": "Ficha editorial y DOI; resumen y texto indexado",
+      "resultado": "existencia corroborada mediante consulta web; no sustituye prueba HTTP directa"
+    }
+  ],
+  "fuentes_corroboradas": 47,
+  "reservas_acceso": "73 HTTP 403 y 2 incidencias de transporte permanecen como restricciones de comprobación, no roturas confirmadas. Nueve fuentes sin 2xx corroboradas por web; no certificación de las 245 URL como accesibles universalmente.",
+  "aclaracion_alma": "PMID 27162355 de Almathen et al. (2016) coincide con DOI 10.1073/pnas.1519508113, según PubMed y PMC4914195; se conserva. Corrige mención histórica de discrepancia en registro RSV-03c.",
+  "incidencias_bloqueantes": 0,
+  "pendientes_rsv06": [
+    {
+      "id": "RSV-06a",
+      "objeto": "Modelo de modales y normalización de títulos, transliteraciones, introducciones y remisiones de 46 fichas; conservar IDs y rutas históricos."
+    },
+    {
+      "id": "RSV-06b",
+      "objeto": "Sincronización de data/entries.json, docs/assets/entries.json, data/registro_maestro.json, menciones y relaciones aprobadas; incluir solo cambios externos autorizados en Materiales Arena/Rocío."
+    },
+    {
+      "id": "RSV-06c",
+      "objeto": "Paridad de generadores, notas, índices, recursos gráficos y búsqueda; impedir regeneración destructiva; preservar texto BES y categorías ajenas."
+    },
+    {
+      "id": "RSV-06d",
+      "objeto": "Controles estáticos y visuales de modales, índice, navegación, enlaces de texto/notas, retorno a versículo, accesibilidad y móvil/escritorio."
+    }
+  ]
+}

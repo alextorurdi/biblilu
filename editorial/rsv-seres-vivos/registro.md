@@ -596,3 +596,11 @@ Base dfddee6c25f5f478ae7ee10412732f0e73608c7b. rsv05f-inicio.json y rsv05f-matri
 ## RSV-05f — Auditoría independiente
 
 Autorizada reejecución integral y resolución de incidencias. Comprobar candidato, base congelada, matriz documental, accesos externos y navegación; inventario preliminar de RSV-06 sin modificar datos ni publicar. Cierre condicionado a resultados.
+
+## RSV-05f — Certificación integral y cierre definitivo de RSV-05
+
+Ejecución [48254173378](https://github.com/alextorurdi/biblilu/actions/runs/48254173378), trabajo 148131666059, auditoría independiente, NAV-01, artefactos y commit satisfactorios. Candidato de informes bc775cf4b728b07070e973f73fd05aa5845e5324. Once controles independientes superados, además de cinco conciliaciones iniciales. 1533 versículos y marcado de discurso preservados frente a base 3b802238; 262 notas/263 llamadas, 234 entradas, 265 retornos, 31 contextuales justificados, 112 P6, 30 relaciones bidireccionales, 112 pares ficha-fuente, 102 citas, 47 fuentes y 325 registros. Cero incidencias estructurales. 245 URL comprobadas: 170 HTTP 2xx, 73 HTTP 403, dos errores de transporte; cero 404/410. 38 fuentes con al menos un 2xx; nueve restantes corroboradas mediante consulta web de registros editoriales/institucionales (rsv05f-cierre.json), no lectura íntegra ni certificación de acceso a todas las URL. No retirar enlaces por bloqueo automatizado. Mantener reservas de Hess y Gordon/Rendsburg y restantes niveles de acceso aprobados. PMID 27162355 de Almathen coincide con DOI 10.1073/pnas.1519508113 y PMC4914195; se conserva y se rectifica el comentario histórico sobre su discrepancia. Sin incidencias bloqueantes; RSV-05f y RSV-05 cerradas definitivamente. No publicación.
+
+## RSV-06 — Apertura e inventario preliminar
+
+rsv06-inventario.json y rsv06-plan.json. 46 fichas y 46 modales existentes, 597 modales totales, 598 registros fuente y maestro. Cinco discrepancias de denominación en fuente y maestro, 45 cuerpos modales distintos de introducción HTML. Preparar propuestas RSV-06a–c de modelo editorial, sincronización controlada y reproducibilidad; RSV-06d controles estáticos/visuales. Preservar rutas e IDs, otras categorías, texto BES y recursos; sin regeneración indiscriminada. Sin publicación.
