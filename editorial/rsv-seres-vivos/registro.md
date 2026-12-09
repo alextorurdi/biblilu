@@ -684,3 +684,12 @@ rsv06b5-inventario.json. 60 direcciones certificadas, 30 pares recíprocos. Cote
 ## RSV-06b.5a — Cotejo individual de relaciones y remisiones (2026-12-09)
 
 [rsv06b5a-matriz.json](rsv06b5a-matriz.json) (697f8c25169000e1977e231324864670dab37529) y [rsv06b5a-propuestas.md](rsv06b5a-propuestas.md) (d6812fdbab6ffcf8a6dd3fa262d1a844701bb00d). 46/46 fichas, 49 destinos salientes concordantes con HTML documentado y body, 11 retornos externos comprobados directamente, 30 pares recíprocos: diez de remisión, nueve temáticos internos y once interapéndices. 44 altas fuente RSV, 40 maestro RSV, dos bajas externas Arena/Rocío en ambos y una alta fuente externa Encina de More pendiente de autorización expresa. Cinco controles por ficha satisfactorios. Propuestas RSV-06b.5a.1–5: relaciones, identidad, excepciones y controles. No se releyeron los 46 HTML vivos en esta ejecución; revalidar hashes antes de integrar. Metadatos de referencias y bibliografía pendientes de cotejo separado. Sin modificación de datos operativos, regeneración ni publicación. Pendiente aprobación explícita.
+
+
+## RSV-06b.5a — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RSV-06b.5a.1–5, incluida excepción Encina de More. Precontrol: relectura de 46 HTML, hashes idénticos a matriz, y once HTML externos concordantes. Integración fuente f228ea5558c65b0058074262359ddbb6fb460bff y maestro 0dab9aa3ecfd9218a284c3f406817c9f391b51dc. 44 altas RSV fuente, 40 maestro, una alta fuente Encina de More, dos bajas Arena/Rocío en ambos, 46 canonical propios y doce listas vacías. Relectura independiente: 15 controles globales y seis por ficha satisfactorios, 60 direcciones y 30 pares exactos, diez remisiones a ocho destinos, 206 menciones, 598/598/597 catálogos, modal intacto, solo dos archivos operativos modificados. 49 registros fuente modificados y 31 maestro; 549 y 567 intactos respectivamente (550 ajenos al alcance maestro y 17 RSV sin cambio). No cambios en HTML, escenas, recursos, generadores ni publicación. rsv06b5a-control.json (372042e5fc3624b9faa5a96cab96ce1e4d3a7991). Cierre definitivo de RSV-06b.5a.
+
+## RSV-06b.5b — Apertura e inventario preliminar
+
+rsv06b5b-inventario.json. Cotejar individualmente referencias bíblicas, enlaces ordinarios y P6, bibliografía estructurada y modelos RM/RO; mantener modales y cuerpos aprobados. Inventario de presencia de campos, no propuesta ni certificación de contenido. Pendiente cotejo integral y aprobación antes de cambios adicionales. Sin publicación.
