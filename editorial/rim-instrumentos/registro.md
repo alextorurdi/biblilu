@@ -257,3 +257,11 @@ El editor aprueba RIM-06b.2.1–4. Fuente aeb4eb8, maestro 56a79a1, catálogo mo
 ## RIM-06b.3 — Apertura y cotejo integral de cuerpos (2026-12-09)
 
 rim06b3-propuestas.json (14ec510). Tres cuerpos históricos divergentes, 17 bloques por apartado diferentes, seis apartados ausentes y uno coincidente en texto visible (Referencias Ugab). Extracción íntegra conforme al modelo RSV: 7 encabezados por ficha, 5829/6673/4237 caracteres académicos propuestos, 315/364/280 modales aprobados; paridad de 34 enlaces académicos, 39 cursivas, 11 negritas, dos details P6 y cero residuo de HTML no procesado. Seis figuras excluidas únicamente del cuerpo textual, preservadas en fragmento HTML y manifiesto gráfico. Cuatro propuestas individuales y transversales pendientes de aprobación; sin integración de cuerpos, menciones, renderizador, generadores ni publicación. HOM-MENCIONES preservado.
+
+## RIM-06b.3 — Aprobación, integración y cierre definitivo (2026-12-09)
+
+El editor aprueba RIM-06b.3.1–4. Fuente f09ad76, catálogo modal 40b6483, aprobaciones b455b5d. Relectura independiente antes/después: tres cuerpos y tres modelos exactos, paridad de texto visible HTML/Markdown, 34 enlaces académicos, 39 cursivas, 11 negritas, 21 encabezados, dos details P6 y seis figuras preservadas; tres hashes HTML intactos. Cardinalidades 598/598/597, claves y orden intactos, cero registros ajenos afectados, dos archivos operativos modificados. Menciones, maestro, BES, escenas, override y renderizador intactos por delta. Cierre definitivo certificado en rim06b3-control-final.json (2b74ca3), cero propuestas pendientes. Sin generadores, navegador, nuevo sondeo externo ni publicación.
+
+## RIM-06b.4 — Apertura y cotejo de menciones modelo C (2026-12-09)
+
+rim06b4-propuestas.json (38a75cb). Relectura de catálogos y decisiones C: paridad histórica 8/0/4, objetivo 2/1/1; tres conservadas, una alta y nueve retiradas solo del índice. Matriz de 32 unidades académicas conservada. Dos escenas cotejadas directamente: seis disparadores, nota 35 con dos duplicados funcionales, nota 192 con dos identificaciones justificadas del hebreo; cuatro retornos generales y dos P6 preservados. Cuatro propuestas individuales y transversales pendientes de aprobación; sin integración de menciones, cambios de escenas, generadores o publicación. HOM-MENCIONES pendiente tras RIM.
