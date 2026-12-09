@@ -339,3 +339,5 @@ Candidato c1b15f8, HEAD 147cf19, base RSV dd65f00. Relectura de matrices de tres
 ## RIM-07b — Inicio de prepublicación (2026-12-09)
 
 Comprobador independiente y workflow de solo lectura sobre rama RIM: reconstrucción, barrido directo de 34 escenas, notas, destinos HTML/CSS/JS/recursos, paridad manifiestos, base main, regresión estática y Chromium 390. Pendiente resultado. Sin autorización ni publicación.
+
+Ejecución RIM07b 48346543127 iniciada sobre 0284e73. Resultados pendientes de certificación; main sin cambios.
