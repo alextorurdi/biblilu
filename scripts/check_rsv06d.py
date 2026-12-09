@@ -39,8 +39,10 @@ threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/'
 def go(page,path):
     url=path if path.startswith(base) else base+path
+    previous=page.url
     response=page.goto(url,wait_until='domcontentloaded')
-    assert response and response.ok,(url,'navigation')
+    # Playwright returns None for a valid same-document fragment navigation.
+    assert (response is not None and response.ok) or (response is None and previous.split('#')[0]==url.split('#')[0] and page.url==url),(url,'navigation')
 def trigger(page,id):
     slug=triggers.get(id)
     go(page,'genesis/'+(slug or '1')+'/index.html')
