@@ -651,3 +651,11 @@ Aprobadas expresamente RSV-06b.3b.1–5, con .4 rectificada según RM/RO. Conser
 ## RSV-06b.3c — Cotejo individual y propuestas
 
 Base f91ce97552c529d0d057ce57b550260b8a0225fe. rsv06b3c-matriz.json y rsv06b3c-propuestas.md. 10 remisiones a 8 destinos; 10 cuerpos históricos incompletos, 10 modales conformes a RSV-06a, nueve fichas con referencias y bibliografía, 14 P6. Matorral conserva el texto histórico Ver Zarzal; Pichón conserva prefijo Palomino. Vaca solo referencias P6. Propuestas .1–3: sincronización de body/text, denominaciones históricas, preservación y secuencia. Rutas comprobadas, no anclas ni navegador. Pendiente aprobación explícita. Sin integración ni publicación.
+
+## RSV-06b.3c — Aprobación y cierre documental (2026-12-09)
+
+Aprobadas expresamente RSV-06b.3c.1–3. Controles de los diez destinos, modelos modales, menciones y base de las matrices satisfactorios. Cotejo y aprobación cerrados; integración en 3e. Sin modificación de datos operativos.
+
+## RSV-06b.3d — Consolidación de las 46 fichas (2026-12-09)
+
+rsv06b3d-consolidado.json: 36 principales y 10 remisiones, 46 IDs únicos y cobertura exacta del modelo RSV-06a; 14 controles globales y ocho comprobaciones por ficha satisfactorios. 46 hashes HTML y valores históricos body/text coinciden, 46 modelos modales y menciones preservados, 598/598/597 registros, 715 ocurrencias de enlaces HTML y 112 P6 preservados. Nefilim sin ilustración y citas Hess, Pichón y Matorral conformes, Vaca sin sección vacía artificial. Candidato de sincronización limitado a body/text, sin entry_html; integración efectiva en RSV-06b.3e. No se modifica fuente, maestro, catálogo modal, fichas, recursos ni generadores. Sin publicación. Controles de anclas, reproducibilidad y navegador pendientes.

@@ -1,6 +1,6 @@
 # RSV-06b.3c — Cotejo individual de diez remisiones
 
-Base f91ce97552c529d0d057ce57b550260b8a0225fe. Pendiente de aprobación. Sin cambios operativos.
+Base f91ce97552c529d0d057ce57b550260b8a0225fe. Aprobadas expresamente RSV-06b.3c.1–3 el 2026-12-09. Cotejo cerrado; integración diferida a 3e. Sin cambios operativos.
 
 Los diez cuerpos fuente históricos son remisiones breves y carecen de las introducciones certificadas. Los diez modales coinciden con RSV-06a; no ampliarlos. Ocho destinos principales, todos existentes. 14 retornos P6 en cuatro fichas; no duplicarlos en body. Se cotejan rutas locales, no anclas ni navegador.
 
@@ -17,7 +17,7 @@ Los diez cuerpos fuente históricos son remisiones breves y carecen de las intro
 | Vaca | Ganado Bovino | Sí | Sí | 10 | Referencias solo P6 |
 | Viña | Vid | Sí | Sí | 0 | — |
 
-## Propuestas para aprobación
+## Propuestas aprobadas
 
 ### RSV-06b.3c.1
 
