@@ -1,0 +1,151 @@
+{
+  "fase": "RSV-06c.1",
+  "fecha": "2026-12-09",
+  "estado": "inventario_estatico_completado_pendiente_aprobacion",
+  "base": "cfaae0ab0ae729ced200e41dc1a3e3c6a105889e",
+  "base_publica_comparada": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "base_ro_certificada": "bd07e9ca4da9c334f6a09fe0f45f3875788c4d07",
+  "metodo": "Lectura de árboles Git completos no truncados, manifiestos, scripts, flujos e índices; comparación de hashes de blobs. No ejecutar generadores ni publicar.",
+  "inventario": {
+    "docs_base": 953,
+    "docs_rsv": 989,
+    "modificados": 82,
+    "nuevos": 36,
+    "eliminados": 0,
+    "modificados_por_grupo": {
+      "animales": 47,
+      "materiales": 2,
+      "onomastico": 2,
+      "assets": 2,
+      "bibliografia": 1,
+      "genesis": 28
+    },
+    "nuevos_recursos": "36 WebP en docs/assets/rsv04/animales/",
+    "scripts_rsv": {
+      "apply": 36,
+      "audit": 5,
+      "check": 7
+    },
+    "workflows_rsv": 48,
+    "indices": {
+      "animales": 46,
+      "materiales": 27,
+      "objetos": 36
+    },
+    "generadores": [
+      "scripts/build.py",
+      "scripts/stage_genesis_ro.py",
+      "scripts/stage_genesis_rm.py",
+      "scripts/stage_genesis_rt.py",
+      "scripts/stage_genesis_t9.py",
+      "scripts/stage_genesis_p9.py",
+      "scripts/build_registry.mjs",
+      "scripts/build_registry_p9.py",
+      "scripts/build_metadata_p9.py",
+      "scripts/build_bibliography.py",
+      "scripts/build_atlas.py",
+      "scripts/normalize_navigation.py"
+    ],
+    "catalogos": [
+      "data/entries.json",
+      "data/registro_maestro.json",
+      "docs/assets/entries.json",
+      "data/bibliography_apa7.json",
+      "docs/bibliografia/index.html",
+      "docs/apendices/animales/index.html",
+      "data/genesis_1_24_bes.json",
+      "data/genesis_25_50_bes.json",
+      "data/genesis_1_24_bes_formato.json",
+      "data/genesis_25_50_bes_formato.json",
+      "data/materiales_revision.json",
+      "data/objetos_revision.json",
+      "data/instrumentos_revision.json",
+      "data/medidas_revision.json",
+      "data/tribus_nuevas.json",
+      "assets/genealogias/enlaces.json",
+      "assets/mapas/catalogo.json",
+      "assets/atlas/pentateuco.geojson"
+    ],
+    "dependencias": [
+      "Python 3.12 en flujo principal",
+      "Git historial completo, worktree y diff binario",
+      "Node para registro y comprobación JS",
+      "BeautifulSoup4 4.13.4 en flujos RSV examinados",
+      "Pillow 11.3.0 en RSV04c3",
+      "Playwright 1.51.0 y Chromium en controles RM/RO",
+      "Wikimedia Commons en integraciones gráficas históricas; no necesario para reconstrucción por blobs"
+    ],
+    "paridad_js": true,
+    "css_raiz_docs_identico": false,
+    "css_divergencia_preexistente_ro": true
+  },
+  "riesgos": [
+    {
+      "id": "R1",
+      "nivel": "critico",
+      "evidencia": "build.py 16–22 selecciona RO sin selector RSV. stage_genesis_ro.py verifica metadatos antes de restaurar; previsiblemente falla, no se ha ejecutado. Si se omiten controles, restaura 953 blobs RO y pierde delta RSV."
+    },
+    {
+      "id": "R2",
+      "nivel": "critico",
+      "evidencia": "build.py 554 catálogo histórico solo title/category/body/mentions; pierde modelos living_modal, material_modal, object_modal, tribe_modal."
+    },
+    {
+      "id": "R3",
+      "nivel": "critico",
+      "evidencia": "build_registry.mjs 10–12 delega en build.py tras P9; no reconstruye autónomamente registro RSV. build_registry_p9.py y build_metadata_p9.py contienen supuestos de traducción RVR60 en 1–24."
+    },
+    {
+      "id": "R4",
+      "nivel": "alto",
+      "evidencia": "build.py 418–439 genera iconos generales y búsqueda limitada; no reproduce excepción Nefilim, variantes, remisiones ni presentación aprobada. RO Abrevadero tiene data-search extenso preexistente."
+    },
+    {
+      "id": "R5",
+      "nivel": "critico",
+      "evidencia": "build_bibliography.py recorre y escribe HTML y reconstruye retornos; riesgo de pérdida de citas, notas y P6."
+    },
+    {
+      "id": "R6",
+      "nivel": "alto",
+      "evidencia": "apply_rsv04c3.py descarga Commons, transforma imágenes y exige estado previo; scripts apply RSV no son constructor final idempotente."
+    },
+    {
+      "id": "R7",
+      "nivel": "alto",
+      "evidencia": "assets/style.css y docs/assets/style.css divergen desde RO; conservar ambos blobs sin unificar automáticamente."
+    },
+    {
+      "id": "R8",
+      "nivel": "alto",
+      "evidencia": "workflow publicar-seres-vivos.yml ejecuta build.py --check sobre main; necesita selector y manifiesto RSV cuando se certifique; no activar en fase actual."
+    }
+  ],
+  "comparacion": {
+    "RM": "stage_genesis_rm.py reconstruye base pública inmutable + diff binario; 944 archivos, 34 modificados, 12 nuevos, 0 eliminados; manifiesto RM07 certificado.",
+    "RO": "stage_genesis_ro.py reconstruye RM inmutable + diff binario; 953 archivos, 61 modificados, 9 nuevos, 0 eliminados; verifica metadatos y blobs.",
+    "RSV": "Adaptar mismo patrón; 989 archivos actuales, 82 modificados y 36 nuevos; cifras preliminares, no certificadas por ejecución."
+  },
+  "invariantes": {
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "modales": 46,
+    "modales_globales": 597,
+    "menciones": 206,
+    "notas": 28,
+    "contextuales": 31,
+    "relaciones": 60,
+    "retornos": 265,
+    "p6": 112,
+    "asociaciones": 112,
+    "fuentes": 47,
+    "versiculos": 1533
+  },
+  "limites": [
+    "No se ejecutaron scripts ni navegador; diagnóstico estático.",
+    "No se verificó individualmente la semántica de cada script histórico, ni se certifica reproducibilidad.",
+    "No se cambiaron datos, HTML, generadores, CSS, JS ni main."
+  ],
+  "siguiente": "RSV-06c.2: cotejar semántica de campos y tratamiento de referencias, enlaces y P6; propuestas en RSV-06c.3; ejecución aislada tras aprobación."
+}
