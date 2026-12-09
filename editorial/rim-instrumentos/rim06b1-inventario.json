@@ -1,0 +1,245 @@
+{
+  "fase": "RIM-06b.1",
+  "fecha": "2026-12-09",
+  "estado": "inventario_estatico_completado_pendiente_aprobacion",
+  "base_main": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "metodo": "Lectura directa de los tres catálogos JSON completos en la rama RIM, tres fichas HTML, override histórico, renderizador duplicado, CSS, generadores y certificados RIM; recuento de campos de las 109 entradas RM/RO/RSV. Sin ejecutar generadores ni navegador.",
+  "blobs": {
+    "fuente": "6312ddb4a485af386351c8a5b24e045a9d7dcaf8",
+    "maestro": "8a68112800db4461b5fab014e215e57e467e19d8",
+    "modal": "efc4c8d7343a65ebffeaccda26be6cae25bae178",
+    "override": "b4a21c7b161c34f53e5ec46d6d4a67ea51fb6103",
+    "js_ambos": "0316b6291d160d66bb1665c126d327badc0ba95c",
+    "css_fuente": "a70ec4797985fd31945d8f19396a1625ed3229c6",
+    "css_docs": "ba1ade35f85e608278dc660319886d77b2338b15"
+  },
+  "totales": {
+    "fuente": 598,
+    "maestro": 598,
+    "modal": 597,
+    "RM": 27,
+    "RO": 36,
+    "RSV": 46,
+    "RIM": 3,
+    "referencias": 32,
+    "asociaciones": 18,
+    "relaciones": 6,
+    "figuras": 6,
+    "menciones_historicas": 12,
+    "menciones_C": 4
+  },
+  "campos": {
+    "fuente_actual": [
+      "id",
+      "category",
+      "name",
+      "title",
+      "text",
+      "body",
+      "mentions"
+    ],
+    "fuente_altas": [
+      "modal_body",
+      "transliteration",
+      "canonical",
+      "references",
+      "reference_links",
+      "related",
+      "bibliography",
+      "instrument_modal"
+    ],
+    "maestro_actual": [
+      "id",
+      "categoria",
+      "nombre",
+      "titulo",
+      "ficha_principal",
+      "es_remision",
+      "remisiones_entrantes",
+      "variantes_aprobadas",
+      "ruta",
+      "fuentes",
+      "menciones_registradas",
+      "relaciones_fichas",
+      "genealogias",
+      "mapas",
+      "atlas_pueblos"
+    ],
+    "maestro_altas": [
+      "transliteracion",
+      "referencias_biblicas",
+      "enlaces_referencias",
+      "bibliografia_apoyo"
+    ],
+    "modal_actual": [
+      "title",
+      "category",
+      "body",
+      "mentions"
+    ],
+    "modal_altas": [
+      "instrument_modal"
+    ],
+    "instrument_modal": [
+      "name",
+      "transliteration",
+      "canonical",
+      "paragraphs"
+    ]
+  },
+  "precedentes": {
+    "RM": {
+      "fuente": 13,
+      "maestro": 18,
+      "modelo_modal": "material_modal",
+      "bibliografia_estructurada": false
+    },
+    "RO": {
+      "fuente": 14,
+      "maestro": 19,
+      "modelo_modal": "object_modal",
+      "bibliografia_estructurada": true
+    },
+    "RSV": {
+      "fuente": 15,
+      "maestro": 19,
+      "modelo_modal": "living_modal",
+      "bibliografia_estructurada": true,
+      "excepciones": "19 fuentes con image; 1 maestro con calificador; 10 remisiones; objeto living_modal también en fuente"
+    }
+  },
+  "fichas": [
+    {
+      "id": "instrumentos/kinnor",
+      "titulo_historico": "Kinnor (kinnôr)",
+      "titulo_aprobado": "Kinnor (kinnôr)",
+      "body_historico": 2605,
+      "modal_aprobado": 315,
+      "referencias": 12,
+      "bibliografia": 5,
+      "menciones_historicas": 8,
+      "menciones_C": [
+        "Gn 4:21",
+        "Gn 31:27"
+      ],
+      "relaciones_maestro": [
+        "instrumentos/tof",
+        "instrumentos/ugab",
+        "onomastico/jubal"
+      ],
+      "relaciones_html": [
+        "onomastico/jubal",
+        "instrumentos/ugab",
+        "instrumentos/tof"
+      ],
+      "enlaces_ref_unicos": [
+        "genesis/4/index.html#gn-4-21",
+        "genesis/30-25/index.html#gn-31-27"
+      ],
+      "figuras": [
+        "K0",
+        "K1"
+      ],
+      "override": true,
+      "html_blob": "8f5c74bf93848cc17b1cd20243c46b57965485f1"
+    },
+    {
+      "id": "instrumentos/tof",
+      "titulo_historico": "Tof",
+      "titulo_aprobado": "Tof (tōf)",
+      "body_historico": 3401,
+      "modal_aprobado": 364,
+      "referencias": 16,
+      "bibliografia": 9,
+      "menciones_historicas": 0,
+      "menciones_C": [
+        "Gn 31:27"
+      ],
+      "relaciones_maestro": [
+        "instrumentos/kinnor"
+      ],
+      "relaciones_html": [
+        "instrumentos/kinnor"
+      ],
+      "enlaces_ref_unicos": [
+        "genesis/30-25/index.html#gn-31-27"
+      ],
+      "figuras": [
+        "T0",
+        "T1"
+      ],
+      "override": false,
+      "html_blob": "27c8f04b9356cd30ecb16439176d86b3c5d0c010"
+    },
+    {
+      "id": "instrumentos/ugab",
+      "titulo_historico": "Ugab (ʿûḡāḇ)",
+      "titulo_aprobado": "Ugab (ʿûḡāḇ)",
+      "body_historico": 2198,
+      "modal_aprobado": 280,
+      "referencias": 4,
+      "bibliografia": 4,
+      "menciones_historicas": 4,
+      "menciones_C": [
+        "Gn 4:21"
+      ],
+      "relaciones_maestro": [
+        "instrumentos/kinnor",
+        "onomastico/jubal"
+      ],
+      "relaciones_html": [
+        "onomastico/jubal",
+        "instrumentos/kinnor"
+      ],
+      "enlaces_ref_unicos": [
+        "genesis/4/index.html#gn-4-21"
+      ],
+      "figuras": [
+        "U0",
+        "U2"
+      ],
+      "override": true,
+      "html_blob": "da897c383b638f907e039fc0be735170afd55f66"
+    }
+  ],
+  "dependencias": {
+    "contenido": "HTML aprobado, siete encabezados; cinco encabezados históricos en modal.",
+    "override": "titles/revised/related/images: solo Kinnor/Ugab; cuerpo y menciones históricos, orden diferente Kinnor; relación Kinnor→Tof ausente; pies antiguos; Tof ausente.",
+    "render": "assets/app.js y docs/assets/app.js idénticos; carecen de instrument_modal; CSS divergente PA09b; aplicar selector puntual.",
+    "generacion": "build.py y build_registry.mjs delegan en stage_genesis_rsv.py; fallback histórico reduce catálogo a cuatro campos; manifiesto RSV verifica blobs; preparar RIM06c, no ejecutar ahora.",
+    "referencias": "Cuatro pares únicos, seis disparadores, cuatro retornos y dos P6; no imponer retorno de Jubal.",
+    "graficos": "rim04c-recursos.json, seis figuras, no duplicar en modal; preservar licencias y reservas."
+  },
+  "propuestas": [
+    {
+      "id": "RIM-06b.1.1",
+      "decision": "Adoptar contrato fuente 15 campos, maestro 19, modal 5 (incluido instrument_modal); precedente RO + modelo en fuente RSV. No incorporar campos específicos de remisiones, calificadores ni imágenes en el modal."
+    },
+    {
+      "id": "RIM-06b.1.2",
+      "decision": "Identidad estable: tres IDs y rutas propias, categoría técnica instrumentos y visible Instrumentos musicales; título Tof (tōf), sin cambiar HTML aprobado. Cotejo individual RIM06b.2."
+    },
+    {
+      "id": "RIM-06b.1.3",
+      "decision": "HTML aprobado autoridad editorial; cuerpo íntegro en body y text, conservar énfasis, referencias y reservas; modal_body literal, objeto modal idéntico fuente/publicado; siete apartados, figuras preservadas en HTML y manifiesto. Cotejo RIM06b.3."
+    },
+    {
+      "id": "RIM-06b.1.4",
+      "decision": "Separar menciones C de 32 unidades académicas, cuatro pares 2/1/1, tres conservadas, una alta, nueve retiradas solo del índice; preservar seis disparadores, cuatro retornos y dos P6. Cotejo RIM06b.4."
+    },
+    {
+      "id": "RIM-06b.1.5",
+      "decision": "Sincronizar referencias y cuatro enlaces únicos por ficha-versículo, 18 IDs bibliográficos en asociaciones, seis relaciones dirigidas con orden HTML; preservar repeticiones funcionales en HTML, sin nuevos retornos de Jubal; adaptar solo rama instrument_modal y CSS puntual. RIM06b.5."
+    },
+    {
+      "id": "RIM-06b.1.6",
+      "decision": "Aislar y reconciliar override titles/revised/related/images, incluyendo Tof, y nota 192 en RIM06c; prevenir sobrescritura por generadores RSV; consolidar paridad y alcance en RIM06b.6 antes de reproducibilidad y pruebas RIM06d. Mantener HOM-MENCIONES pendiente."
+    }
+  ],
+  "limites": [
+    "No se ejecutaron scripts ni Chromium; no se certifica reproducibilidad ni paridad final del cuerpo.",
+    "No nuevo sondeo bibliográfico o gráfico externo; reservas previas conservadas.",
+    "Sin cambios operativos ni publicación; propuestas pendientes de aprobación."
+  ],
+  "publicacion": false
+}
