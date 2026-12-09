@@ -1,6 +1,6 @@
 {
   "fase": "RSV-06",
-  "estado": "RSV-06c cerrada; RSV-06d abierta, controles técnicos, visuales, funcionales y regresión",
+  "estado": "RSV-06 cerrada definitivamente; RSV-07 abierta",
   "base": "bc775cf4b728b07070e973f73fd05aa5845e5324",
   "totales": {
     "fichas": 46,
@@ -39,16 +39,7 @@
       "aprobado": "Arbustos"
     }
   ],
-  "propuestas_pendientes": [
-    {
-      "id": "RSV-06c",
-      "objeto": "Paridad de generadores, notas, índices, recursos gráficos y búsqueda; impedir regeneración destructiva; preservar texto BES y categorías ajenas."
-    },
-    {
-      "id": "RSV-06d",
-      "objeto": "Controles estáticos y visuales de modales, índice, navegación, enlaces de texto/notas, retorno a versículo, accesibilidad y móvil/escritorio."
-    }
-  ],
+  "propuestas_pendientes": [],
   "criterio": "No integrar cambios sustantivos sin aprobación de propuestas; no publicar.",
   "cierre_rsv06a": "34b667cba69dfddfcec9d29cb6dd9428bb64af61",
   "cierre_rsv06b2": "66794500667b7bee3a8c7da88aaae0d6683ecc2e",
@@ -87,5 +78,16 @@
     "fichas": 46
   },
   "apertura_rsv06c": "rsv06c-plan.json",
-  "apertura_rsv06d": "rsv06d-plan.json"
+  "apertura_rsv06d": "rsv06d-plan.json",
+  "cierre_rsv06c": {
+    "documento": "rsv06c4-control-final.json",
+    "ejecucion": 48282138349
+  },
+  "cierre_rsv06d": {
+    "documento": "rsv06d-control-final.json",
+    "ejecucion": 48283864073,
+    "commit_probado": "451ed48b3efc5bde841d4d8c0a5361426f5f1957"
+  },
+  "cierre_rsv06": "rsv06-control-final.json",
+  "apertura_rsv07": "rsv07-plan.json"
 }

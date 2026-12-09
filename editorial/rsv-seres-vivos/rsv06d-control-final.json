@@ -1,0 +1,177 @@
+{
+  "fase": "RSV-06d",
+  "estado": "cerrada_controles_satisfactorios",
+  "fecha": "2026-12-09",
+  "candidato": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "commit_probado": "451ed48b3efc5bde841d4d8c0a5361426f5f1957",
+  "head_verificado": "51154df79b50c6490ffe774cc83f3956473225a6",
+  "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "ejecucion": 48283864073,
+  "resultado": "success",
+  "trabajos": [
+    {
+      "name": "static",
+      "id": 148233225808,
+      "artifact": 16273327060,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "browser (320)",
+      "id": 148233225148,
+      "artifact": 16273082717,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "browser (390)",
+      "id": 148233225658,
+      "artifact": 16274120313,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "browser (1280)",
+      "id": 148233225668,
+      "artifact": 16273412091,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "browser (routes)",
+      "id": 148233225698,
+      "artifact": 16272528250,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "controles_estaticos": {
+    "ejecucion": 48283864073,
+    "job": 148233225808,
+    "artefacto": 16273327060,
+    "resultado": "success",
+    "archivos_web": 989,
+    "html": 681,
+    "destinos": 21614,
+    "incidencias": 0,
+    "metadatos": 16,
+    "modales_ajenos_intactos": 551,
+    "RM": 27,
+    "RO": 36,
+    "RT": 46,
+    "versiculos": 1533,
+    "retornos": 265,
+    "p6": 112,
+    "asociaciones": 112,
+    "fuentes": 47,
+    "relaciones": 60,
+    "excepciones_fuente": [
+      "materiales/arena.related",
+      "materiales/rocio.related",
+      "lugares/encina-de-more.related"
+    ],
+    "excepciones_maestro": [
+      "materiales/arena.relaciones_fichas",
+      "materiales/rocio.relaciones_fichas"
+    ],
+    "sha256_patch": "87d55292568e9c26e5b7727423cac6e97544e2d6e2b9250a4680a01a975172e2"
+  },
+  "visual": {
+    "ejecucion": 48283864073,
+    "commit": "451ed48b3efc5bde841d4d8c0a5361426f5f1957",
+    "trabajos": [
+      {
+        "name": "browser (320)",
+        "id": 148233225148,
+        "artifact": 16273082717,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "browser (390)",
+        "id": 148233225658,
+        "artifact": 16274120313,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "browser (1280)",
+        "id": 148233225668,
+        "artifact": 16273412091,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "resultado": "success",
+    "por_ancho": {
+      "RSV": 46,
+      "RM": 27,
+      "RO": 36,
+      "RT": 46,
+      "modales": 155,
+      "reales": 139,
+      "fixtures": 16,
+      "imagenes": 36,
+      "remisiones": 10,
+      "busquedas": 18,
+      "regresion_atlas": 4,
+      "relaciones_RT": 11,
+      "errores_js": 0,
+      "errores_http_locales": 0
+    },
+    "totales": {
+      "modales": 465,
+      "imagenes": 108,
+      "remisiones": 30
+    },
+    "fixtures_RSV": [
+      "animales/burro",
+      "animales/matorral",
+      "animales/onagro"
+    ],
+    "limite": "Capturas producidas automáticamente; sin inspección humana individual."
+  },
+  "rutas": {
+    "texto": 206,
+    "nota": 28,
+    "disparadores": 234,
+    "retornos": 265,
+    "p6": 112,
+    "bibliografia": 112,
+    "errores_js": 0,
+    "errores_http_locales": 0
+  },
+  "incidencias_resueltas": [
+    {
+      "run": 48283486875,
+      "causa": "Playwright 1.51 no admite Ubuntu 26.04 de ubuntu-latest",
+      "resolucion": "fijar Ubuntu 24.04",
+      "commit": "1d0e7174815b55fd62d9ddc7eb7814f38b71cd3a"
+    },
+    {
+      "run": 48283635761,
+      "job": 148232435427,
+      "causa": "page.goto retorna None en navegación válida de fragmento dentro de misma escena",
+      "resolucion": "comprobar URL y mismo documento",
+      "commit": "451ed48b3efc5bde841d4d8c0a5361426f5f1957"
+    }
+  ],
+  "verificacion_arbol": {
+    "cambios_desde_commit_probado": [
+      "editorial/rsv-seres-vivos/registro.md",
+      "editorial/rsv-seres-vivos/rsv06d-control-provisional.json"
+    ],
+    "cambios_contenido_desde_snapshot": 0,
+    "docs": 989,
+    "modificados_desde_publica": 82,
+    "nuevos": 36,
+    "eliminados": 0
+  },
+  "limites": [
+    "Capturas automáticas no inspeccionadas individualmente.",
+    "Chromium local, no auditoría WCAG integral ni pruebas de disponibilidad remota.",
+    "139 disparadores reales y 16 fixtures por resolución; no se incorporaron fixtures al sitio."
+  ],
+  "main_intacta": true,
+  "publicacion_autorizada": false
+}

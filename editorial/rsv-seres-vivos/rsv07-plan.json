@@ -1,0 +1,38 @@
+{
+  "fase": "RSV-07",
+  "estado": "abierta_consolidacion_prepublicacion",
+  "fecha": "2026-12-09",
+  "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "commit_probado": "451ed48b3efc5bde841d4d8c0a5361426f5f1957",
+  "referencia_cierre": "rsv06-control-final.json",
+  "tareas": [
+    {
+      "id": "RSV-07a",
+      "objetivo": "Consolidar candidato y verificar alcance del delta, cobertura de escenas, preservación de BES y notas, enlaces y excepciones aprobadas.",
+      "estado": "iniciada"
+    },
+    {
+      "id": "RSV-07b",
+      "objetivo": "Controles de prepublicación independientes: reconstrucción, inventario completo de destinos (incluidos scripts, CSS y recursos), regresión de categorías, evidencia de Chromium y metadatos de publicación.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RSV-07c",
+      "objetivo": "Presentar candidato certificado para autorización explícita y congelar commit autorizado.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RSV-07d",
+      "objetivo": "Solo tras autorización: integrar en main con control de base, comprobar despliegue público y registrar cierre definitivo.",
+      "estado": "bloqueada_hasta_autorizacion"
+    }
+  ],
+  "criterios": [
+    "No modificar contenido certificado sin aprobación; no ejecutar scripts históricos sobre candidato.",
+    "Mantener referencia al manifiesto rsv06c-candidato.json como fuente operativa; manifiesto RSV-07 editorial separado.",
+    "No publicar sin autorización explícita.",
+    "Verificar main antes de integrar; si diverge, volver a consolidar."
+  ],
+  "publicacion_autorizada": false
+}

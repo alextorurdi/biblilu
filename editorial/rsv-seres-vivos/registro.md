@@ -749,3 +749,11 @@ Control estático de ejecución 48283486875, trabajo 148231935350, éxito: 989 a
 ### RSV-06d — Tres resoluciones superadas
 
 Ejecución 48283635761: trabajos 148232435394, 148232435366 y 148232435355 con éxito. Por ancho: 46 RSV, 27 RM, 36 RO, 46 RT, 139 reales y 16 fixtures, 36 imágenes, 10 remisiones, cierre/foco y navegación 155/155, búsquedas, atlas y once relaciones RT; cero errores JS/HTTP locales. Total 465 modales, 108 imágenes y 30 remisiones. Artefactos 16274085154, 16273249181, 16273327100. Pendiente comprobar ejecución 48283864073 para rutas exhaustivas; no cerrar todavía. Sin cambios de contenido.
+
+## RSV-06d — Certificación y cierre definitivo (2026-12-09)
+
+Ejecución 48283864073 finalizada success, cinco trabajos satisfactorios. Logs verificados: 206 texto + 28 nota, 265 retornos, 112 P6, 112 asociaciones bibliográficas; 465 modales, 108 imágenes, 30 remisiones; regresión RM/RO/RT satisfactoria, 989 blobs y 16 metadatos, 21.614 destinos a/img sin incidencias. Árbol actual idéntico al probado salvo dos archivos editoriales; datos, assets y docs idénticos al snapshot. Incidencias de entorno y comprobador resueltas, sin cambios de contenido. Capturas automáticas no inspeccionadas individualmente; alcance local Chromium, sin auditoría WCAG integral. rsv06d-control-final.json. Cierre definitivo de RSV-06d y RSV-06 (rsv06-control-final.json).
+
+## RSV-07 — Apertura y consolidación preliminar (2026-12-09)
+
+rsv07-plan.json y rsv07-candidato.json. Base pública 262826d5809d36c06beac9950fb55c8f111e0c30; candidato inmutable 16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5; control 451ed48b3efc5bde841d4d8c0a5361426f5f1957. 953→989 archivos, 82 modificados, 36 nuevos, cero eliminados. Manifiesto operativo RSV-06c intacto. RSV-07a iniciada y candidato consolidado preliminarmente; controles prepublicación pendientes. Main intacta. Publicación no autorizada.
