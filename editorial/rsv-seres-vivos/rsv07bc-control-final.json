@@ -1,0 +1,113 @@
+{
+  "fase": "RSV-07b/RSV-07c",
+  "fecha": "2026-12-09",
+  "estado": "RSV-07b cerrada; RSV-07c consolidacion completada y pendiente de autorizacion explicita",
+  "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
+  "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
+  "commit_prepublicacion_probado": "5a53da2df615d36d6e6b647abef561a26c47e384",
+  "manifiesto_operativo": "rsv06c-candidato.json",
+  "manifiesto_editorial_probado": "rsv07-candidato.json",
+  "sha256_patch": "87d55292568e9c26e5b7727423cac6e97544e2d6e2b9250a4680a01a975172e2",
+  "ejecucion": 48285566689,
+  "resultado": "success",
+  "trabajos": [
+    {
+      "nombre": "control",
+      "id": 148239179671,
+      "conclusion": "success",
+      "artefacto": 16274076000,
+      "digest": "sha256:1ce6507bf216197b589f13d471881f42e1effe6d91e38da518c6f8d8b775d6b9"
+    },
+    {
+      "nombre": "browser",
+      "id": 148239178820,
+      "conclusion": "success",
+      "artefacto": 16272884092,
+      "digest": "sha256:0443e6476f538230cb60afbd4e3d071feaf2222d3218f9948abadfde512d80f1"
+    }
+  ],
+  "estatico": {
+    "archivos": 989,
+    "html": 681,
+    "modificados": 82,
+    "nuevos": 36,
+    "eliminados": 0,
+    "destinos": 23776,
+    "por_tipo": {
+      "link": 1456,
+      "script": 705,
+      "a": 21319,
+      "img": 295,
+      "iframe": 1
+    },
+    "incidencias": 0,
+    "absolutos_fuera_prefijo": 0,
+    "externos_no_sondeados": 745,
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "fuentes": 47,
+    "relaciones": 60,
+    "referencias": 254,
+    "modales_ajenos_intactos": 551,
+    "navegacion_cambios": 0,
+    "fuentes_BES_intactas": 4,
+    "reconstruccion": true,
+    "registro": true,
+    "diff_limpio": true
+  },
+  "escenas": {
+    "total": 34,
+    "versiculos": 1533,
+    "notas": 262,
+    "llamadas": 263,
+    "texto": 206,
+    "nota": 28,
+    "disparadores": 234,
+    "retornos": 265,
+    "contextuales": 31,
+    "sin_retorno": 0,
+    "p6": 112,
+    "asociaciones": 112
+  },
+  "browser_390": {
+    "modales": 155,
+    "RSV": 46,
+    "RM": 27,
+    "RO": 36,
+    "RT": 46,
+    "reales": 139,
+    "fixtures": 16,
+    "imagenes": 36,
+    "remisiones": 10,
+    "busquedas": 18,
+    "foco_y_cierre": 155,
+    "resultado": "success"
+  },
+  "certificacion_previa": {
+    "run": 48283864073,
+    "trabajos": 5,
+    "resultado": "success",
+    "anchos": [
+      320,
+      390,
+      1280
+    ],
+    "rutas": "success"
+  },
+  "incidencias_bloqueantes": [],
+  "avisos": [
+    "BrokenPipeError aislado en servidor HTTP local durante envío de respuesta; no impidió completar pruebas ni artefactos. No se modifica candidato por este aviso de entorno.",
+    "Avisos de deprecación de Node y url.parse en infraestructura Actions; no son fallos de la aplicación."
+  ],
+  "limites": [
+    "No se sondearon 745 destinos externos.",
+    "Capturas automáticas no inspeccionadas individualmente; Chromium local, no auditoría WCAG integral.",
+    "16 fixtures de prueba, no incorporados a la web.",
+    "El manifiesto editorial probado conserva su estado histórico previo; este certificado lo complementa sin activar de nuevo el workflow ni cambiar contenido."
+  ],
+  "main_intacta": true,
+  "publicacion_autorizada": false,
+  "publicacion_ejecutada": false,
+  "gate": "Antes de publicar: autorización explícita, verificar main y que solo cambiaron archivos editoriales desde commit probado; fijar el HEAD autorizado. RSV-07d bloqueada."
+}
