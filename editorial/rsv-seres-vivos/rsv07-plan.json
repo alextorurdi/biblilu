@@ -1,6 +1,6 @@
 {
   "fase": "RSV-07",
-  "estado": "RSV-07a cerrada; RSV-07b abierta",
+  "estado": "RSV-07a y RSV-07b cerradas; RSV-07c candidato consolidado y pendiente de autorización explícita",
   "fecha": "2026-12-09",
   "base_publica": "262826d5809d36c06beac9950fb55c8f111e0c30",
   "candidato_contenido": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
@@ -16,12 +16,14 @@
     {
       "id": "RSV-07b",
       "objetivo": "Controles de prepublicación independientes: reconstrucción, inventario completo de destinos (incluidos scripts, CSS y recursos), regresión de categorías, evidencia de Chromium y metadatos de publicación.",
-      "estado": "iniciada"
+      "estado": "cerrada",
+      "control": "rsv07bc-control-final.json"
     },
     {
       "id": "RSV-07c",
       "objetivo": "Presentar candidato certificado para autorización explícita y congelar commit autorizado.",
-      "estado": "pendiente"
+      "estado": "consolidacion_completada_pendiente_autorizacion",
+      "control": "rsv07bc-control-final.json"
     },
     {
       "id": "RSV-07d",
@@ -35,5 +37,6 @@
     "No publicar sin autorización explícita.",
     "Verificar main antes de integrar; si diverge, volver a consolidar."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "commit_prepublicacion_probado": "5a53da2df615d36d6e6b647abef561a26c47e384"
 }
