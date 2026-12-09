@@ -93,3 +93,7 @@ Aprobadas RIM-03b.1–3. Candidato 836ba9a. Cotejo independiente satisfactorio: 
 ## RIM-03c — Apertura (2026-12-09)
 
 Ugab: cotejo de cuatro ocurrencias, BES, identificación organológica, hipótesis instrumentales, usos y etimología. Nuevas redacciones y asociaciones sujetas a aprobación. Sin publicación.
+
+## RIM-03c — Propuestas (2026-12-09)
+
+Documento rim03c-propuestas.md: tres propuestas de Ugab y cuatro asociaciones bibliográficas, con reservas de acceso. Pendientes de aprobación. Sin modificaciones de contenido ni publicación.
