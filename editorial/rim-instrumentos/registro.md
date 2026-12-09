@@ -353,3 +353,7 @@ Candidato c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98, base dd65f0018e8c5acdde1c3a7
 ## RIM-07d — Autorización de publicación (2026-12-09)
 
 El editor autoriza expresamente la publicación definitiva de Instrumentos musicales. Base main dd65f00 idéntica a la certificada; diferencias respecto al commit probado 0284e73 exclusivamente documentales antes de la preparación de RIM07d. Se añade control de publicación de solo lectura para contrastar por HTTP los bytes de los archivos afectados, 34 escenas e índices de regresión; sin alterar docs ni los 17 metadatos certificados. Cierre condicionado al éxito del despliegue y verificación pública.
+
+## RIM-07d — Integración y verificación pública inicial (2026-12-09)
+
+Avance directo main a bfb38f1463554b9d676fc439bb443a9119e03887, sin cambios de contenido respecto al candidato. Ejecución 48347777922 reconstrucción success; verificación pública 48347778024, trabajo 148459553224 y artefacto 16305904426: 52/52 recursos HTTP idénticos al candidato tras propagación, incluidos 12 archivos del delta, 34 escenas e índices. Incidencia del verificador histórico T9 48347778145: exigía snapshot RSV (989 archivos); diferencias exactamente las aprobadas RIM. Adaptado únicamente scripts/verify_genesis_t9_deployed.py en 3edc27d, priorizando RIM autorizado y añadiendo cotejo HTTP integral y Chromium público. Nuevas ejecuciones 48348058418 y 48348058520; cierre pendiente. Main conserva 992 archivos docs y 17 metadatos exactos. HOM-MENCIONES pendiente.
