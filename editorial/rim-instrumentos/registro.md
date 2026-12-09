@@ -341,3 +341,11 @@ Candidato c1b15f8, HEAD 147cf19, base RSV dd65f00. Relectura de matrices de tres
 Comprobador independiente y workflow de solo lectura sobre rama RIM: reconstrucción, barrido directo de 34 escenas, notas, destinos HTML/CSS/JS/recursos, paridad manifiestos, base main, regresión estática y Chromium 390. Pendiente resultado. Sin autorización ni publicación.
 
 Ejecución RIM07b 48346543127 iniciada sobre 0284e73. Resultados pendientes de certificación; main sin cambios.
+
+## RIM-07b — Control y cierre definitivo (2026-12-09)
+
+Ejecución 48346543127 sobre 0284e73: ambos trabajos success (148455086466 / 148455087033), artefactos 16305403923 y 16304699085. Reconstrucción 992 archivos, 17 metadatos, 9 cambios/3 altas/0 bajas, huella fijada; 681 HTML, 23806 destinos internos sin incidencias (769 externos no sondeados), NAV-01 0 errores/0 cambios, 594 modales ajenos preservados. Barrido directo de 34 escenas, 1533 versículos BES, 262 notas, 263 llamadas, nota 192 exacta, seis disparadores, cuatro retornos y dos P6. Chromium 390: 158 modelos, 142 reales/16 fixtures, seis figuras RIM; RIM06D VISUAL OK. BrokenPipeError aislado y avisos Node.js/url.parse no bloqueantes; sin cambio de contenido. Cierre RIM07b documentado.
+
+## RIM-07c — Candidato definitivo certificado (2026-12-09)
+
+Candidato c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98, base dd65f0018e8c5acdde1c3a752192bdf93c5b03e3, SHA-256 del parche ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3. Certificación rim07bc-certificacion.json; manifiesto de contenido congelado sin cambios. Diferencias posteriores a CI exclusivamente editoriales. Cierre RIM07c, pendiente autorización expresa para RIM07d; main intacta, no publicado. Reservas bibliográficas y HOM-MENCIONES conservadas.
