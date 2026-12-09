@@ -1,6 +1,6 @@
 # RSV-06b.3b — Cotejo integral de 36 fichas principales
 
-Estado: pendiente de aprobación explícita. Base congelada b0bd213a480741d56f9106bb54dd8ae43b58257c. Solo documentos de propuesta; sin cambios en datos ni fichas. Se han cotejado los 36 fragmentos completos tras h1 del artículo, incluido HTML de figuras, referencias, citas, detalles P6, relaciones y bibliografía. Comparación de bloques de texto por apartado tras normalizar espacios, asteriscos y etiquetas de enlaces internos. No equivale a nueva verificación documental externa ni prueba de ejecución en navegador.
+Estado: RSV-06b.3b.4 rectificada y aprobada expresamente el 2026-12-09; RSV-06b.3b.1–3 y .5 pendientes de aprobación explícita. Base congelada b0bd213a480741d56f9106bb54dd8ae43b58257c. Solo documentos de propuesta; sin cambios en datos ni fichas. Se han cotejado los 36 fragmentos completos tras h1 del artículo, incluido HTML de figuras, referencias, citas, detalles P6, relaciones y bibliografía. Comparación de bloques de texto por apartado tras normalizar espacios, asteriscos y etiquetas de enlaces internos. No equivale a nueva verificación documental externa ni prueba de ejecución en navegador.
 
 ## Resultados
 
@@ -77,14 +77,14 @@ Aceptar la sincronización íntegra de las fichas 13–24, conforme a matriz 02,
 
 Aceptar la sincronización íntegra de las fichas 25–36, conforme a matriz 03.
 
-### RSV-06b.3b.4 — Modelo fuente sin pérdida
+### RSV-06b.3b.4 — Modelo fuente común RM/RO (rectificación aprobada)
 
-Proponer entry_html como fragmento exacto posterior a h1 del artículo aprobado, autoridad de renderizado de estas 36 fichas; body y text serán derivados de bloques académicos con títulos Markdown en línea propia, enlaces explícitos y prefijo castellano aprobado. No incluir cabecera/footer ni duplicar figuras/details P6 en body; se conservan íntegros en entry_html. Conservar living_modal y modal_body sin cambios. No confiar en Markdown histórico para reproducir HTML. En RSV-06c adaptar generador para usar fragmento aprobado sin reinsertar figuras, referencias, bibliografía o retornos duplicados; prueba de paridad de contenido y atributos, resolver rutas con contexto fijo y validar HTML de fuente de confianza. No ejecutar generador antes de esa adaptación.
+Reutilizar la arquitectura aprobada en RM-06 y RO-06: no incorporar entry_html en los datos operativos. Mantener body como contenido académico completo en Markdown, text como contenido textual derivado con el prefijo castellano aprobado, modal_body como introducción literal y living_modal como equivalente de material_modal y object_modal. Las fichas HTML aprobadas son la referencia editorial; preservar sus recursos, figuras, pies, detalles P6, enlaces, reservas y atributos sin duplicarlos en un nuevo campo HTML. Mantener referencias, bibliografía y relaciones en los campos estructurados que correspondan. Los fragmentos HTML de las matrices son exclusivamente evidencia del cotejo, no campos a integrar. En RSV-06c comprobar la paridad y adaptar los generadores al modelo común sin regeneración destructiva ni pérdida de enlaces, énfasis, recursos o estructura; no ejecutar regeneración mientras no se verifique dicha paridad.
 
-### RSV-06b.3b.5 — Preservación y secuencia
+### RSV-06b.3b.5 — Preservación y secuencia (pendiente)
 
-Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones; aprobar los valores exactos de las matrices, pero aplazar integración de body/text/entry_html a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.
+Mantener las 36 fichas HTML, sus recursos, enlaces y reservas sin modificaciones. La aprobación de los valores de body/text de las matrices sigue pendiente; aplazar su integración a RSV-06b.3e tras cotejo de las diez remisiones (3c) y consolidación (3d). Excluir entry_html de la integración. Menciones/relaciones estructuradas y cambios Arena/Rocío en subfases posteriores. Sin cambios en otras categorías ni publicación.
 
 ## Límites y decisiones técnicas
 
-El fragmento entry_html se propone como representación fiel de la ficha certificada, no como permiso para inyectar HTML externo. Los derivados body/text no son equivalentes estructuralmente: no incluyen figuras ni details P6 y usan sintaxis de enlace que build.py todavía no procesa adecuadamente. No regenerar a partir de dichos campos; en RSV-06c implementar y comprobar reproducción exacta sin pérdidas. La propuesta supone incorporar un campo nuevo y derivar los textos, en vez de intentar reconstruir HTML completo desde Markdown. Los campos históricos y los recursos no se modifican en esta etapa. Se mantienen los enlaces y reservas sin nueva validación externa. No se afirma control visual.
+Los fragmentos HTML de las matrices se conservan como evidencia histórica del cotejo; la propuesta inicial de almacenarlos como entry_html queda sustituida por la rectificación aprobada. Los derivados body/text no reproducen por sí solos figuras ni details P6; los recursos permanecen en las fichas certificadas y en sus estructuras existentes. La sintaxis de enlaces requiere comprobar el generador en RSV-06c. No regenerar de forma destructiva ni publicar hasta controles posteriores. No se afirma control visual ni nueva validación externa. Solo se aprueba el modelo técnico .4, no los tres lotes de contenido ni .5.
