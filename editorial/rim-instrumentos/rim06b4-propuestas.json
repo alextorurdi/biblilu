@@ -1,0 +1,784 @@
+{
+  "fase": "RIM-06b.4",
+  "fecha": "2026-12-09",
+  "estado": "abierta_cotejo_completado_pendiente_aprobacion",
+  "base_control": "2b74ca3279ac758b0a3b0be008c3b9e846866af2",
+  "criterio": "Dentro del ámbito bíblico publicado, contabilizar una sola vez cada pareja ficha–versículo cuando el referente esté atestiguado en el texto original y aparezca en la BES o se identifique de modo explícito y justificado mediante nota aclaratoria. Excluir información exclusivamente editorial, referencias académicas extragenésicas y rangos contextuales sin mención; no contar dos veces texto y nota. Mantener las capas y la evidencia de identificación; los casos discutidos requieren decisión editorial.",
+  "metodo": "Relectura de los tres catálogos, matriz de 32 unidades, decisiones C y pares RIM05e, dos escenas con seis disparadores, secciones Referencias de tres HTML y retornos. Sin nueva lematización de concordancia.",
+  "filas": [
+    {
+      "id": "instrumentos/kinnor",
+      "anteriores": [
+        "Gn 4:21",
+        "Gn 31:27",
+        "1 S 16:23",
+        "2 S 6:5",
+        "Job 30:31",
+        "Sal 150:3",
+        "Sal 33:2",
+        "Sal 57:8"
+      ],
+      "aprobadas": [
+        "Gn 4:21",
+        "Gn 31:27"
+      ],
+      "conservar": [
+        "Gn 4:21",
+        "Gn 31:27"
+      ],
+      "altas": [],
+      "retiradas_solo_indice": [
+        "1 S 16:23",
+        "2 S 6:5",
+        "Job 30:31",
+        "Sal 150:3",
+        "Sal 33:2",
+        "Sal 57:8"
+      ],
+      "actual_fuente": [
+        "Gn 4:21",
+        "Gn 31:27",
+        "1 S 16:23",
+        "2 S 6:5",
+        "Job 30:31",
+        "Sal 150:3",
+        "Sal 33:2",
+        "Sal 57:8"
+      ],
+      "actual_maestro": [
+        "Gn 4:21",
+        "Gn 31:27",
+        "1 S 16:23",
+        "2 S 6:5",
+        "Job 30:31",
+        "Sal 150:3",
+        "Sal 33:2",
+        "Sal 57:8"
+      ],
+      "actual_modal": [
+        "Gn 4:21",
+        "Gn 31:27",
+        "1 S 16:23",
+        "2 S 6:5",
+        "Job 30:31",
+        "Sal 150:3",
+        "Sal 33:2",
+        "Sal 57:8"
+      ],
+      "referencias_academicas": [
+        {
+          "ref": "Gn 4:21",
+          "contexto": "Jubal y práctica musical",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Gn 4:21"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": "texto+nota 35",
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "conservar_texto",
+          "tipo_mencion_C": "explicita_BES",
+          "accion_C": "conservar"
+        },
+        {
+          "ref": "Gn 31:27",
+          "contexto": "Despedida hipotética de Labán",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Gn 31:27"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": "nota 192",
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "recuperada_original_mediante_nota",
+          "accion_C": "conservar"
+        },
+        {
+          "ref": "1 S 16:23",
+          "contexto": "David alivia a Saúl",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "1 S 16:23"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "2 S 6:5",
+          "contexto": "Traslado del Arca",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "2 S 6:5"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "1 Cr 15:16",
+          "contexto": "Organización de músicos levitas",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "1 Cr 15:16"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "1 Cr 25:1–3",
+          "contexto": "Organización y profecía musical",
+          "clasificacion": "rango_mixto",
+          "versiculos_lexicos": [
+            "1 Cr 25:1",
+            "1 Cr 25:3"
+          ],
+          "versiculo_contextual": "1 Cr 25:2",
+          "ocurrencias": 2,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Job 21:12",
+          "contexto": "Prosperidad y alegría de los malvados",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Job 21:12"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Job 30:31",
+          "contexto": "Lamento",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Job 30:31"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "Sal 33:2",
+          "contexto": "Alabanza; diez cuerdas de nēḇel",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 33:2"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "Sal 57:8",
+          "contexto": "Despertar y alabanza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 57:8"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": "Sal 57:9",
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "Sal 137:2",
+          "contexto": "Exilio; liras suspendidas",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 137:2"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Sal 150:3",
+          "contexto": "Alabanza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 150:3"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        }
+      ],
+      "pares_evidencia": [
+        {
+          "id": "instrumentos/kinnor",
+          "ref": "Gn 4:21",
+          "tipo": "explicita_BES",
+          "nota": 35,
+          "retorno": true
+        },
+        {
+          "id": "instrumentos/kinnor",
+          "ref": "Gn 31:27",
+          "tipo": "recuperada_original",
+          "nota": 192,
+          "retorno": true,
+          "p6": true
+        }
+      ],
+      "retornos_html": [
+        "../../../genesis/4/index.html#gn-4-21",
+        "../../../genesis/30-25/index.html#gn-31-27",
+        "../../../genesis/30-25/index.html#gn-31-27"
+      ],
+      "html_blob": "8f5c74bf93848cc17b1cd20243c46b57965485f1"
+    },
+    {
+      "id": "instrumentos/tof",
+      "anteriores": [],
+      "aprobadas": [
+        "Gn 31:27"
+      ],
+      "conservar": [],
+      "altas": [
+        "Gn 31:27"
+      ],
+      "retiradas_solo_indice": [],
+      "actual_fuente": [],
+      "actual_maestro": [],
+      "actual_modal": [],
+      "referencias_academicas": [
+        {
+          "ref": "Gn 31:27",
+          "contexto": "Despedida hipotética de Labán",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Gn 31:27"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": "nota 192",
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "recuperada_original_mediante_nota",
+          "accion_C": "alta"
+        },
+        {
+          "ref": "Éx 15:20",
+          "contexto": "María y mujeres; dos ocurrencias",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Éx 15:20"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 2,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Jue 11:34",
+          "contexto": "Hija de Jefté",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Jue 11:34"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "1 S 10:5",
+          "contexto": "Grupo de profetas",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "1 S 10:5"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "1 S 18:6",
+          "contexto": "Celebración de victoria",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "1 S 18:6"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "2 S 6:5",
+          "contexto": "Traslado del Arca",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "2 S 6:5"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "1 Cr 13:8",
+          "contexto": "Traslado del Arca",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "1 Cr 13:8"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Job 21:12",
+          "contexto": "Prosperidad y alegría",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Job 21:12"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Sal 81:2",
+          "contexto": "Alabanza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 81:2"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": "Sal 81:3",
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Sal 149:3",
+          "contexto": "Alabanza y danza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 149:3"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Sal 150:4",
+          "contexto": "Alabanza y danza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 150:4"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Is 5:12",
+          "contexto": "Banquetes",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Is 5:12"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Is 24:8",
+          "contexto": "Cese de alegría",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Is 24:8"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Is 30:32",
+          "contexto": "Juicio contra Asiria",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Is 30:32"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Jer 31:4",
+          "contexto": "Restauración",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Jer 31:4"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        },
+        {
+          "ref": "Ez 28:13",
+          "contexto": "Lectura musical u ornamental discutida",
+          "clasificacion": "lema_indexado_sentido_discutido",
+          "versiculos_lexicos": [
+            "Ez 28:13"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": false,
+          "accion_A": "alta",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "mantener_referencia_academica"
+        }
+      ],
+      "pares_evidencia": [
+        {
+          "id": "instrumentos/tof",
+          "ref": "Gn 31:27",
+          "tipo": "recuperada_original",
+          "nota": 192,
+          "retorno": true,
+          "p6": true
+        }
+      ],
+      "retornos_html": [
+        "../../../genesis/30-25/index.html#gn-31-27",
+        "../../../genesis/30-25/index.html#gn-31-27"
+      ],
+      "html_blob": "27c8f04b9356cd30ecb16439176d86b3c5d0c010"
+    },
+    {
+      "id": "instrumentos/ugab",
+      "anteriores": [
+        "Gn 4:21",
+        "Job 21:12",
+        "Job 30:31",
+        "Sal 150:4"
+      ],
+      "aprobadas": [
+        "Gn 4:21"
+      ],
+      "conservar": [
+        "Gn 4:21"
+      ],
+      "altas": [],
+      "retiradas_solo_indice": [
+        "Job 21:12",
+        "Job 30:31",
+        "Sal 150:4"
+      ],
+      "actual_fuente": [
+        "Gn 4:21",
+        "Job 21:12",
+        "Job 30:31",
+        "Sal 150:4"
+      ],
+      "actual_maestro": [
+        "Gn 4:21",
+        "Job 21:12",
+        "Job 30:31",
+        "Sal 150:4"
+      ],
+      "actual_modal": [
+        "Gn 4:21",
+        "Job 21:12",
+        "Job 30:31",
+        "Sal 150:4"
+      ],
+      "referencias_academicas": [
+        {
+          "ref": "Gn 4:21",
+          "contexto": "Jubal y práctica musical",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Gn 4:21"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": "texto+nota 35",
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "conservar_texto",
+          "tipo_mencion_C": "explicita_BES",
+          "accion_C": "conservar"
+        },
+        {
+          "ref": "Job 21:12",
+          "contexto": "Prosperidad y alegría",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Job 21:12"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "Job 30:31",
+          "contexto": "Duelo",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Job 30:31"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        },
+        {
+          "ref": "Sal 150:4",
+          "contexto": "Alabanza",
+          "clasificacion": "lexica",
+          "versiculos_lexicos": [
+            "Sal 150:4"
+          ],
+          "versiculo_contextual": null,
+          "ocurrencias": 1,
+          "mt": null,
+          "enlace_genesis": null,
+          "historica": true,
+          "accion_A": "conservar",
+          "accion_B": "solo_matriz_academica_o_nota",
+          "tipo_mencion_C": "referencia_academica_fuera_ambito_publicado",
+          "accion_C": "retirar_solo_indice"
+        }
+      ],
+      "pares_evidencia": [
+        {
+          "id": "instrumentos/ugab",
+          "ref": "Gn 4:21",
+          "tipo": "explicita_BES",
+          "nota": 35,
+          "retorno": true
+        }
+      ],
+      "retornos_html": [
+        "../../../genesis/4/index.html#gn-4-21"
+      ],
+      "html_blob": "da897c383b638f907e039fc0be735170afd55f66"
+    }
+  ],
+  "escenas": [
+    {
+      "path": "docs/genesis/4/index.html",
+      "sha": "8ca19d0c27c567b114b831516c15aa5b84d1057f",
+      "disparadores": [
+        "<a class=\"entry-link term instrumentos\" data-entry=\"instrumentos/kinnor\" data-inicio=\"73\" data-ref=\"4:21\" href=\"../../apendices/instrumentos/kinnor/index.html\">arpa</a>",
+        "<a class=\"entry-link term instrumentos\" data-entry=\"instrumentos/ugab\" data-inicio=\"83\" data-ref=\"4:21\" href=\"../../apendices/instrumentos/ugab/index.html\">flauta</a>",
+        "<a class=\"term instrumentos\" data-entry=\"instrumentos/kinnor\" href=\"../../apendices/instrumentos/kinnor/index.html\"><em>Kinnor</em></a>",
+        "<a class=\"term instrumentos\" data-entry=\"instrumentos/ugab\" href=\"../../apendices/instrumentos/ugab/index.html\"><em>ugab</em></a>"
+      ]
+    },
+    {
+      "path": "docs/genesis/30-25/index.html",
+      "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+      "disparadores": [
+        "<a href=\"../../apendices/instrumentos/tof/index.html\" class=\"term\" data-entry=\"instrumentos/tof\"><em>tōf</em></a>",
+        "<a href=\"../../apendices/instrumentos/kinnor/index.html\" class=\"term\" data-entry=\"instrumentos/kinnor\"><em>kinnôr</em></a>"
+      ]
+    }
+  ],
+  "totales": {
+    "historicas": 12,
+    "aprobadas": 4,
+    "conservadas": 3,
+    "altas": 1,
+    "retiradas_solo_indice": 9,
+    "referencias_academicas": 32,
+    "explicitas": 2,
+    "recuperadas": 2,
+    "disparadores_texto": 2,
+    "disparadores_nota": 4,
+    "retornos_generales": 4,
+    "retornos_P6": 2
+  },
+  "propuestas": [
+    {
+      "id": "RIM-06b.4.1",
+      "decision": "Kinnor: sustituir mentions/menciones_registradas en los tres catálogos por Gn 4:21 y Gn 31:27; retirar seis extragenésicas únicamente del índice de menciones."
+    },
+    {
+      "id": "RIM-06b.4.2",
+      "decision": "Tof: añadir Gn 31:27 a los tres catálogos por identificación original explícita en nota 192, sin nuevo enlace al texto BES."
+    },
+    {
+      "id": "RIM-06b.4.3",
+      "decision": "Ugab: conservar Gn 4:21 en los tres catálogos; retirar tres extragenésicas únicamente del índice."
+    },
+    {
+      "id": "RIM-06b.4.4",
+      "decision": "Conservar las 32 referencias académicas y sus matices, cuatro pares de menciones, seis disparadores, cuatro retornos generales y dos P6; no duplicar texto/nota, no alterar cuerpos, escenas o notas, no tocar otros apéndices. Campos de referencias estructurados RIM06b.5, override RIM06c; HOM-MENCIONES pendiente tras RIM."
+    }
+  ],
+  "limites": [
+    "No se han integrado cambios de menciones todavía.",
+    "No nuevo cotejo léxico integral del hebreo ni sondeo externo; se conserva matriz RIM05d aprobada.",
+    "No ejecución de generadores o navegador."
+  ],
+  "publicacion": false
+}
