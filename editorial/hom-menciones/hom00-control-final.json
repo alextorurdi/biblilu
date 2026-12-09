@@ -1,0 +1,90 @@
+{
+  "fase": "HOM-00",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_definitivamente",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "aprobacion_literal": "Apruebo HOM-00.1, HOM-00.2, HOM-00.3, HOM-00.4, HOM-00.5, HOM-00.6, HOM-00.7. Registra las decisiones aprobadas, cierra HOM-00 y comienza HOM-01, elaborando la matriz unificada de evidencia y realizando el cotejo individual de los 156 registros.",
+  "aprobadas": [
+    "HOM-00.1",
+    "HOM-00.2",
+    "HOM-00.3",
+    "HOM-00.4",
+    "HOM-00.5",
+    "HOM-00.6",
+    "HOM-00.7"
+  ],
+  "decisiones": [
+    {
+      "id": "HOM-00.1",
+      "titulo": "Ámbito y unidad de cómputo",
+      "criterio": "Una pareja ID de ficha–versículo publicado, no cantidad de palabras, enlaces ni notas. Gn 1–50; no extrapolar libros no publicados. Una nota solo aporta mención si identifica de modo explícito, justificable y atestiguado en el original el referente del versículo."
+    },
+    {
+      "id": "HOM-00.2",
+      "titulo": "Capas y clasificación",
+      "criterio": "E: explícita BES con evidencia original; R: recuperada del original por aclaración expresa; C: contextual/editorial sin identificación suficiente; A: referencia académica fuera de cobertura; X: rango o referencia compuesta a resolver por versículo; D: identificación discutida o evidencia insuficiente. Conservar evidencia de texto/nota y fuentes; coincidencia E/R no duplica el cómputo. E/R aprobadas computan, C/A no, X/D requieren resolución. Duplicado es marca transversal, no clase semántica."
+    },
+    {
+      "id": "HOM-00.3",
+      "titulo": "Remisiones y homónimos",
+      "criterio": "Conservar IDs y rutas. Evaluar cada remisión según referente real; no copiar automáticamente menciones a ficha principal ni a sinónimos. Si misma ocurrencia se representa por remisión y principal, documentar relación y proponer política por caso; no sumar como dos ocurrencias globales de un mismo referente. Amorreo histórico sin modal; no recrearlo."
+    },
+    {
+      "id": "HOM-00.4",
+      "titulo": "Evidencia y cobertura",
+      "criterio": "Cotejar listas, retornos, enlaces de texto/notas, referencias académicas y concordancia del original (fuente identificada y reproducible), contra BES en las 34 escenas. Revisar también 18 listas vacías y ruta histórica sin campo. Buscar omisiones no enlazadas; normalizar rangos sin convertir automáticamente cada versículo en mención. Registrar divergencias léxicas, variantes y restricciones documentales."
+    },
+    {
+      "id": "HOM-00.5",
+      "titulo": "Conservación editorial",
+      "criterio": "Retirar del índice no elimina referencias académicas, bibliografía, retornos contextuales ni relaciones. No modificar BES, numeración de notas, cuerpos académicos, denominaciones, imágenes, cartografía o recursos. Cualquier nota/enlace nuevo o cambio de destino requiere propuesta explícita y aprobación; mantener RIM y demás categorías intactas."
+    },
+    {
+      "id": "HOM-00.6",
+      "titulo": "Integración y reproducibilidad",
+      "criterio": "Tras aprobación por lotes, sincronizar fuente, maestro, catálogo modal y modelos/generadores activos; candidato aislado con inventario de blobs, delta permitido, reconstrucción y hash de parche. Evitar editar snapshots históricos aprobados. Definir verificador público que priorice HOM autorizado sobre RIM sin romper reconstrucción de fases previas."
+    },
+    {
+      "id": "HOM-00.7",
+      "titulo": "Controles y publicación",
+      "criterio": "Controles independientes estáticos, funcionales y visuales (320/390/1280 px), regresiones de RT/RM/RO/RSV/RIM y demás categorías; 1533 versículos BES, 34 escenas, 262 notas, 263 llamadas preservadas salvo intervención expresamente aprobada. Certificar candidato y pedir autorización expresa antes de integrar; verificar sitio por hashes HTTP y navegador real; cierre solo con todos los controles satisfactorios."
+    }
+  ],
+  "controles": {
+    "catalogos_paridad": true,
+    "rutas_manifiesto": 156,
+    "escenas_cotejadas": 34,
+    "versiculos": 1533,
+    "notas": 262,
+    "pares_entrantes_sin_mencion_exacta": 44,
+    "menciones_exactas_sin_entrante": 15,
+    "pares_ambas_capas": 3,
+    "retornos_sin_entrante": 156,
+    "entrantes_sin_retorno": 6
+  },
+  "alcance": {
+    "libro": "Génesis 1–50 BES 2026",
+    "categorias": [
+      "tribus",
+      "materiales",
+      "objetos",
+      "animales"
+    ],
+    "registros": 156,
+    "principales": 143,
+    "remisiones": 13,
+    "modales": 155,
+    "escenas": 34,
+    "versiculos": 1533,
+    "notas": 262,
+    "menciones_historicas": 774,
+    "referencias_exactas_Gn": 671,
+    "referencias_complejas_Gn": 16,
+    "referencias_extragenesicas": 87,
+    "retornos_catalogo": 850,
+    "pares_entrantes": 700
+  },
+  "propuestas_pendientes": 0,
+  "siguiente": "HOM-01",
+  "publicacion_autorizada": false
+}
