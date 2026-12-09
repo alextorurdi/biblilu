@@ -88,7 +88,7 @@
     {
       "id": "HOM-01",
       "objetivo": "Matriz unificada de evidencia: normalización, cotejo individual de 156 fichas HTML, concordancias originales y BES, localización de omisiones. Separar pares, ocurrencias, notas, retornos y referencias.",
-      "estado": "en_curso",
+      "estado": "controles_independientes_satisfactorios_cierre_propuesto_pendiente_conformidad",
       "matriz_base": "editorial/hom-menciones/hom01-matriz-base.json",
       "script": "scripts/check_hom01.py",
       "ejecucion": {
@@ -113,7 +113,7 @@
         {
           "id": "HOM-01c",
           "objetivo": "Validación individual de lemas, sentidos y concordancias, resolución de referencias abreviadas y candidatos de omisión",
-          "estado": "cotejo_lexicografico_depuracion_completados_revision_semantica_pendiente",
+          "estado": "cotejo_semantico_matriz_activa_completado_reservas_editoriales",
           "control": "hom01c-control.json",
           "tareas": [
             {
@@ -137,8 +137,9 @@
             {
               "id": "HOM-01c.4",
               "objetivo": "Cotejo semántico residual, referencias abreviadas y evidencia no prioritaria relevante",
-              "estado": "abierta",
-              "pares_activos_sin_justificacion_manual_individual": 925
+              "estado": "completada_cobertura_activa_con_reservas",
+              "pares_activos_sin_justificacion_manual_individual": 0,
+              "documento": "hom01c4-matriz-consolidada.json"
             }
           ],
           "ejecucion": {
@@ -161,7 +162,21 @@
         {
           "id": "HOM-01d",
           "objetivo": "Controles de cobertura y consolidación de matriz, sin decisiones de cambio operativas",
-          "estado": "pendiente"
+          "estado": "controles_independientes_satisfactorios_cierre_propuesto",
+          "control": "hom01d-control.json",
+          "ejecucion": {
+            "id": 48365365046,
+            "job": 148522775414,
+            "resultado": "success",
+            "artefacto": 16313263115
+          },
+          "indicios_deduplicados": {
+            "E": 6,
+            "C": 605,
+            "D": 29,
+            "total": 640
+          },
+          "reservas": "232 D activas, 29 D adicionales, 6 E propuestas, remisiones y solapamientos por resolver en HOM-02–05. Preservar evidencia no prioritaria. Cierre definitivo pendiente de conformidad."
         }
       ],
       "control_provisional": "hom01ab-control.json"
