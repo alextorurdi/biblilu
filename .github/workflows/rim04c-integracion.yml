@@ -1,0 +1,53 @@
+name: RIM-04c integrar recursos aprobados
+on:
+  push:
+    branches: [revision-rim-instrumentos]
+    paths:
+      - '.github/workflows/rim04c-integracion.yml'
+      - 'scripts/stage_rim04c.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rim04c-integracion
+  cancel-in-progress: false
+jobs:
+  integrar:
+    if: github.ref == 'refs/heads/revision-rim-instrumentos'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: revision-rim-instrumentos
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4
+      - name: Descargar, optimizar e integrar únicamente selección aprobada
+        run: python scripts/stage_rim04c.py
+      - name: Comprobar alcance y registrar candidato aislado
+        run: |
+          git add -- docs/apendices/instrumentos/kinnor/index.html docs/apendices/instrumentos/tof/index.html docs/apendices/instrumentos/ugab/index.html docs/assets/rim04-instrumentos/kinnor/lira-egipcia.webp docs/assets/rim04-instrumentos/tof/percusionista-chipriota.webp docs/assets/rim04-instrumentos/ugab/relieve-neoasirio.webp editorial/rim-instrumentos/rim04c-recursos.json
+          python - <<'PY'
+          import subprocess
+          expected={'docs/apendices/instrumentos/'+s+'/index.html' for s in ['kinnor','tof','ugab']}
+          expected.update(['docs/assets/rim04-instrumentos/kinnor/lira-egipcia.webp','docs/assets/rim04-instrumentos/tof/percusionista-chipriota.webp','docs/assets/rim04-instrumentos/ugab/relieve-neoasirio.webp','editorial/rim-instrumentos/rim04c-recursos.json'])
+          actual=set(subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines())
+          assert actual==expected,(actual,expected)
+          assert not subprocess.check_output(['git','diff','--name-only'],text=True).strip()
+          print('RIM04C SCOPE OK',sorted(actual))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RIM-04c: integrar seis recursos aprobados y manifiesto de procedencia"
+          git push origin HEAD:refs/heads/revision-rim-instrumentos
+          echo "RIM04C COMMIT $(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rim04c-recursos
+          path: |
+            editorial/rim-instrumentos/rim04c-recursos.json
+            docs/assets/rim04-instrumentos/
