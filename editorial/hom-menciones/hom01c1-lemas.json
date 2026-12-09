@@ -1,7 +1,7 @@
 {
   "fase": "HOM-01c.1",
   "fecha": "2026-12-09",
-  "estado": "seleccion_lexicografica_individual_registrada",
+  "estado": "seleccion_lexicografica_cotejada_con_filtros_de_homonimos",
   "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": {
     "lexico": {
@@ -23,27 +23,25 @@
       "fichas": 47,
       "lemas_nucleo": 49,
       "condicionados": 11,
-      "sin_ocurrencias": []
+      "construcciones": 0
     },
     "materiales": {
       "fichas": 27,
       "lemas_nucleo": 39,
       "condicionados": 8,
-      "sin_ocurrencias": []
+      "construcciones": 0
     },
     "objetos": {
       "fichas": 36,
       "lemas_nucleo": 73,
-      "condicionados": 10,
-      "sin_ocurrencias": [
-        "objetos/mesa"
-      ]
+      "condicionados": 8,
+      "construcciones": 2
     },
     "animales": {
       "fichas": 46,
       "lemas_nucleo": 73,
-      "condicionados": 14,
-      "sin_ocurrencias": []
+      "condicionados": 15,
+      "construcciones": 6
     }
   },
   "filas": [
@@ -71,7 +69,13 @@
         }
       ],
       "criterio": "Amalec colectivo frente a antepasado individual; genealogía no basta.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H6002": {
+          "versiculos": [],
+          "motivo": "Gn 36:12 y 16 son individuo/jefe; conservar referencia genealógica, no candidato gentilicio"
+        }
+      }
     },
     {
       "id": "tribus/amonitas",
@@ -213,7 +217,17 @@
         }
       ],
       "criterio": "Distinguir gentilicio, comerciante, Canaán persona y territorio.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3667": {
+          "versiculos": [
+            "Gn 28:1",
+            "Gn 28:6",
+            "Gn 28:8"
+          ],
+          "motivo": "hijas de Canaán, BES cananeas; persona/topónimo no se expanden automáticamente"
+        }
+      }
     },
     {
       "id": "tribus/ceneos",
@@ -275,7 +289,13 @@
         }
       ],
       "criterio": "Mizraim/Egipto solo si designa personas o colectividad, no territorio ni antepasado.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H4714": {
+          "bes": "\\begipci[oa]s?\\b",
+          "motivo": "conservar solo candidato con gentilicio en BES; si la misma frase ya contiene H4713, no duplica"
+        }
+      }
     },
     {
       "id": "tribus/emitas",
@@ -391,7 +411,13 @@
         }
       ],
       "criterio": "Het individual excluido; hijos de Het requiere lectura del sintagma colectivo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H2845": {
+          "bes": "\\b(?:hijos de Het|hititas?)\\b",
+          "motivo": "sintagma gentilicio, no fundador individual"
+        }
+      }
     },
     {
       "id": "tribus/heveo",
@@ -471,7 +497,15 @@
         }
       ],
       "criterio": "Moab pueblo frente a fundador o territorio.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H4124": {
+          "versiculos": [
+            "Gn 19:37"
+          ],
+          "motivo": "doble uso de Moab; segundo colectivo, no región Gn36:35"
+        }
+      }
     },
     {
       "id": "tribus/refaitas",
@@ -569,7 +603,13 @@
         }
       ],
       "criterio": "Sidón como fundador o ciudad no equivale a sidonios.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H6721": {
+          "versiculos": [],
+          "motivo": "Gn 10:15 fundador, 10:19 y 49:13 ciudad; no gentilicio"
+        }
+      }
     },
     {
       "id": "tribus/elamitas",
@@ -587,7 +627,13 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Elam colectivo frente a fundador o región.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H5867": {
+          "versiculos": [],
+          "motivo": "Gn 10:22 persona; 14:1,9 región/reino. Referencias contextuales."
+        }
+      }
     },
     {
       "id": "tribus/caldeos",
@@ -623,7 +669,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: solo tribu/colectividad, no hijo de Jacob como individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H836": {
+          "versiculos": [
+            "Gn 49:20"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/benjamin",
@@ -641,7 +696,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: solo tribu/colectividad.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H1144": {
+          "versiculos": [
+            "Gn 49:27"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/dan",
@@ -659,7 +723,17 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no persona ni ciudad.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H1835": {
+          "versiculos": [
+            "Gn 49:16",
+            "Gn 49:17"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/edomitas",
@@ -685,7 +759,18 @@
         }
       ],
       "criterio": "Edom colectivo frente a Esaú o territorio; jefes y genealogías no automáticos.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H123": {
+          "versiculos": [
+            "Gn 36:1",
+            "Gn 36:9",
+            "Gn 36:19",
+            "Gn 36:43"
+          ],
+          "motivo": "descendientes/jefes de Edom o fundador; distinguir sentido por ocurrencia, no región ni Esaú individual"
+        }
+      }
     },
     {
       "id": "tribus/efrain",
@@ -703,7 +788,18 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H669": {
+          "versiculos": [
+            "Gn 48:5",
+            "Gn 48:20",
+            "Gn 50:23"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/gad",
@@ -721,7 +817,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H1410": {
+          "versiculos": [
+            "Gn 49:19"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/isacar",
@@ -739,7 +844,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3485": {
+          "versiculos": [
+            "Gn 49:14"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/ismaelitas",
@@ -765,7 +879,13 @@
         }
       ],
       "criterio": "Ismael individual no equivale a ismaelitas.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3458": {
+          "bes": "\\bismaelitas?\\b",
+          "motivo": "no confundir fundador Ismael con gentilicio"
+        }
+      }
     },
     {
       "id": "tribus/israelitas",
@@ -791,7 +911,28 @@
         }
       ],
       "criterio": "Israel colectivo, hijos de Israel y hebreos; excluir Jacob individual y evitar duplicación de remisiones.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3478": {
+          "versiculos": [
+            "Gn 32:32",
+            "Gn 34:7",
+            "Gn 36:31",
+            "Gn 42:5",
+            "Gn 45:21",
+            "Gn 46:5",
+            "Gn 46:8",
+            "Gn 47:27",
+            "Gn 48:20",
+            "Gn 49:7",
+            "Gn 49:16",
+            "Gn 49:24",
+            "Gn 49:28",
+            "Gn 50:25"
+          ],
+          "motivo": "colectividad, familia o título colectivo discutido; excluir Jacob individual"
+        }
+      }
     },
     {
       "id": "tribus/juda",
@@ -809,7 +950,18 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3063": {
+          "versiculos": [
+            "Gn 49:8",
+            "Gn 49:9",
+            "Gn 49:10"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/levitas",
@@ -835,7 +987,16 @@
         }
       ],
       "criterio": "Leví individuo no equivale a levitas; distinguir descendencia colectiva.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3878": {
+          "versiculos": [
+            "Gn 49:5"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/madianitas",
@@ -868,7 +1029,15 @@
         }
       ],
       "criterio": "Madianitas/medanitas según identificación aprobada; Madián individual/territorio no basta.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H4080": {
+          "versiculos": [
+            "Gn 36:35"
+          ],
+          "motivo": "Madián colectivo, BES madianitas"
+        }
+      }
     },
     {
       "id": "tribus/manases",
@@ -886,7 +1055,18 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H4519": {
+          "versiculos": [
+            "Gn 48:5",
+            "Gn 48:20",
+            "Gn 50:23"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/neftali",
@@ -904,7 +1084,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H5321": {
+          "versiculos": [
+            "Gn 49:21"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/ruben",
@@ -922,7 +1111,17 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H7205": {
+          "versiculos": [
+            "Gn 48:5",
+            "Gn 49:3"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/simeon",
@@ -940,7 +1139,17 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H8095": {
+          "versiculos": [
+            "Gn 48:5",
+            "Gn 49:5"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/zabulon",
@@ -958,7 +1167,16 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Nombre compartido: tribu/colectividad, no individuo.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H2074": {
+          "versiculos": [
+            "Gn 49:13"
+          ],
+          "motivo": "Se han leído todas las ocurrencias: el resto son persona, topónimo (Dan 14:14) o genealogía de antepasados; estos pasajes pueden tener proyección tribal, requieren decisión individual."
+        }
+      },
+      "filtro_contexto_validado": true
     },
     {
       "id": "tribus/israel",
@@ -976,7 +1194,28 @@
       ],
       "lemas_condicionados": [],
       "criterio": "Remisión visible: Israel colectivo, no Jacob; coordinar con Israelitas.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H3478": {
+          "versiculos": [
+            "Gn 32:32",
+            "Gn 34:7",
+            "Gn 36:31",
+            "Gn 42:5",
+            "Gn 45:21",
+            "Gn 46:5",
+            "Gn 46:8",
+            "Gn 47:27",
+            "Gn 48:20",
+            "Gn 49:7",
+            "Gn 49:16",
+            "Gn 49:24",
+            "Gn 49:28",
+            "Gn 50:25"
+          ],
+          "motivo": "colectividad, familia o título colectivo discutido; excluir Jacob individual"
+        }
+      }
     },
     {
       "id": "tribus/hebreos",
@@ -2277,24 +2516,19 @@
           "glosa": "Teraphim (singular or plural) a family idol",
           "usos": "idols(-atry), images, teraphim.",
           "versiculos_genesis": 3
-        },
-        {
-          "strong": "H430",
-          "forma": "אֱלֹהִים",
-          "glosa": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
-          "usos": "angels, × exceeding, God (gods) (-dess, -ly), × (very) great, judges, × mighty.",
-          "versiculos_genesis": 190
-        },
-        {
-          "strong": "H5236",
-          "forma": "נֵכָר",
-          "glosa": "foreign, or (concretely) a foreigner, or (abstractly) heathendom",
-          "usos": "alien, strange (  -er).",
-          "versiculos_genesis": 4
         }
       ],
-      "criterio": "Ídolo material; dioses extranjeros o terafines solo según referente expreso; no contar toda mención de Elohim.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "criterio": "Ídolo material; dioses extranjeros o terafines solo según referente expreso; no contar toda mención de Elohim. H430 y H5236 no se consultan aisladamente: solo sintagma dioses extranjeros; conservar contexto terafines.",
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "construcciones": [
+        {
+          "codigos_consecutivos": [
+            "H430",
+            "H5236"
+          ],
+          "descripcion": "dioses extranjeros"
+        }
+      ]
     },
     {
       "id": "objetos/majano",
@@ -3183,7 +3417,8 @@
           ],
           "descripcion": "ben-yônāh: pichón de paloma; no atestiguado como tal en Gn"
         }
-      ]
+      ],
+      "restriccion_corpus": {}
     },
     {
       "id": "animales/querubin",
@@ -3312,9 +3547,23 @@
           "versiculos_genesis": 9
         }
       ],
-      "lemas_condicionados": [],
+      "lemas_condicionados": [
+        {
+          "strong": "H1241",
+          "forma": "בָּקָר",
+          "glosa": "a beeve or an animal of the ox family of either gender (as used for plowing); collectively, a herd",
+          "usos": "beeve, bull (  -ock),   calf,   cow, great (cattle),   heifer, herd, kine, ox.",
+          "versiculos_genesis": 16
+        }
+      ],
       "criterio": "Vaca/heifer; distinguir genérico bovino.",
-      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes"
+      "estado": "seleccion_lexicografica_cotejada_sentidos_por_versiculo_pendientes",
+      "filtros_codigo": {
+        "H1241": {
+          "bes": "\\bvacas?\\b",
+          "motivo": "bāqār colectivo que BES concreta como vacas: verificar sexo/sentido antes de contar"
+        }
+      }
     },
     {
       "id": "animales/vid",
@@ -3409,8 +3658,18 @@
             "H3068"
           ],
           "descripcion": "malʾaḵ YHWH"
+        },
+        {
+          "codigos_consecutivos": [
+            "H4397",
+            "H430"
+          ],
+          "descripcion": "mensajero de Dios: candidato condicionado a identidad, no equiparación automática"
         }
-      ]
+      ],
+      "restriccion_corpus": {
+        "requiere_construccion": true
+      }
     },
     {
       "id": "animales/angeles",
