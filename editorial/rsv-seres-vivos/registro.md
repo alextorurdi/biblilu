@@ -693,3 +693,7 @@ Aprobadas RSV-06b.5a.1–5, incluida excepción Encina de More. Precontrol: rele
 ## RSV-06b.5b — Apertura e inventario preliminar
 
 rsv06b5b-inventario.json. Cotejar individualmente referencias bíblicas, enlaces ordinarios y P6, bibliografía estructurada y modelos RM/RO; mantener modales y cuerpos aprobados. Inventario de presencia de campos, no propuesta ni certificación de contenido. Pendiente cotejo integral y aprobación antes de cambios adicionales. Sin publicación.
+
+## RSV-06b.5b — Cotejo integral y propuestas (2026-12-09)
+
+[rsv06b5b-matriz.json](rsv06b5b-matriz.json), consolidada en 1ac388112da3d1a6c3622ab576e954a88aca8fb0, y [rsv06b5b-propuestas.md](rsv06b5b-propuestas.md) (cadc92d0dfec21da7ba921f2ccacffcf9684fdf5). 46 HTML directos concordantes, 45 fichas con referencias y bibliografía, 254 pares únicos en Referencias + 11 exclusivos de prosa = 265 retornos bíblicos; 112 P6, 185 anclas distintas en 29 escenas sin faltantes. 112 asociaciones ficha–fuente, 47 IDs, 102 citas y 112 retornos bibliográficos exactos; 23 ajustes de separación de bloques en metadatos respecto de auditoría, sin cambios semánticos. Burro vacío explícito; Vaca solo P6. Propuestas RSV-06b.5b.1–5 pendientes de aprobación: texto, enlaces, bibliografía, excepciones y controles. No se repite cotejo externo de fuentes ni pruebas de navegador. Sin modificación operativa, regeneración ni publicación.
