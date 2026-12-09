@@ -1,6 +1,6 @@
 {
   "fase": "HOM-01c",
-  "estado": "cotejo_lexicografico_y_depuracion_completados_revision_semantica_pendiente",
+  "estado": "cotejo_semantico_activo_consolidado_propuestas_pendientes",
   "totales": {
     "registros": 156,
     "pares_base": 861,
@@ -161,14 +161,178 @@
   },
   "pendientes": {
     "pares_activos": 1112,
-    "justificacion_manual_individual": 187,
-    "sin_justificacion_manual_individual": 925,
-    "referencias_complejas_historicas": 16,
-    "referencias_extragenesicas_historicas": 87,
-    "diferencias_conjuntos_retornos": 13,
-    "actuacion": "HOM-01c.4: revisión de sentidos y referencias pendientes por lotes; no considerar E_candidata aprobación; revisar paráfrasis y evidencia no prioritaria cuando haya indicios."
+    "justificacion_manual_individual": 1112,
+    "sin_justificacion_manual_individual": 0,
+    "clase_D": 232,
+    "referencias_complejas_historicas_resueltas": 16,
+    "referencias_extragenesicas_historicas_clase_A": 87,
+    "omisiones_propuestas": 6,
+    "referencias_exactas_adicionales_cotejadas": 8,
+    "retornos": "13 diferencias originales conservadas; 16 parejas adicionales HTML incorporadas al cotejo activo, conciliacion operativa en HOM-02–05",
+    "actuacion": "HOM-01d: control independiente de la matriz, revisión de indicios restantes de omisión y de criterios antes de cerrar HOM-01; HOM-02–05 decisiones editoriales por apéndice."
   },
   "publicacion_autorizada": false,
   "modificacion_menciones_operativas": false,
-  "cierre_HOM01c": false
+  "cierre_HOM01c": false,
+  "consolidacion_HOM01c4": {
+    "totales": {
+      "nuevas": {
+        "E": 574,
+        "R": 4,
+        "C": 142,
+        "D": 205
+      },
+      "previas": {
+        "E": 69,
+        "R": 4,
+        "C": 87,
+        "D": 27
+      },
+      "consolidado": {
+        "E": 643,
+        "R": 8,
+        "C": 229,
+        "D": 232
+      },
+      "por_categoria": {
+        "tribus": {
+          "total": 294,
+          "previas": {
+            "E": 18,
+            "R": 0,
+            "C": 36,
+            "D": 2
+          },
+          "nuevas": {
+            "E": 116,
+            "R": 0,
+            "C": 89,
+            "D": 33
+          },
+          "consolidado": {
+            "E": 134,
+            "R": 0,
+            "C": 125,
+            "D": 35
+          }
+        },
+        "materiales": {
+          "total": 204,
+          "previas": {
+            "E": 0,
+            "R": 0,
+            "C": 19,
+            "D": 5
+          },
+          "nuevas": {
+            "E": 129,
+            "R": 0,
+            "C": 8,
+            "D": 43
+          },
+          "consolidado": {
+            "E": 129,
+            "R": 0,
+            "C": 27,
+            "D": 48
+          }
+        },
+        "objetos": {
+          "total": 276,
+          "previas": {
+            "E": 6,
+            "R": 3,
+            "C": 17,
+            "D": 13
+          },
+          "nuevas": {
+            "E": 174,
+            "R": 2,
+            "C": 18,
+            "D": 43
+          },
+          "consolidado": {
+            "E": 180,
+            "R": 5,
+            "C": 35,
+            "D": 56
+          }
+        },
+        "animales": {
+          "total": 338,
+          "previas": {
+            "E": 45,
+            "R": 1,
+            "C": 15,
+            "D": 7
+          },
+          "nuevas": {
+            "E": 155,
+            "R": 2,
+            "C": 27,
+            "D": 86
+          },
+          "consolidado": {
+            "E": 200,
+            "R": 3,
+            "C": 42,
+            "D": 93
+          }
+        }
+      },
+      "notas_escenas": 34,
+      "notas_editor": 262,
+      "versiculos_BES": 1533,
+      "notas_anclajes": 263,
+      "parejas_D_cotejadas_notas": 209,
+      "parejas_D_con_nota": 42,
+      "rangos_historicos": 16,
+      "rangos_versiculos": 113,
+      "rangos_clases": {
+        "E": 43,
+        "R": 0,
+        "C": 64,
+        "D": 6
+      },
+      "externas_historicas": 87,
+      "omisiones_propuestas": 6,
+      "referencias_catalogo": {
+        "fichas": 156,
+        "referencias": {
+          "referencia_exacta_no_equivale_a_mencion": 398,
+          "A": 1932,
+          "X": 153
+        },
+        "errores": 0
+      },
+      "referencias_documentales_fuera_matriz": 1351,
+      "referencias_exactas_fuera_cotejadas": 8,
+      "referencias_exactas_fuera_clases": {
+        "C": 6,
+        "D": 2
+      }
+    },
+    "controles": {
+      "pares": 1112,
+      "nuevas": 925,
+      "previas": 187,
+      "registros": 156,
+      "duplicados": [],
+      "desajustes_cobertura": [],
+      "base_faltante": [],
+      "omisiones_ya_activas": [],
+      "BES_faltante": 0,
+      "clases_invalidas": 0
+    },
+    "matriz": "hom01c4-matriz-consolidada.json",
+    "commit": "9421bbb96ac1e666d3023a64c6686bfdd82065e3",
+    "referencias": "hom01c4-referencias-normalizadas.json",
+    "limites": [
+      "No se ha vuelto a leer exhaustivamente el conjunto de 6127 pares no prioritarios; se conserva como evidencia y se revisaron indicios específicos.",
+      "Las referencias académicas de otros libros se normalizaron documentalmente, sin cotejar su texto completo.",
+      "D no equivale a descarte: requiere resolución editorial de acepción, remisión o paráfrasis en HOM-02–05.",
+      "No se modificaron enlaces, menciones, fichas, notas ni BES. El control de publicación no forma parte de esta fase.",
+      "Se cotejaron 8 referencias exactas adicionales fuera del conjunto activo. Las restantes 1343 parejas documentales derivadas de rangos no se revisaron individualmente como menciones: se preservan como contexto, con indicios de omisión a priorizar."
+    ]
+  }
 }
