@@ -1,0 +1,60 @@
+{
+  "fase": "RIM-06",
+  "fecha": "2026-12-09",
+  "estado": "abierta_RIM06a_diagnostico_inicial",
+  "base": "cb2be5879eaa1559f039a4f8c5a00336a7fa94f5",
+  "objetivo": "Modales, sincronización de fuentes estructuradas, generadores, reproducibilidad y controles de regresión.",
+  "subfases": [
+    {
+      "id": "RIM-06a",
+      "alcance": "Modelo de modales, inventario de tres y propuestas de presentación breve homologada RM/RO/RSV."
+    },
+    {
+      "id": "RIM-06b",
+      "alcance": "Sincronizar títulos, cuerpos, referencias, relaciones, bibliografía y cuatro menciones del modelo C; conservar 32 referencias académicas."
+    },
+    {
+      "id": "RIM-06c",
+      "alcance": "Inventario y adaptación de generadores, fuente activa de nota 192, override de Tof, candidato aislado y pruebas de reproducibilidad."
+    },
+    {
+      "id": "RIM-06d",
+      "alcance": "Controles técnicos, visuales y funcionales integrales y regresiones RT/RM/RO/RSV."
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "instrumentos/kinnor",
+      "titulo_estructurado": "Kinnor (kinnôr)",
+      "caracteres_body_fuente": 2605,
+      "caracteres_body_modal": 2605,
+      "paridad_body_historico": true,
+      "menciones_historicas": 8,
+      "menciones_aprobadas": 2,
+      "override": true
+    },
+    {
+      "id": "instrumentos/tof",
+      "titulo_estructurado": "Tof",
+      "titulo_HTML": "Tof (tōf)",
+      "caracteres_body_fuente": 3401,
+      "caracteres_body_modal": 3401,
+      "paridad_body_historico": true,
+      "menciones_historicas": 0,
+      "menciones_aprobadas": 1,
+      "override": false
+    },
+    {
+      "id": "instrumentos/ugab",
+      "titulo_estructurado": "Ugab (ʿûḡāḇ)",
+      "caracteres_body_fuente": 2198,
+      "caracteres_body_modal": 2198,
+      "paridad_body_historico": true,
+      "menciones_historicas": 4,
+      "menciones_aprobadas": 1,
+      "override": true
+    }
+  ],
+  "limites": "Diagnóstico inicial directo; no modificación operativa ni aprobación de propuestas RIM06a todavía. No tocar otros apéndices; HOM-MENCIONES pendiente tras RIM.",
+  "publicacion": false
+}

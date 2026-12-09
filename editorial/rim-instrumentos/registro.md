@@ -217,3 +217,11 @@ rim05e-control-propuestas.json. Cotejo estático de 86 href y seis src de las tr
 ## RIM-05e — Cierre definitivo (2026-12-09)
 
 El editor aprueba RIM-05e.1–3. Se conservan destinos, anclas, relaciones dirigidas, cuatro menciones del modelo C, seis disparadores, cuatro retornos y dos P6; no se requieren cambios operativos. Controles de rim05e-control-propuestas.json aceptados con sus reservas. Cero propuestas pendientes. Cierre definitivo registrado en rim05e-control-final.json. Se abre RIM-05f para control independiente integral del candidato RIM-05.
+
+## RIM-05f — Control integral independiente y cierre definitivo de RIM-05 (2026-12-09)
+
+rim05f-control-final.json. Candidato cb2be58. Nuevo barrido directo de 34 escenas (12+12+10), 1533 anclas y 1533 versículos BES; cero duplicados de ancla dentro de escena; dos entradas de texto, cuatro de nota y cuatro pares modelo C. Escena Salario únicamente cambia nota 192, enlaces preservados. 32 referencias, 330 IDs únicos, 18/18 asociaciones recíprocas, 90 URL con paridad estática, seis relaciones, seis imágenes, 86 href y nueve src, cero errores de destinos locales. Cinco archivos operativos modificados desde RIM05a, cero eliminados. RIM05a–e aprobadas o cerradas, cero propuestas pendientes. Modelo C consolidado documentalmente, 12→4 diferido a RIM06; no confundir paridad histórica con paridad aprobada. Reservas de acceso, no nuevo Chromium ni sondeo externo. Controles satisfactorios dentro del alcance documental. Cierre definitivo RIM05f y RIM05. HOM-MENCIONES conservado; main dd65f00 observado intacto; sin publicación.
+
+## RIM-06 — Apertura y diagnóstico inicial (2026-12-09)
+
+rim06-inicio.json. RIM06a iniciada con relectura de fuente, maestro, modal y tres fichas HTML: cuerpos antiguos de 2605/3401/2198 caracteres con igualdad fuente-modal; título Tof sin transliteración en datos; override Tof ausente; menciones 8/0/4 frente a 2/1/1 aprobadas. Subfases a–d para modales, sincronización, generadores y pruebas. Sin cambios operativos nuevos hasta aprobación de las propuestas, sin publicación.
