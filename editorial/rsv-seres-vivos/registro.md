@@ -729,3 +729,7 @@ Elaborar propuestas de adaptación del selector, reconstrucción aislada, protec
 ## RSV-06c.3 — Propuestas para aprobación (2026-12-09)
 
 [rsv06c3-propuestas.md](rsv06c3-propuestas.md), commit 005be62f249eaed6878cf14b3ce87afaffb3245e. Se proponen seis decisiones: 1) manifiesto y reconstrucción aislada desde RO; 2) selector RSV y protección de docs divergente; 3) contrato de catálogos y constructor de registro independiente; 4) corrección de dos declaraciones obsoletas de RVR60 en el registro maestro; 5) preservación de índices, búsqueda, gráficos y retornos; 6) controles de reproducibilidad y flujo de certificación. Base pública ancestro confirmado 262826d; 953 a 989 archivos, 82 modificados, 36 nuevos, cero eliminados. No se modifican archivos operativos ni se ejecutan regeneradores. Pendiente aprobación explícita RSV-06c.3.1–6 antes de RSV-06c.4.
+
+## RSV-06c.3 — Aprobación y apertura de RSV-06c.4 (2026-12-09)
+
+Aprobadas RSV-06c.3.1–6 por el usuario. Integrar exclusivamente las seis adaptaciones de rsv06c3-propuestas.md. Corrección autorizada de los dos valores obsoletos de traducción en registro maestro; entidades y restantes campos preservados. Congelar contenido, reconstruir en candidato aislado, registrar controles positivos y negativos antes de cerrar. Sin publicación.
