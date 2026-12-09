@@ -73,3 +73,11 @@ Plan rim03-plan.md. RIM-03a Kinnor, RIM-03b Tof, RIM-03c Ugab, RIM-03d auditorí
 ## RIM-03a — Propuestas académicas de Kinnor (2026-12-09)
 
 rim03a-propuestas.md: RIM-03a.1 concordancia BES y hechos bíblicos, cuatro referencias añadidas propuestas (1 Cr 15:16; 25:1–3; Job 21:12; Sal 137:2); RIM-03a.2 identificación como lira, contexto iconográfico, materiales y reservas de número de cuerdas/ejecución; RIM-03a.3 simbolismo, etimología y cuatro asociaciones bibliográficas propuestas (Brown et al. y Braun reutilizados; Lawergren 1998 y Burgh 2002 nuevos). BDB y Burgh consultados en texto; Lawergren resumen editorial, Braun vista parcial/metadatos; no se acredita lectura completa de ambos ni HALOT/Josefo. Se preservan rutas, imagen, enlaces, relaciones, notas y texto BES; propuestas pendientes de aprobación, sin modificaciones académicas ni publicación.
+
+## RIM-03a — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RIM-03a.1–3 y cuatro asociaciones bibliográficas. Integración en 887985c, 96407f5 y 714e7e6. Cotejo directo independiente de blobs: 17 párrafos idénticos a redacciones aprobadas, 12 referencias (8 previas + 4), h1, figura, P6, relaciones, NAV-01 y destinos anteriores intactos; cuatro asociaciones recíprocas, dos registros reutilizados y dos nuevos, 327 IDs únicos y paridad catálogo/HTML. Solo tres archivos operativos modificados; resto de bibliografía sin cambios. Certificado rim03a-control-final.json. Reservas de Braun/Lawergren, HALOT/Josefo conservadas; no nueva ejecución Chromium ni sondeo externo integral. Cierre definitivo RIM-03a. Sin publicación.
+
+## RIM-03b — Apertura (2026-12-09)
+
+Tof: cotejar Gn 31:27 BES y hebreo, referencias, identificación organológica, ejecución, testimonios arqueológicos, contexto de género, simbolismo, tōf/tuppîm y seis fuentes ya catalogadas. Redacciones y nuevas asociaciones requerirán aprobación expresa. Sin cambios en ficha hasta aprobación.
