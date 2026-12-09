@@ -22,3 +22,7 @@ Crear control independiente y workflow de revisión RIM con permisos de lectura,
 
 ## Límites
 Estas propuestas no constituyen una nueva generación semántica de HTML desde datos; reproducen snapshots aprobados. No se ha ejecutado ningún generador. El README tiene declaraciones históricas desactualizadas; su corrección transversal se registra fuera de este lote. HOM-MENCIONES permanece pendiente. Sin publicación.
+
+## Aprobación
+
+El editor aprueba RIM-06c.3.1–6 (2026-12-09). Integración y certificación en RIM-06c.4.

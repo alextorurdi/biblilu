@@ -297,3 +297,7 @@ Base pública dd65f00 coincide exactamente con los 989 archivos del manifiesto R
 ## RIM-06c.3 — Propuestas de adaptación (2026-12-09)
 
 rim06c3-propuestas.md: seis propuestas para aprobación, manifiesto aislado, selección segura y registro, override, fuente activa nota 192, índices/recursos/bibliografía y controles/CI. Sin cambios operativos ni publicación; RIM06c.4 pendiente aprobación. README histórico desactualizado registrado fuera de alcance; HOM-MENCIONES conservado.
+
+## RIM-06c.3 — Aprobación y apertura RIM-06c.4 (2026-12-09)
+
+El editor aprueba RIM-06c.3.1–6. Integrados override de tres instrumentos y registro activo Gn 31:27, nota 192, sin modificar HTML ni BES. Figura principal por instrumento en images y referencia explícita al manifiesto gráfico de seis figuras. Cierre de propuestas; RIM06c.4 en curso, sin publicación.

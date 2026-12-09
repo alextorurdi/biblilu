@@ -1,7 +1,7 @@
 {
   "fase": "RIM-06c",
   "fecha": "2026-12-09",
-  "estado": "RIM06c3_propuestas_pendientes_aprobacion",
+  "estado": "RIM06c4_integracion_en_curso",
   "base": "a50413ae8abe691189f8935bd56b91e65740b901",
   "objetivo": "Homogeneizar generadores y fuentes activas, reproducir el candidato certificado sin regeneración destructiva ni pérdida de decisiones.",
   "tareas": [
@@ -18,12 +18,12 @@
     {
       "id": "RIM-06c.3",
       "accion": "Propuestas individuales de adaptación para aprobación.",
-      "estado": "pendiente_aprobacion"
+      "estado": "cerrada_aprobada"
     },
     {
       "id": "RIM-06c.4",
       "accion": "Integración aprobada y pruebas de reproducibilidad en candidato aislado.",
-      "estado": "pendiente"
+      "estado": "en_curso"
     }
   ],
   "hallazgos_preliminares": [
@@ -85,11 +85,19 @@
     "catalogo": 330,
     "hom_menciones_pendiente": true
   },
-  "pendiente": "Aprobación explícita de RIM-06c.3.1–6; integración y pruebas en RIM06c.4.",
+  "pendiente": "Integración de selectores, manifiesto, controles y ejecución CI.",
   "publicacion": false,
   "documentos": [
     "editorial/rim-instrumentos/rim06c1-inventario.json",
     "editorial/rim-instrumentos/rim06c2-cotejo.json",
     "editorial/rim-instrumentos/rim06c3-propuestas.md"
+  ],
+  "aprobadas": [
+    "RIM-06c.3.1",
+    "RIM-06c.3.2",
+    "RIM-06c.3.3",
+    "RIM-06c.3.4",
+    "RIM-06c.3.5",
+    "RIM-06c.3.6"
   ]
 }
