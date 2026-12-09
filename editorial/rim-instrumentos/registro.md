@@ -1,0 +1,35 @@
+# RIM — Revisión del apéndice de Instrumentos musicales
+Apertura: 2026-12-09.
+Base pública: dd65f0018e8c5acdde1c3a752192bdf93c5b03e3 (RSV cerrada).
+Rama: revision-rim-instrumentos.
+Sin autorización de publicación.
+
+## RIM-00 — Inventario inicial y diagnóstico
+Lectura directa del índice y las tres fichas HTML, data/entries.json, data/registro_maestro.json, docs/assets/entries.json, los dos archivos fuente BES y los pasajes de Gn 4:21 y 31:27. Tres entradas principales (Kinnor, Tof, Ugab), cero remisiones; cuatro páginas con cuatro enlaces superiores. Tres registros fuente, tres maestro, tres modales; igualdad exacta body y mentions entre fuente y modal. Inventario no implica revisión académica ni visual certificada.
+
+| Ficha | Título secundario actual | Icono | Imagen local comprobada | Bibliografía HTML | Menciones registradas | Retornos P6 | Palabras modal |
+|---|---|---|---|---|---|---|---|
+| Kinnor | kinnôr | lira | instrumentos-kinnor.svg | 0 | 8 | 1 | 392 |
+| Tof | ausente (tōf en Etimología) | ausente | p5-aprobadas/instrumentos/tof/44.png | 6 | 0 | 1 | 531 |
+| Ugab | ʿûḡāḇ | lira | instrumentos-ugab.svg | 0 | 4 | 0 | 326 |
+
+Las tres fichas contienen Hechos bíblicos, Características y usos, Simbolismo, Etimología y Referencias. Kinnor y Ugab tienen Menciones bíblicas suplementarias; Kinnor tiene dos bloques de relacionadas. Seis relaciones dirigidas en maestro: Kinnor→Tof/Ugab/Jubal; Tof→Kinnor; Ugab→Kinnor/Jubal. Los tres recursos locales existen (blobs 05084c84f05dbff33fdaa34a90532352f6048d0d, 5a11611a2217eb4255dae72d5d69b714f862b8a5, edb2d5ff37ea7f8f035459b5c0bd1d1ea75298e9 respectivamente); carga y licencias no certificadas. Tof fotografía de tambores de marco modernos, crédito y CC BY-SA 4.0 declarados en pie, pendientes de cotejo. Kinnor/Ugab ilustraciones propias orientativas. No equiparar icono con identificación cierta.
+
+BES 2026: Gn 4:21 «el arpa y la flauta»; dos disparadores explícitos en Crueldad. Gn 31:27 «alegría, cantos y música»; Kinnor y Tof mencionados en hebreo según fichas actuales; dos retornos P6 existentes, sin disparador individual comprobado en Salario. No forzar enlaces sobre música genérica. Barrido exhaustivo de todas las escenas pendiente; no se certifica ausencia de otros disparadores. Tres fichas conservan comparaciones RVR60 pendientes de cotejo. Tof tiene referencias pero mentions vacío en fuente/modal/maestro. Los tres modales contienen Markdown extenso. No modificar fichas, datos, imágenes, escenas ni generadores en RIM-00.
+
+## Modelo editorial propuesto
+Nombre principal y transliteración secundaria en cursiva; conservar identificadores y rutas. Introducción, Hechos bíblicos, Características y usos (identificación organológica, construcción, ejecución, contexto histórico y arqueológico; subtítulo Identificación solo si se justifica), Simbolismo, Etimología, Referencias, Bibliografía de apoyo, Fichas relacionadas y Artículos relacionados cuando procedan. Distinguir traducción BES, términos originales, familia instrumental, hipótesis, analogías arqueológicas, reconstrucciones y evidencia directa; no confundir lira/harpa ni tambor de marco/pandereta ni afirmar tipología exacta de Ugab. No atribuir número de cuerdas, materiales o técnicas con certeza no documentada. Referencias y P6 unificados conservando anclas, retornos y excepciones aprobadas. Fuentes académicas APA 7 separadas de créditos gráficos y reservas de acceso. Iconos por familia instrumental solo tras aprobación, sin imponer forma precisa. Modales breves según RM/RO/RSV: nombre, transliteración, párrafos introductorios y acceso a ficha. Proponer nombre, correcciones, iconos, imágenes, relaciones y enlaces semánticos antes de integrar.
+
+## Plan propuesto
+| Fase | Objeto | Estado |
+|---|---|---|
+| RIM-00 | Inventario, diagnóstico, modelo y aprobación | Abierta |
+| RIM-01 | Índice: orden, transliteración, iconos, búsqueda y navegación | Pendiente |
+| RIM-02 | Estructura, encabezados, referencias y relaciones | Pendiente |
+| RIM-03 | Cotejo filológico, organológico, histórico, arqueológico y exegético de las tres fichas | Pendiente |
+| RIM-04 | Recursos gráficos, atribuciones, licencias, accesibilidad y adecuación | Pendiente |
+| RIM-05 | Bibliografía APA 7, menciones BES, hebreo, enlaces y retornos; barrido de escenas | Pendiente |
+| RIM-06 | Modales, sincronización fuente/HTML/registro, generadores, reproducibilidad y regresiones | Pendiente |
+| RIM-07 | Candidato, controles prepublicación, autorización, integración y verificación pública | Pendiente |
+
+Preservar RT/RM/RO/RSV, NAV-01, BES 2026, 34 escenas, 1533 versículos, 262 notas, rutas, anclas, fuentes y relaciones aprobadas. Auditoría independiente y Chromium 320/390/1280; verificación pública SHA-256 y navegador; distinguir pruebas automáticas de inspección individual y reservas. Base inmutable y candidato aislado; publicación solo tras autorización expresa. El barrido exhaustivo de escenas no se pudo completar en esta sesión por límite de llamadas; se mantiene como control pendiente sin certificar. RIM-00 pendiente aprobación del plan y modelo; no comenzar RIM-01 hasta aprobación.
