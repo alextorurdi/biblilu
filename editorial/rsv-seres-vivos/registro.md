@@ -679,3 +679,8 @@ Aprobadas RSV-06b.4.1–5. Integración 268401c052656f165a3170c4e79a10ff4ba68ba9
 ## RSV-06b.5 — Apertura e inventario preliminar de relaciones y metadatos
 
 rsv06b5-inventario.json. 60 direcciones certificadas, 30 pares recíprocos. Cotejo inicial de relaciones fuente y maestro frente a HTML certificado; distinguir remisiones de relaciones temáticas y cotejar modelo RM/RO. Examinar metadatos estructurados y excepciones Arena/Rocío. Pendientes propuestas individuales, no integración adicional.
+
+
+## RSV-06b.5a — Cotejo individual de relaciones y remisiones (2026-12-09)
+
+[rsv06b5a-matriz.json](rsv06b5a-matriz.json) (697f8c25169000e1977e231324864670dab37529) y [rsv06b5a-propuestas.md](rsv06b5a-propuestas.md) (d6812fdbab6ffcf8a6dd3fa262d1a844701bb00d). 46/46 fichas, 49 destinos salientes concordantes con HTML documentado y body, 11 retornos externos comprobados directamente, 30 pares recíprocos: diez de remisión, nueve temáticos internos y once interapéndices. 44 altas fuente RSV, 40 maestro RSV, dos bajas externas Arena/Rocío en ambos y una alta fuente externa Encina de More pendiente de autorización expresa. Cinco controles por ficha satisfactorios. Propuestas RSV-06b.5a.1–5: relaciones, identidad, excepciones y controles. No se releyeron los 46 HTML vivos en esta ejecución; revalidar hashes antes de integrar. Metadatos de referencias y bibliografía pendientes de cotejo separado. Sin modificación de datos operativos, regeneración ni publicación. Pendiente aprobación explícita.
