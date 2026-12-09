@@ -34,3 +34,8 @@ Matriz 9421bbb cotejada directamente contra BES y OSHB fijado: 156 registros, 11
 ## HOM-01 — Cierre definitivo documental y apertura HOM-02 (2026-12-09)
 
 Aprobación expresa de HOM-01d.1, HOM-01d.2a, HOM-01d.2b, HOM-01d.3a, HOM-01d.3b, HOM-01d.4, HOM-01d.5. Controles finales de matriz e indicios, ejecución 48365365046 y ausencia de modificaciones operativas satisfactorios. Se preserva matriz histórica; metadatos de notas 55/147 aprobados en capa complementaria. Sin bloqueantes documentales; se trasladan 232 D activas, 29 D adicionales, seis altas posibles y decisiones particulares de remisiones a HOM-02–05. HOM-02a abierta con inventario inicial de Tribus: 294 pares activos y 412 indicios adicionales. Cómputo y publicación no autorizados.
+
+
+## HOM-02a — Cotejo y propuestas (2026-12-09)
+
+Cruce de 47 registros y 706 parejas con BES y OSHB fijado, catálogo histórico y evidencia HOM-01d. Propuestas {"E":152,"C":554}, 134 computables deduplicadas propuestas; 7 históricas C. H2753 en Gn 36:30 gentilicio morfológico, excepción contextual; Gn 36:22 Hori personal. Siete propuestas pendientes. No se modifican contenidos ni publicación. Cotejo semántico dirigido a casos pendientes y ratificación documental de E/C anteriores, no lectura filológica exhaustiva nueva.

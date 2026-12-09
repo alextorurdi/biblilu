@@ -1,0 +1,1708 @@
+{
+  "fase": "HOM-02a",
+  "fecha": "2026-12-09",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "8d1a74d947fc5824daa5ca94d1dec796425d2d33",
+  "fuentes": {
+    "BES": [
+      "data/genesis_1_24_bes.json",
+      "data/genesis_25_50_bes.json"
+    ],
+    "OSHB": {
+      "repo": "openscriptures/morphhb",
+      "commit": "6a5db284c715c18b239422e57bb89684e6a19f00",
+      "path": "wlc/Gen.xml",
+      "blob": "dcc8be362134981d3054e9b64d3a465d08492a33"
+    },
+    "atribucion": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb",
+    "nota": "Texto original extraído directamente del corpus fijado; evidencia de notas recuperada del cotejo HOM-01d, no nueva lectura independiente del HTML completo."
+  },
+  "metodo": "Cruce individual por ID y versículo de 706 filas con BES, palabras originales, catálogo histórico y evidencia previa. Revisión dirigida de 46 D y seis E adicionales; conservación de E/C restantes conforme a justificaciones ya registradas. No se afirma una nueva lectura filológica exhaustiva de todas las notas ni de las 5804 parejas residuales.",
+  "controles": {
+    "registros": 47,
+    "pares": 706,
+    "unicos": 706,
+    "corpus_BES": 1533,
+    "corpus_MT": 1533,
+    "desajustes_BES": 0,
+    "lemas_previos_no_verificados": 0,
+    "historicas_sin_pareja": [],
+    "propuestas_sin_justificacion": 0,
+    "computables_sin_palabra_pertinente": [],
+    "historicas": 106,
+    "historicas_no_computables": 7,
+    "altas_computables_no_historicas": 53,
+    "previas": {
+      "E": 140,
+      "C": 520,
+      "D": 46
+    },
+    "propuestas": {
+      "E": 152,
+      "C": 554
+    },
+    "computables_deduplicadas_propuestas": 134,
+    "solapamientos": 18
+  },
+  "propuestas": [
+    {
+      "id": "HOM-02a.1",
+      "criterio": "Hijos de Het, seis E; filtro H2845 normalizado, mantener Gn 23:6 C."
+    },
+    {
+      "id": "HOM-02a.2",
+      "criterio": "Gn 38:2 E con reserva léxica; Gn 21:21 y 36:19 C."
+    },
+    {
+      "id": "HOM-02a.3",
+      "criterio": "Gn 36:30 Horeos E con excepción de etiquetado OSHB H2753; Gn 36:22 Hori individuo fuera de cola, no computar."
+    },
+    {
+      "id": "HOM-02a.4",
+      "criterio": "Hebreos seis E propias, Israelitas seis C correspondientes; mantener remisión de navegación con subregistro autónomo semántico; Israel colectivo duplicados 12, 46:5 y 49:24 C."
+    },
+    {
+      "id": "HOM-02a.5",
+      "criterio": "Diez oráculos nombrados de proyección tribal E; referencias biográficas, adopciones y genealogías C."
+    },
+    {
+      "id": "HOM-02a.6",
+      "criterio": "Once D de notas pasan a C; anáfora/proyección sin recuperación inequívoca no computa."
+    },
+    {
+      "id": "HOM-02a.7",
+      "criterio": "Ratificar restantes E/C, conservar todas las evidencias; Amorreo seis duplicados, Israel doce; contabilizar una vez por identidad y versículo. No integrar hasta aprobación."
+    }
+  ],
+  "registros": [
+    {
+      "id": "tribus/amalecitas",
+      "nombre": "Amalecitas",
+      "principal": "tribus/amalecitas",
+      "remision": false,
+      "historicas": [
+        "Gn 14:7"
+      ],
+      "previas": {
+        "E": 1,
+        "C": 2
+      },
+      "propuestas": {
+        "E": 1,
+        "C": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 36:12",
+        "Gn 36:16"
+      ]
+    },
+    {
+      "id": "tribus/amonitas",
+      "nombre": "Amonitas",
+      "principal": "tribus/amonitas",
+      "remision": false,
+      "historicas": [
+        "Gn 19:38"
+      ],
+      "previas": {
+        "C": 2,
+        "E": 1
+      },
+      "propuestas": {
+        "C": 2,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 19:30",
+        "Gn 49:19"
+      ]
+    },
+    {
+      "id": "tribus/amorreo",
+      "nombre": "Amorreo",
+      "principal": "tribus/amorreos",
+      "remision": true,
+      "historicas": [],
+      "previas": {
+        "E": 6
+      },
+      "propuestas": {
+        "E": 6
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 10:16",
+        "Gn 14:7",
+        "Gn 14:13",
+        "Gn 15:16",
+        "Gn 15:21",
+        "Gn 48:22"
+      ],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/amorreos",
+      "nombre": "Amorreos",
+      "principal": "tribus/amorreos",
+      "remision": false,
+      "historicas": [
+        "Gn 10:16",
+        "Gn 14:7",
+        "Gn 14:13",
+        "Gn 15:16",
+        "Gn 15:21",
+        "Gn 48:22"
+      ],
+      "previas": {
+        "E": 6,
+        "C": 1
+      },
+      "propuestas": {
+        "E": 6,
+        "C": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 14:24"
+      ]
+    },
+    {
+      "id": "tribus/araceo",
+      "nombre": "Araceos",
+      "principal": "tribus/araceo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:17"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/arvadeo",
+      "nombre": "Arvadeos",
+      "principal": "tribus/arvadeo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:18"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/aser",
+      "nombre": "Aser",
+      "principal": "tribus/aser",
+      "remision": false,
+      "historicas": [
+        "Gn 49:20"
+      ],
+      "previas": {
+        "C": 4,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 4,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:12",
+        "Gn 35:26",
+        "Gn 46:17",
+        "Gn 30:13"
+      ]
+    },
+    {
+      "id": "tribus/benjamin",
+      "nombre": "Benjamín",
+      "principal": "tribus/benjamin",
+      "remision": false,
+      "historicas": [
+        "Gn 49:27"
+      ],
+      "previas": {
+        "C": 19,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 19,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 35:16",
+        "Gn 35:24",
+        "Gn 42:1",
+        "Gn 46:19",
+        "Gn 46:21",
+        "Gn 35:18",
+        "Gn 42:4",
+        "Gn 42:36",
+        "Gn 43:14",
+        "Gn 43:15",
+        "Gn 43:16",
+        "Gn 43:29",
+        "Gn 43:34",
+        "Gn 44:12",
+        "Gn 45:12",
+        "Gn 45:14",
+        "Gn 45:22",
+        "Gn 42:37",
+        "Gn 43:9"
+      ]
+    },
+    {
+      "id": "tribus/cadmoneos",
+      "nombre": "Cadmoneos",
+      "principal": "tribus/cadmoneos",
+      "remision": false,
+      "historicas": [
+        "Gn 15:19"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/caldeos",
+      "nombre": "Caldeos",
+      "principal": "tribus/caldeos",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "E": 3,
+        "C": 1
+      },
+      "propuestas": {
+        "E": 3,
+        "C": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 11:28",
+        "Gn 11:31",
+        "Gn 15:7"
+      ],
+      "referencias_contextuales": [
+        "Gn 22:22"
+      ]
+    },
+    {
+      "id": "tribus/cananeo",
+      "nombre": "Cananeos",
+      "principal": "tribus/cananeo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:18",
+        "Gn 10:19",
+        "Gn 12:6",
+        "Gn 13:7",
+        "Gn 15:21",
+        "Gn 24:3",
+        "Gn 24:37",
+        "Gn 34:30",
+        "Gn 38:2"
+      ],
+      "previas": {
+        "C": 50,
+        "E": 13,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 50,
+        "E": 14
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 46:10",
+        "Gn 50:11",
+        "Gn 28:1",
+        "Gn 28:6",
+        "Gn 28:8"
+      ],
+      "referencias_contextuales": [
+        "Gn 9:18",
+        "Gn 9:22",
+        "Gn 9:25",
+        "Gn 9:26",
+        "Gn 9:27",
+        "Gn 10:6",
+        "Gn 10:15",
+        "Gn 10:16",
+        "Gn 15:18",
+        "Gn 11:31",
+        "Gn 12:5",
+        "Gn 13:12",
+        "Gn 16:3",
+        "Gn 17:8",
+        "Gn 23:2",
+        "Gn 23:19",
+        "Gn 31:18",
+        "Gn 33:18",
+        "Gn 35:6",
+        "Gn 36:2",
+        "Gn 36:5",
+        "Gn 36:6",
+        "Gn 37:1",
+        "Gn 42:5",
+        "Gn 42:7",
+        "Gn 42:13",
+        "Gn 42:29",
+        "Gn 42:32",
+        "Gn 44:8",
+        "Gn 45:17",
+        "Gn 45:25",
+        "Gn 46:6",
+        "Gn 46:12",
+        "Gn 46:31",
+        "Gn 47:1",
+        "Gn 47:4",
+        "Gn 47:13",
+        "Gn 47:14",
+        "Gn 47:15",
+        "Gn 48:3",
+        "Gn 48:7",
+        "Gn 49:30",
+        "Gn 50:5",
+        "Gn 50:13",
+        "Gn 14:20",
+        "Gn 15:16",
+        "Gn 23:6",
+        "Gn 49:15",
+        "Gn 49:21",
+        "Gn 6:4"
+      ]
+    },
+    {
+      "id": "tribus/ceneos",
+      "nombre": "Ceneos",
+      "principal": "tribus/ceneos",
+      "remision": false,
+      "historicas": [
+        "Gn 15:19"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/cenezeos",
+      "nombre": "Cenezeos",
+      "principal": "tribus/cenezeos",
+      "remision": false,
+      "historicas": [
+        "Gn 15:19"
+      ],
+      "previas": {
+        "E": 1,
+        "C": 3
+      },
+      "propuestas": {
+        "E": 1,
+        "C": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 36:11",
+        "Gn 36:15",
+        "Gn 36:42"
+      ]
+    },
+    {
+      "id": "tribus/dan",
+      "nombre": "Dan",
+      "principal": "tribus/dan",
+      "remision": false,
+      "historicas": [
+        "Gn 49:16",
+        "Gn 49:17"
+      ],
+      "previas": {
+        "C": 7,
+        "E": 1,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 7,
+        "E": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:1",
+        "Gn 35:25",
+        "Gn 46:23",
+        "Gn 14:14",
+        "Gn 30:6",
+        "Gn 1:29",
+        "Gn 49:4"
+      ]
+    },
+    {
+      "id": "tribus/edomitas",
+      "nombre": "Edomitas",
+      "principal": "tribus/edomitas",
+      "remision": false,
+      "historicas": [
+        "Gn 36:9",
+        "Gn 36:43"
+      ],
+      "previas": {
+        "C": 13,
+        "E": 2,
+        "D": 2
+      },
+      "propuestas": {
+        "C": 15,
+        "E": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 25:23",
+        "Gn 25:25",
+        "Gn 25:30",
+        "Gn 27:39",
+        "Gn 32:3",
+        "Gn 33:14",
+        "Gn 36:1",
+        "Gn 36:19",
+        "Gn 36:8",
+        "Gn 36:16",
+        "Gn 36:17",
+        "Gn 36:21",
+        "Gn 36:31",
+        "Gn 36:32",
+        "Gn 27:40"
+      ]
+    },
+    {
+      "id": "tribus/efrain",
+      "nombre": "Efraín",
+      "principal": "tribus/efrain",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 10,
+        "D": 5
+      },
+      "propuestas": {
+        "C": 15
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 41:50",
+        "Gn 46:20",
+        "Gn 48:1",
+        "Gn 50:23",
+        "Gn 48:5",
+        "Gn 48:20",
+        "Gn 41:52",
+        "Gn 48:13",
+        "Gn 48:14",
+        "Gn 48:17",
+        "Gn 48:4",
+        "Gn 48:6",
+        "Gn 48:19",
+        "Gn 49:22",
+        "Gn 49:26"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "nombre": "Egipcios",
+      "principal": "tribus/egipcios",
+      "remision": false,
+      "historicas": [
+        "Gn 12:12",
+        "Gn 12:14",
+        "Gn 41:55",
+        "Gn 41:56",
+        "Gn 43:32",
+        "Gn 45:2",
+        "Gn 46:34",
+        "Gn 47:15",
+        "Gn 47:20",
+        "Gn 50:3",
+        "Gn 50:11"
+      ],
+      "previas": {
+        "C": 69,
+        "E": 18,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 70,
+        "E": 18
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 16:1",
+        "Gn 16:3",
+        "Gn 21:9",
+        "Gn 25:12",
+        "Gn 39:1",
+        "Gn 39:2",
+        "Gn 39:5"
+      ],
+      "referencias_contextuales": [
+        "Gn 10:6",
+        "Gn 10:13",
+        "Gn 12:10",
+        "Gn 21:21",
+        "Gn 50:2",
+        "Gn 50:26",
+        "Gn 12:11",
+        "Gn 13:1",
+        "Gn 13:10",
+        "Gn 15:18",
+        "Gn 25:18",
+        "Gn 26:2",
+        "Gn 37:25",
+        "Gn 37:28",
+        "Gn 37:36",
+        "Gn 40:1",
+        "Gn 40:5",
+        "Gn 41:8",
+        "Gn 41:19",
+        "Gn 41:29",
+        "Gn 41:30",
+        "Gn 41:33",
+        "Gn 41:34",
+        "Gn 41:36",
+        "Gn 41:41",
+        "Gn 41:43",
+        "Gn 41:44",
+        "Gn 41:45",
+        "Gn 41:46",
+        "Gn 41:48",
+        "Gn 41:53",
+        "Gn 41:54",
+        "Gn 41:57",
+        "Gn 42:1",
+        "Gn 42:2",
+        "Gn 42:3",
+        "Gn 43:2",
+        "Gn 43:15",
+        "Gn 45:4",
+        "Gn 45:8",
+        "Gn 45:9",
+        "Gn 45:13",
+        "Gn 45:18",
+        "Gn 45:19",
+        "Gn 45:20",
+        "Gn 45:23",
+        "Gn 45:25",
+        "Gn 45:26",
+        "Gn 46:3",
+        "Gn 46:4",
+        "Gn 46:6",
+        "Gn 46:7",
+        "Gn 46:8",
+        "Gn 46:20",
+        "Gn 46:26",
+        "Gn 46:27",
+        "Gn 47:6",
+        "Gn 47:11",
+        "Gn 47:13",
+        "Gn 47:14",
+        "Gn 47:21",
+        "Gn 47:26",
+        "Gn 47:27",
+        "Gn 47:28",
+        "Gn 47:29",
+        "Gn 47:30",
+        "Gn 48:5",
+        "Gn 50:7",
+        "Gn 50:14",
+        "Gn 50:22"
+      ]
+    },
+    {
+      "id": "tribus/elamitas",
+      "nombre": "Elamitas",
+      "principal": "tribus/elamitas",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 3
+      },
+      "propuestas": {
+        "C": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 10:22",
+        "Gn 14:1",
+        "Gn 14:9"
+      ]
+    },
+    {
+      "id": "tribus/emitas",
+      "nombre": "Emitas",
+      "principal": "tribus/emitas",
+      "remision": false,
+      "historicas": [
+        "Gn 14:5"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/ferezeo",
+      "nombre": "Ferezeos",
+      "principal": "tribus/ferezeo",
+      "remision": false,
+      "historicas": [
+        "Gn 13:7",
+        "Gn 15:20"
+      ],
+      "previas": {
+        "E": 3
+      },
+      "propuestas": {
+        "E": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 34:30"
+      ],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/filisteos",
+      "nombre": "Filisteos",
+      "principal": "tribus/filisteos",
+      "remision": false,
+      "historicas": [
+        "Gn 10:14",
+        "Gn 21:32",
+        "Gn 21:34",
+        "Gn 26:1",
+        "Gn 26:8",
+        "Gn 26:14",
+        "Gn 26:15",
+        "Gn 26:18"
+      ],
+      "previas": {
+        "E": 8,
+        "C": 2
+      },
+      "propuestas": {
+        "E": 8,
+        "C": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 21:22",
+        "Gn 49:17"
+      ]
+    },
+    {
+      "id": "tribus/gad",
+      "nombre": "Gad",
+      "principal": "tribus/gad",
+      "remision": false,
+      "historicas": [
+        "Gn 49:19"
+      ],
+      "previas": {
+        "C": 4,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 4,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:9",
+        "Gn 35:26",
+        "Gn 46:16",
+        "Gn 30:11"
+      ]
+    },
+    {
+      "id": "tribus/gergeseo",
+      "nombre": "Gergeseos",
+      "principal": "tribus/gergeseo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:16",
+        "Gn 15:21"
+      ],
+      "previas": {
+        "E": 2,
+        "C": 1
+      },
+      "propuestas": {
+        "E": 2,
+        "C": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 10:18"
+      ]
+    },
+    {
+      "id": "tribus/hamateo",
+      "nombre": "Hamateos",
+      "principal": "tribus/hamateo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:18"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/hebreos",
+      "nombre": "Hebreos",
+      "principal": "tribus/israelitas",
+      "remision": true,
+      "historicas": [],
+      "previas": {
+        "E": 6,
+        "C": 64
+      },
+      "propuestas": {
+        "E": 6,
+        "C": 64
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 14:13",
+        "Gn 39:14",
+        "Gn 39:17",
+        "Gn 40:15",
+        "Gn 41:12",
+        "Gn 43:32"
+      ],
+      "referencias_contextuales": [
+        "Gn 1:1",
+        "Gn 1:6",
+        "Gn 1:8",
+        "Gn 1:26",
+        "Gn 2:2",
+        "Gn 10:1",
+        "Gn 10:4",
+        "Gn 10:21",
+        "Gn 10:25",
+        "Gn 11:7",
+        "Gn 11:9",
+        "Gn 14:20",
+        "Gn 14:24",
+        "Gn 15:2",
+        "Gn 15:9",
+        "Gn 16:12",
+        "Gn 16:13",
+        "Gn 17:15",
+        "Gn 17:19",
+        "Gn 17:20",
+        "Gn 19:5",
+        "Gn 19:14",
+        "Gn 19:38",
+        "Gn 2:18",
+        "Gn 2:19",
+        "Gn 2:21",
+        "Gn 2:23",
+        "Gn 21:31",
+        "Gn 21:33",
+        "Gn 22:2",
+        "Gn 22:9",
+        "Gn 24:55",
+        "Gn 24:63",
+        "Gn 24:65",
+        "Gn 25:27",
+        "Gn 25:34",
+        "Gn 31:20",
+        "Gn 31:27",
+        "Gn 31:47",
+        "Gn 32:20",
+        "Gn 34:2",
+        "Gn 35:16",
+        "Gn 37:24",
+        "Gn 37:28",
+        "Gn 37:34",
+        "Gn 38:7",
+        "Gn 40:13",
+        "Gn 4:20",
+        "Gn 4:21",
+        "Gn 4:24",
+        "Gn 42:8",
+        "Gn 45:22",
+        "Gn 48:7",
+        "Gn 48:19",
+        "Gn 49:12",
+        "Gn 49:19",
+        "Gn 49:21",
+        "Gn 5:22",
+        "Gn 5:24",
+        "Gn 5:29",
+        "Gn 50:11",
+        "Gn 6:4",
+        "Gn 7:11",
+        "Gn 9:25"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "nombre": "Heteos",
+      "principal": "tribus/heteo",
+      "remision": false,
+      "historicas": [
+        "Gn 15:20",
+        "Gn 23:10",
+        "Gn 25:9",
+        "Gn 25:10",
+        "Gn 26:34",
+        "Gn 27:46",
+        "Gn 36:2",
+        "Gn 49:29",
+        "Gn 49:30",
+        "Gn 49:32",
+        "Gn 50:13"
+      ],
+      "previas": {
+        "E": 17,
+        "C": 4,
+        "D": 1
+      },
+      "propuestas": {
+        "E": 17,
+        "C": 5
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 23:3",
+        "Gn 23:5",
+        "Gn 23:7",
+        "Gn 23:16",
+        "Gn 23:18",
+        "Gn 23:20"
+      ],
+      "referencias_contextuales": [
+        "Gn 23:1",
+        "Gn 10:15",
+        "Gn 10:18",
+        "Gn 23:6",
+        "Gn 36:3"
+      ]
+    },
+    {
+      "id": "tribus/heveo",
+      "nombre": "Heveos",
+      "principal": "tribus/heveo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:17",
+        "Gn 34:2",
+        "Gn 36:2"
+      ],
+      "previas": {
+        "E": 3,
+        "C": 2
+      },
+      "propuestas": {
+        "E": 3,
+        "C": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 36:20",
+        "Gn 36:24"
+      ]
+    },
+    {
+      "id": "tribus/horeos",
+      "nombre": "Horeos",
+      "principal": "tribus/horeos",
+      "remision": false,
+      "historicas": [
+        "Gn 14:6",
+        "Gn 36:21",
+        "Gn 36:29",
+        "Gn 36:30"
+      ],
+      "previas": {
+        "E": 4,
+        "C": 2,
+        "D": 1
+      },
+      "propuestas": {
+        "E": 5,
+        "C": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 36:20"
+      ],
+      "referencias_contextuales": [
+        "Gn 36:2",
+        "Gn 36:12"
+      ]
+    },
+    {
+      "id": "tribus/isacar",
+      "nombre": "Isacar",
+      "principal": "tribus/isacar",
+      "remision": false,
+      "historicas": [
+        "Gn 49:14"
+      ],
+      "previas": {
+        "C": 5,
+        "D": 2
+      },
+      "propuestas": {
+        "C": 6,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:14",
+        "Gn 35:23",
+        "Gn 46:13",
+        "Gn 30:18",
+        "Gn 30:16",
+        "Gn 49:15"
+      ]
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "nombre": "Ismaelitas",
+      "principal": "tribus/ismaelitas",
+      "remision": false,
+      "historicas": [
+        "Gn 37:25",
+        "Gn 37:27",
+        "Gn 37:28",
+        "Gn 39:1"
+      ],
+      "previas": {
+        "C": 17,
+        "E": 4
+      },
+      "propuestas": {
+        "C": 17,
+        "E": 4
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 16:10",
+        "Gn 17:20",
+        "Gn 21:18",
+        "Gn 25:12",
+        "Gn 28:9",
+        "Gn 36:3",
+        "Gn 16:11",
+        "Gn 16:15",
+        "Gn 16:16",
+        "Gn 17:18",
+        "Gn 17:23",
+        "Gn 17:25",
+        "Gn 17:26",
+        "Gn 25:9",
+        "Gn 25:13",
+        "Gn 25:16",
+        "Gn 25:17"
+      ]
+    },
+    {
+      "id": "tribus/israel",
+      "nombre": "Israel",
+      "principal": "tribus/israelitas",
+      "remision": true,
+      "historicas": [],
+      "previas": {
+        "E": 12,
+        "D": 3,
+        "C": 39
+      },
+      "propuestas": {
+        "E": 12,
+        "C": 42
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 32:32",
+        "Gn 34:7",
+        "Gn 36:31",
+        "Gn 42:5",
+        "Gn 45:21",
+        "Gn 46:8",
+        "Gn 47:27",
+        "Gn 48:20",
+        "Gn 49:7",
+        "Gn 49:16",
+        "Gn 49:28",
+        "Gn 50:25"
+      ],
+      "referencias_contextuales": [
+        "Gn 46:5",
+        "Gn 49:24",
+        "Gn 32:28",
+        "Gn 33:20",
+        "Gn 35:10",
+        "Gn 35:21",
+        "Gn 35:22",
+        "Gn 37:3",
+        "Gn 37:13",
+        "Gn 43:6",
+        "Gn 43:8",
+        "Gn 43:11",
+        "Gn 45:28",
+        "Gn 46:1",
+        "Gn 46:2",
+        "Gn 46:29",
+        "Gn 46:30",
+        "Gn 47:29",
+        "Gn 47:31",
+        "Gn 48:2",
+        "Gn 48:8",
+        "Gn 48:10",
+        "Gn 48:11",
+        "Gn 48:13",
+        "Gn 48:14",
+        "Gn 48:21",
+        "Gn 49:2",
+        "Gn 50:2",
+        "Gn 37:14",
+        "Gn 48:9",
+        "Gn 10:5",
+        "Gn 10:14",
+        "Gn 10:31",
+        "Gn 15:14",
+        "Gn 19:38",
+        "Gn 24:53",
+        "Gn 25:23",
+        "Gn 48:6",
+        "Gn 48:19",
+        "Gn 49:12",
+        "Gn 49:17",
+        "Gn 49:27"
+      ]
+    },
+    {
+      "id": "tribus/israelitas",
+      "nombre": "Israelitas",
+      "principal": "tribus/israelitas",
+      "remision": false,
+      "historicas": [
+        "Gn 14:13",
+        "Gn 32:32",
+        "Gn 34:7",
+        "Gn 36:31",
+        "Gn 39:14",
+        "Gn 39:17",
+        "Gn 40:15",
+        "Gn 41:12",
+        "Gn 43:32",
+        "Gn 47:27",
+        "Gn 48:20",
+        "Gn 49:7",
+        "Gn 49:16",
+        "Gn 49:24",
+        "Gn 49:28"
+      ],
+      "previas": {
+        "D": 9,
+        "C": 103,
+        "E": 12
+      },
+      "propuestas": {
+        "C": 112,
+        "E": 12
+      },
+      "historicas_no_computables": [
+        "Gn 14:13",
+        "Gn 39:14",
+        "Gn 39:17",
+        "Gn 40:15",
+        "Gn 41:12",
+        "Gn 43:32",
+        "Gn 49:24"
+      ],
+      "altas_propuestas": [
+        "Gn 42:5",
+        "Gn 45:21",
+        "Gn 46:8",
+        "Gn 50:25"
+      ],
+      "referencias_contextuales": [
+        "Gn 14:13",
+        "Gn 32:24",
+        "Gn 35:9",
+        "Gn 39:14",
+        "Gn 39:17",
+        "Gn 40:15",
+        "Gn 41:12",
+        "Gn 43:32",
+        "Gn 48:1",
+        "Gn 32:28",
+        "Gn 33:20",
+        "Gn 35:10",
+        "Gn 35:21",
+        "Gn 35:22",
+        "Gn 37:3",
+        "Gn 37:13",
+        "Gn 43:6",
+        "Gn 43:8",
+        "Gn 43:11",
+        "Gn 45:28",
+        "Gn 46:1",
+        "Gn 46:2",
+        "Gn 46:29",
+        "Gn 46:30",
+        "Gn 47:29",
+        "Gn 47:31",
+        "Gn 48:2",
+        "Gn 48:8",
+        "Gn 48:10",
+        "Gn 48:11",
+        "Gn 48:13",
+        "Gn 48:14",
+        "Gn 48:21",
+        "Gn 49:2",
+        "Gn 50:2",
+        "Gn 46:5",
+        "Gn 49:24",
+        "Gn 37:14",
+        "Gn 48:9",
+        "Gn 1:1",
+        "Gn 1:6",
+        "Gn 1:8",
+        "Gn 1:26",
+        "Gn 2:2",
+        "Gn 10:1",
+        "Gn 10:4",
+        "Gn 10:5",
+        "Gn 10:14",
+        "Gn 10:21",
+        "Gn 10:25",
+        "Gn 10:31",
+        "Gn 11:7",
+        "Gn 11:9",
+        "Gn 14:20",
+        "Gn 14:24",
+        "Gn 15:2",
+        "Gn 15:9",
+        "Gn 15:14",
+        "Gn 16:12",
+        "Gn 16:13",
+        "Gn 17:15",
+        "Gn 17:19",
+        "Gn 17:20",
+        "Gn 19:5",
+        "Gn 19:14",
+        "Gn 19:38",
+        "Gn 2:18",
+        "Gn 2:19",
+        "Gn 2:21",
+        "Gn 2:23",
+        "Gn 21:31",
+        "Gn 21:33",
+        "Gn 22:2",
+        "Gn 22:9",
+        "Gn 24:53",
+        "Gn 24:55",
+        "Gn 24:63",
+        "Gn 24:65",
+        "Gn 25:23",
+        "Gn 25:27",
+        "Gn 25:34",
+        "Gn 31:20",
+        "Gn 31:27",
+        "Gn 31:47",
+        "Gn 32:20",
+        "Gn 34:2",
+        "Gn 35:16",
+        "Gn 37:24",
+        "Gn 37:28",
+        "Gn 37:34",
+        "Gn 38:7",
+        "Gn 40:13",
+        "Gn 4:20",
+        "Gn 4:21",
+        "Gn 4:24",
+        "Gn 42:8",
+        "Gn 45:22",
+        "Gn 48:6",
+        "Gn 48:7",
+        "Gn 48:19",
+        "Gn 49:12",
+        "Gn 49:17",
+        "Gn 49:19",
+        "Gn 49:21",
+        "Gn 49:27",
+        "Gn 5:22",
+        "Gn 5:24",
+        "Gn 5:29",
+        "Gn 50:11",
+        "Gn 6:4",
+        "Gn 7:11",
+        "Gn 9:25"
+      ]
+    },
+    {
+      "id": "tribus/jebuseo",
+      "nombre": "Jebuseos",
+      "principal": "tribus/jebuseo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:16",
+        "Gn 15:21"
+      ],
+      "previas": {
+        "E": 2
+      },
+      "propuestas": {
+        "E": 2
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/juda",
+      "nombre": "Judá",
+      "principal": "tribus/juda",
+      "remision": false,
+      "historicas": [
+        "Gn 49:10"
+      ],
+      "previas": {
+        "C": 32,
+        "D": 3
+      },
+      "propuestas": {
+        "C": 32,
+        "E": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [
+        "Gn 49:8",
+        "Gn 49:9"
+      ],
+      "referencias_contextuales": [
+        "Gn 29:35",
+        "Gn 35:23",
+        "Gn 38:1",
+        "Gn 46:12",
+        "Gn 37:26",
+        "Gn 38:2",
+        "Gn 38:6",
+        "Gn 38:7",
+        "Gn 38:8",
+        "Gn 38:11",
+        "Gn 38:12",
+        "Gn 38:15",
+        "Gn 38:20",
+        "Gn 38:22",
+        "Gn 38:23",
+        "Gn 38:24",
+        "Gn 38:26",
+        "Gn 43:3",
+        "Gn 43:8",
+        "Gn 44:14",
+        "Gn 44:16",
+        "Gn 44:18",
+        "Gn 46:28",
+        "Gn 38:5",
+        "Gn 38:17",
+        "Gn 38:18",
+        "Gn 37:32",
+        "Gn 38:14",
+        "Gn 38:25",
+        "Gn 43:9",
+        "Gn 49:7",
+        "Gn 49:12"
+      ]
+    },
+    {
+      "id": "tribus/levitas",
+      "nombre": "Levitas",
+      "principal": "tribus/levitas",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 7,
+        "D": 2
+      },
+      "propuestas": {
+        "C": 9
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 29:34",
+        "Gn 34:1",
+        "Gn 35:23",
+        "Gn 46:11",
+        "Gn 49:5",
+        "Gn 34:25",
+        "Gn 34:30",
+        "Gn 49:6",
+        "Gn 49:7"
+      ]
+    },
+    {
+      "id": "tribus/madianitas",
+      "nombre": "Madianitas",
+      "principal": "tribus/madianitas",
+      "remision": false,
+      "historicas": [
+        "Gn 36:35",
+        "Gn 37:28",
+        "Gn 37:36"
+      ],
+      "previas": {
+        "C": 4,
+        "E": 3
+      },
+      "propuestas": {
+        "C": 4,
+        "E": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 25:1",
+        "Gn 37:25",
+        "Gn 25:2",
+        "Gn 25:4"
+      ]
+    },
+    {
+      "id": "tribus/manases",
+      "nombre": "Manasés",
+      "principal": "tribus/manases",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 9,
+        "D": 5
+      },
+      "propuestas": {
+        "C": 14
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 41:50",
+        "Gn 46:20",
+        "Gn 48:1",
+        "Gn 50:23",
+        "Gn 48:5",
+        "Gn 48:20",
+        "Gn 41:51",
+        "Gn 48:13",
+        "Gn 48:14",
+        "Gn 48:17",
+        "Gn 48:4",
+        "Gn 48:6",
+        "Gn 48:19",
+        "Gn 49:26"
+      ]
+    },
+    {
+      "id": "tribus/moabitas",
+      "nombre": "Moabitas",
+      "principal": "tribus/moabitas",
+      "remision": false,
+      "historicas": [
+        "Gn 19:37"
+      ],
+      "previas": {
+        "C": 4,
+        "E": 1
+      },
+      "propuestas": {
+        "C": 4,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 19:30",
+        "Gn 36:35",
+        "Gn 19:38",
+        "Gn 49:19"
+      ]
+    },
+    {
+      "id": "tribus/neftali",
+      "nombre": "Neftalí",
+      "principal": "tribus/neftali",
+      "remision": false,
+      "historicas": [
+        "Gn 49:21"
+      ],
+      "previas": {
+        "C": 5,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 5,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:7",
+        "Gn 35:25",
+        "Gn 46:24",
+        "Gn 30:8",
+        "Gn 49:4"
+      ]
+    },
+    {
+      "id": "tribus/refaitas",
+      "nombre": "Refaítas",
+      "principal": "tribus/refaitas",
+      "remision": false,
+      "historicas": [
+        "Gn 14:5",
+        "Gn 15:20"
+      ],
+      "previas": {
+        "E": 2,
+        "C": 1
+      },
+      "propuestas": {
+        "E": 2,
+        "C": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 6:4"
+      ]
+    },
+    {
+      "id": "tribus/ruben",
+      "nombre": "Rubén",
+      "principal": "tribus/ruben",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 14,
+        "D": 2
+      },
+      "propuestas": {
+        "C": 16
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 29:32",
+        "Gn 35:22",
+        "Gn 46:8",
+        "Gn 48:5",
+        "Gn 49:3",
+        "Gn 30:14",
+        "Gn 35:23",
+        "Gn 37:21",
+        "Gn 37:22",
+        "Gn 37:29",
+        "Gn 42:22",
+        "Gn 42:37",
+        "Gn 46:9",
+        "Gn 48:6",
+        "Gn 49:4",
+        "Gn 49:26"
+      ]
+    },
+    {
+      "id": "tribus/sidonios",
+      "nombre": "Sidonios",
+      "principal": "tribus/sidonios",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 3
+      },
+      "propuestas": {
+        "C": 3
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 10:15",
+        "Gn 10:19",
+        "Gn 49:13"
+      ]
+    },
+    {
+      "id": "tribus/simeon",
+      "nombre": "Simeón",
+      "principal": "tribus/simeon",
+      "remision": false,
+      "historicas": [],
+      "previas": {
+        "C": 10,
+        "D": 3
+      },
+      "propuestas": {
+        "C": 13
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 29:33",
+        "Gn 34:1",
+        "Gn 35:23",
+        "Gn 46:10",
+        "Gn 48:5",
+        "Gn 49:5",
+        "Gn 34:25",
+        "Gn 34:30",
+        "Gn 42:24",
+        "Gn 42:36",
+        "Gn 43:23",
+        "Gn 49:6",
+        "Gn 49:7"
+      ]
+    },
+    {
+      "id": "tribus/sineo",
+      "nombre": "Sineos",
+      "principal": "tribus/sineo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:17"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/zabulon",
+      "nombre": "Zabulón",
+      "principal": "tribus/zabulon",
+      "remision": false,
+      "historicas": [
+        "Gn 49:13"
+      ],
+      "previas": {
+        "C": 4,
+        "D": 1
+      },
+      "propuestas": {
+        "C": 4,
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": [
+        "Gn 30:19",
+        "Gn 35:23",
+        "Gn 46:14",
+        "Gn 30:20"
+      ]
+    },
+    {
+      "id": "tribus/zemareo",
+      "nombre": "Zemareos",
+      "principal": "tribus/zemareo",
+      "remision": false,
+      "historicas": [
+        "Gn 10:18"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    },
+    {
+      "id": "tribus/zuzitas",
+      "nombre": "Zuzitas",
+      "principal": "tribus/zuzitas",
+      "remision": false,
+      "historicas": [
+        "Gn 14:5"
+      ],
+      "previas": {
+        "E": 1
+      },
+      "propuestas": {
+        "E": 1
+      },
+      "historicas_no_computables": [],
+      "altas_propuestas": [],
+      "referencias_contextuales": []
+    }
+  ],
+  "limites": [
+    "No se modifican fuentes, fichas, filtros ni generadores; propuestas únicamente.",
+    "Cotejo semántico dirigido a casos pendientes, no una nueva revisión filológica independiente de todas las E/C previas.",
+    "No se reabre el universo residual de HOM-01."
+  ]
+}
