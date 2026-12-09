@@ -745,3 +745,7 @@ Autorizado por el usuario el inicio de controles técnicos, visuales y funcional
 ## RSV-06d — Control estático satisfactorio y estado provisional de navegador (2026-12-09)
 
 Control estático de ejecución 48283486875, trabajo 148231935350, éxito: 989 archivos, 681 HTML, 21614 destinos, cero incidencias, 551 modales ajenos íntegros, regresión RM/RO/RT estática satisfactoria. Únicamente diferencias de relaciones externas autorizadas. Incidencia de Playwright en Ubuntu 26.04 resuelta fijando Ubuntu 24.04 (1d0e717); incidencia del comprobador ante navegación intradocumento corregida (451ed48). Ejecución intermedia 48283635761 y nueva ejecución 48283864073; estado de trabajos en rsv06d-control-provisional.json. Sin cambios en candidato ni publicación. RSV-06d continúa abierta hasta resultado y cotejo de pruebas de navegador y capturas.
+
+### RSV-06d — Tres resoluciones superadas
+
+Ejecución 48283635761: trabajos 148232435394, 148232435366 y 148232435355 con éxito. Por ancho: 46 RSV, 27 RM, 36 RO, 46 RT, 139 reales y 16 fixtures, 36 imágenes, 10 remisiones, cierre/foco y navegación 155/155, búsquedas, atlas y once relaciones RT; cero errores JS/HTTP locales. Total 465 modales, 108 imágenes y 30 remisiones. Artefactos 16274085154, 16273249181, 16273327100. Pendiente comprobar ejecución 48283864073 para rutas exhaustivas; no cerrar todavía. Sin cambios de contenido.

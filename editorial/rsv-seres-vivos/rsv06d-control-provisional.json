@@ -1,6 +1,6 @@
 {
   "fase": "RSV-06d",
-  "estado": "abierta_validacion_navegador_pendiente",
+  "estado": "abierta_rutas_pendientes_certificacion",
   "fecha": "2026-12-09",
   "candidato": "16d5f3034c5b3f5ea60c7f09af3787de86b0a3a5",
   "commit_pruebas": "451ed48b3efc5bde841d4d8c0a5361426f5f1957",
@@ -114,13 +114,62 @@
       {
         "id": 148233225808,
         "name": "static",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
     ]
   },
   "main": "262826d5809d36c06beac9950fb55c8f111e0c30",
   "contenido_modificado": false,
   "publicacion_autorizada": false,
-  "limite": "Sin resultado final de los trabajos de navegador al registrar el estado. No certificar ni cerrar hasta verificar logs, artefactos, cobertura y regresión; las capturas automatizadas no equivalen a inspección humana ni auditoría WCAG integral."
+  "limite": "Tres trabajos visuales y estáticos satisfactorios; pendiente resultado de pruebas exhaustivas de rutas tras corregir comprobador. No cerrar antes de verificarlo. No inspección humana individual ni auditoría WCAG integral.",
+  "visual_certificado": {
+    "ejecucion": 48283635761,
+    "commit": "1d0e7174815b55fd62d9ddc7eb7814f38b71cd3a",
+    "trabajos": [
+      {
+        "ancho": 320,
+        "job": 148232435394,
+        "artifact": 16274085154
+      },
+      {
+        "ancho": 390,
+        "job": 148232435366,
+        "artifact": 16273249181
+      },
+      {
+        "ancho": 1280,
+        "job": 148232435355,
+        "artifact": 16273327100
+      }
+    ],
+    "resultado": "success en los tres trabajos de tamaños",
+    "por_ancho": {
+      "RSV": 46,
+      "RM": 27,
+      "RO": 36,
+      "RT": 46,
+      "modales": 155,
+      "reales": 139,
+      "fixtures": 16,
+      "imagenes": 36,
+      "remisiones": 10,
+      "busquedas": 18,
+      "regresion_atlas": 4,
+      "relaciones_RT": 11,
+      "errores_js": 0,
+      "errores_http_locales": 0
+    },
+    "totales": {
+      "modales": 465,
+      "imagenes": 108,
+      "remisiones": 30
+    },
+    "fixtures_RSV": [
+      "animales/burro",
+      "animales/matorral",
+      "animales/onagro"
+    ],
+    "limite": "Capturas producidas automáticamente; sin inspección humana individual."
+  }
 }
