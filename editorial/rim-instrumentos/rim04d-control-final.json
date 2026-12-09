@@ -1,0 +1,122 @@
+{
+  "fase": "RIM-04d",
+  "fecha": "2026-12-09",
+  "estado": "auditoria_completada_pendiente_aprobacion_cierre_RIM04",
+  "resultado": "satisfactorio_con_reservas_no_bloqueantes",
+  "aprobacion_cierre_RIM04c": "f34d2fab2d439200b94419ded898e30deb982425",
+  "candidato": "a762fcb73ae75e7483d0076c57435b466076192e",
+  "control": {
+    "commit": "23d7df0956ac18ff38d097ec62692a947c3ce0d3",
+    "run": 48319276601,
+    "job": 148357045687,
+    "conclusion": "success",
+    "artifact": 16294470142,
+    "digest": "sha256:c1e32d193264597de183952831cb0e223d932ad69d971e0a38703899406a35ef",
+    "evidencia_commit": "f7803951f40e33167fc976a760e1007093765aa2",
+    "geometria": "rim04d-evidencias/geometria.json"
+  },
+  "seleccion": [
+    "K0",
+    "K1",
+    "T0",
+    "T1",
+    "U0",
+    "U2"
+  ],
+  "estatico": {
+    "hashes_verificados": 6,
+    "originales_identicos_main": 3,
+    "grupos_svg_identicos_matriz": 2,
+    "pies_aprobados": 6,
+    "alt": 6,
+    "ampliaciones_locales": 6,
+    "imagenes_raster_dimensiones_verificadas": 4,
+    "html_no_grafico_intacto": 3,
+    "indice_matriz_escenas_bes_bibliografia_intactos": true,
+    "alcance_operativo_exacto": true
+  },
+  "documental": {
+    "fecha_cotejo": "2026-12-09",
+    "fuentes": [
+      {
+        "id": "K1",
+        "ficha": "https://www.metmuseum.org/art/collection/search/546960",
+        "imagen": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/546960/1206390/main-image",
+        "inventario": "16.10.504",
+        "licencia": "CC0",
+        "coincidencia_identificacion": true
+      },
+      {
+        "id": "T1",
+        "ficha": "https://www.metmuseum.org/art/collection/search/241236",
+        "imagen": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/241236/526936/main-image",
+        "inventario": "74.51.1681",
+        "licencia": "CC0",
+        "coincidencia_identificacion": true
+      },
+      {
+        "id": "U2",
+        "ficha": "https://www.metmuseum.org/art/collection/search/889769",
+        "imagen": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/889769/2229391/main-image",
+        "inventario": "89.4.3498",
+        "licencia": "CC0",
+        "coincidencia_identificacion": true
+      },
+      {
+        "id": "T0",
+        "ficha": "https://commons.wikimedia.org/wiki/File:Music_in_Egypt.jpg",
+        "autor": "Nessma Elaassar",
+        "licencia": "CC BY-SA 4.0",
+        "coincidencia_sha256_P5": true
+      }
+    ],
+    "politica_met": "https://www.metmuseum.org/policies/image-resources",
+    "propios": "K0/U0 BIBLILU, licencia publica individual no acreditada",
+    "incidencias_bloqueantes": 0
+  },
+  "chromium": {
+    "anchos": [
+      320,
+      390,
+      1280
+    ],
+    "por_ancho": {
+      "fichas": 3,
+      "figuras": 6,
+      "ampliaciones_teclado": 6,
+      "iconos": 3,
+      "nav_fichas": 12,
+      "errores_js": 0,
+      "errores_http_locales": 0,
+      "desbordamientos": 0
+    },
+    "totales": {
+      "fichas": 9,
+      "figuras_decodificadas": 18,
+      "ampliaciones_teclado": 18,
+      "iconos": 9,
+      "nav_fichas": 36,
+      "capturas_completas": 9
+    },
+    "inspeccion_visual": "Se han inspeccionado las tres láminas de figuras (18 capturas de figura con pie) y las tres láminas de vistas generales (9 páginas completas reducidas). Sin recortes de contenido gráfico ni solapamientos perceptibles. El índice a 320 px continúa bajo el pliegue; los tres iconos se verifican en DOM.",
+    "evidencias": [
+      "figuras-320.webp",
+      "figuras-390.webp",
+      "figuras-1280.webp",
+      "paginas-320.webp",
+      "paginas-390.webp",
+      "paginas-1280.webp"
+    ]
+  },
+  "reservas": [
+    "Las páginas completas se inspeccionaron en vistas reducidas, no píxel a píxel a resolución original; las figuras se inspeccionaron en detalle.",
+    "No se descargó nuevamente el JPEG original completo de T0; la trazabilidad se acredita por SHA256 P5 y metadatos de Commons.",
+    "Licencia pública individual de K0/U0 no acreditada; crédito BIBLILU y procedencia preservados.",
+    "K1 convertido a WebP de 336194 bytes frente a JPEG servido de 270233; se mantiene calidad y dimensiones aprobadas.",
+    "Pruebas en Chromium, no auditoría WCAG integral ni todos los motores; no sondeo exhaustivo de enlaces externos ajenos a recursos gráficos.",
+    "Aviso no bloqueante de deprecación Node.js 20."
+  ],
+  "incidencias_bloqueantes": 0,
+  "main": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "publicacion_autorizada": false
+}
