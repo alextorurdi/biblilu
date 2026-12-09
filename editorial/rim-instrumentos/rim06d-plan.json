@@ -1,6 +1,6 @@
 {
   "fase": "RIM-06d",
-  "estado": "abierta_controles_CI_en_curso",
+  "estado": "cerrada_controles_satisfactorios",
   "fecha": "2026-12-09",
   "base": "a0089449c7cd156cfdb5d0b56a1125ccb8165452",
   "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
@@ -26,13 +26,19 @@
   "ejecucion": {
     "id": 48345088621,
     "commit": "44bc05acfb44f3e7caf928d73b8826dbd05fafce",
-    "estado_observado": "in_progress",
-    "url": "https://github.com/alextorurdi/biblilu/actions/runs/48345088621"
+    "estado_observado": "completed",
+    "url": "https://github.com/alextorurdi/biblilu/actions/runs/48345088621",
+    "conclusion": "success"
   },
   "revalidacion_hash": {
     "id": 48344780740,
     "estado_observado": "completed",
     "conclusion": "success",
     "url": "https://github.com/alextorurdi/biblilu/actions/runs/48344780740"
+  },
+  "cierre": {
+    "documento": "rim06d-control-final.json",
+    "ejecucion": 48345088621,
+    "commit_probado": "44bc05acfb44f3e7caf928d73b8826dbd05fafce"
   }
 }

@@ -1,0 +1,147 @@
+{
+  "fase": "RIM-06d",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_controles_satisfactorios",
+  "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
+  "commit_probado": "44bc05acfb44f3e7caf928d73b8826dbd05fafce",
+  "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "ejecucion": 48345088621,
+  "resultado": "success",
+  "trabajos": {
+    "static": {
+      "id": 148449841510,
+      "artifact": 16303543827,
+      "resultado": "success"
+    },
+    "routes": {
+      "id": 148449841568,
+      "artifact": 16306225340,
+      "resultado": "success"
+    },
+    "browser": [
+      {
+        "width": 320,
+        "job": 148449841207,
+        "artifact": 16305762108,
+        "resultado": "success"
+      },
+      {
+        "width": 390,
+        "job": 148449840690,
+        "artifact": 16303374811,
+        "resultado": "success"
+      },
+      {
+        "width": 1280,
+        "job": 148449841371,
+        "artifact": 16303339962,
+        "resultado": "success"
+      }
+    ]
+  },
+  "tecnico": {
+    "archivos": 992,
+    "metadatos": 17,
+    "html": 681,
+    "versiculos": 1533,
+    "destinos": 21644,
+    "modales_ajenos_intactos": 594,
+    "nav_cambios": 0,
+    "nav_errores": 0,
+    "sha256_patch": "ecbc65b97f5a7dd853ce3be38fe744a9d18875f3805038f05e6e8e9a9d5284e3"
+  },
+  "navegador": {
+    "resoluciones": [
+      320,
+      390,
+      1280
+    ],
+    "por_resolucion": {
+      "instrumentos": {
+        "modales": 3,
+        "reales": 3,
+        "fixtures": [],
+        "busquedas": 8,
+        "imagenes": 6
+      },
+      "animales": {
+        "modales": 46,
+        "reales": 43,
+        "fixtures": [
+          "animales/burro",
+          "animales/matorral",
+          "animales/onagro"
+        ],
+        "busquedas": 9,
+        "imagenes": 36,
+        "remisiones": 10
+      },
+      "materiales": {
+        "modales": 27,
+        "reales": 26,
+        "fixtures": [
+          "materiales/mirra"
+        ],
+        "busquedas": 3
+      },
+      "objetos": {
+        "modales": 36,
+        "reales": 34,
+        "fixtures": [
+          "objetos/cabana",
+          "objetos/cilicio"
+        ],
+        "busquedas": 3
+      },
+      "tribus": {
+        "modales": 46,
+        "reales": 36,
+        "fixtures": [
+          "tribus/caldeos",
+          "tribus/efrain",
+          "tribus/elamitas",
+          "tribus/levitas",
+          "tribus/manases",
+          "tribus/ruben",
+          "tribus/sidonios",
+          "tribus/simeon",
+          "tribus/hebreos",
+          "tribus/israel"
+        ],
+        "busquedas": 3
+      }
+    },
+    "modelos_por_resolucion": 158,
+    "modelos_total": 474,
+    "modelos_reales_total": 426,
+    "fixtures_total": 48,
+    "disparadores_RIM_reales": 18,
+    "figuras_RIM": 18,
+    "atlas_por_resolucion": 4,
+    "relaciones_RT_por_resolucion": 11,
+    "errores_js": 0,
+    "errores_http_locales": 0
+  },
+  "rutas": {
+    "retornos": 4,
+    "p6": 2,
+    "bibliografia": 18,
+    "relaciones": 6
+  },
+  "incidencias": [
+    {
+      "tipo": "infraestructura_no_bloqueante",
+      "job": 148449841207,
+      "resolucion": 320,
+      "detalle": "BrokenPipeError [Errno 32] en servidor HTTP local durante copia de recurso; ejecución continuó, completó todos los asserts, sin errores JS/HTTP registrados y con conclusión success.",
+      "accion": "Registrado; no requiere cambio de contenido ni comprobador."
+    }
+  ],
+  "incidencias_bloqueantes": 0,
+  "limites": [
+    "Controles Chromium automatizados y capturas generadas; no inspección humana individual de capturas.",
+    "Fixtures explícitos para 16 modelos de regresión sin disparador real disponible por resolución; los tres modelos RIM y seis disparadores siempre reales.",
+    "Sin comprobación externa ni certificación WCAG completa."
+  ],
+  "publicacion_autorizada": false
+}

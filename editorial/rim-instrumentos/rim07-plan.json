@@ -1,0 +1,45 @@
+{
+  "fase": "RIM-07",
+  "estado": "abierta_RIM07a",
+  "fecha": "2026-12-09",
+  "base_publica": "dd65f0018e8c5acdde1c3a752192bdf93c5b03e3",
+  "candidato_contenido": "c1b15f81bde9d029f5dbd47f0ab2842ee55c5d98",
+  "commit_probado": "44bc05acfb44f3e7caf928d73b8826dbd05fafce",
+  "referencia_cierre": "rim06-control-final.json",
+  "tareas": [
+    {
+      "id": "RIM-07a",
+      "objetivo": "Consolidar candidato y verificar matrices, delta, cobertura de 34 escenas, cuatro fuentes BES, nota 192, excepciones y decisiones aprobadas.",
+      "estado": "en_curso"
+    },
+    {
+      "id": "RIM-07b",
+      "objetivo": "Controles de prepublicación independientes: reconstrucción, inventario de destinos incluidos scripts/CSS/recursos, regresiones, evidencias Chromium y metadatos de publicación.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RIM-07c",
+      "objetivo": "Consolidar candidato certificado y solicitar autorización explícita de publicación.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "RIM-07d",
+      "objetivo": "Solo tras autorización: comprobar base main, integrar candidato, verificar despliegue público y registrar cierre definitivo.",
+      "estado": "pendiente"
+    }
+  ],
+  "control_apertura": {
+    "head": "a9f9c933a4bd4f712bd839ec6ccbdca63f050816",
+    "archivos_docs": 992,
+    "metadatos": 17,
+    "identidad_manifest_comprobada": true,
+    "main_intacta": true
+  },
+  "criterios": [
+    "Mantener manifiesto operativo RIM06c y documento editorial RIM07 separado.",
+    "No alterar contenido certificado sin aprobación.",
+    "No publicar sin autorización explícita.",
+    "HOM-MENCIONES pendiente tras RIM."
+  ],
+  "publicacion_autorizada": false
+}

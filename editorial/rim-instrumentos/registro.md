@@ -323,3 +323,11 @@ Plan rim06d-plan.json. Controles técnicos, visuales, funcionales y regresión d
 Comprobador específico y workflow de solo lectura integrados, basados en RSV-06d. Tres anchuras, seis disparadores reales por anchura, tres fichas y seis figuras, rutas y bibliografía, regresión 155 modales anteriores y comparación estática de 594 modales no RIM. Pruebas pendientes de ejecución/cotejo; no se modifica contenido.
 
 Ejecución RIM06d 48345088621 en curso sobre 44bc05a; revalidación de huella RIM06c 48344780740 completed (conclusión success). Sin certificación visual todavía.
+
+## RIM-06d — Control y cierre definitivo (2026-12-09)
+
+Ejecución 48345088621: cinco trabajos success, 992 archivos, 17 metadatos, 21644 destinos, 594 modales ajenos intactos. Chromium 320/390/1280: 158 modelos por anchura (474 total, 426 con disparador real y 48 fixtures explícitos de regresión), seis disparadores RIM reales por anchura, seis figuras RIM, atlas y relaciones RT. Rutas 4 retornos/2 P6/18 asociaciones/6 relaciones. BrokenPipeError aislado servidor local a 320, no bloqueante; todos los asserts concluyeron bien, cero errores JS/HTTP registrados. Artefactos conservados; no inspección humana de todas las capturas. Cierre RIM06d y RIM06 documentado. Sin publicación.
+
+## RIM-07 — Apertura (2026-12-09)
+
+RIM07a iniciada con relectura independiente de árbol y manifiesto: 992 rutas y 17 metadatos exactos; base pública dd65f00 intacta. Plan rim07-plan.json, consolidación integral y prepublicación pendientes; autorización explícita requerida. HOM-MENCIONES conservado.
