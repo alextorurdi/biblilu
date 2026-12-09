@@ -1,0 +1,193 @@
+{
+  "fase": "HOM-01a/b",
+  "fecha": "2026-12-09",
+  "estado": "cotejo_documental_automatizado_completado_HOM01c_pendiente",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "matriz_base": "hom01-matriz-base.json",
+  "ejecucion": {
+    "id": 48352567645,
+    "trabajo": 148476845062,
+    "commit": "0e6a7527740c8f70999b96185fe80e5eb429f15e",
+    "resultado": "success",
+    "artefacto": 16307158277,
+    "digest": "sha256:e69adce78f9c2034108150090430e80397d670216c47804bf7c4691fc5323de9",
+    "contenido": [
+      "matriz.json",
+      "corpus.json",
+      "resumen.json"
+    ]
+  },
+  "totales": {
+    "registros": 156,
+    "escenas": 34,
+    "versiculos_BES": 1533,
+    "versiculos_OSHB_alineados": 1533,
+    "notas": 262,
+    "llamadas": 263,
+    "pares_base": 861,
+    "pares_candidatos_ampliados": 7202,
+    "semillas_hebreas_automaticas": 140,
+    "sin_semillas_automaticas": 16,
+    "retornos_HTML_ocurrencias": 1096,
+    "retornos_catalogo": 850,
+    "fichas_con_diferencias_conjuntos_retornos": 13,
+    "errores_destinos_HTML": 0
+  },
+  "categorias": {
+    "RT": {
+      "registros": 47,
+      "pares": 4559,
+      "retornos_HTML": 232,
+      "sin_semillas": [
+        "amorreo",
+        "hebreos",
+        "israel",
+        "sidonios"
+      ]
+    },
+    "RM": {
+      "registros": 27,
+      "pares": 364,
+      "retornos_HTML": 232,
+      "sin_semillas": []
+    },
+    "RO": {
+      "registros": 36,
+      "pares": 1249,
+      "retornos_HTML": 285,
+      "sin_semillas": []
+    },
+    "RSV": {
+      "registros": 46,
+      "pares": 1030,
+      "retornos_HTML": 347,
+      "sin_semillas": [
+        "almendra",
+        "asno-montes",
+        "becerro",
+        "burro",
+        "carnero",
+        "cordero",
+        "matorral",
+        "nefilim",
+        "palomino",
+        "querubin",
+        "vaca",
+        "vina"
+      ]
+    }
+  },
+  "fuente_original": {
+    "nombre": "Open Scriptures Hebrew Bible / Westminster Leningrad Codex",
+    "commit": "6a5db284c715c18b239422e57bb89684e6a19f00",
+    "blob": "dcc8be362134981d3054e9b64d3a465d08492a33",
+    "sha256": "e5ab737c323d3879733e03882ecf17b7d917115133f87f9cd97895ac98f2b1a4",
+    "atribucion": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb",
+    "licencia": "CC BY 4.0 para lemas y morfología; WLC dominio público",
+    "numeracion": {
+      "BES_Gn_31_55": "MT Gn 32:1",
+      "BES_Gn_32_1_a_32_32": "MT Gn 32:2–33",
+      "pares_remapeados": 33,
+      "evidencia": "Anotaciones KJV:Gen. en XML comprobadas individualmente."
+    }
+  },
+  "incidencias": [
+    {
+      "ejecucion": 48352297905,
+      "resultado": "failure",
+      "causa": "Numeración MT Gn 32:1–33 frente a BES Gn 31:55 y 32:1–32.",
+      "correccion": "0e6a7527740c8f70999b96185fe80e5eb429f15e",
+      "validacion": 48352567645,
+      "estado": "resuelta"
+    }
+  ],
+  "antecedentes": [
+    {
+      "categoria": "RT",
+      "rutas": [
+        "editorial/rt-tribus/rt05f-cotejo-genesis.json",
+        "editorial/rt-tribus/rt05f-cotejo-gentilicios.json",
+        "editorial/rt-tribus/rt05-control-final.json"
+      ],
+      "observacion": "No equiparar homónimos personales a pueblos; 232 retornos históricos."
+    },
+    {
+      "categoria": "RM",
+      "rutas": [
+        "editorial/rm-materiales/rm05e4-propuestas.md"
+      ],
+      "observacion": "Exclusiones contextuales y homógrafos de sal/vino, casos de enlaces específicos."
+    },
+    {
+      "categoria": "RO",
+      "rutas": [
+        "editorial/ro-objetos/ro05f-acta-cierre.md",
+        "editorial/ro-objetos/ro05e-auditoria-entrantes.md"
+      ],
+      "observacion": "202 pares cuerpo/notas previamente certificados; distinguir retornos académicos."
+    },
+    {
+      "categoria": "RSV",
+      "rutas": [
+        "editorial/rsv-seres-vivos/rsv05e4b-matriz.json",
+        "editorial/rsv-seres-vivos/rsv06b4-matriz.json",
+        "editorial/rsv-seres-vivos/rsv06b4-control.json"
+      ],
+      "observacion": "206 pares de texto, 28 notas separadas, criterios anteriores que HOM modifica solo tras aprobación."
+    }
+  ],
+  "ejemplos_preliminares": [
+    {
+      "id": "objetos/puerta",
+      "ref": "Gn 24:60",
+      "nota": 147,
+      "forma": "שַׁעַר",
+      "lema": "8179",
+      "bes": "que tu descendencia venza a sus enemigos",
+      "evidencia": "La nota reproduce el sentido literal de poseer la puerta de los enemigos; el original contiene šaʿar.",
+      "historica": false,
+      "candidato": "R",
+      "estado": "preliminar_no_integrado"
+    },
+    {
+      "id": "objetos/cabana",
+      "ref": "Gn 33:17",
+      "nota": 203,
+      "forma": "סֻכֹּת",
+      "lema": "5521",
+      "bes": "refugios para su ganado",
+      "evidencia": "La nota identifica cabañas/enramadas como sustantivo, distinto de Sucot, topónimo H5523. BES expresa el referente como refugios; determinar si se etiqueta E con aclaración o R sin duplicar.",
+      "historica": true,
+      "candidato": "E_o_R",
+      "estado": "preliminar_no_integrado"
+    },
+    {
+      "id": "objetos/cilicio",
+      "ref": "Gn 37:34",
+      "nota": 220,
+      "forma": "שַׂק",
+      "lema": "8242",
+      "bes": "se vistió de tela áspera",
+      "evidencia": "La nota identifica śaq como cilicio; el hebreo contiene H8242. Determinar E/R conforme al alcance de la ficha; la mención de cabra en la misma nota es información contextual, no término atestiguado en este versículo.",
+      "historica": false,
+      "candidato": "R_o_E",
+      "estado": "preliminar_no_integrado"
+    },
+    {
+      "id": "animales/cabra",
+      "ref": "Gn 37:34",
+      "nota": 220,
+      "evidencia": "Nota explica material habitualmente empleado; no aparece un término para cabra en el versículo OSHB. No confundir información editorial con referente bíblico.",
+      "candidato": "C",
+      "estado": "preliminar_no_integrado"
+    }
+  ],
+  "limites": [
+    "7202 parejas son conjunto amplio de candidatos; el cotejo mecánico no certifica una sola mención nueva ni concordancia exhaustiva. Las semillas inferidas pueden incluir homónimos y palabras comunes, especialmente RT.",
+    "13 diferencias entre conjuntos de retorno necesitan cotejo; 1096 enlaces HTML son ocurrencias, 850 son registros de catálogo; no son métricas equivalentes.",
+    "Falta validar individualmente la asignación de lemas, sentidos y referencias abreviadas, resolver candidatos no enlazados y revisar 16 fichas sin semillas automáticas.",
+    "No se ha modificado contenido aprobado ni listas operativas; publicación no autorizada."
+  ],
+  "siguiente": "HOM-01c",
+  "publicacion": false
+}
