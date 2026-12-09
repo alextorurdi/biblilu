@@ -193,3 +193,7 @@ Candidato 5559a33. Controles estáticos independientes satisfactorios: tres arch
 ## RIM-05d — Apertura (2026-12-09)
 
 rim05d-inicio.json: inventario base de las tres fichas recuperado de RIM-05a; cuatro lotes de cotejo de referencias y menciones, distinción de concordancia, selección y excepciones, consolidación de 32 unidades y propuestas. No se ha realizado todavía nuevo cotejo individual de concordancia. Sin cambios operativos hasta aprobación; sin publicación.
+
+## RIM-05d — Cotejo integral y propuestas (2026-12-09)
+
+rim05d-matriz.json y rim05d-propuestas.md. 32 unidades cotejadas individualmente, 63 ocurrencias/61 pares lema-versículo de concordancia; selección 34 ocurrencias/33 pares, un versículo contextual adicional y una lectura discutida. Nueva lectura de 1533 versículos BES y dos escenas; diferencia única vs RIM00 nota 192 ya certificada, otras escenas por hash. Datos fuente/maestro/modal: 8/0/4. Propuesta A (32 unidades; 20 altas) respeta RIM05b.4 y modelo histórico RM/RO; alternativa B (2 pares de texto; diez retiradas del índice sin pérdida de referencias) aplica semántica RSV06b.4.1. Requiere elección explícita. 4 pares Génesis, 2 disparadores texto, 4 nota, 2 P6 preservados. Sin nuevos enlaces, sin cambios operativos, sin publicación; pendiente aprobación.
