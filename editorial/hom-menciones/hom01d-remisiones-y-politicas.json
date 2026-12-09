@@ -1,0 +1,257 @@
+{
+  "fase": "HOM-01d",
+  "estado": "propuestas_de_politica_no_aprobadas",
+  "modelo": "Mantener pareja ficha-versículo como unidad; no tratar relación de navegación como identidad conceptual. E/R de una remisión no se copia automáticamente. Identidad exacta se consolida para estadística global; categoría general y específica pueden conservar evidencias propias con indicador de solapamiento.",
+  "totales": {
+    "remisiones": 13,
+    "parejas_remisiones": 79,
+    "grupos": 77,
+    "dobles_ER": 48,
+    "dobles_ER_identidad_propuesta": 37,
+    "dobles_ER_relacion_taxonomica": 11,
+    "discrepancias_clase": 26,
+    "entre_principales_bruto": 4,
+    "entre_principales_refinado": 1
+  },
+  "politicas": [
+    {
+      "ids": [
+        "tribus/amorreo",
+        "tribus/israel",
+        "animales/burro",
+        "animales/asno-montes",
+        "animales/matorral"
+      ],
+      "tipo": "sinonimia_o_remision_al_mismo_referente_en_pasaje",
+      "accion": "Conservar rutas y evidencias; una ocurrencia global si efectivamente idéntica. Israel solo sentido colectivo; Matorral solo caso Gn22:13, no equivalencia universal."
+    },
+    {
+      "ids": [
+        "tribus/hebreos"
+      ],
+      "tipo": "etnonimos_relacionados_no_identicos",
+      "accion": "Seis E H5680 explícitas en Hebreos y seis D en Israelitas; no fusionar por ruta. Resolver si el índice principal incluye subreferencia hebreos y cómo mostrarla."
+    },
+    {
+      "ids": [
+        "animales/carnero",
+        "animales/cordero",
+        "animales/vaca",
+        "animales/becerro"
+      ],
+      "tipo": "especie_clase_edad_sexo",
+      "accion": "Conservar mención específica y evidencia del conjunto cuando atestiguadas; no sumar como misma ocurrencia si coinciden. Gn31:38 y Gn32:14 ovejas y carneros son términos distintos; Gn32:15 vacas y toros distintos; no restar mecánicamente 11 grupos."
+    },
+    {
+      "ids": [
+        "animales/almendra",
+        "animales/vina",
+        "animales/palomino"
+      ],
+      "tipo": "referentes_relacionados_no_equivalentes",
+      "accion": "Almendra fruto ≠ Almendro; Viña plantación ≠ Vid; Pichón cría genérica ≠ Paloma. No copiar ni eliminar mención por ser remisión. Resolver presentación en HOM-05."
+    }
+  ],
+  "refinamiento_sintagmas": [
+    {
+      "id": "objetos/espada-encendida",
+      "ref": "Gn 3:24",
+      "ids": [
+        "01FUa",
+        "01RZP"
+      ],
+      "lemas": [
+        "H3858",
+        "H2719"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "ref": "Gn 2:9",
+      "ids": [
+        "01qTT",
+        "01m55",
+        "01AF1",
+        "015ED"
+      ],
+      "lemas": [
+        "H6086",
+        "H1847",
+        "H2896",
+        "H7451"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "ref": "Gn 2:17",
+      "ids": [
+        "01AFs",
+        "01aJe",
+        "01g2t",
+        "018HV"
+      ],
+      "lemas": [
+        "H6086",
+        "H1847",
+        "H2896",
+        "H7451"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "ref": "Gn 2:9",
+      "ids": [
+        "01ER2",
+        "01yP1"
+      ],
+      "lemas": [
+        "H6086",
+        "H2416"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "ref": "Gn 3:22",
+      "ids": [
+        "01Z1J",
+        "01KZa"
+      ],
+      "lemas": [
+        "H6086",
+        "H2416"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "ref": "Gn 3:24",
+      "ids": [
+        "01LGP",
+        "01oYa"
+      ],
+      "lemas": [
+        "H6086",
+        "H2416"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "ref": "Gn 16:7",
+      "ids": [
+        "01yqG",
+        "016ev"
+      ],
+      "lemas": [
+        "H4397",
+        "H3068"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "ref": "Gn 16:10",
+      "ids": [
+        "01WKe",
+        "012KH"
+      ],
+      "lemas": [
+        "H4397",
+        "H3068"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "ref": "Gn 16:11",
+      "ids": [
+        "01Dbh",
+        "01GXn"
+      ],
+      "lemas": [
+        "H4397",
+        "H3068"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "ref": "Gn 22:11",
+      "ids": [
+        "01aam",
+        "01LQ5"
+      ],
+      "lemas": [
+        "H4397",
+        "H3068"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "ref": "Gn 22:15",
+      "ids": [
+        "01xda",
+        "01bZh"
+      ],
+      "lemas": [
+        "H4397",
+        "H3068"
+      ]
+    },
+    {
+      "id": "animales/becerro",
+      "ref": "Gn 18:7",
+      "ids": [
+        "01b22",
+        "01y1q"
+      ],
+      "lemas": [
+        "H1121",
+        "H1241"
+      ]
+    },
+    {
+      "id": "animales/becerro",
+      "ref": "Gn 18:8",
+      "ids": [
+        "01neC",
+        "014J2"
+      ],
+      "lemas": [
+        "H1121",
+        "H1241"
+      ]
+    }
+  ],
+  "solapamientos_entre_principales_refinados": [
+    {
+      "ref": "Gn 31:19",
+      "id_palabra": "01mP1",
+      "strong": "H8655",
+      "fichas": [
+        {
+          "id": "objetos/idolo",
+          "principal": "objetos/idolo",
+          "clase": "E"
+        },
+        {
+          "id": "objetos/terafin",
+          "principal": "objetos/terafin",
+          "clase": "R"
+        }
+      ]
+    }
+  ],
+  "correcciones_metadatos": [
+    {
+      "id": "animales/nefilim",
+      "ref": "Gn 6:4",
+      "nota_recuperacion": 55
+    },
+    {
+      "id": "objetos/puerta",
+      "ref": "Gn 24:60",
+      "nota_recuperacion": 147
+    }
+  ],
+  "observaciones": [
+    "Los 3 aparentes solapamientos de H6086 en Gn 2:9 se disuelven usando los IDs exactos de los sintagmas, no el lema aislado. Ambas fichas conservan E.",
+    "Ídolo/Terafín en Gn31:19 comparten H8655; nota 190 recupera Terafín. Una ocurrencia original, dos vistas conceptuales; política pendiente en HOM-04.",
+    "El campo de cómputo provisional en las remisiones no es una decisión editorial; sustituir por política por caso tras aprobación. No suprimir menciones específicas por defecto."
+  ]
+}
