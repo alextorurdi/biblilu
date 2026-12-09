@@ -105,3 +105,7 @@ Aprobadas RIM-03c.1–3. Candidato e9e6ebf. Cotejo independiente satisfactorio: 
 ## RIM-03d — Apertura (2026-12-09)
 
 Auditoría conjunta de las tres fichas y decisiones aprobadas, concordancia BES, fuentes, referencias, relaciones y preservación de la base. Sin publicación.
+
+## RIM-03d — Auditoría académica conjunta (2026-12-09)
+
+Auditoría completada, resultado satisfactorio con reservas documentales. Candidato e9e6ebf, base RIM-03 852f6ea. 50/50 párrafos aprobados, 3 fichas homogéneas, 32 unidades de referencia (una discutida), 17 asociaciones recíprocas a 11 fuentes distintas, cinco nuevas; catálogo 330/330 con IDs únicos. Encabezados, figuras, seis relaciones, dos P6, navegación, índice y destinos previos intactos. BES: 1533 versículos; Gn 4:21 y 31:27 cotejados; escenas y notas no modificadas. Auditoría externa selectiva y reservas registradas en rim03d-auditoria.json. Koitabashi confirma knr y tp; proponer en RIM-05 su asociación adicional a Kinnor, sin integrar aún. Distinguir rangos y referencias selectivas; nota 192 y menciones Tof en RIM-05; imágenes RIM-04; sincronización y controles integrales RIM-06. No se repitió Chromium ni se sondeó la totalidad de destinos externos. RIM-03a–c cerradas; RIM-03d completada, resultados sometidos a aprobación de cierre de RIM-03 antes de abrir RIM-04. Sin publicación.
