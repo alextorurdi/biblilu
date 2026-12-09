@@ -101,6 +101,82 @@ def verify_rsv_public():
     (OUT/'rsv-browser.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n')
     print('RSV PUBLIC OK',flush=True)
 
+# RIM-07d supersedes the earlier RSV snapshot when explicitly authorized.
+def verify_rim_public():
+    import subprocess
+    from stage_genesis_rim import load, inventory, compare
+    import check_rim06d as rim
+    plan=json.loads((ROOT/'editorial/rim-instrumentos/rim07-plan.json').read_text())
+    cert=json.loads((ROOT/'editorial/rim-instrumentos/rim07bc-certificacion.json').read_text())
+    assert plan['publicacion_autorizada'] and cert['ejecucion']['resultado']=='success'
+    m,_,expected=load()
+    compare(inventory(ROOT/'docs'),expected)
+    assert len(expected)==992 and m['candidato']==cert['candidato']
+    patch=subprocess.check_output(['git','diff','--binary','--full-index','--no-ext-diff',m['base_publica'],m['candidato'],'--','docs'],cwd=ROOT)
+    assert hashlib.sha256(patch).hexdigest()==cert['sha256_patch']==m['sha256_patch']
+    local={p.relative_to(ROOT/'docs').as_posix():p for p in (ROOT/'docs').rglob('*') if p.is_file()}
+    manifest={path:hashlib.sha256(p.read_bytes()).hexdigest() for path,p in local.items() if path!='.nojekyll'}
+    base='https://alextorurdi.github.io/biblilu/'
+    def fetch(path):
+        try:
+            req=Request(base+quote(path,safe='/')+'?rim='+manifest[path][:16],headers={'User-Agent':'BIBLILU-RIM-verification','Cache-Control':'no-cache','Accept-Encoding':'identity'})
+            with urlopen(req,timeout=30) as resp:
+                digest=hashlib.sha256(resp.read()).hexdigest()
+                return {'ruta':path,'status':resp.status,'sha256':digest,'coincide':resp.status==200 and digest==manifest[path]}
+        except Exception as e:return {'ruta':path,'coincide':False,'error':str(e)}
+    sentinels=[p.removeprefix('docs/') for p in m['modificados']+m['nuevos']]
+    for attempt in range(24):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: sample=list(pool.map(fetch,sentinels))
+        if all(x['coincide'] for x in sample):break
+        print('RIM Pages propagation',attempt+1,[x['ruta'] for x in sample if not x['coincide']],flush=True)
+        time.sleep(15)
+    else: raise RuntimeError('RIM public sentinel mismatch')
+    paths=sorted(manifest)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(fetch,paths))
+    failed=[x for x in rows if not x['coincide']]
+    if failed:
+        time.sleep(10)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: retry={x['ruta']:x for x in pool.map(fetch,[x['ruta'] for x in failed])}
+        rows=[retry.get(x['ruta'],x) for x in rows]
+    failed=[x for x in rows if not x['coincide']]
+    report={'url':base,'commit':os.getenv('GITHUB_SHA'),'candidato_autorizado':m['candidato'],'archivos':len(paths),'html':sum(p.endswith('.html') for p in paths),'coincidencias':len(rows)-len(failed),'errores':failed,'resultados':rows}
+    (OUT/'rim-http.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    print('RIM PUBLIC HTTP',json.dumps({k:v for k,v in report.items() if k!='resultados'},ensure_ascii=False),flush=True)
+    assert not failed,failed[:10]
+    # Reuse the certified RIM browser assertions on the real public origin.
+    rim.base=base
+    rim.OUT=OUT/'rim-browser';rim.OUT.mkdir(parents=True,exist_ok=True)
+    browser_report={}
+    with sync_playwright() as pw:
+        chrome=shutil.which('google-chrome') or shutil.which('chromium')
+        assert chrome
+        browser=pw.chromium.launch(executable_path=chrome,headless=True,args=['--no-sandbox'])
+        for width in (390,1280):
+            page=browser.new_page(viewport={'width':width,'height':900},reduced_motion='reduce')
+            page.set_default_timeout(20000)
+            errors=[];http=[]
+            page.on('pageerror',lambda e:errors.append(str(e)))
+            page.on('response',lambda r:http.append([r.url,r.status]) if r.url.startswith(base) and r.status>=400 else None)
+            page.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+            searches=rim.index_test(page,'instrumentos',width)
+            figures=0
+            for id,x in rim.models['instrumentos'].items():
+                rim.go(page,'apendices/'+id+'/index.html')
+                figures+=rim.rim_full_checks(page,id,x,width)
+            triggers=rim.all_rim_triggers(page,width)
+            assert not errors and not http,(errors,http)
+            browser_report[str(width)]={'fichas':3,'figuras':figures,'busquedas':searches,'disparadores':triggers,'errores_js':0,'errores_http':0}
+            print('RIM PUBLIC BROWSER',width,json.dumps(browser_report[str(width)],ensure_ascii=False),flush=True)
+            page.close()
+        browser.close()
+    (OUT/'rim-browser.json').write_text(json.dumps(browser_report,ensure_ascii=False,indent=2)+'\n')
+    print('RIM PUBLIC OK',flush=True)
+
+rim_plan=ROOT/'editorial/rim-instrumentos/rim07-plan.json'
+if rim_plan.is_file() and json.loads(rim_plan.read_text()).get('publicacion_autorizada'):
+    verify_rim_public()
+    raise SystemExit(0)
+
 if (ROOT/'editorial/rsv-seres-vivos/rsv07-autorizacion.json').is_file():
     verify_rsv_public()
     raise SystemExit(0)
