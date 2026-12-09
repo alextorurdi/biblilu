@@ -1,0 +1,67 @@
+{
+  "fase": "RIM-06b.1",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_definitivamente_en_alcance_editorial",
+  "base_control": "dd2848552c2bf752f3be7b2b49b58d6b10342a19",
+  "aprobacion_commit": "f33c3fa336434162bf8f3583233179e8e5878af8",
+  "aprobadas": [
+    "RIM-06b.1.1",
+    "RIM-06b.1.2",
+    "RIM-06b.1.3",
+    "RIM-06b.1.4",
+    "RIM-06b.1.5",
+    "RIM-06b.1.6"
+  ],
+  "propuestas_pendientes": 0,
+  "metodo": "Relectura independiente de 19 archivos en rama RIM; comparacion de blobs, conteo de IDs, campos y modelos, cotejo de identidades H1, rutas de índice, decisiones C y certificados RIM04/05, comparación del delta desde ec3a39a.",
+  "controles": {
+    "blobs_inventario_verificados": true,
+    "html_hashes_iguales": 3,
+    "fuente": 598,
+    "fuente_ids_unicos": 598,
+    "maestro": 598,
+    "maestro_ids_unicos": 598,
+    "modal": 597,
+    "campos_actuales": [
+      7,
+      15,
+      4
+    ],
+    "campos_aprobados": [
+      15,
+      19,
+      5
+    ],
+    "paridad_RM": 27,
+    "paridad_RO": 36,
+    "paridad_RSV": 46,
+    "paridad_historica_RIM": 3,
+    "identidades_html_modelo": 3,
+    "rutas_indice": 3,
+    "menciones_historicas": 12,
+    "menciones_C": 4,
+    "referencias": 32,
+    "asociaciones": 18,
+    "relaciones": 6,
+    "figuras": 6,
+    "js_identicos": true,
+    "css_distintos_preexistentes": true,
+    "hom_menciones_pendiente": true,
+    "archivos_operativos_modificados_desde_ec3a39a": 0,
+    "propuestas_inventario": 6
+  },
+  "delta_control": [
+    "editorial/rim-instrumentos/registro.md",
+    "editorial/rim-instrumentos/rim06a-control-final.json",
+    "editorial/rim-instrumentos/rim06a-modelo.json",
+    "editorial/rim-instrumentos/rim06b-inicio.json",
+    "editorial/rim-instrumentos/rim06b1-inventario.json"
+  ],
+  "limites": [
+    "No se integraron aún cambios operativos; las menciones y cuerpos históricos siguen vigentes en los catálogos.",
+    "No se ejecutaron generadores, Chromium ni nuevo sondeo externo; reproducibilidad y controles visuales diferidos.",
+    "Los recuentos de referencias, asociaciones y relaciones se contrastaron con los certificados anteriores, no constituyen nuevo cotejo bibliográfico individual."
+  ],
+  "siguiente": "RIM-06b.2",
+  "publicacion": false
+}
