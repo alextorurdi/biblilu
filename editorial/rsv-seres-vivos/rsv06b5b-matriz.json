@@ -1,13 +1,13 @@
 {
   "fase": "RSV-06b.5b",
-  "estado": "cotejo_documental_propuesta",
+  "estado": "cotejo_integral_pendiente_aprobacion",
   "base": "ba19d71dc5af476340de8c53d973957d422ad7dd",
   "sha_fuente": "f344d82906bfa1b9c29015d53a22f6b8c5db9086",
   "sha_maestro": "e7c71edbb163c4390d631319f03e0ba6fef71fcb",
   "sha_auditoria": "197ad34637347d52ca21e18a0dac76c01385da05",
   "sha_documental": "3c541ef518cfa8e5e3fa2d43403e13f05116ccaf",
   "sha_menciones": "f3a02de19fd8143517a96e0b725de71bf327df8a",
-  "criterio": "Modelo RO: reference_links contiene destinos únicos del apartado Referencias, incluidas marcas P6, no enlaces exclusivos de prosa. Referencias textuales de auditoría con normalización de espacio previo a puntuación; cotejo directo complementario antes de aprobar. Bibliografía IDs únicos ordenados lexicográficamente; conservar orden visual HTML.",
+  "criterio": "Modelo RO: reference_links contiene destinos únicos del apartado Referencias, incluidas marcas P6, no enlaces exclusivos de prosa. references reproduce texto de HTML directo con un salto de línea por bloque, incluida agrupación P6; sin modificar contenido visible. Bibliografía IDs únicos ordenados lexicográficamente; conservar orden visual HTML y reservas. Campos vacíos explícitos cuando corresponda.",
   "filas": [
     {
       "id": "animales/alamo",
@@ -23,7 +23,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 30:37; Os 4:13.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "references": "Gn 30:37; Os 4:13.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "reference_links": [
           "genesis/30-25/index.html#gn-30-37"
         ],
@@ -36,7 +36,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 30:37; Os 4:13.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "referencias_biblicas": "Gn 30:37; Os 4:13.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "enlaces_referencias": [
           "genesis/30-25/index.html#gn-30-37"
         ],
@@ -158,8 +158,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "f61850643e55a473f4f9d905d09ff5f288847166"
     },
     {
       "id": "animales/almendra",
@@ -175,7 +186,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 43:11.\nReferencias enlazadas en Génesis 25–50 (1) Hambre · Gn 43:11",
+        "references": "Gn 43:11.\nReferencias enlazadas en Génesis 25–50 (1)\nHambre · Gn 43:11",
         "reference_links": [
           "genesis/41-46/index.html#gn-43-11"
         ],
@@ -184,7 +195,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 43:11.\nReferencias enlazadas en Génesis 25–50 (1) Hambre · Gn 43:11",
+        "referencias_biblicas": "Gn 43:11.\nReferencias enlazadas en Génesis 25–50 (1)\nHambre · Gn 43:11",
         "enlaces_referencias": [
           "genesis/41-46/index.html#gn-43-11"
         ],
@@ -250,8 +261,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "94ded34f4827b8416e8d407bfc2d6b99cacab3be"
     },
     {
       "id": "animales/almendro",
@@ -267,7 +289,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 30:37; 43:11; Ex 25:33-34; 37:19-20; Nm 17:8; Ec 12:5; Jer 1:11-12.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "references": "Gn 30:37; 43:11; Ex 25:33-34; 37:19-20; Nm 17:8; Ec 12:5; Jer 1:11-12.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "reference_links": [
           "genesis/41-46/index.html#gn-43-11",
           "genesis/30-25/index.html#gn-30-37"
@@ -280,7 +302,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 30:37; 43:11; Ex 25:33-34; 37:19-20; Nm 17:8; Ec 12:5; Jer 1:11-12.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "referencias_biblicas": "Gn 30:37; 43:11; Ex 25:33-34; 37:19-20; Nm 17:8; Ec 12:5; Jer 1:11-12.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "enlaces_referencias": [
           "genesis/41-46/index.html#gn-43-11",
           "genesis/30-25/index.html#gn-30-37"
@@ -399,8 +421,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "0153d4f28aedec699187e04be94b0fe170e27ded"
     },
     {
       "id": "animales/angel-de-jehova",
@@ -416,7 +449,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 16:7-13; 21:17-18; 22:11-18; 31:11-13; Ex 3:2-6; Jue 6:11-24; 13:3-22; 2 S 24:16; Zac 3:1-7.\nGn 16:7 · Gn 16:9 · Gn 16:10 · Gn 16:11 · Gn 21:17 · Gn 22:11 · Gn 22:12 · Gn 22:15\nReferencias enlazadas en Génesis 25–50 (2) Salario · Gn 31:11 Testamento · Gn 48:16\nGn 18:2 (nota del editor)",
+        "references": "Gn 16:7-13; 21:17-18; 22:11-18; 31:11-13; Ex 3:2-6; Jue 6:11-24; 13:3-22; 2 S 24:16; Zac 3:1-7.\nGn 16:7 · Gn 16:9 · Gn 16:10 · Gn 16:11 · Gn 21:17 · Gn 22:11 · Gn 22:12 · Gn 22:15\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:11\nTestamento · Gn 48:16\nGn 18:2 (nota del editor)",
         "reference_links": [
           "genesis/16/index.html#gn-16-7",
           "genesis/30-25/index.html#gn-31-11",
@@ -436,7 +469,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 16:7-13; 21:17-18; 22:11-18; 31:11-13; Ex 3:2-6; Jue 6:11-24; 13:3-22; 2 S 24:16; Zac 3:1-7.\nGn 16:7 · Gn 16:9 · Gn 16:10 · Gn 16:11 · Gn 21:17 · Gn 22:11 · Gn 22:12 · Gn 22:15\nReferencias enlazadas en Génesis 25–50 (2) Salario · Gn 31:11 Testamento · Gn 48:16\nGn 18:2 (nota del editor)",
+        "referencias_biblicas": "Gn 16:7-13; 21:17-18; 22:11-18; 31:11-13; Ex 3:2-6; Jue 6:11-24; 13:3-22; 2 S 24:16; Zac 3:1-7.\nGn 16:7 · Gn 16:9 · Gn 16:10 · Gn 16:11 · Gn 21:17 · Gn 22:11 · Gn 22:12 · Gn 22:15\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:11\nTestamento · Gn 48:16\nGn 18:2 (nota del editor)",
         "enlaces_referencias": [
           "genesis/16/index.html#gn-16-7",
           "genesis/30-25/index.html#gn-31-11",
@@ -644,8 +677,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "2659bde4e399a1e983e7015ffe3011b772c7a733"
     },
     {
       "id": "animales/angeles",
@@ -661,7 +705,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 19:1-22; 24:7, 40; 28:12-15; 32:1-2; Sal 91:11-12; 148:2; Is 6:2-7; 14:12; 2 R 19:35; Lc 1:26-38; 2:8-14; Hch 12:7-11; Col 2:18; 1 Ts 4:16; Heb 1:14; 2 P 2:4; Jud 6, 9; Ap 7:11-12; 8:6-13; 12:4-9; 19:10; 22:8-9.\nGn 19:1 · Gn 19:15 · Gn 24:7 · Gn 24:40\nReferencias enlazadas en Génesis 25–50 (2) Piedra · Gn 28:12 Luchas · Gn 32:1\nGn 6:2 (nota del editor) · Gn 18:2 (nota del editor) · Gn 19:21 (nota del editor) · Gn 32:2 (nota del editor)\nGn 32:24 (nota del editor)",
+        "references": "Gn 19:1-22; 24:7, 40; 28:12-15; 32:1-2; Sal 91:11-12; 148:2; Is 6:2-7; 14:12; 2 R 19:35; Lc 1:26-38; 2:8-14; Hch 12:7-11; Col 2:18; 1 Ts 4:16; Heb 1:14; 2 P 2:4; Jud 6, 9; Ap 7:11-12; 8:6-13; 12:4-9; 19:10; 22:8-9.\nGn 19:1 · Gn 19:15 · Gn 24:7 · Gn 24:40\nReferencias enlazadas en Génesis 25–50 (2)\nPiedra · Gn 28:12\nLuchas · Gn 32:1\nGn 6:2 (nota del editor) · Gn 18:2 (nota del editor) · Gn 19:21 (nota del editor) · Gn 32:2 (nota del editor)\nGn 32:24 (nota del editor)",
         "reference_links": [
           "genesis/18/index.html#gn-19-1",
           "genesis/18/index.html#gn-19-15",
@@ -681,7 +725,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 19:1-22; 24:7, 40; 28:12-15; 32:1-2; Sal 91:11-12; 148:2; Is 6:2-7; 14:12; 2 R 19:35; Lc 1:26-38; 2:8-14; Hch 12:7-11; Col 2:18; 1 Ts 4:16; Heb 1:14; 2 P 2:4; Jud 6, 9; Ap 7:11-12; 8:6-13; 12:4-9; 19:10; 22:8-9.\nGn 19:1 · Gn 19:15 · Gn 24:7 · Gn 24:40\nReferencias enlazadas en Génesis 25–50 (2) Piedra · Gn 28:12 Luchas · Gn 32:1\nGn 6:2 (nota del editor) · Gn 18:2 (nota del editor) · Gn 19:21 (nota del editor) · Gn 32:2 (nota del editor)\nGn 32:24 (nota del editor)",
+        "referencias_biblicas": "Gn 19:1-22; 24:7, 40; 28:12-15; 32:1-2; Sal 91:11-12; 148:2; Is 6:2-7; 14:12; 2 R 19:35; Lc 1:26-38; 2:8-14; Hch 12:7-11; Col 2:18; 1 Ts 4:16; Heb 1:14; 2 P 2:4; Jud 6, 9; Ap 7:11-12; 8:6-13; 12:4-9; 19:10; 22:8-9.\nGn 19:1 · Gn 19:15 · Gn 24:7 · Gn 24:40\nReferencias enlazadas en Génesis 25–50 (2)\nPiedra · Gn 28:12\nLuchas · Gn 32:1\nGn 6:2 (nota del editor) · Gn 18:2 (nota del editor) · Gn 19:21 (nota del editor) · Gn 32:2 (nota del editor)\nGn 32:24 (nota del editor)",
         "enlaces_referencias": [
           "genesis/18/index.html#gn-19-1",
           "genesis/18/index.html#gn-19-15",
@@ -912,8 +956,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "bcaef8a4ab31cf768f94b557aff8a00887900206"
     },
     {
       "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
@@ -1192,8 +1247,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "70c480de45baf674cca851ffb5f25bbb78669b1d"
     },
     {
       "id": "animales/arbol-de-la-vida",
@@ -1318,8 +1384,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "24eabeeba774ea83b307e38540c97c9ef7116913"
     },
     {
       "id": "animales/asno",
@@ -1335,7 +1412,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 12:16; 22:3; 42–44; 47:17; 49:11, 14-15; Nm 22:21-33; 1 R 1:33-44; Zac 9:9; Mt 21:5; Jn 12:15.\nGn 22:3 · Gn 22:5 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (15) Salario · Gn 30:43 Luchas · Gn 32:5, Gn 32:15 Horror · Gn 34:28 Edom · Gn 36:24 Hambre · Gn 42:26, Gn 42:27, Gn 43:18, Gn 43:24, Gn 44:3, Gn 44:13 Reencuentro · Gn 45:23 Quinto · Gn 47:17 Testamento · Gn 49:11, Gn 49:14\nGn 49:15 (nota del editor)\nGn 12:5 (nota del editor)",
+        "references": "Gn 12:16; 22:3; 42–44; 47:17; 49:11, 14-15; Nm 22:21-33; 1 R 1:33-44; Zac 9:9; Mt 21:5; Jn 12:15.\nGn 22:3 · Gn 22:5 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (15)\nSalario · Gn 30:43\nLuchas · Gn 32:5, Gn 32:15\nHorror · Gn 34:28\nEdom · Gn 36:24\nHambre · Gn 42:26, Gn 42:27, Gn 43:18, Gn 43:24, Gn 44:3, Gn 44:13\nReencuentro · Gn 45:23\nQuinto · Gn 47:17\nTestamento · Gn 49:11, Gn 49:14\nGn 49:15 (nota del editor)\nGn 12:5 (nota del editor)",
         "reference_links": [
           "genesis/12/index.html#gn-12-16",
           "genesis/20/index.html#gn-22-3",
@@ -1365,7 +1442,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 12:16; 22:3; 42–44; 47:17; 49:11, 14-15; Nm 22:21-33; 1 R 1:33-44; Zac 9:9; Mt 21:5; Jn 12:15.\nGn 22:3 · Gn 22:5 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (15) Salario · Gn 30:43 Luchas · Gn 32:5, Gn 32:15 Horror · Gn 34:28 Edom · Gn 36:24 Hambre · Gn 42:26, Gn 42:27, Gn 43:18, Gn 43:24, Gn 44:3, Gn 44:13 Reencuentro · Gn 45:23 Quinto · Gn 47:17 Testamento · Gn 49:11, Gn 49:14\nGn 49:15 (nota del editor)\nGn 12:5 (nota del editor)",
+        "referencias_biblicas": "Gn 12:16; 22:3; 42–44; 47:17; 49:11, 14-15; Nm 22:21-33; 1 R 1:33-44; Zac 9:9; Mt 21:5; Jn 12:15.\nGn 22:3 · Gn 22:5 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (15)\nSalario · Gn 30:43\nLuchas · Gn 32:5, Gn 32:15\nHorror · Gn 34:28\nEdom · Gn 36:24\nHambre · Gn 42:26, Gn 42:27, Gn 43:18, Gn 43:24, Gn 44:3, Gn 44:13\nReencuentro · Gn 45:23\nQuinto · Gn 47:17\nTestamento · Gn 49:11, Gn 49:14\nGn 49:15 (nota del editor)\nGn 12:5 (nota del editor)",
         "enlaces_referencias": [
           "genesis/12/index.html#gn-12-16",
           "genesis/20/index.html#gn-22-3",
@@ -1655,8 +1732,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "45c2075a0246049d4fb484f31d90b89a4cbb8a30"
     },
     {
       "id": "animales/asno-montes",
@@ -1737,8 +1825,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "09e493d3e67a2d729050a3de96d86a5d54fade9d"
     },
     {
       "id": "animales/aves-de-rapina",
@@ -1850,8 +1949,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "e20943bf2e8c5fa6bef0b37b30e5c48243ce060b"
     },
     {
       "id": "animales/becerro",
@@ -1952,8 +2062,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "c33838161c61cf5b7dcd9ad66c081437aa549c27"
     },
     {
       "id": "animales/burro",
@@ -1995,8 +2116,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "2621bb166e4331129e4d08607313105ae77cabc5"
     },
     {
       "id": "animales/caballo",
@@ -2012,7 +2144,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 47:17; 49:17; 50:9; Ex 14:9-28; Dt 17:16; 1 R 10:26-29; Job 39:19-25; Sal 20:7; 33:17; Pr 21:31; Is 31:1; Zac 1:8-11; 6:1-8; Ap 6:1-8.\nReferencias enlazadas en Génesis 25–50 (2) Quinto · Gn 47:17 Testamento · Gn 49:17",
+        "references": "Gn 47:17; 49:17; 50:9; Ex 14:9-28; Dt 17:16; 1 R 10:26-29; Job 39:19-25; Sal 20:7; 33:17; Pr 21:31; Is 31:1; Zac 1:8-11; 6:1-8; Ap 6:1-8.\nReferencias enlazadas en Génesis 25–50 (2)\nQuinto · Gn 47:17\nTestamento · Gn 49:17",
         "reference_links": [
           "genesis/50/index.html#gn-50-9",
           "genesis/47-13/index.html#gn-47-17",
@@ -2025,7 +2157,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 47:17; 49:17; 50:9; Ex 14:9-28; Dt 17:16; 1 R 10:26-29; Job 39:19-25; Sal 20:7; 33:17; Pr 21:31; Is 31:1; Zac 1:8-11; 6:1-8; Ap 6:1-8.\nReferencias enlazadas en Génesis 25–50 (2) Quinto · Gn 47:17 Testamento · Gn 49:17",
+        "referencias_biblicas": "Gn 47:17; 49:17; 50:9; Ex 14:9-28; Dt 17:16; 1 R 10:26-29; Job 39:19-25; Sal 20:7; 33:17; Pr 21:31; Is 31:1; Zac 1:8-11; 6:1-8; Ap 6:1-8.\nReferencias enlazadas en Génesis 25–50 (2)\nQuinto · Gn 47:17\nTestamento · Gn 49:17",
         "enlaces_referencias": [
           "genesis/50/index.html#gn-50-9",
           "genesis/47-13/index.html#gn-47-17",
@@ -2142,8 +2274,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "eaeeec63d2f6bff8d76a5a94fda3c5fcaeff3b4d"
     },
     {
       "id": "animales/cabra",
@@ -2159,7 +2302,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 15:9; 27:9-16; 30:32-35; 32:14; Ex 25:4; 26:7; Lv 16:7-22; Ez 34:17; Cant 4:1; 6:5; Mt 25:32-33.\nGn 15:9\nReferencias enlazadas en Génesis 25–50 (15) Bendición · Gn 27:9, Gn 27:13, Gn 27:14, Gn 27:16 Salario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:10, Gn 31:12, Gn 31:38 Luchas · Gn 32:14 Venta · Gn 37:31 Judá · Gn 38:17, Gn 38:20, Gn 38:23\nGn 37:34 (nota del editor)\nGn 46:34 (nota del editor)",
+        "references": "Gn 15:9; 27:9-16; 30:32-35; 32:14; Ex 25:4; 26:7; Lv 16:7-22; Ez 34:17; Cant 4:1; 6:5; Mt 25:32-33.\nGn 15:9\nReferencias enlazadas en Génesis 25–50 (15)\nBendición · Gn 27:9, Gn 27:13, Gn 27:14, Gn 27:16\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:10, Gn 31:12, Gn 31:38\nLuchas · Gn 32:14\nVenta · Gn 37:31\nJudá · Gn 38:17, Gn 38:20, Gn 38:23\nGn 37:34 (nota del editor)\nGn 46:34 (nota del editor)",
         "reference_links": [
           "genesis/15/index.html#gn-15-9",
           "genesis/27/index.html#gn-27-9",
@@ -2186,7 +2329,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 15:9; 27:9-16; 30:32-35; 32:14; Ex 25:4; 26:7; Lv 16:7-22; Ez 34:17; Cant 4:1; 6:5; Mt 25:32-33.\nGn 15:9\nReferencias enlazadas en Génesis 25–50 (15) Bendición · Gn 27:9, Gn 27:13, Gn 27:14, Gn 27:16 Salario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:10, Gn 31:12, Gn 31:38 Luchas · Gn 32:14 Venta · Gn 37:31 Judá · Gn 38:17, Gn 38:20, Gn 38:23\nGn 37:34 (nota del editor)\nGn 46:34 (nota del editor)",
+        "referencias_biblicas": "Gn 15:9; 27:9-16; 30:32-35; 32:14; Ex 25:4; 26:7; Lv 16:7-22; Ez 34:17; Cant 4:1; 6:5; Mt 25:32-33.\nGn 15:9\nReferencias enlazadas en Génesis 25–50 (15)\nBendición · Gn 27:9, Gn 27:13, Gn 27:14, Gn 27:16\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:10, Gn 31:12, Gn 31:38\nLuchas · Gn 32:14\nVenta · Gn 37:31\nJudá · Gn 38:17, Gn 38:20, Gn 38:23\nGn 37:34 (nota del editor)\nGn 46:34 (nota del editor)",
         "enlaces_referencias": [
           "genesis/15/index.html#gn-15-9",
           "genesis/27/index.html#gn-27-9",
@@ -2454,8 +2597,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "4c343abc489c539ab803bbeda69c61ff68337dd1"
     },
     {
       "id": "animales/camello",
@@ -2471,7 +2625,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 12:16; 24:10, 19-20, 61; 37:25; Mt 19:24; 23:24; Mc 10:25.\nGn 24:10 · Gn 24:11 · Gn 24:14 · Gn 24:19 · Gn 24:20 · Gn 24:22 · Gn 24:25 · Gn 24:30 · Gn 24:31 · Gn 24:32 · Gn 24:35 · Gn 24:44 · Gn 24:46 · Gn 24:61 · Gn 24:63 · Gn 24:64\nReferencias enlazadas en Génesis 25–50 (6) Salario · Gn 30:43, Gn 31:17, Gn 31:34 Luchas · Gn 32:7, Gn 32:15 Venta · Gn 37:25\nGn 12:5 (nota del editor)",
+        "references": "Gn 12:16; 24:10, 19-20, 61; 37:25; Mt 19:24; 23:24; Mc 10:25.\nGn 24:10 · Gn 24:11 · Gn 24:14 · Gn 24:19 · Gn 24:20 · Gn 24:22 · Gn 24:25 · Gn 24:30 · Gn 24:31 · Gn 24:32 · Gn 24:35 · Gn 24:44 · Gn 24:46 · Gn 24:61 · Gn 24:63 · Gn 24:64\nReferencias enlazadas en Génesis 25–50 (6)\nSalario · Gn 30:43, Gn 31:17, Gn 31:34\nLuchas · Gn 32:7, Gn 32:15\nVenta · Gn 37:25\nGn 12:5 (nota del editor)",
         "reference_links": [
           "genesis/12/index.html#gn-12-16",
           "genesis/24/index.html#gn-24-10",
@@ -2504,7 +2658,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 12:16; 24:10, 19-20, 61; 37:25; Mt 19:24; 23:24; Mc 10:25.\nGn 24:10 · Gn 24:11 · Gn 24:14 · Gn 24:19 · Gn 24:20 · Gn 24:22 · Gn 24:25 · Gn 24:30 · Gn 24:31 · Gn 24:32 · Gn 24:35 · Gn 24:44 · Gn 24:46 · Gn 24:61 · Gn 24:63 · Gn 24:64\nReferencias enlazadas en Génesis 25–50 (6) Salario · Gn 30:43, Gn 31:17, Gn 31:34 Luchas · Gn 32:7, Gn 32:15 Venta · Gn 37:25\nGn 12:5 (nota del editor)",
+        "referencias_biblicas": "Gn 12:16; 24:10, 19-20, 61; 37:25; Mt 19:24; 23:24; Mc 10:25.\nGn 24:10 · Gn 24:11 · Gn 24:14 · Gn 24:19 · Gn 24:20 · Gn 24:22 · Gn 24:25 · Gn 24:30 · Gn 24:31 · Gn 24:32 · Gn 24:35 · Gn 24:44 · Gn 24:46 · Gn 24:61 · Gn 24:63 · Gn 24:64\nReferencias enlazadas en Génesis 25–50 (6)\nSalario · Gn 30:43, Gn 31:17, Gn 31:34\nLuchas · Gn 32:7, Gn 32:15\nVenta · Gn 37:25\nGn 12:5 (nota del editor)",
         "enlaces_referencias": [
           "genesis/12/index.html#gn-12-16",
           "genesis/24/index.html#gn-24-10",
@@ -2803,8 +2957,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "f946b65c76bc23a9e48b3d47c14bfe43f379336f"
     },
     {
       "id": "animales/cardo",
@@ -2919,8 +3084,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "ab6e56b54b32bae488dacf79f9153b0d2c9fb052"
     },
     {
       "id": "animales/carnero",
@@ -2936,7 +3112,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 15:9 · Gn 22:13\nReferencias enlazadas en Génesis 25–50 (2) Salario · Gn 31:38 Luchas · Gn 32:14\nGn 46:34 (nota del editor)",
+        "references": "Gn 15:9 · Gn 22:13\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:38\nLuchas · Gn 32:14\nGn 46:34 (nota del editor)",
         "reference_links": [
           "genesis/15/index.html#gn-15-9",
           "genesis/20/index.html#gn-22-13",
@@ -2949,7 +3125,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 15:9 · Gn 22:13\nReferencias enlazadas en Génesis 25–50 (2) Salario · Gn 31:38 Luchas · Gn 32:14\nGn 46:34 (nota del editor)",
+        "referencias_biblicas": "Gn 15:9 · Gn 22:13\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:38\nLuchas · Gn 32:14\nGn 46:34 (nota del editor)",
         "enlaces_referencias": [
           "genesis/15/index.html#gn-15-9",
           "genesis/20/index.html#gn-22-13",
@@ -3055,8 +3231,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "5b433a8cdbc53e5328d849e33d5d043d3fe75f88"
     },
     {
       "id": "animales/centaurea",
@@ -3155,8 +3342,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "b14ba1b3e4146c610171e45568972434723ca38e"
     },
     {
       "id": "animales/ciervo",
@@ -3172,7 +3370,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 49:21; Dt 12:15,22; 14:5; 2 S 22:34; 1 R 4:23; Job 39:1; Sal 18:33; 29:9; 42:1; Pr 5:19; Cnt 2:7,9,17; 3:5; 8:14; Is 35:6; Jer 14:5; Hab 3:19.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:21",
+        "references": "Gn 49:21; Dt 12:15,22; 14:5; 2 S 22:34; 1 R 4:23; Job 39:1; Sal 18:33; 29:9; 42:1; Pr 5:19; Cnt 2:7,9,17; 3:5; 8:14; Is 35:6; Jer 14:5; Hab 3:19.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:21",
         "reference_links": [
           "genesis/47-27/index.html#gn-49-21"
         ],
@@ -3183,7 +3381,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 49:21; Dt 12:15,22; 14:5; 2 S 22:34; 1 R 4:23; Job 39:1; Sal 18:33; 29:9; 42:1; Pr 5:19; Cnt 2:7,9,17; 3:5; 8:14; Is 35:6; Jer 14:5; Hab 3:19.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:21",
+        "referencias_biblicas": "Gn 49:21; Dt 12:15,22; 14:5; 2 S 22:34; 1 R 4:23; Job 39:1; Sal 18:33; 29:9; 42:1; Pr 5:19; Cnt 2:7,9,17; 3:5; 8:14; Is 35:6; Jer 14:5; Hab 3:19.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:21",
         "enlaces_referencias": [
           "genesis/47-27/index.html#gn-49-21"
         ],
@@ -3281,8 +3479,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "bfa1fce8133e5abc2dbdb3be24fa5d7040d2a5d2"
     },
     {
       "id": "animales/cordero",
@@ -3298,7 +3507,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 21:28; Gn 21:29; Gn 21:30; Gn 22:7; Gn 22:8.\nGn 21:31 (nota del editor) · Gn 26:33 (nota del editor)\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:40",
+        "references": "Gn 21:28; Gn 21:29; Gn 21:30; Gn 22:7; Gn 22:8.\nGn 21:31 (nota del editor) · Gn 26:33 (nota del editor)\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:40",
         "reference_links": [
           "genesis/20/index.html#gn-21-28",
           "genesis/20/index.html#gn-21-29",
@@ -3314,7 +3523,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 21:28; Gn 21:29; Gn 21:30; Gn 22:7; Gn 22:8.\nGn 21:31 (nota del editor) · Gn 26:33 (nota del editor)\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:40",
+        "referencias_biblicas": "Gn 21:28; Gn 21:29; Gn 21:30; Gn 22:7; Gn 22:8.\nGn 21:31 (nota del editor) · Gn 26:33 (nota del editor)\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:40",
         "enlaces_referencias": [
           "genesis/20/index.html#gn-21-28",
           "genesis/20/index.html#gn-21-29",
@@ -3464,8 +3673,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "88ade03cee1e724adcfe8fd98993efce84ceb35d"
     },
     {
       "id": "animales/cuervo",
@@ -3600,8 +3820,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "37beb496c366ace877facbda209354afb4f98d29"
     },
     {
       "id": "animales/encina",
@@ -3617,7 +3848,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 12:6; 13:18; 14:13; 18:1; 35:4,8; Dt 11:30; Jos 19:33; Jue 4:11; 9:6,37; Is 2:13; 6:13; 44:14; Ez 27:6; Os 4:13; Am 2:9; Zac 11:2.\nGn 12:6 · Gn 13:18 · Gn 14:13 · Gn 18:1\nReferencias enlazadas en Génesis 25–50 (2) Despedidas · Gn 35:4, Gn 35:8",
+        "references": "Gn 12:6; 13:18; 14:13; 18:1; 35:4,8; Dt 11:30; Jos 19:33; Jue 4:11; 9:6,37; Is 2:13; 6:13; 44:14; Ez 27:6; Os 4:13; Am 2:9; Zac 11:2.\nGn 12:6 · Gn 13:18 · Gn 14:13 · Gn 18:1\nReferencias enlazadas en Génesis 25–50 (2)\nDespedidas · Gn 35:4, Gn 35:8",
         "reference_links": [
           "genesis/12/index.html#gn-12-6",
           "genesis/12/index.html#gn-13-18",
@@ -3635,7 +3866,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 12:6; 13:18; 14:13; 18:1; 35:4,8; Dt 11:30; Jos 19:33; Jue 4:11; 9:6,37; Is 2:13; 6:13; 44:14; Ez 27:6; Os 4:13; Am 2:9; Zac 11:2.\nGn 12:6 · Gn 13:18 · Gn 14:13 · Gn 18:1\nReferencias enlazadas en Génesis 25–50 (2) Despedidas · Gn 35:4, Gn 35:8",
+        "referencias_biblicas": "Gn 12:6; 13:18; 14:13; 18:1; 35:4,8; Dt 11:30; Jos 19:33; Jue 4:11; 9:6,37; Is 2:13; 6:13; 44:14; Ez 27:6; Os 4:13; Am 2:9; Zac 11:2.\nGn 12:6 · Gn 13:18 · Gn 14:13 · Gn 18:1\nReferencias enlazadas en Génesis 25–50 (2)\nDespedidas · Gn 35:4, Gn 35:8",
         "enlaces_referencias": [
           "genesis/12/index.html#gn-12-6",
           "genesis/12/index.html#gn-13-18",
@@ -3799,8 +4030,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "bf584d3f89bee840a36ea5b8456c982b8f832c7b"
     },
     {
       "id": "animales/ganado-bovino",
@@ -3816,7 +4058,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 12:16; 15:9; 18:7-8; 21:27; 32:5; 41:2-4, 26-27; 47:17; Dt 25:4; Ex 29:10-14; 32:4; Lv 1:3; 1 R 12:28-30.\nGn 15:9 · Gn 18:7 · Gn 18:8\nGn 13:5 · Gn 20:14 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (11) Isaac · Gn 26:14 Luchas · Gn 32:5, Gn 32:7, Gn 32:15 Horror · Gn 34:28 Reencuentro · Gn 45:10, Gn 46:32, Gn 47:1 Quinto · Gn 47:17 Testamento · Gn 49:6 Coda · Gn 50:8",
+        "references": "Gn 12:16; 15:9; 18:7-8; 21:27; 32:5; 41:2-4, 26-27; 47:17; Dt 25:4; Ex 29:10-14; 32:4; Lv 1:3; 1 R 12:28-30.\nGn 15:9 · Gn 18:7 · Gn 18:8\nGn 13:5 · Gn 20:14 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (11)\nIsaac · Gn 26:14\nLuchas · Gn 32:5, Gn 32:7, Gn 32:15\nHorror · Gn 34:28\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nTestamento · Gn 49:6\nCoda · Gn 50:8",
         "reference_links": [
           "genesis/12/index.html#gn-12-16",
           "genesis/20/index.html#gn-21-27",
@@ -3846,7 +4088,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 12:16; 15:9; 18:7-8; 21:27; 32:5; 41:2-4, 26-27; 47:17; Dt 25:4; Ex 29:10-14; 32:4; Lv 1:3; 1 R 12:28-30.\nGn 15:9 · Gn 18:7 · Gn 18:8\nGn 13:5 · Gn 20:14 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (11) Isaac · Gn 26:14 Luchas · Gn 32:5, Gn 32:7, Gn 32:15 Horror · Gn 34:28 Reencuentro · Gn 45:10, Gn 46:32, Gn 47:1 Quinto · Gn 47:17 Testamento · Gn 49:6 Coda · Gn 50:8",
+        "referencias_biblicas": "Gn 12:16; 15:9; 18:7-8; 21:27; 32:5; 41:2-4, 26-27; 47:17; Dt 25:4; Ex 29:10-14; 32:4; Lv 1:3; 1 R 12:28-30.\nGn 15:9 · Gn 18:7 · Gn 18:8\nGn 13:5 · Gn 20:14 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (11)\nIsaac · Gn 26:14\nLuchas · Gn 32:5, Gn 32:7, Gn 32:15\nHorror · Gn 34:28\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nTestamento · Gn 49:6\nCoda · Gn 50:8",
         "enlaces_referencias": [
           "genesis/12/index.html#gn-12-16",
           "genesis/20/index.html#gn-21-27",
@@ -4180,8 +4422,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "e61bb7b438b9a77cee1134e52b6860f8c523f83e"
     },
     {
       "id": "animales/higuera",
@@ -4288,8 +4541,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "2f9fdc666be2ad20e5679ca2997da6e5f7233b0b"
     },
     {
       "id": "animales/lentejas",
@@ -4423,8 +4687,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "afc8efb8a20d3ba58708103ae28e6d797f45437f"
     },
     {
       "id": "animales/leon",
@@ -4440,7 +4715,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 49:9-10; Nm 23:24; 24:9; Dt 33:20,22; Jue 14:5-18; 1 S 17:34-37; 2 S 23:20; 1 R 13:24-28; 19:19-20; Job 4:10-11; Sal 22:13,21; 91:13; 104:21; Pr 28:1; 30:30; Is 11:6-7; Dn 6:16-23; Os 5:14; 11:10; Am 3:4-8; 2 Ti 4:17; 1 P 5:8; Ap 4:7; 5:5.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:9\nGn 49:12 (nota del editor)",
+        "references": "Gn 49:9-10; Nm 23:24; 24:9; Dt 33:20,22; Jue 14:5-18; 1 S 17:34-37; 2 S 23:20; 1 R 13:24-28; 19:19-20; Job 4:10-11; Sal 22:13,21; 91:13; 104:21; Pr 28:1; 30:30; Is 11:6-7; Dn 6:16-23; Os 5:14; 11:10; Am 3:4-8; 2 Ti 4:17; 1 P 5:8; Ap 4:7; 5:5.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:9\nGn 49:12 (nota del editor)",
         "reference_links": [
           "genesis/47-27/index.html#gn-49-9",
           "genesis/47-27/index.html#gn-49-12"
@@ -4452,7 +4727,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 49:9-10; Nm 23:24; 24:9; Dt 33:20,22; Jue 14:5-18; 1 S 17:34-37; 2 S 23:20; 1 R 13:24-28; 19:19-20; Job 4:10-11; Sal 22:13,21; 91:13; 104:21; Pr 28:1; 30:30; Is 11:6-7; Dn 6:16-23; Os 5:14; 11:10; Am 3:4-8; 2 Ti 4:17; 1 P 5:8; Ap 4:7; 5:5.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:9\nGn 49:12 (nota del editor)",
+        "referencias_biblicas": "Gn 49:9-10; Nm 23:24; 24:9; Dt 33:20,22; Jue 14:5-18; 1 S 17:34-37; 2 S 23:20; 1 R 13:24-28; 19:19-20; Job 4:10-11; Sal 22:13,21; 91:13; 104:21; Pr 28:1; 30:30; Is 11:6-7; Dn 6:16-23; Os 5:14; 11:10; Am 3:4-8; 2 Ti 4:17; 1 P 5:8; Ap 4:7; 5:5.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:9\nGn 49:12 (nota del editor)",
         "enlaces_referencias": [
           "genesis/47-27/index.html#gn-49-9",
           "genesis/47-27/index.html#gn-49-12"
@@ -4564,8 +4839,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "7641c2c36bb996f47d9fa86075ab06fbd768ef7d"
     },
     {
       "id": "animales/lobo",
@@ -4581,7 +4867,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 49:27; Is 11:6; 65:25; Jer 5:6; Ez 22:27; Hab 1:8; Sof 3:3; Mt 7:15; 10:16; Lc 10:3; Jn 10:12; Hch 20:29.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:27",
+        "references": "Gn 49:27; Is 11:6; 65:25; Jer 5:6; Ez 22:27; Hab 1:8; Sof 3:3; Mt 7:15; 10:16; Lc 10:3; Jn 10:12; Hch 20:29.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:27",
         "reference_links": [
           "genesis/47-27/index.html#gn-49-27"
         ],
@@ -4592,7 +4878,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 49:27; Is 11:6; 65:25; Jer 5:6; Ez 22:27; Hab 1:8; Sof 3:3; Mt 7:15; 10:16; Lc 10:3; Jn 10:12; Hch 20:29.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:27",
+        "referencias_biblicas": "Gn 49:27; Is 11:6; 65:25; Jer 5:6; Ez 22:27; Hab 1:8; Sof 3:3; Mt 7:15; 10:16; Lc 10:3; Jn 10:12; Hch 20:29.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:27",
         "enlaces_referencias": [
           "genesis/47-27/index.html#gn-49-27"
         ],
@@ -4680,8 +4966,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "260150e6fabed82122ffb9c055c41ecbb55beb40"
     },
     {
       "id": "animales/mandragora",
@@ -4697,7 +4994,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 30:14-16, 22-23; Cnt 7:13.\nReferencias enlazadas en Génesis 25–50 (3) Nacimiento · Gn 30:14, Gn 30:15, Gn 30:16",
+        "references": "Gn 30:14-16,22-23; Cnt 7:13.\nReferencias enlazadas en Génesis 25–50 (3)\nNacimiento · Gn 30:14, Gn 30:15, Gn 30:16",
         "reference_links": [
           "genesis/29-31/index.html#gn-30-22",
           "genesis/29-31/index.html#gn-30-14",
@@ -4713,7 +5010,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 30:14-16, 22-23; Cnt 7:13.\nReferencias enlazadas en Génesis 25–50 (3) Nacimiento · Gn 30:14, Gn 30:15, Gn 30:16",
+        "referencias_biblicas": "Gn 30:14-16,22-23; Cnt 7:13.\nReferencias enlazadas en Génesis 25–50 (3)\nNacimiento · Gn 30:14, Gn 30:15, Gn 30:16",
         "enlaces_referencias": [
           "genesis/29-31/index.html#gn-30-22",
           "genesis/29-31/index.html#gn-30-14",
@@ -4863,8 +5160,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "07deebbea330ab906ff351d14e05fb7c346e3cbe"
     },
     {
       "id": "animales/matorral",
@@ -4955,8 +5263,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "ba12e12df1326ca6378c45637992819d060c9a71"
     },
     {
       "id": "animales/nefilim",
@@ -5098,8 +5417,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "bd19317fd76c46ba2618d90adb1bc2ba9975eed3"
     },
     {
       "id": "animales/olivo",
@@ -5226,8 +5556,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "75e84aca58b5d76f42a6193abd762f68b61807fe"
     },
     {
       "id": "animales/onagro",
@@ -5331,8 +5672,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "0bbfe5d4b827dfddd7acf32a71d6d6ac4d07e1bd"
     },
     {
       "id": "animales/oveja",
@@ -5348,7 +5700,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 4:2-4; 13:5; 22:13; 29–31; 30:32; 31:19; 38:12; Ex 12:3-5; Sal 23; Is 53:7; Jn 1:29; 10:11.\nGn 4:2 · Gn 12:16 · Gn 13:5 · Gn 15:9 · Gn 20:14 · Gn 21:27 · Gn 21:28 · Gn 21:29 · Gn 21:30 · Gn 22:7 · Gn 22:8 · Gn 22:13 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (28) Isaac · Gn 26:14 Trabajo · Gn 29:2, Gn 29:3, Gn 29:6, Gn 29:7, Gn 29:8, Gn 29:9, Gn 29:10 Salario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:19, Gn 31:38 Luchas · Gn 32:5, Gn 32:7, Gn 32:14, Gn 33:13 Horror · Gn 34:28 Venta · Gn 37:2, Gn 37:12, Gn 37:13 Judá · Gn 38:12, Gn 38:13 Reencuentro · Gn 45:10, Gn 46:32, Gn 47:1 Quinto · Gn 47:17 Coda · Gn 50:8\nGn 4:5 (nota del editor)\nGn 1:29 (nota del editor) · Gn 12:5 (nota del editor) · Gn 46:34 (nota del editor)\nGn 4:4 (referencia contextual: rebaño de Abel).",
+        "references": "Gn 4:2-4; 13:5; 22:13; 29–31; 30:32; 31:19; 38:12; Ex 12:3-5; Sal 23; Is 53:7; Jn 1:29; 10:11.\nGn 4:2 · Gn 12:16 · Gn 13:5 · Gn 15:9 · Gn 20:14 · Gn 21:27 · Gn 21:28 · Gn 21:29 · Gn 21:30 · Gn 22:7 · Gn 22:8 · Gn 22:13 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (28)\nIsaac · Gn 26:14\nTrabajo · Gn 29:2, Gn 29:3, Gn 29:6, Gn 29:7, Gn 29:8, Gn 29:9, Gn 29:10\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:19, Gn 31:38\nLuchas · Gn 32:5, Gn 32:7, Gn 32:14, Gn 33:13\nHorror · Gn 34:28\nVenta · Gn 37:2, Gn 37:12, Gn 37:13\nJudá · Gn 38:12, Gn 38:13\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nCoda · Gn 50:8\nGn 4:5 (nota del editor)\nGn 1:29 (nota del editor) · Gn 12:5 (nota del editor) · Gn 46:34 (nota del editor)\nGn 4:4 (referencia contextual: rebaño de Abel).",
         "reference_links": [
           "genesis/4/index.html#gn-4-2",
           "genesis/12/index.html#gn-12-16",
@@ -5403,7 +5755,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 4:2-4; 13:5; 22:13; 29–31; 30:32; 31:19; 38:12; Ex 12:3-5; Sal 23; Is 53:7; Jn 1:29; 10:11.\nGn 4:2 · Gn 12:16 · Gn 13:5 · Gn 15:9 · Gn 20:14 · Gn 21:27 · Gn 21:28 · Gn 21:29 · Gn 21:30 · Gn 22:7 · Gn 22:8 · Gn 22:13 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (28) Isaac · Gn 26:14 Trabajo · Gn 29:2, Gn 29:3, Gn 29:6, Gn 29:7, Gn 29:8, Gn 29:9, Gn 29:10 Salario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:19, Gn 31:38 Luchas · Gn 32:5, Gn 32:7, Gn 32:14, Gn 33:13 Horror · Gn 34:28 Venta · Gn 37:2, Gn 37:12, Gn 37:13 Judá · Gn 38:12, Gn 38:13 Reencuentro · Gn 45:10, Gn 46:32, Gn 47:1 Quinto · Gn 47:17 Coda · Gn 50:8\nGn 4:5 (nota del editor)\nGn 1:29 (nota del editor) · Gn 12:5 (nota del editor) · Gn 46:34 (nota del editor)\nGn 4:4 (referencia contextual: rebaño de Abel).",
+        "referencias_biblicas": "Gn 4:2-4; 13:5; 22:13; 29–31; 30:32; 31:19; 38:12; Ex 12:3-5; Sal 23; Is 53:7; Jn 1:29; 10:11.\nGn 4:2 · Gn 12:16 · Gn 13:5 · Gn 15:9 · Gn 20:14 · Gn 21:27 · Gn 21:28 · Gn 21:29 · Gn 21:30 · Gn 22:7 · Gn 22:8 · Gn 22:13 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (28)\nIsaac · Gn 26:14\nTrabajo · Gn 29:2, Gn 29:3, Gn 29:6, Gn 29:7, Gn 29:8, Gn 29:9, Gn 29:10\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:19, Gn 31:38\nLuchas · Gn 32:5, Gn 32:7, Gn 32:14, Gn 33:13\nHorror · Gn 34:28\nVenta · Gn 37:2, Gn 37:12, Gn 37:13\nJudá · Gn 38:12, Gn 38:13\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nCoda · Gn 50:8\nGn 4:5 (nota del editor)\nGn 1:29 (nota del editor) · Gn 12:5 (nota del editor) · Gn 46:34 (nota del editor)\nGn 4:4 (referencia contextual: rebaño de Abel).",
         "enlaces_referencias": [
           "genesis/4/index.html#gn-4-2",
           "genesis/12/index.html#gn-12-16",
@@ -6024,8 +6376,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "8a1bffbca2322275f24e56db2b19c39be8bcf353"
     },
     {
       "id": "animales/paloma",
@@ -6191,8 +6554,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "3fd85bf3167872994c427c0b427399ab10794444"
     },
     {
       "id": "animales/palomino",
@@ -6273,8 +6647,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "68c25dcae358ba40729c936940fbaeff8944ce65"
     },
     {
       "id": "animales/platano-oriental",
@@ -6290,7 +6675,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 30:37; Ez 31:8.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "references": "Gn 30:37; Ez 31:8.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "reference_links": [
           "genesis/30-25/index.html#gn-30-37"
         ],
@@ -6302,7 +6687,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 30:37; Ez 31:8.\nReferencias enlazadas en Génesis 25–50 (1) Salario · Gn 30:37",
+        "referencias_biblicas": "Gn 30:37; Ez 31:8.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
         "enlaces_referencias": [
           "genesis/30-25/index.html#gn-30-37"
         ],
@@ -6402,8 +6787,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "f0d927c58a484436eb9055ae9b5397172634df96"
     },
     {
       "id": "animales/querubin",
@@ -6484,8 +6880,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "029161cfa7b501fd3090e3c580bb43a0484ba358"
     },
     {
       "id": "animales/serpiente",
@@ -6638,8 +7045,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "01c28b5e18179a24179fc0f0595773578ae64fb6"
     },
     {
       "id": "animales/serpiente-natural",
@@ -6655,7 +7073,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 1:24; 49:17; Ex 4:3; Nm 21:4-9; 2 R 18:4; Pr 30:19; Is 11:8; Am 5:19; Mt 10:16; Jn 3:14-15.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:17\nGn 3:15 (nota del editor)",
+        "references": "Gn 1:24; 49:17; Ex 4:3; Nm 21:4-9; 2 R 18:4; Pr 30:19; Is 11:8; Am 5:19; Mt 10:16; Jn 3:14-15.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:17\nGn 3:15 (nota del editor)",
         "reference_links": [
           "genesis/1/index.html#gn-1-24",
           "genesis/47-27/index.html#gn-49-17",
@@ -6668,7 +7086,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 1:24; 49:17; Ex 4:3; Nm 21:4-9; 2 R 18:4; Pr 30:19; Is 11:8; Am 5:19; Mt 10:16; Jn 3:14-15.\nReferencias enlazadas en Génesis 25–50 (1) Testamento · Gn 49:17\nGn 3:15 (nota del editor)",
+        "referencias_biblicas": "Gn 1:24; 49:17; Ex 4:3; Nm 21:4-9; 2 R 18:4; Pr 30:19; Is 11:8; Am 5:19; Mt 10:16; Jn 3:14-15.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:17\nGn 3:15 (nota del editor)",
         "enlaces_referencias": [
           "genesis/1/index.html#gn-1-24",
           "genesis/47-27/index.html#gn-49-17",
@@ -6799,8 +7217,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "dc0a4aff719ab475bbe763d60d440f61f9b5bd58"
     },
     {
       "id": "animales/tamarisco",
@@ -6965,8 +7394,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "373c1f7f51a7def2364ba704efa8cb13a9328783"
     },
     {
       "id": "animales/tortola",
@@ -7061,8 +7501,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "49ee786936b5fdd9076a7868bf40f49ea3b6343c"
     },
     {
       "id": "animales/trigo",
@@ -7078,7 +7529,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 30:14; 41:5-7 (espigas de cereal, sin identificación segura del trigo); Ex 9:32; 29:2; 34:22; Dt 8:8; 32:14; Jue 6:11; 15:1; Rt 2:23; 1 S 6:13; 12:17; Sal 81:16; 147:14; Is 28:25; Jer 12:13; Ez 4:9; 27:17; Jl 1:11; Mt 3:12; 13:24-43; Lc 22:31; Jn 12:24; 1 Co 15:35-38; Ap 6:6.\nReferencias enlazadas en Génesis 25–50 (1) Nacimiento · Gn 30:14",
+        "references": "Gn 30:14; 41:5-7 (espigas de cereal, sin identificación segura del trigo); Ex 9:32; 29:2; 34:22; Dt 8:8; 32:14; Jue 6:11; 15:1; Rt 2:23; 1 S 6:13; 12:17; Sal 81:16; 147:14; Is 28:25; Jer 12:13; Ez 4:9; 27:17; Jl 1:11; Mt 3:12; 13:24-43; Lc 22:31; Jn 12:24; 1 Co 15:35-38; Ap 6:6.\nReferencias enlazadas en Génesis 25–50 (1)\nNacimiento · Gn 30:14",
         "reference_links": [
           "genesis/39/index.html#gn-41-5",
           "genesis/29-31/index.html#gn-30-14"
@@ -7093,7 +7544,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 30:14; 41:5-7 (espigas de cereal, sin identificación segura del trigo); Ex 9:32; 29:2; 34:22; Dt 8:8; 32:14; Jue 6:11; 15:1; Rt 2:23; 1 S 6:13; 12:17; Sal 81:16; 147:14; Is 28:25; Jer 12:13; Ez 4:9; 27:17; Jl 1:11; Mt 3:12; 13:24-43; Lc 22:31; Jn 12:24; 1 Co 15:35-38; Ap 6:6.\nReferencias enlazadas en Génesis 25–50 (1) Nacimiento · Gn 30:14",
+        "referencias_biblicas": "Gn 30:14; 41:5-7 (espigas de cereal, sin identificación segura del trigo); Ex 9:32; 29:2; 34:22; Dt 8:8; 32:14; Jue 6:11; 15:1; Rt 2:23; 1 S 6:13; 12:17; Sal 81:16; 147:14; Is 28:25; Jer 12:13; Ez 4:9; 27:17; Jl 1:11; Mt 3:12; 13:24-43; Lc 22:31; Jn 12:24; 1 Co 15:35-38; Ap 6:6.\nReferencias enlazadas en Génesis 25–50 (1)\nNacimiento · Gn 30:14",
         "enlaces_referencias": [
           "genesis/39/index.html#gn-41-5",
           "genesis/29-31/index.html#gn-30-14"
@@ -7236,8 +7687,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "8a6b3269a8bf72ba9c7a19da9686eb4664801293"
     },
     {
       "id": "animales/vaca",
@@ -7253,7 +7715,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Referencias enlazadas en Génesis 25–50 (10) Luchas · Gn 32:15, Gn 33:13 Sueños · Gn 41:2, Gn 41:3, Gn 41:4, Gn 41:18, Gn 41:19, Gn 41:20, Gn 41:26, Gn 41:27",
+        "references": "Referencias enlazadas en Génesis 25–50 (10)\nLuchas · Gn 32:15, Gn 33:13\nSueños · Gn 41:2, Gn 41:3, Gn 41:4, Gn 41:18, Gn 41:19, Gn 41:20, Gn 41:26, Gn 41:27",
         "reference_links": [
           "genesis/32/index.html#gn-32-15",
           "genesis/32/index.html#gn-33-13",
@@ -7271,7 +7733,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Referencias enlazadas en Génesis 25–50 (10) Luchas · Gn 32:15, Gn 33:13 Sueños · Gn 41:2, Gn 41:3, Gn 41:4, Gn 41:18, Gn 41:19, Gn 41:20, Gn 41:26, Gn 41:27",
+        "referencias_biblicas": "Referencias enlazadas en Génesis 25–50 (10)\nLuchas · Gn 32:15, Gn 33:13\nSueños · Gn 41:2, Gn 41:3, Gn 41:4, Gn 41:18, Gn 41:19, Gn 41:20, Gn 41:26, Gn 41:27",
         "enlaces_referencias": [
           "genesis/32/index.html#gn-32-15",
           "genesis/32/index.html#gn-33-13",
@@ -7419,8 +7881,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "45a0a4107e52c4185cda2a8e7015aa0fdb842b31"
     },
     {
       "id": "animales/vid",
@@ -7436,7 +7909,7 @@
         "bibliografia_apoyo": null
       },
       "propuesta_fuente": {
-        "references": "Gn 9:20-21; 40:9-11; 49:11-12; Nm 13:23; Dt 8:8; Is 5:1-7; Jn 15:1-8.\nGn 9:20\nReferencias enlazadas en Génesis 25–50 (4) Sueños · Gn 40:9, Gn 40:10, Gn 40:11 Testamento · Gn 49:11",
+        "references": "Gn 9:20-21; 40:9-11; 49:11-12; Nm 13:23; Dt 8:8; Is 5:1-7; Jn 15:1-8.\nGn 9:20\nReferencias enlazadas en Génesis 25–50 (4)\nSueños · Gn 40:9, Gn 40:10, Gn 40:11\nTestamento · Gn 49:11",
         "reference_links": [
           "genesis/6/index.html#gn-9-20",
           "genesis/39/index.html#gn-40-9",
@@ -7452,7 +7925,7 @@
         ]
       },
       "propuesta_maestro": {
-        "referencias_biblicas": "Gn 9:20-21; 40:9-11; 49:11-12; Nm 13:23; Dt 8:8; Is 5:1-7; Jn 15:1-8.\nGn 9:20\nReferencias enlazadas en Génesis 25–50 (4) Sueños · Gn 40:9, Gn 40:10, Gn 40:11 Testamento · Gn 49:11",
+        "referencias_biblicas": "Gn 9:20-21; 40:9-11; 49:11-12; Nm 13:23; Dt 8:8; Is 5:1-7; Jn 15:1-8.\nGn 9:20\nReferencias enlazadas en Génesis 25–50 (4)\nSueños · Gn 40:9, Gn 40:10, Gn 40:11\nTestamento · Gn 49:11",
         "enlaces_referencias": [
           "genesis/6/index.html#gn-9-20",
           "genesis/39/index.html#gn-40-9",
@@ -7614,8 +8087,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "c96cef67c54a0084f6035e8defe84495c4b379ca"
     },
     {
       "id": "animales/vina",
@@ -7696,8 +8180,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "2cea20ebdba6bfbd66a5f38fc498e70e1c3da237"
     },
     {
       "id": "animales/zarzal",
@@ -7812,8 +8307,19 @@
         "asociaciones": true,
         "fuentes": true,
         "p6": true,
-        "menciones": true
-      }
+        "menciones": true,
+        "html_directo": {
+          "hash": true,
+          "refs": true,
+          "all": true,
+          "bib": true,
+          "p6": true,
+          "texto": true
+        },
+        "anclas": true,
+        "retornos_bibliograficos": true
+      },
+      "sha_html": "f547939094d13bf48e3b6a1e3682ef7051a961b9"
     }
   ],
   "totales": {
@@ -7826,6 +8332,36 @@
     "p6": 112,
     "asociaciones": 112,
     "citas": 102,
-    "fuentes": 47
-  }
+    "fuentes": 47,
+    "anclas_distintas": 185,
+    "escenas": 29,
+    "retornos_bibliograficos": 112,
+    "ajustes_espaciado": 23
+  },
+  "evidencias": [
+    {
+      "archivo": "rsv06b5b-html-01.json",
+      "sha": "0d474b95267b4af6ee1f47895ac5b5649c192a9b"
+    },
+    {
+      "archivo": "rsv06b5b-html-02.json",
+      "sha": "67d729a5d7e4fa2b8db569f0daaf08f02088061f"
+    },
+    {
+      "archivo": "rsv06b5b-html-03.json",
+      "sha": "95eb8854653f3a18ca8dc6c956ee028504e1f0cf"
+    },
+    {
+      "archivo": "rsv06b5b-anclas-01.json",
+      "sha": "a57543923119d122116853332c80aeb166a8e47a"
+    },
+    {
+      "archivo": "rsv06b5b-anclas-02.json",
+      "sha": "dcecc536b3ee54bc6d33ea6f1daad96a1b3042b4"
+    },
+    {
+      "archivo": "rsv06b5b-retornos-bibliograficos.json",
+      "sha": "6aa9eee468c0e83a980ae1b4b3524f5b0d8afc57"
+    }
+  ]
 }
