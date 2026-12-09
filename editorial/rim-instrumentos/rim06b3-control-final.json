@@ -1,0 +1,61 @@
+{
+  "fase": "RIM-06b.3",
+  "fecha": "2026-12-09",
+  "estado": "cerrada_definitivamente",
+  "base": "3ec41329af71e3ac5c8dec32323a1131fb8e23b8",
+  "candidato": "b455b5def0fd9d9bf07c2bcd713ba2ec29d3f050",
+  "aprobadas": [
+    "RIM-06b.3.1",
+    "RIM-06b.3.2",
+    "RIM-06b.3.3",
+    "RIM-06b.3.4"
+  ],
+  "propuestas_pendientes": 0,
+  "metodo": "Relectura independiente antes/después, comparación de todos los registros y campos autorizados, extracción nueva de texto visible HTML sin figuras y comparación con Markdown normalizado, cotejo ordenado de href/etiquetas, conteo de énfasis y encabezados, hashes HTML, modelo aprobado RIM06a y delta Git.",
+  "controles": {
+    "fuente": 598,
+    "modal": 597,
+    "maestro_intacto_por_delta": 598,
+    "ids_y_orden_intactos": true,
+    "registros_fuente_modificados": 3,
+    "registros_modal_modificados": 3,
+    "registros_ajenos_modificados": 0,
+    "campos_exactamente_aprobados": true,
+    "html_hashes_intactos": 3,
+    "fragmentos_html_exactos": 3,
+    "texto_visible_paridad": 3,
+    "enlaces_academicos_paridad": 34,
+    "cursivas_paridad": 39,
+    "negritas_paridad": 11,
+    "encabezados": 21,
+    "figuras_preservadas": 6,
+    "details_P6": 2,
+    "modelos_paridad_fuente_modal_RIM06a": 3,
+    "introducciones_paridad": 3,
+    "caracteres_academicos": [
+      5829,
+      6673,
+      4237
+    ],
+    "caracteres_modal": [
+      315,
+      364,
+      280
+    ],
+    "archivos_operativos_modificados": 2,
+    "archivos_eliminados": 0,
+    "menciones_identidad_referencias_estructuradas_override_BES_intactos": true
+  },
+  "commits": {
+    "fuente": "f09ad7607e72f9461cf3d2fa239f86134808f835",
+    "modal": "40b6483a3b1bed725da432208316daaaad7ff191",
+    "aprobacion": "b455b5def0fd9d9bf07c2bcd713ba2ec29d3f050"
+  },
+  "reservas": [
+    "Sin ejecutar navegador ni generadores; no certifica renderizado ni reproducibilidad.",
+    "Enlaces académicos verificados en paridad de texto y destino; figuras quedan en HTML, no se revalidan licencias ni acceso externo.",
+    "Menciones C RIM06b.4; referencias, bibliografía, relaciones y renderizador RIM06b.5; override RIM06c."
+  ],
+  "siguiente": "RIM-06b.4",
+  "publicacion": false
+}
