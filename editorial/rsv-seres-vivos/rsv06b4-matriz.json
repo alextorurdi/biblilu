@@ -1,6 +1,6 @@
 {
   "fase": "RSV-06b.4",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "aprobada_integrada_y_cerrada",
   "base": "1ac4cefa04218e80b813d118a029b3af05dae804",
   "auditoria_sha": "197ad34637347d52ca21e18a0dac76c01385da05",
   "sha_fuente": "0df09b803f43e71aa7d7858360f309b9e190e48e",
@@ -5778,23 +5778,28 @@
   "propuestas": [
     {
       "id": "RSV-06b.4.1",
-      "accion": "Definir mentions/menciones_registradas como índice de pares ficha–versículo de enlaces certificados en texto BES, no inventario exhaustivo de léxico hebreo ni referencias académicas. Mantener campos existentes, sin añadir estructuras operativas nuevas; conservar trazabilidad y clasificación en matriz editorial. Conservar 161 coincidencias."
+      "accion": "Definir mentions/menciones_registradas como índice de pares ficha–versículo de enlaces certificados en texto BES, no inventario exhaustivo de léxico hebreo ni referencias académicas. Mantener campos existentes, sin añadir estructuras operativas nuevas; conservar trazabilidad y clasificación en matriz editorial. Conservar 161 coincidencias.",
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.4.2",
-      "accion": "Incorporar 45 pares faltantes: 36 léxicos o identificados por hebreo y 9 contextuales enlazados expresamente, según matriz. No crear enlaces nuevos ni cambiar BES."
+      "accion": "Incorporar 45 pares faltantes: 36 léxicos o identificados por hebreo y 9 contextuales enlazados expresamente, según matriz. No crear enlaces nuevos ni cambiar BES.",
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.4.3",
-      "accion": "Retirar exclusivamente 16 pares históricos del índice activo de menciones: 13 permanecen como referencias contextuales certificadas en HTML y matriz; tres corresponden a destinos retirados sin retorno (Aves de rapiña 40:17; Vaca 46:32,47:17). Ganado Bovino 18:7 se conserva: retirada inicial y alta posterior a otro término del mismo versículo. Mantener historial íntegro en matriz y no eliminar referencias académicas."
+      "accion": "Retirar exclusivamente 16 pares históricos del índice activo de menciones: 13 permanecen como referencias contextuales certificadas en HTML y matriz; tres corresponden a destinos retirados sin retorno (Aves de rapiña 40:17; Vaca 46:32,47:17). Ganado Bovino 18:7 se conserva: retirada inicial y alta posterior a otro término del mismo versículo. Mantener historial íntegro en matriz y no eliminar referencias académicas.",
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.4.4",
-      "accion": "Conservar 28 pares de nota y 31 retornos sin entrada exacta (incluidos seis inicios de rango/episodio) como capas independientes; no trasladarlos automáticamente a mentions ni expandir rangos. Mantener 112 P6, 265 retornos y reservas aprobadas."
+      "accion": "Conservar 28 pares de nota y 31 retornos sin entrada exacta (incluidos seis inicios de rango/episodio) como capas independientes; no trasladarlos automáticamente a mentions ni expandir rangos. Mantener 112 P6, 265 retornos y reservas aprobadas.",
+      "estado": "aprobada_2026-12-09"
     },
     {
       "id": "RSV-06b.4.5",
-      "accion": "Sincronizar las listas propuestas en data/entries.json, data/registro_maestro.json y docs/assets/entries.json; 177→206 pares únicos en 46 fichas. Preservar body/text, modal_body y living_modal, otras categorías y cardinalidades; no regenerar, no publicar. Control de paridad con los pares de texto certificados y trazabilidad de 91 eventos. No alterar otros metadatos ni Arena/Rocío en esta etapa."
+      "accion": "Sincronizar las listas propuestas en data/entries.json, data/registro_maestro.json y docs/assets/entries.json; 177→206 pares únicos en 46 fichas. Preservar body/text, modal_body y living_modal, otras categorías y cardinalidades; no regenerar, no publicar. Control de paridad con los pares de texto certificados y trazabilidad de 91 eventos. No alterar otros metadatos ni Arena/Rocío en esta etapa.",
+      "estado": "aprobada_2026-12-09"
     }
   ],
   "limites": [
@@ -5802,5 +5807,9 @@
     "La clasificación léxica indica término explícito en BES o identificación ya aprobada; no certifica taxonomía ni identidad teológica. Se distinguen casos contextuales identificados.",
     "Escenas verificadas por hash frente al candidato certificado RSV-05f. No reejecución del navegador ni de auditoría de anclas.",
     "Cambiar definición operativa de mentions y retirar pares históricos requiere aprobación expresa; conservar trazabilidad y HTML."
-  ]
+  ],
+  "cierre": {
+    "commit": "268401c052656f165a3170c4e79a10ff4ba68ba9",
+    "control": "rsv06b4-control.json"
+  }
 }

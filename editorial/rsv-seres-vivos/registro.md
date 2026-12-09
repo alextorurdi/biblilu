@@ -671,3 +671,11 @@ rsv06b4-inventario.json. 91 eventos históricos de altas/retiradas en RSV-05e, s
 ## RSV-06b.4 — Cotejo integral y propuestas (2026-12-09)
 
 rsv06b4-matriz.json y rsv06b4-propuestas.md. 46 listas, 177 menciones históricas, 206 pares de texto certificados, 28 de nota, 31 retornos contextuales (seis inicios de rango/episodio), 265 retornos totales. 161 coincidencias, 45 altas y 16 retiradas propuestas del índice activo; 13 de estas conservan referencia contextual y tres no tienen retorno certificado. 91 eventos trazados, incluida retirada/alta de Ganado Bovino 18:7. 34 escenas idénticas a RSV-05f y 1533 versículos fuente. Propuestas .1–5 pendientes de aprobación, sin modificación operativa ni publicación. Cotejo documental, no revalidación exhaustiva del hebreo ni pruebas de navegador.
+
+## RSV-06b.4 — Aprobación, integración y cierre definitivo (2026-12-09)
+
+Aprobadas RSV-06b.4.1–5. Integración 268401c052656f165a3170c4e79a10ff4ba68ba9: 177→206 pares de menciones, 161 conservados, 45 altas, 16 retiradas, 19 fichas modificadas en los tres catálogos. 10 controles posteriores satisfactorios, paridad exacta con RSV-05f, 46/46 listas, cardinalidades 598/598/597 y campos no afectados idénticos. Todos los demás blobs intactos; se preservan 28 pares de notas, 31 retornos contextuales, 112 P6, 265 retornos y 91 eventos de trazabilidad. Sin regenerar ni publicar. rsv06b4-control.json.
+
+## RSV-06b.5 — Apertura e inventario preliminar de relaciones y metadatos
+
+rsv06b5-inventario.json. 60 direcciones certificadas, 30 pares recíprocos. Cotejo inicial de relaciones fuente y maestro frente a HTML certificado; distinguir remisiones de relaciones temáticas y cotejar modelo RM/RO. Examinar metadatos estructurados y excepciones Arena/Rocío. Pendientes propuestas individuales, no integración adicional.

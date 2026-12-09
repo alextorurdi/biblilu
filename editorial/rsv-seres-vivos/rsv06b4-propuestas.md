@@ -1,6 +1,6 @@
 # RSV-06b.4 — Cotejo de menciones y propuestas
 
-Base 1ac4cefa04218e80b813d118a029b3af05dae804. Auditoría RSV-05f y 34 escenas idénticas por hash; 1533 versículos BES. Pendiente aprobación.
+Base 1ac4cefa04218e80b813d118a029b3af05dae804. Auditoría RSV-05f y 34 escenas idénticas por hash; 1533 versículos BES. Aprobadas expresamente RSV-06b.4.1–5 el 2026-12-09; integración certificada en 268401c052656f165a3170c4e79a10ff4ba68ba9.
 
 {
   "fichas": 46,
@@ -72,7 +72,7 @@ Base 1ac4cefa04218e80b813d118a029b3af05dae804. Auditoría RSV-05f y 34 escenas i
 | Vaca | 12 | 10 | 0 | 2 | 10 |
 | Viña | 0 | 0 | 1 | 0 | 1 |
 
-## Propuestas
+## Propuestas aprobadas
 
 ### RSV-06b.4.1
 

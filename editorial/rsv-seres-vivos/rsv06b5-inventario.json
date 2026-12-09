@@ -1,0 +1,1072 @@
+{
+  "fase": "RSV-06b.5",
+  "estado": "abierta_inventario_preliminar_relaciones_metadatos",
+  "base": "268401c052656f165a3170c4e79a10ff4ba68ba9",
+  "totales": {
+    "direcciones_certificadas": 60,
+    "salientes_RSV": 49,
+    "entrantes_externas": 11,
+    "pares_reciprocos": 30,
+    "fuente_faltantes": 44,
+    "maestro_faltantes": 40,
+    "fuente_adicionales": 0,
+    "maestro_adicionales": 0
+  },
+  "filas": [
+    {
+      "id": "animales/alamo",
+      "nombre": "Álamo",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/almendro",
+      "nombre": "Almendro",
+      "relaciones_certificadas": [
+        "animales/almendra"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/almendra"
+      ],
+      "faltantes_maestro": [
+        "animales/almendra"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "nombre": "Ángel de Jehová",
+      "relaciones_certificadas": [
+        "animales/angeles"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/angeles"
+      ],
+      "faltantes_maestro": [
+        "animales/angeles"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/angeles",
+      "nombre": "Ángeles",
+      "relaciones_certificadas": [
+        "animales/angel-de-jehova",
+        "animales/querubin"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/angel-de-jehova",
+        "animales/querubin"
+      ],
+      "faltantes_maestro": [
+        "animales/angel-de-jehova",
+        "animales/querubin"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "nombre": "Árbol de la Vida",
+      "relaciones_certificadas": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/querubin",
+        "objetos/espada-encendida"
+      ],
+      "fuente": [
+        "objetos/espada-encendida"
+      ],
+      "maestro": [
+        "objetos/espada-encendida"
+      ],
+      "faltantes_fuente": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/querubin"
+      ],
+      "faltantes_maestro": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/querubin"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "related"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "nombre": "Árbol del Conocimiento del Bien y del Mal",
+      "relaciones_certificadas": [
+        "animales/arbol-de-la-vida",
+        "animales/serpiente"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/arbol-de-la-vida",
+        "animales/serpiente"
+      ],
+      "faltantes_maestro": [
+        "animales/arbol-de-la-vida",
+        "animales/serpiente"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/zarzal",
+      "nombre": "Arbustos",
+      "relaciones_certificadas": [
+        "animales/matorral"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/matorral"
+      ],
+      "faltantes_maestro": [
+        "animales/matorral"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/asno",
+      "nombre": "Asno",
+      "relaciones_certificadas": [
+        "animales/burro",
+        "animales/onagro"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/burro",
+        "animales/onagro"
+      ],
+      "faltantes_maestro": [
+        "animales/burro",
+        "animales/onagro"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/aves-de-rapina",
+      "nombre": "Aves de rapiña",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/caballo",
+      "nombre": "Caballo",
+      "relaciones_certificadas": [
+        "objetos/carro"
+      ],
+      "fuente": [],
+      "maestro": [
+        "objetos/carro"
+      ],
+      "faltantes_fuente": [
+        "objetos/carro"
+      ],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/cabra",
+      "nombre": "Cabra",
+      "relaciones_certificadas": [
+        "materiales/leche",
+        "materiales/sangre"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "materiales/leche",
+        "materiales/sangre"
+      ],
+      "faltantes_maestro": [
+        "materiales/leche",
+        "materiales/sangre"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/camello",
+      "nombre": "Camello",
+      "relaciones_certificadas": [
+        "objetos/abrevadero"
+      ],
+      "fuente": [
+        "objetos/abrevadero"
+      ],
+      "maestro": [
+        "objetos/abrevadero"
+      ],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image",
+        "related"
+      ]
+    },
+    {
+      "id": "animales/cardo",
+      "nombre": "Cardo",
+      "relaciones_certificadas": [
+        "animales/centaurea"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/centaurea"
+      ],
+      "faltantes_maestro": [
+        "animales/centaurea"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/ciervo",
+      "nombre": "Ciervo",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/cuervo",
+      "nombre": "Cuervo",
+      "relaciones_certificadas": [
+        "objetos/arca-de-noe"
+      ],
+      "fuente": [
+        "objetos/arca-de-noe"
+      ],
+      "maestro": [
+        "objetos/arca-de-noe"
+      ],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image",
+        "related"
+      ]
+    },
+    {
+      "id": "animales/encina",
+      "nombre": "Encina",
+      "relaciones_certificadas": [
+        "lugares/encina-de-more"
+      ],
+      "fuente": [],
+      "maestro": [
+        "lugares/encina-de-more"
+      ],
+      "faltantes_fuente": [
+        "lugares/encina-de-more"
+      ],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/centaurea",
+      "nombre": "Espino",
+      "relaciones_certificadas": [
+        "animales/cardo"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/cardo"
+      ],
+      "faltantes_maestro": [
+        "animales/cardo"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/ganado-bovino",
+      "nombre": "Ganado Bovino",
+      "relaciones_certificadas": [
+        "animales/becerro",
+        "animales/vaca"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/becerro",
+        "animales/vaca"
+      ],
+      "faltantes_maestro": [
+        "animales/becerro",
+        "animales/vaca"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/higuera",
+      "nombre": "Higuera",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/lentejas",
+      "nombre": "Lentejas",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/leon",
+      "nombre": "León",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/lobo",
+      "nombre": "Lobo",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/mandragora",
+      "nombre": "Mandrágora",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/nefilim",
+      "nombre": "Nefilim",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/olivo",
+      "nombre": "Olivo",
+      "relaciones_certificadas": [
+        "materiales/aceite"
+      ],
+      "fuente": [],
+      "maestro": [
+        "materiales/aceite"
+      ],
+      "faltantes_fuente": [
+        "materiales/aceite"
+      ],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/onagro",
+      "nombre": "Onagro",
+      "relaciones_certificadas": [
+        "animales/asno",
+        "animales/asno-montes"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/asno",
+        "animales/asno-montes"
+      ],
+      "faltantes_maestro": [
+        "animales/asno",
+        "animales/asno-montes"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/oveja",
+      "nombre": "Oveja",
+      "relaciones_certificadas": [
+        "animales/carnero",
+        "animales/cordero"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/carnero",
+        "animales/cordero"
+      ],
+      "faltantes_maestro": [
+        "animales/carnero",
+        "animales/cordero"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/paloma",
+      "nombre": "Paloma",
+      "relaciones_certificadas": [
+        "animales/palomino",
+        "animales/tortola",
+        "objetos/arca-de-noe"
+      ],
+      "fuente": [
+        "objetos/arca-de-noe"
+      ],
+      "maestro": [
+        "objetos/arca-de-noe"
+      ],
+      "faltantes_fuente": [
+        "animales/palomino",
+        "animales/tortola"
+      ],
+      "faltantes_maestro": [
+        "animales/palomino",
+        "animales/tortola"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image",
+        "related"
+      ]
+    },
+    {
+      "id": "animales/platano-oriental",
+      "nombre": "Plátano oriental",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/querubin",
+      "nombre": "Querubín",
+      "relaciones_certificadas": [
+        "animales/angeles",
+        "animales/arbol-de-la-vida",
+        "objetos/espada-encendida"
+      ],
+      "fuente": [
+        "objetos/espada-encendida"
+      ],
+      "maestro": [
+        "objetos/espada-encendida"
+      ],
+      "faltantes_fuente": [
+        "animales/angeles",
+        "animales/arbol-de-la-vida"
+      ],
+      "faltantes_maestro": [
+        "animales/angeles",
+        "animales/arbol-de-la-vida"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "related"
+      ]
+    },
+    {
+      "id": "animales/serpiente",
+      "nombre": "Serpiente",
+      "relaciones_certificadas": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/serpiente-natural"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/serpiente-natural"
+      ],
+      "faltantes_maestro": [
+        "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "animales/serpiente-natural"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/serpiente-natural",
+      "nombre": "Serpiente",
+      "relaciones_certificadas": [
+        "animales/serpiente"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/serpiente"
+      ],
+      "faltantes_maestro": [
+        "animales/serpiente"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/tamarisco",
+      "nombre": "Tamarisco",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/tortola",
+      "nombre": "Tórtola",
+      "relaciones_certificadas": [
+        "animales/paloma"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/paloma"
+      ],
+      "faltantes_maestro": [
+        "animales/paloma"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/trigo",
+      "nombre": "Trigo",
+      "relaciones_certificadas": [],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [],
+      "faltantes_maestro": [],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/vid",
+      "nombre": "Vid",
+      "relaciones_certificadas": [
+        "animales/vina",
+        "materiales/vino"
+      ],
+      "fuente": [],
+      "maestro": [
+        "materiales/vino"
+      ],
+      "faltantes_fuente": [
+        "animales/vina",
+        "materiales/vino"
+      ],
+      "faltantes_maestro": [
+        "animales/vina"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": [
+        "image"
+      ]
+    },
+    {
+      "id": "animales/almendra",
+      "nombre": "Almendra",
+      "relaciones_certificadas": [
+        "animales/almendro"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/almendro"
+      ],
+      "faltantes_maestro": [
+        "animales/almendro"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/asno-montes",
+      "nombre": "Asno montés",
+      "relaciones_certificadas": [
+        "animales/onagro"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/onagro"
+      ],
+      "faltantes_maestro": [
+        "animales/onagro"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/becerro",
+      "nombre": "Becerro",
+      "relaciones_certificadas": [
+        "animales/ganado-bovino"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/ganado-bovino"
+      ],
+      "faltantes_maestro": [
+        "animales/ganado-bovino"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/burro",
+      "nombre": "Burro",
+      "relaciones_certificadas": [
+        "animales/asno"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/asno"
+      ],
+      "faltantes_maestro": [
+        "animales/asno"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/carnero",
+      "nombre": "Carnero",
+      "relaciones_certificadas": [
+        "animales/oveja"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/oveja"
+      ],
+      "faltantes_maestro": [
+        "animales/oveja"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/cordero",
+      "nombre": "Cordero",
+      "relaciones_certificadas": [
+        "animales/oveja"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/oveja"
+      ],
+      "faltantes_maestro": [
+        "animales/oveja"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/matorral",
+      "nombre": "Matorral",
+      "relaciones_certificadas": [
+        "animales/zarzal"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/zarzal"
+      ],
+      "faltantes_maestro": [
+        "animales/zarzal"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/palomino",
+      "nombre": "Pichón",
+      "relaciones_certificadas": [
+        "animales/paloma"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/paloma"
+      ],
+      "faltantes_maestro": [
+        "animales/paloma"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/vaca",
+      "nombre": "Vaca",
+      "relaciones_certificadas": [
+        "animales/ganado-bovino"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/ganado-bovino"
+      ],
+      "faltantes_maestro": [
+        "animales/ganado-bovino"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    },
+    {
+      "id": "animales/vina",
+      "nombre": "Viña",
+      "relaciones_certificadas": [
+        "animales/vid"
+      ],
+      "fuente": [],
+      "maestro": [],
+      "faltantes_fuente": [
+        "animales/vid"
+      ],
+      "faltantes_maestro": [
+        "animales/vid"
+      ],
+      "adicionales_fuente": [],
+      "adicionales_maestro": [],
+      "metadatos_presentes": []
+    }
+  ],
+  "externas": [
+    {
+      "id": "lugares/encina-de-more",
+      "fuente": [],
+      "maestro": [
+        "animales/encina",
+        "lugares/siquem"
+      ],
+      "certificadas": [
+        "animales/encina"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/aceite",
+      "fuente": [
+        "animales/olivo"
+      ],
+      "maestro": [
+        "animales/olivo"
+      ],
+      "certificadas": [
+        "animales/olivo"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/arena",
+      "fuente": [
+        "animales/trigo",
+        "materiales/polvo"
+      ],
+      "maestro": [
+        "animales/trigo",
+        "materiales/polvo"
+      ],
+      "certificadas": [],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/leche",
+      "fuente": [
+        "animales/cabra",
+        "materiales/miel"
+      ],
+      "maestro": [
+        "animales/cabra",
+        "materiales/miel"
+      ],
+      "certificadas": [
+        "animales/cabra"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/rocio",
+      "fuente": [
+        "materiales/agua",
+        "animales/trigo",
+        "materiales/vino"
+      ],
+      "maestro": [
+        "materiales/agua",
+        "animales/trigo",
+        "materiales/vino"
+      ],
+      "certificadas": [],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/sangre",
+      "fuente": [
+        "objetos/tunica",
+        "animales/cabra",
+        "objetos/altar",
+        "materiales/vino"
+      ],
+      "maestro": [
+        "objetos/tunica",
+        "animales/cabra",
+        "objetos/altar",
+        "materiales/vino"
+      ],
+      "certificadas": [
+        "animales/cabra"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "materiales/vino",
+      "fuente": [
+        "animales/vid",
+        "materiales/rocio",
+        "materiales/sangre"
+      ],
+      "maestro": [
+        "animales/vid",
+        "materiales/rocio",
+        "materiales/sangre"
+      ],
+      "certificadas": [
+        "animales/vid"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "objetos/abrevadero",
+      "fuente": [
+        "objetos/pozo",
+        "materiales/agua",
+        "animales/camello"
+      ],
+      "maestro": [
+        "objetos/pozo",
+        "materiales/agua",
+        "animales/camello"
+      ],
+      "certificadas": [
+        "animales/camello"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "fuente": [
+        "materiales/gofer",
+        "materiales/brea",
+        "onomastico/noe",
+        "onomastico/sem",
+        "onomastico/cam",
+        "onomastico/jafet",
+        "objetos/arco-iris",
+        "objetos/puerta",
+        "materiales/madera",
+        "animales/cuervo",
+        "animales/paloma",
+        "medidas/codo"
+      ],
+      "maestro": [
+        "materiales/gofer",
+        "materiales/brea",
+        "onomastico/noe",
+        "onomastico/sem",
+        "onomastico/cam",
+        "onomastico/jafet",
+        "objetos/arco-iris",
+        "objetos/puerta",
+        "materiales/madera",
+        "animales/cuervo",
+        "animales/paloma",
+        "medidas/codo"
+      ],
+      "certificadas": [
+        "animales/cuervo",
+        "animales/paloma"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "objetos/carro",
+      "fuente": [
+        "animales/caballo"
+      ],
+      "maestro": [
+        "animales/caballo"
+      ],
+      "certificadas": [
+        "animales/caballo"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    },
+    {
+      "id": "objetos/espada-encendida",
+      "fuente": [
+        "onomastico/adan",
+        "onomastico/eva",
+        "animales/querubin",
+        "animales/arbol-de-la-vida",
+        "lugares/eden",
+        "objetos/espada"
+      ],
+      "maestro": [
+        "onomastico/adan",
+        "onomastico/eva",
+        "animales/querubin",
+        "animales/arbol-de-la-vida",
+        "lugares/eden",
+        "objetos/espada"
+      ],
+      "certificadas": [
+        "animales/arbol-de-la-vida",
+        "animales/querubin"
+      ],
+      "nota": "Examinar solo relaciones con Seres Vivos; no tocar otras relaciones."
+    }
+  ],
+  "pendientes": [
+    "Cotejo individual de relaciones, incluida distinción de remisiones y relaciones temáticas según RM/RO.",
+    "Cotejar referencias, enlaces y bibliografía con HTML y modelos RM/RO.",
+    "Examinar cambios autorizados Arena/Rocío y preservar otras categorías.",
+    "Propuestas para aprobación antes de modificar datos."
+  ]
+}
