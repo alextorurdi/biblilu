@@ -165,3 +165,7 @@ El editor aprueba expresamente los resultados de rim05a-inventario.json. Cierre 
 ## RIM-05b — Propuestas (2026-12-09)
 
 rim05b-propuestas.md: cinco decisiones para aprobación, recotejo selectivo de metadatos de los 11 registros y tres fichas HTML, normalización APA 7, accesos HALOT/Paz/Lawergren/Lee/Meyers, asociación Koitabashi→Kinnor (18 previstas), clasificación referencias/menciones, corrección literal nota 192 y relaciones dirigidas. Reservas de acceso y paginación Riley; controles e integración posteriores a autorización; sincronización de cuerpos RIM-06. No se modifican archivos operativos ni main; sin publicación.
+
+## RIM-05b — Aprobación e integración (2026-12-09)
+
+El editor aprueba RIM-05b.1–5. Integración de normalización APA 7, accesos complementarios y retorno Koitabashi–Kinnor, clasificación de referencias, rótulo Tof→Kinnor y corrección de la nota 192 en HTML candidato; fuente editorial de sustitución en rim05b-decisiones.json. Se preservan históricos P4/P6/P8, texto BES y Onomástico. Riley y reservas de acceso pasan a RIM-05c; fuentes estructuradas y reproducibilidad a RIM-06. Pendiente cotejo independiente del commit. Sin publicación.
