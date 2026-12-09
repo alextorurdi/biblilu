@@ -49,3 +49,8 @@ Aprobación expresa HOM-02a.1, HOM-02a.2, HOM-02a.3, HOM-02a.4, HOM-02a.5, HOM-0
 ## HOM-02b.1 — Cotejo de catálogos y modales (2026-12-10)
 
 47 registros fuente y maestro, 46 modales; Amorreo exclusión deliberada. Paridad histórica de 106 menciones; 35 altas, 7 bajas, 134 computables sin duplicados. 9 registros con cambios de listas. Cinco propuestas pendientes: sincronización, remisiones, Hebreos diferenciado, identidad semántica separada de navegación y preservación de contenidos. Campos técnicos preliminares. Sin cambios operativos ni publicación.
+
+
+## HOM-02b.1 — Cierre y apertura HOM-02b.2 (2026-12-10)
+
+Aprobadas las cinco propuestas y aclaración Amorreo: redirección técnica heredada, sin entrada autónoma de índice ni modal, nuevos enlaces a Amorreos. Controles de 47 registros, 134 menciones únicas, 35 altas y 7 bajas satisfactorios. Cierre documental definitivo. HOM-02b.2 abierta con inventario preliminar de referencias y retornos; 15 altas candidatas, 113 retornos no computables existentes. Pendiente cotejo directo de HTML y propuestas finales. Sin cambios operativos.

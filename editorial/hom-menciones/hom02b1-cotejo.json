@@ -1,7 +1,7 @@
 {
   "fase": "HOM-02b.1",
   "fecha": "2026-12-10",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "cerrada_aprobada",
   "base": "62b4a706176035f8ac1c93ce8e10f9276c510af5",
   "fuentes": [
     "data/entries.json",
@@ -43,23 +43,28 @@
   "propuestas": [
     {
       "id": "HOM-02b.1a",
-      "criterio": "Sincronizar listas de menciones de los registros afectados en fuente, maestro y modal existente, con 35 altas y 7 bajas de cómputo; orden capítulo-versículo, conservar evidencia histórica."
+      "criterio": "Sincronizar listas de menciones de los registros afectados en fuente, maestro y modal existente, con 35 altas y 7 bajas de cómputo; orden capítulo-versículo, conservar evidencia histórica.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.1b",
-      "criterio": "Mantener las 47 rutas y 46 modales; Amorreo es redirección histórica deliberadamente excluida, Israel remisión sin cómputo; no crear modales nuevos."
+      "criterio": "Mantener las 47 rutas y 46 modales; Amorreo es redirección histórica deliberadamente excluida, Israel remisión sin cómputo; no crear modales nuevos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.1c",
-      "criterio": "Hebreos conserva seis menciones propias y canonical de navegación hacia Israelitas, que conserva 12; separar identidad semántica y destino; reclasificar Hebreos de variante estricta a remisión relacionada, preservar relación y ruta."
+      "criterio": "Hebreos conserva seis menciones propias y canonical de navegación hacia Israelitas, que conserva 12; separar identidad semántica y destino; reclasificar Hebreos de variante estricta a remisión relacionada, preservar relación y ruta.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.1d",
-      "criterio": "Proponer campos explícitos de identidad y rol semántico separados de canonical/redirect; nombres técnicos provisionales hasta cotejo de generadores HOM-02b.4. No incorporar 554 C como listas de menciones ni automáticamente como retornos."
+      "criterio": "Proponer campos explícitos de identidad y rol semántico separados de canonical/redirect; nombres técnicos provisionales hasta cotejo de generadores HOM-02b.4. No incorporar 554 C como listas de menciones ni automáticamente como retornos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.1e",
-      "criterio": "Preservar títulos, cuerpos, atlas, relaciones y referencias; revisar referencias/retornos en HOM-02b.2, entradas en b.3; integrar cambios operativos en HOM-06."
+      "criterio": "Preservar títulos, cuerpos, atlas, relaciones y referencias; revisar referencias/retornos en HOM-02b.2, entradas en b.3; integrar cambios operativos en HOM-06.",
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -5090,5 +5095,17 @@
     "Las propuestas de campos son diseño preliminar no implantado; referencias, retornos y enlaces se revisarán en subfases siguientes.",
     "No se modifica producción ni matriz aprobada."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-02b.1a",
+      "HOM-02b.1b",
+      "HOM-02b.1c",
+      "HOM-02b.1d",
+      "HOM-02b.1e"
+    ],
+    "literal": "aprobado. el resto de puntos también se aprueban. continúa.",
+    "aclaracion_amorreo": "Conservar URL histórica como redirección técnica; no entrada autónoma de índice ni modal; singular/plural misma identidad; nuevos enlaces a Amorreos; seis menciones exclusivamente en Amorreos."
+  }
 }
