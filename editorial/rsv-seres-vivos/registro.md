@@ -709,3 +709,11 @@ rsv06b-control-final.json (ed7a636b02a75497a04f1bdafcd80c2c12d45d59). Base cierr
 ## RSV-06c — Apertura
 
 rsv06c-plan.json: plan preliminar de inventario, cotejo, propuestas de adaptación y controles de reproducibilidad. No modificaciones adicionales a generadores, ni ejecución sobre candidato certificado. Pendiente diagnóstico y aprobación antes de integración. Pruebas de navegador en RSV-06d.
+
+## RSV-06c.1 — Aprobación y cierre del inventario estático (2026-12-09)
+
+Aprobado por el usuario el inventario [rsv06c1-inventario.json](rsv06c1-inventario.json), commit d5299062d6a4f18fdc212b4e29e47e6003a52eee. Se ratifican los ocho riesgos R1–R8, la comparación RM/RO y la línea base de 989 archivos web (82 modificados, 36 nuevos, cero eliminados respecto de RO). Cierre de RSV-06c.1 exclusivamente en alcance estático; no constituye certificación de reproducibilidad ni autorización para ejecutar regeneradores, cambiar contenido o publicar. La estrategia de reconstrucción aislada se concretará en RSV-06c.3 para aprobación.
+
+## RSV-06c.2 — Apertura
+
+Cotejar tratamiento de body/text/modal_body/living_modal, canonical y remisiones, referencias, bibliografía y relaciones; identificar riesgos de duplicación de enlaces y pérdida P6. Contrastar modelos aprobados RM y RO. Mantener intactos HTML, datos, recursos y BES; no ejecutar regeneradores. Propuestas de adaptación en RSV-06c.3.
