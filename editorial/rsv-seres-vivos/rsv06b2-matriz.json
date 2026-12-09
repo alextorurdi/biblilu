@@ -1,0 +1,2871 @@
+{
+  "fase": "RSV-06b.2",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "954025656869e33ae52de395a5bfc3606d5e7576",
+  "blobs": {
+    "data/entries.json": "f2f849e7edf402c3b0d851b48872f635932ff45a",
+    "data/registro_maestro.json": "1c747f176561a63757ef1a4bd8fa29a74cd87ade",
+    "docs/assets/entries.json": "84bd797c1bd7d2177db42bf2dd49adda131a7d39",
+    "editorial/rsv-seres-vivos/rsv06a-modelo.json": "06fbf1adfefa8955c3067a021df825bae6ae9943"
+  },
+  "totales": {
+    "fichas": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "fuente": 598,
+    "registro": 598,
+    "modales": 597,
+    "nombres_fuente_cambian": 5,
+    "nombres_registro_cambian": 5,
+    "titulos_fuente_cambian": 35,
+    "titulos_registro_cambian": 35,
+    "titulos_fuente_con_asteriscos": 31,
+    "modelos_fuente_ausentes": 46,
+    "modelos_modales_coincidentes": 46,
+    "transliteraciones_fuente_ausentes": 46,
+    "transliteraciones_registro_ausentes": 46,
+    "transliteraciones_no_vacias": 45,
+    "calificadores": 1,
+    "rutas_y_relaciones_remision_correctas": 46
+  },
+  "excepcion_historica": {
+    "id": "tribus/amorreo",
+    "destino": "tribus/amorreos",
+    "evidencia": [
+      "editorial/rt-tribus/rt06-propuestas.md",
+      "docs/apendices/tribus/amorreo/index.html"
+    ],
+    "accion": "Conservar sin nuevo modal"
+  },
+  "propuestas": [
+    {
+      "id": "RSV-06b.2.1",
+      "titulo": "Nombres",
+      "accion": "Aplicar los cinco nombres aprobados a name/nombre; conservar 41 nombres, IDs, rutas y distinción entre las dos Serpientes mediante ID y título. No usar nombre como clave única."
+    },
+    {
+      "id": "RSV-06b.2.2",
+      "titulo": "Títulos y transliteraciones",
+      "accion": "Sincronizar title/titulo con título plano del catálogo aprobado (35 cambios en cada registro, 11 iguales). Incorporar transliteration en fuente y transliteracion en registro (45 valores no vacíos; cadena vacía para Serpiente sobrenatural, cuyo calificador se registra aparte). Conservar el calificador como texto no hebreo; no introducir lemas."
+    },
+    {
+      "id": "RSV-06b.2.3",
+      "titulo": "Modelo estructurado",
+      "accion": "Copiar living_modal aprobado a cada entrada fuente (46), incluida remisión explícita, y derivar modal_body de sus párrafos y texto Ver, siguiendo precedente de Objetos y Materiales. Mantener el modelo como autoridad del resumen; no usar body/text históricos para generar modales. El registro conserva metadatos de identidad y transliteración, no duplica párrafos. No añadir canonical plano ambiguo; living_modal.canonical sigue siendo ID propio, mientras ficha_principal conserva el destino de remisión. No modificar body ni text hasta RSV-06b.3. Catálogo docs/assets/entries.json ya coincide; no reescribir en esta subfase. Actualizar generador en RSV-06c."
+    },
+    {
+      "id": "RSV-06b.2.4",
+      "titulo": "Identidad, remisiones y búsqueda",
+      "accion": "Conservar diez remisiones, ocho destinos, 46 rutas, remisiones entrantes y variantes aprobadas existentes. Los cinco nombres históricos se mantienen como términos de búsqueda, no como variantes léxicas nuevas ni equivalencias taxonómicas (especialmente Centáurea/Espino). Cotejar y normalizar data-search en RSV-06c; no cambiar enlaces ni añadir entradas."
+    },
+    {
+      "id": "RSV-06b.2.5",
+      "titulo": "Control transversal y excepción histórica",
+      "accion": "Mantener 598 registros fuente y maestro y 597 modales; tribus/amorreo es redirección histórica a tribus/amorreos conforme a RT-06, no falta un modal. Preservar demás categorías, menciones, relaciones, referencias, fuentes, imágenes y cuerpos íntegros; conciliación de contenido/menciones/relaciones y Arena/Rocío en subfases posteriores. Comprobar cambios por campo, paridad de modelos, IDs y recuentos, sin publicar."
+    }
+  ],
+  "filas": [
+    {
+      "id": "animales/alamo",
+      "actual": {
+        "fuente": {
+          "nombre": "Álamo",
+          "titulo": "Álamo (liḇneh)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Álamo",
+          "titulo": "Álamo (liḇneh)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Álamo (liḇneh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Álamo",
+          "title": "Álamo (liḇneh)",
+          "transliteration": "liḇneh",
+          "modal_body": "Árbol caducifolio de la familia de las salicáceas (Salicaceae), de crecimiento rápido y frecuente en las proximidades de ríos y terrenos húmedos.\n\nEl álamo blanco (Populus alba) puede alcanzar los 30 metros de altura. Se caracteriza por su corteza blanquecina, su amplia copa y sus hojas de color verde oscuro en la cara superior y blanquecino en la inferior.",
+          "living_modal": {
+            "name": "Álamo",
+            "transliteration": "liḇneh",
+            "qualifier": null,
+            "canonical": "animales/alamo",
+            "paragraphs": [
+              "Árbol caducifolio de la familia de las salicáceas (Salicaceae), de crecimiento rápido y frecuente en las proximidades de ríos y terrenos húmedos.",
+              "El álamo blanco (Populus alba) puede alcanzar los 30 metros de altura. Se caracteriza por su corteza blanquecina, su amplia copa y sus hojas de color verde oscuro en la cara superior y blanquecino en la inferior."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Álamo",
+          "titulo": "Álamo (liḇneh)",
+          "transliteracion": "liḇneh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/alamo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/alamo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/almendra",
+      "actual": {
+        "fuente": {
+          "nombre": "Almendra",
+          "titulo": "Almendra",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Almendra",
+          "titulo": "Almendra",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Almendra (šāqēḏ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Almendra",
+          "title": "Almendra (šāqēḏ)",
+          "transliteration": "šāqēḏ",
+          "modal_body": "Semilla del fruto del almendro, apreciada como alimento. El término hebreo šāqēḏ (שָׁקֵד) puede designar al árbol o su semilla; en Génesis 43:11 aparece en plural, šəqēḏîm, entre los productos que Jacob envió a Egipto (Brown et al., 1906).\n\nVer Almendro.",
+          "living_modal": {
+            "name": "Almendra",
+            "transliteration": "šāqēḏ",
+            "qualifier": null,
+            "canonical": "animales/almendra",
+            "paragraphs": [
+              "Semilla del fruto del almendro, apreciada como alimento. El término hebreo šāqēḏ (שָׁקֵד) puede designar al árbol o su semilla; en Génesis 43:11 aparece en plural, šəqēḏîm, entre los productos que Jacob envió a Egipto (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Almendro",
+              "canonical": "animales/almendro"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Almendra",
+          "titulo": "Almendra (šāqēḏ)",
+          "transliteracion": "šāqēḏ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/almendro",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/almendra/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/almendro",
+      "actual": {
+        "fuente": {
+          "nombre": "Almendro",
+          "titulo": "Almendro (lûz, šāqēḏ)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Almendro",
+          "titulo": "Almendro (lûz, šāqēḏ)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Almendro (lûz, šāqēḏ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Almendro",
+          "title": "Almendro (lûz, šāqēḏ)",
+          "transliteration": "lûz, šāqēḏ",
+          "modal_body": "Árbol caducifolio de la familia de las rosáceas (Rosaceae), caracterizado por sus hojas alargadas y sus flores blancas o rosadas, que aparecen antes que las hojas, generalmente a finales del invierno.\n\nEl almendro (Prunus amygdalus) es originario de Asia occidental y se cultiva desde la Antigüedad en la región mediterránea. Sus frutos contienen una semilla, la almendra, apreciada por su valor alimenticio y su elevado contenido en aceites.",
+          "living_modal": {
+            "name": "Almendro",
+            "transliteration": "lûz, šāqēḏ",
+            "qualifier": null,
+            "canonical": "animales/almendro",
+            "paragraphs": [
+              "Árbol caducifolio de la familia de las rosáceas (Rosaceae), caracterizado por sus hojas alargadas y sus flores blancas o rosadas, que aparecen antes que las hojas, generalmente a finales del invierno.",
+              "El almendro (Prunus amygdalus) es originario de Asia occidental y se cultiva desde la Antigüedad en la región mediterránea. Sus frutos contienen una semilla, la almendra, apreciada por su valor alimenticio y su elevado contenido en aceites."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Almendro",
+          "titulo": "Almendro (lûz, šāqēḏ)",
+          "transliteracion": "lûz, šāqēḏ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/almendro",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/almendra"
+        ],
+        "ruta": "docs/apendices/animales/almendro/index.html",
+        "variantes_aprobadas": [
+          "Almendra",
+          "Almendras"
+        ],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "actual": {
+        "fuente": {
+          "nombre": "Ángel de Jehová",
+          "titulo": "Ángel de Jehová (*malʾaḵ YHWH*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Ángel de Jehová",
+          "titulo": "Ángel de Jehová (*malʾaḵ YHWH*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Ángel de Jehová (malʾaḵ YHWH)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Ángel de Jehová",
+          "title": "Ángel de Jehová (malʾaḵ YHWH)",
+          "transliteration": "malʾaḵ YHWH",
+          "modal_body": "Figura celestial mencionada en numerosos pasajes del Antiguo Testamento, que interviene como mensajero o representante de Dios.\n\nSu identidad es objeto de debate debido a que, en algunas de sus apariciones, habla en primera persona con la autoridad de Jehová y el relato parece identificarlo con Dios mismo. En otros pasajes actúa claramente como un enviado que transmite la voluntad divina.",
+          "living_modal": {
+            "name": "Ángel de Jehová",
+            "transliteration": "malʾaḵ YHWH",
+            "qualifier": null,
+            "canonical": "animales/angel-de-jehova",
+            "paragraphs": [
+              "Figura celestial mencionada en numerosos pasajes del Antiguo Testamento, que interviene como mensajero o representante de Dios.",
+              "Su identidad es objeto de debate debido a que, en algunas de sus apariciones, habla en primera persona con la autoridad de Jehová y el relato parece identificarlo con Dios mismo. En otros pasajes actúa claramente como un enviado que transmite la voluntad divina."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Ángel de Jehová",
+          "titulo": "Ángel de Jehová (malʾaḵ YHWH)",
+          "transliteracion": "malʾaḵ YHWH"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/angel-de-jehova",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/angel-de-jehova/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/angeles",
+      "actual": {
+        "fuente": {
+          "nombre": "Ángeles",
+          "titulo": "Ángeles (*malʾāḵîm*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Ángeles",
+          "titulo": "Ángeles (*malʾāḵîm*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Ángeles (malʾāḵîm)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Ángeles",
+          "title": "Ángeles (malʾāḵîm)",
+          "transliteration": "malʾāḵîm",
+          "modal_body": "Seres celestiales creados por Dios que actúan como mensajeros, servidores y ejecutores de su voluntad.\n\nLa Biblia los presenta como criaturas dotadas de inteligencia y poder, capaces de comunicarse con los seres humanos e intervenir en determinados acontecimientos por mandato divino. Hebreos 1:14 los describe como espíritus ministradores enviados para servir a quienes heredarán la salvación.\n\nAunque su naturaleza es espiritual, en algunos relatos adoptan una apariencia humana, de manera que quienes los reciben no siempre reconocen inmediatamente su identidad.",
+          "living_modal": {
+            "name": "Ángeles",
+            "transliteration": "malʾāḵîm",
+            "qualifier": null,
+            "canonical": "animales/angeles",
+            "paragraphs": [
+              "Seres celestiales creados por Dios que actúan como mensajeros, servidores y ejecutores de su voluntad.",
+              "La Biblia los presenta como criaturas dotadas de inteligencia y poder, capaces de comunicarse con los seres humanos e intervenir en determinados acontecimientos por mandato divino. Hebreos 1:14 los describe como espíritus ministradores enviados para servir a quienes heredarán la salvación.",
+              "Aunque su naturaleza es espiritual, en algunos relatos adoptan una apariencia humana, de manera que quienes los reciben no siempre reconocen inmediatamente su identidad."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Ángeles",
+          "titulo": "Ángeles (malʾāḵîm)",
+          "transliteracion": "malʾāḵîm"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/angeles",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/angeles/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "actual": {
+        "fuente": {
+          "nombre": "Árbol de la Vida",
+          "titulo": "Árbol de la Vida (*ʿēṣ haḥayyîm*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Árbol de la Vida",
+          "titulo": "Árbol de la Vida (*ʿēṣ haḥayyîm*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Árbol de la Vida (ʿēṣ haḥayyîm)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Árbol de la Vida",
+          "title": "Árbol de la Vida (ʿēṣ haḥayyîm)",
+          "transliteration": "ʿēṣ haḥayyîm",
+          "modal_body": "Árbol plantado por Dios en el huerto de Edén, mencionado por primera vez en Génesis 2:9 junto al Árbol del Conocimiento del Bien y del Mal. Su especie y apariencia física no se describen en el texto bíblico.",
+          "living_modal": {
+            "name": "Árbol de la Vida",
+            "transliteration": "ʿēṣ haḥayyîm",
+            "qualifier": null,
+            "canonical": "animales/arbol-de-la-vida",
+            "paragraphs": [
+              "Árbol plantado por Dios en el huerto de Edén, mencionado por primera vez en Génesis 2:9 junto al Árbol del Conocimiento del Bien y del Mal. Su especie y apariencia física no se describen en el texto bíblico."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Árbol de la Vida",
+          "titulo": "Árbol de la Vida (ʿēṣ haḥayyîm)",
+          "transliteracion": "ʿēṣ haḥayyîm"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/arbol-de-la-vida",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/arbol-de-la-vida/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "actual": {
+        "fuente": {
+          "nombre": "Árbol de la Ciencia del Bien y del Mal",
+          "titulo": "Árbol de la Ciencia del Bien y del Mal (*ʿēṣ haddaʿaṯ ṭôḇ wārāʿ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Árbol de la Ciencia del Bien y del Mal",
+          "titulo": "Árbol de la Ciencia del Bien y del Mal (*ʿēṣ haddaʿaṯ ṭôḇ wārāʿ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Árbol del Conocimiento del Bien y del Mal (ʿēṣ haddaʿaṯ ṭôḇ wārāʿ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Árbol del Conocimiento del Bien y del Mal",
+          "title": "Árbol del Conocimiento del Bien y del Mal (ʿēṣ haddaʿaṯ ṭôḇ wārāʿ)",
+          "transliteration": "ʿēṣ haddaʿaṯ ṭôḇ wārāʿ",
+          "modal_body": "Árbol situado por Dios en medio del huerto de Edén, cuyo fruto estaba prohibido al ser humano. Aparece junto al Árbol de la Vida en Génesis 2:9.\n\nSu especie, aspecto físico y naturaleza botánica no se describen en el relato bíblico.",
+          "living_modal": {
+            "name": "Árbol del Conocimiento del Bien y del Mal",
+            "transliteration": "ʿēṣ haddaʿaṯ ṭôḇ wārāʿ",
+            "qualifier": null,
+            "canonical": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+            "paragraphs": [
+              "Árbol situado por Dios en medio del huerto de Edén, cuyo fruto estaba prohibido al ser humano. Aparece junto al Árbol de la Vida en Génesis 2:9.",
+              "Su especie, aspecto físico y naturaleza botánica no se describen en el relato bíblico."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Árbol del Conocimiento del Bien y del Mal",
+          "titulo": "Árbol del Conocimiento del Bien y del Mal (ʿēṣ haddaʿaṯ ṭôḇ wārāʿ)",
+          "transliteracion": "ʿēṣ haddaʿaṯ ṭôḇ wārāʿ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": true,
+        "nombre_registro_cambia": true,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/arbol-de-la-ciencia-del-bien-y-del-mal/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": "Árbol de la Ciencia del Bien y del Mal"
+    },
+    {
+      "id": "animales/zarzal",
+      "actual": {
+        "fuente": {
+          "nombre": "Zarzal",
+          "titulo": "Zarzal (*səḇāḵ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Zarzal",
+          "titulo": "Zarzal (*səḇāḵ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Arbustos (səḇaḵ, śîaḥ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Arbustos",
+          "title": "Arbustos (səḇaḵ, śîaḥ)",
+          "transliteration": "səḇaḵ, śîaḥ",
+          "modal_body": "Denominación de plantas leñosas generalmente ramificadas desde la base, así como de conjuntos densos de arbustos, ramas o vegetación leñosa entrelazada. Los términos bíblicos no identifican una especie vegetal concreta.",
+          "living_modal": {
+            "name": "Arbustos",
+            "transliteration": "səḇaḵ, śîaḥ",
+            "qualifier": null,
+            "canonical": "animales/zarzal",
+            "paragraphs": [
+              "Denominación de plantas leñosas generalmente ramificadas desde la base, así como de conjuntos densos de arbustos, ramas o vegetación leñosa entrelazada. Los términos bíblicos no identifican una especie vegetal concreta."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Arbustos",
+          "titulo": "Arbustos (səḇaḵ, śîaḥ)",
+          "transliteracion": "səḇaḵ, śîaḥ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": true,
+        "nombre_registro_cambia": true,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/zarzal",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/matorral"
+        ],
+        "ruta": "docs/apendices/animales/zarzal/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": "Zarzal"
+    },
+    {
+      "id": "animales/asno",
+      "actual": {
+        "fuente": {
+          "nombre": "Asno",
+          "titulo": "Asno (*ḥămôr*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Asno",
+          "titulo": "Asno (*ḥămôr*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Asno (ḥămôr)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Asno",
+          "title": "Asno (ḥămôr)",
+          "transliteration": "ḥămôr",
+          "modal_body": "Animal doméstico de la familia de los équidos (Equidae), también conocido como burro (Equus africanus asinus). Desciende del asno salvaje africano y fue domesticado hace varios milenios. Su resistencia, capacidad para transportar cargas y adaptación a ambientes áridos lo convirtieron en un animal fundamental para el transporte y la agricultura del antiguo Oriente Próximo.",
+          "living_modal": {
+            "name": "Asno",
+            "transliteration": "ḥămôr",
+            "qualifier": null,
+            "canonical": "animales/asno",
+            "paragraphs": [
+              "Animal doméstico de la familia de los équidos (Equidae), también conocido como burro (Equus africanus asinus). Desciende del asno salvaje africano y fue domesticado hace varios milenios. Su resistencia, capacidad para transportar cargas y adaptación a ambientes áridos lo convirtieron en un animal fundamental para el transporte y la agricultura del antiguo Oriente Próximo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Asno",
+          "titulo": "Asno (ḥămôr)",
+          "transliteracion": "ḥămôr"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/asno",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/burro"
+        ],
+        "ruta": "docs/apendices/animales/asno/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/asno-montes",
+      "actual": {
+        "fuente": {
+          "nombre": "Asno montés",
+          "titulo": "Asno montés (*pereʾ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Asno montés",
+          "titulo": "Asno montés (*pereʾ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Asno montés (pereʾ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Asno montés",
+          "title": "Asno montés (pereʾ)",
+          "transliteration": "pereʾ",
+          "modal_body": "Denominación genérica del asno salvaje. El término hebreo pereʾ (פֶּרֶא) significa «asno salvaje» (Brown et al., 1906). En el contexto bíblico se relaciona habitualmente con el onagro asiático, aunque el término no determina por sí solo la especie.\n\nVer Onagro.",
+          "living_modal": {
+            "name": "Asno montés",
+            "transliteration": "pereʾ",
+            "qualifier": null,
+            "canonical": "animales/asno-montes",
+            "paragraphs": [
+              "Denominación genérica del asno salvaje. El término hebreo pereʾ (פֶּרֶא) significa «asno salvaje» (Brown et al., 1906). En el contexto bíblico se relaciona habitualmente con el onagro asiático, aunque el término no determina por sí solo la especie."
+            ],
+            "referral": {
+              "name": "Onagro",
+              "canonical": "animales/onagro"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Asno montés",
+          "titulo": "Asno montés (pereʾ)",
+          "transliteracion": "pereʾ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/onagro",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/asno-montes/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/aves-de-rapina",
+      "actual": {
+        "fuente": {
+          "nombre": "Aves de rapiña",
+          "titulo": "Aves de rapiña (*ʿayiṭ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Aves de rapiña",
+          "titulo": "Aves de rapiña (*ʿayiṭ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Aves de rapiña (ʿayiṭ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Aves de rapiña",
+          "title": "Aves de rapiña (ʿayiṭ)",
+          "transliteration": "ʿayiṭ",
+          "modal_body": "Grupo de aves carnívoras adaptadas para capturar presas o alimentarse de carroña. Muchas poseen picos curvados y garras poderosas.\n\nEntre ellas se encuentran águilas, halcones, buitres y búhos, aunque estos animales pertenecen a diferentes grupos zoológicos.\n\nLas aves de rapiña habitan una gran variedad de ambientes, desde regiones montañosas y boscosas hasta llanuras y desiertos.",
+          "living_modal": {
+            "name": "Aves de rapiña",
+            "transliteration": "ʿayiṭ",
+            "qualifier": null,
+            "canonical": "animales/aves-de-rapina",
+            "paragraphs": [
+              "Grupo de aves carnívoras adaptadas para capturar presas o alimentarse de carroña. Muchas poseen picos curvados y garras poderosas.",
+              "Entre ellas se encuentran águilas, halcones, buitres y búhos, aunque estos animales pertenecen a diferentes grupos zoológicos.",
+              "Las aves de rapiña habitan una gran variedad de ambientes, desde regiones montañosas y boscosas hasta llanuras y desiertos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Aves de rapiña",
+          "titulo": "Aves de rapiña (ʿayiṭ)",
+          "transliteracion": "ʿayiṭ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/aves-de-rapina",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/aves-de-rapina/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/becerro",
+      "actual": {
+        "fuente": {
+          "nombre": "Becerro",
+          "titulo": "Becerro (*ʿēḡel*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Becerro",
+          "titulo": "Becerro (*ʿēḡel*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Becerro (ʿēḡel)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Becerro",
+          "title": "Becerro (ʿēḡel)",
+          "transliteration": "ʿēḡel",
+          "modal_body": "Cría del ganado bovino, también llamada ternero. El hebreo ʿēḡel (עֵגֶל) designa al becerro, mientras que su forma femenina, ʿeḡlāh (עֶגְלָה), designa a la novilla, como la mencionada en Génesis 15:9 (Brown et al., 1906).\n\nVer Ganado Bovino.",
+          "living_modal": {
+            "name": "Becerro",
+            "transliteration": "ʿēḡel",
+            "qualifier": null,
+            "canonical": "animales/becerro",
+            "paragraphs": [
+              "Cría del ganado bovino, también llamada ternero. El hebreo ʿēḡel (עֵגֶל) designa al becerro, mientras que su forma femenina, ʿeḡlāh (עֶגְלָה), designa a la novilla, como la mencionada en Génesis 15:9 (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Ganado Bovino",
+              "canonical": "animales/ganado-bovino"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Becerro",
+          "titulo": "Becerro (ʿēḡel)",
+          "transliteracion": "ʿēḡel"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/ganado-bovino",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/becerro/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/burro",
+      "actual": {
+        "fuente": {
+          "nombre": "Burro",
+          "titulo": "Burro (*ḥămôr*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Burro",
+          "titulo": "Burro (*ḥămôr*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Burro (ḥămôr)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Burro",
+          "title": "Burro (ḥămôr)",
+          "transliteration": "ḥămôr",
+          "modal_body": "Otro nombre del asno doméstico.\n\nVer Asno.",
+          "living_modal": {
+            "name": "Burro",
+            "transliteration": "ḥămôr",
+            "qualifier": null,
+            "canonical": "animales/burro",
+            "paragraphs": [
+              "Otro nombre del asno doméstico."
+            ],
+            "referral": {
+              "name": "Asno",
+              "canonical": "animales/asno"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Burro",
+          "titulo": "Burro (ḥămôr)",
+          "transliteracion": "ḥămôr"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/asno",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/burro/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/caballo",
+      "actual": {
+        "fuente": {
+          "nombre": "Caballo",
+          "titulo": "Caballo (sûs)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Caballo",
+          "titulo": "Caballo (sûs)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Caballo (sûs)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Caballo",
+          "title": "Caballo (sûs)",
+          "transliteration": "sûs",
+          "modal_body": "Mamífero herbívoro de la familia de los équidos (Equidae), caracterizado por sus largas extremidades, su crin y su capacidad para desplazarse a gran velocidad.\n\nEl caballo doméstico (Equus ferus caballus) ha sido utilizado desde la Antigüedad como medio de transporte y animal de tiro, adquiriendo especial importancia en las actividades militares del antiguo Oriente Próximo.",
+          "living_modal": {
+            "name": "Caballo",
+            "transliteration": "sûs",
+            "qualifier": null,
+            "canonical": "animales/caballo",
+            "paragraphs": [
+              "Mamífero herbívoro de la familia de los équidos (Equidae), caracterizado por sus largas extremidades, su crin y su capacidad para desplazarse a gran velocidad.",
+              "El caballo doméstico (Equus ferus caballus) ha sido utilizado desde la Antigüedad como medio de transporte y animal de tiro, adquiriendo especial importancia en las actividades militares del antiguo Oriente Próximo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Caballo",
+          "titulo": "Caballo (sûs)",
+          "transliteracion": "sûs"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/caballo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/caballo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/cabra",
+      "actual": {
+        "fuente": {
+          "nombre": "Cabra",
+          "titulo": "Cabra (*ʿēz*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Cabra",
+          "titulo": "Cabra (*ʿēz*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Cabra (ʿēz)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Cabra",
+          "title": "Cabra (ʿēz)",
+          "transliteration": "ʿēz",
+          "modal_body": "Mamífero doméstico del género Capra, común en el antiguo Oriente Próximo y especialmente adaptado a terrenos secos, montañosos y escarpados.\n\nSu leche, carne, pieles y pelo fueron recursos importantes para la economía y la vida cotidiana de las poblaciones pastoriles.",
+          "living_modal": {
+            "name": "Cabra",
+            "transliteration": "ʿēz",
+            "qualifier": null,
+            "canonical": "animales/cabra",
+            "paragraphs": [
+              "Mamífero doméstico del género Capra, común en el antiguo Oriente Próximo y especialmente adaptado a terrenos secos, montañosos y escarpados.",
+              "Su leche, carne, pieles y pelo fueron recursos importantes para la economía y la vida cotidiana de las poblaciones pastoriles."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Cabra",
+          "titulo": "Cabra (ʿēz)",
+          "transliteracion": "ʿēz"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/cabra",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/cabra/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/camello",
+      "actual": {
+        "fuente": {
+          "nombre": "Camello",
+          "titulo": "Camello (*gāmāl*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Camello",
+          "titulo": "Camello (*gāmāl*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Camello (gāmāl)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Camello",
+          "title": "Camello (gāmāl)",
+          "transliteration": "gāmāl",
+          "modal_body": "Mamífero de la familia de los camélidos (Camelidae), adaptado a vivir en regiones áridas y desérticas. Se caracteriza por su resistencia, su capacidad para transportar cargas pesadas y sus adaptaciones fisiológicas para soportar largos periodos con disponibilidad limitada de agua.\n\nHa desempeñado un papel importante en el comercio y el transporte del antiguo Oriente Próximo, especialmente en las rutas que comunicaban Arabia, Mesopotamia, Egipto y el Mediterráneo.",
+          "living_modal": {
+            "name": "Camello",
+            "transliteration": "gāmāl",
+            "qualifier": null,
+            "canonical": "animales/camello",
+            "paragraphs": [
+              "Mamífero de la familia de los camélidos (Camelidae), adaptado a vivir en regiones áridas y desérticas. Se caracteriza por su resistencia, su capacidad para transportar cargas pesadas y sus adaptaciones fisiológicas para soportar largos periodos con disponibilidad limitada de agua.",
+              "Ha desempeñado un papel importante en el comercio y el transporte del antiguo Oriente Próximo, especialmente en las rutas que comunicaban Arabia, Mesopotamia, Egipto y el Mediterráneo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Camello",
+          "titulo": "Camello (gāmāl)",
+          "transliteracion": "gāmāl"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/camello",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/camello/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/cardo",
+      "actual": {
+        "fuente": {
+          "nombre": "Cardo",
+          "titulo": "Cardo (*dardar*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Cardo",
+          "titulo": "Cardo (*dardar*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Cardo (dardar)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Cardo",
+          "title": "Cardo (dardar)",
+          "transliteration": "dardar",
+          "modal_body": "Planta herbácea espinosa de la familia de las asteráceas (Asteraceae). Los cardos suelen presentar tallos y hojas provistos de espinas y flores agrupadas en capítulos.\n\nSe desarrollan en terrenos abiertos, caminos, cultivos abandonados y otros ambientes mediterráneos y áridos.",
+          "living_modal": {
+            "name": "Cardo",
+            "transliteration": "dardar",
+            "qualifier": null,
+            "canonical": "animales/cardo",
+            "paragraphs": [
+              "Planta herbácea espinosa de la familia de las asteráceas (Asteraceae). Los cardos suelen presentar tallos y hojas provistos de espinas y flores agrupadas en capítulos.",
+              "Se desarrollan en terrenos abiertos, caminos, cultivos abandonados y otros ambientes mediterráneos y áridos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Cardo",
+          "titulo": "Cardo (dardar)",
+          "transliteracion": "dardar"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/cardo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/cardo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/carnero",
+      "actual": {
+        "fuente": {
+          "nombre": "Carnero",
+          "titulo": "Carnero (ayil)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Carnero",
+          "titulo": "Carnero (ayil)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Carnero (ʾayil)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Carnero",
+          "title": "Carnero (ʾayil)",
+          "transliteration": "ʾayil",
+          "modal_body": "Macho adulto de la oveja. El hebreo ʾayil (אַיִל) designa al carnero, por ejemplo el ofrecido en lugar de Isaac (Gn 22:13) (Brown et al., 1906).\n\nVer Oveja.",
+          "living_modal": {
+            "name": "Carnero",
+            "transliteration": "ʾayil",
+            "qualifier": null,
+            "canonical": "animales/carnero",
+            "paragraphs": [
+              "Macho adulto de la oveja. El hebreo ʾayil (אַיִל) designa al carnero, por ejemplo el ofrecido en lugar de Isaac (Gn 22:13) (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Oveja",
+              "canonical": "animales/oveja"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Carnero",
+          "titulo": "Carnero (ʾayil)",
+          "transliteracion": "ʾayil"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/oveja",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/carnero/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/ciervo",
+      "actual": {
+        "fuente": {
+          "nombre": "Ciervo",
+          "titulo": "Ciervo (ʾayyāl, ʾayyālāh)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Ciervo",
+          "titulo": "Ciervo (ʾayyāl, ʾayyālāh)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Ciervo (ʾayyāl, ʾayyālāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Ciervo",
+          "title": "Ciervo (ʾayyāl, ʾayyālāh)",
+          "transliteration": "ʾayyāl, ʾayyālāh",
+          "modal_body": "Mamífero herbívoro rumiante de la familia de los cérvidos (Cervidae), caracterizado por sus extremidades largas, su agilidad y la presencia de astas en los machos, que se renuevan periódicamente.\n\nEn el antiguo Oriente Próximo habitaban diversas especies de cérvidos, principalmente en regiones boscosas y montañosas. Constituían una fuente de alimento y eran objeto de caza.",
+          "living_modal": {
+            "name": "Ciervo",
+            "transliteration": "ʾayyāl, ʾayyālāh",
+            "qualifier": null,
+            "canonical": "animales/ciervo",
+            "paragraphs": [
+              "Mamífero herbívoro rumiante de la familia de los cérvidos (Cervidae), caracterizado por sus extremidades largas, su agilidad y la presencia de astas en los machos, que se renuevan periódicamente.",
+              "En el antiguo Oriente Próximo habitaban diversas especies de cérvidos, principalmente en regiones boscosas y montañosas. Constituían una fuente de alimento y eran objeto de caza."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Ciervo",
+          "titulo": "Ciervo (ʾayyāl, ʾayyālāh)",
+          "transliteracion": "ʾayyāl, ʾayyālāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/ciervo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/ciervo/index.html",
+        "variantes_aprobadas": [
+          "Cierva"
+        ],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/cordero",
+      "actual": {
+        "fuente": {
+          "nombre": "Cordero",
+          "titulo": "Cordero (*śeh*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Cordero",
+          "titulo": "Cordero (*śeh*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Cordero (śeh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Cordero",
+          "title": "Cordero (śeh)",
+          "transliteration": "śeh",
+          "modal_body": "Cría de la oveja. El hebreo śeh (שֶׂה) puede designar un individuo del rebaño de ovejas o cabras, no necesariamente un cordero (Brown et al., 1906).\n\nEn Génesis 21:28–30 se utiliza la forma femenina kiḇśāh (כִּבְשָׂה), que designa a una cordera (Brown et al., 1906).\n\nLa forma keśeḇ (כֶּשֶׂב), variante de keḇeś, designa un cordero. Su plural kəśāḇîm aparece en Génesis 30:32–35 y 30:40; en este último versículo BES lo traduce como «crías» (Brown et al., 1906).\n\nVer Oveja.",
+          "living_modal": {
+            "name": "Cordero",
+            "transliteration": "śeh",
+            "qualifier": null,
+            "canonical": "animales/cordero",
+            "paragraphs": [
+              "Cría de la oveja. El hebreo śeh (שֶׂה) puede designar un individuo del rebaño de ovejas o cabras, no necesariamente un cordero (Brown et al., 1906).",
+              "En Génesis 21:28–30 se utiliza la forma femenina kiḇśāh (כִּבְשָׂה), que designa a una cordera (Brown et al., 1906).",
+              "La forma keśeḇ (כֶּשֶׂב), variante de keḇeś, designa un cordero. Su plural kəśāḇîm aparece en Génesis 30:32–35 y 30:40; en este último versículo BES lo traduce como «crías» (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Oveja",
+              "canonical": "animales/oveja"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Cordero",
+          "titulo": "Cordero (śeh)",
+          "transliteracion": "śeh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/oveja",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/cordero/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/cuervo",
+      "actual": {
+        "fuente": {
+          "nombre": "Cuervo",
+          "titulo": "Cuervo (*ʿōrēḇ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Cuervo",
+          "titulo": "Cuervo (*ʿōrēḇ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Cuervo (ʿōrēḇ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Cuervo",
+          "title": "Cuervo (ʿōrēḇ)",
+          "transliteration": "ʿōrēḇ",
+          "modal_body": "Ave de la familia de los córvidos (Corvidae), caracterizada por su plumaje generalmente negro, su inteligencia y su capacidad de adaptarse a hábitats muy diversos.\n\nLos cuervos están ampliamente distribuidos por el mundo, incluidas las regiones áridas del Oriente Próximo. Algunas especies anidan en acantilados y riscos, y poseen una alimentación oportunista que puede incluir carroña.",
+          "living_modal": {
+            "name": "Cuervo",
+            "transliteration": "ʿōrēḇ",
+            "qualifier": null,
+            "canonical": "animales/cuervo",
+            "paragraphs": [
+              "Ave de la familia de los córvidos (Corvidae), caracterizada por su plumaje generalmente negro, su inteligencia y su capacidad de adaptarse a hábitats muy diversos.",
+              "Los cuervos están ampliamente distribuidos por el mundo, incluidas las regiones áridas del Oriente Próximo. Algunas especies anidan en acantilados y riscos, y poseen una alimentación oportunista que puede incluir carroña."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Cuervo",
+          "titulo": "Cuervo (ʿōrēḇ)",
+          "transliteracion": "ʿōrēḇ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/cuervo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/cuervo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/encina",
+      "actual": {
+        "fuente": {
+          "nombre": "Encina",
+          "titulo": "Encina (ʾallôn, ʾēlôn)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Encina",
+          "titulo": "Encina (ʾallôn, ʾēlôn)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Encina (ʾallôn, ʾēlôn)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Encina",
+          "title": "Encina (ʾallôn, ʾēlôn)",
+          "transliteration": "ʾallôn, ʾēlôn",
+          "modal_body": "Árbol de la familia de las fagáceas (Fagaceae), perteneciente al género Quercus, caracterizado por su madera resistente, su copa frondosa y sus frutos, las bellotas.\n\nEn el antiguo Oriente Próximo existían diversas especies de este género, tanto de hoja perenne como caducifolias. Eran especialmente abundantes en las regiones montañosas y proporcionaban madera, combustible y sombra.",
+          "living_modal": {
+            "name": "Encina",
+            "transliteration": "ʾallôn, ʾēlôn",
+            "qualifier": null,
+            "canonical": "animales/encina",
+            "paragraphs": [
+              "Árbol de la familia de las fagáceas (Fagaceae), perteneciente al género Quercus, caracterizado por su madera resistente, su copa frondosa y sus frutos, las bellotas.",
+              "En el antiguo Oriente Próximo existían diversas especies de este género, tanto de hoja perenne como caducifolias. Eran especialmente abundantes en las regiones montañosas y proporcionaban madera, combustible y sombra."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Encina",
+          "titulo": "Encina (ʾallôn, ʾēlôn)",
+          "transliteracion": "ʾallôn, ʾēlôn"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/encina",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/encina/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/centaurea",
+      "actual": {
+        "fuente": {
+          "nombre": "Centáurea",
+          "titulo": "Centáurea (*qôts*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Centáurea",
+          "titulo": "Centáurea (*qôts*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Espino (qôṣ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Espino",
+          "title": "Espino (qôṣ)",
+          "transliteration": "qôṣ",
+          "modal_body": "Denominación general de plantas provistas de espinas, pertenecientes a distintos grupos botánicos. Algunas crecen espontáneamente en campos y terrenos alterados.",
+          "living_modal": {
+            "name": "Espino",
+            "transliteration": "qôṣ",
+            "qualifier": null,
+            "canonical": "animales/centaurea",
+            "paragraphs": [
+              "Denominación general de plantas provistas de espinas, pertenecientes a distintos grupos botánicos. Algunas crecen espontáneamente en campos y terrenos alterados."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Espino",
+          "titulo": "Espino (qôṣ)",
+          "transliteracion": "qôṣ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": true,
+        "nombre_registro_cambia": true,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/centaurea",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/centaurea/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": "Centáurea"
+    },
+    {
+      "id": "animales/ganado-bovino",
+      "actual": {
+        "fuente": {
+          "nombre": "Ganado Bovino",
+          "titulo": "Ganado Bovino (*bāqār*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Ganado Bovino",
+          "titulo": "Ganado Bovino (*bāqār*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Ganado Bovino (bāqār)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Ganado Bovino",
+          "title": "Ganado Bovino (bāqār)",
+          "transliteration": "bāqār",
+          "modal_body": "Conjunto de bovinos domésticos del género Bos, que incluye vacas, toros, bueyes y terneros.\n\nEl ganado bovino fue fundamental para la vida económica y agrícola del antiguo Oriente Próximo. Proporcionaba leche, carne y cuero, además de utilizarse para transportar cargas y realizar trabajos agrícolas.\n\nLa posesión de grandes rebaños constituía una importante fuente de riqueza y estabilidad para las familias y comunidades.",
+          "living_modal": {
+            "name": "Ganado Bovino",
+            "transliteration": "bāqār",
+            "qualifier": null,
+            "canonical": "animales/ganado-bovino",
+            "paragraphs": [
+              "Conjunto de bovinos domésticos del género Bos, que incluye vacas, toros, bueyes y terneros.",
+              "El ganado bovino fue fundamental para la vida económica y agrícola del antiguo Oriente Próximo. Proporcionaba leche, carne y cuero, además de utilizarse para transportar cargas y realizar trabajos agrícolas.",
+              "La posesión de grandes rebaños constituía una importante fuente de riqueza y estabilidad para las familias y comunidades."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Ganado Bovino",
+          "titulo": "Ganado Bovino (bāqār)",
+          "transliteracion": "bāqār"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/ganado-bovino",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/becerro",
+          "animales/vaca"
+        ],
+        "ruta": "docs/apendices/animales/ganado-bovino/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/higuera",
+      "actual": {
+        "fuente": {
+          "nombre": "Higuera",
+          "titulo": "Higuera (*təʾēnāh*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Higuera",
+          "titulo": "Higuera (*təʾēnāh*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Higuera (təʾēnāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Higuera",
+          "title": "Higuera (təʾēnāh)",
+          "transliteration": "təʾēnāh",
+          "modal_body": "Árbol frutal de la familia de las moráceas (Moraceae), conocido por sus hojas grandes, lobuladas y caducas, y por sus frutos comestibles, los higos.\n\nLa higuera común (Ficus carica) se cultiva desde la Antigüedad en el Mediterráneo y en el antiguo Oriente Próximo.",
+          "living_modal": {
+            "name": "Higuera",
+            "transliteration": "təʾēnāh",
+            "qualifier": null,
+            "canonical": "animales/higuera",
+            "paragraphs": [
+              "Árbol frutal de la familia de las moráceas (Moraceae), conocido por sus hojas grandes, lobuladas y caducas, y por sus frutos comestibles, los higos.",
+              "La higuera común (Ficus carica) se cultiva desde la Antigüedad en el Mediterráneo y en el antiguo Oriente Próximo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Higuera",
+          "titulo": "Higuera (təʾēnāh)",
+          "transliteracion": "təʾēnāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/higuera",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/higuera/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/lentejas",
+      "actual": {
+        "fuente": {
+          "nombre": "Lentejas",
+          "titulo": "Lentejas (*ʿădāšîm*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Lentejas",
+          "titulo": "Lentejas (*ʿădāšîm*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Lentejas (ʿădāšîm)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Lentejas",
+          "title": "Lentejas (ʿădāšîm)",
+          "transliteration": "ʿădāšîm",
+          "modal_body": "Semillas comestibles de una planta leguminosa anual, cultivada desde la Antigüedad en el Oriente Próximo. Su riqueza alimentaria, facilidad de almacenamiento y preparación las convirtieron en un alimento habitual de las comunidades agrícolas y pastoriles.",
+          "living_modal": {
+            "name": "Lentejas",
+            "transliteration": "ʿădāšîm",
+            "qualifier": null,
+            "canonical": "animales/lentejas",
+            "paragraphs": [
+              "Semillas comestibles de una planta leguminosa anual, cultivada desde la Antigüedad en el Oriente Próximo. Su riqueza alimentaria, facilidad de almacenamiento y preparación las convirtieron en un alimento habitual de las comunidades agrícolas y pastoriles."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Lentejas",
+          "titulo": "Lentejas (ʿădāšîm)",
+          "transliteracion": "ʿădāšîm"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/lentejas",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/lentejas/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/leon",
+      "actual": {
+        "fuente": {
+          "nombre": "León",
+          "titulo": "León (ʾaryēh, ʾărî)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "León",
+          "titulo": "León (ʾaryēh, ʾărî)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "León (ʾaryēh, ʾărî)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "León",
+          "title": "León (ʾaryēh, ʾărî)",
+          "transliteration": "ʾaryēh, ʾărî",
+          "modal_body": "Mamífero carnívoro de la familia de los félidos (Felidae), caracterizado por su constitución robusta, sus poderosas mandíbulas y la melena que presentan los machos adultos.\n\nEl león (Panthera leo) habitaba antiguamente amplias regiones de África y Asia occidental, incluido el territorio de Israel. A diferencia de otros grandes felinos, suele vivir en grupos sociales y se alimenta principalmente de grandes mamíferos herbívoros.",
+          "living_modal": {
+            "name": "León",
+            "transliteration": "ʾaryēh, ʾărî",
+            "qualifier": null,
+            "canonical": "animales/leon",
+            "paragraphs": [
+              "Mamífero carnívoro de la familia de los félidos (Felidae), caracterizado por su constitución robusta, sus poderosas mandíbulas y la melena que presentan los machos adultos.",
+              "El león (Panthera leo) habitaba antiguamente amplias regiones de África y Asia occidental, incluido el territorio de Israel. A diferencia de otros grandes felinos, suele vivir en grupos sociales y se alimenta principalmente de grandes mamíferos herbívoros."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "León",
+          "titulo": "León (ʾaryēh, ʾărî)",
+          "transliteracion": "ʾaryēh, ʾărî"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/leon",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/leon/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/lobo",
+      "actual": {
+        "fuente": {
+          "nombre": "Lobo",
+          "titulo": "Lobo (zəʾēḇ)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Lobo",
+          "titulo": "Lobo (zəʾēḇ)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Lobo (zəʾēḇ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Lobo",
+          "title": "Lobo (zəʾēḇ)",
+          "transliteration": "zəʾēḇ",
+          "modal_body": "Mamífero carnívoro de la familia de los cánidos (Canidae), caracterizado por su hocico alargado, sus orejas erguidas y su desarrollado sentido del olfato.\n\nEl lobo (Canis lupus) habitaba amplias regiones de Eurasia, incluido el antiguo Oriente Próximo. Generalmente vive en grupos familiares y se alimenta de otros mamíferos. Su proximidad a los asentamientos humanos y sus ataques al ganado le hicieron ser percibido como una amenaza para las comunidades dedicadas al pastoreo.",
+          "living_modal": {
+            "name": "Lobo",
+            "transliteration": "zəʾēḇ",
+            "qualifier": null,
+            "canonical": "animales/lobo",
+            "paragraphs": [
+              "Mamífero carnívoro de la familia de los cánidos (Canidae), caracterizado por su hocico alargado, sus orejas erguidas y su desarrollado sentido del olfato.",
+              "El lobo (Canis lupus) habitaba amplias regiones de Eurasia, incluido el antiguo Oriente Próximo. Generalmente vive en grupos familiares y se alimenta de otros mamíferos. Su proximidad a los asentamientos humanos y sus ataques al ganado le hicieron ser percibido como una amenaza para las comunidades dedicadas al pastoreo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Lobo",
+          "titulo": "Lobo (zəʾēḇ)",
+          "transliteracion": "zəʾēḇ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/lobo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/lobo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/mandragora",
+      "actual": {
+        "fuente": {
+          "nombre": "Mandrágora",
+          "titulo": "Mandrágora (dûḏāʾîm)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Mandrágora",
+          "titulo": "Mandrágora (dûḏāʾîm)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Mandrágora (dûḏāʾîm)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Mandrágora",
+          "title": "Mandrágora (dûḏāʾîm)",
+          "transliteration": "dûḏāʾîm",
+          "modal_body": "Planta herbácea perenne de la familia de las solanáceas (Solanaceae), caracterizada por sus grandes hojas dispuestas en roseta, sus flores acampanadas, sus frutos redondeados y su gruesa raíz, que en ocasiones presenta una forma semejante a la figura humana.\n\nLa mandrágora (Mandragora officinarum) crece en la región mediterránea y Asia occidental. Desde la Antigüedad se le atribuyeron propiedades medicinales, afrodisíacas y favorecedoras de la fertilidad. Sin embargo, contiene alcaloides tóxicos que pueden provocar graves intoxicaciones.",
+          "living_modal": {
+            "name": "Mandrágora",
+            "transliteration": "dûḏāʾîm",
+            "qualifier": null,
+            "canonical": "animales/mandragora",
+            "paragraphs": [
+              "Planta herbácea perenne de la familia de las solanáceas (Solanaceae), caracterizada por sus grandes hojas dispuestas en roseta, sus flores acampanadas, sus frutos redondeados y su gruesa raíz, que en ocasiones presenta una forma semejante a la figura humana.",
+              "La mandrágora (Mandragora officinarum) crece en la región mediterránea y Asia occidental. Desde la Antigüedad se le atribuyeron propiedades medicinales, afrodisíacas y favorecedoras de la fertilidad. Sin embargo, contiene alcaloides tóxicos que pueden provocar graves intoxicaciones."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Mandrágora",
+          "titulo": "Mandrágora (dûḏāʾîm)",
+          "transliteracion": "dûḏāʾîm"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/mandragora",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/mandragora/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/matorral",
+      "actual": {
+        "fuente": {
+          "nombre": "Matorral",
+          "titulo": "Matorral (sebak)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Matorral",
+          "titulo": "Matorral (sebak)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Matorral (səḇaḵ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Matorral",
+          "title": "Matorral (səḇaḵ)",
+          "transliteration": "səḇaḵ",
+          "modal_body": "Formación de vegetación arbustiva que puede presentar ramas densamente entrelazadas. El término hebreo empleado en Génesis 22:13 describe una espesura, sin identificar una especie botánica concreta (Brown et al., 1906).\n\nVer Arbustos.",
+          "living_modal": {
+            "name": "Matorral",
+            "transliteration": "səḇaḵ",
+            "qualifier": null,
+            "canonical": "animales/matorral",
+            "paragraphs": [
+              "Formación de vegetación arbustiva que puede presentar ramas densamente entrelazadas. El término hebreo empleado en Génesis 22:13 describe una espesura, sin identificar una especie botánica concreta (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Arbustos",
+              "canonical": "animales/zarzal"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Matorral",
+          "titulo": "Matorral (səḇaḵ)",
+          "transliteracion": "səḇaḵ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/zarzal",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/matorral/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/nefilim",
+      "actual": {
+        "fuente": {
+          "nombre": "Nefilim",
+          "titulo": "Nefilim (*nəfîlîm*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Nefilim",
+          "titulo": "Nefilim (*nəfîlîm*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Nefilim (nəfîlîm)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Nefilim",
+          "title": "Nefilim (nəfîlîm)",
+          "transliteration": "nəfîlîm",
+          "modal_body": "Denominación hebrea de los personajes mencionados en Génesis 6:4, descritos en BES 2026 como hombres de gran fuerza y tamaño, en el contexto de los acontecimientos anteriores al Diluvio. Su naturaleza y su relación con los llamados «hijos de Dios» son objeto de diversas interpretaciones.",
+          "living_modal": {
+            "name": "Nefilim",
+            "transliteration": "nəfîlîm",
+            "qualifier": null,
+            "canonical": "animales/nefilim",
+            "paragraphs": [
+              "Denominación hebrea de los personajes mencionados en Génesis 6:4, descritos en BES 2026 como hombres de gran fuerza y tamaño, en el contexto de los acontecimientos anteriores al Diluvio. Su naturaleza y su relación con los llamados «hijos de Dios» son objeto de diversas interpretaciones."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Nefilim",
+          "titulo": "Nefilim (nəfîlîm)",
+          "transliteracion": "nəfîlîm"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/nefilim",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/nefilim/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/olivo",
+      "actual": {
+        "fuente": {
+          "nombre": "Olivo",
+          "titulo": "Olivo (*zayiṯ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Olivo",
+          "titulo": "Olivo (*zayiṯ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Olivo (zayiṯ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Olivo",
+          "title": "Olivo (zayiṯ)",
+          "transliteration": "zayiṯ",
+          "modal_body": "Árbol perenne de la familia de las oleáceas (Oleaceae), conocido por su tronco retorcido y sus hojas alargadas de color verde grisáceo. Sus frutos, las aceitunas, se consumen tras su preparación o se utilizan para obtener aceite de oliva.\n\nEl olivo (Olea europaea) es uno de los cultivos más antiguos e importantes de la región mediterránea. Su aceite ha desempeñado un papel fundamental en la alimentación, la economía y las prácticas religiosas de los pueblos del antiguo Oriente Próximo.",
+          "living_modal": {
+            "name": "Olivo",
+            "transliteration": "zayiṯ",
+            "qualifier": null,
+            "canonical": "animales/olivo",
+            "paragraphs": [
+              "Árbol perenne de la familia de las oleáceas (Oleaceae), conocido por su tronco retorcido y sus hojas alargadas de color verde grisáceo. Sus frutos, las aceitunas, se consumen tras su preparación o se utilizan para obtener aceite de oliva.",
+              "El olivo (Olea europaea) es uno de los cultivos más antiguos e importantes de la región mediterránea. Su aceite ha desempeñado un papel fundamental en la alimentación, la economía y las prácticas religiosas de los pueblos del antiguo Oriente Próximo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Olivo",
+          "titulo": "Olivo (zayiṯ)",
+          "transliteracion": "zayiṯ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/olivo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/olivo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/onagro",
+      "actual": {
+        "fuente": {
+          "nombre": "Onagro",
+          "titulo": "Onagro (*pereʾ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Onagro",
+          "titulo": "Onagro (*pereʾ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Onagro (pereʾ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Onagro",
+          "title": "Onagro (pereʾ)",
+          "transliteration": "pereʾ",
+          "modal_body": "Équido salvaje de las regiones áridas y esteparias del antiguo Oriente Próximo, semejante al asno doméstico, pero de comportamiento y origen zoológico distintos.\n\nSe caracteriza por su resistencia a ambientes secos, su rapidez y su vida en espacios abiertos.",
+          "living_modal": {
+            "name": "Onagro",
+            "transliteration": "pereʾ",
+            "qualifier": null,
+            "canonical": "animales/onagro",
+            "paragraphs": [
+              "Équido salvaje de las regiones áridas y esteparias del antiguo Oriente Próximo, semejante al asno doméstico, pero de comportamiento y origen zoológico distintos.",
+              "Se caracteriza por su resistencia a ambientes secos, su rapidez y su vida en espacios abiertos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Onagro",
+          "titulo": "Onagro (pereʾ)",
+          "transliteracion": "pereʾ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/onagro",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/asno-montes"
+        ],
+        "ruta": "docs/apendices/animales/onagro/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/oveja",
+      "actual": {
+        "fuente": {
+          "nombre": "Oveja",
+          "titulo": "Oveja (*ṣōʾn*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Oveja",
+          "titulo": "Oveja (*ṣōʾn*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Oveja (ṣōʾn)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Oveja",
+          "title": "Oveja (ṣōʾn)",
+          "transliteration": "ṣōʾn",
+          "modal_body": "Mamífero doméstico de la familia de los bóvidos (Bovidae), criado principalmente por su lana, carne y leche.\n\nLa oveja doméstica (Ovis aries) es un animal gregario que vive en rebaños, lo que facilita su manejo y pastoreo. Su cría constituyó una actividad esencial para las comunidades pastoriles del antiguo Oriente Próximo.",
+          "living_modal": {
+            "name": "Oveja",
+            "transliteration": "ṣōʾn",
+            "qualifier": null,
+            "canonical": "animales/oveja",
+            "paragraphs": [
+              "Mamífero doméstico de la familia de los bóvidos (Bovidae), criado principalmente por su lana, carne y leche.",
+              "La oveja doméstica (Ovis aries) es un animal gregario que vive en rebaños, lo que facilita su manejo y pastoreo. Su cría constituyó una actividad esencial para las comunidades pastoriles del antiguo Oriente Próximo."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Oveja",
+          "titulo": "Oveja (ṣōʾn)",
+          "transliteracion": "ṣōʾn"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/oveja",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/carnero",
+          "animales/cordero"
+        ],
+        "ruta": "docs/apendices/animales/oveja/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/paloma",
+      "actual": {
+        "fuente": {
+          "nombre": "Paloma",
+          "titulo": "Paloma (*yônāh*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Paloma",
+          "titulo": "Paloma (*yônāh*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Paloma (yônāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Paloma",
+          "title": "Paloma (yônāh)",
+          "transliteration": "yônāh",
+          "modal_body": "Ave de la familia de los colúmbidos (Columbidae), caracterizada por su cuerpo robusto, cabeza pequeña y plumaje suave, de tonalidades que pueden variar desde el blanco y el gris hasta colores más oscuros.\n\nLas palomas están ampliamente distribuidas por el antiguo Oriente Próximo, donde han convivido durante milenios con las poblaciones humanas.",
+          "living_modal": {
+            "name": "Paloma",
+            "transliteration": "yônāh",
+            "qualifier": null,
+            "canonical": "animales/paloma",
+            "paragraphs": [
+              "Ave de la familia de los colúmbidos (Columbidae), caracterizada por su cuerpo robusto, cabeza pequeña y plumaje suave, de tonalidades que pueden variar desde el blanco y el gris hasta colores más oscuros.",
+              "Las palomas están ampliamente distribuidas por el antiguo Oriente Próximo, donde han convivido durante milenios con las poblaciones humanas."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Paloma",
+          "titulo": "Paloma (yônāh)",
+          "transliteracion": "yônāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/paloma",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/palomino"
+        ],
+        "ruta": "docs/apendices/animales/paloma/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/palomino",
+      "actual": {
+        "fuente": {
+          "nombre": "Palomino",
+          "titulo": "Palomino (ben yonah)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Palomino",
+          "titulo": "Palomino (ben yonah)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Pichón (gôzāl, ben-yônāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Pichón",
+          "title": "Pichón (gôzāl, ben-yônāh)",
+          "transliteration": "gôzāl, ben-yônāh",
+          "modal_body": "Cría de ave; en Génesis 15:9 se traduce como pichón el hebreo gôzāl (גּוֹזָל), voz que no designa exclusivamente a las crías de paloma. En las ofrendas levíticas aparece la expresión ben-yônāh (בֶּן־יוֹנָה), literalmente «hijo de paloma», habitualmente en plural (Brown et al., 1906).\n\nVer Paloma.",
+          "living_modal": {
+            "name": "Pichón",
+            "transliteration": "gôzāl, ben-yônāh",
+            "qualifier": null,
+            "canonical": "animales/palomino",
+            "paragraphs": [
+              "Cría de ave; en Génesis 15:9 se traduce como pichón el hebreo gôzāl (גּוֹזָל), voz que no designa exclusivamente a las crías de paloma. En las ofrendas levíticas aparece la expresión ben-yônāh (בֶּן־יוֹנָה), literalmente «hijo de paloma», habitualmente en plural (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Paloma",
+              "canonical": "animales/paloma"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Pichón",
+          "titulo": "Pichón (gôzāl, ben-yônāh)",
+          "transliteracion": "gôzāl, ben-yônāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": true,
+        "nombre_registro_cambia": true,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/paloma",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/palomino/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": "Palomino"
+    },
+    {
+      "id": "animales/platano-oriental",
+      "actual": {
+        "fuente": {
+          "nombre": "Plátano oriental",
+          "titulo": "Plátano oriental (ʿarmôn)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Plátano oriental",
+          "titulo": "Plátano oriental (ʿarmôn)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Plátano oriental (ʿarmôn)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Plátano oriental",
+          "title": "Plátano oriental (ʿarmôn)",
+          "transliteration": "ʿarmôn",
+          "modal_body": "Árbol caducifolio de la familia de las platanáceas (Platanaceae), caracterizado por su amplia copa, sus grandes hojas palmeadas y su corteza, que se desprende en placas irregulares, dejando al descubierto zonas de color blanquecino.\n\nEl plátano oriental (Platanus orientalis) es originario del sudeste de Europa y Asia occidental. Puede superar los 30 metros de altura y alcanzar una notable longevidad. Crece principalmente junto a cursos de agua y ha sido apreciado desde la Antigüedad por la sombra que proporciona.",
+          "living_modal": {
+            "name": "Plátano oriental",
+            "transliteration": "ʿarmôn",
+            "qualifier": null,
+            "canonical": "animales/platano-oriental",
+            "paragraphs": [
+              "Árbol caducifolio de la familia de las platanáceas (Platanaceae), caracterizado por su amplia copa, sus grandes hojas palmeadas y su corteza, que se desprende en placas irregulares, dejando al descubierto zonas de color blanquecino.",
+              "El plátano oriental (Platanus orientalis) es originario del sudeste de Europa y Asia occidental. Puede superar los 30 metros de altura y alcanzar una notable longevidad. Crece principalmente junto a cursos de agua y ha sido apreciado desde la Antigüedad por la sombra que proporciona."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Plátano oriental",
+          "titulo": "Plátano oriental (ʿarmôn)",
+          "transliteracion": "ʿarmôn"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/platano-oriental",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/platano-oriental/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/querubin",
+      "actual": {
+        "fuente": {
+          "nombre": "Querubín",
+          "titulo": "Querubín (*kərûḇ*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Querubín",
+          "titulo": "Querubín (*kərûḇ*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Querubín (kərûḇ)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Querubín",
+          "title": "Querubín (kərûḇ)",
+          "transliteration": "kərûḇ",
+          "modal_body": "Criatura celestial vinculada a la presencia y la gloria de Dios, mencionada en distintos pasajes del Antiguo Testamento.\n\nLos querubines aparecen desempeñando funciones de protección y custodia de espacios sagrados, así como asociados al trono divino. Su naturaleza exacta y su apariencia física no pueden establecerse con certeza a partir de los textos bíblicos.",
+          "living_modal": {
+            "name": "Querubín",
+            "transliteration": "kərûḇ",
+            "qualifier": null,
+            "canonical": "animales/querubin",
+            "paragraphs": [
+              "Criatura celestial vinculada a la presencia y la gloria de Dios, mencionada en distintos pasajes del Antiguo Testamento.",
+              "Los querubines aparecen desempeñando funciones de protección y custodia de espacios sagrados, así como asociados al trono divino. Su naturaleza exacta y su apariencia física no pueden establecerse con certeza a partir de los textos bíblicos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Querubín",
+          "titulo": "Querubín (kərûḇ)",
+          "transliteracion": "kərûḇ"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/querubin",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/querubin/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/serpiente",
+      "actual": {
+        "fuente": {
+          "nombre": "Serpiente",
+          "titulo": "Serpiente (ser sobrenatural)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Serpiente",
+          "titulo": "Serpiente (ser sobrenatural)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Serpiente (ser sobrenatural)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Serpiente",
+          "title": "Serpiente (ser sobrenatural)",
+          "transliteration": "",
+          "modal_body": "Personaje que interviene en el relato de la Caída de Adán y Eva, presentado en Génesis 3:1 como el más astuto de los animales del campo creados por Dios.\n\nAunque el texto lo denomina «serpiente», posee características extraordinarias, especialmente la capacidad de hablar, razonar y mantener una conversación con los seres humanos.",
+          "living_modal": {
+            "name": "Serpiente",
+            "transliteration": "",
+            "qualifier": "ser sobrenatural",
+            "canonical": "animales/serpiente",
+            "paragraphs": [
+              "Personaje que interviene en el relato de la Caída de Adán y Eva, presentado en Génesis 3:1 como el más astuto de los animales del campo creados por Dios.",
+              "Aunque el texto lo denomina «serpiente», posee características extraordinarias, especialmente la capacidad de hablar, razonar y mantener una conversación con los seres humanos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Serpiente",
+          "titulo": "Serpiente (ser sobrenatural)",
+          "transliteracion": "",
+          "calificador": "ser sobrenatural"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/serpiente",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/serpiente/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/serpiente-natural",
+      "actual": {
+        "fuente": {
+          "nombre": "Serpiente (animal)",
+          "titulo": "Serpiente (*nāḥāš*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Serpiente (animal)",
+          "titulo": "Serpiente (*nāḥāš*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Serpiente (nāḥāš)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Serpiente",
+          "title": "Serpiente (nāḥāš)",
+          "transliteration": "nāḥāš",
+          "modal_body": "Reptil del suborden Serpentes, caracterizado por su cuerpo alargado, ausencia de extremidades y desplazamiento mediante movimientos ondulatorios.\n\nLas serpientes habitan numerosos ambientes, desde bosques y praderas hasta desiertos y regiones montañosas. En el antiguo Oriente Próximo existían distintas especies, tanto venenosas como inofensivas.",
+          "living_modal": {
+            "name": "Serpiente",
+            "transliteration": "nāḥāš",
+            "qualifier": null,
+            "canonical": "animales/serpiente-natural",
+            "paragraphs": [
+              "Reptil del suborden Serpentes, caracterizado por su cuerpo alargado, ausencia de extremidades y desplazamiento mediante movimientos ondulatorios.",
+              "Las serpientes habitan numerosos ambientes, desde bosques y praderas hasta desiertos y regiones montañosas. En el antiguo Oriente Próximo existían distintas especies, tanto venenosas como inofensivas."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Serpiente",
+          "titulo": "Serpiente (nāḥāš)",
+          "transliteracion": "nāḥāš"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": true,
+        "nombre_registro_cambia": true,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/serpiente-natural",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/serpiente-natural/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": "Serpiente (animal)"
+    },
+    {
+      "id": "animales/tamarisco",
+      "actual": {
+        "fuente": {
+          "nombre": "Tamarisco",
+          "titulo": "Tamarisco (*ʾēšel*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Tamarisco",
+          "titulo": "Tamarisco (*ʾēšel*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Tamarisco (ʾēšel)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Tamarisco",
+          "title": "Tamarisco (ʾēšel)",
+          "transliteration": "ʾēšel",
+          "modal_body": "Árbol del género Tamarix, común en regiones áridas y semidesérticas.",
+          "living_modal": {
+            "name": "Tamarisco",
+            "transliteration": "ʾēšel",
+            "qualifier": null,
+            "canonical": "animales/tamarisco",
+            "paragraphs": [
+              "Árbol del género Tamarix, común en regiones áridas y semidesérticas."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Tamarisco",
+          "titulo": "Tamarisco (ʾēšel)",
+          "transliteracion": "ʾēšel"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/tamarisco",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/tamarisco/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/tortola",
+      "actual": {
+        "fuente": {
+          "nombre": "Tórtola",
+          "titulo": "Tórtola (*tôr*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Tórtola",
+          "titulo": "Tórtola (*tôr*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Tórtola (tôr)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Tórtola",
+          "title": "Tórtola (tôr)",
+          "transliteration": "tôr",
+          "modal_body": "Ave de tamaño pequeño a mediano de la familia de los colúmbidos (Columbidae), común en el antiguo Oriente Próximo y habitante de áreas boscosas y campos abiertos.",
+          "living_modal": {
+            "name": "Tórtola",
+            "transliteration": "tôr",
+            "qualifier": null,
+            "canonical": "animales/tortola",
+            "paragraphs": [
+              "Ave de tamaño pequeño a mediano de la familia de los colúmbidos (Columbidae), común en el antiguo Oriente Próximo y habitante de áreas boscosas y campos abiertos."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Tórtola",
+          "titulo": "Tórtola (tôr)",
+          "transliteracion": "tôr"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/tortola",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/tortola/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/trigo",
+      "actual": {
+        "fuente": {
+          "nombre": "Trigo",
+          "titulo": "Trigo (ḥiṭṭāh)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Trigo",
+          "titulo": "Trigo (ḥiṭṭāh)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Trigo (ḥiṭṭāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Trigo",
+          "title": "Trigo (ḥiṭṭāh)",
+          "transliteration": "ḥiṭṭāh",
+          "modal_body": "Planta herbácea anual de la familia de las poáceas (Poaceae), caracterizada por sus tallos erectos, sus hojas alargadas y sus espigas, en las que se desarrollan los granos.\n\nEl trigo (Triticum spp.) fue uno de los primeros cereales domesticados en el Creciente Fértil y constituyó uno de los principales cultivos del antiguo Oriente Próximo. Sus granos se utilizaban fundamentalmente para elaborar harina y pan, alimentos básicos de las poblaciones de la región.",
+          "living_modal": {
+            "name": "Trigo",
+            "transliteration": "ḥiṭṭāh",
+            "qualifier": null,
+            "canonical": "animales/trigo",
+            "paragraphs": [
+              "Planta herbácea anual de la familia de las poáceas (Poaceae), caracterizada por sus tallos erectos, sus hojas alargadas y sus espigas, en las que se desarrollan los granos.",
+              "El trigo (Triticum spp.) fue uno de los primeros cereales domesticados en el Creciente Fértil y constituyó uno de los principales cultivos del antiguo Oriente Próximo. Sus granos se utilizaban fundamentalmente para elaborar harina y pan, alimentos básicos de las poblaciones de la región."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Trigo",
+          "titulo": "Trigo (ḥiṭṭāh)",
+          "transliteracion": "ḥiṭṭāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": false,
+        "titulo_registro_cambia": false,
+        "modelo_modal_coincide": true,
+        "principal": "animales/trigo",
+        "es_remision": false,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/trigo/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/vaca",
+      "actual": {
+        "fuente": {
+          "nombre": "Vaca",
+          "titulo": "Vaca (*pārāh*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Vaca",
+          "titulo": "Vaca (*pārāh*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Vaca (pārāh)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Vaca",
+          "title": "Vaca (pārāh)",
+          "transliteration": "pārāh",
+          "modal_body": "Hembra adulta del ganado bovino. El hebreo pārāh (פָּרָה) designa a la vaca, como las del sueño del faraón (Gn 41:2–4) (Brown et al., 1906).\n\nVer Ganado Bovino.",
+          "living_modal": {
+            "name": "Vaca",
+            "transliteration": "pārāh",
+            "qualifier": null,
+            "canonical": "animales/vaca",
+            "paragraphs": [
+              "Hembra adulta del ganado bovino. El hebreo pārāh (פָּרָה) designa a la vaca, como las del sueño del faraón (Gn 41:2–4) (Brown et al., 1906)."
+            ],
+            "referral": {
+              "name": "Ganado Bovino",
+              "canonical": "animales/ganado-bovino"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Vaca",
+          "titulo": "Vaca (pārāh)",
+          "transliteracion": "pārāh"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/ganado-bovino",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/vaca/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/vid",
+      "actual": {
+        "fuente": {
+          "nombre": "Vid",
+          "titulo": "Vid (*gefen*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Vid",
+          "titulo": "Vid (*gefen*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Vid (gefen)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Vid",
+          "title": "Vid (gefen)",
+          "transliteration": "gefen",
+          "modal_body": "Planta trepadora y leñosa del género Vitis, cultivada por sus frutos, las uvas, que se utilizan para el consumo fresco, la elaboración de vino y otros productos alimenticios.\n\nLa vid posee tallos leñosos, hojas grandes y lobuladas, y frutos agrupados en racimos. Junto con el olivo, constituye uno de los cultivos fundamentales de la cultura mediterránea.\n\nLa producción y comercialización del vino han tenido una enorme importancia económica y cultural desde la Antigüedad.",
+          "living_modal": {
+            "name": "Vid",
+            "transliteration": "gefen",
+            "qualifier": null,
+            "canonical": "animales/vid",
+            "paragraphs": [
+              "Planta trepadora y leñosa del género Vitis, cultivada por sus frutos, las uvas, que se utilizan para el consumo fresco, la elaboración de vino y otros productos alimenticios.",
+              "La vid posee tallos leñosos, hojas grandes y lobuladas, y frutos agrupados en racimos. Junto con el olivo, constituye uno de los cultivos fundamentales de la cultura mediterránea.",
+              "La producción y comercialización del vino han tenido una enorme importancia económica y cultural desde la Antigüedad."
+            ],
+            "referral": null
+          }
+        },
+        "registro": {
+          "nombre": "Vid",
+          "titulo": "Vid (gefen)",
+          "transliteracion": "gefen"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/vid",
+        "es_remision": false,
+        "remisiones_entrantes": [
+          "animales/vina"
+        ],
+        "ruta": "docs/apendices/animales/vid/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    },
+    {
+      "id": "animales/vina",
+      "actual": {
+        "fuente": {
+          "nombre": "Viña",
+          "titulo": "Viña (*kerem*)",
+          "modelo": false,
+          "transliteracion": null
+        },
+        "registro": {
+          "nombre": "Viña",
+          "titulo": "Viña (*kerem*)",
+          "transliteracion": null,
+          "calificador": null
+        },
+        "modal": {
+          "titulo": "Viña (kerem)",
+          "modelo": true
+        }
+      },
+      "propuesto": {
+        "fuente": {
+          "name": "Viña",
+          "title": "Viña (kerem)",
+          "transliteration": "kerem",
+          "modal_body": "Terreno dedicado al cultivo de vides. El término hebreo kerem (כֶּרֶם) designa habitualmente un viñedo (Brown et al., 1906). En Génesis 9:20 se emplea para describir la plantación realizada por Noé después del Diluvio.\n\nVer Vid.",
+          "living_modal": {
+            "name": "Viña",
+            "transliteration": "kerem",
+            "qualifier": null,
+            "canonical": "animales/vina",
+            "paragraphs": [
+              "Terreno dedicado al cultivo de vides. El término hebreo kerem (כֶּרֶם) designa habitualmente un viñedo (Brown et al., 1906). En Génesis 9:20 se emplea para describir la plantación realizada por Noé después del Diluvio."
+            ],
+            "referral": {
+              "name": "Vid",
+              "canonical": "animales/vid"
+            }
+          }
+        },
+        "registro": {
+          "nombre": "Viña",
+          "titulo": "Viña (kerem)",
+          "transliteracion": "kerem"
+        }
+      },
+      "controles": {
+        "nombre_fuente_cambia": false,
+        "nombre_registro_cambia": false,
+        "titulo_fuente_cambia": true,
+        "titulo_registro_cambia": true,
+        "modelo_modal_coincide": true,
+        "principal": "animales/vid",
+        "es_remision": true,
+        "remisiones_entrantes": [],
+        "ruta": "docs/apendices/animales/vina/index.html",
+        "variantes_aprobadas": [],
+        "menciones_preservar": true,
+        "body_text_preservar": true
+      },
+      "alias_historico_busqueda": null
+    }
+  ]
+}
