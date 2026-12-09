@@ -1,0 +1,113 @@
+{
+  "fase": "RIM-05e",
+  "fecha": "2026-12-09",
+  "base": "ca4d45b8e47db5cbf1f74d2bc33d7509c386d169",
+  "estado": "cerrado_definitivamente",
+  "controles": {
+    "href": 86,
+    "html_href": 66,
+    "destinos_html_con_fragmento": 27,
+    "archivos_html_destino": 12,
+    "src_imagen": 6,
+    "errores_locales": 0,
+    "href_externos_graficos": 8,
+    "asociaciones_bibliograficas": 18,
+    "reciprocas": 18,
+    "pares_mencion_C": 4,
+    "retornos_generales": 4,
+    "retornos_p6": 2,
+    "disparadores_texto": 2,
+    "disparadores_nota": 4
+  },
+  "pares": [
+    {
+      "id": "instrumentos/kinnor",
+      "ref": "Gn 4:21",
+      "tipo": "explicita_BES",
+      "nota": 35,
+      "retorno": true
+    },
+    {
+      "id": "instrumentos/ugab",
+      "ref": "Gn 4:21",
+      "tipo": "explicita_BES",
+      "nota": 35,
+      "retorno": true
+    },
+    {
+      "id": "instrumentos/kinnor",
+      "ref": "Gn 31:27",
+      "tipo": "recuperada_original",
+      "nota": 192,
+      "retorno": true,
+      "p6": true
+    },
+    {
+      "id": "instrumentos/tof",
+      "ref": "Gn 31:27",
+      "tipo": "recuperada_original",
+      "nota": 192,
+      "retorno": true,
+      "p6": true
+    }
+  ],
+  "relaciones": [
+    {
+      "from": "kinnor",
+      "to": "../../../apendices/onomastico/jubal/index.html",
+      "label": "Jubal"
+    },
+    {
+      "from": "kinnor",
+      "to": "../../../apendices/instrumentos/ugab/index.html",
+      "label": "Ugab"
+    },
+    {
+      "from": "kinnor",
+      "to": "../../../apendices/instrumentos/tof/index.html",
+      "label": "Tof"
+    },
+    {
+      "from": "tof",
+      "to": "../../../apendices/instrumentos/kinnor/index.html",
+      "label": "Kinnor"
+    },
+    {
+      "from": "ugab",
+      "to": "../../../apendices/onomastico/jubal/index.html",
+      "label": "Jubal"
+    },
+    {
+      "from": "ugab",
+      "to": "../../../apendices/instrumentos/kinnor/index.html",
+      "label": "Kinnor"
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "RIM-05e.1",
+      "decision": "Conservar destinos, anclas y recursos locales; mantener reservas de acceso externo y no declarar nuevo sondeo."
+    },
+    {
+      "id": "RIM-05e.2",
+      "decision": "Conservar cuatro pares y seis disparadores, los cuatro retornos y dos P6. No enlazar música ni generar enlaces extragenésicos."
+    },
+    {
+      "id": "RIM-05e.3",
+      "decision": "Conservar seis relaciones dirigidas y enlaces repetidos funcionalmente (pie de figura, referencias, P6); contabilizar pares únicos, no imponer nuevos retornos desde Jubal. No modificar páginas ajenas."
+    }
+  ],
+  "limites": [
+    "Cotejo estático de rutas, fragmentos y enlaces; no prueba de navegador ni nuevo sondeo de enlaces externos.",
+    "Sincronización operativa de menciones en RIM-06; no se ha ejecutado."
+  ],
+  "publicacion": false,
+  "aprobaciones": [
+    "RIM-05e.1",
+    "RIM-05e.2",
+    "RIM-05e.3"
+  ],
+  "aprobacion_literal": "Apruebo RIM-05e.1, RIM-05e.2 y RIM-05e.3.",
+  "cambios_operativos": 0,
+  "propuestas_pendientes": 0
+}

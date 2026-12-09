@@ -213,3 +213,7 @@ Cotejo de destinos, referencias y retornos, cobertura de las cuatro menciones y 
 ## RIM-05e — Cotejo y propuestas (2026-12-09)
 
 rim05e-control-propuestas.json. Cotejo estático de 86 href y seis src de las tres fichas: 66 destinos HTML, 27 destinos distintos con fragmento, 12 archivos HTML, cero errores locales. 18/18 asociaciones bibliográficas recíprocas; cuatro pares modelo C con retorno, dos P6; seis disparadores (dos texto y cuatro notas). Seis relaciones dirigidas verificadas. Se propone conservar destinos, cobertura y relaciones, mantener enlaces repetidos de función diferente, sin nuevos enlaces ni cambios de texto BES u Onomástico. No nuevo sondeo externo ni Chromium. Pendiente aprobación de RIM05e.1–3; sin publicación.
+
+## RIM-05e — Cierre definitivo (2026-12-09)
+
+El editor aprueba RIM-05e.1–3. Se conservan destinos, anclas, relaciones dirigidas, cuatro menciones del modelo C, seis disparadores, cuatro retornos y dos P6; no se requieren cambios operativos. Controles de rim05e-control-propuestas.json aceptados con sus reservas. Cero propuestas pendientes. Cierre definitivo registrado en rim05e-control-final.json. Se abre RIM-05f para control independiente integral del candidato RIM-05.
