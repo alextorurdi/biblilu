@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "HOM00_cerrada_HOM01_abierta",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -82,12 +82,13 @@
     {
       "id": "HOM-00",
       "objetivo": "Inventario de partida y aprobación de criterios",
-      "estado": "pendiente_aprobacion"
+      "estado": "cerrada",
+      "control": "hom00-control-final.json"
     },
     {
       "id": "HOM-01",
       "objetivo": "Matriz unificada de evidencia: normalización, cotejo individual de 156 fichas HTML, concordancias originales y BES, localización de omisiones. Separar pares, ocurrencias, notas, retornos y referencias.",
-      "estado": "pendiente"
+      "estado": "en_curso"
     },
     {
       "id": "HOM-02",
@@ -137,5 +138,18 @@
     "La ausencia de un enlace no prueba ausencia de referente; la presencia de enlace no prueba mención válida.",
     "No se modifica contenido de producción ni se autoriza publicación; propuestas de HOM-00 pendientes."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-09",
+    "ids": [
+      "HOM-00.1",
+      "HOM-00.2",
+      "HOM-00.3",
+      "HOM-00.4",
+      "HOM-00.5",
+      "HOM-00.6",
+      "HOM-00.7"
+    ],
+    "literal": "Apruebo HOM-00.1, HOM-00.2, HOM-00.3, HOM-00.4, HOM-00.5, HOM-00.6, HOM-00.7. Registra las decisiones aprobadas, cierra HOM-00 y comienza HOM-01, elaborando la matriz unificada de evidencia y realizando el cotejo individual de los 156 registros."
+  }
 }
