@@ -54,3 +54,8 @@ Aprobación expresa HOM-02a.1, HOM-02a.2, HOM-02a.3, HOM-02a.4, HOM-02a.5, HOM-0
 ## HOM-02b.1 — Cierre y apertura HOM-02b.2 (2026-12-10)
 
 Aprobadas las cinco propuestas y aclaración Amorreo: redirección técnica heredada, sin entrada autónoma de índice ni modal, nuevos enlaces a Amorreos. Controles de 47 registros, 134 menciones únicas, 35 altas y 7 bajas satisfactorios. Cierre documental definitivo. HOM-02b.2 abierta con inventario preliminar de referencias y retornos; 15 altas candidatas, 113 retornos no computables existentes. Pendiente cotejo directo de HTML y propuestas finales. Sin cambios operativos.
+
+
+## HOM-02b.2 — Cotejo de referencias y retornos (2026-12-10)
+
+Cinco lotes verificados directamente: 47 fichas, 27 escenas, 232 retornos actuales presentes y 15 nuevos con destino válido. 247 retornos propuestos: 134 computables y 113 académicos/contextuales. 1005 referencias normalizadas, sin divergencias entre texto de referencias HTML y catálogo. Cinco propuestas pendientes. Sin cambios operativos.
