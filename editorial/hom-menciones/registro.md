@@ -193,3 +193,8 @@ Cuatro lotes de lectura directa: 34 escenas, 1533 versículos, 262 notas, 158 oc
 ## HOM-03b.3 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa a–e; 158 ocurrencias actuales, 156 conservadas, dos retiradas y tres altas proyectadas; 159 ocurrencias, 144 E directas, dos R por nota y dos E indirectas, 148 menciones y 154 retornos. Cobertura por ficha completa; notas Plata 218→219 y 238→240, retornos C preservados. Acta hom03b3-cierre.json (2daa1b2). HOM-03b.4 abierta. No integración ni publicación.
+
+
+## HOM-03b.4 — Cotejo técnico y propuestas (2026-12-10)
+
+26 dependencias de lectura directa; dispatchers activos RIM, stage aislado y snapshots históricos preservados. Generadores RM/P9/bibliografía/PA09a y pruebas históricas no aptos para ejecución sobre candidato actual por constantes y fuentes obsoletas; estado bibliografía RO05c 330 no admite generador de 69. Tres intervenciones de texto simuladas reversibles (Piedra offset BES 58), 43 enlaces bibliográficos renumerados y revertidos exactamente; nota 192 HTML exacto. Se mantienen 28/148/154/535, proyección 264/265 y 333 fuentes sin Heródoto. Seis propuestas pendientes HOM-03b.4a–f en hom03b4-cotejo.json (8466671). Cotejo dirigido, no ejecución de generadores/navegador; inventario completo de workflows y pruebas reales en HOM-06. No producción ni publicación.
