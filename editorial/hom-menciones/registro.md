@@ -92,3 +92,12 @@ Usuario aprueba explícitamente la excepción: el sintagma completo hijos de Het
 ## HOM-02b.3 — VIS01, hiperenlace del sintagma identificativo completo (2026-12-10)
 
 Regla de presentación aprobada expresamente: nombre y gentilicio forman un único enlace al destino prioritario; no cambia el modelo de menciones. Cotejadas 19 expresiones en 16 versículos y 11 escenas con simulación estática de cada sustitución: texto íntegro preservado, destinos primarios intactos, sin enlaces anidados. Se incluyen aposiciones identificativas y construcciones con llamado, acotadas al sintagma mínimo completo (sin oración explicativa posterior). Ur de los caldeos ya enlaza íntegramente en Gn 11:28,31;15:7. Gn 23:10: Efrón el hitita → Onomástico; hijos de Het → Heteos (EX01). Se mantienen 134 menciones, 107 pares directos/27 indirectos, 247 retornos, 17 relaciones y 32 intervenciones; 19 son ahora fusiones de enlaces, no retirada simple. Actualizadas consolidación, política, EX01 y propuestas HOM-02b.4. Evidencia exacta y offsets en hom02b3-presentacion-sintagmas.json. Sin cambios operativos ni publicación; integración y pruebas en HOM-06.
+
+
+## HOM-02 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa de HOM-02b.4a–e. Controles finales: 47 registros, 46 modales, 134 menciones, 247 retornos únicos, 107 pares directos, 27 indirectos, 110 ocurrencias tribales previstas, 32 intervenciones (19 VIS01, siete EX01, cinco Hebreos y una Jacob), 17 relaciones. Sin pérdidas, solapamientos ni duplicidades. Cierre en hom02-cierre.json; integración y pruebas reservadas a HOM-06.
+
+## HOM-03a — Apertura e inventario de Materiales (2026-12-10)
+
+27 fichas, 27 modales; {"registros":27,"activas":204,"clases_activas":{"E":129,"C":27,"D":48},"indicios_adicionales":22,"clases_adicionales":{"C":21,"D":1},"indicios_solapados_activos":0,"pares_unicos_a_cotejar":226,"referencias_contextuales_rango_fuera":99,"rangos_historicos":5,"historicas":241,"historicas_Gn_exactas":149,"historicas_Gn_rango":5,"historicas_externas":87,"retornos":151,"paridad_menciones":true,"modales":27}. Inventario consolidado en hom03a-inventario.json. Prioridades: Plata, Agua, Piedra, aromáticos, equivalencias materiales y referencias/rangos. Pendiente cotejo semántico individual y propuestas; sin aprobación de cambios ni publicación.
