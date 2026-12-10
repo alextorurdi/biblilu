@@ -1,0 +1,500 @@
+{
+  "fase": "HOM-04b.4",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_documental_propuestas_pendientes",
+  "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom04a-matriz-aprobada.json",
+      "sha": "163e2fd47d7427e2d415a11bf23ecd900fca681f"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04b1-cotejo.json",
+      "sha": "260675c73e8a9072aefbc5247a857b34b1e4fc4d"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04b2-cotejo.json",
+      "sha": "24807080abf161053314528de269ecb08900bf5d"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04b3-cotejo.json",
+      "sha": "05bd17a1974e21a186ce12518529e4088834b89a"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04b3-cierre.json",
+      "sha": "2ef26a496ab59f2892b8cf3341ada0a9767ced20"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas.json",
+      "sha": "9cfff286b4c620b1a3d0f3e10811a1d2d9e6fcf9"
+    }
+  ],
+  "dependencias": [
+    {
+      "path": "scripts/build.py",
+      "sha": "e4386cef9fea99c7b9c687379d88ffb4922e4539",
+      "tipo": "activo",
+      "hallazgo": "L7–16: selecciona RIM y retorna; activar HOM explícitamente antes de RIM, fallo cerrado."
+    },
+    {
+      "path": "scripts/build_registry.mjs",
+      "sha": "5a5d05da8c2f44be9bba82bb3974703de375e2a5",
+      "tipo": "activo",
+      "hallazgo": "L10–16 delega RIM con --registry; sincronizar selección HOM, incluidos enlaces simbólicos y manifiesto ausente."
+    },
+    {
+      "path": "scripts/stage_genesis_rim.py",
+      "sha": "fa1e2f9a154e1dc1196dd049f3559408524e0df5",
+      "tipo": "precedente",
+      "hallazgo": "L49–66 delta fijo y recursos RIM; L93–108 worktree y parche. Nuevo stage HOM independiente."
+    },
+    {
+      "path": "scripts/stage_genesis_ro.py",
+      "sha": "e39f37444972c174dc8d8ba0160fd482022c1fc9",
+      "tipo": "histórico",
+      "hallazgo": "L25–60 fija base RM y candidato RO; no restaurar esa instantánea sobre HOM."
+    },
+    {
+      "path": "scripts/apply_ro06.py",
+      "sha": "4dac3c5ec2f5ca17d9c6eead55fc8e00566fc23c",
+      "tipo": "histórico",
+      "hallazgo": "L10 reintroduce Arco y flechas Gn 49:23; L53–112 deriva modelo de HTML, fija 36, 101 relaciones y 598/597 catálogos; L143 exige escenas/fichas intactas. No ejecutar sobre HOM."
+    },
+    {
+      "path": "editorial/ro-objetos/ro07-candidato.json",
+      "sha": "128c42c76132fb47e9de8626d34625d1a818e467",
+      "tipo": "snapshot",
+      "hallazgo": "Preservar certificación RO y su base histórica."
+    },
+    {
+      "path": "editorial/ro-objetos/ro06-modelo-integrado.json",
+      "sha": "3a30337fba78c51f43700720ff70f5359d79929b",
+      "tipo": "snapshot",
+      "hallazgo": "Modelo histórico 36 fichas y altas antiguas Cabaña y Arco; no fuente de verdad HOM."
+    },
+    {
+      "path": "data/objetos_revision.json",
+      "sha": "d1c65eca80c84ae9d8b4a21509fe0ee480a87655",
+      "tipo": "override histórico",
+      "hallazgo": "Sólo siete títulos/revisiones/relaciones/imágenes; no sustituir catálogo completo vigente."
+    },
+    {
+      "path": "scripts/check_ro01_objetos.py",
+      "sha": "184930f895afac421694320d82a6f6e39acbecb3",
+      "tipo": "regresión histórica",
+      "hallazgo": "Índice 36 y geometría 320/390/1280; recuento 7 iconos histórico, no aplicar sin adaptar."
+    },
+    {
+      "path": "scripts/check_ro02_objetos.py",
+      "sha": "9f35a7ceb50e2ea9566aa320585e8c3a79ec2140",
+      "tipo": "regresión histórica",
+      "hallazgo": "L61 fija 29 bloques y 117 retornos P6; no imponer a HOM."
+    },
+    {
+      "path": "scripts/check_ro05c_integrado_objetos.py",
+      "sha": "04a8f94490e48503c029abdd91c3c811cd449c3c",
+      "tipo": "regresión histórica",
+      "hallazgo": "L49 fija 106 apoyos,117 retornos P6,38 imágenes; 299 fuentes históricas. Mantener pruebas en snapshot."
+    },
+    {
+      "path": "scripts/check_rim06c.py",
+      "sha": "cc3b1bf42082a6b6fd9b40c04c0c9e88ea89eeaf",
+      "tipo": "regresión histórica",
+      "hallazgo": "L25/31/64–77 constantes 598/597,330,27 Materiales y nota 192. Nuevo control candidato con Ládano."
+    },
+    {
+      "path": "scripts/check_hom01d.py",
+      "sha": "de937f989a9d52ce7383f2d4bc1184e905492c51",
+      "tipo": "histórico",
+      "hallazgo": "L78 fija 262/263; preservar evidencia inicial, no reescribir."
+    },
+    {
+      "path": "scripts/renumber_genesis_pa09a.py",
+      "sha": "6994326547b0d12d5a594d53074f82b2676126a0",
+      "tipo": "histórico",
+      "hallazgo": "L109–114 base T9 y 260/261; no aplicar sobre RIM/HOM."
+    },
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5",
+      "tipo": "fuente activa",
+      "hallazgo": "598 registros, 36 Objetos; sincronizar mentions/reference_links/references y derivados autorizados."
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08",
+      "tipo": "maestro activo",
+      "hallazgo": "598 entidades, 36 Objetos; menciones_registradas/enlaces_referencias/referencias_biblicas."
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec",
+      "tipo": "modal activo",
+      "hallazgo": "597 modales; object_modal no incluye relaciones; añadir sólo relación aprobada derivada de canonical."
+    },
+    {
+      "path": "assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f",
+      "tipo": "interfaz",
+      "hallazgo": "L6–14 intercepta a[data-entry]; L26–35 relación tribal separada. L449–468 generación dinámica sólo Onomástico. No duplicar retornos de Objetos."
+    },
+    {
+      "path": "docs/assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f",
+      "tipo": "interfaz pública",
+      "hallazgo": "Mismo blob fuente; conservar paridad al integrar relaciones aprobadas."
+    },
+    {
+      "path": "docs/apendices/objetos/index.html",
+      "sha": "12e0aff49e7f39ea668e6634a1a9d8ad02f0bfa7",
+      "tipo": "índice",
+      "hallazgo": "36 data-search, mantener orden, búsquedas, títulos, iconos y navegación."
+    },
+    {
+      "path": "docs/apendices/objetos/puerta/index.html",
+      "sha": "8bd0a78b23f6d7e9c16f6a0c7483d4692f716b12",
+      "tipo": "ficha activa",
+      "hallazgo": "Una etiqueta Gn 24:60 (nota 146) errónea; corregir HTML y campos derivados a 147."
+    },
+    {
+      "path": ".github/workflows/ro02-objetos.yml",
+      "sha": "9886733c482bee454f08cfbf3390bb9bc16e792d",
+      "tipo": "workflow histórico",
+      "hallazgo": "Disparador docs/apendices/objetos/** y prueba histórica; aislar ejecución para evitar falsos fallos al integrar."
+    },
+    {
+      "path": ".github/workflows/publicar-seres-vivos.yml",
+      "sha": "995a13e4923c47f59ef713385b3e1be4dcb64940",
+      "tipo": "workflow vigente",
+      "hallazgo": "Ejecuta build.py --check; adaptar disparadores HOM y conservar controles de publicación autorizada."
+    },
+    {
+      "path": "scripts/verify_genesis_t9_deployed.py",
+      "sha": "6218d71a0ed91e8eef9f64dd36f82c67f24b9cb8",
+      "tipo": "verificador público",
+      "hallazgo": "L104–150 prioriza RIM autorizado, fija 992; HOM autorizado deberá priorizarse con inventario dinámico certificado."
+    },
+    {
+      "path": "editorial/rim-instrumentos/rim06c-notas-activas.json",
+      "sha": "57551cc1b5ec28ca56564ac5501a51cf65b9a260",
+      "tipo": "protección",
+      "hallazgo": "Nota 192 HTML exacto y dos instrumentos; preservar."
+    },
+    {
+      "path": "docs/genesis/30-25/index.html",
+      "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+      "tipo": "escena activa",
+      "hallazgo": "Seis intervenciones Objetos, nota 192 preservada en simulación."
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b4-cotejo.json",
+      "sha": "4f28f979ad4339d399a6b52cf6e91cc11fb44107",
+      "tipo": "política aprobada",
+      "hallazgo": "Stage HOM único; mapa notas, Ládano, pruebas negativas y regresiones."
+    },
+    {
+      "path": "editorial/hom-menciones/hom02b4-cotejo.json",
+      "sha": "22a0f6f2f3cec5972113c45997584e639834c6c7",
+      "tipo": "política aprobada",
+      "hallazgo": "VIS01/EX01 y prioridad Onomástico/Lugares."
+    }
+  ],
+  "controles": {
+    "dependencias_directas": 28,
+    "fichas": 36,
+    "menciones": 221,
+    "retornos": 234,
+    "referencias": 628,
+    "ocurrencias": 243,
+    "paridad_capas_actual_errores": [],
+    "cambios_listas": 15,
+    "proyeccion_determinista": true,
+    "duplicados_menciones": 0,
+    "duplicados_retornos": 0,
+    "simulacion_escenas": [
+      {
+        "path": "docs/genesis/35/index.html",
+        "sha": "fcfa5508569277d78218b4125cabcd2070ce4348",
+        "changes": [
+          {
+            "ref": "Gn 35:1",
+            "capa": "texto",
+            "text": "altar",
+            "at": 3923,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      },
+      {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "changes": [
+          {
+            "ref": "Gn 31:30",
+            "capa": "texto",
+            "text": "mis dioses",
+            "at": 30098,
+            "found": 1
+          },
+          {
+            "ref": "Gn 31:32",
+            "capa": "texto",
+            "text": "tus dioses",
+            "at": 30961,
+            "found": 1
+          },
+          {
+            "ref": "Gn 31:46",
+            "capa": "texto",
+            "text": "montón",
+            "at": 40555,
+            "found": 1
+          },
+          {
+            "ref": "Gn 31:47",
+            "capa": "texto",
+            "text": "montón",
+            "at": 40840,
+            "found": 1
+          },
+          {
+            "ref": "Gn 31:52",
+            "capa": "texto",
+            "text": "montón",
+            "at": 44456,
+            "found": 1
+          },
+          {
+            "ref": "Gn 31:19",
+            "capa": "nota",
+            "text": "terafines",
+            "at": 48250,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": true
+      },
+      {
+        "path": "docs/genesis/18/index.html",
+        "sha": "1e4111bec44f5cb962e0e11f82d8fd1be4af599d",
+        "changes": [
+          {
+            "ref": "Gn 18:1",
+            "capa": "texto",
+            "text": "entrada",
+            "at": 5183,
+            "found": 1
+          },
+          {
+            "ref": "Gn 18:2",
+            "capa": "texto",
+            "text": "entrada",
+            "at": 5792,
+            "found": 1
+          },
+          {
+            "ref": "Gn 18:10",
+            "capa": "texto",
+            "text": "entrada",
+            "at": 12612,
+            "found": 1
+          },
+          {
+            "ref": "Gn 19:1",
+            "capa": "texto",
+            "text": "entrada",
+            "at": 29344,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      },
+      {
+        "path": "docs/genesis/41-46/index.html",
+        "sha": "a7a61c354cd72781bda62240262d7a5595bb1457",
+        "changes": [
+          {
+            "ref": "Gn 43:19",
+            "capa": "texto",
+            "text": "entrada",
+            "at": 42153,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      },
+      {
+        "path": "docs/genesis/20/index.html",
+        "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+        "changes": [
+          {
+            "ref": "Gn 23:4",
+            "capa": "nota",
+            "text": "tumba",
+            "at": 82526,
+            "found": 1
+          },
+          {
+            "ref": "Gn 23:6",
+            "capa": "texto",
+            "text": "sepulturas",
+            "at": 66785,
+            "found": 1
+          },
+          {
+            "ref": "Gn 23:9",
+            "capa": "texto",
+            "text": "propiedad para sepultura",
+            "at": 68759,
+            "found": 1
+          },
+          {
+            "ref": "Gn 23:20",
+            "capa": "texto",
+            "text": "propiedad para sepultura",
+            "at": 77783,
+            "found": 1
+          },
+          {
+            "ref": "Gn 21:20",
+            "capa": "texto",
+            "text": "arquero",
+            "at": 29776,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      },
+      {
+        "path": "docs/genesis/47-27/index.html",
+        "sha": "61e498ce6a7e93adadfc0c37bdab359e955ece80",
+        "changes": [
+          {
+            "ref": "Gn 49:30",
+            "capa": "texto",
+            "text": "lugar de sepultura",
+            "at": 42737,
+            "found": 1
+          },
+          {
+            "ref": "Gn 49:23",
+            "capa": "texto",
+            "text": "arqueros",
+            "at": 37991,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      },
+      {
+        "path": "docs/genesis/50/index.html",
+        "sha": "b69c6bffdbae54969ae35408dccc6bb7ba5bd880",
+        "changes": [
+          {
+            "ref": "Gn 50:13",
+            "capa": "texto",
+            "text": "propiedad para sepultura",
+            "at": 11989,
+            "found": 1
+          }
+        ],
+        "reversible": true,
+        "nota192": null
+      }
+    ],
+    "intervenciones": 20,
+    "notas": [
+      {
+        "id": "objetos/puerta",
+        "antes": 147,
+        "despues": 147,
+        "ok": true
+      },
+      {
+        "id": "objetos/cabana",
+        "antes": 203,
+        "despues": 203,
+        "ok": true
+      },
+      {
+        "id": "objetos/cilicio",
+        "antes": 220,
+        "despues": 221,
+        "ok": true
+      },
+      {
+        "id": "objetos/terafin",
+        "antes": 190,
+        "despues": 190,
+        "ok": true
+      },
+      {
+        "id": "objetos/tumba",
+        "antes": 135,
+        "despues": 135,
+        "ok": true
+      }
+    ],
+    "nota192_preservada": true,
+    "etiqueta_puerta_consumidores": [
+      "docs/apendices/objetos/puerta/index.html",
+      "data/entries.json: text, body, references",
+      "data/registro_maestro.json: referencias_biblicas"
+    ],
+    "relacion_terafin_idolo_fuente": true,
+    "relacion_terafin_idolo_maestro": true,
+    "relacion_modal_actual": false,
+    "app_fuente_publica_paridad": true
+  },
+  "propuestas": [
+    {
+      "id": "HOM-04b.4a",
+      "titulo": "Catálogos y referencias",
+      "criterio": "Superponer matriz y cierres aprobados a RIM fijo: 36 fichas y modales, 221 menciones, 234 retornos, 628 referencias lógicas; sincronizar 15 listas modificadas en fuente/maestro/modal; regenerar sólo derivados afectados, sin reintroducir Arco histórico. Mantener 13 contextuales, 451 externas y evitar duplicación visual de las 18 referencias ya enlazadas.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-04b.4b",
+      "titulo": "Enlaces de escenas",
+      "criterio": "Aplicar 20 intervenciones aprobadas por anclaje estable y fragmento exacto, no por sustitución global ni offsets HTML después de otros deltas; respetar metadatos de marcado vigentes y validar data-entry/href. 243 ocurrencias (236 texto,7 nota), 216 pares directos,5 indirectos; preservar BES y comprobar VIS01/EX01 y orden combinado.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-04b.4c",
+      "titulo": "Relación modal Ídolo/Terafín",
+      "criterio": "Derivar del enlace canónico recíproco existente un acceso explícito a Ídolo en modal Terafín; conservar títulos, párrafos, cierre/foco y enlace a ficha completa. No duplicar una mención ni crear enlace simultáneo sobre el mismo sintagma. Verificar los cinco accesos indirectos reales y paridad assets/app.js/docs/assets/app.js.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-04b.4d",
+      "titulo": "Etiquetas y numeración",
+      "criterio": "Corregir Puerta Gn 24:60 nota 146→147 en ficha HTML, fuente text/body/references y maestro referencias_biblicas; no renumerar la nota real. Usar mapa ratificado para Cilicio 220→221; conservar 135/147/190/203 y nota 192 byte a byte; revisar todos los derivados y aplicar mapa global una sola vez.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-04b.4e",
+      "titulo": "Generadores y aislamiento",
+      "criterio": "Usar stage HOM global aprobado en HOM-03b.4, no otro constructor por apéndice; activación explícita, manifiesto válido, base pública RIM 3e6be65, delta permitido, inventario completo y hash de parche; ambas entradas Python/Node y modo --check sin escritura en docs/data; preservar snapshots y no ejecutar apply_ro06.py ni verificadores históricos sobre candidato HOM.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-04b.4f",
+      "titulo": "Controles independientes",
+      "criterio": "En HOM-06 ejecutar dos reconstrucciones limpias con igualdad de hashes, comparación de tres capas y 36 HTML, validación 234 destinos, preservación de BES y 38 imágenes RO, 221 menciones, 628 referencias, 243 ocurrencias y cinco accesos indirectos; navegador real 320/390/1280, pruebas negativas de manifiesto, symlink, extra/modificado, metadata y doble aplicación, regresiones snapshots RT/RM/RO/RSV/RIM y verificación pública sólo en HOM-07 autorizado.",
+      "estado": "pendiente_aprobacion"
+    }
+  ],
+  "limites": [
+    "Cotejo dirigido de 28 dependencias leídas y simulación en memoria de fragmentos sobre siete escenas; no se ejecutaron scripts Python/Node, reconstrucciones, workflows ni Chromium.",
+    "No se encontró scripts/check_ro06.py; los controles RO reales cotejados se identifican en dependencias. Inventario exhaustivo de workflows y pruebas operativas reservado a HOM-06.",
+    "Offsets de simulación son posiciones de caracteres JS en HTML base, no offsets BES ni instrucciones para edición posterior. No se modificaron catálogos, generadores, escenas ni producción."
+  ],
+  "publicacion_autorizada": false
+}
