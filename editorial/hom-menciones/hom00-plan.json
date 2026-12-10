@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM01_cerrada_HOM02_abierta",
+  "estado": "HOM02_cerrada_HOM03a_propuestas_pendientes",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -214,9 +214,38 @@
     {
       "id": "HOM-03",
       "objetivo": "Propuestas RM: 27 fichas; referencias fuera de Génesis, rangos y materiales inferidos.",
-      "estado": "HOM03a_inventario_completado_cotejo_pendiente",
+      "estado": "HOM03a_cotejo_documental_propuestas_pendientes",
       "inventario": "hom03a-inventario.json",
-      "siguiente": "HOM-03a_cotejo_semantico"
+      "siguiente": "HOM-03a_aprobacion",
+      "control": "hom03a-cotejo.json",
+      "propuestas": [
+        "HOM-03a.1",
+        "HOM-03a.2",
+        "HOM-03a.3",
+        "HOM-03a.4",
+        "HOM-03a.5",
+        "HOM-03a.6",
+        "HOM-03a.7"
+      ],
+      "controles": {
+        "registros": 27,
+        "parejas": 226,
+        "clases": {
+          "E": 146,
+          "C": 80
+        },
+        "historicas_exactas": 149,
+        "conservadas": 145,
+        "altas": 1,
+        "bajas": 4,
+        "duplicados": 0,
+        "referencias_historicas_sin_clasificar": [],
+        "E_previas_sin_evidencia": [],
+        "rangos_fuera": 99,
+        "solapamientos_rangos": 2,
+        "union_pares": 323,
+        "externas": 87
+      }
     },
     {
       "id": "HOM-04",
