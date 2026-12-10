@@ -1,11 +1,11 @@
 {
   "fase": "HOM-03L.4",
   "fecha": "2026-12-10",
-  "estado": "addendum_preparado_condicionado_a_ratificacion_numeracion_y_HOM03b2",
+  "estado": "integracion_documental_consolidada_pendiente_HOM03b2_y_HOM06",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom03l3-notas.json",
-      "sha": "b5bf81fa069262a51d52d57a85e0f1a557b9bbf0"
+      "sha": "9cfff286b4c620b1a3d0f3e10811a1d2d9e6fcf9"
     },
     {
       "path": "editorial/hom-menciones/hom03a-matriz-aprobada.json",
@@ -39,7 +39,7 @@
         "id": "materiales/ladano",
         "ref": "Gn 37:25",
         "clase": "R",
-        "estado": "aprobada_editorialmente_pendiente_numeracion_e_integracion",
+        "estado": "aprobada_editorialmente_numeracion_ratificada_pendiente_integracion",
         "computable_proyectada": true,
         "computable_activa": false,
         "lemma": "c/3910",
@@ -55,7 +55,7 @@
         "id": "materiales/ladano",
         "ref": "Gn 43:11",
         "clase": "R",
-        "estado": "aprobada_editorialmente_pendiente_numeracion_e_integracion",
+        "estado": "aprobada_editorialmente_numeracion_ratificada_pendiente_integracion",
         "computable_proyectada": true,
         "computable_activa": false,
         "lemma": "c/3910",
@@ -1991,7 +1991,7 @@
           "clase_documental": "referencia_exacta_no_equivale_a_mencion"
         }
       ],
-      "estado_referencias": "L.2 y L.3 aprobadas, numeración pendiente",
+      "estado_referencias": "L.2 y L.3 aprobadas; numeración ratificada; integración pendiente",
       "titulo_propuesto": "Ládano (lōṭ)",
       "ajuste_editorial": "nueva ficha"
     },
@@ -5606,7 +5606,7 @@
       "id": "D8",
       "archivo": "scripts/check_rm06.py",
       "sha": "8ce285be5ce687cb850bc3817757487feecca438",
-      "accion": "No reutilizar cifras históricas 27/271; comprobar proyección actual 28/333 y reservas."
+      "accion": "No reutilizar cifras históricas 27/271 ni la cifra 333 del borrador sin definir su universo. Verificar por separado 28 fichas, 228 pares semánticos, 325 pares en unión con rangos, 148 menciones, 154 retornos y 535 referencias proyectadas."
     }
   ],
   "pruebas_preparadas": [
@@ -5619,8 +5619,47 @@
   ],
   "limites": [
     "Proyección construida y comparada con orden de entrada inverso en memoria; no ejecución de scripts Python, pipeline, navegador ni generación real de sitio.",
-    "HOM-03b.2a–e siguen pendientes; la numeración corregida requiere ratificación. No cerrar HOM-03L.3 numéricamente ni activar R hasta integración.",
+    "HOM-03b.2a–e siguen pendientes. HOM-03L.3 cerrada documentalmente; no activar R hasta integración HOM-06.",
     "La lista de generadores es dirigida, no inventario exhaustivo de HOM-03b.4. Descarga y cotejo de imágenes y normalización de Heródoto pendientes."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "controles_revalidados": {
+    "errores": [],
+    "fuentes_coincidentes": 7,
+    "notas": 264,
+    "renumeradas": 46,
+    "parejas": 228,
+    "union": 325,
+    "menciones": 148,
+    "retornos": 154,
+    "referencias": 535,
+    "fichas": 28,
+    "retornos_C": 6,
+    "control_orden_inverso": true
+  },
+  "incidencias": [
+    {
+      "id": "L4-I01",
+      "descripcion": "La dependencia D8 empleaba 333 sin universo definido; no coincide con unión deduplicada de 325. Se elimina como objetivo no justificado, sin alterar matrices ni pruebas históricas.",
+      "estado": "corregida_documentalmente; cotejar métrica histórica en HOM-03b.4"
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "HOM-03L.4a",
+      "criterio": "Consolidar addendum versionado sin modificar matrices históricas."
+    },
+    {
+      "id": "HOM-03L.4b",
+      "criterio": "Adoptar proyecciones 28/228/148/154/535, manteniendo las dos R inactivas hasta HOM-06 y condición de HOM-03b.2."
+    },
+    {
+      "id": "HOM-03L.4c",
+      "criterio": "Adoptar dependencias y controles de reproducibilidad, con separación explícita de métricas y no ejecución histórica."
+    },
+    {
+      "id": "HOM-03L.4d",
+      "criterio": "Preservar reservas, recursos aprobados y pendientes; trasladar integración operativa y pruebas integrales a HOM-06."
+    }
+  ]
 }
