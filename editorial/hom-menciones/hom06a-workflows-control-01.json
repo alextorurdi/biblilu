@@ -1,0 +1,61 @@
+[
+  {
+    "path": ".github/workflows/comprobar-pages-p9.yml",
+    "sha": "d78dae88d97c1b18938f809f5d846f34f3566306",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [integracion-p9-genesis-20261204]\n    paths: ['.github/workflows/comprobar-pages-p9.yml']\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/control-historico-p9.yml",
+    "sha": "36c151701ed8435658cb61268a1f78aa00e43224",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [p9-controles-historicos-20261204]\n    paths: ['.github/workflows/control-historico-p9.yml']\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/control-p3-reconciliacion.yml",
+    "sha": "9b4279ce34ab6d6f8bc98628a01246cb015e2d7e",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - '.github/workflows/control-p3-reconciliacion.yml'\n      - 'scripts/check_p3_reconciliacion.py'\n      - 'scripts/check_p3_cobertura_lexica.py'\n      - 'scripts/build_p3_catalogo_reconciliado.py'\n      - 'data/p3-reconciliacion-genesis-25-50.json'\n      - 'data/p3-catalogo-reconciliado-genesis-25-50.json'\n      - 'data/p3-extracciones-genesis-25-50.json'\n      - 'data/genesis_25_50_bes.json'\n      - 'data/registro_maestro.json'\n  workflow_dispatch:\n# Evitar controles simultáneos sobre distintas revisiones de reglas/catálogo.",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/extraccion-p3-bes.yml",
+    "sha": "23fde6ffbf4d672cbfb91c5af558415644557e16",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - '.github/workflows/extraccion-p3-bes.yml'\n      - 'scripts/extract_genesis_p3.py'\n      - 'data/registro_maestro.json'\n      - 'data/genesis_25_50_bes.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/hom01-control.yml",
+    "sha": "1289a51b3f5afc441a263c5f0c73ce60b60c857c",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-hom-menciones]\n    paths:\n      - 'scripts/check_hom01.py'\n      - '.github/workflows/hom01-control.yml'\n      - 'editorial/hom-menciones/hom01-matriz-base.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/hom01c-control.yml",
+    "sha": "479f144d8e5d0aec5a2f0987fcaa9ec1701a0ceb",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-hom-menciones]\n    paths:\n      - 'scripts/check_hom01c.py'\n      - 'editorial/hom-menciones/hom01c1-lemas.json'\n      - 'editorial/hom-menciones/hom01c2-cotejo-16.json'\n      - '.github/workflows/hom01c-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/hom01d-control.yml",
+    "sha": "b24f02f7f2e06da07cbeb24b56d6906f8e597bea",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-hom-menciones]\n    paths:\n      - 'scripts/check_hom01d.py'\n      - '.github/workflows/hom01d-control.yml'\n      - 'editorial/hom-menciones/hom01d-indicios-y-solapamientos.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/importar-bes-genesis.yml",
+    "sha": "c904a77d94a2889cd609242cf635eb0c533b67f6",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - '.github/workflows/importar-bes-genesis.yml'\n      - 'scripts/import_bes_genesis.py'\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "            git push"
+    ]
+  }
+]
