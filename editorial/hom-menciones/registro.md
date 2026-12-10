@@ -231,3 +231,12 @@ Aprobación expresa a–e; relectura de tres catálogos y matriz aprobada, 36 fi
 ## HOM-04b.2 — Cotejo directo de retornos y referencias (2026-12-10)
 
 Lectura de 34 escenas (1533 anclajes únicos) y 36 fichas HTML, seis lotes. 213 retornos actuales comprobados en sección Referencias y destino, 21 altas válidas: total 234 (216 E, 5 R, 13 C). 285 ocurrencias de enlaces a Génesis en fichas completas, diez destinos adicionales de cuerpo fuera de Referencias, dos de ellos coinciden con altas de Puerta. Paridad de texto documental de 36 fichas, 603 referencias normalizadas (451 externas, 152 internas, 44 de rango/capítulo); 25 computables sin cobertura en lista normalizada (18 ya visibles como retornos y siete nuevas), proyección lógica 628, 115 computables cubiertas solo por rango. Etiqueta Puerta Gn 24:60 nota 146 desactualizada: llamada real 147; cinco R locales contrastadas, Cilicio 220→221. Cero destinos inválidos, faltantes o extras en sección Referencias. Cotejo 631c908, cinco propuestas pendientes. No revisión exegética de referencias externas ni navegador; no se modifica producción.
+
+
+## HOM-04b.2 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–e; 234 retornos (216 E, 5 R, 13 C), 221 menciones, 628 referencias proyectadas, cero errores o faltantes. Aprobaciones 2852a54; acta 514aa15. Corrección etiqueta Puerta 146→147 aprobada para HOM-06.
+
+## HOM-04b.3 — Cotejo directo y propuestas (2026-12-10)
+
+Tres lotes de lectura de 34 escenas: 1533 versículos, 262 notas, 227 ocurrencias/202 pares, paridad exacta con inventario. 199 pares computables actuales y 3 contextuales. Retirar dos enlaces a arqueros, conservar enlace comparativo Pozo nota 216 sin cómputo. 22 menciones sin enlace propio: 17 altas directas (16 texto/1 nota) y cinco indirectas Ídolo vía Terafín; añadir además enlace de identificación en nota 190 sin duplicar cómputo. Relación recíproca verificada en fuente y HTML, acceso modal faltante propuesto para HOM-06. Simulación reversible de 20 intervenciones, sin anidamiento en fragmentos, nombres propios preservados. Proyección 243 ocurrencias (236 texto, 7 nota), 216 pares directos, 5 indirectos, una pareja contextual accesible, 221 menciones y 234 retornos. Cotejo a1676dc, cinco propuestas pendientes. Sin ejecución de generadores/navegador ni modificaciones de producción.
