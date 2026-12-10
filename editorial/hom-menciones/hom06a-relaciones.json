@@ -1,6 +1,6 @@
 {
   "fase": "HOM-06a",
-  "estado": "inventario_dirigido",
+  "estado": "inventario_consolidado",
   "filas": [
     {
       "origen": "lugares/canaan",
@@ -255,7 +255,66 @@
       "destino_existe": true,
       "fuente": false,
       "maestro": false
+    },
+    {
+      "origen": "materiales/ladano",
+      "destino": "materiales/mirra",
+      "procedencia": [
+        "HOM-03L"
+      ],
+      "origen_existe": false,
+      "destino_existe": true,
+      "origen_proyectado": true,
+      "destino_proyectado": true,
+      "fuente": false,
+      "maestro": false
+    },
+    {
+      "origen": "materiales/ladano",
+      "destino": "materiales/perfume",
+      "procedencia": [
+        "HOM-03L"
+      ],
+      "origen_existe": false,
+      "destino_existe": true,
+      "origen_proyectado": true,
+      "destino_proyectado": true,
+      "fuente": false,
+      "maestro": false
+    },
+    {
+      "origen": "materiales/mirra",
+      "destino": "materiales/ladano",
+      "procedencia": [
+        "HOM-03L"
+      ],
+      "origen_existe": true,
+      "destino_existe": false,
+      "origen_proyectado": true,
+      "destino_proyectado": true,
+      "fuente": false,
+      "maestro": false
+    },
+    {
+      "origen": "materiales/perfume",
+      "destino": "materiales/ladano",
+      "procedencia": [
+        "HOM-03L"
+      ],
+      "origen_existe": true,
+      "destino_existe": false,
+      "origen_proyectado": true,
+      "destino_proyectado": true,
+      "fuente": false,
+      "maestro": false
     }
   ],
-  "limites": "Comprobación de fuente y maestro; HTML y modal se validarán en candidato. Relaciones recíprocas existentes no se eliminan. No incluye todavía altas propias de Ládano."
+  "limites": "Validación documental de fuente, maestro y modelos aprobados; HTML y modales pendientes de integración y navegador.",
+  "control": {
+    "total": 27,
+    "unique": 27,
+    "pendientes_fuente": 23,
+    "pendientes_maestro": 21,
+    "invalidos": []
+  }
 }
