@@ -59,7 +59,7 @@
     "rangos_internos": 32,
     "referencias_nuevas": 0,
     "referencias_nuevas_ya_en_retornos": 0,
-    "referencias_normalizadas_proyectadas": 518,
+    "referencias_normalizadas_proyectadas": 521,
     "menciones_cubiertas_solo_rango": 3,
     "ocurrencias_enlaces_referencias": 264,
     "ocurrencias_html": 347,
@@ -68,7 +68,13 @@
     "recuperaciones_R": 3,
     "computables_sin_retorno": 0,
     "computables_sin_ref_propuesta": 0,
-    "errores": []
+    "errores": [],
+    "referencias_internas_proyectadas": 280,
+    "referencias_externas_proyectadas": 241,
+    "referencias_nuevas_por_falta_cobertura": 0,
+    "referencias_exactas_adicionales_ya_cubiertas_por_rango": 3,
+    "referencias_cobertura_documental_sin_ampliacion": 518,
+    "ocurrencias_enlaces_referencias_proyectadas": 267
   },
   "notas": [
     {
@@ -164,7 +170,7 @@
     },
     {
       "id": "HOM-05b.2c",
-      "criterio": "Preservar 518 referencias normalizadas existentes (277 internas, 241 externas). Formalizar 0 referencias exactas de menciones sin cobertura; proyección lógica 518. No expandir visualmente rangos que ya dan cobertura ni duplicar referencias.",
+      "criterio": "Preservar 518 referencias normalizadas existentes (277 internas, 241 externas), todas las menciones ya cubiertas por exactas o rangos. Añadir los tres accesos exactos de b.2b dentro de Referencias sin suprimir rangos: la cuenta de referencias normalizadas visibles pasa a 521 (280 internas, 241 externas), pero no se amplía la cobertura documental de versículos; no se requieren altas adicionales por falta de cobertura.",
       "estado": "pendiente_aprobacion"
     },
     {
@@ -10341,5 +10347,22 @@
     "Burro no tiene apartado Referencias ni retornos, coherente con remisión sinonímica. No se crean enlaces entrantes ni se modifican archivos operativos; integración en HOM-06.",
     "Clasificación C de retorno no computable describe su función documental; no altera clase semántica E de equivalencias no computadas."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "referencias_exactas_adicionales_cubiertas_por_rango": [
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "ref": "Gn 3:6",
+      "href": "genesis/2/index.html#gn-3-6"
+    },
+    {
+      "id": "animales/nefilim",
+      "ref": "Gn 6:4",
+      "href": "genesis/6/index.html#gn-6-4"
+    },
+    {
+      "id": "animales/lentejas",
+      "ref": "Gn 25:34",
+      "href": "genesis/25-19/index.html#gn-25-34"
+    }
+  ]
 }
