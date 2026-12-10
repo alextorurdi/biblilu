@@ -1,0 +1,67 @@
+[
+  {
+    "path": ".github/workflows/rm04-local.yml",
+    "sha": "5e8fcd4e1fc5106f17436fcad24a353dd58ab4b6",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm04-local.yml','scripts/cache_rm04_materiales.py','scripts/check_rm04_local.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-rm-materiales"
+    ]
+  },
+  {
+    "path": ".github/workflows/rm04-materiales.yml",
+    "sha": "ca35f33b1f2efc220b3bdc4bf5e0dabfa7b1b2ae",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm04-materiales.yml','scripts/check_rm04_materiales.py','docs/apendices/materiales/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm05bcd.yml",
+    "sha": "c3a8a85b57ee3120c81f1ec810417f9db110916f",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm05bcd.yml','scripts/apply_rm05_references.py','scripts/check_rm05bcd.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-rm-materiales"
+    ]
+  },
+  {
+    "path": ".github/workflows/rm05e-audit.yml",
+    "sha": "7764c415d5896f5f0930e5192abe0b7054ad207d",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm05e-audit.yml','scripts/audit_rm05e_materiales.py','editorial/rm-materiales/rm05e-cotejo-lexico.json']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm05f.yml",
+    "sha": "c67f9f5acd6efd28bd56f7570d766b49524129fd",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm05f.yml','scripts/check_rm05f_materiales.py','scripts/check_rm05f_scenes.py','docs/apendices/materiales/**','docs/genesis/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm06-integracion.yml",
+    "sha": "0c79ea77dfd2b9ed5bf461a24ac305d680f699a3",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm06-integracion.yml','scripts/apply_rm06.py','scripts/check_rm06.py','scripts/check_rm06_visual.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-rm-materiales"
+    ]
+  },
+  {
+    "path": ".github/workflows/rm07-control.yml",
+    "sha": "7a6cb5a5a4d4d3c988a06f770718fb2053b6c6b0",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm07-control.yml','scripts/stage_genesis_rm.py','scripts/build.py','scripts/check_rm07.py','editorial/rm-materiales/rm07-candidato.json']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro01-objetos.yml",
+    "sha": "40415fa689457f6ea0e12f60abf71e4f844a61b4",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro01-objetos.yml','scripts/check_ro01_objetos.py','docs/apendices/objetos/index.html']",
+    "permissions": []
+  }
+]
