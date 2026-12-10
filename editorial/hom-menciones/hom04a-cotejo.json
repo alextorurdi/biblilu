@@ -64,7 +64,7 @@
       "exactos": 8,
       "rangos": 149
     },
-    "union": 454,
+    "union": 455,
     "clases_previas": {
       "E": 180,
       "R": 5,
@@ -72,8 +72,8 @@
       "D": 56
     },
     "clases_proyectadas": {
-      "C": 238,
-      "E": 211,
+      "C": 234,
+      "E": 216,
       "R": 5
     },
     "D_resueltas": 56,
@@ -81,12 +81,36 @@
     "historicas_exactas": 210,
     "historicas_rangos": 11,
     "conservadas": 202,
-    "altas": 14,
+    "altas": 19,
     "bajas": 8,
-    "menciones_propuestas": 216,
+    "menciones_propuestas": 221,
     "referencias_normalizadas": 603,
     "BES_corpus": 1533,
-    "fuentes_historicas_paridad": true
+    "fuentes_historicas_paridad": true,
+    "barrido_literal_adicional": 1,
+    "recuperaciones_rango": 5,
+    "recuperaciones_rango_detalle": [
+      {
+        "id": "objetos/idolo",
+        "ref": "Gn 31:30"
+      },
+      {
+        "id": "objetos/idolo",
+        "ref": "Gn 31:32"
+      },
+      {
+        "id": "objetos/majano",
+        "ref": "Gn 31:47"
+      },
+      {
+        "id": "objetos/terafin",
+        "ref": "Gn 31:30"
+      },
+      {
+        "id": "objetos/terafin",
+        "ref": "Gn 31:32"
+      }
+    ]
   },
   "registros": [
     {
@@ -1461,7 +1485,7 @@
       ],
       "clases": {
         "E": 4,
-        "C": 2
+        "C": 3
       },
       "menciones_propuestas": [
         "Gn 24:22",
@@ -4400,11 +4424,13 @@
         }
       ],
       "clases": {
-        "E": 5,
-        "C": 5
+        "E": 7,
+        "C": 3
       },
       "menciones_propuestas": [
         "Gn 31:19",
+        "Gn 31:30",
+        "Gn 31:32",
         "Gn 31:34",
         "Gn 31:35",
         "Gn 35:2",
@@ -4412,6 +4438,8 @@
       ],
       "altas": [
         "Gn 31:19",
+        "Gn 31:30",
+        "Gn 31:32",
         "Gn 31:34",
         "Gn 31:35"
       ],
@@ -4532,17 +4560,19 @@
         }
       ],
       "clases": {
-        "C": 4,
-        "E": 4
+        "C": 3,
+        "E": 5
       },
       "menciones_propuestas": [
         "Gn 31:46",
+        "Gn 31:47",
         "Gn 31:48",
         "Gn 31:51",
         "Gn 31:52"
       ],
       "altas": [
         "Gn 31:46",
+        "Gn 31:47",
         "Gn 31:52"
       ],
       "bajas": []
@@ -6490,15 +6520,20 @@
       ],
       "clases": {
         "R": 1,
-        "C": 5,
-        "E": 2
+        "C": 3,
+        "E": 4
       },
       "menciones_propuestas": [
         "Gn 31:19",
+        "Gn 31:30",
+        "Gn 31:32",
         "Gn 31:34",
         "Gn 31:35"
       ],
-      "altas": [],
+      "altas": [
+        "Gn 31:30",
+        "Gn 31:32"
+      ],
       "bajas": []
     },
     {
@@ -13820,6 +13855,28 @@
       "propuesta": "HOM-04a.8"
     },
     {
+      "id": "objetos/aretes",
+      "ref": "Gn 41:42",
+      "clase_previa": "fuera_matriz",
+      "activa": false,
+      "evidencia": [
+        {
+          "tipo": "barrido_literal_control",
+          "coincidencia": "anillo",
+          "referente": "anillo de mano H2885; ficha Anillo"
+        }
+      ],
+      "BES": "Entonces se quitó el anillo de su mano y lo puso en la mano de José. Hizo que lo vistieran con ropa fina de lino y le pusieran una cadena de oro alrededor del cuello.",
+      "historica_exacta": false,
+      "entrantes": [],
+      "original": null,
+      "referencias_documentales": [],
+      "clase_propuesta": "C",
+      "computable_propuesta": false,
+      "justificacion": "Anillo de mano expresamente identificado, no adorno nasal/auricular; corresponde a Anillo.",
+      "propuesta": "HOM-04a.7"
+    },
+    {
       "id": "objetos/baston",
       "ref": "Gn 30:37",
       "clase_previa": "C",
@@ -20615,10 +20672,16 @@
       "referencias_documentales": [
         "Gn 31:30-35"
       ],
-      "clase_propuesta": "C",
-      "computable_propuesta": false,
-      "justificacion": "Referencia documental de rango sin identificación suficiente; no computar sólo por cobertura.",
-      "propuesta": "HOM-04a.8"
+      "clase_propuesta": "E",
+      "computable_propuesta": true,
+      "justificacion": "BES 'mis/tus dioses' designa los objetos sustraídos por Raquel en Gn 31:19, inequívocamente los mismos por el relato y el hebreo de 31:19,34,35. E contextual por sustantivo explícito; no extender R de nota 190.",
+      "propuesta": "HOM-04a.5",
+      "cotejo_adicional": {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "anclaje": "gn-31-30",
+        "enlace_actual": false
+      }
     },
     {
       "id": "objetos/idolo",
@@ -20671,10 +20734,16 @@
       "referencias_documentales": [
         "Gn 31:30-35"
       ],
-      "clase_propuesta": "C",
-      "computable_propuesta": false,
-      "justificacion": "Referencia documental de rango sin identificación suficiente; no computar sólo por cobertura.",
-      "propuesta": "HOM-04a.8"
+      "clase_propuesta": "E",
+      "computable_propuesta": true,
+      "justificacion": "BES 'mis/tus dioses' designa los objetos sustraídos por Raquel en Gn 31:19, inequívocamente los mismos por el relato y el hebreo de 31:19,34,35. E contextual por sustantivo explícito; no extender R de nota 190.",
+      "propuesta": "HOM-04a.5",
+      "cotejo_adicional": {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "anclaje": "gn-31-32",
+        "enlace_actual": false
+      }
     },
     {
       "id": "objetos/idolo",
@@ -21163,10 +21232,22 @@
       "referencias_documentales": [
         "Gn 31:45-52"
       ],
-      "clase_propuesta": "C",
-      "computable_propuesta": false,
-      "justificacion": "Nota lingüística, contextual, tipológica, etimológica o referencia a otro pasaje; no identifica de manera suficiente una mención del referente atestiguado en este versículo. No promover por coincidencia de vocabulario.",
-      "propuesta": "HOM-04a.8"
+      "clase_propuesta": "E",
+      "computable_propuesta": true,
+      "justificacion": "BES explicita montón, antecedente inequívoco de Gn 31:46; nota local 194 identifica gal como majano/montón de piedras. No confundir con topónimo Galaad ni nombres de lugar, conservar sus enlaces.",
+      "propuesta": "HOM-04a.8",
+      "nota_cotejada": {
+        "nota": 194,
+        "ref": "Gn 31:47",
+        "path": "docs/genesis/30-25/index.html",
+        "texto": "Nota explica galʿēd mediante gal (majano, montón de piedras) y ʿēd (testigo)."
+      },
+      "cotejo_adicional": {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "anclaje": "gn-31-47",
+        "enlace_actual": false
+      }
     },
     {
       "id": "objetos/majano",
@@ -28950,10 +29031,16 @@
       "referencias_documentales": [
         "Gn 31:30-35"
       ],
-      "clase_propuesta": "C",
-      "computable_propuesta": false,
-      "justificacion": "Referencia documental de rango sin identificación suficiente; no computar sólo por cobertura.",
-      "propuesta": "HOM-04a.8"
+      "clase_propuesta": "E",
+      "computable_propuesta": true,
+      "justificacion": "BES 'mis/tus dioses' designa los objetos sustraídos por Raquel en Gn 31:19, inequívocamente los mismos por el relato y el hebreo de 31:19,34,35. E contextual por sustantivo explícito; no extender R de nota 190.",
+      "propuesta": "HOM-04a.5",
+      "cotejo_adicional": {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "anclaje": "gn-31-30",
+        "enlace_actual": false
+      }
     },
     {
       "id": "objetos/terafin",
@@ -29006,10 +29093,16 @@
       "referencias_documentales": [
         "Gn 31:30-35"
       ],
-      "clase_propuesta": "C",
-      "computable_propuesta": false,
-      "justificacion": "Referencia documental de rango sin identificación suficiente; no computar sólo por cobertura.",
-      "propuesta": "HOM-04a.8"
+      "clase_propuesta": "E",
+      "computable_propuesta": true,
+      "justificacion": "BES 'mis/tus dioses' designa los objetos sustraídos por Raquel en Gn 31:19, inequívocamente los mismos por el relato y el hebreo de 31:19,34,35. E contextual por sustantivo explícito; no extender R de nota 190.",
+      "propuesta": "HOM-04a.5",
+      "cotejo_adicional": {
+        "path": "docs/genesis/30-25/index.html",
+        "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+        "anclaje": "gn-31-32",
+        "enlace_actual": false
+      }
     },
     {
       "id": "objetos/terafin",
@@ -33073,6 +33166,13 @@
       "nota": 216,
       "texto": "Nota distingue bôr, foso o cisterna vacía, de bəʾēr, pozo de agua; no afirma construcción específica.",
       "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "objetos/majano",
+      "ref": "Gn 31:47",
+      "nota": 194,
+      "path": "docs/genesis/30-25/index.html",
+      "texto": "galʿēd: gal (majano, montón de piedras) + ʿēd (testigo)."
     }
   ],
   "propuestas": [
@@ -33094,7 +33194,7 @@
     },
     {
       "id": "HOM-04a.5",
-      "criterio": "Ídolo cinco E; Terafín R en Gn 31:19 y dos E por anáfora inequívoca del referente especificado. Conservar destino especializado Terafín y acceso a Ídolo mediante relación; no duplicar enlaces visuales. Cotejar Gn 31:30 como indicio adicional en control final."
+      "criterio": "Ídolo siete E, Terafín cuatro E y una R; incluir Gn 31:30 y 31:32 en ambas fichas por referente inequívoco ya identificado; conservar destino especializado Terafín y acceso a Ídolo mediante relación. No duplicar enlaces visuales ni heredar R de nota 190."
     },
     {
       "id": "HOM-04a.6",
@@ -33106,12 +33206,18 @@
     },
     {
       "id": "HOM-04a.8",
-      "criterio": "Ratificar restantes E/R/C y rangos sin cómputo; cinco R locales comprobadas, nota Cilicio 220→221; conservar relaciones y referencias."
+      "criterio": "Ratificar restantes E/R/C y rangos sin cómputo; recuperar Majano Gn 31:47 por montón explícito y nota 194, manteniendo enlaces de lugares; cinco R locales comprobadas, nota Cilicio 220→221; conservar relaciones y referencias."
     }
   ],
   "limites": [
-    "Cotejo por pareja contra BES completo y evidencia hebrea previamente auditada de HOM-01; no nueva lectura exhaustiva independiente del XML hebreo ni de las 36 fichas HTML. Control final debe verificar eventuales omisiones adicionales (en especial Gn 31:30, Gn 31:47, referencias de rango) y revisar las equivalencias propuestas antes de cerrar HOM-04a.",
+    "Cotejo por pareja contra BES completo y evidencia hebrea previamente auditada de HOM-01; revisión adicional de referencias de rango y barrido literal de denominaciones en 1533 versículos. No nueva lectura exhaustiva independiente del XML hebreo ni de las 36 fichas HTML. Control final debe verificar eventuales omisiones no capturadas por variantes y revisar equivalencias propuestas antes de cerrar HOM-04a.",
     "Propuestas sin aprobación, no modificación de catálogos ni sitio. Accesos directos/indirectos sujetos a HOM-04b. Las cinco R preexistentes y la renumeración de Cilicio se comprobarán funcionalmente en HOM-06."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "revision": 2,
+  "revision_anterior": {
+    "sha": "a2dd4e16dd1fa3f5e59f1eae0437ac47cb99fce3",
+    "commit": "f47d19843416748fd7a648ad26089d595bc81f64",
+    "menciones": 216
+  }
 }
