@@ -1,9 +1,9 @@
 {
   "fase": "HOM-02b.3",
   "fecha": "2026-12-10",
-  "estado": "politica_aprobada_propuestas_reformuladas",
+  "estado": "politica_aprobada_con_excepcion_EX01",
   "aprobacion_politica": "Vamos a hacer una cosa, los apéndices Onomástico y de Lugares tienen prioridad. Así, términos como \"Aja la egipcia\" o \"\"Ur de los caldeos\" dirigentes sólo a una ficha en lugares o en el Onomástico. En cualquier caso estas fichas ya estarían relacionadas con las tribus en la propia ficha. Así no complicamos ni la lectura ni la estructura subyacente. Fijate que podemos solucionar con esta política.",
-  "criterio": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES.",
+  "criterio": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES. Excepción EX01: el sintagma completo hijos de Het enlaza a Heteos en sus nueve apariciones de Génesis; no extrapolar a hijos de Israel ni otras fórmulas.",
   "solapamientos_previos": [
     {
       "id": "tribus/cananeo",
@@ -64,42 +64,6 @@
       "ref": "Gn 49:9",
       "primary": "onomastico/juda",
       "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:3",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:5",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:7",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:16",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:18",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:20",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
     }
   ],
   "solapamientos_adicionales": [
@@ -143,7 +107,7 @@
       "id": "tribus/heteo",
       "primary": "onomastico/efron",
       "ref": "Gn 23:10",
-      "motivo": "nombre y gentilicio"
+      "motivo": "Retirar solo el enlace redundante de hitita asociado a Efrón; el sintagma hijos de Het mantiene cobertura tribal directa por EX01."
     },
     {
       "id": "tribus/heteo",
@@ -319,22 +283,33 @@
   ],
   "controles": {
     "menciones": 134,
-    "indirectas_iniciales": 16,
-    "pares_adicionales": 18,
-    "ocurrencias_adicionales": 19,
-    "indirectas_total": 34,
-    "directas_total": 100,
-    "indirectas_si_homogeneiza_hijos_de_het": 36,
-    "directas_si_homogeneiza_hijos_de_het": 98,
+    "indirectas": 27,
+    "directas": 107,
+    "ocurrencias_tribales_finales_previstas": 110,
+    "ocurrencias_a_intervenir": 32,
+    "retirar_marcado": 19,
+    "reasignar_Hebreos": 5,
+    "reasignar_Jacob": 1,
+    "menciones_sin_cobertura_documental": [],
+    "cobertura_no_aprobada": [],
+    "solapamientos": [],
+    "retornos": 247,
     "relaciones": 17,
-    "relaciones_existentes_html": 2,
+    "relaciones_html": 2,
+    "relaciones_modal": 2,
+    "relaciones_alguna_interfaz": 3,
+    "relaciones_faltantes_ambas": 14,
     "relaciones_faltantes_html": 15,
-    "fuera_matriz": []
+    "relaciones_faltantes_modal": 15,
+    "destinos_invalidos": 0,
+    "app_fuente_publica_identica": true,
+    "reasignar_Het_a_tribus": 7,
+    "conservar_Het_tribal": 2
   },
   "propuestas": [
     {
       "id": "HOM-02b.3a-R",
-      "criterio": "Ratificar la política de prioridad para los 16 solapamientos anteriores y los 18 pares adicionales de nombres con gentilicio. Conservar 134 menciones y 247 retornos. En escenas conservar el enlace primario de persona/lugar y dejar sin enlace tribal redundante el descriptor; no cambiar palabras."
+      "criterio": "Ratificar la prioridad de Onomástico y Lugares salvo EX01; conservar 134 menciones y 247 retornos. Retirar únicamente marcado tribal redundante, sin alterar palabras."
     },
     {
       "id": "HOM-02b.3b-R",
@@ -350,12 +325,28 @@
     },
     {
       "id": "HOM-02b.3e-R",
-      "criterio": "Homogeneizar además los dos casos restantes de «hijos de Het» Gn 25:10 y 49:32 (hoy enlace de toda expresión a Heteos) con los seis casos que enlazan a Het: un único destino Onomástico, conservar cómputo Heteos. Mantener enlaces directos de referentes colectivos autónomos, incluidas bendiciones con sentido tribal. Si se aprueba: 98 pares directos y 36 indirectos."
+      "criterio": "Sustituida por EX01 aprobada explícitamente: nueve enlaces de sintagma completo hijos de Het a Heteos; dos existentes conservados, siete reasignados. No extrapolar a hijos de Israel. 107 pares directos y 27 indirectos."
     }
   ],
   "limites": [
-    "No se han modificado archivos operativos. Las relaciones faltantes se proponen mediante mecanismo ordinario existente; se debe comprobar reproducibilidad y presentación en HOM-02b.4/HOM-06.",
-    "La política general es explícita; la homogeneización de los dos casos hijos de Het y el alcance exacto de las relaciones son propuestas de aplicación pendientes."
+    "No se han modificado archivos operativos. Las relaciones ordinarias pendientes deben integrarse y comprobarse en HOM-06.",
+    "EX01 es una excepción explícitamente aprobada, no una regla general de expresiones genealógicas."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "excepcion": "hom02b3-excepcion-hijos-de-het.json",
+  "controles_historicos_pre_EX01": {
+    "menciones": 134,
+    "indirectas_iniciales": 16,
+    "pares_adicionales": 18,
+    "ocurrencias_adicionales": 19,
+    "indirectas_total": 34,
+    "directas_total": 100,
+    "indirectas_si_homogeneiza_hijos_de_het": 36,
+    "directas_si_homogeneiza_hijos_de_het": 98,
+    "relaciones": 17,
+    "relaciones_existentes_html": 2,
+    "relaciones_faltantes_html": 15,
+    "fuera_matriz": []
+  },
+  "casos_hijos_de_het_propuesta_estado": "revocada_por_EX01; conservar como antecedente histórico"
 }
