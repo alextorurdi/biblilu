@@ -59,3 +59,12 @@ Aprobadas las cinco propuestas y aclaración Amorreo: redirección técnica here
 ## HOM-02b.2 — Cotejo de referencias y retornos (2026-12-10)
 
 Cinco lotes verificados directamente: 47 fichas, 27 escenas, 232 retornos actuales presentes y 15 nuevos con destino válido. 247 retornos propuestos: 134 computables y 113 académicos/contextuales. 1005 referencias normalizadas, sin divergencias entre texto de referencias HTML y catálogo. Cinco propuestas pendientes. Sin cambios operativos.
+
+
+## HOM-02b.2 — Cierre definitivo documental (2026-12-10)
+
+Aprobadas HOM-02b.2a–e; 47 registros, 232 retornos ratificados y 15 altas, 247 destinos válidos (134 E y 113 contextuales), sin duplicados ni computables sin retorno. Cierre 7e80f52. Integración operativa reservada a HOM-06.
+
+## HOM-02b.3 — Cotejo de enlaces entrantes (2026-12-10)
+
+Relectura independiente de las 34 escenas y 1533 versículos en tres lotes: 123 ocurrencias tribales, 119 pares, paridad íntegra con HOM-00; 112 pares computables enlazados, 22 computables sin enlace propio y siete entradas no computables. Seis reasignaciones Hebreos/Israelitas propuestas, un enlace contextual Israelitas Gn 49:24 a resolver, 16 solapamientos con Lugares/Onomástico para acceso secundario sin perder enlaces existentes. Cinco propuestas pendientes. No se modifica BES, notas ni producción; viabilidad técnica en b.4 y HOM-06.
