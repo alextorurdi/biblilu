@@ -1,0 +1,67 @@
+[
+  {
+    "path": ".github/workflows/ro02-objetos.yml",
+    "sha": "9886733c482bee454f08cfbf3390bb9bc16e792d",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro02-objetos.yml','scripts/check_ro02_objetos.py','docs/apendices/objetos/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro03-objetos.yml",
+    "sha": "83dca83afe46654bdcb1a4c98e995bf42d7b44c6",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro03-objetos.yml','scripts/check_ro03_objetos.py','docs/apendices/objetos/**','docs/bibliografia/index.html','data/bibliography_apa7.json']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro04a-objetos.yml",
+    "sha": "fb1847240e293a77973997824bfa1f99b6e610fe",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04a-objetos.yml','scripts/check_ro04a_objetos.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro04b5-integrar.yml",
+    "sha": "a071238129c8d534d713817f1236026e72c55590",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04b5-integrar.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro04b5-objetos.yml",
+    "sha": "924d33b5662c804018d136651e07849b4b208c7e",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04b5-objetos.yml']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro04c-objetos.yml",
+    "sha": "6bfab6d131f5aead2f140121545007a965469416",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04c-objetos.yml','scripts/prepare_ro04c_objetos.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro04d-objetos.yml",
+    "sha": "6e11a5bee7f5ffeaa1054207093e161c5e2e0046",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04d-objetos.yml','scripts/prepare_ro04d_objetos.py','scripts/check_ro04d_objetos.py']",
+    "permissions": [
+      "  contents: write",
+      "            git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro04e-objetos.yml",
+    "sha": "cb935cb19fbd041bf0cfdb8e9dd41b746f22da22",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro04e-objetos.yml','scripts/check_ro04e_objetos.py']",
+    "permissions": []
+  }
+]
