@@ -1,0 +1,26 @@
+name: HOM-06b.3 independent final audit
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom06b3-final.yml'
+      - 'scripts/check_hom06b3_final.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/check_hom06b3_final.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom06b3-final-control
+          path: build/hom06b3/final-control.json
