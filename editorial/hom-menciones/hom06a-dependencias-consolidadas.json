@@ -1,6 +1,6 @@
 {
   "fase": "HOM-06a",
-  "estado": "inventario_previo_unificado_pendiente_revalidacion_y_censo_workflows",
+  "estado": "dependencias_previas_revalidadas_censo_workflows_pendiente",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom02b4-cotejo.json",
@@ -454,5 +454,41 @@
       "sha_conflicts": []
     }
   ],
-  "limites": "Unión de dependencias previamente leídas; no equivale a censo completo de árbol ni a revalidación actual de cada blob."
+  "limites": "Unión de dependencias previamente leídas; no equivale a censo completo de árbol ni a revalidación actual de cada blob.",
+  "control": {
+    "total": 50,
+    "unicas": 50,
+    "correctas": 50,
+    "divergencias": [],
+    "lotes": [
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-01.json",
+        "sha": "437b2674014c7e625bfbba9d35e09b0cc04fddd2"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-02.json",
+        "sha": "347b472622ef04311262e39bf39aca4c61652e34"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-03.json",
+        "sha": "9deb618967b2dc259d5653a1e59993e9a4e62784"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-04.json",
+        "sha": "f8e4264cee927d54cd8c9ca7365e11081c720eb4"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-05.json",
+        "sha": "8033892be8278209eb2d7f95ccc2eba2f57fca20"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-06.json",
+        "sha": "7b441b42e5888cd51ab5572bb2a9091f1fa669d7"
+      },
+      {
+        "path": "editorial/hom-menciones/hom06a-dependencias-control-07.json",
+        "sha": "60b79c18f5db16e4bc2031928b49af959469b1c4"
+      }
+    ]
+  }
 }
