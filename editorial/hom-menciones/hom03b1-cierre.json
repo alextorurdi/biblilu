@@ -1,0 +1,45 @@
+{
+  "fase": "HOM-03b.1",
+  "fecha": "2026-12-10",
+  "estado": "cerrada_definitivamente_documental",
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03b.1a",
+      "HOM-03b.1b",
+      "HOM-03b.1c",
+      "HOM-03b.1d",
+      "HOM-03b.1e"
+    ],
+    "literal": "Apruebo HOM-03b.1a, HOM-03b.1b, HOM-03b.1c, HOM-03b.1d y HOM-03b.1e. Registra las decisiones, realiza los controles finales, cierra HOM-03b.1 y continúa con HOM-03b.2, cotejando individualmente los 151 retornos existentes, el nuevo retorno de Piedra y las referencias bíblicas de las 27 fichas."
+  },
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom03b1-cotejo.json",
+      "sha": "8cdcf32074a18bc65bb63c1b7a7c2a2a8c57d2a1"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03a-matriz-aprobada.json",
+      "sha": "8d4e3b184276c52acd1502a494e46566aa341ab5"
+    }
+  ],
+  "controles": {
+    "registros": 27,
+    "computables": 146,
+    "esperadas": 146,
+    "faltantes": [],
+    "extra": [],
+    "desajustes": [],
+    "capas": true,
+    "orden": true,
+    "mirra": 0,
+    "propuestas": 5,
+    "duplicados": 0
+  },
+  "bloqueantes": [],
+  "reservas": [
+    "Integración operativa diferida a HOM-06; destinos HTML y referencias se cotejan en HOM-03b.2."
+  ],
+  "siguiente": "HOM-03b.2",
+  "publicacion_autorizada": false
+}
