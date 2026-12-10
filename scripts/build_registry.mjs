@@ -2,11 +2,19 @@
  * Uso: node scripts/build_registry.mjs [--check]
  * No modifica fichas ni páginas publicadas; reconstituye el registro desde las fuentes.
  */
-import {readFileSync,writeFileSync,existsSync} from "node:fs";
+import {readFileSync,writeFileSync,existsSync,lstatSync} from "node:fs";
 import {spawnSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 import {dirname,resolve} from "node:path";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
+const homPathExists=p=>{try{lstatSync(resolve(ROOT,p));return true;}catch(e){if(e.code==="ENOENT")return false;throw e;}};
+if(homPathExists("editorial/hom-menciones/hom06c-candidato.json")){
+  const args=process.argv.slice(2);
+  if(args.length>1 || (args.length===1 && args[0]!=="--check")) throw new Error("HOM: argumentos no admitidos");
+  const r=spawnSync("python3",[resolve(ROOT,"scripts/stage_genesis_hom.py"),"--registry",...args],{stdio:"inherit"});
+  process.exit(r.status??1);
+}
+if(homPathExists("editorial/hom-menciones/hom06c-plan.json")) throw new Error("HOM: falta manifiesto, generación bloqueada");
 if(existsSync(resolve(ROOT,"editorial/rim-instrumentos/rim06c-candidato.json"))){
   const args=process.argv.slice(2);
   if(args.length>1 || (args.length===1 && args[0]!=="--check")) throw new Error("RIM: argumentos no admitidos");
