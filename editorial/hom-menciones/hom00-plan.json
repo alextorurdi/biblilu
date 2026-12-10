@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM04a_cerrada_HOM04b1_propuestas_pendientes",
+  "estado": "HOM04b1_cerrada_HOM04b2_propuestas_pendientes",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -360,7 +360,7 @@
     {
       "id": "HOM-04",
       "objetivo": "Propuestas RO: 36 fichas; atención a Puerta Gn 24:60, Cabaña Gn 33:17, Cilicio Gn 37:34.",
-      "estado": "HOM04a_cerrada_HOM04b1_propuestas_pendientes",
+      "estado": "HOM04b1_cerrada_HOM04b2_propuestas_pendientes",
       "control": "hom04a-cotejo.json",
       "control_adicional": "hom04a-control-adicional.json",
       "propuestas": [
@@ -386,7 +386,7 @@
         "referencias": 603,
         "variantes_descartadas": 26
       },
-      "siguiente": "Aprobacion HOM-04b.1a–e; despues HOM-04b.2",
+      "siguiente": "Aprobacion HOM-04b.2a–e; despues HOM-04b.3",
       "matriz_aprobada": "hom04a-matriz-aprobada.json",
       "cierre_a": "hom04a-cierre.json",
       "inventario_b": "hom04b-inventario.json",
@@ -409,6 +409,47 @@
         "rangos": 11,
         "cambios_contenido": 15,
         "sin_cambio": 21,
+        "errores": []
+      },
+      "cierre_b1": "hom04b1-cierre.json",
+      "control_b2": "hom04b2-cotejo.json",
+      "propuestas_b2": [
+        "HOM-04b.2a",
+        "HOM-04b.2b",
+        "HOM-04b.2c",
+        "HOM-04b.2d",
+        "HOM-04b.2e"
+      ],
+      "controles_b2": {
+        "registros": 36,
+        "escenas": 34,
+        "versiculos": 1533,
+        "anclajes_duplicados": [],
+        "actuales": 213,
+        "altas": 21,
+        "refs": 603,
+        "internas": 152,
+        "externas": 451,
+        "rangos_internos": 44,
+        "refs_nuevas": 25,
+        "refs_nuevas_ya_en_retornos": 18,
+        "refs_nuevas_no_en_retornos": 7,
+        "ocurrencias_referencias": 213,
+        "ocurrencias_html": 285,
+        "academicos_extra": 10,
+        "computables_cubiertos_rango": 115,
+        "duplicados_refs": 0,
+        "retornos_propuestos": 234,
+        "clases_retornos": {
+          "C": 13,
+          "E": 216,
+          "R": 5
+        },
+        "referencias_normalizadas_proyectadas": 628,
+        "internas_proyectadas": 177,
+        "externas_proyectadas": 451,
+        "computables_sin_retorno": [],
+        "computables_sin_ref_propuesta": [],
         "errores": []
       }
     },
