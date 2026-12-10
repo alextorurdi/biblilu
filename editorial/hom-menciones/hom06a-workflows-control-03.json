@@ -1,0 +1,64 @@
+[
+  {
+    "path": ".github/workflows/prepublicacion-p9.yml",
+    "sha": "a73083fd0a29c1808bce2395cab24e5ca94f3fd1",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [integracion-p9-genesis-20261204]\n    paths: ['scripts/build_genesis_p9.py','scripts/build_registry_p9.py','scripts/build_metadata_p9.py','scripts/stage_genesis_p9.py','scripts/build.py','scripts/check_genesis_p8_preview.py','.github/workflows/prepublicacion-p9.yml']\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "            git push origin HEAD:refs/heads/integracion-p9-genesis-20261204"
+    ]
+  },
+  {
+    "path": ".github/workflows/publicar-seres-vivos.yml",
+    "sha": "995a13e4923c47f59ef713385b3e1be4dcb64940",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - 'data/**'\n      - 'docs/**'\n      - 'scripts/**'\n      - 'editorial/p8-genesis-25-50/**'\n      - 'editorial/p9-genesis-25-50/**'\n      - 'editorial/approved-pages/**'\n      - 'editorial/rsv-seres-vivos/rsv06c-candidato.json'\n      - 'editorial/rim-instrumentos/rim06c-candidato.json'\n      - '.github/workflows/publicar-seres-vivos.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/revision-p8-bibliografia.yml",
+    "sha": "f3372bca36b7d71ab5cfdf2f1a42ccc88012c34b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-p8-integracion-20261204]\n    paths: ['scripts/cotejar_doi_p8.py','.github/workflows/revision-p8-bibliografia.yml']\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/revision-p8-integracion.yml",
+    "sha": "f9873ce73c9c87ad43709a964703ee7d6472d750",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-p8-integracion-20261204]\n    paths: ['editorial/p8-genesis-25-50/manifest.json','editorial/p8-genesis-25-50/overlay/**','.github/workflows/revision-p8-integracion.yml','scripts/integrar_genesis_p8.py','scripts/armonizar_cartografia_p8.py','scripts/build.py','scripts/build_genesis_p8_preview.py','scripts/check_genesis_p8_preview.py']\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim01-control.yml",
+    "sha": "f148ef61020f713631e707394559a5a9d621df42",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - 'docs/apendices/instrumentos/index.html'\n      - 'scripts/check_rim01.py'\n      - '.github/workflows/rim01-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim02-control.yml",
+    "sha": "6ed644358b71b9952d342c207d0523a67aab280c",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - 'docs/apendices/instrumentos/*/index.html'\n      - 'scripts/check_rim02.py'\n      - '.github/workflows/rim02-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim04c-control.yml",
+    "sha": "4efcbf9e69383dcaaba833c62757dfc73689bdfc",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - '.github/workflows/rim04c-control.yml'\n      - 'scripts/check_rim04c.py'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim04c-integracion.yml",
+    "sha": "fb2bf98476db8d80103747435ad06d5e4452a37b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - '.github/workflows/rim04c-integracion.yml'\n      - 'scripts/stage_rim04c.py'\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-rim-instrumentos"
+    ]
+  }
+]
