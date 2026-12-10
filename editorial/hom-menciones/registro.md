@@ -240,3 +240,8 @@ Aprobación expresa a–e; 234 retornos (216 E, 5 R, 13 C), 221 menciones, 628 r
 ## HOM-04b.3 — Cotejo directo y propuestas (2026-12-10)
 
 Tres lotes de lectura de 34 escenas: 1533 versículos, 262 notas, 227 ocurrencias/202 pares, paridad exacta con inventario. 199 pares computables actuales y 3 contextuales. Retirar dos enlaces a arqueros, conservar enlace comparativo Pozo nota 216 sin cómputo. 22 menciones sin enlace propio: 17 altas directas (16 texto/1 nota) y cinco indirectas Ídolo vía Terafín; añadir además enlace de identificación en nota 190 sin duplicar cómputo. Relación recíproca verificada en fuente y HTML, acceso modal faltante propuesto para HOM-06. Simulación reversible de 20 intervenciones, sin anidamiento en fragmentos, nombres propios preservados. Proyección 243 ocurrencias (236 texto, 7 nota), 216 pares directos, 5 indirectos, una pareja contextual accesible, 221 menciones y 234 retornos. Cotejo a1676dc, cinco propuestas pendientes. Sin ejecución de generadores/navegador ni modificaciones de producción.
+
+
+## HOM-04b.3 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–e; control adicional 71b984b y revalidación de 11 fuentes, 227 ocurrencias de tres lotes, 225 conservadas, dos retiradas, 18 altas y 243 proyectadas (236 texto, siete nota); 216 pares directos, cinco indirectos, un par contextual Pozo Gn 37:24; 221 menciones, 234 retornos, 628 referencias. Cero discrepancias, faltantes o propuestas pendientes. Aprobaciones 83b8e71; acta 8594e54. HOM-04b.4 abierta; integración y pruebas operativas en HOM-06. Sin publicación.
