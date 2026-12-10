@@ -1,12 +1,12 @@
 {
   "fase": "HOM-02b.3",
-  "estado": "consolidada_documentalmente_politica_y_excepcion_aprobadas",
+  "estado": "consolidada_documentalmente_politica_EX01_VIS01_aprobadas",
   "fecha": "2026-12-10",
   "autorizacion_politica": "Vamos a hacer una cosa, los apéndices Onomástico y de Lugares tienen prioridad. Así, términos como \"Aja la egipcia\" o \"\"Ur de los caldeos\" dirigentes sólo a una ficha en lugares o en el Onomástico. En cualquier caso estas fichas ya estarían relacionadas con las tribus en la propia ficha. Así no complicamos ni la lectura ni la estructura subyacente. Fijate que podemos solucionar con esta política.",
   "continuacion": "Revisa el estado y continua",
   "alcance": "Aplicar la política editorial explícita a las propuestas reformuladas, sin interpretar la continuación como autorización de publicación ni de un cambio de arquitectura.",
-  "decision_derivada": "Revocada la homogeneización a Onomástico de hijos de Het: EX01 aprobada explícitamente. Nueve sintagmas completos a Heteos; se mantiene el criterio contextual de hijos de Israel.",
-  "criterios": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES.",
+  "decision_derivada": "Revocada la homogeneización a Onomástico de hijos de Het: EX01 aprobada explícitamente. Nueve sintagmas completos a Heteos; se mantiene el criterio contextual de hijos de Israel. VIS01 fusiona las 19 expresiones personales en un solo enlace Onomástico. La excepción EX01 se mantiene.",
+  "criterios": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES. VIS01: el enlace primario abarca el sintagma identificativo completo; no solo el nombre propio. Se conserva la estructura de menciones.",
   "controles": {
     "menciones": 134,
     "indirectas": 27,
@@ -30,7 +30,10 @@
     "destinos_invalidos": 0,
     "app_fuente_publica_identica": true,
     "reasignar_Het_a_tribus": 7,
-    "conservar_Het_tribal": 2
+    "conservar_Het_tribal": 2,
+    "fusiones_visuales": 19,
+    "versiculos_fusiones": 16,
+    "escenas_fusiones": 11
   },
   "pares_indirectos": [
     {
@@ -1090,11 +1093,16 @@
       "text": "hebreo",
       "ref": "Gn 14:13",
       "path": "docs/genesis/14/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/hebreos",
       "destinos_primarios": [
         "onomastico/abraham"
-      ]
+      ],
+      "etiqueta_visual": "Abram el hebreo",
+      "offset_BES": 47,
+      "ancla_original": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/abraham\" data-inicio=\"47\" data-ref=\"14:13\" href=\"../../apendices/onomastico/abraham/index.html\">Abram</a> el <a class=\"entry-link term tribus\" data-entry=\"tribus/israelitas\" data-inicio=\"56\" data-ref=\"14:13\" href=\"../../apendices/tribus/israelitas/index.html\">hebreo</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/abraham\" data-inicio=\"47\" data-ref=\"14:13\" href=\"../../apendices/onomastico/abraham/index.html\">Abram el hebreo</a>",
+      "blob": "cb63885c23192c29619087ac6192fcb32b11711f"
     },
     {
       "id": "tribus/amorreos",
@@ -1102,11 +1110,16 @@
       "text": "amorreo",
       "ref": "Gn 14:13",
       "path": "docs/genesis/14/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/amorreos",
       "destinos_primarios": [
         "onomastico/mamre"
-      ]
+      ],
+      "etiqueta_visual": "Mamre el amorreo",
+      "offset_BES": 99,
+      "ancla_original": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/mamre\" data-inicio=\"99\" data-ref=\"14:13\" href=\"../../apendices/onomastico/mamre/index.html\">Mamre</a> el <a class=\"entry-link term tribus\" data-entry=\"tribus/amorreos\" data-inicio=\"108\" data-ref=\"14:13\" href=\"../../apendices/tribus/amorreos/index.html\">amorreo</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/mamre\" data-inicio=\"99\" data-ref=\"14:13\" href=\"../../apendices/onomastico/mamre/index.html\">Mamre el amorreo</a>",
+      "blob": "cb63885c23192c29619087ac6192fcb32b11711f"
     },
     {
       "id": "tribus/egipcios",
@@ -1114,11 +1127,16 @@
       "text": "egipcia",
       "ref": "Gn 16:1",
       "path": "docs/genesis/16/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/egipcios",
       "destinos_primarios": [
         "onomastico/agar"
-      ]
+      ],
+      "etiqueta_visual": "una sierva egipcia llamada Agar",
+      "offset_BES": 61,
+      "ancla_original": "una sierva <a class=\"entry-link term tribus\" data-entry=\"tribus/egipcios\" data-inicio=\"72\" data-ref=\"16:1\" href=\"../../apendices/tribus/egipcios/index.html\">egipcia</a> llamada <a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"88\" data-ref=\"16:1\" href=\"../../apendices/onomastico/agar/index.html\">Agar</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"61\" data-ref=\"16:1\" href=\"../../apendices/onomastico/agar/index.html\">una sierva egipcia llamada Agar</a>",
+      "blob": "e0d6aeaa6f84592399515dd2aeb976fd700fa504"
     },
     {
       "id": "tribus/egipcios",
@@ -1126,11 +1144,16 @@
       "text": "egipcia",
       "ref": "Gn 16:3",
       "path": "docs/genesis/16/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/egipcios",
       "destinos_primarios": [
         "onomastico/agar"
-      ]
+      ],
+      "etiqueta_visual": "Agar, su sierva egipcia",
+      "offset_BES": 81,
+      "ancla_original": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"81\" data-ref=\"16:3\" href=\"../../apendices/onomastico/agar/index.html\">Agar</a>, su sierva <a class=\"entry-link term tribus\" data-entry=\"tribus/egipcios\" data-inicio=\"97\" data-ref=\"16:3\" href=\"../../apendices/tribus/egipcios/index.html\">egipcia</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"81\" data-ref=\"16:3\" href=\"../../apendices/onomastico/agar/index.html\">Agar, su sierva egipcia</a>",
+      "blob": "e0d6aeaa6f84592399515dd2aeb976fd700fa504"
     },
     {
       "id": "tribus/egipcios",
@@ -1138,11 +1161,16 @@
       "text": "egipcia",
       "ref": "Gn 21:9",
       "path": "docs/genesis/20/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/egipcios",
       "destinos_primarios": [
         "onomastico/agar"
-      ]
+      ],
+      "etiqueta_visual": "Agar la egipcia",
+      "offset_BES": 20,
+      "ancla_original": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"20\" data-ref=\"21:9\" href=\"../../apendices/onomastico/agar/index.html\">Agar</a> la <a class=\"entry-link term tribus\" data-entry=\"tribus/egipcios\" data-inicio=\"28\" data-ref=\"21:9\" href=\"../../apendices/tribus/egipcios/index.html\">egipcia</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/agar\" data-inicio=\"20\" data-ref=\"21:9\" href=\"../../apendices/onomastico/agar/index.html\">Agar la egipcia</a>",
+      "blob": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44"
     },
     {
       "id": "tribus/heteo",
@@ -1150,11 +1178,16 @@
       "text": "hitita",
       "ref": "Gn 23:10",
       "path": "docs/genesis/20/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/efron"
-      ]
+      ],
+      "etiqueta_visual": "Efrón el hitita",
+      "offset_BES": 0,
+      "ancla_original": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/efron\" data-inicio=\"0\" data-ref=\"23:10\" href=\"../../apendices/onomastico/efron/index.html\">Efrón</a> el <a class=\"entry-link term tribus\" data-entry=\"tribus/heteo\" data-inicio=\"9\" data-ref=\"23:10\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"entry-link term onomastico\" data-entry=\"onomastico/efron\" data-inicio=\"0\" data-ref=\"23:10\" href=\"../../apendices/onomastico/efron/index.html\">Efrón el hitita</a>",
+      "blob": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44"
     },
     {
       "id": "tribus/heteo",
@@ -1162,11 +1195,16 @@
       "text": "hitita",
       "ref": "Gn 25:9",
       "path": "docs/genesis/25/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/zohar-heteo"
-      ]
+      ],
+      "etiqueta_visual": "Zohar el hitita",
+      "offset_BES": 92,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/zohar-heteo\" href=\"../../apendices/onomastico/zohar-heteo/index.html\">Zohar</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/zohar-heteo\" href=\"../../apendices/onomastico/zohar-heteo/index.html\">Zohar el hitita</a>",
+      "blob": "2ccbce4e48357eccedda60a1c3be4b974c579921"
     },
     {
       "id": "tribus/egipcios",
@@ -1174,11 +1212,16 @@
       "text": "egipcia",
       "ref": "Gn 25:12",
       "path": "docs/genesis/25/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/egipcios",
       "destinos_primarios": [
         "onomastico/agar"
-      ]
+      ],
+      "etiqueta_visual": "Agar la egipcia",
+      "offset_BES": 60,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/agar\" href=\"../../apendices/onomastico/agar/index.html\">Agar</a> la <a class=\"term p6-entity tribus\" data-entry=\"tribus/egipcios\" href=\"../../apendices/tribus/egipcios/index.html\">egipcia</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/agar\" href=\"../../apendices/onomastico/agar/index.html\">Agar la egipcia</a>",
+      "blob": "2ccbce4e48357eccedda60a1c3be4b974c579921"
     },
     {
       "id": "tribus/heteo",
@@ -1186,12 +1229,16 @@
       "text": "hitita",
       "ref": "Gn 26:34",
       "path": "docs/genesis/25-19/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
-        "onomastico/beeri-heteo",
-        "onomastico/elon-padre-de-basemat"
-      ]
+        "onomastico/beeri-heteo"
+      ],
+      "etiqueta_visual": "Beeri el hitita",
+      "offset_BES": 68,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/beeri-heteo\" href=\"../../apendices/onomastico/beeri-heteo/index.html\">Beeri</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/beeri-heteo\" href=\"../../apendices/onomastico/beeri-heteo/index.html\">Beeri el hitita</a>",
+      "blob": "8793865d83505589ff8745a3d3f4a7110ef60999"
     },
     {
       "id": "tribus/heteo",
@@ -1199,12 +1246,16 @@
       "text": "hitita",
       "ref": "Gn 26:34",
       "path": "docs/genesis/25-19/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
-        "onomastico/beeri-heteo",
         "onomastico/elon-padre-de-basemat"
-      ]
+      ],
+      "etiqueta_visual": "Elón el hitita",
+      "offset_BES": 106,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/elon-padre-de-basemat\" href=\"../../apendices/onomastico/elon-padre-de-basemat/index.html\">Elón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/elon-padre-de-basemat\" href=\"../../apendices/onomastico/elon-padre-de-basemat/index.html\">Elón el hitita</a>",
+      "blob": "8793865d83505589ff8745a3d3f4a7110ef60999"
     },
     {
       "id": "tribus/heveo",
@@ -1212,11 +1263,16 @@
       "text": "heveo",
       "ref": "Gn 34:2",
       "path": "docs/genesis/33-18/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heveo",
       "destinos_primarios": [
         "onomastico/hamor"
-      ]
+      ],
+      "etiqueta_visual": "Hamor el heveo",
+      "offset_BES": 16,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/hamor\" href=\"../../apendices/onomastico/hamor/index.html\">Hamor</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heveo\" href=\"../../apendices/tribus/heveo/index.html\">heveo</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/hamor\" href=\"../../apendices/onomastico/hamor/index.html\">Hamor el heveo</a>",
+      "blob": "b8f9d0663ff1efb1ad92b0ab27545f3812ba4862"
     },
     {
       "id": "tribus/heteo",
@@ -1224,11 +1280,16 @@
       "text": "hitita",
       "ref": "Gn 36:2",
       "path": "docs/genesis/36/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/elon-padre-de-basemat"
-      ]
+      ],
+      "etiqueta_visual": "Elón el hitita",
+      "offset_BES": 42,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/elon-padre-de-basemat\" href=\"../../apendices/onomastico/elon-padre-de-basemat/index.html\">Elón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/elon-padre-de-basemat\" href=\"../../apendices/onomastico/elon-padre-de-basemat/index.html\">Elón el hitita</a>",
+      "blob": "f8c33646a93f6733c14c2bfe047326425dc719b3"
     },
     {
       "id": "tribus/heveo",
@@ -1236,11 +1297,16 @@
       "text": "heveo",
       "ref": "Gn 36:2",
       "path": "docs/genesis/36/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heveo",
       "destinos_primarios": [
         "onomastico/zibeon-hijo-de-seir"
-      ]
+      ],
+      "etiqueta_visual": "Zibeón el heveo",
+      "offset_BES": 92,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/zibeon-hijo-de-seir\" href=\"../../apendices/onomastico/zibeon-hijo-de-seir/index.html\">Zibeón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heveo\" href=\"../../apendices/tribus/heveo/index.html\">heveo</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/zibeon-hijo-de-seir\" href=\"../../apendices/onomastico/zibeon-hijo-de-seir/index.html\">Zibeón el heveo</a>",
+      "blob": "f8c33646a93f6733c14c2bfe047326425dc719b3"
     },
     {
       "id": "tribus/horeos",
@@ -1248,11 +1314,16 @@
       "text": "horeo",
       "ref": "Gn 36:20",
       "path": "docs/genesis/36/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/horeos",
       "destinos_primarios": [
         "onomastico/seir-horeo"
-      ]
+      ],
+      "etiqueta_visual": "Seir el horeo",
+      "offset_BES": 26,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/seir-horeo\" href=\"../../apendices/onomastico/seir-horeo/index.html\">Seir</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/horeos\" href=\"../../apendices/tribus/horeos/index.html\">horeo</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/seir-horeo\" href=\"../../apendices/onomastico/seir-horeo/index.html\">Seir el horeo</a>",
+      "blob": "f8c33646a93f6733c14c2bfe047326425dc719b3"
     },
     {
       "id": "tribus/cananeo",
@@ -1260,11 +1331,16 @@
       "text": "cananeo",
       "ref": "Gn 38:2",
       "path": "docs/genesis/38/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/cananeo",
       "destinos_primarios": [
         "onomastico/sua-suegro-de-juda"
-      ]
+      ],
+      "etiqueta_visual": "un cananeo llamado Súa",
+      "offset_BES": 22,
+      "ancla_original": "un <a class=\"term p6-entity tribus\" data-entry=\"tribus/cananeo\" href=\"../../apendices/tribus/cananeo/index.html\">cananeo</a> llamado <a class=\"term p6-entity onomastico\" data-entry=\"onomastico/sua-suegro-de-juda\" href=\"../../apendices/onomastico/sua-suegro-de-juda/index.html\">Súa</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/sua-suegro-de-juda\" href=\"../../apendices/onomastico/sua-suegro-de-juda/index.html\">un cananeo llamado Súa</a>",
+      "blob": "3ff8dd39bb333498a79c64f7cf99766224997bf1"
     },
     {
       "id": "tribus/egipcios",
@@ -1272,11 +1348,16 @@
       "text": "egipcio",
       "ref": "Gn 39:1",
       "path": "docs/genesis/39/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/egipcios",
       "destinos_primarios": [
         "onomastico/potifar"
-      ]
+      ],
+      "etiqueta_visual": "Potifar, un egipcio",
+      "offset_BES": 27,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/potifar\" href=\"../../apendices/onomastico/potifar/index.html\">Potifar</a>, un <a class=\"term p6-entity tribus\" data-entry=\"tribus/egipcios\" href=\"../../apendices/tribus/egipcios/index.html\">egipcio</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/potifar\" href=\"../../apendices/onomastico/potifar/index.html\">Potifar, un egipcio</a>",
+      "blob": "a71bbae3df2337c0bd49df3daf28f2dd8de88118"
     },
     {
       "id": "tribus/israelitas",
@@ -1338,11 +1419,16 @@
       "text": "hitita",
       "ref": "Gn 49:29",
       "path": "docs/genesis/47-27/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/efron"
-      ]
+      ],
+      "etiqueta_visual": "Efrón el hitita",
+      "offset_BES": 123,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón el hitita</a>",
+      "blob": "61e498ce6a7e93adadfc0c37bdab359e955ece80"
     },
     {
       "id": "tribus/heteo",
@@ -1350,11 +1436,16 @@
       "text": "hitita",
       "ref": "Gn 49:30",
       "path": "docs/genesis/47-27/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/efron"
-      ]
+      ],
+      "etiqueta_visual": "Efrón el hitita",
+      "offset_BES": 101,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón el hitita</a>",
+      "blob": "61e498ce6a7e93adadfc0c37bdab359e955ece80"
     },
     {
       "id": "tribus/heteo",
@@ -1362,11 +1453,16 @@
       "text": "hitita",
       "ref": "Gn 50:13",
       "path": "docs/genesis/50/index.html",
-      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "accion": "fusionar_sintagma_en_un_solo_enlace_onomastico",
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/efron"
-      ]
+      ],
+      "etiqueta_visual": "Efrón el hitita",
+      "offset_BES": 138,
+      "ancla_original": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón</a> el <a class=\"term p6-entity tribus\" data-entry=\"tribus/heteo\" href=\"../../apendices/tribus/heteo/index.html\">hitita</a>",
+      "ancla_propuesta": "<a class=\"term p6-entity onomastico\" data-entry=\"onomastico/efron\" href=\"../../apendices/onomastico/efron/index.html\">Efrón el hitita</a>",
+      "blob": "b69c6bffdbae54969ae35408dccc6bb7ba5bd880"
     },
     {
       "ref": "Gn 23:3",
@@ -1656,5 +1752,6 @@
   ],
   "siguiente": "HOM-02b.4",
   "publicacion_autorizada": false,
-  "excepcion": "hom02b3-excepcion-hijos-de-het.json"
+  "excepcion": "hom02b3-excepcion-hijos-de-het.json",
+  "presentacion": "hom02b3-presentacion-sintagmas.json"
 }
