@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03b.4",
   "fecha": "2026-12-10",
-  "estado": "cotejo_documental_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_documental",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
     {
@@ -255,27 +255,33 @@
   "propuestas": [
     {
       "id": "HOM-03b.4a",
-      "criterio": "Fuente canónica = decisiones HOM aprobadas + base RIM fija. Superponer 28 fichas, alta Ládano en fuente/maestro/modal/HTML/índice, ajustes Mirra/Perfume, relaciones y referencias, 148 menciones y 154 retornos. Mantener excepciones, remisiones y BES. No usar generadores históricos como fuente."
+      "criterio": "Fuente canónica = decisiones HOM aprobadas + base RIM fija. Superponer 28 fichas, alta Ládano en fuente/maestro/modal/HTML/índice, ajustes Mirra/Perfume, relaciones y referencias, 148 menciones y 154 retornos. Mantener excepciones, remisiones y BES. No usar generadores históricos como fuente.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.4b",
-      "criterio": "Aplicar sólo las tres modificaciones de enlaces de texto aprobadas (Piedra offset 58, Piel animal y Sangre), mantener Majano/Estela y acceso indirecto, preservar 159 ocurrencias proyectadas y probar navegación. No derivar menciones de enlaces."
+      "criterio": "Aplicar sólo las tres modificaciones de enlaces de texto aprobadas (Piedra offset 58, Piel animal y Sangre), mantener Majano/Estela y acceso indirecto, preservar 159 ocurrencias proyectadas y probar navegación. No derivar menciones de enlaces.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.4c",
-      "criterio": "Integrar notas por ID editorial/ref estable, renumerar primero existentes una sola vez (217–236 +1, 237–262 +2) preservando sufijos, después insertar notas 217/238; actualizar todos los consumidores activos, incluidos 43 enlaces bibliográficos y etiquetas, mantener nota 192 exacta y BES. Verificar secuencia 264/265, reversión en memoria y prueba de no doble aplicación."
+      "criterio": "Integrar notas por ID editorial/ref estable, renumerar primero existentes una sola vez (217–236 +1, 237–262 +2) preservando sufijos, después insertar notas 217/238; actualizar todos los consumidores activos, incluidos 43 enlaces bibliográficos y etiquetas, mantener nota 192 exacta y BES. Verificar secuencia 264/265, reversión en memoria y prueba de no doble aplicación.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.4d",
-      "criterio": "Integrar bibliografía sobre 330 entradas vigentes + tres altas sin colisión, reutilizar cuatro fuentes, normalizar Heródoto antes de congelar total definitivo, mantener reservas HALOT/Zohary y aprobar recursos L-G1/L-G3 con licencia, hash y examen visual. No ejecutar build_bibliography histórico."
+      "criterio": "Integrar bibliografía sobre 330 entradas vigentes + tres altas sin colisión, reutilizar cuatro fuentes, normalizar Heródoto antes de congelar total definitivo, mantener reservas HALOT/Zohary y aprobar recursos L-G1/L-G3 con licencia, hash y examen visual. No ejecutar build_bibliography histórico.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.4e",
-      "criterio": "Crear en HOM-06 stage y manifiesto HOM separados, base pública fija, delta permitido por fichero, inventario completo de blobs y hash de parche. Señal de activación explícita, ambos dispatchers HOM antes de RIM únicamente con manifiesto válido; si falta/está alterado bloquear sin escritura. Mantener RIM y demás snapshots intactos."
+      "criterio": "Crear en HOM-06 stage y manifiesto HOM separados, base pública fija, delta permitido por fichero, inventario completo de blobs y hash de parche. Señal de activación explícita, ambos dispatchers HOM antes de RIM únicamente con manifiesto válido; si falta/está alterado bloquear sin escritura. Mantener RIM y demás snapshots intactos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.4f",
-      "criterio": "Control independiente: dos builds limpios con hashes iguales, modo --check sin escritura en fuentes/docs, pruebas negativas de manifiesto ausente/malformado, archivo añadido/modificado, metadata divergente, symlink y doble aplicación. Ejecutar regresiones RT/RM/RO/RSV/RIM en sus snapshots, controles de candidato global y navegador 320/390/1280 px."
+      "criterio": "Control independiente: dos builds limpios con hashes iguales, modo --check sin escritura en fuentes/docs, pruebas negativas de manifiesto ausente/malformado, archivo añadido/modificado, metadata divergente, symlink y doble aplicación. Ejecutar regresiones RT/RM/RO/RSV/RIM en sus snapshots, controles de candidato global y navegador 320/390/1280 px.",
+      "estado": "aprobada"
     }
   ],
   "orden_integracion": [
@@ -290,5 +296,33 @@
     "Simulaciones estáticas en memoria de tres cambios de enlaces y 43 enlaces bibliográficos; no se ejecutaron scripts Python/Node, build, navegador ni pruebas negativas reales. Simulación reversible anterior de ocho escenas se conserva como evidencia L.3.",
     "333 bibliografía condicionada a normalización Heródoto; 599/598 globales condicionados a cambios de otras categorías. No modificar docs/data/scripts ni publicar."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03b.4a",
+      "HOM-03b.4b",
+      "HOM-03b.4c",
+      "HOM-03b.4d",
+      "HOM-03b.4e",
+      "HOM-03b.4f"
+    ],
+    "literal": "Apruebo HOM-03b.4a, HOM-03b.4b, HOM-03b.4c, HOM-03b.4d, HOM-03b.4e y HOM-03b.4f. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-03b.4 y HOM-03, y comienza HOM-04 con el inventario y cotejo semántico individual de Objetos."
+  },
+  "controles_cierre": {
+    "errores": [],
+    "subfases_cerradas": 5,
+    "dependencias": 26,
+    "propuestas": 6,
+    "fichas": 28,
+    "menciones": 148,
+    "retornos": 154,
+    "referencias": 535,
+    "ocurrencias": 159,
+    "notas": 264,
+    "llamadas": 265,
+    "nota192_preservada": true,
+    "bibliografia_proyectada_sin_herodoto": 333,
+    "pruebas_reales_pendientes_HOM06": true
+  }
 }
