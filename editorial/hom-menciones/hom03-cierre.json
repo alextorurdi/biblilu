@@ -1,0 +1,100 @@
+{
+  "fase": "HOM-03",
+  "fecha": "2026-12-10",
+  "estado": "cerrada_definitivamente_documental",
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03b.4a",
+      "HOM-03b.4b",
+      "HOM-03b.4c",
+      "HOM-03b.4d",
+      "HOM-03b.4e",
+      "HOM-03b.4f"
+    ],
+    "literal": "Apruebo HOM-03b.4a, HOM-03b.4b, HOM-03b.4c, HOM-03b.4d, HOM-03b.4e y HOM-03b.4f. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-03b.4 y HOM-03, y comienza HOM-04 con el inventario y cotejo semántico individual de Objetos."
+  },
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom03b4-cotejo.json",
+      "sha": "4f28f979ad4339d399a6b52cf6e91cc11fb44107"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b3-cierre.json",
+      "sha": "4869cdc7965473d3752f5a52a58f74d5f0d9c932"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b2-cierre.json",
+      "sha": "1dc4647edb560f37c670e2418b63ccf03d502ddb"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b1-cotejo.json",
+      "sha": "8cdcf32074a18bc65bb63c1b7a7c2a2a8c57d2a1"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03a-matriz-aprobada.json",
+      "sha": "8d4e3b184276c52acd1502a494e46566aa341ab5"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l-cierre.json",
+      "sha": "3e1e916691d3927276c389b593fa24f8a92f4c5c"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas.json",
+      "sha": "9cfff286b4c620b1a3d0f3e10811a1d2d9e6fcf9"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l4-addendum.json",
+      "sha": "ffd2c6e177c4882082c3c5bce1ca670b924fd8cf"
+    }
+  ],
+  "controles": {
+    "errores": [],
+    "subfases_cerradas": 5,
+    "dependencias": 26,
+    "propuestas": 6,
+    "fichas": 28,
+    "menciones": 148,
+    "retornos": 154,
+    "referencias": 535,
+    "ocurrencias": 159,
+    "notas": 264,
+    "llamadas": 265,
+    "nota192_preservada": true,
+    "bibliografia_proyectada_sin_herodoto": 333,
+    "pruebas_reales_pendientes_HOM06": true
+  },
+  "subfases": [
+    {
+      "id": "HOM-03a",
+      "estado": "cerrada_documentalmente"
+    },
+    {
+      "id": "HOM-03b.1",
+      "estado": "cerrada_documentalmente"
+    },
+    {
+      "id": "HOM-03L",
+      "estado": "cerrada_documentalmente"
+    },
+    {
+      "id": "HOM-03b.2",
+      "estado": "cerrada_documentalmente"
+    },
+    {
+      "id": "HOM-03b.3",
+      "estado": "cerrada_documentalmente"
+    },
+    {
+      "id": "HOM-03b.4",
+      "estado": "cerrada_documentalmente"
+    }
+  ],
+  "pendientes_HOM06": [
+    "Lectura directa de 26 dependencias concretas, no inventario exhaustivo de todos los archivos del árbol Git. Intentos de rutas históricas apply_rim06.py, apply_rim05_bibliography.py y publicar-instrumentos.yml devolvieron 404: no se incluyen como dependencias verificadas; descubrir workflows efectivos por árbol en HOM-06.",
+    "Simulaciones estáticas en memoria de tres cambios de enlaces y 43 enlaces bibliográficos; no se ejecutaron scripts Python/Node, build, navegador ni pruebas negativas reales. Simulación reversible anterior de ocho escenas se conserva como evidencia L.3.",
+    "333 bibliografía condicionada a normalización Heródoto; 599/598 globales condicionados a cambios de otras categorías. No modificar docs/data/scripts ni publicar."
+  ],
+  "siguiente": "HOM-04",
+  "publicacion_autorizada": false
+}
