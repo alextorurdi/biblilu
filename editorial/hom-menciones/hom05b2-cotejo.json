@@ -1,6 +1,6 @@
 {
   "fase": "HOM-05b.2",
-  "estado": "cotejo_individual_propuestas_pendientes",
+  "estado": "cierre_definitivo_documental",
   "fecha": "2026-12-10",
   "fuentes": [
     {
@@ -161,27 +161,27 @@
     {
       "id": "HOM-05b.2a",
       "criterio": "Conservar 254 retornos actuales, 202 computables y 52 documentales no computables, verificados en ficha HTML y destino. No eliminar accesos por exclusión de cómputo ni convertir enlaces académicos en retornos automáticamente.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.2b",
       "criterio": "Añadir tres retornos exactos: Árbol del Conocimiento Gn 3:6, Nefilim Gn 6:4, Lentejas Gn 25:34. Ya enlazados en cuerpo académico; añadir en Referencias sin alterar cuerpo. Total 257.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.2c",
       "criterio": "Preservar 518 referencias normalizadas existentes (277 internas, 241 externas), todas las menciones ya cubiertas por exactas o rangos. Añadir los tres accesos exactos de b.2b dentro de Referencias sin suprimir rangos: la cuenta de referencias normalizadas visibles pasa a 521 (280 internas, 241 externas), pero no se amplía la cobertura documental de versículos; no se requieren altas adicionales por falta de cobertura.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.2d",
       "criterio": "Rectificar cinco etiquetas contextuales de menciones E: Árbol del Conocimiento Gn 3:3,11,12,17 y Oveja Gn 4:4, conservando aclaración rebaño de Abel. Identificar las tres R por notas 55,131,157 (sin cambio por Ládano), conservar demás etiquetas de notas contextuales. No alterar BES ni texto de notas.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.2e",
       "criterio": "Sincronizar fuente, maestro, ficha HTML y derivados en HOM-06. Mantener retornos de Asno montés y Onagro como accesos diferenciados; entradas, prioridad visual y destino histórico de Gn 16:12 se resuelven en b.3. Verificar navegador y reproducibilidad en HOM-06.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -10364,5 +10364,116 @@
       "ref": "Gn 25:34",
       "href": "genesis/25-19/index.html#gn-25-34"
     }
-  ]
+  ],
+  "control_final": {
+    "fuentes": [
+      {
+        "path": "editorial/hom-menciones/hom05b1-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05a-matriz-aprobada.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-destinos-01.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-destinos-02.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-destinos-03.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-fichas-01.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-fichas-02.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-fichas-03.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-fichas-04.json",
+        "match": true
+      }
+    ],
+    "filas": 46,
+    "actuales": 254,
+    "altas": 3,
+    "computables": 205,
+    "clases": {
+      "E": 202,
+      "C": 52,
+      "R": 3
+    },
+    "destinos": true,
+    "paridad": true,
+    "referencias": 518,
+    "notas": [
+      {
+        "id": "animales/nefilim",
+        "ref": "Gn 6:4",
+        "href": "genesis/6/index.html#gn-6-4",
+        "nota_verificada": 55,
+        "llamada": true,
+        "nota_existe": true,
+        "nota_proyectada": 55,
+        "accion": "identificar recuperación por nota editorial; mantener destino al versículo"
+      },
+      {
+        "id": "animales/tamarisco",
+        "ref": "Gn 21:33",
+        "href": "genesis/20/index.html#gn-21-33",
+        "nota_verificada": 131,
+        "llamada": true,
+        "nota_existe": true,
+        "nota_proyectada": 131,
+        "accion": "identificar recuperación por nota editorial; mantener destino al versículo"
+      },
+      {
+        "id": "animales/lentejas",
+        "ref": "Gn 25:34",
+        "href": "genesis/25-19/index.html#gn-25-34",
+        "nota_verificada": 157,
+        "llamada": true,
+        "nota_existe": true,
+        "nota_proyectada": 157,
+        "accion": "identificar recuperación por nota editorial; mantener destino al versículo"
+      }
+    ],
+    "propuestas": [
+      {
+        "id": "HOM-05b.2a",
+        "criterio": "Conservar 254 retornos actuales, 202 computables y 52 documentales no computables, verificados en ficha HTML y destino. No eliminar accesos por exclusión de cómputo ni convertir enlaces académicos en retornos automáticamente.",
+        "estado": "aprobada"
+      },
+      {
+        "id": "HOM-05b.2b",
+        "criterio": "Añadir tres retornos exactos: Árbol del Conocimiento Gn 3:6, Nefilim Gn 6:4, Lentejas Gn 25:34. Ya enlazados en cuerpo académico; añadir en Referencias sin alterar cuerpo. Total 257.",
+        "estado": "aprobada"
+      },
+      {
+        "id": "HOM-05b.2c",
+        "criterio": "Preservar 518 referencias normalizadas existentes (277 internas, 241 externas), todas las menciones ya cubiertas por exactas o rangos. Añadir los tres accesos exactos de b.2b dentro de Referencias sin suprimir rangos: la cuenta de referencias normalizadas visibles pasa a 521 (280 internas, 241 externas), pero no se amplía la cobertura documental de versículos; no se requieren altas adicionales por falta de cobertura.",
+        "estado": "aprobada"
+      },
+      {
+        "id": "HOM-05b.2d",
+        "criterio": "Rectificar cinco etiquetas contextuales de menciones E: Árbol del Conocimiento Gn 3:3,11,12,17 y Oveja Gn 4:4, conservando aclaración rebaño de Abel. Identificar las tres R por notas 55,131,157 (sin cambio por Ládano), conservar demás etiquetas de notas contextuales. No alterar BES ni texto de notas.",
+        "estado": "aprobada"
+      },
+      {
+        "id": "HOM-05b.2e",
+        "criterio": "Sincronizar fuente, maestro, ficha HTML y derivados en HOM-06. Mantener retornos de Asno montés y Onagro como accesos diferenciados; entradas, prioridad visual y destino histórico de Gn 16:12 se resuelven en b.3. Verificar navegador y reproducibilidad en HOM-06.",
+        "estado": "aprobada"
+      }
+    ]
+  }
 }
