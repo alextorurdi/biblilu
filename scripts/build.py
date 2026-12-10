@@ -265,10 +265,19 @@ def species_figure(e):
  caption='<em>'+H(photo['scientific'])+'</em> · '+H(author)+' · '+H(photo['license'])
  return '<figure class="species-photo"><a href="'+H(image_url)+'" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografía de '+H(photo['scientific'])+'"><img src="'+H(image_url)+'" alt="Fotografía natural: '+H(photo['scientific'])+'" loading="lazy" decoding="async"></a><figcaption>'+caption+' · <a href="'+H(photo['source'])+'" target="_blank" rel="noopener noreferrer">Fuente y licencia</a></figcaption></figure>'
 
+def local_material_figure(photo):
+ image_url='../../../assets/'+quote(photo['local'])
+ source=H(photo['source'])
+ return ('<figure class="material-photo" data-hom="'+H(photo['id'])+'">'
+  +'<a class="material-photo-view" aria-label="Ver imagen original y licencia" href="'+source+'" rel="noopener noreferrer" target="_blank">'
+  +'<img alt="'+H(photo['alt'])+'" decoding="async" loading="lazy" src="'+H(image_url)+'"/></a>'
+  +'<figcaption>'+H(photo['caption'])+' · '+H(photo['author'])+' · <a href="'+source+'" rel="noopener noreferrer" target="_blank">Fuente</a> · <a href="'+H(photo['license_url'])+'" rel="noopener noreferrer" target="_blank">'+H(photo['license'])+'</a></figcaption></figure>')
+
 def material_figure(e):
  if e['category']!='materiales':return ''
  photo=MATERIAL_REVISION.get('images',{}).get(e['id'])
  if not photo:return ''
+ if photo.get('local'):return local_material_figure(photo)
  image_url='https://commons.wikimedia.org/wiki/Special:FilePath/'+quote(photo['file'])
  source_url=photo['source']
  caption=H(photo['caption'])+' · '+H(photo['author'])+' · '+H(photo['license'])
@@ -485,6 +494,10 @@ def body_with_genealogy(e):
    body+='<nav class="object-related" aria-label="Fichas relacionadas"><strong>Fichas relacionadas</strong><div class="object-related-links">'+links+'</div></nav>'
   return body
  if e['category']=='materiales':
+  for photo in MATERIAL_REVISION.get('images',{}).get(e['id'],{}).get('complementary',[]):
+   anchor='<h2>'+H(photo['heading'])+'</h2>'
+   if anchor not in body:raise RuntimeError('No se encontró sección para imagen en '+e['id'])
+   body=body.replace(anchor,anchor+local_material_figure(photo),1)
   related=[byid[i] for i in MATERIAL_REVISION['related'].get(e['id'],[]) if i in byid]
   if related:
    links=''.join('<a href="../../../apendices/'+H(item['id'])+'/index.html">'+H(item['name'])+'</a>' for item in related)
