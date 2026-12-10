@@ -1,6 +1,6 @@
 {
   "fase": "HOM-05b.3",
-  "estado": "control_adicional_parcial",
+  "estado": "propuestas_definitivas_pendientes_aprobacion",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom05b3-entrantes-01.json",
@@ -25,6 +25,14 @@
     {
       "path": "editorial/hom-menciones/hom05b3-entrantes-06.json",
       "sha": "de5178ceb501515d8f73aa9a0c0f1e6484936203"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05b3-notas-01.json",
+      "sha": "a3bdd76309cd9b6f9662e60be46aca8c1d75fbf6"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05b3-notas-02.json",
+      "sha": "837e8187fb50cb9b999d31ad105b5ea8593cf6d7"
     }
   ],
   "ocurrencias": [
@@ -2996,28 +3004,33 @@
   "propuestas": [
     {
       "id": "HOM-05b.3a",
-      "criterio": "Conservar ocurrencias compatibles con matriz y repeticiones justificadas; no duplicar cómputo."
+      "criterio": "Conservar ocurrencias compatibles con matriz y repeticiones justificadas; no duplicar cómputo.",
+      "estado": "pendiente_aprobacion"
     },
     {
       "id": "HOM-05b.3b",
-      "criterio": "Redirigir asno salvaje Gn 16:12 de Asno montés a Onagro; preservar remisión y retornos."
+      "criterio": "Redirigir asno salvaje Gn 16:12 de Asno montés a Onagro; preservar remisión y retornos.",
+      "estado": "pendiente_aprobacion"
     },
     {
       "id": "HOM-05b.3c",
-      "criterio": "Prioridad Lugares Gn 12:6,13:18,18:1; acceso indirecto Encina. Gn 14:13 conservar encinas y agrupar Mamre el amorreo en Onomástico; Gn 35:4,8 conservar enlaces separados."
+      "criterio": "Prioridad Lugares Gn 12:6,13:18,18:1; acceso indirecto Encina. Gn 14:13 conservar encinas y agrupar Mamre el amorreo en Onomástico; Gn 35:4,8 conservar enlaces separados. Añadir relaciones recíprocas Encina/Mamre lugar y Mamre persona/Amorreos (al menos acceso desde Mamre); confirmar modal y navegación en HOM-06.",
+      "estado": "pendiente_aprobacion"
     },
     {
       "id": "HOM-05b.3d",
-      "criterio": "Retirar enlaces genéricos Cabra Gn 31:10,12, Vid Gn 40:11 y Ganado bovino Gn 49:6; conservar retornos y enlaces documentales en notas no computables sujetos a control adicional."
+      "criterio": "Retirar cuatro enlaces imprecisos; conservar 25 enlaces de notas contextuales cotejados en 20 notas, sin cómputo, y retornos documentales.",
+      "estado": "pendiente_aprobacion"
     },
     {
       "id": "HOM-05b.3e",
-      "criterio": "Preservar tres menciones Ángel de Jehová ordenadas por editor, tres R y BES; sincronizar destinos y relaciones en HOM-06."
+      "criterio": "Preservar tres menciones Ángel de Jehová ordenadas por editor, tres R y BES; sincronizar destinos y relaciones en HOM-06.",
+      "estado": "pendiente_aprobacion"
     }
   ],
   "limites": [
-    "Pendiente verificar relaciones de Lugares y Encina y notas contextuales completas.",
-    "Sin simulación HTML ni ejecución de generadores."
+    "Simulación textual en memoria, no ejecución de generadores, ni validación DOM/navegador; relaciones nuevas y navegación modal en HOM-06.",
+    "Sin modificación de producción ni publicación."
   ],
   "simulacion": [
     {
@@ -3118,5 +3131,195 @@
     "mamre": "falta en ambas direcciones; añadir relación recíproca en HOM-06 y verificar modal",
     "onagro": "remisión y enlace recíproco HTML confirmados",
     "mamre_persona": "falta relación explícita con amorreos; añadir en HOM-06 para preservar acceso tribal"
+  },
+  "notas_contextuales": [
+    {
+      "ref": "Gn 1:29",
+      "id": "animales/oveja",
+      "nota": 7,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 12:5",
+      "id": "animales/oveja",
+      "nota": 82,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 12:5",
+      "id": "animales/camello",
+      "nota": 82,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 12:5",
+      "id": "animales/asno",
+      "nota": 82,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 15:9",
+      "id": "animales/paloma",
+      "nota": 103,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 16:13",
+      "id": "animales/angel-de-jehova",
+      "nota": 112,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 18:2",
+      "id": "animales/angeles",
+      "nota": 119,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 18:2",
+      "id": "animales/angel-de-jehova",
+      "nota": 119,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 19:21",
+      "id": "animales/angeles",
+      "nota": 125,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 2:5",
+      "id": "animales/zarzal",
+      "nota": 9,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 3:15",
+      "id": "animales/serpiente-natural",
+      "nota": 20,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 21:31",
+      "id": "animales/cordero",
+      "nota": 130,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 26:33",
+      "id": "animales/cordero",
+      "nota": 162,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 30:22",
+      "id": "animales/mandragora",
+      "nota": 186,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 32:2",
+      "id": "animales/angeles",
+      "nota": 196,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 32:24",
+      "id": "animales/angeles",
+      "nota": 198,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 37:34",
+      "id": "animales/cabra",
+      "nota": 220,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 4:5",
+      "id": "animales/oveja",
+      "nota": 25,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 46:34",
+      "id": "animales/oveja",
+      "nota": 239,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 46:34",
+      "id": "animales/cabra",
+      "nota": 239,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 46:34",
+      "id": "animales/carnero",
+      "nota": 239,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 49:12",
+      "id": "animales/leon",
+      "nota": 251,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 49:15",
+      "id": "animales/asno",
+      "nota": 253,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 49:20",
+      "id": "animales/olivo",
+      "nota": 256,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    },
+    {
+      "ref": "Gn 6:2",
+      "id": "animales/angeles",
+      "nota": 53,
+      "existe": true,
+      "accion": "conservar acceso documental contextual sin cómputo"
+    }
+  ],
+  "control": {
+    "escenas": 34,
+    "ocurrencias": 247,
+    "pares": 234,
+    "computables_directas_actuales": 204,
+    "computables_directas_proyectadas": 202,
+    "computables_indirectas": 3,
+    "ocurrencias_proyectadas": 240,
+    "notas_contextuales": 20,
+    "enlaces_contextuales_notas": 25,
+    "intervenciones_simuladas": 9,
+    "texto_visible_intacto": true
   }
 }
