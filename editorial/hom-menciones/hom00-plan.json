@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM04_cerrada_HOM05a_propuestas_pendientes",
+  "estado": "HOM05_cerrada_HOM06a_abierta",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -513,8 +513,8 @@
     {
       "id": "HOM-05",
       "objetivo": "Propuestas RSV: 46 fichas; notas, taxonomía, remisiones y casos de identidad discutida.",
-      "estado": "HOM05a_conciliada_propuestas_5_a_10_pendientes",
-      "siguiente": "Aprobación HOM-05a.5–10 (versión conciliada y propuesta de rectificación Matorral), cierre documental HOM-05a y HOM-05b.1",
+      "estado": "cerrada_definitivamente_documental",
+      "siguiente": "HOM-06a",
       "inventario": "hom05a-inventario.json",
       "cotejo_preliminar": "hom05a-cotejo-preliminar.json",
       "controles": {
@@ -556,23 +556,13 @@
       "controles_vigentes": {
         "fichas": 46,
         "parejas": 781,
-        "unicas": 781,
-        "activas": 338,
-        "indicios_fuera": 443,
-        "clases": {
-          "E": 220,
-          "C": 558,
-          "R": 3
-        },
         "computables": 205,
-        "historicas": 206,
-        "conservadas": 198,
-        "bajas": 8,
-        "altas": 7,
-        "D": 0,
-        "justificacion_faltante": 0,
-        "discrepancias_entre_borradores": 54,
-        "aprobadas_protegidas": 19
+        "conservadas": 201,
+        "altas": 4,
+        "bajas": 5,
+        "retornos": 257,
+        "referencias": 521,
+        "ocurrencias": 240
       },
       "aprobadas": [
         "HOM-05a.1",
@@ -580,19 +570,14 @@
         "HOM-05a.3",
         "HOM-05a.4"
       ],
-      "propuestas_pendientes": [
-        "HOM-05a.5",
-        "HOM-05a.6",
-        "HOM-05a.7",
-        "HOM-05a.8",
-        "HOM-05a.9",
-        "HOM-05a.10"
-      ]
+      "propuestas_pendientes": [],
+      "control_b4": "hom05b4-cotejo.json"
     },
     {
       "id": "HOM-06",
       "objetivo": "Consolidar decisiones aprobadas, integrar catálogos, modelos y generadores, controles y regresión en candidato aislado.",
-      "estado": "pendiente"
+      "estado": "abierta",
+      "plan": "hom06-plan.json"
     },
     {
       "id": "HOM-07",
@@ -631,5 +616,5 @@
     ],
     "literal": "Apruebo HOM-00.1, HOM-00.2, HOM-00.3, HOM-00.4, HOM-00.5, HOM-00.6, HOM-00.7. Registra las decisiones aprobadas, cierra HOM-00 y comienza HOM-01, elaborando la matriz unificada de evidencia y realizando el cotejo individual de los 156 registros."
   },
-  "actualizacion_estado": "2026-12-10: HOM-05a inventario y cotejo documental, diez propuestas pendientes."
+  "actualizacion_estado": "HOM-05 cerrada; HOM-06a abierta"
 }
