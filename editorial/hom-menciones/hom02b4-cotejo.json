@@ -1,6 +1,6 @@
 {
   "fase": "HOM-02b.4",
-  "estado": "propuestas_tecnicas_pendientes_aprobacion",
+  "estado": "aprobada_cerrada_documental",
   "fecha": "2026-12-10",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
@@ -94,23 +94,28 @@
   "propuestas": [
     {
       "id": "HOM-02b.4a",
-      "criterio": "Mantener las 134 menciones y 247 retornos aprobados en fuente, maestro y catálogo modal. Identidad de cómputo por ID de ficha y lista aprobada; canonical solo navegación. No derivar menciones de disparadores HTML. Hebreos conserva seis, Israelitas 12, Amorreo sin modal ni cómputo."
+      "criterio": "Mantener las 134 menciones y 247 retornos aprobados en fuente, maestro y catálogo modal. Identidad de cómputo por ID de ficha y lista aprobada; canonical solo navegación. No derivar menciones de disparadores HTML. Hebreos conserva seis, Israelitas 12, Amorreo sin modal ni cómputo.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.4b",
-      "criterio": "Aplicar exclusivamente las 32 intervenciones documentadas: 19 fusiones visuales de sintagma completo con destino Onomástico (VIS01, sustituye retirada simple del enlace tribal); siete reasignaciones del sintagma hijos de Het a Heteos (EX01; conservar dos enlaces existentes), cinco reasignaciones a Hebreos y una a Jacob. Validar 107 pares directos, 27 indirectos, 110 ocurrencias tribales finales. No cambiar estructura de menciones ni texto BES; mantener href y data-entry del destino primario y actualizar data-inicio existente si cambia el inicio del enlace. No crear enlaces anidados ni atributos nuevos."
+      "criterio": "Aplicar exclusivamente las 32 intervenciones documentadas: 19 fusiones visuales de sintagma completo con destino Onomástico (VIS01, sustituye retirada simple del enlace tribal); siete reasignaciones del sintagma hijos de Het a Heteos (EX01; conservar dos enlaces existentes), cinco reasignaciones a Hebreos y una a Jacob. Validar 107 pares directos, 27 indirectos, 110 ocurrencias tribales finales. No cambiar estructura de menciones ni texto BES; mantener href y data-entry del destino primario y actualizar data-inicio existente si cambia el inicio del enlace. No crear enlaces anidados ni atributos nuevos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.4c",
-      "criterio": "Consolidar las 17 relaciones ordinarias en el campo related/relaciones_fichas existente; conservar todas las relaciones previas. Usar el bloque existente en modales de app.js y las relaciones ordinarias de fichas completas; no crear un nuevo tipo de relación. Validar 15 faltantes en ficha completa y 15 en modal, 14 ausentes en ambos; los dos app.js deben ser idénticos. Añadir solo relaciones aprobadas de este inventario, sin modificar cuerpos académicos."
+      "criterio": "Consolidar las 17 relaciones ordinarias en el campo related/relaciones_fichas existente; conservar todas las relaciones previas. Usar el bloque existente en modales de app.js y las relaciones ordinarias de fichas completas; no crear un nuevo tipo de relación. Validar 15 faltantes en ficha completa y 15 en modal, 14 ausentes en ambos; los dos app.js deben ser idénticos. Añadir solo relaciones aprobadas de este inventario, sin modificar cuerpos académicos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.4d",
-      "criterio": "En HOM-06 preparar snapshot aislado y manifiesto HOM con delta permitido por fichero, hash de parche, inventario de blobs y base RIM fija. Priorizar HOM frente a RIM en ambos dispatchers cuando manifiesto completo exista; bloquear si el manifiesto activo falta o diverge, sin alterar constructores ni snapshots históricos."
+      "criterio": "En HOM-06 preparar snapshot aislado y manifiesto HOM con delta permitido por fichero, hash de parche, inventario de blobs y base RIM fija. Priorizar HOM frente a RIM en ambos dispatchers cuando manifiesto completo exista; bloquear si el manifiesto activo falta o diverge, sin alterar constructores ni snapshots históricos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-02b.4e",
-      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales. Comprobar nueve enlaces de hijos de Het a Heteos, ausencia de enlaces anidados y tratamiento contextual intacto de hijos de Israel. Verificar las 19 etiquetas completas VIS01, igualdad textual antes/después, unicidad de destino, offsets existentes correctos y ausencia de absorción de otra entidad; conservar los tres enlaces completos Ur de los caldeos."
+      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales. Comprobar nueve enlaces de hijos de Het a Heteos, ausencia de enlaces anidados y tratamiento contextual intacto de hijos de Israel. Verificar las 19 etiquetas completas VIS01, igualdad textual antes/después, unicidad de destino, offsets existentes correctos y ausencia de absorción de otra entidad; conservar los tres enlaces completos Ur de los caldeos.",
+      "estado": "aprobada"
     }
   ],
   "controles_estaticos": {
@@ -148,5 +153,29 @@
   ],
   "publicacion_autorizada": false,
   "excepcion": "hom02b3-excepcion-hijos-de-het.json",
-  "presentacion": "hom02b3-presentacion-sintagmas.json"
+  "presentacion": "hom02b3-presentacion-sintagmas.json",
+  "aprobacion": "Apruebo las propuestas. Continúa.",
+  "control_cierre": {
+    "registros": 47,
+    "modales": 46,
+    "menciones": 134,
+    "retornos": 247,
+    "retornos_unicos": 247,
+    "directas": 107,
+    "indirectas": 27,
+    "ocurrencias": 110,
+    "pares_faltantes": [],
+    "pares_extra": [],
+    "solapamientos": [],
+    "directas_sin_ocurrencia": [],
+    "ocurrencias_fuera_directas": [],
+    "intervenciones": 32,
+    "fusiones": 19,
+    "excepcion": 9,
+    "vis": 19,
+    "hebreos": 6,
+    "israelitas": 12,
+    "amorreo": 0,
+    "relaciones": 17
+  }
 }
