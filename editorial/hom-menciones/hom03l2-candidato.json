@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03L.2",
   "fecha": "2026-12-10",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "cerrada_aprobada_documental",
   "base": {
     "cotejo_l1": "791a003a7714281398b7c4218ef01662ed7867ff",
     "source": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5",
@@ -202,7 +202,39 @@
         "motivo": "Collage compuesto con permiso de tercero no independientemente verificado; preferir imágenes individuales."
       }
     ],
-    "comprobacion": "Metadatos, licencia y autor en Commons; no descargados, no verificación visual o SHA del binario."
+    "comprobacion": "Metadatos, licencia y autor en Commons; no descargados, no verificación visual o SHA del binario.",
+    "seleccion_aprobada": [
+      {
+        "id": "L-G1",
+        "rol": "principal",
+        "file": "Labdanum fest.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Labdanum_fest.jpg",
+        "autor": "Aroma2",
+        "fecha": "2008",
+        "licencia": "Dominio público (cesión del autor, mundial)",
+        "licencia_url": "https://commons.wikimedia.org/wiki/File:Labdanum_fest.jpg#Licensing",
+        "dimensiones": "600 × 495",
+        "pie": "Ládano sólido purificado, de procedencia india según el autor. Muestra moderna de la resina, no material arqueológico.",
+        "alt": "Muestra sólida de ládano purificado",
+        "reserva": "Procedencia declarada India; no determinar especie ni usar como prueba del producto bíblico.",
+        "estado": "aprobada"
+      },
+      {
+        "id": "L-G3",
+        "rol": "complementaria",
+        "file": "Cistus-creticus-Sitia-Crete-Greece.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cistus-creticus-Sitia-Crete-Greece.jpg",
+        "autor": "Petro Stelte",
+        "fecha": "2025-04-01",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "dimensiones": "5472 × 3648",
+        "pie": "Jara de Creta (Cistus creticus) en Sitía, Grecia. Ejemplo de especie productora de ládano; no identificación definitiva de la planta bíblica.",
+        "alt": "Jara de Creta en flor",
+        "reserva": "Atribución y licencia de cualquier adaptación; no confundir planta y material.",
+        "estado": "aprobada"
+      }
+    ]
   },
   "bibliografia": {
     "ids": [
@@ -261,27 +293,33 @@
   "propuestas": [
     {
       "id": "HOM-03L.2a",
-      "criterio": "Aprobar cuerpo académico y estructura de Ládano, con reserva de identificación y ausencia de simbolismo específico."
+      "criterio": "Aprobar cuerpo académico y estructura de Ládano, con reserva de identificación y ausencia de simbolismo específico.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.2b",
-      "criterio": "Aprobar modal breve, identidad, slug, referencias y dos parejas R candidatas, no activas hasta notas aprobadas e integradas."
+      "criterio": "Aprobar modal breve, identidad, slug, referencias y dos parejas R candidatas, no activas hasta notas aprobadas e integradas.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.2c",
-      "criterio": "Aprobar separación de Mirra: título mōr, preservar ruta, bibliografía, fotografía y referencias académicas de contraste; trasladar hechos de lōṭ y explicación botánica a Ládano."
+      "criterio": "Aprobar separación de Mirra: título mōr, preservar ruta, bibliografía, fotografía y referencias académicas de contraste; trasladar hechos de lōṭ y explicación botánica a Ládano.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.2d",
-      "criterio": "Aprobar ajustes acotados de Perfume y relaciones recíprocas entre Ládano, Mirra y Perfume. Preservar dos E y enlaces BES, no crear enlaces entrantes adicionales por relaciones."
+      "criterio": "Aprobar ajustes acotados de Perfume y relaciones recíprocas entre Ládano, Mirra y Perfume. Preservar dos E y enlaces BES, no crear enlaces entrantes adicionales por relaciones.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.2e",
-      "criterio": "Seleccionar una fotografía de material: L-G1 recomendada o L-G2 alternativa; L-G3 opcional como complemento. Mantener pie, crédito, licencia y registro de transformaciones. No integrar archivos gráficos antes de aprobación."
+      "criterio": "Seleccionar una fotografía de material: L-G1 recomendada o L-G2 alternativa; L-G3 opcional como complemento. Mantener pie, crédito, licencia y registro de transformaciones. No integrar archivos gráficos antes de aprobación.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.2f",
-      "criterio": "Aprobar asignación de siete referencias bibliográficas ya autorizadas, con reserva HALOT, y Heródoto como fuente histórica a normalizar antes de publicación. Zohary no se incorpora sin cotejo. Conservar bibliografía de Mirra y Perfume."
+      "criterio": "Aprobar asignación de siete referencias bibliográficas ya autorizadas, con reserva HALOT, y Heródoto como fuente histórica a normalizar antes de publicación. Zohary no se incorpora sin cotejo. Conservar bibliografía de Mirra y Perfume.",
+      "estado": "aprobada"
     }
   ],
   "controles": {
@@ -313,5 +351,47 @@
     "Las referencias a HALOT se mantienen bajo reserva aprobada; Heródoto pendiente de normalización bibliográfica definitiva.",
     "HOM-03b.2 sigue pendiente; cifras de menciones y retornos proyectadas, no activas."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03L.2a",
+      "HOM-03L.2b",
+      "HOM-03L.2c",
+      "HOM-03L.2d",
+      "HOM-03L.2e",
+      "HOM-03L.2f"
+    ],
+    "literal": "Apruebo HOM-03L.2a, HOM-03L.2b, HOM-03L.2c, HOM-03L.2d, HOM-03L.2e y HOM-03L.2f. Apruebo L-G1 como imagen principal y L-G3 como complementaria, con sus pies de imagen. Registra las decisiones, realiza los controles finales, cierra HOM-03L.2 y comienza HOM-03L.3, preparando las notas definitivas, sus anclajes y los controles de numeración."
+  },
+  "controles_cierre": {
+    "secciones": [
+      "Hechos bíblicos",
+      "Características y usos",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas"
+    ],
+    "menciones_R_candidatas": 2,
+    "mirra_menciones": 0,
+    "perfume_menciones": 2,
+    "relaciones_reciprocas": true,
+    "referencias_mirra_preservadas": true,
+    "referencias_perfume_preservadas": true,
+    "bibliografia_mirra_preservada": true,
+    "bibliografia_perfume_preservada": true,
+    "fuentes_existentes": true,
+    "id_nuevo_libre": true,
+    "imagen_candidata": 3,
+    "notas_no_integradas": true,
+    "propuestas_aprobadas": 6,
+    "imagenes_aprobadas": [
+      "L-G1",
+      "L-G3"
+    ],
+    "pies_aprobados": true,
+    "binarios_inspeccionados": false
+  }
 }
