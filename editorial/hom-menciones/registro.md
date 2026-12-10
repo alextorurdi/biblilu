@@ -169,3 +169,12 @@ Ratificación expresa de HOM-03L.3e-R: Gn 37:25 nota 217 y Gn 43:11 nota 238; ma
 ## HOM-03L.4 — Consolidación y controles documentales (2026-12-10)
 
 Addendum actualizado (a799c7c): siete blobs fuente cotejados, 28 fichas, 228 pares (146 E, 2 R, 80 C), unión con rangos 325, 148 menciones proyectadas, 154 retornos (6 C) y 535 referencias proyectadas; paridad con matriz y retornos b.2, sin duplicados ni computables sin retorno. Orden inverso comprobado. Dos R aprobadas editorialmente pero inactivas hasta HOM-06. D8: se retira cifra 333 sin universo definido, se separan métricas y queda pendiente cotejo de métrica histórica en b.4. Cuatro propuestas L.4a–d pendientes; HOM-03b.2a–e pendientes. No ejecución de generadores, navegador, descarga ni publicación.
+
+
+## HOM-03L.4 y HOM-03L — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa L.4a–d. Verificados siete blobs, cierres L.1–3, dos destinos actuales de versículo y enlaces a Perfume preservados; 28 fichas, 228 pares (unión 325), 148 menciones proyectadas, 154 retornos y 535 referencias, sin duplicados. L4-I01-R: check_rm06.py confirma que 271 era bibliografía global histórica; base vigente 330 entradas y tres altas sin colisión, 333 proyectadas sin Heródoto. No confundir con pares semánticos. Addendum f891fcb; acta hom03l-cierre.json (9f496a6). Cierre documental definitivo HOM-03L; R inactivas hasta HOM-06. Reservas conservadas.
+
+## HOM-03b.2 — Propuestas revisadas r2 (2026-12-10)
+
+hom03b2-cotejo-r2.json (6fd67c7) sustituye las propuestas pendientes de hom03b2-cotejo.json, preservado como evidencia histórica. 27 fichas actuales y una nueva proyectada; 151 retornos existentes más Piedra y dos Ládano = 154 (146 E, 2 R proyectadas, 6 C). 532 referencias existentes más tres = 535 (424 externas, 111 internas; 25 rangos/capítulos). Dos anclajes de Ládano cotejados directamente, notas 217/238 todavía no integradas. HOM-03b.2a–e revisadas pendientes de aprobación. Sin producción ni publicación.
