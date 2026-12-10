@@ -106,3 +106,16 @@ Aprobación expresa de HOM-02b.4a–e. Controles finales: 47 registros, 46 modal
 ## HOM-03a — Cotejo documental y propuestas (2026-12-10)
 
 27 fichas; 226 parejas únicas: 146 E propuestas, 80 C, ninguna R/D pendiente de clasificación propuesta. 129 E previas contrastadas con OSHB fijado, 49 D revisadas con BES, original y notas ancladas pertinentes. 99 parejas de rangos documentales cotejadas (94 versículos distintos; dos parejas ya en matriz), unión 323; 87 referencias históricas externas preservadas fuera del cómputo. De 149 menciones históricas exactas, 145 conservadas, una alta (Piedra Gn 2:12) y cuatro bajas (Agua Gn 6:17; Piel animal Gn 27:11; Sangre Gn 9:6 y 49:11). Siete propuestas HOM-03a.1–7 pendientes de aprobación, documentadas en hom03a-cotejo.json. No cambios operativos ni publicación; ratificación documental de clasificaciones previas, no nueva concordancia exhaustiva. Retornos, modales y generadores pendientes de HOM-03b/HOM-06.
+
+
+## HOM-03a — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa de HOM-03a.1–7 registrada en hom03a-matriz-aprobada.json (17babc7); acta de cierre hom03a-cierre.json (872d777). Controles satisfactorios: 27 fichas, 226 parejas únicas, 146 E y 80 C, 49 D resueltas (17 E y 32 C), ninguna pendiente, sin duplicados ni evidencia original faltante en computables. No integración operativa ni publicación.
+
+## HOM-03b — Apertura (2026-12-10)
+
+Inventario de sincronización hom03b-inventario.json (3bae4cb): 27 fichas y modales, 241 menciones históricas, 146 computables, 151 retornos inventariados, 158 ocurrencias entrantes (145 pares), dos pares entrantes no computables y tres computables sin entrante. Subfases b.1–b.4. Sin cambios de producción.
+
+## HOM-03b.1 — Cotejo y propuestas (2026-12-10)
+
+Lectura directa de los 27 registros de fuente, maestro y catálogo modal. Paridades de menciones, identidad, nombre, título, transliteración, referencias, retornos, relaciones y cuerpo modal correctas; sin discrepancias. Propuestas de 146 menciones únicas frente a 241 elementos históricos: una alta, cuatro bajas exactas, cinco rangos y 87 referencias extragenésicas fuera del cómputo, conservando documentación. 15 cambios de contenido y un cambio adicional solo de orden (Perfume, Gn 37:25 antes de 43:11); 11 listas intactas. Cinco propuestas HOM-03b.1a–e pendientes, en hom03b1-cotejo.json (8ea9b19). Verificación directa de destinos, entradas y generadores pendiente. No integración operativa ni publicación.
