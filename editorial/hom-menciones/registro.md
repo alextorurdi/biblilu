@@ -301,3 +301,7 @@ Aprobación expresa a–e. Revalidadas nueve fuentes por SHA y las 46 filas: 254
 ## HOM-05b.3 — Cotejo integral y propuestas definitivas (2026-12-10)
 
 Seis lotes de 34 escenas, 247 ocurrencias/234 parejas, 204 computables directas y 30 no computables; paridad con inventario. 13 repeticiones de parejas computables, 25 enlaces documentales en 20 notas relectas, tres R preservadas y tres menciones Ángel de Jehová protegidas. Redirigir Gn 16:12 a Onagro, aplicar prioridad Lugares en tres Encina, mantener otras tres, agrupar Mamre el amorreo, retirar cuatro enlaces imprecisos. Nueve intervenciones simuladas en siete escenas, texto visible idéntico; proyección 240 ocurrencias, 202 parejas computables directas y tres indirectas, 205 menciones, 257 retornos. Encina de More relación recíproca verificada; añadir Encina/Mamre lugar y acceso Mamre persona/Amorreos en HOM-06. Matriz y controles 8d4f337; cinco propuestas a–e pendientes de aprobación. Simulación textual, no DOM/navegador ni ejecución de generadores; no integración ni publicación.
+
+## HOM-05b.3 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–e. Revalidadas ocho fuentes por SHA, 247 ocurrencias, 234 parejas, 240 ocurrencias proyectadas, 202 menciones directas y tres indirectas, 205 computables, 25 enlaces de notas contextuales, nueve intervenciones simuladas con texto visible intacto. Relaciones nuevas y validación DOM/modal pendientes de HOM-06. HOM-05b.4 abierta. Sin integración ni publicación.
