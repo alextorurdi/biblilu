@@ -1,0 +1,76 @@
+[
+  {
+    "path": ".github/workflows/rsv04c3-arte.yml",
+    "sha": "8d975b8050c495cc22f72f40f60354748f640562",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04c3-arte.yml','scripts/apply_rsv04c3.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv04c4-consolidacion.yml",
+    "sha": "9dc30d7f2ac65db8eb381619783b745239dfa644",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04c4-consolidacion.yml','scripts/check_rsv04c4.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv04d-controles.yml",
+    "sha": "5680b06a2783df94f8d488061f5ef5a770d3704e",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04d-controles.yml','scripts/check_rsv04d_*.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv04d-laminas.yml",
+    "sha": "7e0e4ae63a785cb08950ec990983ed96d443ac01",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04d-laminas.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv04d-proporciones.yml",
+    "sha": "f01abbd3e45c468c71d6cbb89d81262a9deac43a",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04d-proporciones.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05a-inventario.yml",
+    "sha": "f1d1f82426cd5978e17bf4e71c05959443227b2f",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05a-inventario.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05b-integracion.yml",
+    "sha": "d894b8ea5b231a63dd25868714ed88cbb483cef4",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05b-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05c12-integracion.yml",
+    "sha": "dfa973414b31ccd05a27d9fc02e1587de382ed81",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05c12-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  }
+]
