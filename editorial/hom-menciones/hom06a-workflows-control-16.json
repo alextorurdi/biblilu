@@ -1,0 +1,40 @@
+[
+  {
+    "path": ".github/workflows/t9-cotejo-metadatos.yml",
+    "sha": "b27c36add5e43a5d203158d702edc5eaed1a7f59",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [publicacion-t9-genesis-bes2026]\n    paths: ['.github/workflows/t9-cotejo-metadatos.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:publicacion-t9-genesis-bes2026"
+    ]
+  },
+  {
+    "path": ".github/workflows/validar-cierre-p9.yml",
+    "sha": "351231867f14fd97b8c7db6760708cd1641cb1f3",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [cierre-p9-genesis-20261204]\n    paths: ['.github/workflows/validar-cierre-p9.yml']\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/verificar-despliegue-p9.yml",
+    "sha": "a78cff23838d671a60396b74b0accc6b1441f8cc",
+    "ok": true,
+    "triggers": "on:\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/verificar-despliegue-t9.yml",
+    "sha": "e74da18894aec4cc72ab9ad596b5301054e7ec19",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - 'docs/**'\n      - 'scripts/verify_genesis_t9_deployed.py'\n      - 'scripts/check_rim06d.py'\n      - 'scripts/normalize_navigation.py'\n      - '.github/workflows/verificar-despliegue-t9.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/verificar-integracion-p9.yml",
+    "sha": "7a56c755f4f912834367678328109fb04cc46afd",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [integracion-p9-genesis-20261204]\n    paths:\n      - '.github/workflows/verificar-integracion-p9.yml'\n      - 'docs/**'\n      - 'data/registro_maestro.json'\n      - 'data/bibliography_apa7.json'\n      - 'editorial/inventario-genesis.json'\n      - 'editorial/p9-genesis-25-50/release-manifest.json'\n  workflow_dispatch:",
+    "permissions": []
+  }
+]
