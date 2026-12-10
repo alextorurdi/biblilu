@@ -1,6 +1,6 @@
 {
   "fase": "HOM-05b.3",
-  "estado": "propuestas_pendientes_control_adicional",
+  "estado": "control_adicional_parcial",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom05b3-entrantes-01.json",
@@ -3018,5 +3018,105 @@
   "limites": [
     "Pendiente verificar relaciones de Lugares y Encina y notas contextuales completas.",
     "Sin simulación HTML ni ejecución de generadores."
-  ]
+  ],
+  "simulacion": [
+    {
+      "path": "genesis/12/index.html",
+      "changes": [
+        {
+          "label": "Gn 12:6",
+          "n": 1
+        },
+        {
+          "label": "Gn 13:18",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": -2,
+      "deltaAll": -2
+    },
+    {
+      "path": "genesis/14/index.html",
+      "changes": [
+        {
+          "label": "Gn 14:13 Mamre el amorreo",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": 0,
+      "deltaAll": -1
+    },
+    {
+      "path": "genesis/18/index.html",
+      "changes": [
+        {
+          "label": "Gn 18:1",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": -1,
+      "deltaAll": -1
+    },
+    {
+      "path": "genesis/16/index.html",
+      "changes": [
+        {
+          "label": "Gn 16:12",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": 0,
+      "deltaAll": 0
+    },
+    {
+      "path": "genesis/30-25/index.html",
+      "changes": [
+        {
+          "label": "Gn 31:10",
+          "n": 1
+        },
+        {
+          "label": "Gn 31:12",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": -2,
+      "deltaAll": -2
+    },
+    {
+      "path": "genesis/39/index.html",
+      "changes": [
+        {
+          "label": "Gn 40:11",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": -1,
+      "deltaAll": -1
+    },
+    {
+      "path": "genesis/47-27/index.html",
+      "changes": [
+        {
+          "label": "Gn 49:6",
+          "n": 1
+        }
+      ],
+      "textIdentical": true,
+      "deltaAnimal": -1,
+      "deltaAll": -1
+    }
+  ],
+  "relaciones": {
+    "more": "reciproca fuente y HTML",
+    "mamre": "falta en ambas direcciones; añadir relación recíproca en HOM-06 y verificar modal",
+    "onagro": "remisión y enlace recíproco HTML confirmados",
+    "mamre_persona": "falta relación explícita con amorreos; añadir en HOM-06 para preservar acceso tribal"
+  }
 }
