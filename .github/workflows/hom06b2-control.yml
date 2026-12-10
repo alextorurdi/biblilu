@@ -12,7 +12,7 @@ on:
       - 'docs/assets/rm04-materiales/ladano-*.jpg'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   control:
     if: github.ref == 'refs/heads/revision-hom-menciones'
@@ -44,6 +44,15 @@ jobs:
           set -o pipefail
           mkdir -p build/hom06b2
           python scripts/check_hom06b2_ladano.py | tee build/hom06b2/static.json
+      - name: Register verified derivative only
+        if: success()
+        run: |
+          test "$GITHUB_REF" = refs/heads/revision-hom-menciones
+          git add docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg
+          if ! git diff --cached --quiet; then
+            git -c user.name='BIBLILU editorial CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'HOM-06b.2: incorporar JPEG optimizado certificado'
+            git push origin HEAD:refs/heads/revision-hom-menciones
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

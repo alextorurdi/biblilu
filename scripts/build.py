@@ -271,7 +271,7 @@ def local_material_figure(photo):
  return ('<figure class="material-photo" data-hom="'+H(photo['id'])+'">'
   +'<a class="material-photo-view" aria-label="Ver imagen original y licencia" href="'+source+'" rel="noopener noreferrer" target="_blank">'
   +'<img alt="'+H(photo['alt'])+'" decoding="async" loading="lazy" src="'+H(image_url)+'"/></a>'
-  +'<figcaption>'+H(photo['caption'])+' · '+H(photo['author'])+' · <a href="'+source+'" rel="noopener noreferrer" target="_blank">Fuente</a> · <a href="'+H(photo['license_url'])+'" rel="noopener noreferrer" target="_blank">'+H(photo['license'])+'</a></figcaption></figure>')
+  +'<figcaption>'+H(photo['caption'])+' · '+H(photo['author'])+' · <a href="'+source+'" rel="noopener noreferrer" target="_blank">Fuente</a> · <a href="'+H(photo['license_url'])+'" rel="noopener noreferrer" target="_blank">'+H(photo['license'])+'</a>'+(' · '+H(photo['adaptation']) if photo.get('adaptation') else '')+'</figcaption></figure>')
 
 def material_figure(e):
  if e['category']!='materiales':return ''
