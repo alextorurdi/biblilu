@@ -6,7 +6,7 @@ on:
       - '.github/workflows/hom06b3-registry.yml'
       - 'scripts/sync_hom06b3_registry.py'
 permissions:
-  contents: read
+  contents: write
 jobs:
   registry:
     runs-on: ubuntu-latest
@@ -20,6 +20,15 @@ jobs:
       - name: Record candidate diff
         if: success()
         run: git diff --stat && git diff -- data/entries.json data/registro_maestro.json > build/hom06b3/catalogs.patch
+      - name: Register validated catalogs
+        if: success() && github.ref == 'refs/heads/revision-hom-menciones'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/entries.json data/registro_maestro.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "HOM-06b.3: sincronizar catálogos tras controles satisfactorios"
+          git push origin HEAD:revision-hom-menciones
       - uses: actions/upload-artifact@v4
         if: always()
         with:
