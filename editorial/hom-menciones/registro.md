@@ -119,3 +119,12 @@ Inventario de sincronización hom03b-inventario.json (3bae4cb): 27 fichas y moda
 ## HOM-03b.1 — Cotejo y propuestas (2026-12-10)
 
 Lectura directa de los 27 registros de fuente, maestro y catálogo modal. Paridades de menciones, identidad, nombre, título, transliteración, referencias, retornos, relaciones y cuerpo modal correctas; sin discrepancias. Propuestas de 146 menciones únicas frente a 241 elementos históricos: una alta, cuatro bajas exactas, cinco rangos y 87 referencias extragenésicas fuera del cómputo, conservando documentación. 15 cambios de contenido y un cambio adicional solo de orden (Perfume, Gn 37:25 antes de 43:11); 11 listas intactas. Cinco propuestas HOM-03b.1a–e pendientes, en hom03b1-cotejo.json (8ea9b19). Verificación directa de destinos, entradas y generadores pendiente. No integración operativa ni publicación.
+
+
+## HOM-03b.1 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa HOM-03b.1a–e; 27 fichas, 146 menciones idénticas a matriz aprobada, sin faltantes, extras, duplicados ni discrepancias de capas; orden correcto y Mirra sin menciones. Acta hom03b1-cierre.json (a44a8dc). Integración operativa diferida a HOM-06.
+
+## HOM-03b.2 — Cotejo de referencias y retornos (2026-12-10)
+
+Lectura directa de 27 fichas y 23 escenas en seis lotes; 151 retornos actuales presentes en HTML (198 ocurrencias), un nuevo destino Piedra Gn 2:12 válido, total 152 destinos únicos por ficha-versículo, 146 E y seis C. Sin faltantes, extras, discrepancias de referencias ni destinos inválidos. 532 referencias normalizadas existentes (424 externas, 108 internas, 25 de estas rangos/capítulos), se propone añadir solo Gn 2:12 en Piedra, total 533. Cinco propuestas HOM-03b.2a–e pendientes de aprobación, documentadas en hom03b2-cotejo.json (2210b5d). Cotejo estático, no navegación real ni revisión exegética de referencias externas. No cambios de producción, no publicación.
