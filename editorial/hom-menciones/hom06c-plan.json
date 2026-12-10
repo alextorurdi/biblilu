@@ -1,0 +1,31 @@
+{
+  "fase": "HOM-06c",
+  "estado": "abierta",
+  "base": "560c6d242386864d7ef3f419af76dbfcfac4284f",
+  "objetivo": "Constructor global, manifiesto, dispatchers y pruebas de reproducibilidad",
+  "fuentes": [
+    "hom06a-dependencias-consolidadas.json",
+    "hom06a-workflows-consolidacion-01.json",
+    "hom06a-workflows-consolidacion-02.json",
+    "hom06b3-cierre.json"
+  ],
+  "lotes": [
+    {
+      "id": "HOM-06c.1",
+      "objetivo": "Revalidar dependencias y contratos de generadores respecto al candidato integrado"
+    },
+    {
+      "id": "HOM-06c.2",
+      "objetivo": "Construir mecanismo determinista de integración, manifiesto y dispatchers"
+    },
+    {
+      "id": "HOM-06c.3",
+      "objetivo": "Ejecutar reconstrucciones aisladas y cotejar resultados"
+    },
+    {
+      "id": "HOM-06c.4",
+      "objetivo": "Controles de idempotencia, regresión y cierre"
+    }
+  ],
+  "publicacion": false
+}
