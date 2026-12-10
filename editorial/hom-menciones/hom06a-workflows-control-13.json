@@ -1,0 +1,73 @@
+[
+  {
+    "path": ".github/workflows/rsv05e4b-integracion.yml",
+    "sha": "3d4c99120f73aaa30620deb0efd8bc98c14599c7",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05e4b-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05e4c-integracion.yml",
+    "sha": "e3e0e300a0d991b848d6f25e43478de254959f34",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05e4c-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05e4d-integracion.yml",
+    "sha": "1e41e76e165d803c8fb97d96a85dab8287eb8e39",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05e4d-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05e5-integracion.yml",
+    "sha": "b5d9814ed7d24cdd0e01049fa84d8419abc40a95",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05e5-integracion.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv05f-control.yml",
+    "sha": "8751d053f14e38731aad6a6f5a280605c823d535",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv05f-control.yml']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv06c-control.yml",
+    "sha": "759547f138a3423639aa0064efb137ef3d4770bf",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths:\n      - 'scripts/build.py'\n      - 'scripts/build_registry.mjs'\n      - 'scripts/stage_genesis_rsv.py'\n      - 'scripts/check_rsv06c.py'\n      - 'editorial/rsv-seres-vivos/rsv06c-candidato.json'\n      - '.github/workflows/rsv06c-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv06d-control.yml",
+    "sha": "24616a0814cec47c79e9a978632fa1bdad50bff2",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths:\n      - 'scripts/check_rsv06d.py'\n      - '.github/workflows/rsv06d-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv07-control.yml",
+    "sha": "39115db30975f5ba92f1cc11ff353c26072c7d65",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths:\n      - 'scripts/check_rsv07.py'\n      - '.github/workflows/rsv07-control.yml'\n      - 'editorial/rsv-seres-vivos/rsv07-candidato.json'\n  workflow_dispatch:",
+    "permissions": []
+  }
+]
