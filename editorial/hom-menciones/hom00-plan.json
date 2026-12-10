@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM04_cerrada_HOM05a_abierta",
+  "estado": "HOM04_cerrada_HOM05a_cotejo_preliminar",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -513,8 +513,37 @@
     {
       "id": "HOM-05",
       "objetivo": "Propuestas RSV: 46 fichas; notas, taxonomía, remisiones y casos de identidad discutida.",
-      "estado": "HOM05a_abierta",
-      "siguiente": "Inventario y cotejo semántico de 46 fichas"
+      "estado": "HOM05a_cotejo_preliminar_matriz_activa",
+      "siguiente": "Resolver 25 D preliminares, cotejar 443 indicios adicionales, revisar solapamientos y elaborar propuestas definitivas HOM-05a",
+      "inventario": "hom05a-inventario.json",
+      "cotejo_preliminar": "hom05a-cotejo-preliminar.json",
+      "controles": {
+        "registros": 46,
+        "activas": 338,
+        "clases_previas": {
+          "E": 200,
+          "C": 42,
+          "D": 93,
+          "R": 3
+        },
+        "clases_preliminares": {
+          "E": 180,
+          "C": 130,
+          "D": 25,
+          "R": 3
+        },
+        "D_previas": 93,
+        "D_previas_resueltas_provisionalmente": 72,
+        "D_previas_pendientes": 21,
+        "D_nuevas_por_solapamiento": 4,
+        "indicios_pendientes": 443,
+        "union": 781,
+        "textos_faltantes": [],
+        "duplicados": 0,
+        "remisiones": 10,
+        "historicas": 206,
+        "retornos": 254
+      }
     },
     {
       "id": "HOM-06",
@@ -558,5 +587,5 @@
     ],
     "literal": "Apruebo HOM-00.1, HOM-00.2, HOM-00.3, HOM-00.4, HOM-00.5, HOM-00.6, HOM-00.7. Registra las decisiones aprobadas, cierra HOM-00 y comienza HOM-01, elaborando la matriz unificada de evidencia y realizando el cotejo individual de los 156 registros."
   },
-  "actualizacion_estado": "2026-12-10: HOM-04 cerrada; HOM-05a abierta."
+  "actualizacion_estado": "2026-12-10: HOM-04 cerrada; HOM-05a inventario 46 fichas y primera pasada de 338 parejas completados, pendiente ampliación y decisiones definitivas."
 }
