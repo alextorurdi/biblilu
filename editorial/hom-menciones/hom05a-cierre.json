@@ -1,0 +1,97 @@
+{
+  "fase": "HOM-05a",
+  "fecha": "2026-12-10",
+  "estado": "cerrada_definitivamente_documental",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom05a-matriz-aprobada.json",
+      "sha": "f53ef81f2c3b5ab6f0e11603941978ce8273796f"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-control-oshb-conciliada.json",
+      "sha": "74599c2a434267cdc2f9cc07733daced3d637c2a"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-cotejo-conciliado.json",
+      "sha": "e57241e58fede5be395e59cd21c8552c58dbc055"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-cotejo-lote-01.json",
+      "sha": "824cf692dfa3c75910d8223f28f06342a26994ce"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-inventario.json",
+      "sha": "058f6b305d4edc34a1dc179ba95594dc01fb10b1"
+    }
+  ],
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-05a.1",
+      "HOM-05a.2",
+      "HOM-05a.3",
+      "HOM-05a.4"
+    ],
+    "literal": "Apruebo HOM-05a.1, HOM-05a.2, HOM-05a.3 y HOM-05a.4. Registra las decisiones y continúa con el cotejo semántico individual de las restantes 35 fichas de Seres vivos y los indicios adicionales pendientes."
+  },
+  "aprobacion_lote02": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-05a.5",
+      "HOM-05a.6",
+      "HOM-05a.7",
+      "HOM-05a.9",
+      "HOM-05a.10"
+    ],
+    "rectificada": "HOM-05a.8",
+    "literal": "Apruebo todo menos HOM-05a.8 las 3 menciones deben seguir yendo a Ángel de Jehová."
+  },
+  "control": {
+    "fichas": 46,
+    "parejas": 781,
+    "versiculos_BES": 1533,
+    "clases": {
+      "E": 220,
+      "C": 558,
+      "R": 3
+    },
+    "menciones": 205,
+    "conservadas": 201,
+    "altas": 4,
+    "bajas": 5,
+    "delta_rectificacion": 6,
+    "palabras_OSHB_control_previo": 568,
+    "coincidencias_lexicas_control_previo": 459,
+    "coincidencias_fuera": [],
+    "aprobaciones_pendientes": 0,
+    "angels": [
+      [
+        "animales/querubin",
+        1
+      ],
+      [
+        "animales/angel-de-jehova",
+        10
+      ],
+      [
+        "animales/angeles",
+        6
+      ]
+    ],
+    "errores": []
+  },
+  "limites": [
+    "Cierre documental sustentado en control independiente OSHB previo 98b39bb, revalidación de hashes, corpus BES y delta de aprobación; no nueva auditoría semántica integral de XML ni segunda lectura manual de todos los indicios.",
+    "La sincronización de capas, retornos, entradas, generadores y pruebas operativas corresponde a HOM-05b y HOM-06."
+  ],
+  "siguiente": "HOM-05b.1",
+  "publicacion_autorizada": false
+}
