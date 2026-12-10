@@ -1066,9 +1066,36 @@
     "errores": []
   },
   "limites": [
-    "Simulación en memoria sobre ocho escenas y censo de enlaces de bibliografía; no se escribió HTML ni se ejecutaron scripts de producción.",
-    "No cotejadas nuevamente las 26 escenas anteriores ni todos los consumidores de notas; control global en HOM-06.",
-    "No se cierra numéricamente hasta ratificar la rectificación de números expresamente aprobados. Se conservan textos y destinos aprobados."
+    "Censo estático directo de 34 escenas; simulación reversible en ocho escenas; 43 enlaces bibliográficos afectados inventariados, no aplicados.",
+    "No se han recorrido todos los consumidores no escénicos, ni ejecutado los generadores o navegador. Se exige en HOM-06.",
+    "Numeración corregida pendiente de ratificación, sin reabrir el contenido y anclaje aprobados."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "controles_globales": {
+    "escenas": 34,
+    "notas_actuales": 262,
+    "llamadas_actuales": 263,
+    "notas_proyectadas": 264,
+    "llamadas_proyectadas": 265,
+    "secuencia_actual": true,
+    "secuencia_proyectada": true,
+    "errores_base": [],
+    "duplicidades_ids": 0,
+    "reversibilidad_tramo": true,
+    "bibliografia_enlaces_afectados": 43
+  },
+  "fuentes_censo": [
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas-base-01.json",
+      "sha": "37af77989da011bc2401d6f693d655c8fd7e56a4"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas-base-02.json",
+      "sha": "1ccd7b7ce02532beba6923e11d0ff6b7c8af1721"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas-base-03.json",
+      "sha": "580c7654b75b4f27d77f7bbdf62c64ddd9a728ff"
+    }
+  ]
 }
