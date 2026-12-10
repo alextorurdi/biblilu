@@ -1,7 +1,7 @@
 {
   "fase": "HOM-04b.1",
   "fecha": "2026-12-10",
-  "estado": "cotejo_documental_propuestas_pendientes",
+  "estado": "cerrada_aprobada_documentalmente",
   "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
     {
@@ -116,23 +116,28 @@
   "propuestas": [
     {
       "id": "HOM-04b.1a",
-      "criterio": "Sincronizar las 221 menciones aprobadas en source.mentions, maestro.menciones_registradas y modal.mentions: 19 altas, ocho bajas exactas y 11 rangos/listas fuera del indice. Conservar evidencia documental."
+      "criterio": "Sincronizar las 221 menciones aprobadas en source.mentions, maestro.menciones_registradas y modal.mentions: 19 altas, ocho bajas exactas y 11 rangos/listas fuera del indice. Conservar evidencia documental.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.1b",
-      "criterio": "Orden numerico por capitulo y versiculo; cambiar exclusivamente las listas de las fichas afectadas, sin reordenar otros campos."
+      "criterio": "Orden numerico por capitulo y versiculo; cambiar exclusivamente las listas de las fichas afectadas, sin reordenar otros campos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.1c",
-      "criterio": "Conservar las 36 identidades canonicas y 36 modales, sin crear remisiones. Mantener el tratamiento aprobado de solapamientos, en especial Idolo/Terafin y Pozo/Cisterna."
+      "criterio": "Conservar las 36 identidades canonicas y 36 modales, sin crear remisiones. Mantener el tratamiento aprobado de solapamientos, en especial Idolo/Terafin y Pozo/Cisterna.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.1d",
-      "criterio": "Preservar titulos, transliteraciones, cuerpo academico, object_modal, bibliografia, relaciones, referencias, retornos y rutas; no retirar referencias por su exclusion del computo. Las altas de retornos se evaluaran en b.2."
+      "criterio": "Preservar titulos, transliteraciones, cuerpo academico, object_modal, bibliografia, relaciones, referencias, retornos y rutas; no retirar referencias por su exclusion del computo. Las altas de retornos se evaluaran en b.2.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.1e",
-      "criterio": "Reservar integracion operativa para HOM-06; verificar destinos y retornos en b.2, entradas y prioridades en b.3, generadores en b.4. No alterar BES ni numeracion salvo mapa Ladano aprobado."
+      "criterio": "Reservar integracion operativa para HOM-06; verificar destinos y retornos en b.2, entradas y prioridades en b.3, generadores en b.4. No alterar BES ni numeracion salvo mapa Ladano aprobado.",
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -5178,5 +5183,28 @@
     "Los pares entrantes y retornos faltantes son inventario preliminar; no implican necesariamente enlaces directos nuevos.",
     "Sin modificaciones de produccion."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-04b.1a",
+      "HOM-04b.1b",
+      "HOM-04b.1c",
+      "HOM-04b.1d",
+      "HOM-04b.1e"
+    ],
+    "literal": "Apruebo HOM-04b.1a, HOM-04b.1b, HOM-04b.1c, HOM-04b.1d, HOM-04b.1e. Registra las decisiones, realiza los controles finales y, si son satisfactorios y no quedan propuestas pendientes, cierra definitivamente HOM-04b.1 y comienza HOM-04b.2, cotejando individualmente los 213 retornos existentes, los 21 retornos adicionales y las referencias bíblicas de las 36 fichas de Objetos."
+  },
+  "controles_cierre": {
+    "registros": 36,
+    "capas": 3,
+    "computables": 221,
+    "esperadas": 221,
+    "cambios": 15,
+    "orden": true,
+    "faltantes": [],
+    "extra": [],
+    "errores": [],
+    "pendientes": []
+  }
 }
