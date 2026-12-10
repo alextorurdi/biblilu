@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/hom06b2-control.yml'
       - 'scripts/check_hom06b2_ladano.py'
+      - 'scripts/prepare_hom06b2_graphics.py'
       - 'scripts/build.py'
       - 'data/materiales_revision.json'
       - 'docs/apendices/materiales/ladano/index.html'
@@ -23,6 +24,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install beautifulsoup4 pillow
+      - name: Generate and verify web derivative
+        run: |
+          set -o pipefail
+          mkdir -p build/hom06b2
+          python scripts/prepare_hom06b2_graphics.py | tee build/hom06b2/derivative.json
+          cp docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg build/hom06b2/
       - name: Identify actual image formats
         run: |
           python - <<'PY'
