@@ -250,3 +250,8 @@ Aprobación expresa a–e; control adicional 71b984b y revalidación de 11 fuent
 ## HOM-04b.4 — Cotejo técnico y propuestas (2026-12-10)
 
 28 dependencias leídas; dispatchers RIM activos, stage HOM global previsto, generadores RO históricos incompatibles con decisiones HOM (apply_ro06.py reintroduce Arco Gn 49:23). Proyección determinista 36 fichas, 15 listas modificadas, 221 menciones, 234 retornos, 628 referencias y 243 ocurrencias; cero duplicados y divergencias de capas. Simulación reversible de 20 intervenciones en siete escenas, nota 192 exacta. Puerta nota 146→147 identificada en HTML, tres campos fuente y uno maestro; mapa de cinco R correcto, Cilicio 220→221. Relación canónica Ídolo/Terafín recíproca en fuente/maestro, ausente de modal; JS fuente/público idéntico. Seis propuestas pendientes a–f en hom04b4-cotejo.json (56f2bdd). Cotejo dirigido, no ejecución de generadores, workflows, reconstrucción ni navegador; inventario exhaustivo de workflows en HOM-06. No producción ni publicación.
+
+
+## HOM-04b.4 y HOM-04 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–f. Revalidadas 28 dependencias, seis fuentes y siete escenas sin divergencias; 20 intervenciones reversibles, 36 fichas, 221 menciones, 234 retornos, 628 referencias, 243 ocurrencias proyectadas y nota 192 protegida. Aprobaciones 593839b; acta e50ea3e. HOM-05a abierta. Integración y certificación operativa en HOM-06; sin publicación.
