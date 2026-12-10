@@ -101,3 +101,8 @@ Aprobación expresa de HOM-02b.4a–e. Controles finales: 47 registros, 46 modal
 ## HOM-03a — Apertura e inventario de Materiales (2026-12-10)
 
 27 fichas, 27 modales; {"registros":27,"activas":204,"clases_activas":{"E":129,"C":27,"D":48},"indicios_adicionales":22,"clases_adicionales":{"C":21,"D":1},"indicios_solapados_activos":0,"pares_unicos_a_cotejar":226,"referencias_contextuales_rango_fuera":99,"rangos_historicos":5,"historicas":241,"historicas_Gn_exactas":149,"historicas_Gn_rango":5,"historicas_externas":87,"retornos":151,"paridad_menciones":true,"modales":27}. Inventario consolidado en hom03a-inventario.json. Prioridades: Plata, Agua, Piedra, aromáticos, equivalencias materiales y referencias/rangos. Pendiente cotejo semántico individual y propuestas; sin aprobación de cambios ni publicación.
+
+
+## HOM-03a — Cotejo documental y propuestas (2026-12-10)
+
+27 fichas; 226 parejas únicas: 146 E propuestas, 80 C, ninguna R/D pendiente de clasificación propuesta. 129 E previas contrastadas con OSHB fijado, 49 D revisadas con BES, original y notas ancladas pertinentes. 99 parejas de rangos documentales cotejadas (94 versículos distintos; dos parejas ya en matriz), unión 323; 87 referencias históricas externas preservadas fuera del cómputo. De 149 menciones históricas exactas, 145 conservadas, una alta (Piedra Gn 2:12) y cuatro bajas (Agua Gn 6:17; Piel animal Gn 27:11; Sangre Gn 9:6 y 49:11). Siete propuestas HOM-03a.1–7 pendientes de aprobación, documentadas en hom03a-cotejo.json. No cambios operativos ni publicación; ratificación documental de clasificaciones previas, no nueva concordancia exhaustiva. Retornos, modales y generadores pendientes de HOM-03b/HOM-06.
