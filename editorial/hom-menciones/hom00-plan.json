@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM02_cerrada_HOM03L3_rectificacion_pendiente_HOM03L4_preparada_HOM03b2_pendiente",
+  "estado": "HOM03_cerrada_documentalmente_HOM04a_propuestas_pendientes",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -214,9 +214,9 @@
     {
       "id": "HOM-03",
       "objetivo": "Propuestas RM: 27 fichas; referencias fuera de Génesis, rangos y materiales inferidos.",
-      "estado": "HOM03L3_rectificacion_pendiente_HOM03L4_preparada_HOM03b2_pendiente",
+      "estado": "cerrada_definitivamente_documental",
       "inventario": "hom03a-inventario.json",
-      "siguiente": "HOM-03L.3e-R_aprobacion",
+      "siguiente": "HOM-04a",
       "control": "hom03a-cotejo.json",
       "propuestas": [
         "HOM-03a.1",
@@ -276,7 +276,7 @@
         "duplicados": 0
       },
       "cierre_b1": "hom03b1-cierre.json",
-      "control_b2": "hom03b2-cotejo.json",
+      "control_b2": "hom03b2-cotejo-r2.json",
       "propuestas_b2": [
         "HOM-03b.2a",
         "HOM-03b.2b",
@@ -310,10 +310,10 @@
       },
       "ampliacion_ladano": {
         "id": "HOM-03L",
-        "estado": "HOM03L3_rectificacion_pendiente_HOM03L4_addendum_preparado",
+        "estado": "cerrada_definitivamente_documental",
         "plan": "hom03l-plan.json",
-        "siguiente": "Ratificar HOM-03L.3e-R; cerrar HOM-03L.3 y validar HOM-03L.4; HOM-03b.2a–e siguen pendientes",
-        "dependencia": "Completar ampliacion antes del cierre HOM-03; HOM-03b.2a-e siguen pendientes.",
+        "siguiente": "Integracion HOM-06",
+        "dependencia": "Aprobada y cerrada documentalmente; dos R inactivas hasta integración HOM-06.",
         "control_l1": "hom03l1-cotejo.json",
         "propuestas_l1": [
           "HOM-03L.1a",
@@ -335,16 +335,58 @@
         ],
         "cierre_l2": "hom03l2-cierre.json",
         "control_l3": "hom03l3-notas.json",
-        "estado_l3": "textos_anclajes_y_politica_aprobados_rectificacion_numeracion_pendiente",
+        "estado_l3": "cerrada_documentalmente",
         "propuesta_rectificacion": "HOM-03L.3e-R: notas 217 y 238, mapa global 1–262 a 1–264",
         "control_l4": "hom03l4-addendum.json",
-        "estado_l4": "preparada_condicionada"
+        "estado_l4": "cerrada_documentalmente",
+        "cierre": "hom03l-cierre.json"
+      },
+      "cierre": "hom03-cierre.json",
+      "cierre_b2": "hom03b2-cierre.json",
+      "control_b3": "hom03b3-cotejo.json",
+      "cierre_b3": "hom03b3-cierre.json",
+      "control_b4": "hom03b4-cotejo.json",
+      "controles_finales": {
+        "fichas": 28,
+        "menciones": 148,
+        "retornos": 154,
+        "referencias": 535,
+        "ocurrencias": 159,
+        "notas": 264,
+        "llamadas": 265,
+        "integracion_pendiente_HOM06": true
       }
     },
     {
       "id": "HOM-04",
       "objetivo": "Propuestas RO: 36 fichas; atención a Puerta Gn 24:60, Cabaña Gn 33:17, Cilicio Gn 37:34.",
-      "estado": "pendiente"
+      "estado": "HOM04a_control_adicional_documental_propuestas_pendientes",
+      "control": "hom04a-cotejo.json",
+      "control_adicional": "hom04a-control-adicional.json",
+      "propuestas": [
+        "HOM-04a.1",
+        "HOM-04a.2",
+        "HOM-04a.3",
+        "HOM-04a.4",
+        "HOM-04a.5",
+        "HOM-04a.6",
+        "HOM-04a.7",
+        "HOM-04a.8"
+      ],
+      "controles": {
+        "registros": 36,
+        "parejas": 455,
+        "E": 216,
+        "R": 5,
+        "C": 234,
+        "menciones": 221,
+        "historicas": 210,
+        "altas": 19,
+        "bajas": 8,
+        "referencias": 603,
+        "variantes_descartadas": 26
+      },
+      "siguiente": "Aprobacion editorial HOM-04a.1–8; despues HOM-04b"
     },
     {
       "id": "HOM-05",
@@ -392,5 +434,6 @@
       "HOM-00.7"
     ],
     "literal": "Apruebo HOM-00.1, HOM-00.2, HOM-00.3, HOM-00.4, HOM-00.5, HOM-00.6, HOM-00.7. Registra las decisiones aprobadas, cierra HOM-00 y comienza HOM-01, elaborando la matriz unificada de evidencia y realizando el cotejo individual de los 156 registros."
-  }
+  },
+  "actualizacion_estado": "2026-12-10"
 }
