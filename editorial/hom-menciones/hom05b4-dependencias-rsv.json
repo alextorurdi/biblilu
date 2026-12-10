@@ -1,0 +1,202 @@
+[
+  {
+    "path": "scripts/apply_rsv04c3.py",
+    "sha": "647f8877c691381e2759980398df9cb34544deff",
+    "lines": 91,
+    "selected": [
+      [
+        5,
+        "from urllib.request import Request,urlopen"
+      ],
+      [
+        14,
+        "            with urlopen(Request(url,headers={'User-Agent':'BIBLILU editorial resources (https://github.com/alextorurdi/biblilu)'}),timeout=45) as r:"
+      ],
+      [
+        21,
+        "def digest(b):return hashlib.sha256(b).hexdigest()"
+      ],
+      [
+        68,
+        "    p.write_text(new)"
+      ],
+      [
+        69,
+        "    m=w|{'original_sha1':sha1,'original_sha256':digest(b),'original_bytes':len(b),'original_dimensions':orig_size,'path':dst.relative_to(R).as_posix(),'sha256':digest(dst.read_bytes()),'bytes':dst.stat().st_size,'dimensions':list(target.size),'qualit"
+      ],
+      [
+        87,
+        "idx.write_text(new)"
+      ],
+      [
+        89,
+        "(E/'rsv04c3-manifiesto.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\\n');sheet.save(OUT/'comparativa.jpg',quality=90);(OUT/'resultado.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\\n')"
+      ]
+    ]
+  },
+  {
+    "path": "scripts/build_bibliography.py",
+    "sha": "5ae1579b7a3d257c96176f2aad124fb59d568d5f",
+    "lines": 237,
+    "selected": [
+      [
+        123,
+        "        page.write_text(edited, encoding=\"utf-8\")"
+      ],
+      [
+        235,
+        "page.write_text(raw, encoding=\"utf-8\")"
+      ]
+    ]
+  },
+  {
+    "path": "scripts/normalize_navigation.py",
+    "sha": "5204a6b124dd2e3477cebfa671ea13224dd8bda5",
+    "lines": 77,
+    "selected": [
+      [
+        62,
+        "            path.write_bytes(after.encode('utf-8'))"
+      ],
+      [
+        73,
+        "    p.add_argument('--check', action='store_true')"
+      ]
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv06c-control.yml",
+    "sha": "759547f138a3423639aa0064efb137ef3d4770bf",
+    "lines": 47,
+    "selected": [
+      [
+        4,
+        "    branches: [revision-rsv-seres-vivos]"
+      ],
+      [
+        32,
+        "          python scripts/build.py --check"
+      ],
+      [
+        33,
+        "          cp build/rsv06c-control/reconstruccion.json /tmp/rsv-first.json"
+      ],
+      [
+        35,
+        "          cmp /tmp/rsv-first.json build/rsv06c-control/reconstruccion.json"
+      ],
+      [
+        36,
+        "          node scripts/build_registry.mjs --check"
+      ],
+      [
+        38,
+        "          node --check assets/app.js"
+      ],
+      [
+        39,
+        "          python scripts/normalize_navigation.py --check"
+      ]
+    ]
+  },
+  {
+    "path": "editorial/rsv-seres-vivos/rsv06c4-control-final.json",
+    "sha": "37a0bcad301ead6270e0dab8b59274f5b3326b10",
+    "lines": 85,
+    "selected": [
+      [
+        21,
+        "  \"sha256_patch\": \"87d55292568e9c26e5b7727423cac6e97544e2d6e2b9250a4680a01a975172e2\","
+      ],
+      [
+        23,
+        "    \"reconstrucciones\": 2,"
+      ],
+      [
+        45,
+        "    \"retornos\": 265,"
+      ],
+      [
+        46,
+        "    \"p6\": 112,"
+      ],
+      [
+        67,
+        "      \"build.py --check\""
+      ]
+    ]
+  },
+  {
+    "path": "editorial/rsv-seres-vivos/rsv06a-modelo.json",
+    "sha": "06fbf1adfefa8955c3067a021df825bae6ae9943",
+    "lines": 540,
+    "selected": []
+  },
+  {
+    "path": "editorial/rsv-seres-vivos/rsv06b5b-matriz.json",
+    "sha": "51ded59d2b4af769ddcb52d6c431239d3e2f173e",
+    "lines": 8380,
+    "selected": [
+      [
+        10,
+        "  \"criterio\": \"Modelo RO: reference_links contiene destinos únicos del apartado Referencias, incluidas marcas P6, no enlaces exclusivos de prosa. references reproduce texto de HTML directo con un salto de línea por bloque, incluida agrupación P6; sin"
+      ],
+      [
+        17,
+        "        \"reference_links\": null,"
+      ],
+      [
+        27,
+        "        \"reference_links\": ["
+      ],
+      [
+        66,
+        "        \"retornos_totales\": ["
+      ],
+      [
+        69,
+        "        \"p6\": ["
+      ],
+      [
+        160,
+        "        \"p6\": true,"
+      ],
+      [
+        167,
+        "          \"p6\": true,"
+      ],
+      [
+        171,
+        "        \"retornos_bibliograficos\": true"
+      ],
+      [
+        180,
+        "        \"reference_links\": null,"
+      ],
+      [
+        190,
+        "        \"reference_links\": ["
+      ],
+      [
+        228,
+        "        \"retornos_totales\": ["
+      ],
+      [
+        231,
+        "        \"p6\": ["
+      ],
+      [
+        263,
+        "        \"p6\": true,"
+      ],
+      [
+        270,
+        "          \"p6\": true,"
+      ],
+      [
+        274,
+        "        \"retornos_bibliograficos\": true"
+      ]
+    ]
+  }
+]
