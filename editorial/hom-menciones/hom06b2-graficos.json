@@ -1,19 +1,21 @@
 {
   "fase": "HOM-06b.2",
-  "estado": "integracion_html_verificada",
+  "estado": "control_estatico_superado",
   "commit": "f5e2383b7c11725ec62827615628bafad55fbc14",
   "recursos": [
     {
       "id": "L-G1",
       "path": "docs/assets/rm04-materiales/ladano-principal-resina.jpg",
       "blob": "3b003271e48b6047eeb55ea9cb71cb86ff171ebe",
-      "bytes": 279441
+      "bytes": 279441,
+      "sha256": "a30db04a7e3251348711985e34c5420a02761c3974ebe837a65605189fb6382d"
     },
     {
       "id": "L-G3",
       "path": "docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus.jpg",
       "blob": "16253ad5efc8370cb079e58919d25a0349878ed8",
-      "bytes": 5821952
+      "bytes": 5821952,
+      "sha256": "daafcd60a2f522cbd3e2ad9d4547c5726dc3e0841497ca73f938c1f35e164e27"
     }
   ],
   "figuras": [
@@ -24,14 +26,25 @@
     },
     {
       "id": "L-G3",
-      "src": "../../../assets/rm04-materiales/ladano-complementaria-cistus-creticus.jpg",
+      "src": "../../../assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg",
       "caption": true
     }
   ],
   "pendientes": [
-    "verificar binarios y render visual",
-    "adaptar generador y créditos globales",
-    "optimizar imagen complementaria sin perder original"
+    "control visual en navegador",
+    "regeneración integral en HOM-06c"
   ],
-  "publicacion": false
+  "publicacion": false,
+  "ejecucion": 48671709132,
+  "commit_derivado": "1f7ae6c",
+  "derivado": {
+    "path": "docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg",
+    "blob": "87fe4a8d55f5eee8bde9a67c31f6742d332a2352",
+    "bytes": 152327,
+    "size": [
+      1200,
+      800
+    ],
+    "sha256": "1e6e7180e215e98ec1c002930623e44782a2cbd8c0933e14889502259db3796f"
+  }
 }
