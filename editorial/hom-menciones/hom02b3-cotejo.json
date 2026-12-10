@@ -1,7 +1,7 @@
 {
   "fase": "HOM-02b.3",
   "fecha": "2026-12-10",
-  "estado": "propuestas_pendientes_aprobacion_control_integral_pendiente",
+  "estado": "propuestas_pendientes_aprobacion",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom02a-matriz-aprobada.json",
@@ -54,13 +54,20 @@
   ],
   "controles": {
     "escenas_inventario": 34,
-    "escenas_releidas": 9,
+    "escenas_releidas": 34,
     "pares_entrantes_inventario": 119,
     "pares_esperados": 134,
     "comunes": 112,
     "computables_sin_enlace_propio": 22,
     "entrantes_no_computables": 7,
-    "discrepancias_anclas": 0
+    "discrepancias_anclas": 0,
+    "escenas": 34,
+    "versiculos": 1533,
+    "versiculos_unicos": 1533,
+    "ocurrencias_entrantes": 123,
+    "pares_entrantes": 119,
+    "ausentes_inventario": [],
+    "inesperados_inventario": []
   },
   "detalle": [
     {
@@ -800,7 +807,7 @@
   "propuestas": [
     {
       "id": "HOM-02b.3a",
-      "criterio": "Ratificar los 112 pares computables ya enlazados según inventario, previa comprobación integral independiente, incluidas repeticiones de ocurrencias en un mismo versículo, sin cambiar el BES."
+      "criterio": "Ratificar los 112 pares computables ya enlazados, verificados independientemente en las 34 escenas; preservar las repeticiones de ocurrencias en un mismo versículo y el BES."
     },
     {
       "id": "HOM-02b.3b",
@@ -820,8 +827,876 @@
     }
   ],
   "limites": [
-    "Cotejo de los 29 pares discrepantes en nueve escenas por lectura directa; 112 pares comunes basados en inventario previo, relectura independiente integral pendiente. No ejecución de generadores ni navegador.",
+    "Cotejo estático de las 34 escenas y matriz, sin ejecución de generadores ni navegador.",
     "Diseño de acceso secundario sujeto a b.4 y aprobación técnica."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "lotes": [
+    "hom02b3-escenas-01.json",
+    "hom02b3-escenas-02.json",
+    "hom02b3-escenas-03.json"
+  ],
+  "ocurrencias_actuales": [
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 10:14",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/jebuseo",
+      "href": "../../apendices/tribus/jebuseo/index.html",
+      "text": "jebuseos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/gergeseo",
+      "href": "../../apendices/tribus/gergeseo/index.html",
+      "text": "gergeseos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/araceo",
+      "href": "../../apendices/tribus/araceo/index.html",
+      "text": "araceos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/sineo",
+      "href": "../../apendices/tribus/sineo/index.html",
+      "text": "sineos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/arvadeo",
+      "href": "../../apendices/tribus/arvadeo/index.html",
+      "text": "arvadeos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/zemareo",
+      "href": "../../apendices/tribus/zemareo/index.html",
+      "text": "zemareos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/hamateo",
+      "href": "../../apendices/tribus/hamateo/index.html",
+      "text": "hamateos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 10:19",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 12:6",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 12:12",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 12:14",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 13:7",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 13:7",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/refaitas",
+      "href": "../../apendices/tribus/refaitas/index.html",
+      "text": "refaítas",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/zuzitas",
+      "href": "../../apendices/tribus/zuzitas/index.html",
+      "text": "zuzim",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/emitas",
+      "href": "../../apendices/tribus/emitas/index.html",
+      "text": "emim",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 14:6",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amalecitas",
+      "href": "../../apendices/tribus/amalecitas/index.html",
+      "text": "amalecitas",
+      "ref": "Gn 14:7",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 14:7",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 14:13",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreo",
+      "ref": "Gn 14:13",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 15:16",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/ceneos",
+      "href": "../../apendices/tribus/ceneos/index.html",
+      "text": "ceneos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cenezeos",
+      "href": "../../apendices/tribus/cenezeos/index.html",
+      "text": "cenezeos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cadmoneos",
+      "href": "../../apendices/tribus/cadmoneos/index.html",
+      "text": "cadmoneos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "heteos",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/refaitas",
+      "href": "../../apendices/tribus/refaitas/index.html",
+      "text": "refaítas",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/gergeseo",
+      "href": "../../apendices/tribus/gergeseo/index.html",
+      "text": "gergeseos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/jebuseo",
+      "href": "../../apendices/tribus/jebuseo/index.html",
+      "text": "jebuseos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 16:1",
+      "path": "docs/genesis/16/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 16:3",
+      "path": "docs/genesis/16/index.html"
+    },
+    {
+      "id": "tribus/moabitas",
+      "href": "../../apendices/tribus/moabitas/index.html",
+      "text": "moabitas",
+      "ref": "Gn 19:37",
+      "path": "docs/genesis/18/index.html"
+    },
+    {
+      "id": "tribus/amonitas",
+      "href": "../../apendices/tribus/amonitas/index.html",
+      "text": "amonitas",
+      "ref": "Gn 19:38",
+      "path": "docs/genesis/18/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 21:9",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 21:32",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 21:34",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 23:10",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 24:3",
+      "path": "docs/genesis/24/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 24:37",
+      "path": "docs/genesis/24/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 25:9",
+      "path": "docs/genesis/25/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hijos de Het",
+      "ref": "Gn 25:10",
+      "path": "docs/genesis/25/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 25:12",
+      "path": "docs/genesis/25/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:1",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:8",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:14",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:15",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:18",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 26:34",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 26:34",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hititas",
+      "ref": "Gn 27:46",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hititas",
+      "ref": "Gn 27:46",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:1",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:6",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:8",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "israelitas",
+      "ref": "Gn 32:32",
+      "path": "docs/genesis/32/index.html"
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveo",
+      "ref": "Gn 34:2",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 34:7",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 34:30",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 34:30",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 36:2",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveo",
+      "ref": "Gn 36:2",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "edomitas",
+      "ref": "Gn 36:9",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeo",
+      "ref": "Gn 36:20",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:21",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:29",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:30",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "israelitas",
+      "ref": "Gn 36:31",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 36:35",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "Edom",
+      "ref": "Gn 36:43",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "edomitas",
+      "ref": "Gn 36:43",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:25",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:27",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 37:28",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:28",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 37:36",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeo",
+      "ref": "Gn 38:2",
+      "path": "docs/genesis/38/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:1",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 39:1",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:2",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:5",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:14",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:17",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 40:15",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 41:12",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 41:55",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 41:56",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 45:2",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananea",
+      "ref": "Gn 46:10",
+      "path": "docs/genesis/45-4/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 46:34",
+      "path": "docs/genesis/45-4/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 47:15",
+      "path": "docs/genesis/47-13/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 47:20",
+      "path": "docs/genesis/47-13/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 47:27",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 48:20",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 48:22",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:7",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/juda",
+      "href": "../../apendices/tribus/juda/index.html",
+      "text": "Judá",
+      "ref": "Gn 49:10",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/zabulon",
+      "href": "../../apendices/tribus/zabulon/index.html",
+      "text": "Zabulón",
+      "ref": "Gn 49:13",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/isacar",
+      "href": "../../apendices/tribus/isacar/index.html",
+      "text": "Isacar",
+      "ref": "Gn 49:14",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/dan",
+      "href": "../../apendices/tribus/dan/index.html",
+      "text": "Dan",
+      "ref": "Gn 49:16",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:16",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/dan",
+      "href": "../../apendices/tribus/dan/index.html",
+      "text": "Dan",
+      "ref": "Gn 49:17",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/gad",
+      "href": "../../apendices/tribus/gad/index.html",
+      "text": "Gad",
+      "ref": "Gn 49:19",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/aser",
+      "href": "../../apendices/tribus/aser/index.html",
+      "text": "Aser",
+      "ref": "Gn 49:20",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/neftali",
+      "href": "../../apendices/tribus/neftali/index.html",
+      "text": "Neftalí",
+      "ref": "Gn 49:21",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:24",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/benjamin",
+      "href": "../../apendices/tribus/benjamin/index.html",
+      "text": "Benjamín",
+      "ref": "Gn 49:27",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:28",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 49:29",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 49:30",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hijos de Het",
+      "ref": "Gn 49:32",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 50:3",
+      "path": "docs/genesis/50/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 50:11",
+      "path": "docs/genesis/50/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 50:13",
+      "path": "docs/genesis/50/index.html"
+    }
+  ]
 }
