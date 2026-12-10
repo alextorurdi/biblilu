@@ -1,0 +1,61 @@
+[
+  {
+    "path": ".github/workflows/rim04d-control.yml",
+    "sha": "3051935fd28431245d5d5c02e9ca24e8c7369345",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - '.github/workflows/rim04d-control.yml'\n      - 'scripts/check_rim04d.py'\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-rim-instrumentos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rim06c-control.yml",
+    "sha": "fdcd48a96200cc5aa52c7d884dc35d949b93eefa",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - 'scripts/build.py'\n      - 'scripts/build_registry.mjs'\n      - 'scripts/stage_genesis_rim.py'\n      - 'scripts/check_rim06c.py'\n      - 'editorial/rim-instrumentos/rim06c-candidato.json'\n      - '.github/workflows/rim06c-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim06d-control.yml",
+    "sha": "285135717ef680401e29f66adf34533bcd1b0a20",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - 'scripts/check_rim06d.py'\n      - '.github/workflows/rim06d-control.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim07-control.yml",
+    "sha": "86d7051fb633cfeb0ff58bc1a2d48b6985acd1cf",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rim-instrumentos]\n    paths:\n      - 'scripts/check_rim07.py'\n      - '.github/workflows/rim07-control.yml'\n      - 'editorial/rim-instrumentos/rim07-candidato.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rim07-publico.yml",
+    "sha": "d63ff4f581ad118c8bcfd4570d062452ce0b1be0",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - 'docs/**'\n      - '.github/workflows/rim07-publico.yml'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm01-materiales.yml",
+    "sha": "375db947b6a9ca53da8e5bb7b46947172a13b932",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm01-materiales.yml','scripts/check_rm01_materiales.py','docs/apendices/materiales/index.html']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm02-materiales.yml",
+    "sha": "96d1b061f0e3cfc17604cd6f7f6ec85d03cda692",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm02-materiales.yml','scripts/check_rm02_materiales.py','docs/apendices/materiales/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rm03-materiales.yml",
+    "sha": "fd26729af60f30a269b044b77fea8d6595ed3146",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rm-materiales]\n    paths: ['.github/workflows/rm03-materiales.yml','scripts/check_rm03_materiales.py','docs/apendices/materiales/**','docs/bibliografia/index.html']",
+    "permissions": []
+  }
+]
