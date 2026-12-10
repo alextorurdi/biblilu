@@ -1,0 +1,3874 @@
+{
+  "fase": "HOM-03b.1",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_completado_propuestas_pendientes",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom03a-matriz-aprobada.json",
+      "sha": "8d4e3b184276c52acd1502a494e46566aa341ab5"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b-inventario.json",
+      "sha": "fd556ef87ce0dfcee7e1120c13d959b805d093f9"
+    },
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5"
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08"
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec"
+    }
+  ],
+  "metodo": "Lectura directa de los tres catálogos actuales y comparación individual de sus 27 registros con matriz aprobada e inventario HOM-03b; orden numérico capítulo-versículo. No escritura de catálogos de producción.",
+  "controles": {
+    "registros": 27,
+    "fuente": 27,
+    "maestro": 27,
+    "modal": 27,
+    "historicas": 241,
+    "computables": 146,
+    "cambios_contenido": 15,
+    "cambios_solo_orden": 1,
+    "cambios_lista": 16,
+    "sin_cambio": 11,
+    "altas": 1,
+    "bajas_exactas": 4,
+    "rangos": 5,
+    "externas": 87,
+    "discrepancias": [],
+    "duplicados": 0
+  },
+  "propuestas": [
+    {
+      "id": "HOM-03b.1a",
+      "criterio": "Sincronizar exclusivamente los campos de menciones de fuente, maestro y modal con las 146 parejas E aprobadas; una alta y cuatro bajas exactas, eliminar 87 externas y cinco rangos de las listas de cómputo; conservar evidencia histórica."
+    },
+    {
+      "id": "HOM-03b.1b",
+      "criterio": "Orden numérico capítulo-versículo en las tres capas; normalizar Perfume (Gn 37:25 antes de Gn 43:11) sin variar cómputo. 15 cambios de contenido y un cambio solo de orden."
+    },
+    {
+      "id": "HOM-03b.1c",
+      "criterio": "Conservar las 27 identidades canónicas y sus 27 modales; Mirra permanece con lista vacía. No introducir remisiones ni duplicidades por equivalencia material o taxonómica."
+    },
+    {
+      "id": "HOM-03b.1d",
+      "criterio": "Preservar títulos, nombres, transliteraciones, cuerpo académico, cuerpos y párrafos modales, referencias bíblicas, relaciones, recursos y rutas. No eliminar referencias externas, rangos ni retornos por el solo cambio de cómputo."
+    },
+    {
+      "id": "HOM-03b.1e",
+      "criterio": "Diferir modificaciones de producción a HOM-06; verificar destinos y retornos en HOM-03b.2, enlaces y prioridad en HOM-03b.3, generadores en HOM-03b.4. No alterar BES ni notas."
+    }
+  ],
+  "filas": [
+    {
+      "id": "materiales/aceite",
+      "nombre": "Aceite",
+      "actual": {
+        "source": [
+          "Gn 28:18",
+          "Gn 35:14"
+        ],
+        "master": [
+          "Gn 28:18",
+          "Gn 35:14"
+        ],
+        "modal": [
+          "Gn 28:18",
+          "Gn 35:14"
+        ],
+        "canonical": [
+          "materiales/aceite",
+          "materiales/aceite",
+          "materiales/aceite"
+        ],
+        "titulo": "Aceite (šemen)",
+        "transliteracion": "šemen",
+        "referencias": "Gn 28:18; 35:14; Ex 27:20–21; 29:7; 30:22–33; Lv 2:1–16; Dt 7:13; 8:8; 1 S 10:1; 16:13; 1 R 17:8–16; 2 R 4:1–7; Sal 23:5; 45:7; Is 61:3; Jl 2:19, 24; Zac 4:1–14; Mt 25:1–13; Mr 6:13; Lc 10:34; Heb 1:9; Stg 5:14–15.\nReferencias enlazadas en Génesis 25–50 (2)Piedra · Gn 28:18Despedidas · Gn 35:14",
+        "retornos": [
+          "genesis/27-41/index.html#gn-28-18",
+          "genesis/35/index.html#gn-35-14"
+        ],
+        "relaciones": [
+          "animales/olivo"
+        ],
+        "modal_body": "Sustancia líquida de naturaleza grasa obtenida, en el contexto bíblico, principalmente del fruto del olivo. Constituyó uno de los productos fundamentales de la economía del antiguo Oriente Próximo y fue utilizado en la alimentación, la iluminación, el cuidado corporal, la medicina y las ceremonias religiosas."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 28:18",
+        "Gn 35:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 28:18",
+            "Gn 35:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 28:18",
+            "Gn 35:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 28:18",
+            "Gn 35:14"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/agua",
+      "nombre": "Agua",
+      "actual": {
+        "source": [
+          "Gn 1:2",
+          "Gn 1:6",
+          "Gn 1:7",
+          "Gn 1:9",
+          "Gn 1:10",
+          "Gn 1:20",
+          "Gn 1:21",
+          "Gn 1:22",
+          "Gn 6:17",
+          "Gn 7:6",
+          "Gn 7:7",
+          "Gn 7:10",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:19",
+          "Gn 7:20",
+          "Gn 7:24",
+          "Gn 8:1",
+          "Gn 8:3",
+          "Gn 8:5",
+          "Gn 8:7",
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:11",
+          "Gn 8:13",
+          "Gn 9:11",
+          "Gn 9:15",
+          "Gn 16:7",
+          "Gn 18:4",
+          "Gn 21:14",
+          "Gn 21:15",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:14",
+          "Gn 24:17",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:32",
+          "Gn 24:43",
+          "Gn 24:44",
+          "Gn 24:45",
+          "Gn 24:46",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:32",
+          "Gn 29:3",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 30:38",
+          "Gn 30:41",
+          "Gn 37:24",
+          "Gn 43:24",
+          "Gn 49:4",
+          "Gn 49:25"
+        ],
+        "master": [
+          "Gn 1:2",
+          "Gn 1:6",
+          "Gn 1:7",
+          "Gn 1:9",
+          "Gn 1:10",
+          "Gn 1:20",
+          "Gn 1:21",
+          "Gn 1:22",
+          "Gn 6:17",
+          "Gn 7:6",
+          "Gn 7:7",
+          "Gn 7:10",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:19",
+          "Gn 7:20",
+          "Gn 7:24",
+          "Gn 8:1",
+          "Gn 8:3",
+          "Gn 8:5",
+          "Gn 8:7",
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:11",
+          "Gn 8:13",
+          "Gn 9:11",
+          "Gn 9:15",
+          "Gn 16:7",
+          "Gn 18:4",
+          "Gn 21:14",
+          "Gn 21:15",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:14",
+          "Gn 24:17",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:32",
+          "Gn 24:43",
+          "Gn 24:44",
+          "Gn 24:45",
+          "Gn 24:46",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:32",
+          "Gn 29:3",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 30:38",
+          "Gn 30:41",
+          "Gn 37:24",
+          "Gn 43:24",
+          "Gn 49:4",
+          "Gn 49:25"
+        ],
+        "modal": [
+          "Gn 1:2",
+          "Gn 1:6",
+          "Gn 1:7",
+          "Gn 1:9",
+          "Gn 1:10",
+          "Gn 1:20",
+          "Gn 1:21",
+          "Gn 1:22",
+          "Gn 6:17",
+          "Gn 7:6",
+          "Gn 7:7",
+          "Gn 7:10",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:19",
+          "Gn 7:20",
+          "Gn 7:24",
+          "Gn 8:1",
+          "Gn 8:3",
+          "Gn 8:5",
+          "Gn 8:7",
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:11",
+          "Gn 8:13",
+          "Gn 9:11",
+          "Gn 9:15",
+          "Gn 16:7",
+          "Gn 18:4",
+          "Gn 21:14",
+          "Gn 21:15",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:14",
+          "Gn 24:17",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:32",
+          "Gn 24:43",
+          "Gn 24:44",
+          "Gn 24:45",
+          "Gn 24:46",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:32",
+          "Gn 29:3",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 30:38",
+          "Gn 30:41",
+          "Gn 37:24",
+          "Gn 43:24",
+          "Gn 49:4",
+          "Gn 49:25"
+        ],
+        "canonical": [
+          "materiales/agua",
+          "materiales/agua",
+          "materiales/agua"
+        ],
+        "titulo": "Agua (mayim)",
+        "transliteracion": "mayim",
+        "referencias": "Gn 1:2, 6–10 (vv. 7, 9, 10), 20–22 (vv. 21, 22); 6–8 (accesos: 6:17, 7:6, 7:7, 7:10, 7:17, 7:18, 7:19, 7:20, 7:24, 8:1, 8:3, 8:5, 8:7, 8:8, 8:9, 8:11, 8:13); 9:11, 15; 16:7; 18:4; 21:14–19 (vv. 15, 19), 25; 24:11, 13–14 (v. 14), 17, 19–20 (v. 20), 32, 43–46 (vv. 44, 45, 46); 26:15–33 (vv. 19, 20, 32); 29:3, 7–8 (v. 8), 10; 30:38, 41; 37:24; 43:24; 49:4, 25; Ex 14:21–31; 15:22–25; 17:1–7; Lv 14–15; Nm 19; Sal 1:3; 23:2; 69:1–2; Is 41:17–18; 44:3; Ez 36:25–27; Mt 3:1–17; Jn 2:1–11; 4:7–14; 7:37–39; Ro 6:3–4; 1 P 3:20–21; Ap 21:6; 22:1–2, 17.\nReferencias enlazadas en Génesis 25–50 (13)Isaac · Gn 26:19, Gn 26:20, Gn 26:32Trabajo · Gn 29:3, Gn 29:7, Gn 29:8, Gn 29:10Salario · Gn 30:38, Gn 30:41Venta · Gn 37:24Hambre · Gn 43:24Testamento · Gn 49:4, Gn 49:25",
+        "retornos": [
+          "genesis/1/index.html#gn-1-2",
+          "genesis/1/index.html#gn-1-6",
+          "genesis/1/index.html#gn-1-7",
+          "genesis/1/index.html#gn-1-9",
+          "genesis/1/index.html#gn-1-10",
+          "genesis/1/index.html#gn-1-20",
+          "genesis/1/index.html#gn-1-21",
+          "genesis/1/index.html#gn-1-22",
+          "genesis/6/index.html#gn-6-17",
+          "genesis/6/index.html#gn-7-6",
+          "genesis/6/index.html#gn-7-7",
+          "genesis/6/index.html#gn-7-10",
+          "genesis/6/index.html#gn-7-17",
+          "genesis/6/index.html#gn-7-18",
+          "genesis/6/index.html#gn-7-19",
+          "genesis/6/index.html#gn-7-20",
+          "genesis/6/index.html#gn-7-24",
+          "genesis/6/index.html#gn-8-1",
+          "genesis/6/index.html#gn-8-3",
+          "genesis/6/index.html#gn-8-5",
+          "genesis/6/index.html#gn-8-7",
+          "genesis/6/index.html#gn-8-8",
+          "genesis/6/index.html#gn-8-9",
+          "genesis/6/index.html#gn-8-11",
+          "genesis/6/index.html#gn-8-13",
+          "genesis/6/index.html#gn-9-11",
+          "genesis/6/index.html#gn-9-15",
+          "genesis/16/index.html#gn-16-7",
+          "genesis/18/index.html#gn-18-4",
+          "genesis/20/index.html#gn-21-14",
+          "genesis/20/index.html#gn-21-15",
+          "genesis/20/index.html#gn-21-19",
+          "genesis/20/index.html#gn-21-25",
+          "genesis/24/index.html#gn-24-11",
+          "genesis/24/index.html#gn-24-13",
+          "genesis/24/index.html#gn-24-14",
+          "genesis/24/index.html#gn-24-17",
+          "genesis/24/index.html#gn-24-19",
+          "genesis/24/index.html#gn-24-20",
+          "genesis/24/index.html#gn-24-32",
+          "genesis/24/index.html#gn-24-43",
+          "genesis/24/index.html#gn-24-44",
+          "genesis/24/index.html#gn-24-45",
+          "genesis/24/index.html#gn-24-46",
+          "genesis/25-19/index.html#gn-26-19",
+          "genesis/25-19/index.html#gn-26-20",
+          "genesis/25-19/index.html#gn-26-32",
+          "genesis/29/index.html#gn-29-3",
+          "genesis/29/index.html#gn-29-7",
+          "genesis/29/index.html#gn-29-8",
+          "genesis/29/index.html#gn-29-10",
+          "genesis/30-25/index.html#gn-30-38",
+          "genesis/30-25/index.html#gn-30-41",
+          "genesis/37/index.html#gn-37-24",
+          "genesis/41-46/index.html#gn-43-24",
+          "genesis/47-27/index.html#gn-49-4",
+          "genesis/47-27/index.html#gn-49-25"
+        ],
+        "relaciones": [
+          "objetos/pozo",
+          "objetos/cisterna",
+          "objetos/abrevadero"
+        ],
+        "modal_body": "Sustancia líquida, transparente, incolora e inodora en estado puro, indispensable para la vida. En el mundo bíblico, la disponibilidad de agua condicionaba el establecimiento de poblaciones, la agricultura y la ganadería. Además de sus aplicaciones cotidianas, desempeñaba un papel fundamental en las prácticas de purificación ritual y poseía un amplio significado simbólico."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 1:2",
+        "Gn 1:6",
+        "Gn 1:7",
+        "Gn 1:9",
+        "Gn 1:10",
+        "Gn 1:20",
+        "Gn 1:21",
+        "Gn 1:22",
+        "Gn 7:6",
+        "Gn 7:7",
+        "Gn 7:10",
+        "Gn 7:17",
+        "Gn 7:18",
+        "Gn 7:19",
+        "Gn 7:20",
+        "Gn 7:24",
+        "Gn 8:1",
+        "Gn 8:3",
+        "Gn 8:5",
+        "Gn 8:7",
+        "Gn 8:8",
+        "Gn 8:9",
+        "Gn 8:11",
+        "Gn 8:13",
+        "Gn 9:11",
+        "Gn 9:15",
+        "Gn 16:7",
+        "Gn 18:4",
+        "Gn 21:14",
+        "Gn 21:15",
+        "Gn 21:19",
+        "Gn 21:25",
+        "Gn 24:11",
+        "Gn 24:13",
+        "Gn 24:14",
+        "Gn 24:17",
+        "Gn 24:19",
+        "Gn 24:20",
+        "Gn 24:32",
+        "Gn 24:43",
+        "Gn 24:44",
+        "Gn 24:45",
+        "Gn 24:46",
+        "Gn 26:19",
+        "Gn 26:20",
+        "Gn 26:32",
+        "Gn 29:3",
+        "Gn 29:7",
+        "Gn 29:8",
+        "Gn 29:10",
+        "Gn 30:38",
+        "Gn 30:41",
+        "Gn 37:24",
+        "Gn 43:24",
+        "Gn 49:4",
+        "Gn 49:25"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 6:17"
+        ],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 1:2",
+            "Gn 1:6",
+            "Gn 1:7",
+            "Gn 1:9",
+            "Gn 1:10",
+            "Gn 1:20",
+            "Gn 1:21",
+            "Gn 1:22",
+            "Gn 7:6",
+            "Gn 7:7",
+            "Gn 7:10",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:19",
+            "Gn 7:20",
+            "Gn 7:24",
+            "Gn 8:1",
+            "Gn 8:3",
+            "Gn 8:5",
+            "Gn 8:7",
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:11",
+            "Gn 8:13",
+            "Gn 9:11",
+            "Gn 9:15",
+            "Gn 16:7",
+            "Gn 18:4",
+            "Gn 21:14",
+            "Gn 21:15",
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:14",
+            "Gn 24:17",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:32",
+            "Gn 24:43",
+            "Gn 24:44",
+            "Gn 24:45",
+            "Gn 24:46",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:32",
+            "Gn 29:3",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 30:38",
+            "Gn 30:41",
+            "Gn 37:24",
+            "Gn 43:24",
+            "Gn 49:4",
+            "Gn 49:25"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 1:2",
+            "Gn 1:6",
+            "Gn 1:7",
+            "Gn 1:9",
+            "Gn 1:10",
+            "Gn 1:20",
+            "Gn 1:21",
+            "Gn 1:22",
+            "Gn 7:6",
+            "Gn 7:7",
+            "Gn 7:10",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:19",
+            "Gn 7:20",
+            "Gn 7:24",
+            "Gn 8:1",
+            "Gn 8:3",
+            "Gn 8:5",
+            "Gn 8:7",
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:11",
+            "Gn 8:13",
+            "Gn 9:11",
+            "Gn 9:15",
+            "Gn 16:7",
+            "Gn 18:4",
+            "Gn 21:14",
+            "Gn 21:15",
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:14",
+            "Gn 24:17",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:32",
+            "Gn 24:43",
+            "Gn 24:44",
+            "Gn 24:45",
+            "Gn 24:46",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:32",
+            "Gn 29:3",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 30:38",
+            "Gn 30:41",
+            "Gn 37:24",
+            "Gn 43:24",
+            "Gn 49:4",
+            "Gn 49:25"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 1:2",
+            "Gn 1:6",
+            "Gn 1:7",
+            "Gn 1:9",
+            "Gn 1:10",
+            "Gn 1:20",
+            "Gn 1:21",
+            "Gn 1:22",
+            "Gn 7:6",
+            "Gn 7:7",
+            "Gn 7:10",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:19",
+            "Gn 7:20",
+            "Gn 7:24",
+            "Gn 8:1",
+            "Gn 8:3",
+            "Gn 8:5",
+            "Gn 8:7",
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:11",
+            "Gn 8:13",
+            "Gn 9:11",
+            "Gn 9:15",
+            "Gn 16:7",
+            "Gn 18:4",
+            "Gn 21:14",
+            "Gn 21:15",
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:14",
+            "Gn 24:17",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:32",
+            "Gn 24:43",
+            "Gn 24:44",
+            "Gn 24:45",
+            "Gn 24:46",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:32",
+            "Gn 29:3",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 30:38",
+            "Gn 30:41",
+            "Gn 37:24",
+            "Gn 43:24",
+            "Gn 49:4",
+            "Gn 49:25"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/arena",
+      "nombre": "Arena",
+      "actual": {
+        "source": [
+          "Gn 22:17",
+          "Gn 32:12",
+          "Gn 41:49",
+          "Heb 11:12",
+          "Jer 5:22",
+          "Job 6:3",
+          "Mt 7:26-27",
+          "Pr 27:3",
+          "Sal 139:18"
+        ],
+        "master": [
+          "Gn 22:17",
+          "Gn 32:12",
+          "Gn 41:49",
+          "Heb 11:12",
+          "Jer 5:22",
+          "Job 6:3",
+          "Mt 7:26-27",
+          "Pr 27:3",
+          "Sal 139:18"
+        ],
+        "modal": [
+          "Gn 22:17",
+          "Gn 32:12",
+          "Gn 41:49",
+          "Heb 11:12",
+          "Jer 5:22",
+          "Job 6:3",
+          "Mt 7:26-27",
+          "Pr 27:3",
+          "Sal 139:18"
+        ],
+        "canonical": [
+          "materiales/arena",
+          "materiales/arena",
+          "materiales/arena"
+        ],
+        "titulo": "Arena (ḥôl)",
+        "transliteracion": "ḥôl",
+        "referencias": "Gn 22:17; 32:12; 41:49; Job 6:3; Sal 139:18; Pr 27:3; Jer 5:22; Mt 7:26–27; Heb 11:12.\nReferencias enlazadas en Génesis 25–50 (2)Luchas · Gn 32:12Hambre · Gn 41:49",
+        "retornos": [
+          "genesis/20/index.html#gn-22-17",
+          "genesis/32/index.html#gn-32-12",
+          "genesis/41-46/index.html#gn-41-49"
+        ],
+        "relaciones": [
+          "materiales/polvo"
+        ],
+        "modal_body": "Material formado por pequeñas partículas minerales o fragmentos de roca, abundante en las regiones desérticas y costeras del antiguo Oriente Próximo."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 22:17",
+        "Gn 32:12",
+        "Gn 41:49"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "Heb 11:12",
+          "Jer 5:22",
+          "Job 6:3",
+          "Mt 7:26-27",
+          "Pr 27:3",
+          "Sal 139:18"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 22:17",
+            "Gn 32:12",
+            "Gn 41:49"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 22:17",
+            "Gn 32:12",
+            "Gn 41:49"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 22:17",
+            "Gn 32:12",
+            "Gn 41:49"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/asfalto",
+      "nombre": "Asfalto",
+      "actual": {
+        "source": [
+          "Gn 11:3",
+          "Gn 14:10",
+          "Ex 2:3"
+        ],
+        "master": [
+          "Gn 11:3",
+          "Gn 14:10",
+          "Ex 2:3"
+        ],
+        "modal": [
+          "Gn 11:3",
+          "Gn 14:10",
+          "Ex 2:3"
+        ],
+        "canonical": [
+          "materiales/asfalto",
+          "materiales/asfalto",
+          "materiales/asfalto"
+        ],
+        "titulo": "Asfalto (ḥēmār)",
+        "transliteracion": "ḥēmār",
+        "referencias": "Gn 11:3; 14:10; Ex 2:3.",
+        "retornos": [
+          "genesis/11/index.html#gn-11-3",
+          "genesis/14/index.html#gn-14-10"
+        ],
+        "relaciones": [
+          "materiales/ladrillo",
+          "materiales/brea",
+          "objetos/torre-de-babel",
+          "objetos/arca-de-noe",
+          "lugares/mar-salado"
+        ],
+        "modal_body": "Material bituminoso de origen natural, compuesto principalmente por hidrocarburos, de color oscuro y consistencia viscosa o semisólida. Fue ampliamente utilizado en el antiguo Oriente Próximo por sus propiedades adhesivas e impermeabilizantes."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 11:3",
+        "Gn 14:10"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "Ex 2:3"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 11:3",
+            "Gn 14:10"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 11:3",
+            "Gn 14:10"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 11:3",
+            "Gn 14:10"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/balsamo",
+      "nombre": "Bálsamo",
+      "actual": {
+        "source": [
+          "Gn 43:11"
+        ],
+        "master": [
+          "Gn 43:11"
+        ],
+        "modal": [
+          "Gn 43:11"
+        ],
+        "canonical": [
+          "materiales/balsamo",
+          "materiales/balsamo",
+          "materiales/balsamo"
+        ],
+        "titulo": "Bálsamo (ṣŏrî)",
+        "transliteracion": "ṣŏrî",
+        "referencias": "Gn 37:25; 43:11; Jer 8:22; 46:11; 51:8–9; Ez 27:17.\nReferencias enlazadas en Génesis 25–50 (1)Hambre · Gn 43:11",
+        "retornos": [
+          "genesis/41-46/index.html#gn-43-11"
+        ],
+        "relaciones": [
+          "lugares/galaad",
+          "materiales/miel",
+          "materiales/perfume"
+        ],
+        "modal_body": "Sustancia resinosa de origen vegetal, apreciada desde la Antigüedad por sus propiedades medicinales. Se obtenía de determinadas especies de árboles y arbustos y constituía un producto de elevado valor comercial. En la Biblia aparece especialmente asociado a la región de Galaad, aunque la identificación botánica exacta de la planta de la que procedía continúa siendo objeto de debate."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 43:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 43:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/bedelio",
+      "nombre": "Bedelio",
+      "actual": {
+        "source": [
+          "Gn 2:12",
+          "Nm 11:7"
+        ],
+        "master": [
+          "Gn 2:12",
+          "Nm 11:7"
+        ],
+        "modal": [
+          "Gn 2:12",
+          "Nm 11:7"
+        ],
+        "canonical": [
+          "materiales/bedelio",
+          "materiales/bedelio",
+          "materiales/bedelio"
+        ],
+        "titulo": "Bedelio (bəḏōlaḥ)",
+        "transliteracion": "bəḏōlaḥ",
+        "referencias": "Gn 2:12; Nm 11:7.",
+        "retornos": [
+          "genesis/2/index.html#gn-2-12"
+        ],
+        "relaciones": [
+          "materiales/oro",
+          "materiales/onice",
+          "lugares/havila"
+        ],
+        "modal_body": "Sustancia natural de identificación incierta, mencionada entre los productos valiosos de la tierra de Havila. Tradicionalmente se ha identificado con una resina aromática obtenida de árboles del género Commiphora, aunque también se ha propuesto que se tratase de una perla o de algún tipo de mineral o piedra preciosa."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 2:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "Nm 11:7"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/brea",
+      "nombre": "Brea",
+      "actual": {
+        "source": [
+          "Gn 6:14",
+          "Ex 2:3",
+          "Is 34:9-10"
+        ],
+        "master": [
+          "Gn 6:14",
+          "Ex 2:3",
+          "Is 34:9-10"
+        ],
+        "modal": [
+          "Gn 6:14",
+          "Ex 2:3",
+          "Is 34:9-10"
+        ],
+        "canonical": [
+          "materiales/brea",
+          "materiales/brea",
+          "materiales/brea"
+        ],
+        "titulo": "Brea (kōp̄er / zép̄eṯ)",
+        "transliteracion": "kōp̄er / zép̄eṯ",
+        "referencias": "Gn 6:14; Ex 2:3; Is 34:9–10.",
+        "retornos": [
+          "genesis/6/index.html#gn-6-14"
+        ],
+        "relaciones": [
+          "materiales/gofer",
+          "materiales/asfalto",
+          "objetos/arca-de-noe"
+        ],
+        "modal_body": "Sustancia espesa, adherente e impermeabilizante utilizada desde la Antigüedad para sellar recipientes y embarcaciones. Podía obtenerse de materiales resinosos o bituminosos, aunque los textos bíblicos no permiten determinar con certeza la composición de las sustancias a las que hacen referencia."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 6:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "Ex 2:3",
+          "Is 34:9-10"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 6:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 6:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 6:14"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/bronce",
+      "nombre": "Bronce",
+      "actual": {
+        "source": [
+          "Gn 4:22",
+          "1 R 7:13-47",
+          "1 S 17:5-6",
+          "2 R 18:4",
+          "Ap 1:15",
+          "Dt 28:23",
+          "Ex 27:1-8",
+          "Ex 38:8",
+          "Ez 1:7",
+          "Is 48:4",
+          "Nm 21:8-9"
+        ],
+        "master": [
+          "Gn 4:22",
+          "1 R 7:13-47",
+          "1 S 17:5-6",
+          "2 R 18:4",
+          "Ap 1:15",
+          "Dt 28:23",
+          "Ex 27:1-8",
+          "Ex 38:8",
+          "Ez 1:7",
+          "Is 48:4",
+          "Nm 21:8-9"
+        ],
+        "modal": [
+          "Gn 4:22",
+          "1 R 7:13-47",
+          "1 S 17:5-6",
+          "2 R 18:4",
+          "Ap 1:15",
+          "Dt 28:23",
+          "Ex 27:1-8",
+          "Ex 38:8",
+          "Ez 1:7",
+          "Is 48:4",
+          "Nm 21:8-9"
+        ],
+        "canonical": [
+          "materiales/bronce",
+          "materiales/bronce",
+          "materiales/bronce"
+        ],
+        "titulo": "Bronce (nəḥōšet)",
+        "transliteracion": "nəḥōšet",
+        "referencias": "Gn 4:22; Ex 27:1–8; 38:8; Nm 21:8–9; Dt 28:23; 1 S 17:5–6; 1 R 7:13–47; 2 R 18:4; Is 48:4; Ez 1:7; Ap 1:15.",
+        "retornos": [
+          "genesis/4/index.html#gn-4-22"
+        ],
+        "relaciones": [
+          "materiales/hierro",
+          "objetos/altar"
+        ],
+        "modal_body": "Aleación metálica compuesta principalmente de cobre y estaño, apreciada desde la Antigüedad por su dureza, resistencia y durabilidad.\n\nEn los textos hebreos, la denominación tradicionalmente traducida como «bronce» también puede referirse al cobre, por lo que no siempre es posible determinar la composición exacta del metal mencionado."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 4:22"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "1 R 7:13-47",
+          "1 S 17:5-6",
+          "2 R 18:4",
+          "Ap 1:15",
+          "Dt 28:23",
+          "Ex 27:1-8",
+          "Ex 38:8",
+          "Ez 1:7",
+          "Is 48:4",
+          "Nm 21:8-9"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:22"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:22"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:22"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/gofer",
+      "nombre": "Gofer",
+      "actual": {
+        "source": [
+          "Gn 6:14",
+          "Gn 6:15-22"
+        ],
+        "master": [
+          "Gn 6:14",
+          "Gn 6:15-22"
+        ],
+        "modal": [
+          "Gn 6:14",
+          "Gn 6:15-22"
+        ],
+        "canonical": [
+          "materiales/gofer",
+          "materiales/gofer",
+          "materiales/gofer"
+        ],
+        "titulo": "Gofer (gōfer)",
+        "transliteracion": "gōfer",
+        "referencias": "Gn 6:14 (única mención explícita); 6:15–22 (contexto de construcción del arca).",
+        "retornos": [
+          "genesis/6/index.html#gn-6-14",
+          "genesis/6/index.html#gn-6-15"
+        ],
+        "relaciones": [
+          "materiales/brea",
+          "objetos/arca-de-noe",
+          "materiales/madera"
+        ],
+        "modal_body": "Madera mencionada en Génesis 6:14 como el material elegido para construir el arca de Noé. Su identificación botánica es desconocida, aunque se ha propuesto que podría corresponder a alguna especie de conífera, como el ciprés, el cedro o el pino.\n\nLa BES 2026 conserva la denominación gofer en Génesis 6:14, sin identificarla con una especie concreta."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 6:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 6:15-22"
+        ],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 6:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 6:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 6:14"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/hierro",
+      "nombre": "Hierro",
+      "actual": {
+        "source": [
+          "Gn 4:22",
+          "1 Cr 22:3",
+          "1 S 13:19-22",
+          "2 R 6:5-7",
+          "Ap 12:5",
+          "Ap 19:15",
+          "Ap 2:27",
+          "Dn 2:40",
+          "Dt 28:48",
+          "Dt 4:20",
+          "Dt 8:9",
+          "Jer 1:18",
+          "Jue 4:3",
+          "Pr 27:17"
+        ],
+        "master": [
+          "Gn 4:22",
+          "1 Cr 22:3",
+          "1 S 13:19-22",
+          "2 R 6:5-7",
+          "Ap 12:5",
+          "Ap 19:15",
+          "Ap 2:27",
+          "Dn 2:40",
+          "Dt 28:48",
+          "Dt 4:20",
+          "Dt 8:9",
+          "Jer 1:18",
+          "Jue 4:3",
+          "Pr 27:17"
+        ],
+        "modal": [
+          "Gn 4:22",
+          "1 Cr 22:3",
+          "1 S 13:19-22",
+          "2 R 6:5-7",
+          "Ap 12:5",
+          "Ap 19:15",
+          "Ap 2:27",
+          "Dn 2:40",
+          "Dt 28:48",
+          "Dt 4:20",
+          "Dt 8:9",
+          "Jer 1:18",
+          "Jue 4:3",
+          "Pr 27:17"
+        ],
+        "canonical": [
+          "materiales/hierro",
+          "materiales/hierro",
+          "materiales/hierro"
+        ],
+        "titulo": "Hierro (barzel)",
+        "transliteracion": "barzel",
+        "referencias": "Gn 4:22; Dt 4:20; 8:9; 28:48; Jue 4:3; 1 S 13:19–22; 2 R 6:5–7; 1 Cr 22:3; Pr 27:17; Jer 1:18; Dn 2:40; Ap 2:27; 12:5; 19:15.",
+        "retornos": [
+          "genesis/4/index.html#gn-4-22"
+        ],
+        "relaciones": [
+          "materiales/bronce"
+        ],
+        "modal_body": "Elemento metálico cuyas propiedades mecánicas dependen de su composición y de los tratamientos a los que se somete. Se ha utilizado desde la Antigüedad para fabricar herramientas, armas, utensilios y elementos de construcción. Su importancia aumentó considerablemente con el desarrollo de las técnicas metalúrgicas que permitieron producirlo y trabajarlo de manera más extendida."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 4:22"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "1 Cr 22:3",
+          "1 S 13:19-22",
+          "2 R 6:5-7",
+          "Ap 12:5",
+          "Ap 19:15",
+          "Ap 2:27",
+          "Dn 2:40",
+          "Dt 28:48",
+          "Dt 4:20",
+          "Dt 8:9",
+          "Jer 1:18",
+          "Jue 4:3",
+          "Pr 27:17"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:22"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:22"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:22"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/ladrillo",
+      "nombre": "Ladrillo",
+      "actual": {
+        "source": [
+          "Gn 11:3",
+          "Ex 1:14",
+          "Ex 5:7-19",
+          "Ez 4:1-3",
+          "Is 65:3",
+          "Is 9:9-10"
+        ],
+        "master": [
+          "Gn 11:3",
+          "Ex 1:14",
+          "Ex 5:7-19",
+          "Ez 4:1-3",
+          "Is 65:3",
+          "Is 9:9-10"
+        ],
+        "modal": [
+          "Gn 11:3",
+          "Ex 1:14",
+          "Ex 5:7-19",
+          "Ez 4:1-3",
+          "Is 65:3",
+          "Is 9:9-10"
+        ],
+        "canonical": [
+          "materiales/ladrillo",
+          "materiales/ladrillo",
+          "materiales/ladrillo"
+        ],
+        "titulo": "Ladrillo (ləḇēnâ)",
+        "transliteracion": "ləḇēnâ",
+        "referencias": "Gn 11:3; Ex 1:14; 5:7–19; Is 9:9–10; 65:3; Ez 4:1–3.",
+        "retornos": [
+          "genesis/11/index.html#gn-11-3"
+        ],
+        "relaciones": [
+          "materiales/asfalto",
+          "materiales/piedra",
+          "objetos/torre-de-babel"
+        ],
+        "modal_body": "Material de construcción elaborado principalmente con arcilla o barro, moldeado en piezas de forma regular y endurecido mediante secado al sol o cocción en hornos. Fue uno de los materiales constructivos más utilizados en las civilizaciones del antiguo Oriente Próximo, especialmente en regiones donde abundaba la arcilla y escaseaba la piedra."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 11:3"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "Ex 1:14",
+          "Ex 5:7-19",
+          "Ez 4:1-3",
+          "Is 65:3",
+          "Is 9:9-10"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 11:3"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 11:3"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 11:3"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/leche",
+      "nombre": "Leche",
+      "actual": {
+        "source": [
+          "Gn 18:8",
+          "Gn 49:12"
+        ],
+        "master": [
+          "Gn 18:8",
+          "Gn 49:12"
+        ],
+        "modal": [
+          "Gn 18:8",
+          "Gn 49:12"
+        ],
+        "canonical": [
+          "materiales/leche",
+          "materiales/leche",
+          "materiales/leche"
+        ],
+        "titulo": "Leche (ḥālāḇ)",
+        "transliteracion": "ḥālāḇ",
+        "referencias": "Gn 18:8; 49:12; Ex 3:8; 23:19; 34:26; Nm 13:27; Dt 14:21; 26:9; 32:14; Jue 4:19; 5:25; Job 10:10; Pr 27:27; 30:33; Cnt 4:11; 5:1; Is 55:1; Lm 4:7; Jl 3:18; 1 Co 3:1–2; 9:7; Heb 5:12–14; 1 P 2:2.\nReferencias enlazadas en Génesis 25–50 (1)Testamento · Gn 49:12",
+        "retornos": [
+          "genesis/18/index.html#gn-18-8",
+          "genesis/47-27/index.html#gn-49-12"
+        ],
+        "relaciones": [
+          "animales/cabra",
+          "materiales/miel"
+        ],
+        "modal_body": "Líquido nutritivo producido por las glándulas mamarias de los mamíferos para alimentar a sus crías. En el mundo bíblico, la leche procedía principalmente de ovejas, cabras y vacas, y constituía un importante recurso alimenticio de las sociedades agrícolas y ganaderas. Se consumía directamente o se transformaba en diversos productos lácteos."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 18:8",
+        "Gn 49:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 18:8",
+            "Gn 49:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 18:8",
+            "Gn 49:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 18:8",
+            "Gn 49:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/lino",
+      "nombre": "Lino",
+      "actual": {
+        "source": [
+          "Gn 41:42"
+        ],
+        "master": [
+          "Gn 41:42"
+        ],
+        "modal": [
+          "Gn 41:42"
+        ],
+        "canonical": [
+          "materiales/lino",
+          "materiales/lino",
+          "materiales/lino"
+        ],
+        "titulo": "Lino (šēš)",
+        "transliteracion": "šēš",
+        "referencias": "Gn 41:42; Ex 9:31; 25:4; 26:1, 31, 36; 28:39–42; Lv 16:4; Jos 2:6; Jue 15:14; 2 S 6:14; Est 8:15; Pr 31:13, 22; Is 19:9; Ez 9:2–11; 16:10–13; 27:7; 44:17–18; Dn 10:5; 12:6–7; Mt 27:59–60; Mr 15:46; Lc 16:19; Jn 19:40; 20:5–7; Ap 15:6; 18:12, 16; 19:8, 14.\nReferencias enlazadas en Génesis 25–50 (1)Sueños · Gn 41:42",
+        "retornos": [
+          "genesis/39/index.html#gn-41-42"
+        ],
+        "relaciones": [
+          "materiales/oro",
+          "objetos/anillo",
+          "objetos/velo"
+        ],
+        "modal_body": "Fibra textil de origen vegetal obtenida principalmente del tallo del lino cultivado (Linum usitatissimum). Constituyó uno de los materiales textiles más importantes de la Antigüedad, especialmente en Egipto. Por su resistencia, frescura y la finura que podía alcanzarse durante su elaboración, se utilizaba para confeccionar prendas de vestir, vestiduras sacerdotales, tejidos ornamentales y envolturas funerarias."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 41:42"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 41:42"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 41:42"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 41:42"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/madera",
+      "nombre": "Madera",
+      "actual": {
+        "source": [
+          "Gn 6:14",
+          "Gn 22:3",
+          "Gn 22:6",
+          "Gn 22:7",
+          "Gn 22:9"
+        ],
+        "master": [
+          "Gn 6:14",
+          "Gn 22:3",
+          "Gn 22:6",
+          "Gn 22:7",
+          "Gn 22:9"
+        ],
+        "modal": [
+          "Gn 6:14",
+          "Gn 22:3",
+          "Gn 22:6",
+          "Gn 22:7",
+          "Gn 22:9"
+        ],
+        "canonical": [
+          "materiales/madera",
+          "materiales/madera",
+          "materiales/madera"
+        ],
+        "titulo": "Madera (ʿēṣ)",
+        "transliteracion": "ʿēṣ",
+        "referencias": "Gn 6:14; 22:3–9 (vv. 6, 7, 9); 30:37–39; 40:19; Ex 25:10–13, 23; 26:15; 27:1; Lv 6:12–13; Nm 15:32–36; Dt 21:22–23; 1 R 5:6–10; 6:9–18; 7:2–3; Is 44:13–20; Jer 10:3–5; Ez 37:15–28; Hab 2:19; Jn 19:17; Hch 5:30; 10:39; 13:29; 1 Co 3:12–15; Gá 3:13; 1 P 2:24.",
+        "retornos": [
+          "genesis/6/index.html#gn-6-14",
+          "genesis/20/index.html#gn-22-3",
+          "genesis/20/index.html#gn-22-6",
+          "genesis/20/index.html#gn-22-7",
+          "genesis/20/index.html#gn-22-9"
+        ],
+        "relaciones": [
+          "materiales/gofer",
+          "materiales/brea",
+          "objetos/arca-de-noe"
+        ],
+        "modal_body": "Material de origen vegetal que constituye la parte leñosa de los troncos, ramas y raíces de árboles y arbustos. Desde la Antigüedad ha sido utilizado como combustible y como materia prima para la construcción de edificios, embarcaciones, muebles, herramientas y objetos religiosos. Su abundancia, resistencia y facilidad para ser trabajado hicieron de la madera uno de los materiales fundamentales de las sociedades del mundo bíblico."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 6:14",
+        "Gn 22:3",
+        "Gn 22:6",
+        "Gn 22:7",
+        "Gn 22:9"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 6:14",
+            "Gn 22:3",
+            "Gn 22:6",
+            "Gn 22:7",
+            "Gn 22:9"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 6:14",
+            "Gn 22:3",
+            "Gn 22:6",
+            "Gn 22:7",
+            "Gn 22:9"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 6:14",
+            "Gn 22:3",
+            "Gn 22:6",
+            "Gn 22:7",
+            "Gn 22:9"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/miel",
+      "nombre": "Miel",
+      "actual": {
+        "source": [
+          "Gn 43:11"
+        ],
+        "master": [
+          "Gn 43:11"
+        ],
+        "modal": [
+          "Gn 43:11"
+        ],
+        "canonical": [
+          "materiales/miel",
+          "materiales/miel",
+          "materiales/miel"
+        ],
+        "titulo": "Miel (dəḇaš)",
+        "transliteracion": "dəḇaš",
+        "referencias": "Gn 43:11; Ex 3:8; 16:31; Lv 2:11–12; Nm 13:27; Dt 8:8; 26:9; 32:13; Jue 14:8–18; 1 S 14:25–29; 1 R 14:3; Sal 19:10; 81:16; 119:103; Pr 5:3–4; 16:24; 24:13–14; 25:16, 27; Cnt 4:11; 5:1; Ez 3:1–3; 27:17; Mt 3:4; Mr 1:6; Ap 10:9–10.\nReferencias enlazadas en Génesis 25–50 (1)Hambre · Gn 43:11",
+        "retornos": [
+          "genesis/41-46/index.html#gn-43-11"
+        ],
+        "relaciones": [
+          "materiales/leche",
+          "materiales/balsamo"
+        ],
+        "modal_body": "Sustancia dulce y viscosa producida por las abejas a partir del néctar de las flores o de otras secreciones vegetales. Constituyó uno de los principales productos edulcorantes de la Antigüedad, siendo apreciada por su sabor, valor nutritivo y facilidad de conservación. En el contexto bíblico, el término traducido como «miel» puede designar también determinados jarabes concentrados obtenidos de frutos, especialmente de dátiles."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 43:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 43:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/mirra",
+      "nombre": "Mirra",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "materiales/mirra",
+          "materiales/mirra",
+          "materiales/mirra"
+        ],
+        "titulo": "Mirra (mōr/lōṭ)",
+        "transliteracion": "mōr/lōṭ",
+        "referencias": "Gn 37:25; 43:11; Ex 30:22–33; Est 2:12; Sal 45:8; Pr 7:17; Cnt 1:13; 3:6; 4:6, 14; 5:1, 5, 13; Mt 2:11; Mr 15:23; Jn 19:39–40.",
+        "retornos": [],
+        "relaciones": [
+          "materiales/perfume"
+        ],
+        "modal_body": "Sustancia aromática de origen vegetal obtenida principalmente de la resina de árboles y arbustos del género Commiphora, especialmente de Commiphora myrrha. Muy apreciada en la Antigüedad, se utilizaba en la elaboración de perfumes, ungüentos medicinales, preparados funerarios y sustancias destinadas al culto religioso.\n\nEn la Biblia, la palabra «mirra» se ha utilizado también para traducir el nombre de otra sustancia aromática, probablemente el ládano, obtenido de ciertas especies de jara."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": []
+        },
+        "master": {
+          "menciones_registradas": []
+        },
+        "modal": {
+          "mentions": []
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/onice",
+      "nombre": "Ónice",
+      "actual": {
+        "source": [
+          "Gn 2:12",
+          "1 Cr 29:2",
+          "Ex 25:7",
+          "Ex 28:20",
+          "Ex 28:9-12",
+          "Ex 35:27",
+          "Ex 35:9",
+          "Ex 39:13",
+          "Ex 39:6",
+          "Ez 28:13",
+          "Job 28:16"
+        ],
+        "master": [
+          "Gn 2:12",
+          "1 Cr 29:2",
+          "Ex 25:7",
+          "Ex 28:20",
+          "Ex 28:9-12",
+          "Ex 35:27",
+          "Ex 35:9",
+          "Ex 39:13",
+          "Ex 39:6",
+          "Ez 28:13",
+          "Job 28:16"
+        ],
+        "modal": [
+          "Gn 2:12",
+          "1 Cr 29:2",
+          "Ex 25:7",
+          "Ex 28:20",
+          "Ex 28:9-12",
+          "Ex 35:27",
+          "Ex 35:9",
+          "Ex 39:13",
+          "Ex 39:6",
+          "Ez 28:13",
+          "Job 28:16"
+        ],
+        "canonical": [
+          "materiales/onice",
+          "materiales/onice",
+          "materiales/onice"
+        ],
+        "titulo": "Ónice (šōham)",
+        "transliteracion": "šōham",
+        "referencias": "Gn 2:12; Ex 25:7; 28:9–12, 20; 35:9, 27; 39:6, 13; 1 Cr 29:2; Job 28:16; Ez 28:13.",
+        "retornos": [
+          "genesis/2/index.html#gn-2-12"
+        ],
+        "relaciones": [
+          "materiales/bedelio",
+          "materiales/oro",
+          "lugares/havila"
+        ],
+        "modal_body": "Piedra preciosa mencionada en diversos pasajes del Antiguo Testamento, especialmente en relación con los recursos naturales de Havila y los ornamentos sacerdotales del tabernáculo.\n\nLa denominación tradicional «ónice» corresponde al hebreo šōham, cuya identificación mineralógica exacta es discutida."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 2:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": [
+          "1 Cr 29:2",
+          "Ex 25:7",
+          "Ex 28:20",
+          "Ex 28:9-12",
+          "Ex 35:27",
+          "Ex 35:9",
+          "Ex 39:13",
+          "Ex 39:6",
+          "Ez 28:13",
+          "Job 28:16"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/oro",
+      "nombre": "Oro",
+      "actual": {
+        "source": [
+          "Gn 2:11",
+          "Gn 2:12",
+          "Gn 13:2",
+          "Gn 24:22",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 41:42",
+          "Gn 44:8",
+          "1 P 1:7",
+          "1 R 10:14-23",
+          "1 R 6:20-22",
+          "1 R 9:28",
+          "Ap 21:18-21",
+          "Ap 3:17-18",
+          "Ex 25:10-22",
+          "Ex 32:1-6",
+          "Gn 2:11-12",
+          "Job 28:15-19",
+          "Pr 17:3",
+          "Sal 19:10"
+        ],
+        "master": [
+          "Gn 2:11",
+          "Gn 2:12",
+          "Gn 13:2",
+          "Gn 24:22",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 41:42",
+          "Gn 44:8",
+          "1 P 1:7",
+          "1 R 10:14-23",
+          "1 R 6:20-22",
+          "1 R 9:28",
+          "Ap 21:18-21",
+          "Ap 3:17-18",
+          "Ex 25:10-22",
+          "Ex 32:1-6",
+          "Gn 2:11-12",
+          "Job 28:15-19",
+          "Pr 17:3",
+          "Sal 19:10"
+        ],
+        "modal": [
+          "Gn 2:11",
+          "Gn 2:12",
+          "Gn 13:2",
+          "Gn 24:22",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 41:42",
+          "Gn 44:8",
+          "1 P 1:7",
+          "1 R 10:14-23",
+          "1 R 6:20-22",
+          "1 R 9:28",
+          "Ap 21:18-21",
+          "Ap 3:17-18",
+          "Ex 25:10-22",
+          "Ex 32:1-6",
+          "Gn 2:11-12",
+          "Job 28:15-19",
+          "Pr 17:3",
+          "Sal 19:10"
+        ],
+        "canonical": [
+          "materiales/oro",
+          "materiales/oro",
+          "materiales/oro"
+        ],
+        "titulo": "Oro (zāhāḇ)",
+        "transliteracion": "zāhāḇ",
+        "referencias": "Gn 2:11–12 (v. 12); 13:2; 24:22, 35, 53; 41:42; 44:8; Ex 25:10–22; 32:1–6; 1 R 6:20–22; 9:28; 10:14–23; Job 28:15–19; Sal 19:10; Pr 17:3; 1 P 1:7; Ap 3:17–18; 21:18–21.\nReferencias enlazadas en Génesis 25–50 (2)Sueños · Gn 41:42Hambre · Gn 44:8",
+        "retornos": [
+          "genesis/2/index.html#gn-2-11",
+          "genesis/2/index.html#gn-2-12",
+          "genesis/12/index.html#gn-13-2",
+          "genesis/24/index.html#gn-24-22",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/24/index.html#gn-24-53",
+          "genesis/39/index.html#gn-41-42",
+          "genesis/41-46/index.html#gn-44-8"
+        ],
+        "relaciones": [
+          "materiales/plata",
+          "materiales/bedelio",
+          "materiales/onice",
+          "lugares/havila",
+          "objetos/anillo",
+          "materiales/lino",
+          "objetos/brazalete",
+          "objetos/aretes"
+        ],
+        "modal_body": "Metal precioso de color amarillo brillante, apreciado desde la Antigüedad por su belleza, escasez, maleabilidad y resistencia a la corrosión. Ha sido utilizado para fabricar joyas, objetos ornamentales, utensilios religiosos y como medio de acumulación de riqueza."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 2:11",
+        "Gn 2:12",
+        "Gn 13:2",
+        "Gn 24:22",
+        "Gn 24:35",
+        "Gn 24:53",
+        "Gn 41:42",
+        "Gn 44:8"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 2:11-12"
+        ],
+        "externas_fuera_indice": [
+          "1 P 1:7",
+          "1 R 10:14-23",
+          "1 R 6:20-22",
+          "1 R 9:28",
+          "Ap 21:18-21",
+          "Ap 3:17-18",
+          "Ex 25:10-22",
+          "Ex 32:1-6",
+          "Job 28:15-19",
+          "Pr 17:3",
+          "Sal 19:10"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:11",
+            "Gn 2:12",
+            "Gn 13:2",
+            "Gn 24:22",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 41:42",
+            "Gn 44:8"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:11",
+            "Gn 2:12",
+            "Gn 13:2",
+            "Gn 24:22",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 41:42",
+            "Gn 44:8"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:11",
+            "Gn 2:12",
+            "Gn 13:2",
+            "Gn 24:22",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 41:42",
+            "Gn 44:8"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/perfume",
+      "nombre": "Perfume",
+      "actual": {
+        "source": [
+          "Gn 43:11",
+          "Gn 37:25"
+        ],
+        "master": [
+          "Gn 43:11",
+          "Gn 37:25"
+        ],
+        "modal": [
+          "Gn 43:11",
+          "Gn 37:25"
+        ],
+        "canonical": [
+          "materiales/perfume",
+          "materiales/perfume",
+          "materiales/perfume"
+        ],
+        "titulo": "Perfume (bōśem)",
+        "transliteracion": "bōśem",
+        "referencias": "Gn 37:25; 43:11; Ex 30:22–38; 1 S 8:13; 1 R 10:2, 10; 2 R 20:13; 2 Cr 16:14; Est 2:12; Pr 7:17; 27:9; Ec 7:1; 10:1; Cnt 1:3, 12–13; 3:6; 4:10–14; 5:13; Is 3:24; 57:9; 61:3; Mt 26:6–13; Mr 14:3–9; Lc 7:36–50; 23:55–56; Jn 12:1–8; 19:39–40; 2 Co 2:14–16; Ef 5:2; Fil 4:18; Ap 18:13.\nReferencias enlazadas en Génesis 25–50 (2)Venta · Gn 37:25Hambre · Gn 43:11",
+        "retornos": [
+          "genesis/37/index.html#gn-37-25",
+          "genesis/41-46/index.html#gn-43-11"
+        ],
+        "relaciones": [
+          "materiales/mirra",
+          "materiales/balsamo"
+        ],
+        "modal_body": "Sustancia aromática de origen natural o elaborada mediante la combinación de diferentes ingredientes, utilizada para proporcionar un olor agradable al cuerpo, las prendas de vestir, los objetos o los espacios. En la Antigüedad, los perfumes se preparaban principalmente a partir de aceites, grasas, resinas, flores y especias aromáticas. Constituían productos de gran valor comercial y desempeñaban importantes funciones sociales, religiosas y funerarias."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 37:25",
+        "Gn 43:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": true,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 37:25",
+            "Gn 43:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 37:25",
+            "Gn 43:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 37:25",
+            "Gn 43:11"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/piedra",
+      "nombre": "Piedra",
+      "actual": {
+        "source": [
+          "Gn 11:3",
+          "Gn 28:11",
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:46",
+          "Gn 31:48",
+          "Gn 31:51",
+          "Gn 35:14",
+          "1 P 2:4-8",
+          "1 R 5:17",
+          "1 R 6:7",
+          "1 S 17:40-50",
+          "Dn 2:34-35",
+          "Dn 2:44-45",
+          "Dt 27:5-6",
+          "Ex 20:25",
+          "Ex 31:18",
+          "Ez 36:26",
+          "Gn 28:18-22",
+          "Gn 31:45-48",
+          "Is 28:16",
+          "Jos 4:1-9",
+          "Jos 4:20-24",
+          "Mt 21:42",
+          "Sal 118:22"
+        ],
+        "master": [
+          "Gn 11:3",
+          "Gn 28:11",
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:46",
+          "Gn 31:48",
+          "Gn 31:51",
+          "Gn 35:14",
+          "1 P 2:4-8",
+          "1 R 5:17",
+          "1 R 6:7",
+          "1 S 17:40-50",
+          "Dn 2:34-35",
+          "Dn 2:44-45",
+          "Dt 27:5-6",
+          "Ex 20:25",
+          "Ex 31:18",
+          "Ez 36:26",
+          "Gn 28:18-22",
+          "Gn 31:45-48",
+          "Is 28:16",
+          "Jos 4:1-9",
+          "Jos 4:20-24",
+          "Mt 21:42",
+          "Sal 118:22"
+        ],
+        "modal": [
+          "Gn 11:3",
+          "Gn 28:11",
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:46",
+          "Gn 31:48",
+          "Gn 31:51",
+          "Gn 35:14",
+          "1 P 2:4-8",
+          "1 R 5:17",
+          "1 R 6:7",
+          "1 S 17:40-50",
+          "Dn 2:34-35",
+          "Dn 2:44-45",
+          "Dt 27:5-6",
+          "Ex 20:25",
+          "Ex 31:18",
+          "Ez 36:26",
+          "Gn 28:18-22",
+          "Gn 31:45-48",
+          "Is 28:16",
+          "Jos 4:1-9",
+          "Jos 4:20-24",
+          "Mt 21:42",
+          "Sal 118:22"
+        ],
+        "canonical": [
+          "materiales/piedra",
+          "materiales/piedra",
+          "materiales/piedra"
+        ],
+        "titulo": "Piedra (ʾeḇen)",
+        "transliteracion": "ʾeḇen",
+        "referencias": "Gn 11:3; 28:11, 18–22 (v. 22); 29:2–10 (vv. 3, 8, 10); 31:13, 45–48 (vv. 46, 48), 51; 35:14; Ex 20:25; 31:18; Dt 27:5–6; Jos 4:1–9, 20–24; 1 S 17:40–50; 1 R 5:17; 6:7; Sal 118:22; Is 28:16; Ez 36:26; Dn 2:34–35, 44–45; Mt 21:42; 1 P 2:4–8.\nReferencias enlazadas en Génesis 25–50 (11)Piedra · Gn 28:11, Gn 28:18, Gn 28:22Trabajo · Gn 29:2, Gn 29:3, Gn 29:8, Gn 29:10Salario · Gn 31:13, Gn 31:45, Gn 31:46Despedidas · Gn 35:14",
+        "retornos": [
+          "genesis/11/index.html#gn-11-3",
+          "genesis/27-41/index.html#gn-28-11",
+          "genesis/27-41/index.html#gn-28-18",
+          "genesis/27-41/index.html#gn-28-22",
+          "genesis/29/index.html#gn-29-2",
+          "genesis/29/index.html#gn-29-3",
+          "genesis/29/index.html#gn-29-8",
+          "genesis/29/index.html#gn-29-10",
+          "genesis/30-25/index.html#gn-31-13",
+          "genesis/30-25/index.html#gn-31-45",
+          "genesis/30-25/index.html#gn-31-46",
+          "genesis/30-25/index.html#gn-31-48",
+          "genesis/30-25/index.html#gn-31-51",
+          "genesis/35/index.html#gn-35-14"
+        ],
+        "relaciones": [
+          "materiales/ladrillo",
+          "objetos/estela",
+          "objetos/majano",
+          "objetos/altar"
+        ],
+        "modal_body": "Material natural formado por fragmentos sólidos de roca, caracterizado generalmente por su dureza, resistencia y durabilidad. Desde la Antigüedad ha sido utilizado en la construcción de edificios, murallas, caminos, altares y monumentos, así como en la fabricación de herramientas y otros objetos cotidianos.\n\nSu abundancia en las regiones montañosas del antiguo Oriente Próximo y la posibilidad de utilizarla tanto en estado natural como trabajada hicieron de la piedra uno de los materiales fundamentales de aquellas civilizaciones."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 2:12",
+        "Gn 11:3",
+        "Gn 28:11",
+        "Gn 28:18",
+        "Gn 28:22",
+        "Gn 29:2",
+        "Gn 29:3",
+        "Gn 29:8",
+        "Gn 29:10",
+        "Gn 31:13",
+        "Gn 31:45",
+        "Gn 31:46",
+        "Gn 31:48",
+        "Gn 31:51",
+        "Gn 35:14"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 2:12"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 28:18-22",
+          "Gn 31:45-48"
+        ],
+        "externas_fuera_indice": [
+          "1 P 2:4-8",
+          "1 R 5:17",
+          "1 R 6:7",
+          "1 S 17:40-50",
+          "Dn 2:34-35",
+          "Dn 2:44-45",
+          "Dt 27:5-6",
+          "Ex 20:25",
+          "Ex 31:18",
+          "Ez 36:26",
+          "Is 28:16",
+          "Jos 4:1-9",
+          "Jos 4:20-24",
+          "Mt 21:42",
+          "Sal 118:22"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:12",
+            "Gn 11:3",
+            "Gn 28:11",
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:46",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 35:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:12",
+            "Gn 11:3",
+            "Gn 28:11",
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:46",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 35:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:12",
+            "Gn 11:3",
+            "Gn 28:11",
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:46",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 35:14"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/piel-animal",
+      "nombre": "Piel animal",
+      "actual": {
+        "source": [
+          "Gn 3:21",
+          "Gn 27:11",
+          "Gn 27:16"
+        ],
+        "master": [
+          "Gn 3:21",
+          "Gn 27:11",
+          "Gn 27:16"
+        ],
+        "modal": [
+          "Gn 3:21",
+          "Gn 27:11",
+          "Gn 27:16"
+        ],
+        "canonical": [
+          "materiales/piel-animal",
+          "materiales/piel-animal",
+          "materiales/piel-animal"
+        ],
+        "titulo": "Piel animal (ʿôr)",
+        "transliteracion": "ʿôr",
+        "referencias": "Gn 3:21; 27:11, 16; Ex 25:5; 26:14; 29:14; Lv 4:11; 7:8; 11:32; 13:48–59; Nm 4:5–14, 25; 31:20; Jos 9:4; 2 R 1:8; Ez 16:10; Mt 3:4; 9:17; Mr 1:6; 2:22; Lc 5:37–38; Hch 9:43; 10:5–6; 2 Ti 4:13; Heb 11:37.\nReferencias enlazadas en Génesis 25–50 (2)Bendición · Gn 27:11, Gn 27:16",
+        "retornos": [
+          "genesis/2/index.html#gn-3-21",
+          "genesis/27/index.html#gn-27-11",
+          "genesis/27/index.html#gn-27-16"
+        ],
+        "relaciones": [
+          "objetos/tunica"
+        ],
+        "modal_body": "Material de origen animal obtenido de la piel que recubre el cuerpo de los animales, especialmente de los mamíferos. Desde la Prehistoria, las pieles se han utilizado para confeccionar prendas de vestir, calzado, recipientes, cubiertas y diversos utensilios. Mediante diferentes procedimientos de conservación y curtido podían transformarse en cuero, un material resistente, flexible y duradero."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 3:21",
+        "Gn 27:16"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 27:11"
+        ],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:21",
+            "Gn 27:16"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:21",
+            "Gn 27:16"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:21",
+            "Gn 27:16"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/plata",
+      "nombre": "Plata",
+      "actual": {
+        "source": [
+          "Gn 13:2",
+          "Gn 20:16",
+          "Gn 23:15",
+          "Gn 23:16",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 37:28",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 45:22",
+          "1 P 1:18-19",
+          "1 R 10:21",
+          "1 R 10:27",
+          "Ex 30:11-16",
+          "Ex 38:25-27",
+          "Gn 44:1-2",
+          "Is 1:22",
+          "Job 28:1",
+          "Mal 3:3",
+          "Mt 26:14-16",
+          "Mt 27:3-10",
+          "Pr 25:4",
+          "Sal 12:6",
+          "Zac 11:12-13"
+        ],
+        "master": [
+          "Gn 13:2",
+          "Gn 20:16",
+          "Gn 23:15",
+          "Gn 23:16",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 37:28",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 45:22",
+          "1 P 1:18-19",
+          "1 R 10:21",
+          "1 R 10:27",
+          "Ex 30:11-16",
+          "Ex 38:25-27",
+          "Gn 44:1-2",
+          "Is 1:22",
+          "Job 28:1",
+          "Mal 3:3",
+          "Mt 26:14-16",
+          "Mt 27:3-10",
+          "Pr 25:4",
+          "Sal 12:6",
+          "Zac 11:12-13"
+        ],
+        "modal": [
+          "Gn 13:2",
+          "Gn 20:16",
+          "Gn 23:15",
+          "Gn 23:16",
+          "Gn 24:35",
+          "Gn 24:53",
+          "Gn 37:28",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 45:22",
+          "1 P 1:18-19",
+          "1 R 10:21",
+          "1 R 10:27",
+          "Ex 30:11-16",
+          "Ex 38:25-27",
+          "Gn 44:1-2",
+          "Is 1:22",
+          "Job 28:1",
+          "Mal 3:3",
+          "Mt 26:14-16",
+          "Mt 27:3-10",
+          "Pr 25:4",
+          "Sal 12:6",
+          "Zac 11:12-13"
+        ],
+        "canonical": [
+          "materiales/plata",
+          "materiales/plata",
+          "materiales/plata"
+        ],
+        "titulo": "Plata (kesep̄)",
+        "transliteracion": "kesep̄",
+        "referencias": "Gn 13:2; 20:16; 23:15–16 (v. 16); 24:35, 53; 37:28; 44:1–2 (v. 2), 8; 45:22; Ex 30:11–16; 38:25–27; 1 R 10:21, 27; Job 28:1; Sal 12:6; Pr 25:4; Is 1:22; Zac 11:12–13; Mal 3:3; Mt 26:14–16; 27:3–10; 1 P 1:18–19.\nReferencias enlazadas en Génesis 25–50 (4)Venta · Gn 37:28Hambre · Gn 44:2, Gn 44:8Reencuentro · Gn 45:22",
+        "retornos": [
+          "genesis/12/index.html#gn-13-2",
+          "genesis/20/index.html#gn-20-16",
+          "genesis/20/index.html#gn-23-15",
+          "genesis/20/index.html#gn-23-16",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/24/index.html#gn-24-53",
+          "genesis/37/index.html#gn-37-28",
+          "genesis/41-46/index.html#gn-44-1",
+          "genesis/41-46/index.html#gn-44-2",
+          "genesis/41-46/index.html#gn-44-8",
+          "genesis/45-4/index.html#gn-45-22"
+        ],
+        "relaciones": [
+          "materiales/oro",
+          "medidas/siclo"
+        ],
+        "modal_body": "Metal precioso de color blanco brillante, apreciado desde la Antigüedad por su belleza, maleabilidad, ductilidad y capacidad para reflejar la luz. Fue utilizado para fabricar joyas, recipientes, objetos ornamentales y religiosos, además de constituir uno de los principales medios de intercambio y acumulación de riqueza del antiguo Oriente Próximo."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 13:2",
+        "Gn 20:16",
+        "Gn 23:15",
+        "Gn 23:16",
+        "Gn 24:35",
+        "Gn 24:53",
+        "Gn 37:28",
+        "Gn 44:2",
+        "Gn 44:8",
+        "Gn 45:22"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 44:1-2"
+        ],
+        "externas_fuera_indice": [
+          "1 P 1:18-19",
+          "1 R 10:21",
+          "1 R 10:27",
+          "Ex 30:11-16",
+          "Ex 38:25-27",
+          "Is 1:22",
+          "Job 28:1",
+          "Mal 3:3",
+          "Mt 26:14-16",
+          "Mt 27:3-10",
+          "Pr 25:4",
+          "Sal 12:6",
+          "Zac 11:12-13"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 13:2",
+            "Gn 20:16",
+            "Gn 23:15",
+            "Gn 23:16",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 37:28",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 45:22"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 13:2",
+            "Gn 20:16",
+            "Gn 23:15",
+            "Gn 23:16",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 37:28",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 45:22"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 13:2",
+            "Gn 20:16",
+            "Gn 23:15",
+            "Gn 23:16",
+            "Gn 24:35",
+            "Gn 24:53",
+            "Gn 37:28",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 45:22"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/polvo",
+      "nombre": "Polvo",
+      "actual": {
+        "source": [
+          "Gn 2:7",
+          "Gn 3:14",
+          "Gn 3:19",
+          "Gn 13:16",
+          "Gn 18:27",
+          "Gn 28:14"
+        ],
+        "master": [
+          "Gn 2:7",
+          "Gn 3:14",
+          "Gn 3:19",
+          "Gn 13:16",
+          "Gn 18:27",
+          "Gn 28:14"
+        ],
+        "modal": [
+          "Gn 2:7",
+          "Gn 3:14",
+          "Gn 3:19",
+          "Gn 13:16",
+          "Gn 18:27",
+          "Gn 28:14"
+        ],
+        "canonical": [
+          "materiales/polvo",
+          "materiales/polvo",
+          "materiales/polvo"
+        ],
+        "titulo": "Polvo (ʿāp̄ār)",
+        "transliteracion": "ʿāp̄ār",
+        "referencias": "Gn 2:7; 3:14, 19; 13:16; 18:27; 26:15; 28:14; Ex 8:16–17; Nm 5:17; 23:10; Jos 7:6; 1 S 2:8; Job 2:12; 7:21; 10:9; 17:16; 42:6; Sal 72:9; 103:14; 104:29; 113:7; Ec 3:20; 12:7; Is 52:2; 65:25; Lm 2:10; Dn 12:2; Mi 7:17; Mt 10:14; Mr 6:11; Lc 9:5; Hch 13:51; 1 Co 15:47–49; Ap 18:19.\nReferencias enlazadas en Génesis 25–50 (1)Piedra · Gn 28:14",
+        "retornos": [
+          "genesis/2/index.html#gn-2-7",
+          "genesis/2/index.html#gn-3-14",
+          "genesis/2/index.html#gn-3-19",
+          "genesis/12/index.html#gn-13-16",
+          "genesis/18/index.html#gn-18-27",
+          "genesis/27-41/index.html#gn-28-14"
+        ],
+        "relaciones": [
+          "materiales/arena"
+        ],
+        "modal_body": "Conjunto de partículas sólidas de pequeño tamaño procedentes de la fragmentación de rocas, minerales, tierra seca y otros materiales. En el mundo bíblico, el polvo constituía un elemento habitual del paisaje, especialmente en las regiones áridas y semiáridas del antiguo Oriente Próximo. Su relación con la tierra, la sequedad y la descomposición le confirió un amplio significado simbólico, particularmente asociado al origen del ser humano, su fragilidad y su mortalidad."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 2:7",
+        "Gn 3:14",
+        "Gn 3:19",
+        "Gn 13:16",
+        "Gn 18:27",
+        "Gn 28:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:7",
+            "Gn 3:14",
+            "Gn 3:19",
+            "Gn 13:16",
+            "Gn 18:27",
+            "Gn 28:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:7",
+            "Gn 3:14",
+            "Gn 3:19",
+            "Gn 13:16",
+            "Gn 18:27",
+            "Gn 28:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:7",
+            "Gn 3:14",
+            "Gn 3:19",
+            "Gn 13:16",
+            "Gn 18:27",
+            "Gn 28:14"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/rocio",
+      "nombre": "Rocío",
+      "actual": {
+        "source": [
+          "Gn 27:28",
+          "Gn 27:39"
+        ],
+        "master": [
+          "Gn 27:28",
+          "Gn 27:39"
+        ],
+        "modal": [
+          "Gn 27:28",
+          "Gn 27:39"
+        ],
+        "canonical": [
+          "materiales/rocio",
+          "materiales/rocio",
+          "materiales/rocio"
+        ],
+        "titulo": "Rocío (ṭal)",
+        "transliteracion": "ṭal",
+        "referencias": "Gn 27:28, 39; Ex 16:13–14; Nm 11:9; Dt 32:2; 33:13, 28; Jue 6:36–40; 2 S 1:21; 17:12; 1 R 17:1; Job 29:19; 38:28; Sal 110:3; 133:3; Pr 19:12; Cnt 5:2; Is 18:4; 26:19; Os 6:4; 13:3; 14:5; Mi 5:7; Hag 1:10–11; Zac 8:12.\nReferencias enlazadas en Génesis 25–50 (2)Bendición · Gn 27:28, Gn 27:39",
+        "retornos": [
+          "genesis/27/index.html#gn-27-28",
+          "genesis/27/index.html#gn-27-39"
+        ],
+        "relaciones": [
+          "materiales/agua",
+          "materiales/vino"
+        ],
+        "modal_body": "Conjunto de pequeñas gotas de agua que se forman sobre las superficies cuando el vapor de agua presente en el aire se condensa debido al enfriamiento nocturno. En las regiones áridas y semiáridas del antiguo Oriente Próximo, el rocío constituye un aporte complementario de humedad durante los períodos de escasas precipitaciones. En la Biblia aparece especialmente asociado a la bendición divina, la fertilidad y la renovación de la vida."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 27:28",
+        "Gn 27:39"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 27:28",
+            "Gn 27:39"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 27:28",
+            "Gn 27:39"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 27:28",
+            "Gn 27:39"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/sal",
+      "nombre": "Sal",
+      "actual": {
+        "source": [
+          "Gn 19:26"
+        ],
+        "master": [
+          "Gn 19:26"
+        ],
+        "modal": [
+          "Gn 19:26"
+        ],
+        "canonical": [
+          "materiales/sal",
+          "materiales/sal",
+          "materiales/sal"
+        ],
+        "titulo": "Sal (melaḥ)",
+        "transliteracion": "melaḥ",
+        "referencias": "Gn 19:26; Ex 30:35; Lv 2:13; Nm 18:19; Dt 29:23; Jue 9:45; 2 R 2:19–22; 2 Cr 13:5; Esd 4:14; 6:9; 7:22; Job 6:6; 39:6; Sal 107:34; Jer 17:6; Ez 16:4; 43:24; 47:11; Sof 2:9; Mt 5:13; Mr 9:49–50; Lc 14:34–35; Col 4:6; Stg 3:12.",
+        "retornos": [
+          "genesis/18/index.html#gn-19-26"
+        ],
+        "relaciones": [
+          "lugares/sodoma",
+          "lugares/mar-salado"
+        ],
+        "modal_body": "Sustancia mineral constituida principalmente por cloruro de sodio, de color generalmente blanco y sabor característico. Desde la Antigüedad ha sido utilizada como condimento, conservante de alimentos y recurso comercial. En el mundo bíblico también desempeñaba importantes funciones rituales y poseía un simbolismo asociado a la permanencia, la fidelidad, la purificación y, en determinados contextos, la esterilidad y la destrucción."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 19:26"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 19:26"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 19:26"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 19:26"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/sangre",
+      "nombre": "Sangre",
+      "actual": {
+        "source": [
+          "Gn 4:10",
+          "Gn 4:11",
+          "Gn 9:4",
+          "Gn 9:5",
+          "Gn 9:6",
+          "Gn 37:22",
+          "Gn 37:26",
+          "Gn 37:31",
+          "Gn 42:22",
+          "Gn 49:11"
+        ],
+        "master": [
+          "Gn 4:10",
+          "Gn 4:11",
+          "Gn 9:4",
+          "Gn 9:5",
+          "Gn 9:6",
+          "Gn 37:22",
+          "Gn 37:26",
+          "Gn 37:31",
+          "Gn 42:22",
+          "Gn 49:11"
+        ],
+        "modal": [
+          "Gn 4:10",
+          "Gn 4:11",
+          "Gn 9:4",
+          "Gn 9:5",
+          "Gn 9:6",
+          "Gn 37:22",
+          "Gn 37:26",
+          "Gn 37:31",
+          "Gn 42:22",
+          "Gn 49:11"
+        ],
+        "canonical": [
+          "materiales/sangre",
+          "materiales/sangre",
+          "materiales/sangre"
+        ],
+        "titulo": "Sangre (dām)",
+        "transliteracion": "dām",
+        "referencias": "Gn 4:10–11 (v. 11); 9:4–6 (vv. 5, 6); 37:22, 26, 31–33; 42:22; 49:11; Ex 7:14–25; 12:7, 13, 21–23; 24:6–8; Lv 16; 17:10–14; Nm 35:33; Dt 32:14; Is 1:15; Jl 2:30–31; Mt 16:17; 26:27–28; Lc 22:20; Jn 1:13; Ro 3:25; 5:9; 1 Co 5:7; 15:50; Gá 1:16; Ef 1:7; Col 1:20; Heb 9:11–14; 1 P 1:18–19; Ap 6:12.\nReferencias enlazadas en Génesis 25–50 (5)Venta · Gn 37:22, Gn 37:26, Gn 37:31Hambre · Gn 42:22Testamento · Gn 49:11",
+        "retornos": [
+          "genesis/4/index.html#gn-4-10",
+          "genesis/4/index.html#gn-4-11",
+          "genesis/6/index.html#gn-9-4",
+          "genesis/6/index.html#gn-9-5",
+          "genesis/6/index.html#gn-9-6",
+          "genesis/37/index.html#gn-37-22",
+          "genesis/37/index.html#gn-37-26",
+          "genesis/37/index.html#gn-37-31",
+          "genesis/41-46/index.html#gn-42-22",
+          "genesis/47-27/index.html#gn-49-11"
+        ],
+        "relaciones": [
+          "objetos/tunica",
+          "animales/cabra",
+          "objetos/altar",
+          "materiales/vino"
+        ],
+        "modal_body": "Tejido líquido que circula por el sistema cardiovascular de los animales vertebrados, transportando oxígeno, nutrientes y otras sustancias necesarias para el funcionamiento del organismo. En el mundo bíblico, la sangre se encontraba estrechamente vinculada a la vida y desempeñaba un papel fundamental en las prácticas sacrificiales. Su derramamiento podía representar tanto la muerte violenta y la culpabilidad como la expiación, la consagración y la redención."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 4:10",
+        "Gn 4:11",
+        "Gn 9:4",
+        "Gn 9:5",
+        "Gn 37:22",
+        "Gn 37:26",
+        "Gn 37:31",
+        "Gn 42:22"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 9:6",
+          "Gn 49:11"
+        ],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:10",
+            "Gn 4:11",
+            "Gn 9:4",
+            "Gn 9:5",
+            "Gn 37:22",
+            "Gn 37:26",
+            "Gn 37:31",
+            "Gn 42:22"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:10",
+            "Gn 4:11",
+            "Gn 9:4",
+            "Gn 9:5",
+            "Gn 37:22",
+            "Gn 37:26",
+            "Gn 37:31",
+            "Gn 42:22"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:10",
+            "Gn 4:11",
+            "Gn 9:4",
+            "Gn 9:5",
+            "Gn 37:22",
+            "Gn 37:26",
+            "Gn 37:31",
+            "Gn 42:22"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "materiales/vino",
+      "nombre": "Vino",
+      "actual": {
+        "source": [
+          "Gn 9:21",
+          "Gn 9:24",
+          "Gn 14:18",
+          "Gn 19:32",
+          "Gn 19:33",
+          "Gn 19:34",
+          "Gn 19:35",
+          "Gn 27:25",
+          "Gn 27:28",
+          "Gn 27:37",
+          "Gn 49:11",
+          "Gn 49:12"
+        ],
+        "master": [
+          "Gn 9:21",
+          "Gn 9:24",
+          "Gn 14:18",
+          "Gn 19:32",
+          "Gn 19:33",
+          "Gn 19:34",
+          "Gn 19:35",
+          "Gn 27:25",
+          "Gn 27:28",
+          "Gn 27:37",
+          "Gn 49:11",
+          "Gn 49:12"
+        ],
+        "modal": [
+          "Gn 9:21",
+          "Gn 9:24",
+          "Gn 14:18",
+          "Gn 19:32",
+          "Gn 19:33",
+          "Gn 19:34",
+          "Gn 19:35",
+          "Gn 27:25",
+          "Gn 27:28",
+          "Gn 27:37",
+          "Gn 49:11",
+          "Gn 49:12"
+        ],
+        "canonical": [
+          "materiales/vino",
+          "materiales/vino",
+          "materiales/vino"
+        ],
+        "titulo": "Vino (yayin)",
+        "transliteracion": "yayin",
+        "referencias": "Gn 9:20–21 (v. 21), 24; 14:18; 19:32–35 (vv. 33, 34, 35); 27:25, 28, 37; 40:9–13; 49:11–12 (v. 12); Ex 29:40; Lv 10:8–11; Nm 6:1–4; 15:5–10; Dt 7:13; 32:14; Sal 104:15; Pr 3:10; 20:1; 23:29–35; Ec 9:7; Cnt 1:2, 4; 4:10; Is 25:6; Jer 25:15–16; Jl 2:19, 24; Am 9:13–14; Mt 9:17; 26:27–29; Lc 10:34; Jn 2:1–11; Hch 2:13; 1 Co 10:16; 11:23–26; Ef 5:18; Fil 2:17; 1 Ti 5:23; 2 Ti 4:6; Ap 14:10; 19:15.\nReferencias enlazadas en Génesis 25–50 (5)Bendición · Gn 27:25, Gn 27:28, Gn 27:37Testamento · Gn 49:11, Gn 49:12",
+        "retornos": [
+          "genesis/6/index.html#gn-9-21",
+          "genesis/6/index.html#gn-9-24",
+          "genesis/14/index.html#gn-14-18",
+          "genesis/18/index.html#gn-19-32",
+          "genesis/18/index.html#gn-19-33",
+          "genesis/18/index.html#gn-19-34",
+          "genesis/18/index.html#gn-19-35",
+          "genesis/27/index.html#gn-27-25",
+          "genesis/27/index.html#gn-27-28",
+          "genesis/27/index.html#gn-27-37",
+          "genesis/47-27/index.html#gn-49-11",
+          "genesis/47-27/index.html#gn-49-12"
+        ],
+        "relaciones": [
+          "animales/vid",
+          "materiales/rocio",
+          "materiales/sangre"
+        ],
+        "modal_body": "Bebida obtenida mediante la fermentación alcohólica del zumo de la uva. Constituyó uno de los principales productos agrícolas y comerciales del antiguo Oriente Próximo, junto con los cereales y el aceite. En el mundo bíblico se utilizaba en la alimentación, las celebraciones, las prácticas medicinales y las ceremonias religiosas. Su simbolismo está asociado tanto a la alegría y la bendición divina como a la embriaguez, la pérdida del dominio propio y el juicio."
+      },
+      "controles": {
+        "paridad_historica": true,
+        "paridad_source_master": true,
+        "paridad_source_modal": true,
+        "canonical": true,
+        "titulo": true,
+        "nombre": true,
+        "transliteracion": true,
+        "referencias": true,
+        "retornos": true,
+        "relaciones": true,
+        "cuerpo_modal": true,
+        "matriz": true,
+        "unicidad": true
+      },
+      "aprobado": [
+        "Gn 9:21",
+        "Gn 9:24",
+        "Gn 14:18",
+        "Gn 19:32",
+        "Gn 19:33",
+        "Gn 19:34",
+        "Gn 19:35",
+        "Gn 27:25",
+        "Gn 27:28",
+        "Gn 27:37",
+        "Gn 49:11",
+        "Gn 49:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [],
+        "externas_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 9:21",
+            "Gn 9:24",
+            "Gn 14:18",
+            "Gn 19:32",
+            "Gn 19:33",
+            "Gn 19:34",
+            "Gn 19:35",
+            "Gn 27:25",
+            "Gn 27:28",
+            "Gn 27:37",
+            "Gn 49:11",
+            "Gn 49:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 9:21",
+            "Gn 9:24",
+            "Gn 14:18",
+            "Gn 19:32",
+            "Gn 19:33",
+            "Gn 19:34",
+            "Gn 19:35",
+            "Gn 27:25",
+            "Gn 27:28",
+            "Gn 27:37",
+            "Gn 49:11",
+            "Gn 49:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 9:21",
+            "Gn 9:24",
+            "Gn 14:18",
+            "Gn 19:32",
+            "Gn 19:33",
+            "Gn 19:34",
+            "Gn 19:35",
+            "Gn 27:25",
+            "Gn 27:28",
+            "Gn 27:37",
+            "Gn 49:11",
+            "Gn 49:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "material_modal",
+        "ruta"
+      ]
+    }
+  ],
+  "limites": [
+    "Paridad de datos y modelos actuales, no revisión directa de cada HTML, no ejecución de generadores o navegador.",
+    "Propuestas de sincronización pendientes, no se modifican catálogos de producción.",
+    "El orden cronológico por referencia se propone explícitamente, no cambia el modelo C."
+  ],
+  "publicacion_autorizada": false
+}
