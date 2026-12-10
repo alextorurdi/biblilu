@@ -1,7 +1,7 @@
 {
   "fase": "HOM-04b.3",
   "fecha": "2026-12-10",
-  "estado": "cotejo_documental_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom04a-matriz-aprobada.json",
@@ -2898,28 +2898,68 @@
   "propuestas": [
     {
       "id": "HOM-04b.3a",
-      "criterio": "Ratificar 224 ocurrencias computables actuales (199 pares); conservar la nota 216 a Pozo como enlace contextual explícito, sin cómputo; retirar únicamente marcado de arquero/arqueros Gn 21:20 y 49:23 sin modificar BES ni retornos."
+      "criterio": "Ratificar 224 ocurrencias computables actuales (199 pares); conservar la nota 216 a Pozo como enlace contextual explícito, sin cómputo; retirar únicamente marcado de arquero/arqueros Gn 21:20 y 49:23 sin modificar BES ni retornos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.3b",
-      "criterio": "Añadir nueve enlaces de texto: Altar Gn 35:1; Majano Gn 31:46,47,52; Puerta Gn 18:1,2,10;19:1;43:19. Mantener Tienda, Piedra, Estela y nombres propios independientes; conservar El-Elohe-Israel → Altar al no existir ficha prioritaria propia."
+      "criterio": "Añadir nueve enlaces de texto: Altar Gn 35:1; Majano Gn 31:46,47,52; Puerta Gn 18:1,2,10;19:1;43:19. Mantener Tienda, Piedra, Estela y nombres propios independientes; conservar El-Elohe-Israel → Altar al no existir ficha prioritaria propia.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.3c",
-      "criterio": "Añadir dos enlaces Terafín en mis dioses/tus dioses Gn 31:30,32; mantener los tres existentes, añadir enlace terafines a la nota local 190 sin duplicar cómputo; cubrir cinco menciones Ídolo indirectamente por relación Terafín→Ídolo verificada en ficha y fuente, habilitar en modal HOM-06."
+      "criterio": "Añadir dos enlaces Terafín en mis dioses/tus dioses Gn 31:30,32; mantener los tres existentes, añadir enlace terafines a la nota local 190 sin duplicar cómputo; cubrir cinco menciones Ídolo indirectamente por relación Terafín→Ídolo verificada en ficha y fuente, habilitar en modal HOM-06.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.3d",
-      "criterio": "Añadir cinco enlaces Tumba en Gn 23:6,9,20;49:30;50:13 y uno en nota 135 Gn 23:4; no intervenir nombres de lugares ni personas, ni extender R a versículos vecinos."
+      "criterio": "Añadir cinco enlaces Tumba en Gn 23:6,9,20;49:30;50:13 y uno en nota 135 Gn 23:4; no intervenir nombres de lugares ni personas, ni extender R a versículos vecinos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.3e",
-      "criterio": "Integrar solo cambios aprobados en HOM-06, con verificación de fragmentos reversibles, 216 pares directos, cinco indirectos, una pareja contextual accesible sin cómputo y 234 retornos; conservar nota 192, Cilicio 220→221 y aplicar VIS01/EX01 de Tribus sin solapamientos."
+      "criterio": "Integrar solo cambios aprobados en HOM-06, con verificación de fragmentos reversibles, 216 pares directos, cinco indirectos, una pareja contextual accesible sin cómputo y 234 retornos; conservar nota 192, Cilicio 220→221 y aplicar VIS01/EX01 de Tribus sin solapamientos.",
+      "estado": "aprobada"
     }
   ],
   "limites": [
     "Lectura directa de 34 escenas; simulación estática reversible sobre fragmentos HTML, no ejecución de generadores, navegador, ni validación del modal tras integración.",
     "No se modifica producción ni se autoriza publicación."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-04b.3a",
+      "HOM-04b.3b",
+      "HOM-04b.3c",
+      "HOM-04b.3d",
+      "HOM-04b.3e"
+    ],
+    "literal": "Apruebo HOM-04b.3a, HOM-04b.3b, HOM-04b.3c, HOM-04b.3d y HOM-04b.3e. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-04b.3 y comienza HOM-04b.4, cotejando los generadores, sus dependencias y los controles de reproducibilidad."
+  },
+  "controles_cierre": {
+    "fichas": 36,
+    "escenas": 34,
+    "ocurrencias_actuales": 227,
+    "ocurrencias_unicas": 227,
+    "delta_lotes": [],
+    "conservadas": 225,
+    "retiradas": 2,
+    "altas": 18,
+    "ocurrencias_proyectadas": 243,
+    "texto": 236,
+    "nota": 7,
+    "directas": 216,
+    "indirectas": 5,
+    "solapamiento_directo_indirecto": [],
+    "menciones": 221,
+    "contextuales": [
+      "objetos/pozo|Gn 37:24"
+    ],
+    "faltantes": [],
+    "retornos": 234,
+    "referencias": 628,
+    "fuentes_discrepantes": []
+  }
 }
