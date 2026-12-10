@@ -77,14 +77,14 @@
     "editorial/t4-genesis-1-24/consolidacion-candidata.json"
   ],
   "totales": {
-    "rutas_registradas": 598,
-    "fichas_principales": 577,
+    "rutas_registradas": 599,
+    "fichas_principales": 578,
     "remisiones": 21,
     "por_categoria": {
       "animales": 46,
       "instrumentos": 3,
       "lugares": 107,
-      "materiales": 27,
+      "materiales": 28,
       "medidas": 7,
       "objetos": 36,
       "onomastico": 325,
@@ -92,7 +92,7 @@
     },
     "mapas": 26,
     "arboles_svg": 8,
-    "entradas_con_menciones": 562
+    "entradas_con_menciones": 578
   },
   "diagnostico": {
     "incidencias": [
@@ -6146,7 +6146,7 @@
       "id": "materiales/mirra",
       "categoria": "materiales",
       "nombre": "Mirra",
-      "titulo": "Mirra (mōr/lōṭ)",
+      "titulo": "Mirra (mōr)",
       "ficha_principal": "materiales/mirra",
       "es_remision": false,
       "remisiones_entrantes": [],
@@ -6158,12 +6158,13 @@
       ],
       "menciones_registradas": [],
       "relaciones_fichas": [
-        "materiales/perfume"
+        "materiales/perfume",
+        "materiales/ladano"
       ],
       "genealogias": null,
       "mapas": [],
       "atlas_pueblos": null,
-      "transliteracion": "mōr/lōṭ",
+      "transliteracion": "mōr",
       "referencias_biblicas": "Gn 37:25; 43:11; Ex 30:22–33; Est 2:12; Sal 45:8; Pr 7:17; Cnt 1:13; 3:6; 4:6, 14; 5:1, 5, 13; Mt 2:11; Mr 15:23; Jn 19:39–40.",
       "enlaces_referencias": []
     },
@@ -6274,7 +6275,8 @@
       ],
       "relaciones_fichas": [
         "materiales/mirra",
-        "materiales/balsamo"
+        "materiales/balsamo",
+        "materiales/ladano"
       ],
       "genealogias": null,
       "mapas": [],
@@ -20945,6 +20947,38 @@
       "referencias_biblicas": "Gn 14:5. Pasaje relacionado: Dt 2:20-21.",
       "enlaces_referencias": [
         "genesis/14/index.html#gn-14-5"
+      ]
+    },
+    {
+      "id": "materiales/ladano",
+      "categoria": "materiales",
+      "nombre": "Ládano",
+      "titulo": "Ládano (lōṭ)",
+      "ficha_principal": "materiales/ladano",
+      "es_remision": false,
+      "remisiones_entrantes": [],
+      "variantes_aprobadas": [],
+      "ruta": "docs/apendices/materiales/ladano/index.html",
+      "fuentes": [
+        "editorial/hom-menciones/hom03l2-candidato.json",
+        "editorial/hom-menciones/hom03l3-notas.json"
+      ],
+      "menciones_registradas": [
+        "Gn 37:25",
+        "Gn 43:11"
+      ],
+      "relaciones_fichas": [
+        "materiales/mirra",
+        "materiales/perfume"
+      ],
+      "genealogias": null,
+      "mapas": [],
+      "atlas_pueblos": null,
+      "transliteracion": "lōṭ",
+      "referencias_biblicas": "Gn 37:25; 43:11.\nReferencias enlazadas en Génesis 25–50 (2)Venta · Gn 37:25Hambre · Gn 43:11",
+      "enlaces_referencias": [
+        "genesis/37/index.html#gn-37-25",
+        "genesis/41-46/index.html#gn-43-11"
       ]
     }
   ],
