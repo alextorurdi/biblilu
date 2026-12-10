@@ -98,7 +98,7 @@
     },
     {
       "id": "HOM-02b.4b",
-      "criterio": "Aplicar exclusivamente las 32 intervenciones documentadas: 19 retirar marcado tribal redundante preservando palabras, siete reasignar sintagma completo hijos de Het a Heteos (EX01; conservar dos enlaces existentes), cinco reasignar Hebreos y una reasignar Jacob. Validar 107 pares directos, 27 indirectos y 110 ocurrencias tribales finales. No extrapolar EX01 a hijos de Israel u otras expresiones; no añadir botones, atributos, menús ni enlaces anidados. Conservar 1533 versículos y 262 notas."
+      "criterio": "Aplicar exclusivamente las 32 intervenciones documentadas: 19 fusiones visuales de sintagma completo con destino Onomástico (VIS01, sustituye retirada simple del enlace tribal); siete reasignaciones del sintagma hijos de Het a Heteos (EX01; conservar dos enlaces existentes), cinco reasignaciones a Hebreos y una a Jacob. Validar 107 pares directos, 27 indirectos, 110 ocurrencias tribales finales. No cambiar estructura de menciones ni texto BES; mantener href y data-entry del destino primario y actualizar data-inicio existente si cambia el inicio del enlace. No crear enlaces anidados ni atributos nuevos."
     },
     {
       "id": "HOM-02b.4c",
@@ -110,7 +110,7 @@
     },
     {
       "id": "HOM-02b.4e",
-      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales. Comprobar nueve enlaces de hijos de Het a Heteos, ausencia de enlaces anidados y tratamiento contextual intacto de hijos de Israel."
+      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales. Comprobar nueve enlaces de hijos de Het a Heteos, ausencia de enlaces anidados y tratamiento contextual intacto de hijos de Israel. Verificar las 19 etiquetas completas VIS01, igualdad textual antes/después, unicidad de destino, offsets existentes correctos y ausencia de absorción de otra entidad; conservar los tres enlaces completos Ur de los caldeos."
     }
   ],
   "controles_estaticos": {
@@ -136,7 +136,10 @@
     "destinos_invalidos": 0,
     "app_fuente_publica_identica": true,
     "reasignar_Het_a_tribus": 7,
-    "conservar_Het_tribal": 2
+    "conservar_Het_tribal": 2,
+    "fusiones_visuales": 19,
+    "versiculos_fusiones": 16,
+    "escenas_fusiones": 11
   },
   "limitaciones": [
     "Inventario y cotejo de consumidores por lectura directa; la simulación de pares no equivale a modificación HTML ni a prueba de navegador o generador.",
@@ -144,5 +147,6 @@
     "EX01 está aprobada; los cambios operativos siguen pendientes de integración y prueba."
   ],
   "publicacion_autorizada": false,
-  "excepcion": "hom02b3-excepcion-hijos-de-het.json"
+  "excepcion": "hom02b3-excepcion-hijos-de-het.json",
+  "presentacion": "hom02b3-presentacion-sintagmas.json"
 }
