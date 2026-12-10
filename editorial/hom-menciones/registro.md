@@ -188,3 +188,8 @@ Aprobación expresa de r2 a–e; 28 fichas proyectadas, 151 retornos actuales y 
 ## HOM-03b.3 — Cotejo individual y propuestas (2026-12-10)
 
 Cuatro lotes de lectura directa: 34 escenas, 1533 versículos, 262 notas, 158 ocurrencias de enlaces (156 texto y 2 nota), 145 parejas, paridad exacta con inventario. 143 E enlazadas, 2 C impropias (Piel animal Gn 27:11 y Sangre Gn 49:11) y 3 E sin enlace propio (Piedra Gn 2:12,31:48,31:51). Proponer alta Piedra Gn 2:12 separada de Ónice; mantener Majano/Estela en Gn 31:48,51 con acceso indirecto vía relaciones recíprocas fuente/HTML verificadas, prueba modal pendiente. Retirar dos enlaces C sin cambiar BES ni retornos. Incorporar R Ládano notas 217/238, preservar Perfume; Plata notas antiguas 218/238 pasan a 219/240. Proyección 159 ocurrencias, 144 E directas + 2 R por nota + 2 E indirectas = 148 menciones, 154 retornos. Cinco propuestas pendientes en hom03b3-cotejo.json (71894d8). Sin cambios operativos ni publicación; generadores y pruebas en b.4/HOM-06.
+
+
+## HOM-03b.3 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–e; 158 ocurrencias actuales, 156 conservadas, dos retiradas y tres altas proyectadas; 159 ocurrencias, 144 E directas, dos R por nota y dos E indirectas, 148 menciones y 154 retornos. Cobertura por ficha completa; notas Plata 218→219 y 238→240, retornos C preservados. Acta hom03b3-cierre.json (2daa1b2). HOM-03b.4 abierta. No integración ni publicación.
