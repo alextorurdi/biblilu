@@ -73,3 +73,12 @@ Relectura independiente de las 34 escenas y 1533 versículos en tres lotes: 123 
 ## HOM-02b.3 — Prioridad Onomástico y Lugares (2026-12-10)
 
 Política expresa del usuario: un único enlace primario en expresiones que identifican persona/lugar con gentilicio; relaciones ordinarias entre fichas, sin navegación secundaria especial ni cambios BES. 16 solapamientos previos y 18 pares adicionales (19 ocurrencias). Se conservan 134 menciones/247 retornos. Propuesta de 100 pares directos y 34 indirectos, o 98/36 si se homogeneizan Gn 25:10 y 49:32. Comprobadas 17 relaciones distintas en HTML: dos existentes, 15 sin hipervínculo. Propuestas reformuladas en hom02b3-politica-prioridad.json, pendientes de conformidad para aplicación; sustituye propuestas originales de b.3. Sin cambios operativos ni publicación.
+
+
+## HOM-02b.3 — Consolidación y avance a b.4 (2026-12-10)
+
+Política aprobada y continuación expresa; aplicación documental sin aprobación individual literal ni publicación. Simulación de 27 intervenciones: 19 retirar marcado redundante, dos reasignar solo Het (Gn 25:10 y 49:32; interpretación de homogeneidad), cinco reasignar Hebreos, una reasignar Jacob. 98 pares directos/36 indirectos, 101 ocurrencias tribales previstas; cobertura exacta de las 134 menciones/247 retornos, sin solapamientos ni pérdidas. 17 relaciones válidas; 2 existentes en HTML y 2 en modal, 3 en al menos una interfaz y 14 ausentes en ambas; 15 faltantes en cada interfaz. Se conserva navegación ordinaria. Consolidación en hom02b3-consolidacion.json.
+
+## HOM-02b.4 — Cotejo técnico y propuestas (2026-12-10)
+
+Lectura directa de los dispatchers build.py/build_registry.mjs, stage RIM, scripts históricos RT/P9/T8 y app.js. RIM es prioridad activa; HOM deberá precederlo únicamente con manifiesto aprobado y reproducible. Relación modal ya existe en relatedTribes (Ur de los caldeos y Jacob); aprovechar mecanismo sin alterar estructura de escenas. Cinco propuestas técnicas pendientes, registradas en hom02b4-cotejo.json. No se ejecutan generadores ni navegador, no se modifica producción. HOM-06 integra, HOM-07 autoriza publicación.
