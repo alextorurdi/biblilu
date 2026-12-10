@@ -1,0 +1,301 @@
+{
+  "fase": "HOM-04a",
+  "fecha": "2026-12-10",
+  "estado": "control_adicional_documental_propuestas_pendientes",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom04a-cotejo.json",
+      "sha": "33d95d01bf802cfc142281974ee99188817c29d6"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    }
+  ],
+  "control": {
+    "registros": 36,
+    "parejas": 455,
+    "unicas": 455,
+    "clases": {
+      "C": 234,
+      "E": 216,
+      "R": 5
+    },
+    "versiculos_BES": 1533,
+    "historicas": 210,
+    "conservadas": 202,
+    "altas": 19,
+    "bajas": 8,
+    "menciones": 221,
+    "referencias": 603,
+    "errores": [],
+    "variantes_fuera_matriz": 26,
+    "nuevas_computables_por_variantes": 0
+  },
+  "patrones_barrido": {
+    "abrevadero": "abrevaderos?",
+    "altar": "altar(?:es)?",
+    "anillo": "anillos?",
+    "arca-de-noe": "arcas?",
+    "arco-iris": "arco iris|arcoíris|arco en las nubes",
+    "arco-y-flechas": "arcos?|flechas?",
+    "aretes": "aretes?|pendientes?|anillos?",
+    "baston": "baston(?:es)?|bastón|vara(?:s)?",
+    "brazalete": "brazaletes?",
+    "cabana": "cabañas?|refugios?|enramadas?",
+    "cama": "camas?|lechos?",
+    "canasta": "canastas?|cestas?|canastos?",
+    "carro": "carros?|carretas?|carruajes?",
+    "cetro": "cetros?",
+    "cilicio": "cilicios?|tela áspera",
+    "cisterna": "cisternas?|fosos?",
+    "copa": "copas?",
+    "escalera-de-jacob": "escaleras?",
+    "espada": "espadas?",
+    "espada-encendida": "espada(?:s)?",
+    "estela": "estelas?|pilares?|columnas?",
+    "idolo": "ídolos?|dioses",
+    "majano": "majanos?|montones?|montón",
+    "manto": "mantos?|capas?",
+    "mesa": "mesas?",
+    "pozo": "pozos?",
+    "puerta": "puertas?|entradas?|portones?",
+    "saco": "sacos?|costales?",
+    "sello-y-cordon": "sellos?|cordón|cordones",
+    "terafin": "terafines?|terafín|ídolos?|dioses",
+    "tienda": "tiendas?",
+    "torre-de-babel": "torres?",
+    "tumba": "tumbas?|sepulcros?|sepulturas?|mausoleos?",
+    "tunica": "túnicas?|vestidos?|ropas?",
+    "velo": "velos?",
+    "yugo": "yugos?"
+  },
+  "exclusiones_adicionales": [
+    {
+      "id": "objetos/espada-encendida",
+      "ref": "Gn 49:5",
+      "clase": "X",
+      "motivo": "Espadas genéricas, no espada encendida"
+    },
+    {
+      "id": "objetos/estela",
+      "ref": "Gn 19:26",
+      "clase": "X",
+      "motivo": "Columna de sal, no estela erigida"
+    },
+    {
+      "id": "objetos/idolo",
+      "ref": "Gn 3:5",
+      "clase": "X",
+      "motivo": "Ser como dioses, sin objeto cultual"
+    },
+    {
+      "id": "objetos/terafin",
+      "ref": "Gn 3:5",
+      "clase": "X",
+      "motivo": "Ser como dioses, sin objeto cultual"
+    },
+    {
+      "id": "objetos/terafin",
+      "ref": "Gn 35:2",
+      "clase": "X",
+      "motivo": "Dioses extranjeros, objetos cultuales sin identificación específica como terafines"
+    },
+    {
+      "id": "objetos/terafin",
+      "ref": "Gn 35:4",
+      "clase": "X",
+      "motivo": "Dioses extranjeros, objetos cultuales sin identificación específica como terafines"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 3:7",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 24:53",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 27:15",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 27:27",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 28:20",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 35:2",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 37:29",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 37:34",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 38:14",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 38:19",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 39:12",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 39:13",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 39:15",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 39:16",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 39:18",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 41:14",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 41:42",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 44:13",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 45:22",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    },
+    {
+      "id": "objetos/tunica",
+      "ref": "Gn 49:11",
+      "clase": "C",
+      "motivo": "Prenda genérica sin identificación específica de túnica"
+    }
+  ],
+  "notas_verificadas_directamente": [
+    {
+      "path": "docs/genesis/6/index.html",
+      "sha": "4ea94f2d66dc1ef120ba79a1ab92a0f7e29529fa",
+      "notas": [
+        59
+      ]
+    },
+    {
+      "path": "docs/genesis/30-25/index.html",
+      "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+      "notas": [
+        190,
+        191,
+        194
+      ],
+      "observacion": "191 remite al robo en 31:19 y a la acusación de 31:30; no se hereda R local. 194 confirma majano de 31:47."
+    },
+    {
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "notas": [
+        135
+      ]
+    },
+    {
+      "path": "docs/genesis/24/index.html",
+      "sha": "7570eba5f1cb3f8aa67902192b72275da68f8e24",
+      "notas": [
+        147
+      ]
+    },
+    {
+      "path": "docs/genesis/32/index.html",
+      "sha": "1eebfa2d343075141e1b3415a1f361e2e53ada6f",
+      "notas": [
+        203
+      ]
+    },
+    {
+      "path": "docs/genesis/37/index.html",
+      "sha": "ca53cb019927ed2fb427f8ff66125d712bc38ce2",
+      "notas": [
+        216,
+        220
+      ],
+      "observacion": "216 distingue pozo de agua y foso/cisterna; el enlace contextual a Pozo se conserva sin computar. 220 pasa a 221 en candidato HOM-06."
+    }
+  ],
+  "observaciones": [
+    "Se conserva matriz r2 como propuesta, sin aprobación implícita. Las 26 coincidencias descartadas se registran como evidencia complementaria fuera del universo de 455 parejas.",
+    "HOM-04a.5: siete E de Ídolo (cinco del episodio de Raquel y dos de Gn 35), cuatro E y una R de Terafín; no identificar los dioses de Gn 35 como terafines sin evidencia.",
+    "HOM-04a.8: la nota 194 identifica majano, pero BES expresa montón; clasificación E. Prioridad Lugares para los nombres propios.",
+    "No modificar producción ni aprobar propuestas. Control aritmético y cotejo BES de 455 parejas, variantes y notas; no nueva auditoría XML independiente ni cotejo integral de 36 fichas HTML, accesos o generadores."
+  ],
+  "propuestas_pendientes": [
+    "HOM-04a.1",
+    "HOM-04a.2",
+    "HOM-04a.3",
+    "HOM-04a.4",
+    "HOM-04a.5",
+    "HOM-04a.6",
+    "HOM-04a.7",
+    "HOM-04a.8"
+  ],
+  "publicacion_autorizada": false
+}
