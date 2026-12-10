@@ -160,3 +160,12 @@ Aprobación expresa de L.3a–f, textos, anclajes y política de enlaces preserv
 ## HOM-03L.4 — Preparación documental condicionada (2026-12-10)
 
 Addendum hom03l4-addendum.json (04e909d) conserva matrices históricas y añade dos parejas R candidatas para Ládano; 28 fichas/modales, 228 pares semánticos (146 E, 2 R, 80 C), 148 menciones proyectadas, 154 retornos (6 C), 535 referencias normalizadas proyectadas. Proyección determinista con orden de entrada inverso, sin duplicados ni menciones sin retorno. Ocho dependencias de generadores/controles revisadas; pruebas integrales de reproducibilidad, regresión y navegador preparadas, no ejecutadas. HOM-03b.2a–e pendientes y rectificación de números por ratificar; no activar R ni publicar. No cambios operativos.
+
+
+## HOM-03L.3 — Cierre definitivo documental (2026-12-10)
+
+Ratificación expresa de HOM-03L.3e-R: Gn 37:25 nota 217 y Gn 43:11 nota 238; mapa 217–236 +1 y 237–262 +2, secuencia 1–264, 46 renumeradas, nota 192 intacta en mapa, 43 enlaces bibliográficos afectados. Censo y simulación anteriores preservados; mapa y consistencia documental revalidados. Acta en hom03l3-notas.json (a7c8a62). Cierre documental, sin HTML ni publicación.
+
+## HOM-03L.4 — Consolidación y controles documentales (2026-12-10)
+
+Addendum actualizado (a799c7c): siete blobs fuente cotejados, 28 fichas, 228 pares (146 E, 2 R, 80 C), unión con rangos 325, 148 menciones proyectadas, 154 retornos (6 C) y 535 referencias proyectadas; paridad con matriz y retornos b.2, sin duplicados ni computables sin retorno. Orden inverso comprobado. Dos R aprobadas editorialmente pero inactivas hasta HOM-06. D8: se retira cifra 333 sin universo definido, se separan métricas y queda pendiente cotejo de métrica histórica en b.4. Cuatro propuestas L.4a–d pendientes; HOM-03b.2a–e pendientes. No ejecución de generadores, navegador, descarga ni publicación.
