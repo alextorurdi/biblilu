@@ -23,6 +23,16 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install beautifulsoup4 pillow
+      - name: Identify actual image formats
+        run: |
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for p in sorted(Path('docs/assets/rm04-materiales').glob('ladano-*.jpg')):
+              with Image.open(p) as im:
+                  print(p, im.format, im.size, p.stat().st_size)
+                  im.verify()
+          PY
       - run: |
           set -o pipefail
           mkdir -p build/hom06b2
