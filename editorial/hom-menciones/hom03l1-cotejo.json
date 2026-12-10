@@ -1,0 +1,214 @@
+{
+  "fase": "HOM-03L.1",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_completado_propuestas_pendientes",
+  "base": {
+    "plan": "editorial/hom-menciones/hom03l-plan.json",
+    "sha": "72b4a599d3b3f0c49c04f1dbafab05c628c8ef95",
+    "bibliografia": "data/bibliography_apa7.json",
+    "blob_bibliografia": "5fbe3adc8f897531c65f54dba2d86ce3b92464a6"
+  },
+  "filologia": {
+    "corpus": "Open Scriptures Hebrew Bible",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/6a5db284c715c18b239422e57bb89684e6a19f00/wlc/Gen.xml",
+    "version": "6a5db284c715c18b239422e57bb89684e6a19f00",
+    "versiculos": 1533,
+    "metodo": "Extracción de elementos verse y w con atributo lemma; comparación del número exacto en componentes separados por /; distinguir H3910, H4753, H3876 y H3874.",
+    "resultados": {
+      "H3910": 2,
+      "H4753": 0,
+      "H3876": 30,
+      "H3874": 0
+    },
+    "ocurrencias": [
+      {
+        "ref": "Gn 37:25",
+        "forma": "וָ/לֹ֔ט",
+        "lemma": "c/3910",
+        "escena": "Venta",
+        "BES": "perfumes",
+        "contexto": "Mercancía de caravana procedente de Galaad con destino a Egipto.",
+        "R_candidata": true
+      },
+      {
+        "ref": "Gn 43:11",
+        "forma": "וָ/לֹ֔ט",
+        "lemma": "c/3910",
+        "escena": "Hambre",
+        "BES": "perfume",
+        "contexto": "Producto incluido en el presente que Jacob envía al gobernador de Egipto.",
+        "R_candidata": true
+      }
+    ],
+    "transliteracion": "lōṭ; forma con conjunción wālōṭ",
+    "morfologia": "Sustantivo común masculino singular absoluto; conjunción prefijada.",
+    "homonimos": "No confundir con Lot H3876 ni derivar de raíz H3874 como hecho seguro. Comparación léxica árabe lādan, acadio lad(a/i)nu, griego ladanon/lēdanon y latín ladanum; relaciones etimológicas no fijadas como genealogía demostrada.",
+    "traducciones": [
+      {
+        "trad": "LXX",
+        "valor": "στακτή (staktḗ)",
+        "reserva": "No identifica especie; término aromático no exclusivo."
+      },
+      {
+        "trad": "Vulgata",
+        "valor": "stacte",
+        "reserva": "Tradición antigua no resolutiva."
+      },
+      {
+        "trad": "RVR1960",
+        "valor": "mirra",
+        "reserva": "Tradición de traducción; no igualar H4753."
+      },
+      {
+        "trad": "JPS",
+        "valor": "ladanum",
+        "urls": [
+          "https://www.sefaria.org/Genesis.37.25?lang=he&with=Translations",
+          "https://www.sefaria.org/Genesis.43/"
+        ]
+      },
+      {
+        "trad": "BES 2026",
+        "valor": "perfumes / perfume",
+        "reserva": "Preservar texto y enlaces E."
+      }
+    ]
+  },
+  "botanica": {
+    "material": "Resina aromática exudada por hojas y tallos de ciertas jaras (Cistus, Cistaceae). No es goma hidrosoluble ni aceite esencial; la definición moderna no demuestra el referente bíblico.",
+    "taxones": [
+      {
+        "nombre": "Cistus creticus L.",
+        "estado": "aceptado; nativo Mediterráneo central y oriental, incluida Palestina y Líbano-Siria",
+        "url": "https://powo.science.kew.org/taxon/168230-1",
+        "uso": "ejemplo plausible regional, no identificación de lōṭ a especie"
+      },
+      {
+        "nombre": "Cistus ladanifer L.",
+        "estado": "aceptado; nativo Mediterráneo occidental: Argelia, Francia, Marruecos, Portugal, España",
+        "url": "https://powo.science.kew.org/taxon/168325-1",
+        "uso": "ejemplo moderno de producción y análisis; no planta bíblica probada"
+      },
+      {
+        "nombre": "Cistus laurifolius",
+        "estado": "citado por Koops/UBS",
+        "uso": "no fijar a especie"
+      }
+    ],
+    "alternativa": "HALOT recoge corteza resinosa de Pistacia mutica / almáciga frente a especies de Cistus. No presentar como consenso ni excluir alternativas.",
+    "usos": "Perfumería e incienso documentados; usos medicinales históricos descriptivos, no eficacia clínica; evitar extrapolar evidencia moderna o grecorromana a época patriarcal.",
+    "simbolismo": "No consta simbolismo específico explícito de lōṭ en los dos textos; interés narrativo y comercial, sin alegorizar.",
+    "distinciones": "No es mirra (Commiphora), bálsamo ṣŏrî H6875 ni una identificación automática de nəḵōʾṯ H5219. Las listas de ambos pasajes contienen varios aromáticos; no atribuirlos todos a Ládano."
+  },
+  "bibliografia": {
+    "reutilizar": [
+      {
+        "id": "bib-brown-driver-briggs-1906-lexicon",
+        "localizador": "H3910 / לֹט",
+        "url": "https://www.blueletterbible.org/lexicon/h3910/csb/wlc/0-2/",
+        "evidencia": "BDB contempla mirra o ládano; consulta de entrada reproducida."
+      },
+      {
+        "id": "bib-koehler-l-baumgartner-1994-45",
+        "localizador": "Entrada resinosa לָט (transcripción digital 4633)",
+        "url": "https://yausha.com.br/wp-content/uploads/2024/02/The-Hebrew-and-Aramaic-lexicon-of-the-Old-Testament-study-edition-volume-1.pdf#page=1397",
+        "evidencia": "Texto extraído legible; comparación Pistacia mutica y Cistus. Captura PDF falló; confirmar edición/página en ejemplar autorizado antes de cita final, no enlazar copia no oficial como fuente primaria definitiva."
+      },
+      {
+        "id": "bib-koops-2012-each-according-to-its-kind",
+        "localizador": "Rock rose (ladanum), §4.2.5",
+        "url": "https://biblija.net/bible-world/rock-rose?l=es",
+        "evidencia": "Adaptación UBS 2025 de Koops 2012, CC BY-SA 4.0; consultar también https://freely-given.org/OBD/UBS/Flora/4.2.5.htm; metadatos https://translation.bible/tools-resources/flora-fauna-and-realia-handbooks/"
+      },
+      {
+        "id": "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+        "urls": [
+          "https://powo.science.kew.org/taxon/168230-1",
+          "https://powo.science.kew.org/taxon/168325-1"
+        ],
+        "evidencia": "Taxonomía y distribución actual; no identificación bíblica."
+      }
+    ],
+    "nuevas": [
+      {
+        "id_propuesto": "bib-lardos-prieto-garcia-heinrich-2011-resins-and-gums",
+        "apa": "Lardos, A., Prieto-Garcia, J., & Heinrich, M. (2011). Resins and gums in historical iatrosophia texts from Cyprus—A botanical and medico-pharmacological approach. Frontiers in Pharmacology, 2, Article 32. https://doi.org/10.3389/fphar.2011.00032",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130153/",
+        "alcance": "Usos históricos, producción en Chipre, contraste mirra/ládano."
+      },
+      {
+        "id_propuesto": "bib-frazao-et-al-2022-labdanum-resin",
+        "apa": "Frazão, D. F., Martins-Gomes, C., Steck, J. L., Keller, J., Delgado, F., Gonçalves, J. C., Bunzel, M., Pintado, C. M. B. S., Sosa Díaz, T., & Silva, A. M. (2022). Labdanum resin from Cistus ladanifer L.: A natural and sustainable ingredient for skin care cosmetics with relevant cosmeceutical bioactivities. Plants, 11(11), Article 1477. https://doi.org/10.3390/plants11111477",
+        "alcance": "Resina no goma, exudado hojas y tallos, química y perfumería."
+      },
+      {
+        "id_propuesto": "bib-frazao-et-al-2024-labdanum-resin",
+        "apa": "Frazão, D. F., Martins-Gomes, C., Sosa Díaz, T., Delgado, F., Gonçalves, J. C., & Silva, A. M. (2024). Labdanum resin from Cistus ladanifer L. as a source of compounds with anti-diabetic, neuroprotective and anti-proliferative activity. Molecules, 29(10), Article 2222. https://doi.org/10.3390/molecules29102222",
+        "alcance": "Composición y procedimientos modernos; no trasladar resultados preclínicos a eficacia ni a usos bíblicos."
+      }
+    ],
+    "contextual": [
+      {
+        "fuente": "Heródoto, Historias III.112",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/3D%2A.html",
+        "uso": "Testimonio clásico de recolección y perfumería/incienso, posterior al marco narrativo patriarcal; confirmar referencia bibliográfica definitiva antes de integración."
+      }
+    ],
+    "reservas": [
+      {
+        "id": "bib-zohary-1982-plants-of-the-bible-a",
+        "motivo": "Fuente ya registrada; acceso a PDF fallido. No atribuirle posición específica ni citar página 194 como consultada. Pendiente cotejo directo."
+      },
+      {
+        "ids": [
+          "bib-dixon-2022-the-smells-of-eternity-aromatic",
+          "bib-groom-1981-frankincense-and-myrrh-a-study"
+        ],
+        "motivo": "Mantener en Mirra; no trasladar automáticamente a Ládano sin comprobar pertinencia específica."
+      }
+    ]
+  },
+  "propuestas": [
+    {
+      "id": "HOM-03L.1a",
+      "criterio": "Ratificar H3910, dos ocurrencias; identidad independiente de H4753 y H3876; título Ládano (lōṭ), transliteración y reserva etimológica."
+    },
+    {
+      "id": "HOM-03L.1b",
+      "criterio": "Identificación probable, no definitiva, con ládano de Cistus spp.; recoger alternativa HALOT de Pistacia; ninguna especie bíblica fijada."
+    },
+    {
+      "id": "HOM-03L.1c",
+      "criterio": "Diferenciar material, planta productora y productos derivados; usar evidencia regional y moderna solo en su alcance; no atribuir especie occidental al relato."
+    },
+    {
+      "id": "HOM-03L.1d",
+      "criterio": "Reutilizar BDB, HALOT, Koops y Kew por ID, sin duplicar registros; actualizar localizadores. Mantener reserva HALOT de cotejo de edición y Zohary sin acceso."
+    },
+    {
+      "id": "HOM-03L.1e",
+      "criterio": "Incorporar Lardos et al. 2011 y Frazão et al. 2022/2024 como tres nuevos registros APA7; referencias de Heródoto como apoyo histórico sujeto a normalización; preservar bibliografía de Mirra."
+    },
+    {
+      "id": "HOM-03L.1f",
+      "criterio": "Dos parejas R candidatas por identificación probable explícita en notas; preservar E de Perfume y C de Mirra; no recuperar otros aromáticos ni computar las R antes de aprobación e integración. Sin simbolismo específico demostrado."
+    }
+  ],
+  "controles": {
+    "versiculos": 1533,
+    "H3910": 2,
+    "H4753": 0,
+    "H3876": 30,
+    "fuentes_existentes_reutilizables": 4,
+    "altas_bibliograficas_propuestas": 3,
+    "referencias_biblicas_nueva_ficha": 2,
+    "incidencias_bloqueantes": [],
+    "reservas": [
+      "Verificación visual del PDF de HALOT fallida; entrada contrastada en texto extraído, falta cotejo de edición/página autorizada.",
+      "Zohary no accesible directamente.",
+      "No se ha hecho revisión arqueológica exhaustiva ni demostrado identidad de especie; no presentar hipótesis como hecho.",
+      "Aprobación de propuestas de HOM-03L.1 pendiente; HOM-03b.2a–e siguen pendientes."
+    ]
+  },
+  "publicacion_autorizada": false
+}
