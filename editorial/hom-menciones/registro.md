@@ -133,3 +133,8 @@ Lectura directa de 27 fichas y 23 escenas en seis lotes; 151 retornos actuales p
 ## HOM-03L — Ampliación Ládano (2026-12-10)
 
 Opción C aprobada expresamente: conservar Mirra independiente, crear Ládano (lōṭ) y dos notas editoriales en Gn 37:25 y 43:11. Plan hom03l-plan.json: fuentes candidatas, reserva botánica, propuesta de título Mirra (mōr), preservación de Perfume E, dos R candidatas condicionadas a aprobación e integración, numeración por auditar y addendum versionado. Proyección condicionada: 28 fichas/modales, 148 menciones, 154 retornos, 535 referencias normalizadas. HOM-03b.2a–e permanecen pendientes. No cambios operativos ni publicación.
+
+
+## HOM-03L.1 — Cotejo documental de Ládano (2026-12-10)
+
+OSHB fijado: 1533 versículos; H3910 dos ocurrencias (Gn 37:25 y 43:11, wālōṭ), H4753 cero, H3876 treinta. BDB/Strong/Koops respaldan ládano probable, HALOT recoge alternativa Pistacia mutica; Kew diferencia C. creticus oriental y C. ladanifer occidental. Cuatro fuentes reutilizables (BDB, HALOT, Koops, Kew), tres altas APA7 propuestas (Lardos 2011, Frazão 2022 y 2024); Heródoto contextual. Reserva de cotejo visual/edición HALOT y acceso Zohary. Seis propuestas HOM-03L.1a–f pendientes en hom03l1-cotejo.json. No cambios operativos, no publicación; HOM-03b.2a–e permanecen pendientes.
