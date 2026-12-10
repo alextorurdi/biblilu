@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03L.1",
   "fecha": "2026-12-10",
-  "estado": "cotejo_completado_propuestas_pendientes",
+  "estado": "cerrada_aprobada",
   "base": {
     "plan": "editorial/hom-menciones/hom03l-plan.json",
     "sha": "72b4a599d3b3f0c49c04f1dbafab05c628c8ef95",
@@ -171,27 +171,33 @@
   "propuestas": [
     {
       "id": "HOM-03L.1a",
-      "criterio": "Ratificar H3910, dos ocurrencias; identidad independiente de H4753 y H3876; título Ládano (lōṭ), transliteración y reserva etimológica."
+      "criterio": "Ratificar H3910, dos ocurrencias; identidad independiente de H4753 y H3876; título Ládano (lōṭ), transliteración y reserva etimológica.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.1b",
-      "criterio": "Identificación probable, no definitiva, con ládano de Cistus spp.; recoger alternativa HALOT de Pistacia; ninguna especie bíblica fijada."
+      "criterio": "Identificación probable, no definitiva, con ládano de Cistus spp.; recoger alternativa HALOT de Pistacia; ninguna especie bíblica fijada.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.1c",
-      "criterio": "Diferenciar material, planta productora y productos derivados; usar evidencia regional y moderna solo en su alcance; no atribuir especie occidental al relato."
+      "criterio": "Diferenciar material, planta productora y productos derivados; usar evidencia regional y moderna solo en su alcance; no atribuir especie occidental al relato.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.1d",
-      "criterio": "Reutilizar BDB, HALOT, Koops y Kew por ID, sin duplicar registros; actualizar localizadores. Mantener reserva HALOT de cotejo de edición y Zohary sin acceso."
+      "criterio": "Reutilizar BDB, HALOT, Koops y Kew por ID, sin duplicar registros; actualizar localizadores. Mantener reserva HALOT de cotejo de edición y Zohary sin acceso.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.1e",
-      "criterio": "Incorporar Lardos et al. 2011 y Frazão et al. 2022/2024 como tres nuevos registros APA7; referencias de Heródoto como apoyo histórico sujeto a normalización; preservar bibliografía de Mirra."
+      "criterio": "Incorporar Lardos et al. 2011 y Frazão et al. 2022/2024 como tres nuevos registros APA7; referencias de Heródoto como apoyo histórico sujeto a normalización; preservar bibliografía de Mirra.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.1f",
-      "criterio": "Dos parejas R candidatas por identificación probable explícita en notas; preservar E de Perfume y C de Mirra; no recuperar otros aromáticos ni computar las R antes de aprobación e integración. Sin simbolismo específico demostrado."
+      "criterio": "Dos parejas R candidatas por identificación probable explícita en notas; preservar E de Perfume y C de Mirra; no recuperar otros aromáticos ni computar las R antes de aprobación e integración. Sin simbolismo específico demostrado.",
+      "estado": "aprobada"
     }
   ],
   "controles": {
@@ -207,8 +213,33 @@
       "Verificación visual del PDF de HALOT fallida; entrada contrastada en texto extraído, falta cotejo de edición/página autorizada.",
       "Zohary no accesible directamente.",
       "No se ha hecho revisión arqueológica exhaustiva ni demostrado identidad de especie; no presentar hipótesis como hecho.",
-      "Aprobación de propuestas de HOM-03L.1 pendiente; HOM-03b.2a–e siguen pendientes."
+      "HOM-03L.1 aprobado; HOM-03b.2a–e siguen pendientes."
     ]
   },
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03L.1a",
+      "HOM-03L.1b",
+      "HOM-03L.1c",
+      "HOM-03L.1d",
+      "HOM-03L.1e",
+      "HOM-03L.1f"
+    ],
+    "literal": "Apruebo HOM-03L.1a, HOM-03L.1b, HOM-03L.1c, HOM-03L.1d, HOM-03L.1e y HOM-03L.1f. Registra las decisiones, realiza los controles finales, cierra HOM-03L.1 y comienza HOM-03L.2, elaborando la ficha completa de Ládano, su modal, las propuestas gráficas y los ajustes de Mirra y Perfume."
+  },
+  "controles_cierre": {
+    "propuestas": 6,
+    "versiculos": 1533,
+    "H3910": 2,
+    "H4753": 0,
+    "referencias": [
+      "Gn 37:25",
+      "Gn 43:11"
+    ],
+    "fuentes_existentes": true,
+    "altas_sin_id_duplicado": true,
+    "controles_bloqueantes": []
+  }
 }
