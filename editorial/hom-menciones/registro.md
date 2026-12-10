@@ -305,3 +305,7 @@ Seis lotes de 34 escenas, 247 ocurrencias/234 parejas, 204 computables directas 
 ## HOM-05b.3 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa a–e. Revalidadas ocho fuentes por SHA, 247 ocurrencias, 234 parejas, 240 ocurrencias proyectadas, 202 menciones directas y tres indirectas, 205 computables, 25 enlaces de notas contextuales, nueve intervenciones simuladas con texto visible intacto. Relaciones nuevas y validación DOM/modal pendientes de HOM-06. HOM-05b.4 abierta. Sin integración ni publicación.
+
+## HOM-05b.4 — Cotejo técnico y propuestas definitivas (2026-12-10)
+
+Proyección documental 46 fichas, 205 menciones, 257 retornos, 521 referencias, 240 ocurrencias, sin duplicados ni divergencias de capas; determinista. Recuperado inventario histórico RSV-06c.1 y siete dependencias específicas leídas (1f33f5c); cotejadas decisiones HOM-02/03/04b.4. Se preservan P6, bibliografía, gráficos y notas R 55/131/157, nota 192 exacta, mapa global Ládano. Stage HOM único sobre RIM fijo, relaciones ordinarias, pruebas negativas, regresiones y navegador. Seis propuestas pendientes a–f en hom05b4-cotejo.json. No nueva auditoría de todos los scripts/workflows históricos ni ejecución de generadores; inventario activo exhaustivo en HOM-06. Sin integración ni publicación.
