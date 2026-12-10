@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM03_cerrada_documentalmente_HOM04a_propuestas_pendientes",
+  "estado": "HOM04a_cerrada_HOM04b1_propuestas_pendientes",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -360,7 +360,7 @@
     {
       "id": "HOM-04",
       "objetivo": "Propuestas RO: 36 fichas; atención a Puerta Gn 24:60, Cabaña Gn 33:17, Cilicio Gn 37:34.",
-      "estado": "HOM04a_control_adicional_documental_propuestas_pendientes",
+      "estado": "HOM04a_cerrada_HOM04b1_propuestas_pendientes",
       "control": "hom04a-cotejo.json",
       "control_adicional": "hom04a-control-adicional.json",
       "propuestas": [
@@ -386,7 +386,31 @@
         "referencias": 603,
         "variantes_descartadas": 26
       },
-      "siguiente": "Aprobacion editorial HOM-04a.1–8; despues HOM-04b"
+      "siguiente": "Aprobacion HOM-04b.1a–e; despues HOM-04b.2",
+      "matriz_aprobada": "hom04a-matriz-aprobada.json",
+      "cierre_a": "hom04a-cierre.json",
+      "inventario_b": "hom04b-inventario.json",
+      "control_b1": "hom04b1-cotejo.json",
+      "propuestas_b1": [
+        "HOM-04b.1a",
+        "HOM-04b.1b",
+        "HOM-04b.1c",
+        "HOM-04b.1d",
+        "HOM-04b.1e"
+      ],
+      "controles_b1": {
+        "registros": 36,
+        "capas": 3,
+        "historicas": 221,
+        "exactas": 210,
+        "computables": 221,
+        "altas": 19,
+        "bajas": 8,
+        "rangos": 11,
+        "cambios_contenido": 15,
+        "sin_cambio": 21,
+        "errores": []
+      }
     },
     {
       "id": "HOM-05",
