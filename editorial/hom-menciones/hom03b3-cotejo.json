@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03b.3",
   "fecha": "2026-12-10",
-  "estado": "cotejo_individual_completo_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom03b3-entrantes-01.json",
@@ -2513,23 +2513,28 @@
   "propuestas": [
     {
       "id": "HOM-03b.3a",
-      "criterio": "Ratificar 156 ocurrencias actuales pertinentes (154 texto y 2 nota), 143 pares E, sin duplicar menciones por repetición o capa."
+      "criterio": "Ratificar 156 ocurrencias actuales pertinentes (154 texto y 2 nota), 143 pares E, sin duplicar menciones por repetición o capa.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.3b",
-      "criterio": "Añadir enlace Piedra en Gn 2:12 exclusivamente sobre piedra, preservando enlace ónice y BES."
+      "criterio": "Añadir enlace Piedra en Gn 2:12 exclusivamente sobre piedra, preservando enlace ónice y BES.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.3c",
-      "criterio": "Mantener sintagmas completos Majano/Estela en Gn 31:48,51; acceso indirecto a Piedra mediante relaciones existentes, sin enlace anidado ni doble marcado."
+      "criterio": "Mantener sintagmas completos Majano/Estela en Gn 31:48,51; acceso indirecto a Piedra mediante relaciones existentes, sin enlace anidado ni doble marcado.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.3d",
-      "criterio": "Retirar únicamente enlaces semánticamente impropios Piel animal Gn 27:11 y Sangre Gn 49:11, preservar BES y retornos contextuales; conservar Vino."
+      "criterio": "Retirar únicamente enlaces semánticamente impropios Piel animal Gn 27:11 y Sangre Gn 49:11, preservar BES y retornos contextuales; conservar Vino.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.3e",
-      "criterio": "Integrar enlaces Ládano en notas 217/238, preservar Perfume; renumerar enlaces Plata 218→219 y 238→240 sin duplicar menciones. 159 ocurrencias, 146 pares directos y 2 indirectos, cobertura 148, 154 retornos. R inactivas hasta HOM-06."
+      "criterio": "Integrar enlaces Ládano en notas 217/238, preservar Perfume; renumerar enlaces Plata 218→219 y 238→240 sin duplicar menciones. 159 ocurrencias, 146 pares directos y 2 indirectos, cobertura 148, 154 retornos. R inactivas hasta HOM-06.",
+      "estado": "aprobada"
     }
   ],
   "limites": [
@@ -2537,5 +2542,42 @@
     "Acceso indirecto a Piedra mediante relaciones HTML verificadas; acceso desde modal hasta ficha completa debe probarse en HOM-06. No se generaliza prioridad de objetos sin aprobación.",
     "HOM-03b.4 debe verificar generadores y offsets."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03b.3a",
+      "HOM-03b.3b",
+      "HOM-03b.3c",
+      "HOM-03b.3d",
+      "HOM-03b.3e"
+    ],
+    "literal": "Apruebo HOM-03b.3a, HOM-03b.3b, HOM-03b.3c, HOM-03b.3d y HOM-03b.3e. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-03b.3 y comienza HOM-03b.4, cotejando los generadores, sus dependencias y los controles de reproducibilidad, incluyendo la incorporación de Ládano y la renumeración de notas."
+  },
+  "controles_cierre": {
+    "errores": [],
+    "ocurrencias_actuales": 158,
+    "conservadas": 156,
+    "retiradas": 2,
+    "altas": 3,
+    "ocurrencias_proyectadas": 159,
+    "directas_E": 144,
+    "directas_R": 2,
+    "indirectas_E": 2,
+    "cobertura": 148,
+    "retornos": 154,
+    "R_activas": 0,
+    "notas_plata": [
+      {
+        "ref": "Gn 37:28",
+        "antes": 218,
+        "despues": 219
+      },
+      {
+        "ref": "Gn 45:22",
+        "antes": 238,
+        "despues": 240
+      }
+    ]
+  }
 }
