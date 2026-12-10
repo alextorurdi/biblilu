@@ -1,0 +1,6699 @@
+{
+  "fase": "HOM-05b.1",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_individual_propuestas_pendientes",
+  "fuentes": [
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5"
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08"
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-matriz-aprobada.json",
+      "sha": "f53ef81f2c3b5ab6f0e11603941978ce8273796f"
+    },
+    {
+      "path": "editorial/hom-menciones/hom00-escenas-consolidado.json",
+      "sha": "08d126b58f58d3bd95675ff555fd8aada3d6f708"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-cierre.json",
+      "sha": "60b3532714f83197b1641db04c7048363a1ce2d1"
+    },
+    {
+      "path": "editorial/hom-menciones/hom05a-inventario.json",
+      "sha": "058f6b305d4edc34a1dc179ba95594dc01fb10b1"
+    }
+  ],
+  "metodo": "Lectura directa de los tres JSON; cotejo individual por ID con listas históricas y matriz aprobada, simulación de listas numéricas y comparación de pares de retorno/entrada con inventario HOM-00.",
+  "controles": {
+    "registros": 46,
+    "source": 46,
+    "master": 46,
+    "modal": 46,
+    "principales": 36,
+    "remisiones": 10,
+    "historicas": 206,
+    "computables": 205,
+    "altas": 4,
+    "bajas": 5,
+    "cambios_contenido": 8,
+    "cambios_solo_orden": 0,
+    "sin_cambio": 38,
+    "retornos_ocurrencias": 254,
+    "retornos_pares": 254,
+    "retornos_no_computables": [
+      "animales/arbol-de-la-ciencia-del-bien-y-del-mal|Gn 2:16",
+      "animales/arbol-de-la-ciencia-del-bien-y-del-mal|Gn 3:1",
+      "animales/asno|Gn 49:15",
+      "animales/asno|Gn 12:5",
+      "animales/cabra|Gn 31:10",
+      "animales/cabra|Gn 31:12",
+      "animales/cabra|Gn 37:34",
+      "animales/cabra|Gn 46:34",
+      "animales/camello|Gn 12:5",
+      "animales/cardo|Gn 3:17",
+      "animales/carnero|Gn 46:34",
+      "animales/cordero|Gn 21:31",
+      "animales/cordero|Gn 26:33",
+      "animales/nefilim|Gn 6:1",
+      "animales/olivo|Gn 49:20",
+      "animales/oveja|Gn 15:9",
+      "animales/oveja|Gn 21:28",
+      "animales/oveja|Gn 21:29",
+      "animales/oveja|Gn 21:30",
+      "animales/oveja|Gn 22:7",
+      "animales/oveja|Gn 22:8",
+      "animales/oveja|Gn 22:13",
+      "animales/oveja|Gn 4:5",
+      "animales/oveja|Gn 1:29",
+      "animales/oveja|Gn 12:5",
+      "animales/oveja|Gn 46:34",
+      "animales/paloma|Gn 15:9",
+      "animales/ganado-bovino|Gn 41:2",
+      "animales/ganado-bovino|Gn 41:26",
+      "animales/ganado-bovino|Gn 15:9",
+      "animales/ganado-bovino|Gn 18:8",
+      "animales/ganado-bovino|Gn 49:6",
+      "animales/vid|Gn 9:20",
+      "animales/vid|Gn 40:11",
+      "animales/aves-de-rapina|Gn 40:19",
+      "animales/angel-de-jehova|Gn 18:2",
+      "animales/angeles|Gn 6:2",
+      "animales/angeles|Gn 18:2",
+      "animales/angeles|Gn 19:21",
+      "animales/angeles|Gn 32:2",
+      "animales/angeles|Gn 32:24",
+      "animales/matorral|Gn 22:13",
+      "animales/zarzal|Gn 2:5",
+      "animales/serpiente-natural|Gn 1:24",
+      "animales/serpiente-natural|Gn 3:15",
+      "animales/lentejas|Gn 25:29",
+      "animales/asno-montes|Gn 16:12",
+      "animales/almendro|Gn 43:11",
+      "animales/caballo|Gn 50:9",
+      "animales/leon|Gn 49:12",
+      "animales/mandragora|Gn 30:22",
+      "animales/trigo|Gn 41:5"
+    ],
+    "computables_sin_retorno": [
+      "animales/arbol-de-la-ciencia-del-bien-y-del-mal|Gn 3:6",
+      "animales/nefilim|Gn 6:4",
+      "animales/lentejas|Gn 25:34"
+    ],
+    "entrantes_ocurrencias": 247,
+    "entrantes_pares": 234,
+    "entrantes_no_computables": [
+      "animales/asno|Gn 12:5",
+      "animales/asno|Gn 49:15",
+      "animales/cabra|Gn 31:10",
+      "animales/cabra|Gn 31:12",
+      "animales/cabra|Gn 37:34",
+      "animales/cabra|Gn 46:34",
+      "animales/camello|Gn 12:5",
+      "animales/carnero|Gn 46:34",
+      "animales/cordero|Gn 21:31",
+      "animales/cordero|Gn 26:33",
+      "animales/olivo|Gn 49:20",
+      "animales/oveja|Gn 1:29",
+      "animales/oveja|Gn 12:5",
+      "animales/oveja|Gn 4:5",
+      "animales/oveja|Gn 46:34",
+      "animales/paloma|Gn 15:9",
+      "animales/ganado-bovino|Gn 49:6",
+      "animales/vid|Gn 40:11",
+      "animales/angel-de-jehova|Gn 16:13",
+      "animales/angel-de-jehova|Gn 18:2",
+      "animales/angeles|Gn 18:2",
+      "animales/angeles|Gn 19:21",
+      "animales/angeles|Gn 32:2",
+      "animales/angeles|Gn 32:24",
+      "animales/angeles|Gn 6:2",
+      "animales/zarzal|Gn 2:5",
+      "animales/serpiente-natural|Gn 3:15",
+      "animales/asno-montes|Gn 16:12",
+      "animales/leon|Gn 49:12",
+      "animales/mandragora|Gn 30:22"
+    ],
+    "computables_sin_entrante": [
+      "animales/onagro|Gn 16:12"
+    ],
+    "errores": []
+  },
+  "propuestas": [
+    {
+      "id": "HOM-05b.1a",
+      "criterio": "Sincronizar las 205 menciones aprobadas en source.mentions, maestro.menciones_registradas y modal.mentions: cuatro altas, cinco bajas; conservar todas las referencias y accesos documentales.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-05b.1b",
+      "criterio": "Orden numérico por capítulo y versículo de listas de menciones; no reordenar otros campos. Distinguir cambios de contenido y de orden.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-05b.1c",
+      "criterio": "Preservar 46 IDs, 36 principales y diez remisiones, incluido cómputo autónomo de Becerro, Carnero, Cordero, Pichón, Vaca, Viña y Almendra; Burro, Matorral y Asno montés sin cómputo autónomo, Onagro con uno. Mantener Ángel de Jehová con diez menciones.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-05b.1d",
+      "criterio": "Preservar living_modal, títulos, nombres, transliteraciones, cuerpo académico, referencias, retornos, bibliografía, relaciones, rutas y estructura de remisiones. Separar acceso contextual de mención computable. Cotejar destinos y etiquetas de referencias en b.2.",
+      "estado": "pendiente_aprobacion"
+    },
+    {
+      "id": "HOM-05b.1e",
+      "criterio": "Reservar integración operativa global a HOM-06. Cotejar ocurrencias entrantes y prioridades en b.3, generadores en b.4; no cambiar BES ni publicar.",
+      "estado": "pendiente_aprobacion"
+    }
+  ],
+  "filas": [
+    {
+      "id": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+      "nombre": "Árbol del Conocimiento del Bien y del Mal",
+      "actual": {
+        "source": [
+          "Gn 2:9",
+          "Gn 2:17",
+          "Gn 3:3",
+          "Gn 3:6",
+          "Gn 3:11",
+          "Gn 3:12",
+          "Gn 3:17"
+        ],
+        "master": [
+          "Gn 2:9",
+          "Gn 2:17",
+          "Gn 3:3",
+          "Gn 3:6",
+          "Gn 3:11",
+          "Gn 3:12",
+          "Gn 3:17"
+        ],
+        "modal": [
+          "Gn 2:9",
+          "Gn 2:17",
+          "Gn 3:3",
+          "Gn 3:6",
+          "Gn 3:11",
+          "Gn 3:12",
+          "Gn 3:17"
+        ],
+        "canonical": [
+          "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+          "animales/arbol-de-la-ciencia-del-bien-y-del-mal"
+        ],
+        "ficha_principal": "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Árbol del Conocimiento del Bien y del Mal (ʿēṣ haddaʿaṯ ṭôḇ wārāʿ)",
+        "transliteracion": "ʿēṣ haddaʿaṯ ṭôḇ wārāʿ",
+        "referencias": "Gn 2:9, 16-17; 3:1-24.\nGn 2:17\nGn 3:3 (referencia contextual) · Gn 3:11 (referencia contextual) · Gn 3:12 (referencia contextual) · Gn 3:17 (referencia contextual)",
+        "retornos": [
+          "genesis/2/index.html#gn-2-9",
+          "genesis/2/index.html#gn-2-16",
+          "genesis/2/index.html#gn-3-1",
+          "genesis/2/index.html#gn-2-17",
+          "genesis/2/index.html#gn-3-3",
+          "genesis/2/index.html#gn-3-11",
+          "genesis/2/index.html#gn-3-12",
+          "genesis/2/index.html#gn-3-17"
+        ],
+        "relaciones": [
+          "animales/arbol-de-la-vida",
+          "animales/serpiente"
+        ],
+        "bibliografia": [
+          "bib-day-j-2013-69",
+          "bib-gordon-c-1997-6",
+          "bib-mettinger-2007-eden-narrative",
+          "bib-rey-j-s-2017-70",
+          "bib-yadin-israel-2023-temptation-transformed"
+        ],
+        "modal_body": "Árbol situado por Dios en medio del huerto de Edén, cuyo fruto estaba prohibido al ser humano. Aparece junto al Árbol de la Vida en Génesis 2:9.\n\nSu especie, aspecto físico y naturaleza botánica no se describen en el relato bíblico.",
+        "ruta": "docs/apendices/animales/arbol-de-la-ciencia-del-bien-y-del-mal/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 2:9",
+        "Gn 2:17",
+        "Gn 3:3",
+        "Gn 3:6",
+        "Gn 3:11",
+        "Gn 3:12",
+        "Gn 3:17"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:9",
+            "Gn 2:17",
+            "Gn 3:3",
+            "Gn 3:6",
+            "Gn 3:11",
+            "Gn 3:12",
+            "Gn 3:17"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:9",
+            "Gn 2:17",
+            "Gn 3:3",
+            "Gn 3:6",
+            "Gn 3:11",
+            "Gn 3:12",
+            "Gn 3:17"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:9",
+            "Gn 2:17",
+            "Gn 3:3",
+            "Gn 3:6",
+            "Gn 3:11",
+            "Gn 3:12",
+            "Gn 3:17"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 2:16",
+        "Gn 3:1"
+      ],
+      "computables_sin_retorno": [
+        "Gn 3:6"
+      ],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/asno",
+      "nombre": "Asno",
+      "actual": {
+        "source": [
+          "Gn 12:16",
+          "Gn 22:3",
+          "Gn 22:5",
+          "Gn 24:35",
+          "Gn 30:43",
+          "Gn 32:5",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 36:24",
+          "Gn 42:26",
+          "Gn 42:27",
+          "Gn 43:18",
+          "Gn 43:24",
+          "Gn 44:3",
+          "Gn 44:13",
+          "Gn 45:23",
+          "Gn 47:17",
+          "Gn 49:11",
+          "Gn 49:14"
+        ],
+        "master": [
+          "Gn 12:16",
+          "Gn 22:3",
+          "Gn 22:5",
+          "Gn 24:35",
+          "Gn 30:43",
+          "Gn 32:5",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 36:24",
+          "Gn 42:26",
+          "Gn 42:27",
+          "Gn 43:18",
+          "Gn 43:24",
+          "Gn 44:3",
+          "Gn 44:13",
+          "Gn 45:23",
+          "Gn 47:17",
+          "Gn 49:11",
+          "Gn 49:14"
+        ],
+        "modal": [
+          "Gn 12:16",
+          "Gn 22:3",
+          "Gn 22:5",
+          "Gn 24:35",
+          "Gn 30:43",
+          "Gn 32:5",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 36:24",
+          "Gn 42:26",
+          "Gn 42:27",
+          "Gn 43:18",
+          "Gn 43:24",
+          "Gn 44:3",
+          "Gn 44:13",
+          "Gn 45:23",
+          "Gn 47:17",
+          "Gn 49:11",
+          "Gn 49:14"
+        ],
+        "canonical": [
+          "animales/asno",
+          "animales/asno"
+        ],
+        "ficha_principal": "animales/asno",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/burro"
+        ],
+        "titulo": "Asno (ḥămôr)",
+        "transliteracion": "ḥămôr",
+        "referencias": "Gn 12:16; 22:3; 42–44; 47:17; 49:11, 14-15; Nm 22:21-33; 1 R 1:33-44; Zac 9:9; Mt 21:5; Jn 12:15.\nGn 22:3 · Gn 22:5 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (15)\nSalario · Gn 30:43\nLuchas · Gn 32:5, Gn 32:15\nHorror · Gn 34:28\nEdom · Gn 36:24\nHambre · Gn 42:26, Gn 42:27, Gn 43:18, Gn 43:24, Gn 44:3, Gn 44:13\nReencuentro · Gn 45:23\nQuinto · Gn 47:17\nTestamento · Gn 49:11, Gn 49:14\nGn 49:15 (nota del editor)\nGn 12:5 (nota del editor)",
+        "retornos": [
+          "genesis/12/index.html#gn-12-16",
+          "genesis/20/index.html#gn-22-3",
+          "genesis/20/index.html#gn-22-5",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/30-25/index.html#gn-30-43",
+          "genesis/32/index.html#gn-32-5",
+          "genesis/32/index.html#gn-32-15",
+          "genesis/33-18/index.html#gn-34-28",
+          "genesis/36/index.html#gn-36-24",
+          "genesis/41-46/index.html#gn-42-26",
+          "genesis/41-46/index.html#gn-42-27",
+          "genesis/41-46/index.html#gn-43-18",
+          "genesis/41-46/index.html#gn-43-24",
+          "genesis/41-46/index.html#gn-44-3",
+          "genesis/41-46/index.html#gn-44-13",
+          "genesis/45-4/index.html#gn-45-23",
+          "genesis/47-13/index.html#gn-47-17",
+          "genesis/47-27/index.html#gn-49-11",
+          "genesis/47-27/index.html#gn-49-14",
+          "genesis/47-27/index.html#gn-49-15",
+          "genesis/12/index.html#gn-12-5"
+        ],
+        "relaciones": [
+          "animales/burro",
+          "animales/onagro"
+        ],
+        "bibliografia": [
+          "bib-rossel-2008-donkey-domestication",
+          "bib-todd-2022-domestic-donkeys"
+        ],
+        "modal_body": "Animal doméstico de la familia de los équidos (Equidae), también conocido como burro (Equus africanus asinus). Desciende del asno salvaje africano y fue domesticado hace varios milenios. Su resistencia, capacidad para transportar cargas y adaptación a ambientes áridos lo convirtieron en un animal fundamental para el transporte y la agricultura del antiguo Oriente Próximo.",
+        "ruta": "docs/apendices/animales/asno/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 12:16",
+        "Gn 22:3",
+        "Gn 22:5",
+        "Gn 24:35",
+        "Gn 30:43",
+        "Gn 32:5",
+        "Gn 32:15",
+        "Gn 34:28",
+        "Gn 36:24",
+        "Gn 42:26",
+        "Gn 42:27",
+        "Gn 43:18",
+        "Gn 43:24",
+        "Gn 44:3",
+        "Gn 44:13",
+        "Gn 45:23",
+        "Gn 47:17",
+        "Gn 49:11",
+        "Gn 49:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 22:3",
+            "Gn 22:5",
+            "Gn 24:35",
+            "Gn 30:43",
+            "Gn 32:5",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 36:24",
+            "Gn 42:26",
+            "Gn 42:27",
+            "Gn 43:18",
+            "Gn 43:24",
+            "Gn 44:3",
+            "Gn 44:13",
+            "Gn 45:23",
+            "Gn 47:17",
+            "Gn 49:11",
+            "Gn 49:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 12:16",
+            "Gn 22:3",
+            "Gn 22:5",
+            "Gn 24:35",
+            "Gn 30:43",
+            "Gn 32:5",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 36:24",
+            "Gn 42:26",
+            "Gn 42:27",
+            "Gn 43:18",
+            "Gn 43:24",
+            "Gn 44:3",
+            "Gn 44:13",
+            "Gn 45:23",
+            "Gn 47:17",
+            "Gn 49:11",
+            "Gn 49:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 22:3",
+            "Gn 22:5",
+            "Gn 24:35",
+            "Gn 30:43",
+            "Gn 32:5",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 36:24",
+            "Gn 42:26",
+            "Gn 42:27",
+            "Gn 43:18",
+            "Gn 43:24",
+            "Gn 44:3",
+            "Gn 44:13",
+            "Gn 45:23",
+            "Gn 47:17",
+            "Gn 49:11",
+            "Gn 49:14"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 49:15",
+        "Gn 12:5"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 12:5",
+        "Gn 49:15"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/arbol-de-la-vida",
+      "nombre": "Árbol de la Vida",
+      "actual": {
+        "source": [
+          "Gn 2:9",
+          "Gn 3:22",
+          "Gn 3:24"
+        ],
+        "master": [
+          "Gn 2:9",
+          "Gn 3:22",
+          "Gn 3:24"
+        ],
+        "modal": [
+          "Gn 2:9",
+          "Gn 3:22",
+          "Gn 3:24"
+        ],
+        "canonical": [
+          "animales/arbol-de-la-vida",
+          "animales/arbol-de-la-vida"
+        ],
+        "ficha_principal": "animales/arbol-de-la-vida",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Árbol de la Vida (ʿēṣ haḥayyîm)",
+        "transliteracion": "ʿēṣ haḥayyîm",
+        "referencias": "Gn 2:9; 3:22-24; Pr 3:18; 11:30; 13:12; 15:4; Ap 2:7; 22:1-2, 14.\nGn 3:22 · Gn 3:24",
+        "retornos": [
+          "genesis/2/index.html#gn-2-9",
+          "genesis/2/index.html#gn-3-22",
+          "genesis/2/index.html#gn-3-24"
+        ],
+        "relaciones": [
+          "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+          "animales/querubin",
+          "objetos/espada-encendida"
+        ],
+        "bibliografia": [
+          "bib-lanfer-2012-remembering-eden",
+          "bib-mettinger-2007-eden-narrative"
+        ],
+        "modal_body": "Árbol plantado por Dios en el huerto de Edén, mencionado por primera vez en Génesis 2:9 junto al Árbol del Conocimiento del Bien y del Mal. Su especie y apariencia física no se describen en el texto bíblico.",
+        "ruta": "docs/apendices/animales/arbol-de-la-vida/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 2:9",
+        "Gn 3:22",
+        "Gn 3:24"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 2:9",
+            "Gn 3:22",
+            "Gn 3:24"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 2:9",
+            "Gn 3:22",
+            "Gn 3:24"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 2:9",
+            "Gn 3:22",
+            "Gn 3:24"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/becerro",
+      "nombre": "Becerro",
+      "actual": {
+        "source": [
+          "Gn 15:9",
+          "Gn 18:7",
+          "Gn 18:8"
+        ],
+        "master": [
+          "Gn 15:9",
+          "Gn 18:7",
+          "Gn 18:8"
+        ],
+        "modal": [
+          "Gn 15:9",
+          "Gn 18:7",
+          "Gn 18:8"
+        ],
+        "canonical": [
+          "animales/becerro",
+          "animales/becerro"
+        ],
+        "ficha_principal": "animales/ganado-bovino",
+        "remision": {
+          "name": "Ganado Bovino",
+          "canonical": "animales/ganado-bovino"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Becerro (ʿēḡel)",
+        "transliteracion": "ʿēḡel",
+        "referencias": "Gn 15:9 (becerra); Gn 18:7; Gn 18:8.",
+        "retornos": [
+          "genesis/15/index.html#gn-15-9",
+          "genesis/18/index.html#gn-18-7",
+          "genesis/18/index.html#gn-18-8"
+        ],
+        "relaciones": [
+          "animales/ganado-bovino"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Cría del ganado bovino, también llamada ternero. El hebreo ʿēḡel (עֵגֶל) designa al becerro, mientras que su forma femenina, ʿeḡlāh (עֶגְלָה), designa a la novilla, como la mencionada en Génesis 15:9 (Brown et al., 1906).\n\nVer Ganado Bovino.",
+        "ruta": "docs/apendices/animales/becerro/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:9",
+        "Gn 18:7",
+        "Gn 18:8"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 18:7",
+            "Gn 18:8"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:9",
+            "Gn 18:7",
+            "Gn 18:8"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 18:7",
+            "Gn 18:8"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/burro",
+      "nombre": "Burro",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/burro",
+          "animales/burro"
+        ],
+        "ficha_principal": "animales/asno",
+        "remision": {
+          "name": "Asno",
+          "canonical": "animales/asno"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Burro (ḥămôr)",
+        "transliteracion": "ḥămôr",
+        "referencias": "",
+        "retornos": [],
+        "relaciones": [
+          "animales/asno"
+        ],
+        "bibliografia": [],
+        "modal_body": "Otro nombre del asno doméstico.\n\nVer Asno.",
+        "ruta": "docs/apendices/animales/burro/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": []
+        },
+        "master": {
+          "menciones_registradas": []
+        },
+        "modal": {
+          "mentions": []
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/cabra",
+      "nombre": "Cabra",
+      "actual": {
+        "source": [
+          "Gn 15:9",
+          "Gn 27:9",
+          "Gn 27:13",
+          "Gn 27:14",
+          "Gn 27:16",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:10",
+          "Gn 31:12",
+          "Gn 31:38",
+          "Gn 32:14",
+          "Gn 37:31",
+          "Gn 38:17",
+          "Gn 38:20",
+          "Gn 38:23"
+        ],
+        "master": [
+          "Gn 15:9",
+          "Gn 27:9",
+          "Gn 27:13",
+          "Gn 27:14",
+          "Gn 27:16",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:10",
+          "Gn 31:12",
+          "Gn 31:38",
+          "Gn 32:14",
+          "Gn 37:31",
+          "Gn 38:17",
+          "Gn 38:20",
+          "Gn 38:23"
+        ],
+        "modal": [
+          "Gn 15:9",
+          "Gn 27:9",
+          "Gn 27:13",
+          "Gn 27:14",
+          "Gn 27:16",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:10",
+          "Gn 31:12",
+          "Gn 31:38",
+          "Gn 32:14",
+          "Gn 37:31",
+          "Gn 38:17",
+          "Gn 38:20",
+          "Gn 38:23"
+        ],
+        "canonical": [
+          "animales/cabra",
+          "animales/cabra"
+        ],
+        "ficha_principal": "animales/cabra",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Cabra (ʿēz)",
+        "transliteracion": "ʿēz",
+        "referencias": "Gn 15:9; 27:9-16; 30:32-35; 32:14; Ex 25:4; 26:7; Lv 16:7-22; Ez 34:17; Cant 4:1; 6:5; Mt 25:32-33.\nGn 15:9\nReferencias enlazadas en Génesis 25–50 (15)\nBendición · Gn 27:9, Gn 27:13, Gn 27:14, Gn 27:16\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:10, Gn 31:12, Gn 31:38\nLuchas · Gn 32:14\nVenta · Gn 37:31\nJudá · Gn 38:17, Gn 38:20, Gn 38:23\nGn 37:34 (nota del editor)\nGn 46:34 (nota del editor)",
+        "retornos": [
+          "genesis/15/index.html#gn-15-9",
+          "genesis/27/index.html#gn-27-9",
+          "genesis/27/index.html#gn-27-13",
+          "genesis/27/index.html#gn-27-14",
+          "genesis/27/index.html#gn-27-16",
+          "genesis/30-25/index.html#gn-30-32",
+          "genesis/30-25/index.html#gn-30-33",
+          "genesis/30-25/index.html#gn-30-35",
+          "genesis/30-25/index.html#gn-31-10",
+          "genesis/30-25/index.html#gn-31-12",
+          "genesis/30-25/index.html#gn-31-38",
+          "genesis/32/index.html#gn-32-14",
+          "genesis/37/index.html#gn-37-31",
+          "genesis/38/index.html#gn-38-17",
+          "genesis/38/index.html#gn-38-20",
+          "genesis/38/index.html#gn-38-23",
+          "genesis/37/index.html#gn-37-34",
+          "genesis/45-4/index.html#gn-46-34"
+        ],
+        "relaciones": [
+          "materiales/sangre",
+          "materiales/leche"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-daly-2018-goat-genomes"
+        ],
+        "modal_body": "Mamífero doméstico del género Capra, común en el antiguo Oriente Próximo y especialmente adaptado a terrenos secos, montañosos y escarpados.\n\nSu leche, carne, pieles y pelo fueron recursos importantes para la economía y la vida cotidiana de las poblaciones pastoriles.",
+        "ruta": "docs/apendices/animales/cabra/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:9",
+        "Gn 27:9",
+        "Gn 27:13",
+        "Gn 27:14",
+        "Gn 27:16",
+        "Gn 30:32",
+        "Gn 30:33",
+        "Gn 30:35",
+        "Gn 31:38",
+        "Gn 32:14",
+        "Gn 37:31",
+        "Gn 38:17",
+        "Gn 38:20",
+        "Gn 38:23"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": [
+          "Gn 31:10",
+          "Gn 31:12"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 27:9",
+            "Gn 27:13",
+            "Gn 27:14",
+            "Gn 27:16",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:38",
+            "Gn 32:14",
+            "Gn 37:31",
+            "Gn 38:17",
+            "Gn 38:20",
+            "Gn 38:23"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:9",
+            "Gn 27:9",
+            "Gn 27:13",
+            "Gn 27:14",
+            "Gn 27:16",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:38",
+            "Gn 32:14",
+            "Gn 37:31",
+            "Gn 38:17",
+            "Gn 38:20",
+            "Gn 38:23"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 27:9",
+            "Gn 27:13",
+            "Gn 27:14",
+            "Gn 27:16",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:38",
+            "Gn 32:14",
+            "Gn 37:31",
+            "Gn 38:17",
+            "Gn 38:20",
+            "Gn 38:23"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 31:10",
+        "Gn 31:12",
+        "Gn 37:34",
+        "Gn 46:34"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 31:10",
+        "Gn 31:12",
+        "Gn 37:34",
+        "Gn 46:34"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/camello",
+      "nombre": "Camello",
+      "actual": {
+        "source": [
+          "Gn 12:16",
+          "Gn 24:10",
+          "Gn 24:11",
+          "Gn 24:14",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:22",
+          "Gn 24:25",
+          "Gn 24:30",
+          "Gn 24:31",
+          "Gn 24:32",
+          "Gn 24:35",
+          "Gn 24:44",
+          "Gn 24:46",
+          "Gn 24:61",
+          "Gn 24:63",
+          "Gn 24:64",
+          "Gn 30:43",
+          "Gn 31:17",
+          "Gn 31:34",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 37:25"
+        ],
+        "master": [
+          "Gn 12:16",
+          "Gn 24:10",
+          "Gn 24:11",
+          "Gn 24:14",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:22",
+          "Gn 24:25",
+          "Gn 24:30",
+          "Gn 24:31",
+          "Gn 24:32",
+          "Gn 24:35",
+          "Gn 24:44",
+          "Gn 24:46",
+          "Gn 24:61",
+          "Gn 24:63",
+          "Gn 24:64",
+          "Gn 30:43",
+          "Gn 31:17",
+          "Gn 31:34",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 37:25"
+        ],
+        "modal": [
+          "Gn 12:16",
+          "Gn 24:10",
+          "Gn 24:11",
+          "Gn 24:14",
+          "Gn 24:19",
+          "Gn 24:20",
+          "Gn 24:22",
+          "Gn 24:25",
+          "Gn 24:30",
+          "Gn 24:31",
+          "Gn 24:32",
+          "Gn 24:35",
+          "Gn 24:44",
+          "Gn 24:46",
+          "Gn 24:61",
+          "Gn 24:63",
+          "Gn 24:64",
+          "Gn 30:43",
+          "Gn 31:17",
+          "Gn 31:34",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 37:25"
+        ],
+        "canonical": [
+          "animales/camello",
+          "animales/camello"
+        ],
+        "ficha_principal": "animales/camello",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Camello (gāmāl)",
+        "transliteracion": "gāmāl",
+        "referencias": "Gn 12:16; 24:10, 19-20, 61; 37:25; Mt 19:24; 23:24; Mc 10:25.\nGn 24:10 · Gn 24:11 · Gn 24:14 · Gn 24:19 · Gn 24:20 · Gn 24:22 · Gn 24:25 · Gn 24:30 · Gn 24:31 · Gn 24:32 · Gn 24:35 · Gn 24:44 · Gn 24:46 · Gn 24:61 · Gn 24:63 · Gn 24:64\nReferencias enlazadas en Génesis 25–50 (6)\nSalario · Gn 30:43, Gn 31:17, Gn 31:34\nLuchas · Gn 32:7, Gn 32:15\nVenta · Gn 37:25\nGn 12:5 (nota del editor)",
+        "retornos": [
+          "genesis/12/index.html#gn-12-16",
+          "genesis/24/index.html#gn-24-10",
+          "genesis/24/index.html#gn-24-11",
+          "genesis/24/index.html#gn-24-14",
+          "genesis/24/index.html#gn-24-19",
+          "genesis/24/index.html#gn-24-20",
+          "genesis/24/index.html#gn-24-22",
+          "genesis/24/index.html#gn-24-25",
+          "genesis/24/index.html#gn-24-30",
+          "genesis/24/index.html#gn-24-31",
+          "genesis/24/index.html#gn-24-32",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/24/index.html#gn-24-44",
+          "genesis/24/index.html#gn-24-46",
+          "genesis/24/index.html#gn-24-61",
+          "genesis/24/index.html#gn-24-63",
+          "genesis/24/index.html#gn-24-64",
+          "genesis/30-25/index.html#gn-30-43",
+          "genesis/30-25/index.html#gn-31-17",
+          "genesis/30-25/index.html#gn-31-34",
+          "genesis/32/index.html#gn-32-7",
+          "genesis/32/index.html#gn-32-15",
+          "genesis/37/index.html#gn-37-25",
+          "genesis/12/index.html#gn-12-5"
+        ],
+        "relaciones": [
+          "objetos/abrevadero"
+        ],
+        "bibliografia": [
+          "bib-almathen-2016-dromedary",
+          "bib-sapir-hen-ben-yosef-2013-domestic-camels"
+        ],
+        "modal_body": "Mamífero de la familia de los camélidos (Camelidae), adaptado a vivir en regiones áridas y desérticas. Se caracteriza por su resistencia, su capacidad para transportar cargas pesadas y sus adaptaciones fisiológicas para soportar largos periodos con disponibilidad limitada de agua.\n\nHa desempeñado un papel importante en el comercio y el transporte del antiguo Oriente Próximo, especialmente en las rutas que comunicaban Arabia, Mesopotamia, Egipto y el Mediterráneo.",
+        "ruta": "docs/apendices/animales/camello/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 12:16",
+        "Gn 24:10",
+        "Gn 24:11",
+        "Gn 24:14",
+        "Gn 24:19",
+        "Gn 24:20",
+        "Gn 24:22",
+        "Gn 24:25",
+        "Gn 24:30",
+        "Gn 24:31",
+        "Gn 24:32",
+        "Gn 24:35",
+        "Gn 24:44",
+        "Gn 24:46",
+        "Gn 24:61",
+        "Gn 24:63",
+        "Gn 24:64",
+        "Gn 30:43",
+        "Gn 31:17",
+        "Gn 31:34",
+        "Gn 32:7",
+        "Gn 32:15",
+        "Gn 37:25"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 24:10",
+            "Gn 24:11",
+            "Gn 24:14",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:22",
+            "Gn 24:25",
+            "Gn 24:30",
+            "Gn 24:31",
+            "Gn 24:32",
+            "Gn 24:35",
+            "Gn 24:44",
+            "Gn 24:46",
+            "Gn 24:61",
+            "Gn 24:63",
+            "Gn 24:64",
+            "Gn 30:43",
+            "Gn 31:17",
+            "Gn 31:34",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 37:25"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 12:16",
+            "Gn 24:10",
+            "Gn 24:11",
+            "Gn 24:14",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:22",
+            "Gn 24:25",
+            "Gn 24:30",
+            "Gn 24:31",
+            "Gn 24:32",
+            "Gn 24:35",
+            "Gn 24:44",
+            "Gn 24:46",
+            "Gn 24:61",
+            "Gn 24:63",
+            "Gn 24:64",
+            "Gn 30:43",
+            "Gn 31:17",
+            "Gn 31:34",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 37:25"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 24:10",
+            "Gn 24:11",
+            "Gn 24:14",
+            "Gn 24:19",
+            "Gn 24:20",
+            "Gn 24:22",
+            "Gn 24:25",
+            "Gn 24:30",
+            "Gn 24:31",
+            "Gn 24:32",
+            "Gn 24:35",
+            "Gn 24:44",
+            "Gn 24:46",
+            "Gn 24:61",
+            "Gn 24:63",
+            "Gn 24:64",
+            "Gn 30:43",
+            "Gn 31:17",
+            "Gn 31:34",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 37:25"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 12:5"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 12:5"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/cardo",
+      "nombre": "Cardo",
+      "actual": {
+        "source": [
+          "Gn 3:18"
+        ],
+        "master": [
+          "Gn 3:18"
+        ],
+        "modal": [
+          "Gn 3:18"
+        ],
+        "canonical": [
+          "animales/cardo",
+          "animales/cardo"
+        ],
+        "ficha_principal": "animales/cardo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Cardo (dardar)",
+        "transliteracion": "dardar",
+        "referencias": "Gn 3:17-18; Os 10:8.\nGn 3:18",
+        "retornos": [
+          "genesis/2/index.html#gn-3-17",
+          "genesis/2/index.html#gn-3-18"
+        ],
+        "relaciones": [
+          "animales/centaurea"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Planta herbácea espinosa de la familia de las asteráceas (Asteraceae). Los cardos suelen presentar tallos y hojas provistos de espinas y flores agrupadas en capítulos.\n\nSe desarrollan en terrenos abiertos, caminos, cultivos abandonados y otros ambientes mediterráneos y áridos.",
+        "ruta": "docs/apendices/animales/cardo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 3:18"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:18"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:18"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:18"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 3:17"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/carnero",
+      "nombre": "Carnero",
+      "actual": {
+        "source": [
+          "Gn 15:9",
+          "Gn 22:13",
+          "Gn 31:38",
+          "Gn 32:14"
+        ],
+        "master": [
+          "Gn 15:9",
+          "Gn 22:13",
+          "Gn 31:38",
+          "Gn 32:14"
+        ],
+        "modal": [
+          "Gn 15:9",
+          "Gn 22:13",
+          "Gn 31:38",
+          "Gn 32:14"
+        ],
+        "canonical": [
+          "animales/carnero",
+          "animales/carnero"
+        ],
+        "ficha_principal": "animales/oveja",
+        "remision": {
+          "name": "Oveja",
+          "canonical": "animales/oveja"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Carnero (ʾayil)",
+        "transliteracion": "ʾayil",
+        "referencias": "Gn 15:9 · Gn 22:13\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:38\nLuchas · Gn 32:14\nGn 46:34 (nota del editor)",
+        "retornos": [
+          "genesis/15/index.html#gn-15-9",
+          "genesis/20/index.html#gn-22-13",
+          "genesis/30-25/index.html#gn-31-38",
+          "genesis/32/index.html#gn-32-14",
+          "genesis/45-4/index.html#gn-46-34"
+        ],
+        "relaciones": [
+          "animales/oveja"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Macho adulto de la oveja. El hebreo ʾayil (אַיִל) designa al carnero, por ejemplo el ofrecido en lugar de Isaac (Gn 22:13) (Brown et al., 1906).\n\nVer Oveja.",
+        "ruta": "docs/apendices/animales/carnero/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:9",
+        "Gn 22:13",
+        "Gn 31:38",
+        "Gn 32:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 22:13",
+            "Gn 31:38",
+            "Gn 32:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:9",
+            "Gn 22:13",
+            "Gn 31:38",
+            "Gn 32:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:9",
+            "Gn 22:13",
+            "Gn 31:38",
+            "Gn 32:14"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 46:34"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 46:34"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/centaurea",
+      "nombre": "Espino",
+      "actual": {
+        "source": [
+          "Gn 3:18"
+        ],
+        "master": [
+          "Gn 3:18"
+        ],
+        "modal": [
+          "Gn 3:18"
+        ],
+        "canonical": [
+          "animales/centaurea",
+          "animales/centaurea"
+        ],
+        "ficha_principal": "animales/centaurea",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Espino (qôṣ)",
+        "transliteracion": "qôṣ",
+        "referencias": "Gn 3:18; Ex 22:6; Jer 4:3; 12:13.",
+        "retornos": [
+          "genesis/2/index.html#gn-3-18"
+        ],
+        "relaciones": [
+          "animales/cardo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Denominación general de plantas provistas de espinas, pertenecientes a distintos grupos botánicos. Algunas crecen espontáneamente en campos y terrenos alterados.",
+        "ruta": "docs/apendices/animales/centaurea/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 3:18"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:18"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:18"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:18"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/cordero",
+      "nombre": "Cordero",
+      "actual": {
+        "source": [
+          "Gn 21:28",
+          "Gn 21:29",
+          "Gn 21:30",
+          "Gn 22:7",
+          "Gn 22:8",
+          "Gn 30:40"
+        ],
+        "master": [
+          "Gn 21:28",
+          "Gn 21:29",
+          "Gn 21:30",
+          "Gn 22:7",
+          "Gn 22:8",
+          "Gn 30:40"
+        ],
+        "modal": [
+          "Gn 21:28",
+          "Gn 21:29",
+          "Gn 21:30",
+          "Gn 22:7",
+          "Gn 22:8",
+          "Gn 30:40"
+        ],
+        "canonical": [
+          "animales/cordero",
+          "animales/cordero"
+        ],
+        "ficha_principal": "animales/oveja",
+        "remision": {
+          "name": "Oveja",
+          "canonical": "animales/oveja"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Cordero (śeh)",
+        "transliteracion": "śeh",
+        "referencias": "Gn 21:28; Gn 21:29; Gn 21:30; Gn 22:7; Gn 22:8.\nGn 21:31 (nota del editor) · Gn 26:33 (nota del editor)\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:40",
+        "retornos": [
+          "genesis/20/index.html#gn-21-28",
+          "genesis/20/index.html#gn-21-29",
+          "genesis/20/index.html#gn-21-30",
+          "genesis/20/index.html#gn-22-7",
+          "genesis/20/index.html#gn-22-8",
+          "genesis/20/index.html#gn-21-31",
+          "genesis/25-19/index.html#gn-26-33",
+          "genesis/30-25/index.html#gn-30-40"
+        ],
+        "relaciones": [
+          "animales/oveja"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Cría de la oveja. El hebreo śeh (שֶׂה) puede designar un individuo del rebaño de ovejas o cabras, no necesariamente un cordero (Brown et al., 1906).\n\nEn Génesis 21:28–30 se utiliza la forma femenina kiḇśāh (כִּבְשָׂה), que designa a una cordera (Brown et al., 1906).\n\nLa forma keśeḇ (כֶּשֶׂב), variante de keḇeś, designa un cordero. Su plural kəśāḇîm aparece en Génesis 30:32–35 y 30:40; en este último versículo BES lo traduce como «crías» (Brown et al., 1906).\n\nVer Oveja.",
+        "ruta": "docs/apendices/animales/cordero/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 21:28",
+        "Gn 21:29",
+        "Gn 21:30",
+        "Gn 22:7",
+        "Gn 22:8",
+        "Gn 30:40"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 21:28",
+            "Gn 21:29",
+            "Gn 21:30",
+            "Gn 22:7",
+            "Gn 22:8",
+            "Gn 30:40"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 21:28",
+            "Gn 21:29",
+            "Gn 21:30",
+            "Gn 22:7",
+            "Gn 22:8",
+            "Gn 30:40"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 21:28",
+            "Gn 21:29",
+            "Gn 21:30",
+            "Gn 22:7",
+            "Gn 22:8",
+            "Gn 30:40"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 21:31",
+        "Gn 26:33"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 21:31",
+        "Gn 26:33"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/cuervo",
+      "nombre": "Cuervo",
+      "actual": {
+        "source": [
+          "Gn 8:7"
+        ],
+        "master": [
+          "Gn 8:7"
+        ],
+        "modal": [
+          "Gn 8:7"
+        ],
+        "canonical": [
+          "animales/cuervo",
+          "animales/cuervo"
+        ],
+        "ficha_principal": "animales/cuervo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Cuervo (ʿōrēḇ)",
+        "transliteracion": "ʿōrēḇ",
+        "referencias": "Gn 8:7; Lv 11:15; Dt 14:14; Job 38:41; Sal 147:9; Pr 30:17; Is 34:11; Lc 12:24.",
+        "retornos": [
+          "genesis/6/index.html#gn-8-7"
+        ],
+        "relaciones": [
+          "objetos/arca-de-noe"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-cornell-common-raven",
+          "bib-hope-2005-all-creatures-great-and-small",
+          "bib-keil-delitzsch-1866-pentateuch"
+        ],
+        "modal_body": "Ave de la familia de los córvidos (Corvidae), caracterizada por su plumaje generalmente negro, su inteligencia y su capacidad de adaptarse a hábitats muy diversos.\n\nLos cuervos están ampliamente distribuidos por el mundo, incluidas las regiones áridas del Oriente Próximo. Algunas especies anidan en acantilados y riscos, y poseen una alimentación oportunista que puede incluir carroña.",
+        "ruta": "docs/apendices/animales/cuervo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 8:7"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 8:7"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 8:7"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 8:7"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/higuera",
+      "nombre": "Higuera",
+      "actual": {
+        "source": [
+          "Gn 3:7"
+        ],
+        "master": [
+          "Gn 3:7"
+        ],
+        "modal": [
+          "Gn 3:7"
+        ],
+        "canonical": [
+          "animales/higuera",
+          "animales/higuera"
+        ],
+        "ficha_principal": "animales/higuera",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Higuera (təʾēnāh)",
+        "transliteracion": "təʾēnāh",
+        "referencias": "Gn 3:7; Dt 8:8; 1 R 4:25; Miq 4:4; Hab 3:17; Mc 11:12-14.",
+        "retornos": [
+          "genesis/2/index.html#gn-3-7"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-langgut-garfinkel-2022-fruit-tree-cultivation",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Árbol frutal de la familia de las moráceas (Moraceae), conocido por sus hojas grandes, lobuladas y caducas, y por sus frutos comestibles, los higos.\n\nLa higuera común (Ficus carica) se cultiva desde la Antigüedad en el Mediterráneo y en el antiguo Oriente Próximo.",
+        "ruta": "docs/apendices/animales/higuera/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 3:7"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:7"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:7"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:7"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/nefilim",
+      "nombre": "Nefilim",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/nefilim",
+          "animales/nefilim"
+        ],
+        "ficha_principal": "animales/nefilim",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Nefilim (nəfîlîm)",
+        "transliteracion": "nəfîlîm",
+        "referencias": "Gn 6:1-4; Nm 13:33; 2 P 2:4; Jud 6.",
+        "retornos": [
+          "genesis/6/index.html#gn-6-1"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-day-2012-giants",
+          "bib-hess-r-1992-48"
+        ],
+        "modal_body": "Denominación hebrea de los personajes mencionados en Génesis 6:4, descritos en BES 2026 como hombres de gran fuerza y tamaño, en el contexto de los acontecimientos anteriores al Diluvio. Su naturaleza y su relación con los llamados «hijos de Dios» son objeto de diversas interpretaciones.",
+        "ruta": "docs/apendices/animales/nefilim/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 6:4"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 6:4"
+        ],
+        "bajas": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 6:4"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 6:4"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 6:4"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 6:1"
+      ],
+      "computables_sin_retorno": [
+        "Gn 6:4"
+      ],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/olivo",
+      "nombre": "Olivo",
+      "actual": {
+        "source": [
+          "Gn 8:11"
+        ],
+        "master": [
+          "Gn 8:11"
+        ],
+        "modal": [
+          "Gn 8:11"
+        ],
+        "canonical": [
+          "animales/olivo",
+          "animales/olivo"
+        ],
+        "ficha_principal": "animales/olivo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Olivo (zayiṯ)",
+        "transliteracion": "zayiṯ",
+        "referencias": "Gn 8:11; Ex 27:20; 30:22-25; Dt 8:8; Sal 52:8.\nGn 49:20 (nota del editor)",
+        "retornos": [
+          "genesis/6/index.html#gn-8-11",
+          "genesis/47-27/index.html#gn-49-20"
+        ],
+        "relaciones": [
+          "materiales/aceite"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-langgut-garfinkel-2022-fruit-tree-cultivation",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Árbol perenne de la familia de las oleáceas (Oleaceae), conocido por su tronco retorcido y sus hojas alargadas de color verde grisáceo. Sus frutos, las aceitunas, se consumen tras su preparación o se utilizan para obtener aceite de oliva.\n\nEl olivo (Olea europaea) es uno de los cultivos más antiguos e importantes de la región mediterránea. Su aceite ha desempeñado un papel fundamental en la alimentación, la economía y las prácticas religiosas de los pueblos del antiguo Oriente Próximo.",
+        "ruta": "docs/apendices/animales/olivo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 8:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 8:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 8:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 8:11"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 49:20"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 49:20"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/oveja",
+      "nombre": "Oveja",
+      "actual": {
+        "source": [
+          "Gn 4:2",
+          "Gn 4:4",
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:6",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:9",
+          "Gn 29:10",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:19",
+          "Gn 31:38",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:14",
+          "Gn 33:13",
+          "Gn 34:28",
+          "Gn 37:2",
+          "Gn 37:12",
+          "Gn 37:13",
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 50:8"
+        ],
+        "master": [
+          "Gn 4:2",
+          "Gn 4:4",
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:6",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:9",
+          "Gn 29:10",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:19",
+          "Gn 31:38",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:14",
+          "Gn 33:13",
+          "Gn 34:28",
+          "Gn 37:2",
+          "Gn 37:12",
+          "Gn 37:13",
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 50:8"
+        ],
+        "modal": [
+          "Gn 4:2",
+          "Gn 4:4",
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:6",
+          "Gn 29:7",
+          "Gn 29:8",
+          "Gn 29:9",
+          "Gn 29:10",
+          "Gn 30:32",
+          "Gn 30:33",
+          "Gn 30:35",
+          "Gn 31:19",
+          "Gn 31:38",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:14",
+          "Gn 33:13",
+          "Gn 34:28",
+          "Gn 37:2",
+          "Gn 37:12",
+          "Gn 37:13",
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 50:8"
+        ],
+        "canonical": [
+          "animales/oveja",
+          "animales/oveja"
+        ],
+        "ficha_principal": "animales/oveja",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/carnero",
+          "animales/cordero"
+        ],
+        "titulo": "Oveja (ṣōʾn)",
+        "transliteracion": "ṣōʾn",
+        "referencias": "Gn 4:2-4; 13:5; 22:13; 29–31; 30:32; 31:19; 38:12; Ex 12:3-5; Sal 23; Is 53:7; Jn 1:29; 10:11.\nGn 4:2 · Gn 12:16 · Gn 13:5 · Gn 15:9 · Gn 20:14 · Gn 21:27 · Gn 21:28 · Gn 21:29 · Gn 21:30 · Gn 22:7 · Gn 22:8 · Gn 22:13 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (28)\nIsaac · Gn 26:14\nTrabajo · Gn 29:2, Gn 29:3, Gn 29:6, Gn 29:7, Gn 29:8, Gn 29:9, Gn 29:10\nSalario · Gn 30:32, Gn 30:33, Gn 30:35, Gn 31:19, Gn 31:38\nLuchas · Gn 32:5, Gn 32:7, Gn 32:14, Gn 33:13\nHorror · Gn 34:28\nVenta · Gn 37:2, Gn 37:12, Gn 37:13\nJudá · Gn 38:12, Gn 38:13\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nCoda · Gn 50:8\nGn 4:5 (nota del editor)\nGn 1:29 (nota del editor) · Gn 12:5 (nota del editor) · Gn 46:34 (nota del editor)\nGn 4:4 (referencia contextual: rebaño de Abel).",
+        "retornos": [
+          "genesis/4/index.html#gn-4-2",
+          "genesis/12/index.html#gn-12-16",
+          "genesis/12/index.html#gn-13-5",
+          "genesis/15/index.html#gn-15-9",
+          "genesis/20/index.html#gn-20-14",
+          "genesis/20/index.html#gn-21-27",
+          "genesis/20/index.html#gn-21-28",
+          "genesis/20/index.html#gn-21-29",
+          "genesis/20/index.html#gn-21-30",
+          "genesis/20/index.html#gn-22-7",
+          "genesis/20/index.html#gn-22-8",
+          "genesis/20/index.html#gn-22-13",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/25-19/index.html#gn-26-14",
+          "genesis/29/index.html#gn-29-2",
+          "genesis/29/index.html#gn-29-3",
+          "genesis/29/index.html#gn-29-6",
+          "genesis/29/index.html#gn-29-7",
+          "genesis/29/index.html#gn-29-8",
+          "genesis/29/index.html#gn-29-9",
+          "genesis/29/index.html#gn-29-10",
+          "genesis/30-25/index.html#gn-30-32",
+          "genesis/30-25/index.html#gn-30-33",
+          "genesis/30-25/index.html#gn-30-35",
+          "genesis/30-25/index.html#gn-31-19",
+          "genesis/30-25/index.html#gn-31-38",
+          "genesis/32/index.html#gn-32-5",
+          "genesis/32/index.html#gn-32-7",
+          "genesis/32/index.html#gn-32-14",
+          "genesis/32/index.html#gn-33-13",
+          "genesis/33-18/index.html#gn-34-28",
+          "genesis/37/index.html#gn-37-2",
+          "genesis/37/index.html#gn-37-12",
+          "genesis/37/index.html#gn-37-13",
+          "genesis/38/index.html#gn-38-12",
+          "genesis/38/index.html#gn-38-13",
+          "genesis/45-4/index.html#gn-45-10",
+          "genesis/45-4/index.html#gn-46-32",
+          "genesis/45-4/index.html#gn-47-1",
+          "genesis/47-13/index.html#gn-47-17",
+          "genesis/50/index.html#gn-50-8",
+          "genesis/4/index.html#gn-4-5",
+          "genesis/1/index.html#gn-1-29",
+          "genesis/12/index.html#gn-12-5",
+          "genesis/45-4/index.html#gn-46-34",
+          "genesis/4/index.html#gn-4-4"
+        ],
+        "relaciones": [
+          "animales/cordero",
+          "animales/carnero"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-daly-2025-sheep-genomes"
+        ],
+        "modal_body": "Mamífero doméstico de la familia de los bóvidos (Bovidae), criado principalmente por su lana, carne y leche.\n\nLa oveja doméstica (Ovis aries) es un animal gregario que vive en rebaños, lo que facilita su manejo y pastoreo. Su cría constituyó una actividad esencial para las comunidades pastoriles del antiguo Oriente Próximo.",
+        "ruta": "docs/apendices/animales/oveja/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 4:2",
+        "Gn 4:4",
+        "Gn 12:16",
+        "Gn 13:5",
+        "Gn 20:14",
+        "Gn 21:27",
+        "Gn 24:35",
+        "Gn 26:14",
+        "Gn 29:2",
+        "Gn 29:3",
+        "Gn 29:6",
+        "Gn 29:7",
+        "Gn 29:8",
+        "Gn 29:9",
+        "Gn 29:10",
+        "Gn 30:32",
+        "Gn 30:33",
+        "Gn 30:35",
+        "Gn 31:19",
+        "Gn 31:38",
+        "Gn 32:5",
+        "Gn 32:7",
+        "Gn 32:14",
+        "Gn 33:13",
+        "Gn 34:28",
+        "Gn 37:2",
+        "Gn 37:12",
+        "Gn 37:13",
+        "Gn 38:12",
+        "Gn 38:13",
+        "Gn 45:10",
+        "Gn 46:32",
+        "Gn 47:1",
+        "Gn 47:17",
+        "Gn 50:8"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:2",
+            "Gn 4:4",
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:6",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:9",
+            "Gn 29:10",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:19",
+            "Gn 31:38",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:14",
+            "Gn 33:13",
+            "Gn 34:28",
+            "Gn 37:2",
+            "Gn 37:12",
+            "Gn 37:13",
+            "Gn 38:12",
+            "Gn 38:13",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:2",
+            "Gn 4:4",
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:6",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:9",
+            "Gn 29:10",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:19",
+            "Gn 31:38",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:14",
+            "Gn 33:13",
+            "Gn 34:28",
+            "Gn 37:2",
+            "Gn 37:12",
+            "Gn 37:13",
+            "Gn 38:12",
+            "Gn 38:13",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:2",
+            "Gn 4:4",
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:6",
+            "Gn 29:7",
+            "Gn 29:8",
+            "Gn 29:9",
+            "Gn 29:10",
+            "Gn 30:32",
+            "Gn 30:33",
+            "Gn 30:35",
+            "Gn 31:19",
+            "Gn 31:38",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:14",
+            "Gn 33:13",
+            "Gn 34:28",
+            "Gn 37:2",
+            "Gn 37:12",
+            "Gn 37:13",
+            "Gn 38:12",
+            "Gn 38:13",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 15:9",
+        "Gn 21:28",
+        "Gn 21:29",
+        "Gn 21:30",
+        "Gn 22:7",
+        "Gn 22:8",
+        "Gn 22:13",
+        "Gn 4:5",
+        "Gn 1:29",
+        "Gn 12:5",
+        "Gn 46:34"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 1:29",
+        "Gn 12:5",
+        "Gn 4:5",
+        "Gn 46:34"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/paloma",
+      "nombre": "Paloma",
+      "actual": {
+        "source": [
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:10",
+          "Gn 8:11",
+          "Gn 8:12"
+        ],
+        "master": [
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:10",
+          "Gn 8:11",
+          "Gn 8:12"
+        ],
+        "modal": [
+          "Gn 8:8",
+          "Gn 8:9",
+          "Gn 8:10",
+          "Gn 8:11",
+          "Gn 8:12"
+        ],
+        "canonical": [
+          "animales/paloma",
+          "animales/paloma"
+        ],
+        "ficha_principal": "animales/paloma",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/palomino"
+        ],
+        "titulo": "Paloma (yônāh)",
+        "transliteracion": "yônāh",
+        "referencias": "Gn 8:8-12; 15:9; Dt 32:11; Lv 5:7; 12:8; Cant 1:15; Is 38:14; Mt 3:16.\nGn 8:8 · Gn 8:9 · Gn 8:10 · Gn 8:11 · Gn 8:12",
+        "retornos": [
+          "genesis/6/index.html#gn-8-8",
+          "genesis/15/index.html#gn-15-9",
+          "genesis/6/index.html#gn-8-9",
+          "genesis/6/index.html#gn-8-10",
+          "genesis/6/index.html#gn-8-11",
+          "genesis/6/index.html#gn-8-12"
+        ],
+        "relaciones": [
+          "animales/palomino",
+          "animales/tortola",
+          "objetos/arca-de-noe"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-cornell-rock-pigeon"
+        ],
+        "modal_body": "Ave de la familia de los colúmbidos (Columbidae), caracterizada por su cuerpo robusto, cabeza pequeña y plumaje suave, de tonalidades que pueden variar desde el blanco y el gris hasta colores más oscuros.\n\nLas palomas están ampliamente distribuidas por el antiguo Oriente Próximo, donde han convivido durante milenios con las poblaciones humanas.",
+        "ruta": "docs/apendices/animales/paloma/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 8:8",
+        "Gn 8:9",
+        "Gn 8:10",
+        "Gn 8:11",
+        "Gn 8:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:10",
+            "Gn 8:11",
+            "Gn 8:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:10",
+            "Gn 8:11",
+            "Gn 8:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 8:8",
+            "Gn 8:9",
+            "Gn 8:10",
+            "Gn 8:11",
+            "Gn 8:12"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 15:9"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 15:9"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/palomino",
+      "nombre": "Pichón",
+      "actual": {
+        "source": [
+          "Gn 15:9"
+        ],
+        "master": [
+          "Gn 15:9"
+        ],
+        "modal": [
+          "Gn 15:9"
+        ],
+        "canonical": [
+          "animales/palomino",
+          "animales/palomino"
+        ],
+        "ficha_principal": "animales/paloma",
+        "remision": {
+          "name": "Paloma",
+          "canonical": "animales/paloma"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Pichón (gôzāl, ben-yônāh)",
+        "transliteracion": "gôzāl, ben-yônāh",
+        "referencias": "Gn 15:9; Dt 32:11; Lv 1:14.",
+        "retornos": [
+          "genesis/15/index.html#gn-15-9"
+        ],
+        "relaciones": [
+          "animales/paloma"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Cría de ave; en Génesis 15:9 se traduce como pichón el hebreo gôzāl (גּוֹזָל), voz que no designa exclusivamente a las crías de paloma. En las ofrendas levíticas aparece la expresión ben-yônāh (בֶּן־יוֹנָה), literalmente «hijo de paloma», habitualmente en plural (Brown et al., 1906).\n\nVer Paloma.",
+        "ruta": "docs/apendices/animales/palomino/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:9"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:9"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:9"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:9"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/querubin",
+      "nombre": "Querubín",
+      "actual": {
+        "source": [
+          "Gn 3:24"
+        ],
+        "master": [
+          "Gn 3:24"
+        ],
+        "modal": [
+          "Gn 3:24"
+        ],
+        "canonical": [
+          "animales/querubin",
+          "animales/querubin"
+        ],
+        "ficha_principal": "animales/querubin",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Querubín (kərûḇ)",
+        "transliteracion": "kərûḇ",
+        "referencias": "Gn 3:24; Ex 25:18-22; 1 S 4:4; 1 R 6:23-29; 2 S 22:11; Sal 18:10; 99:1; Is 37:16; Ez 1:5-11; 10:14-22.",
+        "retornos": [
+          "genesis/2/index.html#gn-3-24"
+        ],
+        "relaciones": [
+          "animales/arbol-de-la-vida",
+          "animales/angeles",
+          "objetos/espada-encendida"
+        ],
+        "bibliografia": [
+          "bib-carlill-2014-cherubim-seraphim"
+        ],
+        "modal_body": "Criatura celestial vinculada a la presencia y la gloria de Dios, mencionada en distintos pasajes del Antiguo Testamento.\n\nLos querubines aparecen desempeñando funciones de protección y custodia de espacios sagrados, así como asociados al trono divino. Su naturaleza exacta y su apariencia física no pueden establecerse con certeza a partir de los textos bíblicos.",
+        "ruta": "docs/apendices/animales/querubin/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 3:24"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:24"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:24"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:24"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/ganado-bovino",
+      "nombre": "Ganado Bovino",
+      "actual": {
+        "source": [
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 18:7",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 49:6",
+          "Gn 50:8"
+        ],
+        "master": [
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 18:7",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 49:6",
+          "Gn 50:8"
+        ],
+        "modal": [
+          "Gn 12:16",
+          "Gn 13:5",
+          "Gn 18:7",
+          "Gn 20:14",
+          "Gn 21:27",
+          "Gn 24:35",
+          "Gn 26:14",
+          "Gn 32:5",
+          "Gn 32:7",
+          "Gn 32:15",
+          "Gn 34:28",
+          "Gn 45:10",
+          "Gn 46:32",
+          "Gn 47:1",
+          "Gn 47:17",
+          "Gn 49:6",
+          "Gn 50:8"
+        ],
+        "canonical": [
+          "animales/ganado-bovino",
+          "animales/ganado-bovino"
+        ],
+        "ficha_principal": "animales/ganado-bovino",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/becerro",
+          "animales/vaca"
+        ],
+        "titulo": "Ganado Bovino (bāqār)",
+        "transliteracion": "bāqār",
+        "referencias": "Gn 12:16; 15:9; 18:7-8; 21:27; 32:5; 41:2-4, 26-27; 47:17; Dt 25:4; Ex 29:10-14; 32:4; Lv 1:3; 1 R 12:28-30.\nGn 15:9 · Gn 18:7 · Gn 18:8\nGn 13:5 · Gn 20:14 · Gn 24:35\nReferencias enlazadas en Génesis 25–50 (11)\nIsaac · Gn 26:14\nLuchas · Gn 32:5, Gn 32:7, Gn 32:15\nHorror · Gn 34:28\nReencuentro · Gn 45:10, Gn 46:32, Gn 47:1\nQuinto · Gn 47:17\nTestamento · Gn 49:6\nCoda · Gn 50:8",
+        "retornos": [
+          "genesis/12/index.html#gn-12-16",
+          "genesis/20/index.html#gn-21-27",
+          "genesis/32/index.html#gn-32-5",
+          "genesis/39/index.html#gn-41-2",
+          "genesis/39/index.html#gn-41-26",
+          "genesis/47-13/index.html#gn-47-17",
+          "genesis/15/index.html#gn-15-9",
+          "genesis/18/index.html#gn-18-7",
+          "genesis/18/index.html#gn-18-8",
+          "genesis/12/index.html#gn-13-5",
+          "genesis/20/index.html#gn-20-14",
+          "genesis/24/index.html#gn-24-35",
+          "genesis/25-19/index.html#gn-26-14",
+          "genesis/32/index.html#gn-32-7",
+          "genesis/32/index.html#gn-32-15",
+          "genesis/33-18/index.html#gn-34-28",
+          "genesis/45-4/index.html#gn-45-10",
+          "genesis/45-4/index.html#gn-46-32",
+          "genesis/45-4/index.html#gn-47-1",
+          "genesis/47-27/index.html#gn-49-6",
+          "genesis/50/index.html#gn-50-8"
+        ],
+        "relaciones": [
+          "animales/vaca",
+          "animales/becerro"
+        ],
+        "bibliografia": [
+          "bib-bollongino-2012-taurine-cattle",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Conjunto de bovinos domésticos del género Bos, que incluye vacas, toros, bueyes y terneros.\n\nEl ganado bovino fue fundamental para la vida económica y agrícola del antiguo Oriente Próximo. Proporcionaba leche, carne y cuero, además de utilizarse para transportar cargas y realizar trabajos agrícolas.\n\nLa posesión de grandes rebaños constituía una importante fuente de riqueza y estabilidad para las familias y comunidades.",
+        "ruta": "docs/apendices/animales/ganado-bovino/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 12:16",
+        "Gn 13:5",
+        "Gn 18:7",
+        "Gn 20:14",
+        "Gn 21:27",
+        "Gn 24:35",
+        "Gn 26:14",
+        "Gn 32:5",
+        "Gn 32:7",
+        "Gn 32:15",
+        "Gn 34:28",
+        "Gn 45:10",
+        "Gn 46:32",
+        "Gn 47:1",
+        "Gn 47:17",
+        "Gn 50:8"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": [
+          "Gn 49:6"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 18:7",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 18:7",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 12:16",
+            "Gn 13:5",
+            "Gn 18:7",
+            "Gn 20:14",
+            "Gn 21:27",
+            "Gn 24:35",
+            "Gn 26:14",
+            "Gn 32:5",
+            "Gn 32:7",
+            "Gn 32:15",
+            "Gn 34:28",
+            "Gn 45:10",
+            "Gn 46:32",
+            "Gn 47:1",
+            "Gn 47:17",
+            "Gn 50:8"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 41:2",
+        "Gn 41:26",
+        "Gn 15:9",
+        "Gn 18:8",
+        "Gn 49:6"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 49:6"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/serpiente",
+      "nombre": "Serpiente",
+      "actual": {
+        "source": [
+          "Gn 3:1",
+          "Gn 3:2",
+          "Gn 3:4",
+          "Gn 3:13",
+          "Gn 3:14"
+        ],
+        "master": [
+          "Gn 3:1",
+          "Gn 3:2",
+          "Gn 3:4",
+          "Gn 3:13",
+          "Gn 3:14"
+        ],
+        "modal": [
+          "Gn 3:1",
+          "Gn 3:2",
+          "Gn 3:4",
+          "Gn 3:13",
+          "Gn 3:14"
+        ],
+        "canonical": [
+          "animales/serpiente",
+          "animales/serpiente"
+        ],
+        "ficha_principal": "animales/serpiente",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Serpiente (ser sobrenatural)",
+        "transliteracion": "",
+        "referencias": "Gn 3:1-15; 2 Co 11:3; Ap 12:9; 20:2.\nGn 3:1 · Gn 3:2 · Gn 3:4 · Gn 3:13 · Gn 3:14",
+        "retornos": [
+          "genesis/2/index.html#gn-3-1",
+          "genesis/2/index.html#gn-3-2",
+          "genesis/2/index.html#gn-3-4",
+          "genesis/2/index.html#gn-3-13",
+          "genesis/2/index.html#gn-3-14"
+        ],
+        "relaciones": [
+          "animales/arbol-de-la-ciencia-del-bien-y-del-mal",
+          "animales/serpiente-natural"
+        ],
+        "bibliografia": [
+          "bib-day-j-2013-69"
+        ],
+        "modal_body": "Personaje que interviene en el relato de la Caída de Adán y Eva, presentado en Génesis 3:1 como el más astuto de los animales del campo creados por Dios.\n\nAunque el texto lo denomina «serpiente», posee características extraordinarias, especialmente la capacidad de hablar, razonar y mantener una conversación con los seres humanos.",
+        "ruta": "docs/apendices/animales/serpiente/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 3:1",
+        "Gn 3:2",
+        "Gn 3:4",
+        "Gn 3:13",
+        "Gn 3:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:1",
+            "Gn 3:2",
+            "Gn 3:4",
+            "Gn 3:13",
+            "Gn 3:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:1",
+            "Gn 3:2",
+            "Gn 3:4",
+            "Gn 3:13",
+            "Gn 3:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:1",
+            "Gn 3:2",
+            "Gn 3:4",
+            "Gn 3:13",
+            "Gn 3:14"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/tortola",
+      "nombre": "Tórtola",
+      "actual": {
+        "source": [
+          "Gn 15:9"
+        ],
+        "master": [
+          "Gn 15:9"
+        ],
+        "modal": [
+          "Gn 15:9"
+        ],
+        "canonical": [
+          "animales/tortola",
+          "animales/tortola"
+        ],
+        "ficha_principal": "animales/tortola",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Tórtola (tôr)",
+        "transliteracion": "tôr",
+        "referencias": "Gn 15:9; Lv 1:14; 5:7; 12:8; Cant 2:12; Jer 8:7; Lc 2:24.\nGn 15:9",
+        "retornos": [
+          "genesis/15/index.html#gn-15-9"
+        ],
+        "relaciones": [
+          "animales/paloma"
+        ],
+        "bibliografia": [
+          "bib-birdlife-2019-streptopelia-turtur",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Ave de tamaño pequeño a mediano de la familia de los colúmbidos (Columbidae), común en el antiguo Oriente Próximo y habitante de áreas boscosas y campos abiertos.",
+        "ruta": "docs/apendices/animales/tortola/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:9"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:9"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:9"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:9"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/vaca",
+      "nombre": "Vaca",
+      "actual": {
+        "source": [
+          "Gn 32:15",
+          "Gn 33:13",
+          "Gn 41:2",
+          "Gn 41:3",
+          "Gn 41:4",
+          "Gn 41:18",
+          "Gn 41:19",
+          "Gn 41:20",
+          "Gn 41:26",
+          "Gn 41:27"
+        ],
+        "master": [
+          "Gn 32:15",
+          "Gn 33:13",
+          "Gn 41:2",
+          "Gn 41:3",
+          "Gn 41:4",
+          "Gn 41:18",
+          "Gn 41:19",
+          "Gn 41:20",
+          "Gn 41:26",
+          "Gn 41:27"
+        ],
+        "modal": [
+          "Gn 32:15",
+          "Gn 33:13",
+          "Gn 41:2",
+          "Gn 41:3",
+          "Gn 41:4",
+          "Gn 41:18",
+          "Gn 41:19",
+          "Gn 41:20",
+          "Gn 41:26",
+          "Gn 41:27"
+        ],
+        "canonical": [
+          "animales/vaca",
+          "animales/vaca"
+        ],
+        "ficha_principal": "animales/ganado-bovino",
+        "remision": {
+          "name": "Ganado Bovino",
+          "canonical": "animales/ganado-bovino"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Vaca (pārāh)",
+        "transliteracion": "pārāh",
+        "referencias": "Referencias enlazadas en Génesis 25–50 (10)\nLuchas · Gn 32:15, Gn 33:13\nSueños · Gn 41:2, Gn 41:3, Gn 41:4, Gn 41:18, Gn 41:19, Gn 41:20, Gn 41:26, Gn 41:27",
+        "retornos": [
+          "genesis/32/index.html#gn-32-15",
+          "genesis/32/index.html#gn-33-13",
+          "genesis/39/index.html#gn-41-2",
+          "genesis/39/index.html#gn-41-3",
+          "genesis/39/index.html#gn-41-4",
+          "genesis/39/index.html#gn-41-18",
+          "genesis/39/index.html#gn-41-19",
+          "genesis/39/index.html#gn-41-20",
+          "genesis/39/index.html#gn-41-26",
+          "genesis/39/index.html#gn-41-27"
+        ],
+        "relaciones": [
+          "animales/ganado-bovino"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Hembra adulta del ganado bovino. El hebreo pārāh (פָּרָה) designa a la vaca, como las del sueño del faraón (Gn 41:2–4) (Brown et al., 1906).\n\nVer Ganado Bovino.",
+        "ruta": "docs/apendices/animales/vaca/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 32:15",
+        "Gn 33:13",
+        "Gn 41:2",
+        "Gn 41:3",
+        "Gn 41:4",
+        "Gn 41:18",
+        "Gn 41:19",
+        "Gn 41:20",
+        "Gn 41:26",
+        "Gn 41:27"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 32:15",
+            "Gn 33:13",
+            "Gn 41:2",
+            "Gn 41:3",
+            "Gn 41:4",
+            "Gn 41:18",
+            "Gn 41:19",
+            "Gn 41:20",
+            "Gn 41:26",
+            "Gn 41:27"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 32:15",
+            "Gn 33:13",
+            "Gn 41:2",
+            "Gn 41:3",
+            "Gn 41:4",
+            "Gn 41:18",
+            "Gn 41:19",
+            "Gn 41:20",
+            "Gn 41:26",
+            "Gn 41:27"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 32:15",
+            "Gn 33:13",
+            "Gn 41:2",
+            "Gn 41:3",
+            "Gn 41:4",
+            "Gn 41:18",
+            "Gn 41:19",
+            "Gn 41:20",
+            "Gn 41:26",
+            "Gn 41:27"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/vid",
+      "nombre": "Vid",
+      "actual": {
+        "source": [
+          "Gn 40:9",
+          "Gn 40:10",
+          "Gn 40:11",
+          "Gn 49:11"
+        ],
+        "master": [
+          "Gn 40:9",
+          "Gn 40:10",
+          "Gn 40:11",
+          "Gn 49:11"
+        ],
+        "modal": [
+          "Gn 40:9",
+          "Gn 40:10",
+          "Gn 40:11",
+          "Gn 49:11"
+        ],
+        "canonical": [
+          "animales/vid",
+          "animales/vid"
+        ],
+        "ficha_principal": "animales/vid",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/vina"
+        ],
+        "titulo": "Vid (gefen)",
+        "transliteracion": "gefen",
+        "referencias": "Gn 9:20-21; 40:9-11; 49:11-12; Nm 13:23; Dt 8:8; Is 5:1-7; Jn 15:1-8.\nGn 9:20\nReferencias enlazadas en Génesis 25–50 (4)\nSueños · Gn 40:9, Gn 40:10, Gn 40:11\nTestamento · Gn 49:11",
+        "retornos": [
+          "genesis/6/index.html#gn-9-20",
+          "genesis/39/index.html#gn-40-9",
+          "genesis/39/index.html#gn-40-10",
+          "genesis/39/index.html#gn-40-11",
+          "genesis/47-27/index.html#gn-49-11"
+        ],
+        "relaciones": [
+          "animales/vina",
+          "materiales/vino"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-dong-2023-grapevine-domestications",
+          "bib-mcgovern-2017-neolithic-wine-georgia",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Planta trepadora y leñosa del género Vitis, cultivada por sus frutos, las uvas, que se utilizan para el consumo fresco, la elaboración de vino y otros productos alimenticios.\n\nLa vid posee tallos leñosos, hojas grandes y lobuladas, y frutos agrupados en racimos. Junto con el olivo, constituye uno de los cultivos fundamentales de la cultura mediterránea.\n\nLa producción y comercialización del vino han tenido una enorme importancia económica y cultural desde la Antigüedad.",
+        "ruta": "docs/apendices/animales/vid/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 40:9",
+        "Gn 40:10",
+        "Gn 49:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": [
+          "Gn 40:11"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 40:9",
+            "Gn 40:10",
+            "Gn 49:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 40:9",
+            "Gn 40:10",
+            "Gn 49:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 40:9",
+            "Gn 40:10",
+            "Gn 49:11"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 9:20",
+        "Gn 40:11"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 40:11"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/vina",
+      "nombre": "Viña",
+      "actual": {
+        "source": [
+          "Gn 9:20"
+        ],
+        "master": [
+          "Gn 9:20"
+        ],
+        "modal": [
+          "Gn 9:20"
+        ],
+        "canonical": [
+          "animales/vina",
+          "animales/vina"
+        ],
+        "ficha_principal": "animales/vid",
+        "remision": {
+          "name": "Vid",
+          "canonical": "animales/vid"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Viña (kerem)",
+        "transliteracion": "kerem",
+        "referencias": "Gn 9:20.",
+        "retornos": [
+          "genesis/6/index.html#gn-9-20"
+        ],
+        "relaciones": [
+          "animales/vid"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Terreno dedicado al cultivo de vides. El término hebreo kerem (כֶּרֶם) designa habitualmente un viñedo (Brown et al., 1906). En Génesis 9:20 se emplea para describir la plantación realizada por Noé después del Diluvio.\n\nVer Vid.",
+        "ruta": "docs/apendices/animales/vina/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 9:20"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 9:20"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 9:20"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 9:20"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/aves-de-rapina",
+      "nombre": "Aves de rapiña",
+      "actual": {
+        "source": [
+          "Gn 15:11"
+        ],
+        "master": [
+          "Gn 15:11"
+        ],
+        "modal": [
+          "Gn 15:11"
+        ],
+        "canonical": [
+          "animales/aves-de-rapina",
+          "animales/aves-de-rapina"
+        ],
+        "ficha_principal": "animales/aves-de-rapina",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Aves de rapiña (ʿayiṭ)",
+        "transliteracion": "ʿayiṭ",
+        "referencias": "Gn 15:11; Ex 19:4; Lv 11:13-19; Dt 14:12-18; Job 39:26-30; Mt 24:28.\nGn 40:19 (referencia contextual: aves que comen cadáveres; especie indeterminada).",
+        "retornos": [
+          "genesis/15/index.html#gn-15-11",
+          "genesis/39/index.html#gn-40-19"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Grupo de aves carnívoras adaptadas para capturar presas o alimentarse de carroña. Muchas poseen picos curvados y garras poderosas.\n\nEntre ellas se encuentran águilas, halcones, buitres y búhos, aunque estos animales pertenecen a diferentes grupos zoológicos.\n\nLas aves de rapiña habitan una gran variedad de ambientes, desde regiones montañosas y boscosas hasta llanuras y desiertos.",
+        "ruta": "docs/apendices/animales/aves-de-rapina/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 15:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 15:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 15:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 15:11"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 40:19"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/angel-de-jehova",
+      "nombre": "Ángel de Jehová",
+      "actual": {
+        "source": [
+          "Gn 16:7",
+          "Gn 16:9",
+          "Gn 16:10",
+          "Gn 16:11",
+          "Gn 21:17",
+          "Gn 22:11",
+          "Gn 22:12",
+          "Gn 22:15",
+          "Gn 31:11",
+          "Gn 48:16"
+        ],
+        "master": [
+          "Gn 16:7",
+          "Gn 16:9",
+          "Gn 16:10",
+          "Gn 16:11",
+          "Gn 21:17",
+          "Gn 22:11",
+          "Gn 22:12",
+          "Gn 22:15",
+          "Gn 31:11",
+          "Gn 48:16"
+        ],
+        "modal": [
+          "Gn 16:7",
+          "Gn 16:9",
+          "Gn 16:10",
+          "Gn 16:11",
+          "Gn 21:17",
+          "Gn 22:11",
+          "Gn 22:12",
+          "Gn 22:15",
+          "Gn 31:11",
+          "Gn 48:16"
+        ],
+        "canonical": [
+          "animales/angel-de-jehova",
+          "animales/angel-de-jehova"
+        ],
+        "ficha_principal": "animales/angel-de-jehova",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Ángel de Jehová (malʾaḵ YHWH)",
+        "transliteracion": "malʾaḵ YHWH",
+        "referencias": "Gn 16:7-13; 21:17-18; 22:11-18; 31:11-13; Ex 3:2-6; Jue 6:11-24; 13:3-22; 2 S 24:16; Zac 3:1-7.\nGn 16:7 · Gn 16:9 · Gn 16:10 · Gn 16:11 · Gn 21:17 · Gn 22:11 · Gn 22:12 · Gn 22:15\nReferencias enlazadas en Génesis 25–50 (2)\nSalario · Gn 31:11\nTestamento · Gn 48:16\nGn 18:2 (nota del editor)",
+        "retornos": [
+          "genesis/16/index.html#gn-16-7",
+          "genesis/30-25/index.html#gn-31-11",
+          "genesis/16/index.html#gn-16-9",
+          "genesis/16/index.html#gn-16-10",
+          "genesis/16/index.html#gn-16-11",
+          "genesis/20/index.html#gn-21-17",
+          "genesis/20/index.html#gn-22-11",
+          "genesis/20/index.html#gn-22-12",
+          "genesis/20/index.html#gn-22-15",
+          "genesis/47-27/index.html#gn-48-16",
+          "genesis/18/index.html#gn-18-2"
+        ],
+        "relaciones": [
+          "animales/angeles"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-hundley-2016-of-god-and-angels"
+        ],
+        "modal_body": "Figura celestial mencionada en numerosos pasajes del Antiguo Testamento, que interviene como mensajero o representante de Dios.\n\nSu identidad es objeto de debate debido a que, en algunas de sus apariciones, habla en primera persona con la autoridad de Jehová y el relato parece identificarlo con Dios mismo. En otros pasajes actúa claramente como un enviado que transmite la voluntad divina.",
+        "ruta": "docs/apendices/animales/angel-de-jehova/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 16:7",
+        "Gn 16:9",
+        "Gn 16:10",
+        "Gn 16:11",
+        "Gn 21:17",
+        "Gn 22:11",
+        "Gn 22:12",
+        "Gn 22:15",
+        "Gn 31:11",
+        "Gn 48:16"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 16:7",
+            "Gn 16:9",
+            "Gn 16:10",
+            "Gn 16:11",
+            "Gn 21:17",
+            "Gn 22:11",
+            "Gn 22:12",
+            "Gn 22:15",
+            "Gn 31:11",
+            "Gn 48:16"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 16:7",
+            "Gn 16:9",
+            "Gn 16:10",
+            "Gn 16:11",
+            "Gn 21:17",
+            "Gn 22:11",
+            "Gn 22:12",
+            "Gn 22:15",
+            "Gn 31:11",
+            "Gn 48:16"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 16:7",
+            "Gn 16:9",
+            "Gn 16:10",
+            "Gn 16:11",
+            "Gn 21:17",
+            "Gn 22:11",
+            "Gn 22:12",
+            "Gn 22:15",
+            "Gn 31:11",
+            "Gn 48:16"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 18:2"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 16:13",
+        "Gn 18:2"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/angeles",
+      "nombre": "Ángeles",
+      "actual": {
+        "source": [
+          "Gn 19:1",
+          "Gn 19:15",
+          "Gn 24:7",
+          "Gn 24:40",
+          "Gn 28:12",
+          "Gn 32:1"
+        ],
+        "master": [
+          "Gn 19:1",
+          "Gn 19:15",
+          "Gn 24:7",
+          "Gn 24:40",
+          "Gn 28:12",
+          "Gn 32:1"
+        ],
+        "modal": [
+          "Gn 19:1",
+          "Gn 19:15",
+          "Gn 24:7",
+          "Gn 24:40",
+          "Gn 28:12",
+          "Gn 32:1"
+        ],
+        "canonical": [
+          "animales/angeles",
+          "animales/angeles"
+        ],
+        "ficha_principal": "animales/angeles",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Ángeles (malʾāḵîm)",
+        "transliteracion": "malʾāḵîm",
+        "referencias": "Gn 19:1-22; 24:7, 40; 28:12-15; 32:1-2; Sal 91:11-12; 148:2; Is 6:2-7; 14:12; 2 R 19:35; Lc 1:26-38; 2:8-14; Hch 12:7-11; Col 2:18; 1 Ts 4:16; Heb 1:14; 2 P 2:4; Jud 6, 9; Ap 7:11-12; 8:6-13; 12:4-9; 19:10; 22:8-9.\nGn 19:1 · Gn 19:15 · Gn 24:7 · Gn 24:40\nReferencias enlazadas en Génesis 25–50 (2)\nPiedra · Gn 28:12\nLuchas · Gn 32:1\nGn 6:2 (nota del editor) · Gn 18:2 (nota del editor) · Gn 19:21 (nota del editor) · Gn 32:2 (nota del editor)\nGn 32:24 (nota del editor)",
+        "retornos": [
+          "genesis/18/index.html#gn-19-1",
+          "genesis/18/index.html#gn-19-15",
+          "genesis/24/index.html#gn-24-7",
+          "genesis/24/index.html#gn-24-40",
+          "genesis/27-41/index.html#gn-28-12",
+          "genesis/32/index.html#gn-32-1",
+          "genesis/6/index.html#gn-6-2",
+          "genesis/18/index.html#gn-18-2",
+          "genesis/18/index.html#gn-19-21",
+          "genesis/32/index.html#gn-32-2",
+          "genesis/32/index.html#gn-32-24"
+        ],
+        "relaciones": [
+          "animales/angel-de-jehova",
+          "animales/querubin"
+        ],
+        "bibliografia": [
+          "bib-angel-walsh-2019-angels",
+          "bib-hundley-2016-of-god-and-angels"
+        ],
+        "modal_body": "Seres celestiales creados por Dios que actúan como mensajeros, servidores y ejecutores de su voluntad.\n\nLa Biblia los presenta como criaturas dotadas de inteligencia y poder, capaces de comunicarse con los seres humanos e intervenir en determinados acontecimientos por mandato divino. Hebreos 1:14 los describe como espíritus ministradores enviados para servir a quienes heredarán la salvación.\n\nAunque su naturaleza es espiritual, en algunos relatos adoptan una apariencia humana, de manera que quienes los reciben no siempre reconocen inmediatamente su identidad.",
+        "ruta": "docs/apendices/animales/angeles/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 19:1",
+        "Gn 19:15",
+        "Gn 24:7",
+        "Gn 24:40",
+        "Gn 28:12",
+        "Gn 32:1"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 19:1",
+            "Gn 19:15",
+            "Gn 24:7",
+            "Gn 24:40",
+            "Gn 28:12",
+            "Gn 32:1"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 19:1",
+            "Gn 19:15",
+            "Gn 24:7",
+            "Gn 24:40",
+            "Gn 28:12",
+            "Gn 32:1"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 19:1",
+            "Gn 19:15",
+            "Gn 24:7",
+            "Gn 24:40",
+            "Gn 28:12",
+            "Gn 32:1"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 6:2",
+        "Gn 18:2",
+        "Gn 19:21",
+        "Gn 32:2",
+        "Gn 32:24"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 18:2",
+        "Gn 19:21",
+        "Gn 32:2",
+        "Gn 32:24",
+        "Gn 6:2"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/tamarisco",
+      "nombre": "Tamarisco",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/tamarisco",
+          "animales/tamarisco"
+        ],
+        "ficha_principal": "animales/tamarisco",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Tamarisco (ʾēšel)",
+        "transliteracion": "ʾēšel",
+        "referencias": "Gn 21:33.",
+        "retornos": [
+          "genesis/20/index.html#gn-21-33"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-fao-ecocrop-tamarix-aphylla",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-musselman-2012-a-dictionary-of-bible-plants",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online"
+        ],
+        "modal_body": "Árbol del género Tamarix, común en regiones áridas y semidesérticas.",
+        "ruta": "docs/apendices/animales/tamarisco/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 21:33"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 21:33"
+        ],
+        "bajas": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 21:33"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 21:33"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 21:33"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/matorral",
+      "nombre": "Matorral",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/matorral",
+          "animales/matorral"
+        ],
+        "ficha_principal": "animales/zarzal",
+        "remision": {
+          "name": "Arbustos",
+          "canonical": "animales/zarzal"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Matorral (səḇaḵ)",
+        "transliteracion": "səḇaḵ",
+        "referencias": "Gn 22:13.",
+        "retornos": [
+          "genesis/20/index.html#gn-22-13"
+        ],
+        "relaciones": [
+          "animales/zarzal"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Formación de vegetación arbustiva que puede presentar ramas densamente entrelazadas. El término hebreo empleado en Génesis 22:13 describe una espesura, sin identificar una especie botánica concreta (Brown et al., 1906).\n\nVer Arbustos.",
+        "ruta": "docs/apendices/animales/matorral/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": []
+        },
+        "master": {
+          "menciones_registradas": []
+        },
+        "modal": {
+          "mentions": []
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 22:13"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/zarzal",
+      "nombre": "Arbustos",
+      "actual": {
+        "source": [
+          "Gn 21:15",
+          "Gn 22:13"
+        ],
+        "master": [
+          "Gn 21:15",
+          "Gn 22:13"
+        ],
+        "modal": [
+          "Gn 21:15",
+          "Gn 22:13"
+        ],
+        "canonical": [
+          "animales/zarzal",
+          "animales/zarzal"
+        ],
+        "ficha_principal": "animales/zarzal",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/matorral"
+        ],
+        "titulo": "Arbustos (səḇaḵ, śîaḥ)",
+        "transliteracion": "səḇaḵ, śîaḥ",
+        "referencias": "Gn 2:5; 21:15; Gn 22:13; Job 30:4,7; Is 9:18; 10:34.",
+        "retornos": [
+          "genesis/2/index.html#gn-2-5",
+          "genesis/20/index.html#gn-21-15",
+          "genesis/20/index.html#gn-22-13"
+        ],
+        "relaciones": [
+          "animales/matorral"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Denominación de plantas leñosas generalmente ramificadas desde la base, así como de conjuntos densos de arbustos, ramas o vegetación leñosa entrelazada. Los términos bíblicos no identifican una especie vegetal concreta.",
+        "ruta": "docs/apendices/animales/zarzal/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 21:15",
+        "Gn 22:13"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 21:15",
+            "Gn 22:13"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 21:15",
+            "Gn 22:13"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 21:15",
+            "Gn 22:13"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 2:5"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 2:5"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/serpiente-natural",
+      "nombre": "Serpiente",
+      "actual": {
+        "source": [
+          "Gn 49:17"
+        ],
+        "master": [
+          "Gn 49:17"
+        ],
+        "modal": [
+          "Gn 49:17"
+        ],
+        "canonical": [
+          "animales/serpiente-natural",
+          "animales/serpiente-natural"
+        ],
+        "ficha_principal": "animales/serpiente-natural",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Serpiente (nāḥāš)",
+        "transliteracion": "nāḥāš",
+        "referencias": "Gn 1:24; 49:17; Ex 4:3; Nm 21:4-9; 2 R 18:4; Pr 30:19; Is 11:8; Am 5:19; Mt 10:16; Jn 3:14-15.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:17\nGn 3:15 (nota del editor)",
+        "retornos": [
+          "genesis/1/index.html#gn-1-24",
+          "genesis/47-27/index.html#gn-49-17",
+          "genesis/2/index.html#gn-3-15"
+        ],
+        "relaciones": [
+          "animales/serpiente"
+        ],
+        "bibliografia": [
+          "bib-biton-2021-snake-human-interactions",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-ryken-l-wilhoit-1998-71"
+        ],
+        "modal_body": "Reptil del suborden Serpentes, caracterizado por su cuerpo alargado, ausencia de extremidades y desplazamiento mediante movimientos ondulatorios.\n\nLas serpientes habitan numerosos ambientes, desde bosques y praderas hasta desiertos y regiones montañosas. En el antiguo Oriente Próximo existían distintas especies, tanto venenosas como inofensivas.",
+        "ruta": "docs/apendices/animales/serpiente-natural/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 49:17"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 49:17"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 49:17"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 49:17"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 1:24",
+        "Gn 3:15"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 3:15"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/lentejas",
+      "nombre": "Lentejas",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/lentejas",
+          "animales/lentejas"
+        ],
+        "ficha_principal": "animales/lentejas",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Lentejas (ʿădāšîm)",
+        "transliteracion": "ʿădāšîm",
+        "referencias": "Gn 25:29-34; 2 S 17:28; 23:11; Ez 4:9.",
+        "retornos": [
+          "genesis/25-19/index.html#gn-25-29"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-weiss-zohary-2011-founder-crops"
+        ],
+        "modal_body": "Semillas comestibles de una planta leguminosa anual, cultivada desde la Antigüedad en el Oriente Próximo. Su riqueza alimentaria, facilidad de almacenamiento y preparación las convirtieron en un alimento habitual de las comunidades agrícolas y pastoriles.",
+        "ruta": "docs/apendices/animales/lentejas/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 25:34"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 25:34"
+        ],
+        "bajas": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 25:34"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 25:34"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 25:34"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 25:29"
+      ],
+      "computables_sin_retorno": [
+        "Gn 25:34"
+      ],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/onagro",
+      "nombre": "Onagro",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "animales/onagro",
+          "animales/onagro"
+        ],
+        "ficha_principal": "animales/onagro",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/asno-montes"
+        ],
+        "titulo": "Onagro (pereʾ)",
+        "transliteracion": "pereʾ",
+        "referencias": "Gn 16:12; Job 39:5-8; Sal 104:11; Jer 2:24; 14:6.",
+        "retornos": [
+          "genesis/16/index.html#gn-16-12"
+        ],
+        "relaciones": [
+          "animales/asno",
+          "animales/asno-montes"
+        ],
+        "bibliografia": [
+          "bib-bennett-2022-kungas",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Équido salvaje de las regiones áridas y esteparias del antiguo Oriente Próximo, semejante al asno doméstico, pero de comportamiento y origen zoológico distintos.\n\nSe caracteriza por su resistencia a ambientes secos, su rapidez y su vida en espacios abiertos.",
+        "ruta": "docs/apendices/animales/onagro/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 16:12"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 16:12"
+        ],
+        "bajas": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 16:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 16:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 16:12"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [
+        "Gn 16:12"
+      ],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/asno-montes",
+      "nombre": "Asno montés",
+      "actual": {
+        "source": [
+          "Gn 16:12"
+        ],
+        "master": [
+          "Gn 16:12"
+        ],
+        "modal": [
+          "Gn 16:12"
+        ],
+        "canonical": [
+          "animales/asno-montes",
+          "animales/asno-montes"
+        ],
+        "ficha_principal": "animales/onagro",
+        "remision": {
+          "name": "Onagro",
+          "canonical": "animales/onagro"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Asno montés (pereʾ)",
+        "transliteracion": "pereʾ",
+        "referencias": "Gn 16:12.",
+        "retornos": [
+          "genesis/16/index.html#gn-16-12"
+        ],
+        "relaciones": [
+          "animales/onagro"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Denominación genérica del asno salvaje. El término hebreo pereʾ (פֶּרֶא) significa «asno salvaje» (Brown et al., 1906). En el contexto bíblico se relaciona habitualmente con el onagro asiático, aunque el término no determina por sí solo la especie.\n\nVer Onagro.",
+        "ruta": "docs/apendices/animales/asno-montes/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [],
+      "delta": {
+        "altas": [],
+        "bajas": [
+          "Gn 16:12"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": []
+        },
+        "master": {
+          "menciones_registradas": []
+        },
+        "modal": {
+          "mentions": []
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 16:12"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 16:12"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/alamo",
+      "nombre": "Álamo",
+      "actual": {
+        "source": [
+          "Gn 30:37"
+        ],
+        "master": [
+          "Gn 30:37"
+        ],
+        "modal": [
+          "Gn 30:37"
+        ],
+        "canonical": [
+          "animales/alamo",
+          "animales/alamo"
+        ],
+        "ficha_principal": "animales/alamo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Álamo (liḇneh)",
+        "transliteracion": "liḇneh",
+        "referencias": "Gn 30:37; Os 4:13.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
+        "retornos": [
+          "genesis/30-25/index.html#gn-30-37"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-lawrence-2017-adam-linnaeus-and-lexicography-the",
+          "bib-noegel-1997-sex-sticks",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-zohary-1982-plants-of-the-bible-a"
+        ],
+        "modal_body": "Árbol caducifolio de la familia de las salicáceas (Salicaceae), de crecimiento rápido y frecuente en las proximidades de ríos y terrenos húmedos.\n\nEl álamo blanco (Populus alba) puede alcanzar los 30 metros de altura. Se caracteriza por su corteza blanquecina, su amplia copa y sus hojas de color verde oscuro en la cara superior y blanquecino en la inferior.",
+        "ruta": "docs/apendices/animales/alamo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 30:37"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 30:37"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/almendro",
+      "nombre": "Almendro",
+      "actual": {
+        "source": [
+          "Gn 30:37"
+        ],
+        "master": [
+          "Gn 30:37"
+        ],
+        "modal": [
+          "Gn 30:37"
+        ],
+        "canonical": [
+          "animales/almendro",
+          "animales/almendro"
+        ],
+        "ficha_principal": "animales/almendro",
+        "remision": null,
+        "remisiones_entrantes": [
+          "animales/almendra"
+        ],
+        "titulo": "Almendro (lûz, šāqēḏ)",
+        "transliteracion": "lûz, šāqēḏ",
+        "referencias": "Gn 30:37; 43:11; Ex 25:33-34; 37:19-20; Nm 17:8; Ec 12:5; Jer 1:11-12.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
+        "retornos": [
+          "genesis/41-46/index.html#gn-43-11",
+          "genesis/30-25/index.html#gn-30-37"
+        ],
+        "relaciones": [
+          "animales/almendra"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-sanchez-perez-2019-almond-domestication"
+        ],
+        "modal_body": "Árbol caducifolio de la familia de las rosáceas (Rosaceae), caracterizado por sus hojas alargadas y sus flores blancas o rosadas, que aparecen antes que las hojas, generalmente a finales del invierno.\n\nEl almendro (Prunus amygdalus) es originario de Asia occidental y se cultiva desde la Antigüedad en la región mediterránea. Sus frutos contienen una semilla, la almendra, apreciada por su valor alimenticio y su elevado contenido en aceites.",
+        "ruta": "docs/apendices/animales/almendro/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 30:37"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 30:37"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 43:11"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/caballo",
+      "nombre": "Caballo",
+      "actual": {
+        "source": [
+          "Gn 47:17",
+          "Gn 49:17"
+        ],
+        "master": [
+          "Gn 47:17",
+          "Gn 49:17"
+        ],
+        "modal": [
+          "Gn 47:17",
+          "Gn 49:17"
+        ],
+        "canonical": [
+          "animales/caballo",
+          "animales/caballo"
+        ],
+        "ficha_principal": "animales/caballo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Caballo (sûs)",
+        "transliteracion": "sûs",
+        "referencias": "Gn 47:17; 49:17; 50:9; Ex 14:9-28; Dt 17:16; 1 R 10:26-29; Job 39:19-25; Sal 20:7; 33:17; Pr 21:31; Is 31:1; Zac 1:8-11; 6:1-8; Ap 6:1-8.\nReferencias enlazadas en Génesis 25–50 (2)\nQuinto · Gn 47:17\nTestamento · Gn 49:17",
+        "retornos": [
+          "genesis/50/index.html#gn-50-9",
+          "genesis/47-13/index.html#gn-47-17",
+          "genesis/47-27/index.html#gn-49-17"
+        ],
+        "relaciones": [
+          "objetos/carro"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-cantrell-2011-the-horsemen-of-israel-horses",
+          "bib-librado-2021-domestic-horses"
+        ],
+        "modal_body": "Mamífero herbívoro de la familia de los équidos (Equidae), caracterizado por sus largas extremidades, su crin y su capacidad para desplazarse a gran velocidad.\n\nEl caballo doméstico (Equus ferus caballus) ha sido utilizado desde la Antigüedad como medio de transporte y animal de tiro, adquiriendo especial importancia en las actividades militares del antiguo Oriente Próximo.",
+        "ruta": "docs/apendices/animales/caballo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 47:17",
+        "Gn 49:17"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 47:17",
+            "Gn 49:17"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 47:17",
+            "Gn 49:17"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 47:17",
+            "Gn 49:17"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 50:9"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/ciervo",
+      "nombre": "Ciervo",
+      "actual": {
+        "source": [
+          "Gn 49:21"
+        ],
+        "master": [
+          "Gn 49:21"
+        ],
+        "modal": [
+          "Gn 49:21"
+        ],
+        "canonical": [
+          "animales/ciervo",
+          "animales/ciervo"
+        ],
+        "ficha_principal": "animales/ciervo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Ciervo (ʾayyāl, ʾayyālāh)",
+        "transliteracion": "ʾayyāl, ʾayyālāh",
+        "referencias": "Gn 49:21; Dt 12:15,22; 14:5; 2 S 22:34; 1 R 4:23; Job 39:1; Sal 18:33; 29:9; 42:1; Pr 5:19; Cnt 2:7,9,17; 3:5; 8:14; Is 35:6; Jer 14:5; Hab 3:19.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:21",
+        "retornos": [
+          "genesis/47-27/index.html#gn-49-21"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-amar-2009-identification-of-kosher-species-of",
+          "bib-amar-2010-ritually-clean-ungulates",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Mamífero herbívoro rumiante de la familia de los cérvidos (Cervidae), caracterizado por sus extremidades largas, su agilidad y la presencia de astas en los machos, que se renuevan periódicamente.\n\nEn el antiguo Oriente Próximo habitaban diversas especies de cérvidos, principalmente en regiones boscosas y montañosas. Constituían una fuente de alimento y eran objeto de caza.",
+        "ruta": "docs/apendices/animales/ciervo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 49:21"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 49:21"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 49:21"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 49:21"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/encina",
+      "nombre": "Encina",
+      "actual": {
+        "source": [
+          "Gn 12:6",
+          "Gn 13:18",
+          "Gn 14:13",
+          "Gn 18:1",
+          "Gn 35:4",
+          "Gn 35:8"
+        ],
+        "master": [
+          "Gn 12:6",
+          "Gn 13:18",
+          "Gn 14:13",
+          "Gn 18:1",
+          "Gn 35:4",
+          "Gn 35:8"
+        ],
+        "modal": [
+          "Gn 12:6",
+          "Gn 13:18",
+          "Gn 14:13",
+          "Gn 18:1",
+          "Gn 35:4",
+          "Gn 35:8"
+        ],
+        "canonical": [
+          "animales/encina",
+          "animales/encina"
+        ],
+        "ficha_principal": "animales/encina",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Encina (ʾallôn, ʾēlôn)",
+        "transliteracion": "ʾallôn, ʾēlôn",
+        "referencias": "Gn 12:6; 13:18; 14:13; 18:1; 35:4,8; Dt 11:30; Jos 19:33; Jue 4:11; 9:6,37; Is 2:13; 6:13; 44:14; Ez 27:6; Os 4:13; Am 2:9; Zac 11:2.\nGn 12:6 · Gn 13:18 · Gn 14:13 · Gn 18:1\nReferencias enlazadas en Génesis 25–50 (2)\nDespedidas · Gn 35:4, Gn 35:8",
+        "retornos": [
+          "genesis/12/index.html#gn-12-6",
+          "genesis/12/index.html#gn-13-18",
+          "genesis/14/index.html#gn-14-13",
+          "genesis/18/index.html#gn-18-1",
+          "genesis/35/index.html#gn-35-4",
+          "genesis/35/index.html#gn-35-8"
+        ],
+        "relaciones": [
+          "lugares/encina-de-more"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-musselman-2012-a-dictionary-of-bible-plants",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-zohary-1982-plants-of-the-bible-a"
+        ],
+        "modal_body": "Árbol de la familia de las fagáceas (Fagaceae), perteneciente al género Quercus, caracterizado por su madera resistente, su copa frondosa y sus frutos, las bellotas.\n\nEn el antiguo Oriente Próximo existían diversas especies de este género, tanto de hoja perenne como caducifolias. Eran especialmente abundantes en las regiones montañosas y proporcionaban madera, combustible y sombra.",
+        "ruta": "docs/apendices/animales/encina/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 12:6",
+        "Gn 13:18",
+        "Gn 14:13",
+        "Gn 18:1",
+        "Gn 35:4",
+        "Gn 35:8"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 12:6",
+            "Gn 13:18",
+            "Gn 14:13",
+            "Gn 18:1",
+            "Gn 35:4",
+            "Gn 35:8"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 12:6",
+            "Gn 13:18",
+            "Gn 14:13",
+            "Gn 18:1",
+            "Gn 35:4",
+            "Gn 35:8"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 12:6",
+            "Gn 13:18",
+            "Gn 14:13",
+            "Gn 18:1",
+            "Gn 35:4",
+            "Gn 35:8"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/leon",
+      "nombre": "León",
+      "actual": {
+        "source": [
+          "Gn 49:9"
+        ],
+        "master": [
+          "Gn 49:9"
+        ],
+        "modal": [
+          "Gn 49:9"
+        ],
+        "canonical": [
+          "animales/leon",
+          "animales/leon"
+        ],
+        "ficha_principal": "animales/leon",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "León (ʾaryēh, ʾărî)",
+        "transliteracion": "ʾaryēh, ʾărî",
+        "referencias": "Gn 49:9-10; Nm 23:24; 24:9; Dt 33:20,22; Jue 14:5-18; 1 S 17:34-37; 2 S 23:20; 1 R 13:24-28; 19:19-20; Job 4:10-11; Sal 22:13,21; 91:13; 104:21; Pr 28:1; 30:30; Is 11:6-7; Dn 6:16-23; Os 5:14; 11:10; Am 3:4-8; 2 Ti 4:17; 1 P 5:8; Ap 4:7; 5:5.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:9\nGn 49:12 (nota del editor)",
+        "retornos": [
+          "genesis/47-27/index.html#gn-49-9",
+          "genesis/47-27/index.html#gn-49-12"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-kitchener-2017-a-revised-taxonomy-of-the",
+          "bib-nicholson-2025-panthera-leo-the-iucn-red"
+        ],
+        "modal_body": "Mamífero carnívoro de la familia de los félidos (Felidae), caracterizado por su constitución robusta, sus poderosas mandíbulas y la melena que presentan los machos adultos.\n\nEl león (Panthera leo) habitaba antiguamente amplias regiones de África y Asia occidental, incluido el territorio de Israel. A diferencia de otros grandes felinos, suele vivir en grupos sociales y se alimenta principalmente de grandes mamíferos herbívoros.",
+        "ruta": "docs/apendices/animales/leon/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 49:9"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 49:9"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 49:9"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 49:9"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 49:12"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 49:12"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/lobo",
+      "nombre": "Lobo",
+      "actual": {
+        "source": [
+          "Gn 49:27"
+        ],
+        "master": [
+          "Gn 49:27"
+        ],
+        "modal": [
+          "Gn 49:27"
+        ],
+        "canonical": [
+          "animales/lobo",
+          "animales/lobo"
+        ],
+        "ficha_principal": "animales/lobo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Lobo (zəʾēḇ)",
+        "transliteracion": "zəʾēḇ",
+        "referencias": "Gn 49:27; Is 11:6; 65:25; Jer 5:6; Ez 22:27; Hab 1:8; Sof 3:3; Mt 7:15; 10:16; Lc 10:3; Jn 10:12; Hch 20:29.\nReferencias enlazadas en Génesis 25–50 (1)\nTestamento · Gn 49:27",
+        "retornos": [
+          "genesis/47-27/index.html#gn-49-27"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-bray-2014-genetic-variation-and-subspecific-status",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-hope-2005-all-creatures-great-and-small"
+        ],
+        "modal_body": "Mamífero carnívoro de la familia de los cánidos (Canidae), caracterizado por su hocico alargado, sus orejas erguidas y su desarrollado sentido del olfato.\n\nEl lobo (Canis lupus) habitaba amplias regiones de Eurasia, incluido el antiguo Oriente Próximo. Generalmente vive en grupos familiares y se alimenta de otros mamíferos. Su proximidad a los asentamientos humanos y sus ataques al ganado le hicieron ser percibido como una amenaza para las comunidades dedicadas al pastoreo.",
+        "ruta": "docs/apendices/animales/lobo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 49:27"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 49:27"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 49:27"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 49:27"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/mandragora",
+      "nombre": "Mandrágora",
+      "actual": {
+        "source": [
+          "Gn 30:14",
+          "Gn 30:15",
+          "Gn 30:16"
+        ],
+        "master": [
+          "Gn 30:14",
+          "Gn 30:15",
+          "Gn 30:16"
+        ],
+        "modal": [
+          "Gn 30:14",
+          "Gn 30:15",
+          "Gn 30:16"
+        ],
+        "canonical": [
+          "animales/mandragora",
+          "animales/mandragora"
+        ],
+        "ficha_principal": "animales/mandragora",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Mandrágora (dûḏāʾîm)",
+        "transliteracion": "dûḏāʾîm",
+        "referencias": "Gn 30:14-16,22-23; Cnt 7:13.\nReferencias enlazadas en Génesis 25–50 (3)\nNacimiento · Gn 30:14, Gn 30:15, Gn 30:16",
+        "retornos": [
+          "genesis/29-31/index.html#gn-30-22",
+          "genesis/29-31/index.html#gn-30-14",
+          "genesis/29-31/index.html#gn-30-15",
+          "genesis/29-31/index.html#gn-30-16"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-benitez-2023-mandrake-medicine",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-zohary-1982-plants-of-the-bible-a"
+        ],
+        "modal_body": "Planta herbácea perenne de la familia de las solanáceas (Solanaceae), caracterizada por sus grandes hojas dispuestas en roseta, sus flores acampanadas, sus frutos redondeados y su gruesa raíz, que en ocasiones presenta una forma semejante a la figura humana.\n\nLa mandrágora (Mandragora officinarum) crece en la región mediterránea y Asia occidental. Desde la Antigüedad se le atribuyeron propiedades medicinales, afrodisíacas y favorecedoras de la fertilidad. Sin embargo, contiene alcaloides tóxicos que pueden provocar graves intoxicaciones.",
+        "ruta": "docs/apendices/animales/mandragora/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 30:14",
+        "Gn 30:15",
+        "Gn 30:16"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 30:14",
+            "Gn 30:15",
+            "Gn 30:16"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 30:14",
+            "Gn 30:15",
+            "Gn 30:16"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 30:14",
+            "Gn 30:15",
+            "Gn 30:16"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 30:22"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [
+        "Gn 30:22"
+      ],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/platano-oriental",
+      "nombre": "Plátano oriental",
+      "actual": {
+        "source": [
+          "Gn 30:37"
+        ],
+        "master": [
+          "Gn 30:37"
+        ],
+        "modal": [
+          "Gn 30:37"
+        ],
+        "canonical": [
+          "animales/platano-oriental",
+          "animales/platano-oriental"
+        ],
+        "ficha_principal": "animales/platano-oriental",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Plátano oriental (ʿarmôn)",
+        "transliteracion": "ʿarmôn",
+        "referencias": "Gn 30:37; Ez 31:8.\nReferencias enlazadas en Génesis 25–50 (1)\nSalario · Gn 30:37",
+        "retornos": [
+          "genesis/30-25/index.html#gn-30-37"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-zohary-1982-plants-of-the-bible-a"
+        ],
+        "modal_body": "Árbol caducifolio de la familia de las platanáceas (Platanaceae), caracterizado por su amplia copa, sus grandes hojas palmeadas y su corteza, que se desprende en placas irregulares, dejando al descubierto zonas de color blanquecino.\n\nEl plátano oriental (Platanus orientalis) es originario del sudeste de Europa y Asia occidental. Puede superar los 30 metros de altura y alcanzar una notable longevidad. Crece principalmente junto a cursos de agua y ha sido apreciado desde la Antigüedad por la sombra que proporciona.",
+        "ruta": "docs/apendices/animales/platano-oriental/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 30:37"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 30:37"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 30:37"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/trigo",
+      "nombre": "Trigo",
+      "actual": {
+        "source": [
+          "Gn 30:14"
+        ],
+        "master": [
+          "Gn 30:14"
+        ],
+        "modal": [
+          "Gn 30:14"
+        ],
+        "canonical": [
+          "animales/trigo",
+          "animales/trigo"
+        ],
+        "ficha_principal": "animales/trigo",
+        "remision": null,
+        "remisiones_entrantes": [],
+        "titulo": "Trigo (ḥiṭṭāh)",
+        "transliteracion": "ḥiṭṭāh",
+        "referencias": "Gn 30:14; 41:5-7 (espigas de cereal, sin identificación segura del trigo); Ex 9:32; 29:2; 34:22; Dt 8:8; 32:14; Jue 6:11; 15:1; Rt 2:23; 1 S 6:13; 12:17; Sal 81:16; 147:14; Is 28:25; Jer 12:13; Ez 4:9; 27:17; Jl 1:11; Mt 3:12; 13:24-43; Lc 22:31; Jn 12:24; 1 Co 15:35-38; Ap 6:6.\nReferencias enlazadas en Génesis 25–50 (1)\nNacimiento · Gn 30:14",
+        "retornos": [
+          "genesis/39/index.html#gn-41-5",
+          "genesis/29-31/index.html#gn-30-14"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-koops-2012-each-according-to-its-kind",
+          "bib-musselman-2012-a-dictionary-of-bible-plants",
+          "bib-royal-botanic-gardens-s-f-plants-of-the-world-online",
+          "bib-weiss-zohary-2011-founder-crops",
+          "bib-zohary-1982-plants-of-the-bible-a"
+        ],
+        "modal_body": "Planta herbácea anual de la familia de las poáceas (Poaceae), caracterizada por sus tallos erectos, sus hojas alargadas y sus espigas, en las que se desarrollan los granos.\n\nEl trigo (Triticum spp.) fue uno de los primeros cereales domesticados en el Creciente Fértil y constituyó uno de los principales cultivos del antiguo Oriente Próximo. Sus granos se utilizaban fundamentalmente para elaborar harina y pan, alimentos básicos de las poblaciones de la región.",
+        "ruta": "docs/apendices/animales/trigo/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 30:14"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 30:14"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 30:14"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 30:14"
+          ]
+        }
+      },
+      "retornos_no_computables": [
+        "Gn 41:5"
+      ],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    },
+    {
+      "id": "animales/almendra",
+      "nombre": "Almendra",
+      "actual": {
+        "source": [
+          "Gn 43:11"
+        ],
+        "master": [
+          "Gn 43:11"
+        ],
+        "modal": [
+          "Gn 43:11"
+        ],
+        "canonical": [
+          "animales/almendra",
+          "animales/almendra"
+        ],
+        "ficha_principal": "animales/almendro",
+        "remision": {
+          "name": "Almendro",
+          "canonical": "animales/almendro"
+        },
+        "remisiones_entrantes": [],
+        "titulo": "Almendra (šāqēḏ)",
+        "transliteracion": "šāqēḏ",
+        "referencias": "Gn 43:11.\nReferencias enlazadas en Génesis 25–50 (1)\nHambre · Gn 43:11",
+        "retornos": [
+          "genesis/41-46/index.html#gn-43-11"
+        ],
+        "relaciones": [
+          "animales/almendro"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Semilla del fruto del almendro, apreciada como alimento. El término hebreo šāqēḏ (שָׁקֵד) puede designar al árbol o su semilla; en Génesis 43:11 aparece en plural, šəqēḏîm, entre los productos que Jacob envió a Egipto (Brown et al., 1906).\n\nVer Almendro.",
+        "ruta": "docs/apendices/animales/almendra/index.html"
+      },
+      "controles": {
+        "source_master": true,
+        "source_modal": true,
+        "historical": true,
+        "name": true,
+        "title": true,
+        "transliteration": true,
+        "body": true,
+        "living": true,
+        "reference": true,
+        "links": true,
+        "related": true,
+        "bib": true,
+        "canonical": true,
+        "referral": true,
+        "referral_bool": true,
+        "referral_target": true,
+        "route": true,
+        "unique": true,
+        "exact": true,
+        "ret_format": true,
+        "ret_inventory": true,
+        "master_incoming_referrals": true
+      },
+      "aprobado": [
+        "Gn 43:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 43:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 43:11"
+          ]
+        }
+      },
+      "retornos_no_computables": [],
+      "computables_sin_retorno": [],
+      "entrantes_sin_computo": [],
+      "computables_sin_entrante": [],
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "living_modal",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "ruta",
+        "remisiones"
+      ]
+    }
+  ],
+  "limites": [
+    "No se han modificado los tres JSON ni se ha ejecutado ningún generador; proyección documental pendiente de aprobación.",
+    "Retornos y enlaces entrantes se cruzan con inventario, no se revalidan aún los destinos HTML individuales, tarea de b.2/b.3."
+  ],
+  "publicacion_autorizada": false
+}
