@@ -198,3 +198,8 @@ Aprobación expresa a–e; 158 ocurrencias actuales, 156 conservadas, dos retira
 ## HOM-03b.4 — Cotejo técnico y propuestas (2026-12-10)
 
 26 dependencias de lectura directa; dispatchers activos RIM, stage aislado y snapshots históricos preservados. Generadores RM/P9/bibliografía/PA09a y pruebas históricas no aptos para ejecución sobre candidato actual por constantes y fuentes obsoletas; estado bibliografía RO05c 330 no admite generador de 69. Tres intervenciones de texto simuladas reversibles (Piedra offset BES 58), 43 enlaces bibliográficos renumerados y revertidos exactamente; nota 192 HTML exacto. Se mantienen 28/148/154/535, proyección 264/265 y 333 fuentes sin Heródoto. Seis propuestas pendientes HOM-03b.4a–f en hom03b4-cotejo.json (8466671). Cotejo dirigido, no ejecución de generadores/navegador; inventario completo de workflows y pruebas reales en HOM-06. No producción ni publicación.
+
+
+## HOM-03b.4 y HOM-03 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa b.4a–f. Coherencia de subfases, 26 dependencias, mapa de 264 notas/265 llamadas, nota 192 y numeración Plata, tres intervenciones de texto y 43 enlaces bibliográficos reversibles. Se preservan 28 fichas, 148 menciones, 154 retornos, 535 referencias y 159 ocurrencias proyectadas; bibliografía 333 sin Heródoto. Acta hom03-cierre.json (c7ceb67). HOM-04 abierta para inventario y cotejo de Objetos. Integración y certificación operativa pendientes HOM-06; sin publicación.
