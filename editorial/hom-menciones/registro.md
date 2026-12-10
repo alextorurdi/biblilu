@@ -203,3 +203,8 @@ Aprobación expresa a–e; 158 ocurrencias actuales, 156 conservadas, dos retira
 ## HOM-03b.4 y HOM-03 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa b.4a–f. Coherencia de subfases, 26 dependencias, mapa de 264 notas/265 llamadas, nota 192 y numeración Plata, tres intervenciones de texto y 43 enlaces bibliográficos reversibles. Se preservan 28 fichas, 148 menciones, 154 retornos, 535 referencias y 159 ocurrencias proyectadas; bibliografía 333 sin Heródoto. Acta hom03-cierre.json (c7ceb67). HOM-04 abierta para inventario y cotejo de Objetos. Integración y certificación operativa pendientes HOM-06; sin publicación.
+
+
+## HOM-04a — Inventario y cotejo semántico inicial de Objetos (2026-12-10)
+
+36 fichas, 276 parejas activas (180 E, 5 R, 35 C, 56 D), 149 rangos externos a matriz activa, indicios literales/rechazos/notas/exactos cotejados con BES y concordancia previamente auditada. Unión inicial 454; barrido literal de 1533 versículos añade un C Aretes Gn 41:42. Revisión r2 recupera cinco E de rangos: Ídolo y Terafín Gn 31:30,32; Majano Gn 31:47. Resultado propuesto 455 parejas (216 E, 5 R, 234 C), 221 menciones, 202 conservadas, 19 altas, ocho bajas respecto de 210 históricas exactas; 11 entradas históricas de rango/lista y 603 referencias normalizadas. Ocho propuestas pendientes; cinco R ancladas directamente, Cilicio 220→221. hom04a-cotejo.json (1615f82). Cotejo inicial y barrido dirigidos, no nueva auditoría XML exhaustiva ni control final de variantes o HTML de fichas; no cierre HOM-04a ni integración/publicación.
