@@ -1,0 +1,5182 @@
+{
+  "fase": "HOM-04b.1",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_documental_propuestas_pendientes",
+  "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom04a-matriz-aprobada.json",
+      "sha": "163e2fd47d7427e2d415a11bf23ecd900fca681f"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04a-cierre.json",
+      "sha": "61f3c5ee77244ff1a0b11aa4019db629dfb95506"
+    },
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5"
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08"
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec"
+    }
+  ],
+  "metodo": "Lectura directa de los tres catalogos y cotejo individual de 36 registros con matriz aprobada. Simulacion de reemplazo exclusivo de listas, orden numerico capitulo-versiculo.",
+  "controles": {
+    "registros": 36,
+    "source": 36,
+    "master": 36,
+    "modal": 36,
+    "historicas": 221,
+    "exactas": 210,
+    "rangos": 11,
+    "computables": 221,
+    "altas": 19,
+    "bajas": 8,
+    "cambios_contenido": 15,
+    "cambios_solo_orden": 0,
+    "sin_cambio": 21,
+    "errores": [],
+    "retornos_ocurrencias": 213,
+    "retornos_pares": 213,
+    "retornos_no_computables": [
+      "objetos/abrevadero|Gn 24:14",
+      "objetos/arca-de-noe|Gn 6:13",
+      "objetos/arca-de-noe|Gn 9:1",
+      "objetos/arco-iris|Gn 9:12",
+      "objetos/arco-y-flechas|Gn 21:20",
+      "objetos/arco-y-flechas|Gn 49:23",
+      "objetos/espada-encendida|Gn 3:22",
+      "objetos/pozo|Gn 16:14",
+      "objetos/pozo|Gn 24:62",
+      "objetos/pozo|Gn 37:24",
+      "objetos/torre-de-babel|Gn 10:10",
+      "objetos/torre-de-babel|Gn 11:1",
+      "objetos/torre-de-babel|Gn 12:2"
+    ],
+    "computables_sin_retorno": [
+      "objetos/idolo|Gn 31:19",
+      "objetos/idolo|Gn 31:30",
+      "objetos/idolo|Gn 31:32",
+      "objetos/idolo|Gn 31:34",
+      "objetos/idolo|Gn 31:35",
+      "objetos/majano|Gn 31:46",
+      "objetos/majano|Gn 31:47",
+      "objetos/majano|Gn 31:52",
+      "objetos/puerta|Gn 18:1",
+      "objetos/puerta|Gn 18:10",
+      "objetos/puerta|Gn 18:2",
+      "objetos/puerta|Gn 19:1",
+      "objetos/puerta|Gn 43:19",
+      "objetos/terafin|Gn 31:30",
+      "objetos/terafin|Gn 31:32",
+      "objetos/tumba|Gn 23:20",
+      "objetos/tumba|Gn 23:4",
+      "objetos/tumba|Gn 23:6",
+      "objetos/tumba|Gn 23:9",
+      "objetos/tumba|Gn 49:30",
+      "objetos/tumba|Gn 50:13"
+    ],
+    "entrantes_ocurrencias": 227,
+    "entrantes_pares": 202,
+    "entrantes_no_computables": [
+      "objetos/arco-y-flechas|Gn 21:20",
+      "objetos/arco-y-flechas|Gn 49:23",
+      "objetos/pozo|Gn 37:24"
+    ],
+    "computables_sin_entrante": [
+      "objetos/altar|Gn 35:1",
+      "objetos/idolo|Gn 31:19",
+      "objetos/idolo|Gn 31:30",
+      "objetos/idolo|Gn 31:32",
+      "objetos/idolo|Gn 31:34",
+      "objetos/idolo|Gn 31:35",
+      "objetos/majano|Gn 31:46",
+      "objetos/majano|Gn 31:47",
+      "objetos/majano|Gn 31:52",
+      "objetos/puerta|Gn 18:1",
+      "objetos/puerta|Gn 18:10",
+      "objetos/puerta|Gn 18:2",
+      "objetos/puerta|Gn 19:1",
+      "objetos/puerta|Gn 43:19",
+      "objetos/terafin|Gn 31:30",
+      "objetos/terafin|Gn 31:32",
+      "objetos/tumba|Gn 23:20",
+      "objetos/tumba|Gn 23:4",
+      "objetos/tumba|Gn 23:6",
+      "objetos/tumba|Gn 23:9",
+      "objetos/tumba|Gn 49:30",
+      "objetos/tumba|Gn 50:13"
+    ]
+  },
+  "propuestas": [
+    {
+      "id": "HOM-04b.1a",
+      "criterio": "Sincronizar las 221 menciones aprobadas en source.mentions, maestro.menciones_registradas y modal.mentions: 19 altas, ocho bajas exactas y 11 rangos/listas fuera del indice. Conservar evidencia documental."
+    },
+    {
+      "id": "HOM-04b.1b",
+      "criterio": "Orden numerico por capitulo y versiculo; cambiar exclusivamente las listas de las fichas afectadas, sin reordenar otros campos."
+    },
+    {
+      "id": "HOM-04b.1c",
+      "criterio": "Conservar las 36 identidades canonicas y 36 modales, sin crear remisiones. Mantener el tratamiento aprobado de solapamientos, en especial Idolo/Terafin y Pozo/Cisterna."
+    },
+    {
+      "id": "HOM-04b.1d",
+      "criterio": "Preservar titulos, transliteraciones, cuerpo academico, object_modal, bibliografia, relaciones, referencias, retornos y rutas; no retirar referencias por su exclusion del computo. Las altas de retornos se evaluaran en b.2."
+    },
+    {
+      "id": "HOM-04b.1e",
+      "criterio": "Reservar integracion operativa para HOM-06; verificar destinos y retornos en b.2, entradas y prioridades en b.3, generadores en b.4. No alterar BES ni numeracion salvo mapa Ladano aprobado."
+    }
+  ],
+  "filas": [
+    {
+      "id": "objetos/abrevadero",
+      "nombre": "Abrevadero",
+      "actual": {
+        "source": [
+          "Gn 24:20",
+          "Gn 30:38",
+          "Gn 30:41"
+        ],
+        "master": [
+          "Gn 24:20",
+          "Gn 30:38",
+          "Gn 30:41"
+        ],
+        "modal": [
+          "Gn 24:20",
+          "Gn 30:38",
+          "Gn 30:41"
+        ],
+        "canonical": [
+          "objetos/abrevadero",
+          "objetos/abrevadero",
+          "objetos/abrevadero"
+        ],
+        "titulo": "Abrevadero (šōqeṯ / rahaṭ)",
+        "transliteracion": "šōqeṯ / rahaṭ",
+        "referencias": "Gn 24:14–20; 30:38, 41; Ex 2:16–17.\nGn 24:20\nReferencias enlazadas en Génesis 25–50 (2)Salario · Gn 30:38, Gn 30:41",
+        "retornos": [
+          "genesis/24/index.html#gn-24-14",
+          "genesis/24/index.html#gn-24-20",
+          "genesis/30-25/index.html#gn-30-38",
+          "genesis/30-25/index.html#gn-30-41"
+        ],
+        "relaciones": [
+          "objetos/pozo",
+          "materiales/agua",
+          "animales/camello"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-ter-haar-romeny-de-hoop-2026-rahat",
+          "bib-ter-haar-romeny-de-hoop-2026-shoqet"
+        ],
+        "modal_body": "Recipiente o instalación que contiene agua para que beban los animales. Se distingue del pozo que proporciona el agua.",
+        "ruta": "docs/apendices/objetos/abrevadero/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 24:20",
+        "Gn 30:38",
+        "Gn 30:41"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 24:20",
+            "Gn 30:38",
+            "Gn 30:41"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 24:20",
+            "Gn 30:38",
+            "Gn 30:41"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 24:20",
+            "Gn 30:38",
+            "Gn 30:41"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/altar",
+      "nombre": "Altar",
+      "actual": {
+        "source": [
+          "Gn 8:20",
+          "Gn 12:7",
+          "Gn 12:8",
+          "Gn 13:4",
+          "Gn 13:18",
+          "Gn 22:9",
+          "Gn 26:25",
+          "Gn 33:20",
+          "Gn 35:1",
+          "Gn 35:3",
+          "Gn 35:7",
+          "Gn 12:7-8",
+          "Gn 13:4, 18",
+          "Gn 22:9-13"
+        ],
+        "master": [
+          "Gn 8:20",
+          "Gn 12:7",
+          "Gn 12:8",
+          "Gn 13:4",
+          "Gn 13:18",
+          "Gn 22:9",
+          "Gn 26:25",
+          "Gn 33:20",
+          "Gn 35:1",
+          "Gn 35:3",
+          "Gn 35:7",
+          "Gn 12:7-8",
+          "Gn 13:4, 18",
+          "Gn 22:9-13"
+        ],
+        "modal": [
+          "Gn 8:20",
+          "Gn 12:7",
+          "Gn 12:8",
+          "Gn 13:4",
+          "Gn 13:18",
+          "Gn 22:9",
+          "Gn 26:25",
+          "Gn 33:20",
+          "Gn 35:1",
+          "Gn 35:3",
+          "Gn 35:7",
+          "Gn 12:7-8",
+          "Gn 13:4, 18",
+          "Gn 22:9-13"
+        ],
+        "canonical": [
+          "objetos/altar",
+          "objetos/altar",
+          "objetos/altar"
+        ],
+        "titulo": "Altar (mizbēaḥ)",
+        "transliteracion": "mizbēaḥ",
+        "referencias": "Gn 8:20; 12:7-8; 13:4, 18; 22:9-13; 26:25; 33:20; 35:7; Ex 20:24-26; 27:1-8; 30:1-10; Dt 12:13-14; Ro 12:1.\nGn 12:7 · Gn 12:8 · Gn 13:4 · Gn 13:18 · Gn 22:9 · Gn 35:1\nReferencias enlazadas en Génesis 25–50 (4)Isaac · Gn 26:25Horror · Gn 33:20Despedidas · Gn 35:3, Gn 35:7",
+        "retornos": [
+          "genesis/6/index.html#gn-8-20",
+          "genesis/12/index.html#gn-12-7",
+          "genesis/12/index.html#gn-12-8",
+          "genesis/12/index.html#gn-13-4",
+          "genesis/12/index.html#gn-13-18",
+          "genesis/20/index.html#gn-22-9",
+          "genesis/35/index.html#gn-35-1",
+          "genesis/25-19/index.html#gn-26-25",
+          "genesis/33-18/index.html#gn-33-20",
+          "genesis/35/index.html#gn-35-3",
+          "genesis/35/index.html#gn-35-7"
+        ],
+        "relaciones": [
+          "materiales/piedra",
+          "materiales/bronce",
+          "materiales/oro",
+          "onomastico/noe",
+          "onomastico/abraham",
+          "onomastico/isaac",
+          "onomastico/jacob",
+          "lugares/mamre",
+          "lugares/hebron",
+          "lugares/bet-el"
+        ],
+        "bibliografia": [
+          "bib-aharoni-1974-horned-altar",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-danker-2000-greek-english-lexicon"
+        ],
+        "modal_body": "Estructura destinada a la presentación de sacrificios y ofrendas en el contexto del culto religioso. Sobre los altares podían quemarse animales, productos agrícolas o sustancias aromáticas, así como derramarse determinadas ofrendas líquidas. Los altares desempeñaron un papel fundamental en las prácticas religiosas del antiguo Oriente Próximo y aparecen frecuentemente en los relatos bíblicos como lugares de adoración y encuentro con Dios.",
+        "ruta": "docs/apendices/objetos/altar/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 8:20",
+        "Gn 12:7",
+        "Gn 12:8",
+        "Gn 13:4",
+        "Gn 13:18",
+        "Gn 22:9",
+        "Gn 26:25",
+        "Gn 33:20",
+        "Gn 35:1",
+        "Gn 35:3",
+        "Gn 35:7"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 12:7-8",
+          "Gn 13:4, 18",
+          "Gn 22:9-13"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 8:20",
+            "Gn 12:7",
+            "Gn 12:8",
+            "Gn 13:4",
+            "Gn 13:18",
+            "Gn 22:9",
+            "Gn 26:25",
+            "Gn 33:20",
+            "Gn 35:1",
+            "Gn 35:3",
+            "Gn 35:7"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 8:20",
+            "Gn 12:7",
+            "Gn 12:8",
+            "Gn 13:4",
+            "Gn 13:18",
+            "Gn 22:9",
+            "Gn 26:25",
+            "Gn 33:20",
+            "Gn 35:1",
+            "Gn 35:3",
+            "Gn 35:7"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 8:20",
+            "Gn 12:7",
+            "Gn 12:8",
+            "Gn 13:4",
+            "Gn 13:18",
+            "Gn 22:9",
+            "Gn 26:25",
+            "Gn 33:20",
+            "Gn 35:1",
+            "Gn 35:3",
+            "Gn 35:7"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/anillo",
+      "nombre": "Anillo",
+      "actual": {
+        "source": [
+          "Gn 41:42"
+        ],
+        "master": [
+          "Gn 41:42"
+        ],
+        "modal": [
+          "Gn 41:42"
+        ],
+        "canonical": [
+          "objetos/anillo",
+          "objetos/anillo",
+          "objetos/anillo"
+        ],
+        "titulo": "Anillo (ṭabbaʿat)",
+        "transliteracion": "ṭabbaʿat",
+        "referencias": "Gn 24:22, 47; 35:4; 38:18, 25; 41:42; Ex 25:12-15; 35:22; Nm 31:50; Est 3:10-12; 8:2, 8-10; Lc 15:22; Stg 2:2-4.\nReferencias enlazadas en Génesis 25–50 (1)Sueños · Gn 41:42",
+        "retornos": [
+          "genesis/39/index.html#gn-41-42"
+        ],
+        "relaciones": [
+          "objetos/sello-y-cordon",
+          "materiales/oro",
+          "materiales/lino"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-korpel-2011-tabbaat",
+          "bib-noonan-2019-loanwords",
+          "bib-wilson-wright-2023-out-of-egypt"
+        ],
+        "modal_body": "Objeto ornamental de forma circular, generalmente fabricado en metal y destinado a llevarse en un dedo. En el antiguo Oriente Próximo, los anillos podían utilizarse como adornos personales, distintivos de posición social o instrumentos para autenticar documentos. Estos últimos, denominados anillos de sello, incorporaban una superficie grabada cuya impresión permitía identificar a su propietario. En los relatos bíblicos, el anillo adquiere especial importancia como símbolo de autoridad, reconocimiento y dignidad.",
+        "ruta": "docs/apendices/objetos/anillo/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 41:42"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 41:42"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 41:42"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 41:42"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "nombre": "Arca de Noé",
+      "actual": {
+        "source": [
+          "Gn 6:14",
+          "Gn 6:16",
+          "Gn 6:18",
+          "Gn 6:19",
+          "Gn 7:1",
+          "Gn 7:7",
+          "Gn 7:9",
+          "Gn 7:13",
+          "Gn 7:15",
+          "Gn 7:16",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:23",
+          "Gn 8:1",
+          "Gn 8:4",
+          "Gn 8:6",
+          "Gn 8:9",
+          "Gn 8:13",
+          "Gn 8:16",
+          "Gn 8:19",
+          "Gn 9:1",
+          "Gn 9:10",
+          "Gn 9:18",
+          "Gn 6:13-22",
+          "Gn 7:1-24",
+          "Gn 8:1-19"
+        ],
+        "master": [
+          "Gn 6:14",
+          "Gn 6:16",
+          "Gn 6:18",
+          "Gn 6:19",
+          "Gn 7:1",
+          "Gn 7:7",
+          "Gn 7:9",
+          "Gn 7:13",
+          "Gn 7:15",
+          "Gn 7:16",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:23",
+          "Gn 8:1",
+          "Gn 8:4",
+          "Gn 8:6",
+          "Gn 8:9",
+          "Gn 8:13",
+          "Gn 8:16",
+          "Gn 8:19",
+          "Gn 9:1",
+          "Gn 9:10",
+          "Gn 9:18",
+          "Gn 6:13-22",
+          "Gn 7:1-24",
+          "Gn 8:1-19"
+        ],
+        "modal": [
+          "Gn 6:14",
+          "Gn 6:16",
+          "Gn 6:18",
+          "Gn 6:19",
+          "Gn 7:1",
+          "Gn 7:7",
+          "Gn 7:9",
+          "Gn 7:13",
+          "Gn 7:15",
+          "Gn 7:16",
+          "Gn 7:17",
+          "Gn 7:18",
+          "Gn 7:23",
+          "Gn 8:1",
+          "Gn 8:4",
+          "Gn 8:6",
+          "Gn 8:9",
+          "Gn 8:13",
+          "Gn 8:16",
+          "Gn 8:19",
+          "Gn 9:1",
+          "Gn 9:10",
+          "Gn 9:18",
+          "Gn 6:13-22",
+          "Gn 7:1-24",
+          "Gn 8:1-19"
+        ],
+        "canonical": [
+          "objetos/arca-de-noe",
+          "objetos/arca-de-noe",
+          "objetos/arca-de-noe"
+        ],
+        "titulo": "Arca de Noé (tēḇâ)",
+        "transliteracion": "tēḇâ",
+        "referencias": "Gn 6:13-22; 7:1-24; 8:1-19; 9:1; Ex 2:3-5; Heb 11:7; 1 P 3:20-21.\nGn 6:14 · Gn 6:16 · Gn 6:18 · Gn 6:19 · Gn 7:1 · Gn 7:7 · Gn 7:9 · Gn 7:13 · Gn 7:15 · Gn 7:16 · Gn 7:17 · Gn 7:18 · Gn 7:23 · Gn 8:1 · Gn 8:4 · Gn 8:6 · Gn 8:9 · Gn 8:13 · Gn 8:16 · Gn 8:19 · Gn 9:1 · Gn 9:10 · Gn 9:18",
+        "retornos": [
+          "genesis/6/index.html#gn-6-13",
+          "genesis/6/index.html#gn-6-14",
+          "genesis/6/index.html#gn-6-16",
+          "genesis/6/index.html#gn-6-18",
+          "genesis/6/index.html#gn-6-19",
+          "genesis/6/index.html#gn-7-1",
+          "genesis/6/index.html#gn-7-7",
+          "genesis/6/index.html#gn-7-9",
+          "genesis/6/index.html#gn-7-13",
+          "genesis/6/index.html#gn-7-15",
+          "genesis/6/index.html#gn-7-16",
+          "genesis/6/index.html#gn-7-17",
+          "genesis/6/index.html#gn-7-18",
+          "genesis/6/index.html#gn-7-23",
+          "genesis/6/index.html#gn-8-1",
+          "genesis/6/index.html#gn-8-4",
+          "genesis/6/index.html#gn-8-6",
+          "genesis/6/index.html#gn-8-9",
+          "genesis/6/index.html#gn-8-13",
+          "genesis/6/index.html#gn-8-16",
+          "genesis/6/index.html#gn-8-19",
+          "genesis/6/index.html#gn-9-1",
+          "genesis/6/index.html#gn-9-10",
+          "genesis/6/index.html#gn-9-18"
+        ],
+        "relaciones": [
+          "materiales/gofer",
+          "materiales/brea",
+          "onomastico/noe",
+          "onomastico/sem",
+          "onomastico/cam",
+          "onomastico/jafet",
+          "objetos/arco-iris",
+          "objetos/puerta",
+          "materiales/madera",
+          "animales/cuervo",
+          "animales/paloma",
+          "medidas/codo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-george-2003-gilgamesh",
+          "bib-wasserman-2020-flood-akkadian-sources"
+        ],
+        "modal_body": "Gran estructura flotante de madera cuya construcción fue ordenada por Dios a Noé para preservar a su familia y a los animales durante el Diluvio. Según Génesis, fue construida siguiendo instrucciones divinas y revestida con brea para impedir la entrada del agua. Su diseño exterior exacto es desconocido.",
+        "ruta": "docs/apendices/objetos/arca-de-noe/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 6:14",
+        "Gn 6:16",
+        "Gn 6:18",
+        "Gn 6:19",
+        "Gn 7:1",
+        "Gn 7:7",
+        "Gn 7:9",
+        "Gn 7:13",
+        "Gn 7:15",
+        "Gn 7:16",
+        "Gn 7:17",
+        "Gn 7:18",
+        "Gn 7:23",
+        "Gn 8:1",
+        "Gn 8:4",
+        "Gn 8:6",
+        "Gn 8:9",
+        "Gn 8:13",
+        "Gn 8:16",
+        "Gn 8:19",
+        "Gn 9:10",
+        "Gn 9:18"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 9:1"
+        ],
+        "rangos_fuera_indice": [
+          "Gn 6:13-22",
+          "Gn 7:1-24",
+          "Gn 8:1-19"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 6:14",
+            "Gn 6:16",
+            "Gn 6:18",
+            "Gn 6:19",
+            "Gn 7:1",
+            "Gn 7:7",
+            "Gn 7:9",
+            "Gn 7:13",
+            "Gn 7:15",
+            "Gn 7:16",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:23",
+            "Gn 8:1",
+            "Gn 8:4",
+            "Gn 8:6",
+            "Gn 8:9",
+            "Gn 8:13",
+            "Gn 8:16",
+            "Gn 8:19",
+            "Gn 9:10",
+            "Gn 9:18"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 6:14",
+            "Gn 6:16",
+            "Gn 6:18",
+            "Gn 6:19",
+            "Gn 7:1",
+            "Gn 7:7",
+            "Gn 7:9",
+            "Gn 7:13",
+            "Gn 7:15",
+            "Gn 7:16",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:23",
+            "Gn 8:1",
+            "Gn 8:4",
+            "Gn 8:6",
+            "Gn 8:9",
+            "Gn 8:13",
+            "Gn 8:16",
+            "Gn 8:19",
+            "Gn 9:10",
+            "Gn 9:18"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 6:14",
+            "Gn 6:16",
+            "Gn 6:18",
+            "Gn 6:19",
+            "Gn 7:1",
+            "Gn 7:7",
+            "Gn 7:9",
+            "Gn 7:13",
+            "Gn 7:15",
+            "Gn 7:16",
+            "Gn 7:17",
+            "Gn 7:18",
+            "Gn 7:23",
+            "Gn 8:1",
+            "Gn 8:4",
+            "Gn 8:6",
+            "Gn 8:9",
+            "Gn 8:13",
+            "Gn 8:16",
+            "Gn 8:19",
+            "Gn 9:10",
+            "Gn 9:18"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/arco-iris",
+      "nombre": "Arco iris",
+      "actual": {
+        "source": [
+          "Gn 9:13",
+          "Gn 9:14",
+          "Gn 9:16",
+          "Gn 9:12-17"
+        ],
+        "master": [
+          "Gn 9:13",
+          "Gn 9:14",
+          "Gn 9:16",
+          "Gn 9:12-17"
+        ],
+        "modal": [
+          "Gn 9:13",
+          "Gn 9:14",
+          "Gn 9:16",
+          "Gn 9:12-17"
+        ],
+        "canonical": [
+          "objetos/arco-iris",
+          "objetos/arco-iris",
+          "objetos/arco-iris"
+        ],
+        "titulo": "Arco iris (qešet)",
+        "transliteracion": "qešet",
+        "referencias": "Gn 9:12-17; Is 54:9; Ez 1:28; Ap 4:3; 10:1.\nGn 9:13 · Gn 9:14 · Gn 9:16",
+        "retornos": [
+          "genesis/6/index.html#gn-9-12",
+          "genesis/6/index.html#gn-9-13",
+          "genesis/6/index.html#gn-9-14",
+          "genesis/6/index.html#gn-9-16"
+        ],
+        "relaciones": [
+          "onomastico/noe",
+          "objetos/arca-de-noe"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-danker-2000-greek-english-lexicon",
+          "bib-met-office-rainbows",
+          "bib-turner-1993-rainbow-covenant",
+          "bib-van-wolde-2013-one-bow"
+        ],
+        "modal_body": "Fenómeno óptico y meteorológico que aparece cuando la luz solar se refracta, refleja y dispersa en las gotas de agua suspendidas en la atmósfera, formando un arco de colores. En la Biblia, Dios lo establece como señal del pacto con Noé y con todos los seres vivos después del Diluvio.",
+        "ruta": "docs/apendices/objetos/arco-iris/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 9:13",
+        "Gn 9:14",
+        "Gn 9:16"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 9:12-17"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 9:13",
+            "Gn 9:14",
+            "Gn 9:16"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 9:13",
+            "Gn 9:14",
+            "Gn 9:16"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 9:13",
+            "Gn 9:14",
+            "Gn 9:16"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/arco-y-flechas",
+      "nombre": "Arco y flechas",
+      "actual": {
+        "source": [
+          "Gn 21:16",
+          "Gn 21:20",
+          "Gn 27:3",
+          "Gn 48:22",
+          "Gn 49:24",
+          "Gn 49:23"
+        ],
+        "master": [
+          "Gn 21:16",
+          "Gn 21:20",
+          "Gn 27:3",
+          "Gn 48:22",
+          "Gn 49:24",
+          "Gn 49:23"
+        ],
+        "modal": [
+          "Gn 21:16",
+          "Gn 21:20",
+          "Gn 27:3",
+          "Gn 48:22",
+          "Gn 49:24",
+          "Gn 49:23"
+        ],
+        "canonical": [
+          "objetos/arco-y-flechas",
+          "objetos/arco-y-flechas",
+          "objetos/arco-y-flechas"
+        ],
+        "titulo": "Arco y flechas (qešet / ḥēṣ)",
+        "transliteracion": "qešet / ḥēṣ",
+        "referencias": "Gn 9:13-16; 21:16, 20; 27:3; 48:22; 49:23-24; 1 S 2:4; 20:18-42; 2 S 1:22; 2 R 13:15-19; Sal 7:12-13; 18:34; 46:9; 64:3-4; 127:4-5; Jer 9:8; 49:35; Lm 2:4; Os 1:5; 2:18; Hab 3:9-11; Zac 9:10; Ef 6:16; Ap 6:2.\nGn 21:16 · Gn 21:20\nReferencias enlazadas en Génesis 25–50 (4)Bendición · Gn 27:3Testamento · Gn 48:22, Gn 49:23, Gn 49:24",
+        "retornos": [
+          "genesis/20/index.html#gn-21-16",
+          "genesis/20/index.html#gn-21-20",
+          "genesis/27/index.html#gn-27-3",
+          "genesis/47-27/index.html#gn-48-22",
+          "genesis/47-27/index.html#gn-49-23",
+          "genesis/47-27/index.html#gn-49-24"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Arma de proyectiles compuesta por una pieza flexible cuyos extremos están unidos mediante una cuerda que, al tensarse y soltarse, permite impulsar una flecha. El arco fue utilizado en el antiguo Oriente Próximo tanto para la caza como para la guerra. En los relatos bíblicos aparece asociado a la actividad de los cazadores, la capacidad militar, el juicio divino y la protección de Dios.",
+        "ruta": "docs/apendices/objetos/arco-y-flechas/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 21:16",
+        "Gn 27:3",
+        "Gn 48:22",
+        "Gn 49:24"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 21:20",
+          "Gn 49:23"
+        ],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 21:16",
+            "Gn 27:3",
+            "Gn 48:22",
+            "Gn 49:24"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 21:16",
+            "Gn 27:3",
+            "Gn 48:22",
+            "Gn 49:24"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 21:16",
+            "Gn 27:3",
+            "Gn 48:22",
+            "Gn 49:24"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/aretes",
+      "nombre": "Aretes",
+      "actual": {
+        "source": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47",
+          "Gn 35:4"
+        ],
+        "master": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47",
+          "Gn 35:4"
+        ],
+        "modal": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47",
+          "Gn 35:4"
+        ],
+        "canonical": [
+          "objetos/aretes",
+          "objetos/aretes",
+          "objetos/aretes"
+        ],
+        "titulo": "Aretes (nezem / ʿāgîl)",
+        "transliteracion": "nezem / ʿāgîl",
+        "referencias": "Gn 24:22, 30, 47; 35:2-4; Ex 32:2-4; 35:22; Nm 31:50; Jue 8:24-27; Job 42:11; Pr 11:22; 25:12; Is 3:19-21; Ez 16:11-13; Os 2:13.\nGn 24:22 · Gn 24:30 · Gn 24:47\nReferencias enlazadas en Génesis 25–50 (1)Despedidas · Gn 35:4",
+        "retornos": [
+          "genesis/24/index.html#gn-24-22",
+          "genesis/24/index.html#gn-24-30",
+          "genesis/24/index.html#gn-24-47",
+          "genesis/35/index.html#gn-35-4"
+        ],
+        "relaciones": [
+          "objetos/brazalete",
+          "materiales/oro",
+          "medidas/siclo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Piezas de joyería destinadas a adornar las orejas o, en determinados casos, la nariz, generalmente elaboradas con metales y, en ocasiones, decoradas con piedras preciosas. Los aretes fueron utilizados por hombres y mujeres en diferentes culturas del antiguo Oriente Próximo. En la Biblia aparecen como adornos personales, manifestaciones de riqueza, regalos y objetos vinculados a determinadas prácticas religiosas.",
+        "ruta": "docs/apendices/objetos/aretes/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 24:22",
+        "Gn 24:30",
+        "Gn 24:47",
+        "Gn 35:4"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47",
+            "Gn 35:4"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47",
+            "Gn 35:4"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47",
+            "Gn 35:4"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/baston",
+      "nombre": "Bastón",
+      "actual": {
+        "source": [
+          "Gn 32:10",
+          "Gn 38:18",
+          "Gn 38:25",
+          "Gn 49:10"
+        ],
+        "master": [
+          "Gn 32:10",
+          "Gn 38:18",
+          "Gn 38:25",
+          "Gn 49:10"
+        ],
+        "modal": [
+          "Gn 32:10",
+          "Gn 38:18",
+          "Gn 38:25",
+          "Gn 49:10"
+        ],
+        "canonical": [
+          "objetos/baston",
+          "objetos/baston",
+          "objetos/baston"
+        ],
+        "titulo": "Bastón (maṭṭeh / maqqēl / mišʿenet)",
+        "transliteracion": "maṭṭeh / maqqēl / mišʿenet",
+        "referencias": "Gn 30:37-41; 32:10; 38:18, 25; 47:31; 49:10; Ex 4:2-5, 17, 20; 14:16; 17:5-6; Nm 17:1-10; 1 S 17:40; Sal 23:4; Pr 13:24; 22:15; Is 36:6; Ez 29:6-7; Zac 8:4; Mr 6:8; Heb 11:21; Ap 2:27.\nReferencias enlazadas en Génesis 25–50 (4)Luchas · Gn 32:10Judá · Gn 38:18, Gn 38:25Testamento · Gn 49:10",
+        "retornos": [
+          "genesis/32/index.html#gn-32-10",
+          "genesis/38/index.html#gn-38-18",
+          "genesis/38/index.html#gn-38-25",
+          "genesis/47-27/index.html#gn-49-10"
+        ],
+        "relaciones": [
+          "objetos/cetro",
+          "objetos/cama"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Objeto alargado, generalmente de madera, utilizado como apoyo para caminar, instrumento de pastoreo o elemento de defensa. En el antiguo Oriente Próximo, el bastón formaba parte del equipamiento habitual de viajeros y pastores. En los relatos bíblicos también adquiere un significado simbólico relacionado con la autoridad, la protección, la dependencia y la intervención divina.",
+        "ruta": "docs/apendices/objetos/baston/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 32:10",
+        "Gn 38:18",
+        "Gn 38:25",
+        "Gn 49:10"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 32:10",
+            "Gn 38:18",
+            "Gn 38:25",
+            "Gn 49:10"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 32:10",
+            "Gn 38:18",
+            "Gn 38:25",
+            "Gn 49:10"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 32:10",
+            "Gn 38:18",
+            "Gn 38:25",
+            "Gn 49:10"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/brazalete",
+      "nombre": "Brazalete",
+      "actual": {
+        "source": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47"
+        ],
+        "master": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47"
+        ],
+        "modal": [
+          "Gn 24:22",
+          "Gn 24:30",
+          "Gn 24:47"
+        ],
+        "canonical": [
+          "objetos/brazalete",
+          "objetos/brazalete",
+          "objetos/brazalete"
+        ],
+        "titulo": "Brazalete (ṣāmîḏ)",
+        "transliteracion": "ṣāmîḏ",
+        "referencias": "Gn 24:22, 30, 47; Nm 31:48–50; Ez 16:11–13; 23:42.\nGn 24:30 · Gn 24:47",
+        "retornos": [
+          "genesis/24/index.html#gn-24-22",
+          "genesis/24/index.html#gn-24-30",
+          "genesis/24/index.html#gn-24-47"
+        ],
+        "relaciones": [
+          "objetos/aretes",
+          "materiales/oro",
+          "medidas/siclo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Adorno que rodea la muñeca o el brazo, elaborado con distintos materiales, entre ellos metales preciosos.",
+        "ruta": "docs/apendices/objetos/brazalete/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 24:22",
+        "Gn 24:30",
+        "Gn 24:47"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 24:22",
+            "Gn 24:30",
+            "Gn 24:47"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/cabana",
+      "nombre": "Cabaña",
+      "actual": {
+        "source": [
+          "Gn 33:17"
+        ],
+        "master": [
+          "Gn 33:17"
+        ],
+        "modal": [
+          "Gn 33:17"
+        ],
+        "canonical": [
+          "objetos/cabana",
+          "objetos/cabana",
+          "objetos/cabana"
+        ],
+        "titulo": "Cabaña (sukkâ)",
+        "transliteracion": "sukkâ",
+        "referencias": "Gn 33:17; Lv 23:34, 39-43; Dt 16:13-16; 2 S 11:11; 1 R 20:12, 16; Neh 8:14-18; Job 27:18; Is 1:8; 4:6; Am 9:11-12; Jon 4:5; Zac 14:16-19; Jn 7:2; Hch 15:13-18.\nReferencias enlazadas en Génesis 25–50 (1)Luchas · Gn 33:17",
+        "retornos": [
+          "genesis/32/index.html#gn-33-17"
+        ],
+        "relaciones": [
+          "lugares/sucot-jacob"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-moster-2021-sukkah"
+        ],
+        "modal_body": "Construcción ligera, generalmente provisional, elaborada con ramas, hojas y otros materiales vegetales, destinada a proporcionar refugio frente a las inclemencias del tiempo. En el antiguo Oriente Próximo, estas estructuras se utilizaban como viviendas temporales, refugios para el ganado y cobertizos agrícolas. En la Biblia adquieren también un significado religioso, especialmente a través de la Fiesta de los Tabernáculos.",
+        "ruta": "docs/apendices/objetos/cabana/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 33:17"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 33:17"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 33:17"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 33:17"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/cama",
+      "nombre": "Cama",
+      "actual": {
+        "source": [
+          "Gn 47:31",
+          "Gn 48:2",
+          "Gn 49:4",
+          "Gn 49:33"
+        ],
+        "master": [
+          "Gn 47:31",
+          "Gn 48:2",
+          "Gn 49:4",
+          "Gn 49:33"
+        ],
+        "modal": [
+          "Gn 47:31",
+          "Gn 48:2",
+          "Gn 49:4",
+          "Gn 49:33"
+        ],
+        "canonical": [
+          "objetos/cama",
+          "objetos/cama",
+          "objetos/cama"
+        ],
+        "titulo": "Cama (miṭṭâ / miškāḇ / ʿereś)",
+        "transliteracion": "miṭṭâ / miškāḇ / ʿereś",
+        "referencias": "Gn 35:22; 47:31; 48:2; 49:4, 33; Dt 3:11; 1 S 19:13-16; 2 S 3:31; 1 R 17:19-23; 2 R 4:21-37; Sal 4:4, 8; 6:6; 41:3; 63:6; Am 6:4-6; Mr 2:1-12; Heb 11:21; 13:4\nReferencias enlazadas en Génesis 25–50 (4)Testamento · Gn 47:31, Gn 48:2, Gn 49:4, Gn 49:33",
+        "retornos": [
+          "genesis/47-27/index.html#gn-47-31",
+          "genesis/47-27/index.html#gn-48-2",
+          "genesis/47-27/index.html#gn-49-4",
+          "genesis/47-27/index.html#gn-49-33"
+        ],
+        "relaciones": [
+          "objetos/baston"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Mueble o superficie destinada al descanso y al sueño. En el antiguo Oriente Próximo, las camas podían consistir en sencillas esteras extendidas sobre el suelo o en estructuras elevadas de madera provistas de una superficie flexible. En los relatos bíblicos, la cama aparece asociada al descanso, la enfermedad, la intimidad conyugal y los últimos momentos de la vida.",
+        "ruta": "docs/apendices/objetos/cama/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 47:31",
+        "Gn 48:2",
+        "Gn 49:4",
+        "Gn 49:33"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 47:31",
+            "Gn 48:2",
+            "Gn 49:4",
+            "Gn 49:33"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 47:31",
+            "Gn 48:2",
+            "Gn 49:4",
+            "Gn 49:33"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 47:31",
+            "Gn 48:2",
+            "Gn 49:4",
+            "Gn 49:33"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/canasta",
+      "nombre": "Canasta",
+      "actual": {
+        "source": [
+          "Gn 40:16",
+          "Gn 40:17",
+          "Gn 40:18"
+        ],
+        "master": [
+          "Gn 40:16",
+          "Gn 40:17",
+          "Gn 40:18"
+        ],
+        "modal": [
+          "Gn 40:16",
+          "Gn 40:17",
+          "Gn 40:18"
+        ],
+        "canonical": [
+          "objetos/canasta",
+          "objetos/canasta",
+          "objetos/canasta"
+        ],
+        "titulo": "Canasta (sal / ṭeneʾ / dûḏ)",
+        "transliteracion": "sal / ṭeneʾ / dûḏ",
+        "referencias": "Gn 40:16-19; Ex 29:2-3, 23, 32; Lv 8:2, 26, 31; Nm 6:15-19; Dt 26:2-11; 28:5, 17; Jer 5:27; 24:1-10; Am 8:1-3; Mt 14:20; 15:37; 16:9-10; Mr 8:19-20; Hch 9:25; 2 Co 11:32-33.\nReferencias enlazadas en Génesis 25–50 (3)Sueños · Gn 40:16, Gn 40:17, Gn 40:18",
+        "retornos": [
+          "genesis/39/index.html#gn-40-16",
+          "genesis/39/index.html#gn-40-17",
+          "genesis/39/index.html#gn-40-18"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Recipiente elaborado generalmente mediante el entrelazado de fibras vegetales, ramas flexibles, juncos o cañas, destinado a contener, transportar y almacenar diferentes productos. En el antiguo Oriente Próximo, las canastas desempeñaban un papel importante en las actividades domésticas, agrícolas, comerciales y religiosas. En los relatos bíblicos aparecen asociadas principalmente al transporte de alimentos, la presentación de ofrendas y la provisión divina.",
+        "ruta": "docs/apendices/objetos/canasta/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 40:16",
+        "Gn 40:17",
+        "Gn 40:18"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 40:16",
+            "Gn 40:17",
+            "Gn 40:18"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 40:16",
+            "Gn 40:17",
+            "Gn 40:18"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 40:16",
+            "Gn 40:17",
+            "Gn 40:18"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/carro",
+      "nombre": "Carro",
+      "actual": {
+        "source": [
+          "Gn 41:43",
+          "Gn 45:19",
+          "Gn 45:21",
+          "Gn 45:27",
+          "Gn 46:5",
+          "Gn 46:29",
+          "Gn 50:9"
+        ],
+        "master": [
+          "Gn 41:43",
+          "Gn 45:19",
+          "Gn 45:21",
+          "Gn 45:27",
+          "Gn 46:5",
+          "Gn 46:29",
+          "Gn 50:9"
+        ],
+        "modal": [
+          "Gn 41:43",
+          "Gn 45:19",
+          "Gn 45:21",
+          "Gn 45:27",
+          "Gn 46:5",
+          "Gn 46:29",
+          "Gn 50:9"
+        ],
+        "canonical": [
+          "objetos/carro",
+          "objetos/carro",
+          "objetos/carro"
+        ],
+        "titulo": "Carro (merkāḇâ / ʿăḡālâ / reḵeḇ)",
+        "transliteracion": "merkāḇâ / ʿăḡālâ / reḵeḇ",
+        "referencias": "Gn 41:43; 45:19, 21, 27; 46:5, 29; 50:9; Ex 14:6-28; Jos 11:4-9; Jue 4:3-16; 1 S 8:11; 2 S 15:1; 1 R 10:26-29; 2 R 2:11-12; 6:17; Sal 20:7; 46:9; Is 31:1; 66:15; Hab 3:8; Zac 6:1-8; Hch 8:28-39; Ap 9:9.\nReferencias enlazadas en Génesis 25–50 (7)Sueños · Gn 41:43Reencuentro · Gn 45:19, Gn 45:21, Gn 45:27, Gn 46:5, Gn 46:29Coda · Gn 50:9",
+        "retornos": [
+          "genesis/39/index.html#gn-41-43",
+          "genesis/45-4/index.html#gn-45-19",
+          "genesis/45-4/index.html#gn-45-21",
+          "genesis/45-4/index.html#gn-45-27",
+          "genesis/45-4/index.html#gn-46-5",
+          "genesis/45-4/index.html#gn-46-29",
+          "genesis/50/index.html#gn-50-9"
+        ],
+        "relaciones": [
+          "animales/caballo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Vehículo provisto de ruedas y generalmente arrastrado por animales, destinado al transporte de personas, mercancías o equipamiento militar. En el antiguo Oriente Próximo se desarrollaron diferentes tipos de carros, desde vehículos de carga tirados por bueyes hasta carros ligeros de guerra y representación tirados por caballos. En los relatos bíblicos aparecen asociados al transporte, la autoridad real, el poder militar y las manifestaciones del poder divino.",
+        "ruta": "docs/apendices/objetos/carro/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 41:43",
+        "Gn 45:19",
+        "Gn 45:21",
+        "Gn 45:27",
+        "Gn 46:5",
+        "Gn 46:29",
+        "Gn 50:9"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 41:43",
+            "Gn 45:19",
+            "Gn 45:21",
+            "Gn 45:27",
+            "Gn 46:5",
+            "Gn 46:29",
+            "Gn 50:9"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 41:43",
+            "Gn 45:19",
+            "Gn 45:21",
+            "Gn 45:27",
+            "Gn 46:5",
+            "Gn 46:29",
+            "Gn 50:9"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 41:43",
+            "Gn 45:19",
+            "Gn 45:21",
+            "Gn 45:27",
+            "Gn 46:5",
+            "Gn 46:29",
+            "Gn 50:9"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/cetro",
+      "nombre": "Cetro",
+      "actual": {
+        "source": [
+          "Gn 49:10"
+        ],
+        "master": [
+          "Gn 49:10"
+        ],
+        "modal": [
+          "Gn 49:10"
+        ],
+        "canonical": [
+          "objetos/cetro",
+          "objetos/cetro",
+          "objetos/cetro"
+        ],
+        "titulo": "Cetro (šēḇeṭ / maṭṭeh)",
+        "transliteracion": "šēḇeṭ / maṭṭeh",
+        "referencias": "Gn 49:10; Nm 24:17; Est 4:11; 5:2; 8:4; Sal 2:9; 45:6-7; 110:2; Is 14:5; Ez 19:11-14; Am 1:5, 8; Zac 10:11; Heb 1:8-9; Ap 2:27; 12:5; 19:15.\nReferencias enlazadas en Génesis 25–50 (1)Testamento · Gn 49:10",
+        "retornos": [
+          "genesis/47-27/index.html#gn-49-10"
+        ],
+        "relaciones": [
+          "objetos/baston"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Vara ceremonial utilizada como insignia de autoridad, especialmente por reyes y otros gobernantes. En las culturas del antiguo Oriente Próximo, los cetros formaban parte de los atributos de la realeza y representaban el poder de gobernar, impartir justicia y ejercer dominio sobre un territorio o pueblo. En la Biblia, el cetro adquiere una especial relevancia como símbolo de la autoridad real y del reinado mesiánico.",
+        "ruta": "docs/apendices/objetos/cetro/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 49:10"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 49:10"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 49:10"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 49:10"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/cilicio",
+      "nombre": "Cilicio",
+      "actual": {
+        "source": [],
+        "master": [],
+        "modal": [],
+        "canonical": [
+          "objetos/cilicio",
+          "objetos/cilicio",
+          "objetos/cilicio"
+        ],
+        "titulo": "Cilicio (śaq)",
+        "transliteracion": "śaq",
+        "referencias": "Gn 37:34; 42:25, 27, 35; 2 S 3:31; 1 R 21:27-29; 2 R 6:30; 19:1-2; Est 4:1-4; Job 16:15; Sal 30:11; 35:13; 69:11; Is 20:2; 58:5-7; Jer 6:26; Lm 2:10; Dn 9:3-5; Jl 1:8, 13; Am 8:10; Jon 3:5-10; Mt 11:21; Lc 10:13; Ap 6:12; 11:3.\nReferencias enlazadas en Génesis 25–50 (1)Venta · Gn 37:34",
+        "retornos": [
+          "genesis/37/index.html#gn-37-34"
+        ],
+        "relaciones": [
+          "objetos/saco"
+        ],
+        "bibliografia": [
+          "bib-ben-yehuda-2019-textile-production",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Prenda o pieza de tela áspera, elaborada generalmente con pelo de cabra y utilizada como manifestación externa de dolor, duelo, humillación o arrepentimiento. En el antiguo Oriente Próximo, vestirse con cilicio constituía una forma de expresar públicamente la aflicción personal o colectiva. En la Biblia aparece frecuentemente asociado al luto, el ayuno, la penitencia y la súplica ante Dios.",
+        "ruta": "docs/apendices/objetos/cilicio/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 37:34"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 37:34"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 37:34"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 37:34"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 37:34"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/cisterna",
+      "nombre": "Cisterna",
+      "actual": {
+        "source": [
+          "Gn 37:20",
+          "Gn 37:22",
+          "Gn 37:24",
+          "Gn 37:28",
+          "Gn 37:29"
+        ],
+        "master": [
+          "Gn 37:20",
+          "Gn 37:22",
+          "Gn 37:24",
+          "Gn 37:28",
+          "Gn 37:29"
+        ],
+        "modal": [
+          "Gn 37:20",
+          "Gn 37:22",
+          "Gn 37:24",
+          "Gn 37:28",
+          "Gn 37:29"
+        ],
+        "canonical": [
+          "objetos/cisterna",
+          "objetos/cisterna",
+          "objetos/cisterna"
+        ],
+        "titulo": "Cisterna (bôr)",
+        "transliteracion": "bôr",
+        "referencias": "Gn 37:20, 22, 24, 28-29; 40:15; 41:14; Ex 21:33-34; Lv 11:36; Dt 6:11; 2 Cr 26:10; Neh 9:25; Sal 28:1; 40:2; 88:6; Pr 5:15-18; Ec 12:6; Is 38:18; Jer 2:13; 38:6-13; 41:7-9; Lm 3:53-55; Ez 32:18-30; Zac 9:11.\nReferencias enlazadas en Génesis 25–50 (5)Venta · Gn 37:20, Gn 37:22, Gn 37:24, Gn 37:28, Gn 37:29",
+        "retornos": [
+          "genesis/37/index.html#gn-37-20",
+          "genesis/37/index.html#gn-37-22",
+          "genesis/37/index.html#gn-37-24",
+          "genesis/37/index.html#gn-37-28",
+          "genesis/37/index.html#gn-37-29"
+        ],
+        "relaciones": [
+          "objetos/pozo",
+          "materiales/agua"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-junge-2021-rock-cut-cisterns"
+        ],
+        "modal_body": "Depósito destinado principalmente a recoger y almacenar agua, generalmente excavado en el terreno o en la roca. En las regiones del antiguo Oriente Próximo donde las precipitaciones eran escasas o estacionales, las cisternas desempeñaban un papel fundamental para garantizar el abastecimiento de agua. En los relatos bíblicos también aparecen utilizadas como lugares de confinamiento y adquieren un significado simbólico relacionado con la aflicción, la muerte y la liberación.",
+        "ruta": "docs/apendices/objetos/cisterna/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 37:20",
+        "Gn 37:22",
+        "Gn 37:24",
+        "Gn 37:28",
+        "Gn 37:29"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 37:20",
+            "Gn 37:22",
+            "Gn 37:24",
+            "Gn 37:28",
+            "Gn 37:29"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 37:20",
+            "Gn 37:22",
+            "Gn 37:24",
+            "Gn 37:28",
+            "Gn 37:29"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 37:20",
+            "Gn 37:22",
+            "Gn 37:24",
+            "Gn 37:28",
+            "Gn 37:29"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/copa",
+      "nombre": "Copa",
+      "actual": {
+        "source": [
+          "Gn 40:11",
+          "Gn 40:13",
+          "Gn 40:21",
+          "Gn 44:2",
+          "Gn 44:5",
+          "Gn 44:9",
+          "Gn 44:10",
+          "Gn 44:12",
+          "Gn 44:16",
+          "Gn 44:17"
+        ],
+        "master": [
+          "Gn 40:11",
+          "Gn 40:13",
+          "Gn 40:21",
+          "Gn 44:2",
+          "Gn 44:5",
+          "Gn 44:9",
+          "Gn 44:10",
+          "Gn 44:12",
+          "Gn 44:16",
+          "Gn 44:17"
+        ],
+        "modal": [
+          "Gn 40:11",
+          "Gn 40:13",
+          "Gn 40:21",
+          "Gn 44:2",
+          "Gn 44:5",
+          "Gn 44:9",
+          "Gn 44:10",
+          "Gn 44:12",
+          "Gn 44:16",
+          "Gn 44:17"
+        ],
+        "canonical": [
+          "objetos/copa",
+          "objetos/copa",
+          "objetos/copa"
+        ],
+        "titulo": "Copa (kôs / gāḇîaʿ)",
+        "transliteracion": "kôs / gāḇîaʿ",
+        "referencias": "Gn 40:11, 13, 21; 44:2-17; Ex 25:31-34; Sal 16:5; 23:5; 75:8; 116:13; Is 51:17-22; Jer 25:15-29; 35:5; Ez 23:31-34; Hab 2:16; Mt 20:22-23; 26:27-28, 39-42; Lc 22:20; Jn 18:11; 1 Co 10:16-21; 11:23-29; Ap 14:10; 16:19; 17:4; 18:6.\nReferencias enlazadas en Génesis 25–50 (10)Sueños · Gn 40:11, Gn 40:13, Gn 40:21Hambre · Gn 44:2, Gn 44:5, Gn 44:9, Gn 44:10, Gn 44:12, Gn 44:16, Gn 44:17",
+        "retornos": [
+          "genesis/39/index.html#gn-40-11",
+          "genesis/39/index.html#gn-40-13",
+          "genesis/39/index.html#gn-40-21",
+          "genesis/41-46/index.html#gn-44-2",
+          "genesis/41-46/index.html#gn-44-5",
+          "genesis/41-46/index.html#gn-44-9",
+          "genesis/41-46/index.html#gn-44-10",
+          "genesis/41-46/index.html#gn-44-12",
+          "genesis/41-46/index.html#gn-44-16",
+          "genesis/41-46/index.html#gn-44-17"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Recipiente destinado principalmente a contener y beber líquidos, elaborado con materiales como cerámica, madera, piedra, vidrio o metal. En el antiguo Oriente Próximo, las copas se utilizaban tanto en la vida cotidiana como en banquetes, ceremonias cortesanas y prácticas religiosas. En la Biblia adquieren una importante dimensión simbólica relacionada con la bendición, el sufrimiento, el juicio divino y el establecimiento del nuevo pacto.",
+        "ruta": "docs/apendices/objetos/copa/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 40:11",
+        "Gn 40:13",
+        "Gn 40:21",
+        "Gn 44:2",
+        "Gn 44:5",
+        "Gn 44:9",
+        "Gn 44:10",
+        "Gn 44:12",
+        "Gn 44:16",
+        "Gn 44:17"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 40:11",
+            "Gn 40:13",
+            "Gn 40:21",
+            "Gn 44:2",
+            "Gn 44:5",
+            "Gn 44:9",
+            "Gn 44:10",
+            "Gn 44:12",
+            "Gn 44:16",
+            "Gn 44:17"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 40:11",
+            "Gn 40:13",
+            "Gn 40:21",
+            "Gn 44:2",
+            "Gn 44:5",
+            "Gn 44:9",
+            "Gn 44:10",
+            "Gn 44:12",
+            "Gn 44:16",
+            "Gn 44:17"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 40:11",
+            "Gn 40:13",
+            "Gn 40:21",
+            "Gn 44:2",
+            "Gn 44:5",
+            "Gn 44:9",
+            "Gn 44:10",
+            "Gn 44:12",
+            "Gn 44:16",
+            "Gn 44:17"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/escalera-de-jacob",
+      "nombre": "Escalera de Jacob",
+      "actual": {
+        "source": [
+          "Gn 28:12"
+        ],
+        "master": [
+          "Gn 28:12"
+        ],
+        "modal": [
+          "Gn 28:12"
+        ],
+        "canonical": [
+          "objetos/escalera-de-jacob",
+          "objetos/escalera-de-jacob",
+          "objetos/escalera-de-jacob"
+        ],
+        "titulo": "Escalera de Jacob (sullām)",
+        "transliteracion": "sullām",
+        "referencias": "Gn 11:4; 28:10-22; 31:13; 35:1-7; Jn 1:51.\nReferencias enlazadas en Génesis 25–50 (1)Piedra · Gn 28:12",
+        "retornos": [
+          "genesis/27-41/index.html#gn-28-12"
+        ],
+        "relaciones": [
+          "lugares/bet-el",
+          "objetos/puerta"
+        ],
+        "bibliografia": [
+          "bib-biblical-studies-press-2005-net",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-cohen-1978-biblical-hapax-legomena-in-the",
+          "bib-oblath-2001-to-sleep-perchance-to-dream"
+        ],
+        "modal_body": "Estructura contemplada por Jacob en un sueño, que se apoyaba sobre la tierra y cuyo extremo superior alcanzaba el cielo. Por ella ascendían y descendían los ángeles de Dios. A diferencia de otros objetos mencionados en Génesis, la escalera de Jacob pertenece al ámbito de las visiones y no se presenta como una construcción material. Su significado está relacionado con la comunicación entre el cielo y la tierra, la presencia de Dios y la reafirmación de las promesas divinas.",
+        "ruta": "docs/apendices/objetos/escalera-de-jacob/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 28:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 28:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 28:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 28:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/espada",
+      "nombre": "Espada",
+      "actual": {
+        "source": [
+          "Gn 27:40",
+          "Gn 34:25",
+          "Gn 48:22",
+          "Gn 49:5"
+        ],
+        "master": [
+          "Gn 27:40",
+          "Gn 34:25",
+          "Gn 48:22",
+          "Gn 49:5"
+        ],
+        "modal": [
+          "Gn 27:40",
+          "Gn 34:25",
+          "Gn 48:22",
+          "Gn 49:5"
+        ],
+        "canonical": [
+          "objetos/espada",
+          "objetos/espada",
+          "objetos/espada"
+        ],
+        "titulo": "Espada (ḥereḇ)",
+        "transliteracion": "ḥereḇ",
+        "referencias": "Gn 3:24; 27:40; 34:25-26; 48:22; 49:5-7; Ex 17:13; 20:25; Jos 5:13; 1 S 17:50-51; 1 R 3:24-28; Sal 57:4; Is 2:4; 49:2; Ez 14:21; 21:1-32; Mi 4:3; Mt 10:34-36; 26:51-52; Lc 2:35; Jn 18:10-11; Ro 13:4; Ef 6:17; Heb 4:12; Ap 1:16; 2:16; 6:8; 19:15, 21.\nReferencias enlazadas en Génesis 25–50 (4)Bendición · Gn 27:40Horror · Gn 34:25Testamento · Gn 48:22, Gn 49:5",
+        "retornos": [
+          "genesis/27/index.html#gn-27-40",
+          "genesis/33-18/index.html#gn-34-25",
+          "genesis/47-27/index.html#gn-48-22",
+          "genesis/47-27/index.html#gn-49-5"
+        ],
+        "relaciones": [
+          "objetos/espada-encendida"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Arma blanca provista de una hoja alargada y una empuñadura, utilizada para cortar o perforar. En el antiguo Oriente Próximo, la espada formaba parte del armamento de los guerreros y podía constituir un distintivo de posición militar y autoridad. En la Biblia aparece frecuentemente asociada a la guerra, la violencia, el juicio divino y el ejercicio del poder, aunque también adquiere significados espirituales relacionados con la palabra de Dios.",
+        "ruta": "docs/apendices/objetos/espada/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 27:40",
+        "Gn 34:25",
+        "Gn 48:22",
+        "Gn 49:5"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 27:40",
+            "Gn 34:25",
+            "Gn 48:22",
+            "Gn 49:5"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 27:40",
+            "Gn 34:25",
+            "Gn 48:22",
+            "Gn 49:5"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 27:40",
+            "Gn 34:25",
+            "Gn 48:22",
+            "Gn 49:5"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/espada-encendida",
+      "nombre": "Espada encendida",
+      "actual": {
+        "source": [
+          "Gn 3:24",
+          "Gn 3:22-24"
+        ],
+        "master": [
+          "Gn 3:24",
+          "Gn 3:22-24"
+        ],
+        "modal": [
+          "Gn 3:24",
+          "Gn 3:22-24"
+        ],
+        "canonical": [
+          "objetos/espada-encendida",
+          "objetos/espada-encendida",
+          "objetos/espada-encendida"
+        ],
+        "titulo": "Espada encendida (lahaṭ haḥereḇ)",
+        "transliteracion": "lahaṭ haḥereḇ",
+        "referencias": "Gn 3:22-24; Ex 25:18-22; 26:31-33; Ap 2:7; 22:14.\nGn 3:24",
+        "retornos": [
+          "genesis/2/index.html#gn-3-22",
+          "genesis/2/index.html#gn-3-24"
+        ],
+        "relaciones": [
+          "onomastico/adan",
+          "onomastico/eva",
+          "animales/querubin",
+          "animales/arbol-de-la-vida",
+          "lugares/eden",
+          "objetos/espada"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-hendel-1985-flame-whirling-sword",
+          "bib-lanfer-2012-remembering-eden"
+        ],
+        "modal_body": "Espada de apariencia flameante colocada por Dios al oriente del jardín de Edén después de la expulsión de Adán y Eva. Según Génesis 3:24, giraba en todas direcciones y, junto con los querubines, tenía la función de guardar el camino hacia el árbol de la vida, impidiendo que los seres humanos accedieran nuevamente a él.",
+        "ruta": "docs/apendices/objetos/espada-encendida/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 3:24"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 3:22-24"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 3:24"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 3:24"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 3:24"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/estela",
+      "nombre": "Estela",
+      "actual": {
+        "source": [
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:51",
+          "Gn 31:52",
+          "Gn 35:14",
+          "Gn 35:20"
+        ],
+        "master": [
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:51",
+          "Gn 31:52",
+          "Gn 35:14",
+          "Gn 35:20"
+        ],
+        "modal": [
+          "Gn 28:18",
+          "Gn 28:22",
+          "Gn 31:13",
+          "Gn 31:45",
+          "Gn 31:51",
+          "Gn 31:52",
+          "Gn 35:14",
+          "Gn 35:20"
+        ],
+        "canonical": [
+          "objetos/estela",
+          "objetos/estela",
+          "objetos/estela"
+        ],
+        "titulo": "Estela (maṣṣēḇâ)",
+        "transliteracion": "maṣṣēḇâ",
+        "referencias": "Gn 28:18, 22; 31:13, 45-52; 35:14, 20; Ex 23:24; 24:4; 34:13; Lv 26:1; Dt 7:5; 12:3; 16:22; 2 S 18:18; 2 R 3:2; 10:26-27; 17:10; 18:4; 23:14; Is 19:19-21; Os 3:4; 10:1-2; Mi 5:13\nReferencias enlazadas en Génesis 25–50 (8)Piedra · Gn 28:18, Gn 28:22Salario · Gn 31:13, Gn 31:45, Gn 31:51, Gn 31:52Despedidas · Gn 35:14, Gn 35:20",
+        "retornos": [
+          "genesis/27-41/index.html#gn-28-18",
+          "genesis/27-41/index.html#gn-28-22",
+          "genesis/30-25/index.html#gn-31-13",
+          "genesis/30-25/index.html#gn-31-45",
+          "genesis/30-25/index.html#gn-31-51",
+          "genesis/30-25/index.html#gn-31-52",
+          "genesis/35/index.html#gn-35-14",
+          "genesis/35/index.html#gn-35-20"
+        ],
+        "relaciones": [
+          "objetos/majano",
+          "materiales/piedra"
+        ],
+        "bibliografia": [
+          "bib-avner-2001-sacred-stones-in-the-desert",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-day-2005-temple-and-worship-in-biblical"
+        ],
+        "modal_body": "Monumento generalmente constituido por una piedra colocada verticalmente, destinado a conmemorar acontecimientos, señalar lugares, recordar a personas fallecidas o desempeñar funciones religiosas. En el antiguo Oriente Próximo, las estelas podían consistir en piedras sin labrar o en monumentos elaborados con inscripciones y representaciones figurativas. En los relatos bíblicos aparecen asociadas a los encuentros con Dios, la celebración de pactos, la memoria de los difuntos y determinadas prácticas de culto.",
+        "ruta": "docs/apendices/objetos/estela/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 28:18",
+        "Gn 28:22",
+        "Gn 31:13",
+        "Gn 31:45",
+        "Gn 31:51",
+        "Gn 31:52",
+        "Gn 35:14",
+        "Gn 35:20"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:51",
+            "Gn 31:52",
+            "Gn 35:14",
+            "Gn 35:20"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:51",
+            "Gn 31:52",
+            "Gn 35:14",
+            "Gn 35:20"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 28:18",
+            "Gn 28:22",
+            "Gn 31:13",
+            "Gn 31:45",
+            "Gn 31:51",
+            "Gn 31:52",
+            "Gn 35:14",
+            "Gn 35:20"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/idolo",
+      "nombre": "Ídolo",
+      "actual": {
+        "source": [
+          "Gn 35:2",
+          "Gn 35:4"
+        ],
+        "master": [
+          "Gn 35:2",
+          "Gn 35:4"
+        ],
+        "modal": [
+          "Gn 35:2",
+          "Gn 35:4"
+        ],
+        "canonical": [
+          "objetos/idolo",
+          "objetos/idolo",
+          "objetos/idolo"
+        ],
+        "titulo": "Ídolo (pesel / ʿāṣāḇ / ʾĕlîl)",
+        "transliteracion": "pesel / ʿāṣāḇ / ʾĕlîl",
+        "referencias": "Gn 31:19, 30-35; 35:2-4; Ex 20:3-6; 32:1-6; Lv 19:4; 26:1; Dt 4:15-19; Jos 24:14-23; Jue 17–18; 1 R 12:26-33; Sal 96:5; 115:4-8; 135:15-18; Is 44:9-20; Jer 3:6-9; 10:1-16; Ez 14:3-7; Dn 3:1-18; Hab 2:18-19; Hch 17:16-31; Ro 1:22-25; 1 Co 8:4-6; 10:14-21; Gá 5:20; Ef 5:5; Col 3:5; 1 Jn 5:21; Ap 9:20.\nReferencias enlazadas en Génesis 25–50 (2)Despedidas · Gn 35:2, Gn 35:4",
+        "retornos": [
+          "genesis/35/index.html#gn-35-2",
+          "genesis/35/index.html#gn-35-4"
+        ],
+        "relaciones": [
+          "objetos/terafin"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-day-2005-temple-and-worship-in-biblical",
+          "bib-hundley-2013-gods-in-dwellings-temples-and",
+          "bib-sommer-2009-the-bodies-of-god-and",
+          "bib-walker-2001-the-induction-of-the-cult"
+        ],
+        "modal_body": "Objeto al que se atribuye carácter divino o que representa a una divinidad y recibe algún tipo de veneración religiosa. En el antiguo Oriente Próximo, las imágenes de los dioses desempeñaban un papel fundamental en el culto público y doméstico. Podían elaborarse con piedra, madera, arcilla o metal y presentar formas humanas, animales o combinaciones de ambas. En la Biblia, la fabricación y veneración de ídolos se condena como una transgresión de la fidelidad debida a Dios.",
+        "ruta": "docs/apendices/objetos/idolo/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 31:19",
+        "Gn 31:30",
+        "Gn 31:32",
+        "Gn 31:34",
+        "Gn 31:35",
+        "Gn 35:2",
+        "Gn 35:4"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 31:19",
+          "Gn 31:30",
+          "Gn 31:32",
+          "Gn 31:34",
+          "Gn 31:35"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35",
+            "Gn 35:2",
+            "Gn 35:4"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35",
+            "Gn 35:2",
+            "Gn 35:4"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35",
+            "Gn 35:2",
+            "Gn 35:4"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/majano",
+      "nombre": "Majano",
+      "actual": {
+        "source": [
+          "Gn 31:48",
+          "Gn 31:51"
+        ],
+        "master": [
+          "Gn 31:48",
+          "Gn 31:51"
+        ],
+        "modal": [
+          "Gn 31:48",
+          "Gn 31:51"
+        ],
+        "canonical": [
+          "objetos/majano",
+          "objetos/majano",
+          "objetos/majano"
+        ],
+        "titulo": "Majano (gal)",
+        "transliteracion": "gal",
+        "referencias": "Gn 31:45-52; Jos 7:25-26; 8:29; 2 S 18:17-18; Job 8:17; 15:28; 2 R 19:25; Is 25:2; 37:26; Jer 9:11; 51:37; Os 12:11.\nReferencias enlazadas en Génesis 25–50 (2)Salario · Gn 31:48, Gn 31:51",
+        "retornos": [
+          "genesis/30-25/index.html#gn-31-48",
+          "genesis/30-25/index.html#gn-31-51"
+        ],
+        "relaciones": [
+          "lugares/pacto-jacob-laban",
+          "objetos/estela",
+          "materiales/piedra"
+        ],
+        "bibliografia": [
+          "bib-avner-2001-sacred-stones-in-the-desert",
+          "bib-avner-2023-prehistoric-cult-sites",
+          "bib-brown-driver-briggs-1906-lexicon"
+        ],
+        "modal_body": "Montón de piedras reunidas intencionadamente para señalar un lugar, delimitar un territorio o conmemorar un acontecimiento. En el antiguo Oriente Próximo, estas estructuras podían desempeñar funciones agrícolas, funerarias, territoriales y conmemorativas. En los relatos bíblicos, los majanos aparecen asociados al establecimiento de pactos, la memoria de determinados acontecimientos y, en ocasiones, al juicio y la derrota.",
+        "ruta": "docs/apendices/objetos/majano/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 31:46",
+        "Gn 31:47",
+        "Gn 31:48",
+        "Gn 31:51",
+        "Gn 31:52"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 31:46",
+          "Gn 31:47",
+          "Gn 31:52"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 31:46",
+            "Gn 31:47",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 31:52"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 31:46",
+            "Gn 31:47",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 31:52"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 31:46",
+            "Gn 31:47",
+            "Gn 31:48",
+            "Gn 31:51",
+            "Gn 31:52"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/manto",
+      "nombre": "Manto",
+      "actual": {
+        "source": [
+          "Gn 9:23",
+          "Gn 25:25",
+          "Gn 49:11"
+        ],
+        "master": [
+          "Gn 9:23",
+          "Gn 25:25",
+          "Gn 49:11"
+        ],
+        "modal": [
+          "Gn 9:23",
+          "Gn 25:25",
+          "Gn 49:11"
+        ],
+        "canonical": [
+          "objetos/manto",
+          "objetos/manto",
+          "objetos/manto"
+        ],
+        "titulo": "Manto (ʾadderet / məʿîl / śimlâ / sûṯ)",
+        "transliteracion": "ʾadderet / məʿîl / śimlâ / sûṯ",
+        "referencias": "Gn 25:25; 49:11; Ex 22:26-27; 28:31-35; Jos 7:21, 24; Rut 3:9; 1 S 15:27-28; 24:4-6; 28:14; 1 R 19:13, 19-21; 2 R 2:8-15; Is 61:3, 10; Ez 16:8; Jon 3:6; Zac 13:4; Mt 5:40; 27:28-31; Mr 5:25-34; Jn 19:23-24.\nGn 9:23\nReferencias enlazadas en Génesis 25–50 (2)Isaac · Gn 25:25Testamento · Gn 49:11",
+        "retornos": [
+          "genesis/6/index.html#gn-9-23",
+          "genesis/25-19/index.html#gn-25-25",
+          "genesis/47-27/index.html#gn-49-11"
+        ],
+        "relaciones": [
+          "objetos/tunica"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Prenda de vestir exterior utilizada para cubrir el cuerpo y protegerlo del frío y otras inclemencias del tiempo. En el antiguo Oriente Próximo, los mantos podían desempeñar funciones prácticas, ceremoniales y religiosas, además de constituir distintivos de posición social. En los relatos bíblicos aparecen asociados a la identidad personal, la autoridad, la misión profética, la protección y la justicia divina.",
+        "ruta": "docs/apendices/objetos/manto/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 9:23",
+        "Gn 25:25",
+        "Gn 49:11"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 9:23",
+            "Gn 25:25",
+            "Gn 49:11"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 9:23",
+            "Gn 25:25",
+            "Gn 49:11"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 9:23",
+            "Gn 25:25",
+            "Gn 49:11"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/mesa",
+      "nombre": "Mesa",
+      "actual": {
+        "source": [
+          "Gn 43:34"
+        ],
+        "master": [
+          "Gn 43:34"
+        ],
+        "modal": [
+          "Gn 43:34"
+        ],
+        "canonical": [
+          "objetos/mesa",
+          "objetos/mesa",
+          "objetos/mesa"
+        ],
+        "titulo": "Mesa (šulḥān)",
+        "transliteracion": "šulḥān",
+        "referencias": "Gn 43:31-34; Ex 25:23-30; 37:10-16; Lv 24:5-9; 1 S 20:29, 34; 2 S 9:7-13; 1 R 4:27; 10:5; Sal 23:5; 78:19; 128:3; Is 65:11; Mal 1:7, 12; Mt 15:27; 21:12; Lc 16:21; 22:21, 30; Hch 6:2; 1 Co 10:21; Heb 9:2.\nReferencias enlazadas en Génesis 25–50 (1)Hambre · Gn 43:34",
+        "retornos": [
+          "genesis/41-46/index.html#gn-43-34"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Mueble provisto de una superficie sobre la que se colocan alimentos, recipientes y otros objetos. En el antiguo Oriente Próximo, las mesas se utilizaban en el ámbito doméstico, en los banquetes reales y en las ceremonias religiosas. En los relatos bíblicos adquieren un significado simbólico relacionado con la hospitalidad, la comunión, la provisión divina y la participación en el culto.",
+        "ruta": "docs/apendices/objetos/mesa/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 43:34"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 43:34"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 43:34"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 43:34"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/pozo",
+      "nombre": "Pozo",
+      "actual": {
+        "source": [
+          "Gn 16:14",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 21:30",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:16",
+          "Gn 24:20",
+          "Gn 24:29",
+          "Gn 24:30",
+          "Gn 24:42",
+          "Gn 24:43",
+          "Gn 24:45",
+          "Gn 24:62",
+          "Gn 26:15",
+          "Gn 26:18",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:21",
+          "Gn 26:22",
+          "Gn 26:25",
+          "Gn 26:32",
+          "Gn 26:33",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10"
+        ],
+        "master": [
+          "Gn 16:14",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 21:30",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:16",
+          "Gn 24:20",
+          "Gn 24:29",
+          "Gn 24:30",
+          "Gn 24:42",
+          "Gn 24:43",
+          "Gn 24:45",
+          "Gn 24:62",
+          "Gn 26:15",
+          "Gn 26:18",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:21",
+          "Gn 26:22",
+          "Gn 26:25",
+          "Gn 26:32",
+          "Gn 26:33",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10"
+        ],
+        "modal": [
+          "Gn 16:14",
+          "Gn 21:19",
+          "Gn 21:25",
+          "Gn 21:30",
+          "Gn 24:11",
+          "Gn 24:13",
+          "Gn 24:16",
+          "Gn 24:20",
+          "Gn 24:29",
+          "Gn 24:30",
+          "Gn 24:42",
+          "Gn 24:43",
+          "Gn 24:45",
+          "Gn 24:62",
+          "Gn 26:15",
+          "Gn 26:18",
+          "Gn 26:19",
+          "Gn 26:20",
+          "Gn 26:21",
+          "Gn 26:22",
+          "Gn 26:25",
+          "Gn 26:32",
+          "Gn 26:33",
+          "Gn 29:2",
+          "Gn 29:3",
+          "Gn 29:8",
+          "Gn 29:10"
+        ],
+        "canonical": [
+          "objetos/pozo",
+          "objetos/pozo",
+          "objetos/pozo"
+        ],
+        "titulo": "Pozo (bəʾēr)",
+        "transliteracion": "bəʾēr",
+        "referencias": "Gn 14:10; 16:7, 14; 21:19, 25-34; 24:11-20, 62; 25:11; 26:15-33; 29:2-10; Ex 2:15-21; Nm 20:17; 21:16-18, 22; Pr 5:15-18; Cnt 4:15; Jn 4:5-26.\nGn 16:14 · Gn 21:19 · Gn 21:25 · Gn 21:30 · Gn 24:11 · Gn 24:13 · Gn 24:16 · Gn 24:20 · Gn 24:29 · Gn 24:30 · Gn 24:42 · Gn 24:43 · Gn 24:45 · Gn 24:62\nReferencias enlazadas en Génesis 25–50 (14)Isaac · Gn 26:15, Gn 26:18, Gn 26:19, Gn 26:20, Gn 26:21, Gn 26:22, Gn 26:25, Gn 26:32, Gn 26:33Trabajo · Gn 29:2, Gn 29:3, Gn 29:8, Gn 29:10Venta · Gn 37:24",
+        "retornos": [
+          "genesis/16/index.html#gn-16-14",
+          "genesis/20/index.html#gn-21-19",
+          "genesis/20/index.html#gn-21-25",
+          "genesis/20/index.html#gn-21-30",
+          "genesis/24/index.html#gn-24-11",
+          "genesis/24/index.html#gn-24-13",
+          "genesis/24/index.html#gn-24-16",
+          "genesis/24/index.html#gn-24-20",
+          "genesis/24/index.html#gn-24-29",
+          "genesis/24/index.html#gn-24-30",
+          "genesis/24/index.html#gn-24-42",
+          "genesis/24/index.html#gn-24-43",
+          "genesis/24/index.html#gn-24-45",
+          "genesis/24/index.html#gn-24-62",
+          "genesis/25-19/index.html#gn-26-15",
+          "genesis/25-19/index.html#gn-26-18",
+          "genesis/25-19/index.html#gn-26-19",
+          "genesis/25-19/index.html#gn-26-20",
+          "genesis/25-19/index.html#gn-26-21",
+          "genesis/25-19/index.html#gn-26-22",
+          "genesis/25-19/index.html#gn-26-25",
+          "genesis/25-19/index.html#gn-26-32",
+          "genesis/25-19/index.html#gn-26-33",
+          "genesis/29/index.html#gn-29-2",
+          "genesis/29/index.html#gn-29-3",
+          "genesis/29/index.html#gn-29-8",
+          "genesis/29/index.html#gn-29-10",
+          "genesis/37/index.html#gn-37-24"
+        ],
+        "relaciones": [
+          "objetos/cisterna",
+          "materiales/agua",
+          "objetos/abrevadero"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-weinberger-2008-water-systems"
+        ],
+        "modal_body": "Excavación realizada en el terreno con el propósito de acceder al agua subterránea y permitir su extracción. En las regiones áridas y semiáridas del antiguo Oriente Próximo, los pozos constituían una infraestructura fundamental para el abastecimiento de las poblaciones, el mantenimiento del ganado y el establecimiento de asentamientos. En los relatos bíblicos aparecen asociados a la provisión divina, la prosperidad, los derechos territoriales y los encuentros personales.",
+        "ruta": "docs/apendices/objetos/pozo/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 21:19",
+        "Gn 21:25",
+        "Gn 21:30",
+        "Gn 24:11",
+        "Gn 24:13",
+        "Gn 24:16",
+        "Gn 24:20",
+        "Gn 24:29",
+        "Gn 24:30",
+        "Gn 24:42",
+        "Gn 24:43",
+        "Gn 24:45",
+        "Gn 26:15",
+        "Gn 26:18",
+        "Gn 26:19",
+        "Gn 26:20",
+        "Gn 26:21",
+        "Gn 26:22",
+        "Gn 26:25",
+        "Gn 26:32",
+        "Gn 26:33",
+        "Gn 29:2",
+        "Gn 29:3",
+        "Gn 29:8",
+        "Gn 29:10"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 16:14",
+          "Gn 24:62"
+        ],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 21:30",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:16",
+            "Gn 24:20",
+            "Gn 24:29",
+            "Gn 24:30",
+            "Gn 24:42",
+            "Gn 24:43",
+            "Gn 24:45",
+            "Gn 26:15",
+            "Gn 26:18",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:21",
+            "Gn 26:22",
+            "Gn 26:25",
+            "Gn 26:32",
+            "Gn 26:33",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 21:30",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:16",
+            "Gn 24:20",
+            "Gn 24:29",
+            "Gn 24:30",
+            "Gn 24:42",
+            "Gn 24:43",
+            "Gn 24:45",
+            "Gn 26:15",
+            "Gn 26:18",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:21",
+            "Gn 26:22",
+            "Gn 26:25",
+            "Gn 26:32",
+            "Gn 26:33",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 21:19",
+            "Gn 21:25",
+            "Gn 21:30",
+            "Gn 24:11",
+            "Gn 24:13",
+            "Gn 24:16",
+            "Gn 24:20",
+            "Gn 24:29",
+            "Gn 24:30",
+            "Gn 24:42",
+            "Gn 24:43",
+            "Gn 24:45",
+            "Gn 26:15",
+            "Gn 26:18",
+            "Gn 26:19",
+            "Gn 26:20",
+            "Gn 26:21",
+            "Gn 26:22",
+            "Gn 26:25",
+            "Gn 26:32",
+            "Gn 26:33",
+            "Gn 29:2",
+            "Gn 29:3",
+            "Gn 29:8",
+            "Gn 29:10"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/puerta",
+      "nombre": "Puerta",
+      "actual": {
+        "source": [
+          "Gn 4:7",
+          "Gn 6:16",
+          "Gn 7:16",
+          "Gn 19:6",
+          "Gn 19:9",
+          "Gn 19:10",
+          "Gn 19:11",
+          "Gn 23:10",
+          "Gn 23:18",
+          "Gn 28:17",
+          "Gn 34:20",
+          "Gn 34:24"
+        ],
+        "master": [
+          "Gn 4:7",
+          "Gn 6:16",
+          "Gn 7:16",
+          "Gn 19:6",
+          "Gn 19:9",
+          "Gn 19:10",
+          "Gn 19:11",
+          "Gn 23:10",
+          "Gn 23:18",
+          "Gn 28:17",
+          "Gn 34:20",
+          "Gn 34:24"
+        ],
+        "modal": [
+          "Gn 4:7",
+          "Gn 6:16",
+          "Gn 7:16",
+          "Gn 19:6",
+          "Gn 19:9",
+          "Gn 19:10",
+          "Gn 19:11",
+          "Gn 23:10",
+          "Gn 23:18",
+          "Gn 28:17",
+          "Gn 34:20",
+          "Gn 34:24"
+        ],
+        "canonical": [
+          "objetos/puerta",
+          "objetos/puerta",
+          "objetos/puerta"
+        ],
+        "titulo": "Puerta (šaʿar / petaḥ / delet)",
+        "transliteracion": "šaʿar / petaḥ / delet",
+        "referencias": "Gn 4:7; 6:16; 7:16; 18:1-2, 10; 19:1, 6-11; 22:17; 23:10, 18; 24:60; 28:17; 34:20-24; Ex 12:7, 22-23; Dt 21:18-21; Rt 4:1-12; Sal 24:7-10; Am 5:15; Mt 7:13-14; 16:18; Jn 10:7-9; Ap 21:12-27.\nGn 6:16 · Gn 7:16 · Gn 19:6 · Gn 19:9 · Gn 19:10 · Gn 19:11 · Gn 23:10 · Gn 23:18 · Gn 24:60 (nota 146)\nReferencias enlazadas en Génesis 25–50 (3)Piedra · Gn 28:17Horror · Gn 34:20, Gn 34:24",
+        "retornos": [
+          "genesis/4/index.html#gn-4-7",
+          "genesis/6/index.html#gn-6-16",
+          "genesis/6/index.html#gn-7-16",
+          "genesis/18/index.html#gn-19-6",
+          "genesis/18/index.html#gn-19-9",
+          "genesis/18/index.html#gn-19-10",
+          "genesis/18/index.html#gn-19-11",
+          "genesis/20/index.html#gn-23-10",
+          "genesis/20/index.html#gn-23-18",
+          "genesis/24/index.html#gn-24-60",
+          "genesis/27-41/index.html#gn-28-17",
+          "genesis/33-18/index.html#gn-34-20",
+          "genesis/33-18/index.html#gn-34-24"
+        ],
+        "relaciones": [
+          "objetos/arca-de-noe",
+          "objetos/tienda",
+          "onomastico/cain",
+          "onomastico/noe",
+          "onomastico/abraham",
+          "onomastico/lot",
+          "onomastico/sara",
+          "onomastico/jacob",
+          "onomastico/rebeca",
+          "lugares/sodoma",
+          "lugares/macpela",
+          "lugares/bet-el",
+          "lugares/siquem",
+          "objetos/escalera-de-jacob"
+        ],
+        "bibliografia": [
+          "bib-biran-1981-middle-bronze-gate",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-danker-2000-greek-english-lexicon",
+          "bib-frese-2020-city-gate"
+        ],
+        "modal_body": "Elemento arquitectónico destinado a permitir o impedir el acceso a una vivienda, recinto o ciudad. En el antiguo Oriente Próximo, las puertas desempeñaban funciones defensivas, domésticas y administrativas. Especialmente importantes eran las puertas de las ciudades, que además de controlar la entrada y salida de personas constituían lugares de reunión pública, comercio, administración de justicia y formalización de acuerdos.\n\nEn la Biblia, las puertas adquieren también numerosos significados simbólicos relacionados con la protección, el poder, la justicia, la salvación y el acceso a la presencia divina.",
+        "ruta": "docs/apendices/objetos/puerta/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 4:7",
+        "Gn 6:16",
+        "Gn 7:16",
+        "Gn 18:1",
+        "Gn 18:2",
+        "Gn 18:10",
+        "Gn 19:1",
+        "Gn 19:6",
+        "Gn 19:9",
+        "Gn 19:10",
+        "Gn 19:11",
+        "Gn 23:10",
+        "Gn 23:18",
+        "Gn 24:60",
+        "Gn 28:17",
+        "Gn 34:20",
+        "Gn 34:24",
+        "Gn 43:19"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 18:1",
+          "Gn 18:2",
+          "Gn 18:10",
+          "Gn 19:1",
+          "Gn 24:60",
+          "Gn 43:19"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:7",
+            "Gn 6:16",
+            "Gn 7:16",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:10",
+            "Gn 19:1",
+            "Gn 19:6",
+            "Gn 19:9",
+            "Gn 19:10",
+            "Gn 19:11",
+            "Gn 23:10",
+            "Gn 23:18",
+            "Gn 24:60",
+            "Gn 28:17",
+            "Gn 34:20",
+            "Gn 34:24",
+            "Gn 43:19"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:7",
+            "Gn 6:16",
+            "Gn 7:16",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:10",
+            "Gn 19:1",
+            "Gn 19:6",
+            "Gn 19:9",
+            "Gn 19:10",
+            "Gn 19:11",
+            "Gn 23:10",
+            "Gn 23:18",
+            "Gn 24:60",
+            "Gn 28:17",
+            "Gn 34:20",
+            "Gn 34:24",
+            "Gn 43:19"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:7",
+            "Gn 6:16",
+            "Gn 7:16",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:10",
+            "Gn 19:1",
+            "Gn 19:6",
+            "Gn 19:9",
+            "Gn 19:10",
+            "Gn 19:11",
+            "Gn 23:10",
+            "Gn 23:18",
+            "Gn 24:60",
+            "Gn 28:17",
+            "Gn 34:20",
+            "Gn 34:24",
+            "Gn 43:19"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/saco",
+      "nombre": "Saco",
+      "actual": {
+        "source": [
+          "Gn 42:25",
+          "Gn 42:27",
+          "Gn 42:28",
+          "Gn 42:35",
+          "Gn 43:12",
+          "Gn 43:18",
+          "Gn 43:21",
+          "Gn 43:22",
+          "Gn 43:23",
+          "Gn 44:1",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 44:11",
+          "Gn 44:12"
+        ],
+        "master": [
+          "Gn 42:25",
+          "Gn 42:27",
+          "Gn 42:28",
+          "Gn 42:35",
+          "Gn 43:12",
+          "Gn 43:18",
+          "Gn 43:21",
+          "Gn 43:22",
+          "Gn 43:23",
+          "Gn 44:1",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 44:11",
+          "Gn 44:12"
+        ],
+        "modal": [
+          "Gn 42:25",
+          "Gn 42:27",
+          "Gn 42:28",
+          "Gn 42:35",
+          "Gn 43:12",
+          "Gn 43:18",
+          "Gn 43:21",
+          "Gn 43:22",
+          "Gn 43:23",
+          "Gn 44:1",
+          "Gn 44:2",
+          "Gn 44:8",
+          "Gn 44:11",
+          "Gn 44:12"
+        ],
+        "canonical": [
+          "objetos/saco",
+          "objetos/saco",
+          "objetos/saco"
+        ],
+        "titulo": "Saco (śaq / ʾamtaḥat)",
+        "transliteracion": "śaq / ʾamtaḥat",
+        "referencias": "Gn 37:34; 42:25, 27-28, 35; 43:11-12, 18, 21-23; 44:1-2, 8, 11-12; Lv 11:32; Jos 9:4, 13.\nReferencias enlazadas en Génesis 25–50 (14)Hambre · Gn 42:25, Gn 42:27, Gn 42:28, Gn 42:35, Gn 43:12, Gn 43:18, Gn 43:21, Gn 43:22, Gn 43:23, Gn 44:1, Gn 44:2, Gn 44:8, Gn 44:11, Gn 44:12",
+        "retornos": [
+          "genesis/41-46/index.html#gn-42-25",
+          "genesis/41-46/index.html#gn-42-27",
+          "genesis/41-46/index.html#gn-42-28",
+          "genesis/41-46/index.html#gn-42-35",
+          "genesis/41-46/index.html#gn-43-12",
+          "genesis/41-46/index.html#gn-43-18",
+          "genesis/41-46/index.html#gn-43-21",
+          "genesis/41-46/index.html#gn-43-22",
+          "genesis/41-46/index.html#gn-43-23",
+          "genesis/41-46/index.html#gn-44-1",
+          "genesis/41-46/index.html#gn-44-2",
+          "genesis/41-46/index.html#gn-44-8",
+          "genesis/41-46/index.html#gn-44-11",
+          "genesis/41-46/index.html#gn-44-12"
+        ],
+        "relaciones": [
+          "objetos/cilicio"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Recipiente flexible, generalmente confeccionado con tejidos resistentes, destinado al almacenamiento y transporte de productos agrícolas, alimentos y otras mercancías. En el antiguo Oriente Próximo, los sacos constituían un elemento habitual de las actividades agrícolas, comerciales y domésticas. En los relatos bíblicos desempeñan un papel especialmente destacado durante los viajes de los hijos de Jacob a Egipto para abastecerse de grano.",
+        "ruta": "docs/apendices/objetos/saco/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 42:25",
+        "Gn 42:27",
+        "Gn 42:28",
+        "Gn 42:35",
+        "Gn 43:12",
+        "Gn 43:18",
+        "Gn 43:21",
+        "Gn 43:22",
+        "Gn 43:23",
+        "Gn 44:1",
+        "Gn 44:2",
+        "Gn 44:8",
+        "Gn 44:11",
+        "Gn 44:12"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 42:25",
+            "Gn 42:27",
+            "Gn 42:28",
+            "Gn 42:35",
+            "Gn 43:12",
+            "Gn 43:18",
+            "Gn 43:21",
+            "Gn 43:22",
+            "Gn 43:23",
+            "Gn 44:1",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 44:11",
+            "Gn 44:12"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 42:25",
+            "Gn 42:27",
+            "Gn 42:28",
+            "Gn 42:35",
+            "Gn 43:12",
+            "Gn 43:18",
+            "Gn 43:21",
+            "Gn 43:22",
+            "Gn 43:23",
+            "Gn 44:1",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 44:11",
+            "Gn 44:12"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 42:25",
+            "Gn 42:27",
+            "Gn 42:28",
+            "Gn 42:35",
+            "Gn 43:12",
+            "Gn 43:18",
+            "Gn 43:21",
+            "Gn 43:22",
+            "Gn 43:23",
+            "Gn 44:1",
+            "Gn 44:2",
+            "Gn 44:8",
+            "Gn 44:11",
+            "Gn 44:12"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/sello-y-cordon",
+      "nombre": "Sello y Cordón",
+      "actual": {
+        "source": [
+          "Gn 38:18",
+          "Gn 38:25"
+        ],
+        "master": [
+          "Gn 38:18",
+          "Gn 38:25"
+        ],
+        "modal": [
+          "Gn 38:18",
+          "Gn 38:25"
+        ],
+        "canonical": [
+          "objetos/sello-y-cordon",
+          "objetos/sello-y-cordon",
+          "objetos/sello-y-cordon"
+        ],
+        "titulo": "Sello y Cordón (ḥôtām / pāṯîl)",
+        "transliteracion": "ḥôtām / pāṯîl",
+        "referencias": "Gn 38:17-18, 25-26; Ex 28:11, 21, 28, 36-37; 39:6, 14, 30-31; Nm 15:38; 1 R 21:8; Est 3:12; 8:8-10; Job 38:14; Cnt 8:6; Jer 22:24; 32:10-14; Ez 40:3; Dn 6:17; 12:4; Hag 2:23; Mt 27:66; Jn 6:27; Ro 4:11; 1 Co 9:2; 2 Co 1:21-22; Ef 1:13-14; 4:30; 2 Ti 2:19; Ap 5:1-9; 7:2-4; 9:4.\nReferencias enlazadas en Génesis 25–50 (2)Judá · Gn 38:18, Gn 38:25",
+        "retornos": [
+          "genesis/38/index.html#gn-38-18",
+          "genesis/38/index.html#gn-38-25"
+        ],
+        "relaciones": [
+          "objetos/anillo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-korpel-2021-hotam",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de",
+          "bib-noonan-2019-loanwords",
+          "bib-wilson-wright-2023-out-of-egypt"
+        ],
+        "modal_body": "Objeto provisto de una superficie grabada cuya impresión permitía identificar a su propietario, acreditar la autenticidad de un documento o garantizar el cierre de un recipiente. En el antiguo Oriente Próximo, algunos sellos personales se llevaban suspendidos mediante un cordón, que permitía mantenerlos siempre a disposición de su propietario. En los relatos bíblicos, el sello aparece asociado a la identidad personal, la autoridad, la autenticidad y la pertenencia.",
+        "ruta": "docs/apendices/objetos/sello-y-cordon/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 38:18",
+        "Gn 38:25"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 38:18",
+            "Gn 38:25"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 38:18",
+            "Gn 38:25"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 38:18",
+            "Gn 38:25"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/terafin",
+      "nombre": "Terafín",
+      "actual": {
+        "source": [
+          "Gn 31:19",
+          "Gn 31:34",
+          "Gn 31:35"
+        ],
+        "master": [
+          "Gn 31:19",
+          "Gn 31:34",
+          "Gn 31:35"
+        ],
+        "modal": [
+          "Gn 31:19",
+          "Gn 31:34",
+          "Gn 31:35"
+        ],
+        "canonical": [
+          "objetos/terafin",
+          "objetos/terafin",
+          "objetos/terafin"
+        ],
+        "titulo": "Terafín (tərāfîm)",
+        "transliteracion": "tərāfîm",
+        "referencias": "Gn 31:19, 30-35; Jue 17:5; 18:14, 17-18, 20; 1 S 15:23; 19:13, 16; 2 R 23:24; Ez 21:21; Os 3:4; Zac 10:2.\nReferencias enlazadas en Génesis 25–50 (3)Salario · Gn 31:19, Gn 31:34, Gn 31:35",
+        "retornos": [
+          "genesis/30-25/index.html#gn-31-19",
+          "genesis/30-25/index.html#gn-31-34",
+          "genesis/30-25/index.html#gn-31-35"
+        ],
+        "relaciones": [
+          "objetos/idolo"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-day-2005-temple-and-worship-in-biblical",
+          "bib-greenberg-1962-another-look-at-rachel-s",
+          "bib-hoffner-1968-hittite-tarpis-and-hebrew-teraphim",
+          "bib-van-der-toorn-1990-the-nature-of-the-biblical"
+        ],
+        "modal_body": "Imagen religiosa asociada principalmente al culto doméstico y a las prácticas adivinatorias del antiguo Oriente Próximo. Los terafines aparecen en los relatos bíblicos como objetos pertenecientes a familias o individuos, aunque también se mencionan en contextos de culto organizado. Su apariencia, función original y significado exacto siguen siendo objeto de debate entre los investigadores.",
+        "ruta": "docs/apendices/objetos/terafin/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 31:19",
+        "Gn 31:30",
+        "Gn 31:32",
+        "Gn 31:34",
+        "Gn 31:35"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 31:30",
+          "Gn 31:32"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 31:19",
+            "Gn 31:30",
+            "Gn 31:32",
+            "Gn 31:34",
+            "Gn 31:35"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/tienda",
+      "nombre": "Tienda",
+      "actual": {
+        "source": [
+          "Gn 4:20",
+          "Gn 9:21",
+          "Gn 9:27",
+          "Gn 12:8",
+          "Gn 13:3",
+          "Gn 13:5",
+          "Gn 13:12",
+          "Gn 13:18",
+          "Gn 18:1",
+          "Gn 18:2",
+          "Gn 18:6",
+          "Gn 18:9",
+          "Gn 18:10",
+          "Gn 24:67",
+          "Gn 25:27",
+          "Gn 26:25",
+          "Gn 31:25",
+          "Gn 31:33",
+          "Gn 31:34",
+          "Gn 33:19",
+          "Gn 35:21",
+          "Gn 13:3, 18",
+          "Gn 18:1-10"
+        ],
+        "master": [
+          "Gn 4:20",
+          "Gn 9:21",
+          "Gn 9:27",
+          "Gn 12:8",
+          "Gn 13:3",
+          "Gn 13:5",
+          "Gn 13:12",
+          "Gn 13:18",
+          "Gn 18:1",
+          "Gn 18:2",
+          "Gn 18:6",
+          "Gn 18:9",
+          "Gn 18:10",
+          "Gn 24:67",
+          "Gn 25:27",
+          "Gn 26:25",
+          "Gn 31:25",
+          "Gn 31:33",
+          "Gn 31:34",
+          "Gn 33:19",
+          "Gn 35:21",
+          "Gn 13:3, 18",
+          "Gn 18:1-10"
+        ],
+        "modal": [
+          "Gn 4:20",
+          "Gn 9:21",
+          "Gn 9:27",
+          "Gn 12:8",
+          "Gn 13:3",
+          "Gn 13:5",
+          "Gn 13:12",
+          "Gn 13:18",
+          "Gn 18:1",
+          "Gn 18:2",
+          "Gn 18:6",
+          "Gn 18:9",
+          "Gn 18:10",
+          "Gn 24:67",
+          "Gn 25:27",
+          "Gn 26:25",
+          "Gn 31:25",
+          "Gn 31:33",
+          "Gn 31:34",
+          "Gn 33:19",
+          "Gn 35:21",
+          "Gn 13:3, 18",
+          "Gn 18:1-10"
+        ],
+        "canonical": [
+          "objetos/tienda",
+          "objetos/tienda",
+          "objetos/tienda"
+        ],
+        "titulo": "Tienda (ʾōhel)",
+        "transliteracion": "ʾōhel",
+        "referencias": "Gn 4:20; 9:21; 12:8; 13:3, 18; 18:1-10; 24:67; 25:27; 31:25; Ex 25:8; 26:7-14; 40:34-38; Is 54:2; Heb 11:9-10; 2 Co 5:1-4.\nGn 9:21 · Gn 9:27 · Gn 12:8 · Gn 13:3 · Gn 13:5 · Gn 13:12 · Gn 13:18 · Gn 18:1 · Gn 18:2 · Gn 18:6 · Gn 18:9 · Gn 18:10 · Gn 24:67\nReferencias enlazadas en Génesis 25–50 (7)Isaac · Gn 25:27, Gn 26:25Salario · Gn 31:25, Gn 31:33, Gn 31:34Horror · Gn 33:19Despedidas · Gn 35:21",
+        "retornos": [
+          "genesis/4/index.html#gn-4-20",
+          "genesis/6/index.html#gn-9-21",
+          "genesis/6/index.html#gn-9-27",
+          "genesis/12/index.html#gn-12-8",
+          "genesis/12/index.html#gn-13-3",
+          "genesis/12/index.html#gn-13-5",
+          "genesis/12/index.html#gn-13-12",
+          "genesis/12/index.html#gn-13-18",
+          "genesis/18/index.html#gn-18-1",
+          "genesis/18/index.html#gn-18-2",
+          "genesis/18/index.html#gn-18-6",
+          "genesis/18/index.html#gn-18-9",
+          "genesis/18/index.html#gn-18-10",
+          "genesis/24/index.html#gn-24-67",
+          "genesis/25-19/index.html#gn-25-27",
+          "genesis/25-19/index.html#gn-26-25",
+          "genesis/30-25/index.html#gn-31-25",
+          "genesis/30-25/index.html#gn-31-33",
+          "genesis/30-25/index.html#gn-31-34",
+          "genesis/33-18/index.html#gn-33-19",
+          "genesis/35/index.html#gn-35-21"
+        ],
+        "relaciones": [
+          "onomastico/jabal",
+          "onomastico/noe",
+          "onomastico/abraham",
+          "onomastico/sara",
+          "onomastico/isaac",
+          "onomastico/rebeca",
+          "onomastico/jacob",
+          "onomastico/laban",
+          "lugares/mamre",
+          "lugares/hebron",
+          "lugares/haran",
+          "objetos/puerta"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-danker-2000-greek-english-lexicon",
+          "bib-hendrix-1992-miskan-ohel-moed",
+          "bib-rosen-saidel-2010-camel-tent"
+        ],
+        "modal_body": "Vivienda desmontable y transportable, formada por una cubierta flexible sostenida mediante postes y fijada al suelo con cuerdas y estacas. Fue una de las formas de habitación características de las poblaciones nómadas y seminómadas del antiguo Oriente Próximo y desempeñó un papel importante en la vida de los patriarcas bíblicos.",
+        "ruta": "docs/apendices/objetos/tienda/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 4:20",
+        "Gn 9:21",
+        "Gn 9:27",
+        "Gn 12:8",
+        "Gn 13:3",
+        "Gn 13:5",
+        "Gn 13:12",
+        "Gn 13:18",
+        "Gn 18:1",
+        "Gn 18:2",
+        "Gn 18:6",
+        "Gn 18:9",
+        "Gn 18:10",
+        "Gn 24:67",
+        "Gn 25:27",
+        "Gn 26:25",
+        "Gn 31:25",
+        "Gn 31:33",
+        "Gn 31:34",
+        "Gn 33:19",
+        "Gn 35:21"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": [
+          "Gn 13:3, 18",
+          "Gn 18:1-10"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 4:20",
+            "Gn 9:21",
+            "Gn 9:27",
+            "Gn 12:8",
+            "Gn 13:3",
+            "Gn 13:5",
+            "Gn 13:12",
+            "Gn 13:18",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:6",
+            "Gn 18:9",
+            "Gn 18:10",
+            "Gn 24:67",
+            "Gn 25:27",
+            "Gn 26:25",
+            "Gn 31:25",
+            "Gn 31:33",
+            "Gn 31:34",
+            "Gn 33:19",
+            "Gn 35:21"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 4:20",
+            "Gn 9:21",
+            "Gn 9:27",
+            "Gn 12:8",
+            "Gn 13:3",
+            "Gn 13:5",
+            "Gn 13:12",
+            "Gn 13:18",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:6",
+            "Gn 18:9",
+            "Gn 18:10",
+            "Gn 24:67",
+            "Gn 25:27",
+            "Gn 26:25",
+            "Gn 31:25",
+            "Gn 31:33",
+            "Gn 31:34",
+            "Gn 33:19",
+            "Gn 35:21"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 4:20",
+            "Gn 9:21",
+            "Gn 9:27",
+            "Gn 12:8",
+            "Gn 13:3",
+            "Gn 13:5",
+            "Gn 13:12",
+            "Gn 13:18",
+            "Gn 18:1",
+            "Gn 18:2",
+            "Gn 18:6",
+            "Gn 18:9",
+            "Gn 18:10",
+            "Gn 24:67",
+            "Gn 25:27",
+            "Gn 26:25",
+            "Gn 31:25",
+            "Gn 31:33",
+            "Gn 31:34",
+            "Gn 33:19",
+            "Gn 35:21"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "nombre": "Torre de Babel",
+      "actual": {
+        "source": [
+          "Gn 10:10",
+          "Gn 11:4",
+          "Gn 11:5",
+          "Gn 12:2",
+          "Gn 11:1-9"
+        ],
+        "master": [
+          "Gn 10:10",
+          "Gn 11:4",
+          "Gn 11:5",
+          "Gn 12:2",
+          "Gn 11:1-9"
+        ],
+        "modal": [
+          "Gn 10:10",
+          "Gn 11:4",
+          "Gn 11:5",
+          "Gn 12:2",
+          "Gn 11:1-9"
+        ],
+        "canonical": [
+          "objetos/torre-de-babel",
+          "objetos/torre-de-babel",
+          "objetos/torre-de-babel"
+        ],
+        "titulo": "Torre de Babel (miḡdāl Bāḇel)",
+        "transliteracion": "miḡdāl Bāḇel",
+        "referencias": "Gn 10:10; 11:1-9; 12:2.\nGn 11:4 · Gn 11:5 · Gn 12:2 · Gn 11:1-9",
+        "retornos": [
+          "genesis/10/index.html#gn-10-10",
+          "genesis/11/index.html#gn-11-4",
+          "genesis/11/index.html#gn-11-5",
+          "genesis/12/index.html#gn-12-2",
+          "genesis/11/index.html#gn-11-1"
+        ],
+        "relaciones": [
+          "materiales/ladrillo",
+          "materiales/asfalto",
+          "lugares/babel",
+          "lugares/sinar",
+          "objetos/puerta"
+        ],
+        "bibliografia": [
+          "bib-beaulieu-2019-babylon-designations",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-george-2005-2006-tower-of-babel",
+          "bib-grossman-2017-double-etymology-babel",
+          "bib-pedersen-2023-tower-of-babylon-stele",
+          "bib-walton-1995-the-mesopotamian-background-of-the"
+        ],
+        "modal_body": "Construcción monumental cuya edificación comenzó en la tierra de Sinar, según Génesis 11. Formaba parte de una ciudad levantada por una comunidad humana que compartía una misma lengua y pretendía construir una torre cuya cúspide llegara al cielo. La obra quedó interrumpida cuando Dios confundió el lenguaje de sus constructores y los dispersó por la tierra.",
+        "ruta": "docs/apendices/objetos/torre-de-babel/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 11:4",
+        "Gn 11:5"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 10:10",
+          "Gn 12:2"
+        ],
+        "rangos_fuera_indice": [
+          "Gn 11:1-9"
+        ]
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 11:4",
+            "Gn 11:5"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 11:4",
+            "Gn 11:5"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 11:4",
+            "Gn 11:5"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/tumba",
+      "nombre": "Tumba",
+      "actual": {
+        "source": [
+          "Gn 23:4",
+          "Gn 23:6",
+          "Gn 23:9",
+          "Gn 23:20",
+          "Gn 35:20",
+          "Gn 50:5"
+        ],
+        "master": [
+          "Gn 23:4",
+          "Gn 23:6",
+          "Gn 23:9",
+          "Gn 23:20",
+          "Gn 35:20",
+          "Gn 50:5"
+        ],
+        "modal": [
+          "Gn 23:4",
+          "Gn 23:6",
+          "Gn 23:9",
+          "Gn 23:20",
+          "Gn 35:20",
+          "Gn 50:5"
+        ],
+        "canonical": [
+          "objetos/tumba",
+          "objetos/tumba",
+          "objetos/tumba"
+        ],
+        "titulo": "Tumba (qeḇer / qəḇûrâ)",
+        "transliteracion": "qeḇer / qəḇûrâ",
+        "referencias": "Gn 35:20; 50:5\nReferencias enlazadas en Génesis 25–50 (2)Despedidas · Gn 35:20Coda · Gn 50:5",
+        "retornos": [
+          "genesis/35/index.html#gn-35-20",
+          "genesis/50/index.html#gn-50-5"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-ben-dor-evian-2025-yavneh-yam",
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-faust-bunimovitz-2008-judahite-rock-cut-tomb"
+        ],
+        "modal_body": "Lugar destinado a depositar los restos de una persona fallecida, generalmente excavado en la tierra o en la roca, aunque también podía consistir en una construcción funeraria. En el antiguo Oriente Próximo, las tumbas desempeñaban un papel importante en la preservación de la memoria de los difuntos y en la continuidad de los vínculos familiares. En los relatos bíblicos aparecen asociadas a la muerte, la identidad familiar, la pertenencia a la tierra y la esperanza de la resurrección.",
+        "ruta": "docs/apendices/objetos/tumba/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 23:4",
+        "Gn 23:6",
+        "Gn 23:9",
+        "Gn 23:20",
+        "Gn 35:20",
+        "Gn 49:30",
+        "Gn 50:5",
+        "Gn 50:13"
+      ],
+      "delta": {
+        "altas": [
+          "Gn 49:30",
+          "Gn 50:13"
+        ],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 23:4",
+            "Gn 23:6",
+            "Gn 23:9",
+            "Gn 23:20",
+            "Gn 35:20",
+            "Gn 49:30",
+            "Gn 50:5",
+            "Gn 50:13"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 23:4",
+            "Gn 23:6",
+            "Gn 23:9",
+            "Gn 23:20",
+            "Gn 35:20",
+            "Gn 49:30",
+            "Gn 50:5",
+            "Gn 50:13"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 23:4",
+            "Gn 23:6",
+            "Gn 23:9",
+            "Gn 23:20",
+            "Gn 35:20",
+            "Gn 49:30",
+            "Gn 50:5",
+            "Gn 50:13"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/tunica",
+      "nombre": "Túnica",
+      "actual": {
+        "source": [
+          "Gn 3:21",
+          "Gn 37:3",
+          "Gn 37:23",
+          "Gn 37:31",
+          "Gn 37:32",
+          "Gn 37:33"
+        ],
+        "master": [
+          "Gn 3:21",
+          "Gn 37:3",
+          "Gn 37:23",
+          "Gn 37:31",
+          "Gn 37:32",
+          "Gn 37:33"
+        ],
+        "modal": [
+          "Gn 3:21",
+          "Gn 37:3",
+          "Gn 37:23",
+          "Gn 37:31",
+          "Gn 37:32",
+          "Gn 37:33"
+        ],
+        "canonical": [
+          "objetos/tunica",
+          "objetos/tunica",
+          "objetos/tunica"
+        ],
+        "titulo": "Túnica (kuttōneṯ)",
+        "transliteracion": "kuttōneṯ",
+        "referencias": "Gn 3:21; 37:3, 23, 31-33; Ex 28:4, 39-43; 29:5, 8; 39:27; Lv 8:7, 13; 16:4; 2 S 13:18-19; 15:32; Job 30:18; Cnt 5:3; Is 22:21; Mt 5:40; 10:10; Mr 6:9; Lc 3:11; Jn 19:23-24; Hch 9:39.\nReferencias enlazadas en Génesis 25–50 (5)Venta · Gn 37:3, Gn 37:23, Gn 37:31, Gn 37:32, Gn 37:33",
+        "retornos": [
+          "genesis/37/index.html#gn-37-3",
+          "genesis/37/index.html#gn-37-23",
+          "genesis/37/index.html#gn-37-31",
+          "genesis/37/index.html#gn-37-32",
+          "genesis/37/index.html#gn-37-33"
+        ],
+        "relaciones": [
+          "objetos/manto",
+          "materiales/piel-animal",
+          "materiales/sangre"
+        ],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de",
+          "bib-speiser-1964-genesis-introduction-translation-and-notes"
+        ],
+        "modal_body": "Prenda de vestir que cubre el torso y se prolonga hasta una altura variable de las piernas, generalmente provista de mangas o aberturas para los brazos. En el antiguo Oriente Próximo, la túnica constituía una de las prendas fundamentales de la indumentaria masculina y femenina. En los relatos bíblicos aparece asociada al vestido cotidiano, la posición social, la dignidad personal y la consagración sacerdotal.",
+        "ruta": "docs/apendices/objetos/tunica/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 37:3",
+        "Gn 37:23",
+        "Gn 37:31",
+        "Gn 37:32",
+        "Gn 37:33"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [
+          "Gn 3:21"
+        ],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": true,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 37:3",
+            "Gn 37:23",
+            "Gn 37:31",
+            "Gn 37:32",
+            "Gn 37:33"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 37:3",
+            "Gn 37:23",
+            "Gn 37:31",
+            "Gn 37:32",
+            "Gn 37:33"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 37:3",
+            "Gn 37:23",
+            "Gn 37:31",
+            "Gn 37:32",
+            "Gn 37:33"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/velo",
+      "nombre": "Velo",
+      "actual": {
+        "source": [
+          "Gn 24:65",
+          "Gn 38:14",
+          "Gn 38:19"
+        ],
+        "master": [
+          "Gn 24:65",
+          "Gn 38:14",
+          "Gn 38:19"
+        ],
+        "modal": [
+          "Gn 24:65",
+          "Gn 38:14",
+          "Gn 38:19"
+        ],
+        "canonical": [
+          "objetos/velo",
+          "objetos/velo",
+          "objetos/velo"
+        ],
+        "titulo": "Velo (ṣāʿîp̄ / ṣammâ / masweh)",
+        "transliteracion": "ṣāʿîp̄ / ṣammâ / masweh",
+        "referencias": "Gn 24:64-65; 38:14-15, 19; Ex 34:29-35; Cnt 4:1, 3; 5:7; 6:7; Is 3:23; 47:2; 1 Co 11:2-16; 2 Co 3:12-18.\nGn 24:65\nReferencias enlazadas en Génesis 25–50 (2)Judá · Gn 38:14, Gn 38:19",
+        "retornos": [
+          "genesis/24/index.html#gn-24-65",
+          "genesis/38/index.html#gn-38-14",
+          "genesis/38/index.html#gn-38-19"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-huddlestun-2001-unveiling-the-versions-the-tactics",
+          "bib-roth-1997-law-collections-from-mesopotamia-and",
+          "bib-van-der-toorn-1995-the-significance-of-the-veil"
+        ],
+        "modal_body": "Pieza de tejido utilizada para cubrir total o parcialmente la cabeza o el rostro. En el antiguo Oriente Próximo, el velo podía desempeñar funciones ornamentales, sociales, religiosas y prácticas. Su utilización podía expresar la condición matrimonial de una persona, preservar su intimidad u ocultar su identidad. En los relatos bíblicos adquiere también significados simbólicos relacionados con la ocultación, la revelación y el acceso a la presencia divina.",
+        "ruta": "docs/apendices/objetos/velo/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 24:65",
+        "Gn 38:14",
+        "Gn 38:19"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 24:65",
+            "Gn 38:14",
+            "Gn 38:19"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 24:65",
+            "Gn 38:14",
+            "Gn 38:19"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 24:65",
+            "Gn 38:14",
+            "Gn 38:19"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    },
+    {
+      "id": "objetos/yugo",
+      "nombre": "Yugo",
+      "actual": {
+        "source": [
+          "Gn 27:40"
+        ],
+        "master": [
+          "Gn 27:40"
+        ],
+        "modal": [
+          "Gn 27:40"
+        ],
+        "canonical": [
+          "objetos/yugo",
+          "objetos/yugo",
+          "objetos/yugo"
+        ],
+        "titulo": "Yugo (ʿōl / mōṭâ)",
+        "transliteracion": "ʿōl / mōṭâ",
+        "referencias": "Gn 27:40; Lv 26:13; Nm 19:2; Dt 21:3; 22:10; 28:48; 1 S 6:7; 1 R 12:4-14; 19:19-21; 2 R 8:20-22; Is 9:4; 10:27; 14:25; 58:6-9; Jer 27–28; 30:8; Lm 3:27; Ez 34:27; Os 11:4; Nah 1:13; Mt 11:28-30; Hch 15:10; 2 Co 6:14; Gá 5:1; 1 Ti 6:1.\nReferencias enlazadas en Génesis 25–50 (1)Bendición · Gn 27:40\nInstrumentos Musicales\nFichas nuevas 133–133 · Borradores de Génesis · Pendientes de aprobación de su redacción.",
+        "retornos": [
+          "genesis/27/index.html#gn-27-40"
+        ],
+        "relaciones": [],
+        "bibliografia": [
+          "bib-brown-driver-briggs-1906-lexicon",
+          "bib-metropolitan-museum-of-art-s-f-the-met-collection-catalogo-de"
+        ],
+        "modal_body": "Instrumento, generalmente de madera, que se coloca sobre el cuello o la cabeza de los animales de tiro para unirlos entre sí o sujetarlos a un arado, carro u otro elemento de trabajo. En el antiguo Oriente Próximo, el yugo desempeñaba un papel fundamental en las actividades agrícolas y de transporte. En la Biblia adquiere una importante dimensión simbólica relacionada con la servidumbre, la opresión, la obediencia y la liberación.",
+        "ruta": "docs/apendices/objetos/yugo/index.html"
+      },
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      },
+      "aprobado": [
+        "Gn 27:40"
+      ],
+      "delta": {
+        "altas": [],
+        "bajas_exactas": [],
+        "rangos_fuera_indice": []
+      },
+      "cambia_lista": false,
+      "solo_orden": false,
+      "propuesta": {
+        "source": {
+          "mentions": [
+            "Gn 27:40"
+          ]
+        },
+        "master": {
+          "menciones_registradas": [
+            "Gn 27:40"
+          ]
+        },
+        "modal": {
+          "mentions": [
+            "Gn 27:40"
+          ]
+        }
+      },
+      "preservar": [
+        "id",
+        "category",
+        "name",
+        "title",
+        "body",
+        "text",
+        "modal_body",
+        "transliteration",
+        "canonical",
+        "references",
+        "reference_links",
+        "related",
+        "bibliography",
+        "object_modal",
+        "ruta"
+      ]
+    }
+  ],
+  "limites": [
+    "Cotejo de catalogos, no lectura directa de los 36 HTML ni navegacion funcional.",
+    "Los pares entrantes y retornos faltantes son inventario preliminar; no implican necesariamente enlaces directos nuevos.",
+    "Sin modificaciones de produccion."
+  ],
+  "publicacion_autorizada": false
+}
