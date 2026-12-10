@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03b.1",
   "fecha": "2026-12-10",
-  "estado": "cotejo_completado_propuestas_pendientes",
+  "estado": "cerrada_aprobada",
   "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
     {
@@ -47,23 +47,28 @@
   "propuestas": [
     {
       "id": "HOM-03b.1a",
-      "criterio": "Sincronizar exclusivamente los campos de menciones de fuente, maestro y modal con las 146 parejas E aprobadas; una alta y cuatro bajas exactas, eliminar 87 externas y cinco rangos de las listas de cómputo; conservar evidencia histórica."
+      "criterio": "Sincronizar exclusivamente los campos de menciones de fuente, maestro y modal con las 146 parejas E aprobadas; una alta y cuatro bajas exactas, eliminar 87 externas y cinco rangos de las listas de cómputo; conservar evidencia histórica.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.1b",
-      "criterio": "Orden numérico capítulo-versículo en las tres capas; normalizar Perfume (Gn 37:25 antes de Gn 43:11) sin variar cómputo. 15 cambios de contenido y un cambio solo de orden."
+      "criterio": "Orden numérico capítulo-versículo en las tres capas; normalizar Perfume (Gn 37:25 antes de Gn 43:11) sin variar cómputo. 15 cambios de contenido y un cambio solo de orden.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.1c",
-      "criterio": "Conservar las 27 identidades canónicas y sus 27 modales; Mirra permanece con lista vacía. No introducir remisiones ni duplicidades por equivalencia material o taxonómica."
+      "criterio": "Conservar las 27 identidades canónicas y sus 27 modales; Mirra permanece con lista vacía. No introducir remisiones ni duplicidades por equivalencia material o taxonómica.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.1d",
-      "criterio": "Preservar títulos, nombres, transliteraciones, cuerpo académico, cuerpos y párrafos modales, referencias bíblicas, relaciones, recursos y rutas. No eliminar referencias externas, rangos ni retornos por el solo cambio de cómputo."
+      "criterio": "Preservar títulos, nombres, transliteraciones, cuerpo académico, cuerpos y párrafos modales, referencias bíblicas, relaciones, recursos y rutas. No eliminar referencias externas, rangos ni retornos por el solo cambio de cómputo.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03b.1e",
-      "criterio": "Diferir modificaciones de producción a HOM-06; verificar destinos y retornos en HOM-03b.2, enlaces y prioridad en HOM-03b.3, generadores en HOM-03b.4. No alterar BES ni notas."
+      "criterio": "Diferir modificaciones de producción a HOM-06; verificar destinos y retornos en HOM-03b.2, enlaces y prioridad en HOM-03b.3, generadores en HOM-03b.4. No alterar BES ni notas.",
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -3867,8 +3872,32 @@
   ],
   "limites": [
     "Paridad de datos y modelos actuales, no revisión directa de cada HTML, no ejecución de generadores o navegador.",
-    "Propuestas de sincronización pendientes, no se modifican catálogos de producción.",
+    "Propuestas aprobadas; no se modifican catálogos de producción.",
     "El orden cronológico por referencia se propone explícitamente, no cambia el modelo C."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03b.1a",
+      "HOM-03b.1b",
+      "HOM-03b.1c",
+      "HOM-03b.1d",
+      "HOM-03b.1e"
+    ],
+    "literal": "Apruebo HOM-03b.1a, HOM-03b.1b, HOM-03b.1c, HOM-03b.1d y HOM-03b.1e. Registra las decisiones, realiza los controles finales, cierra HOM-03b.1 y continúa con HOM-03b.2, cotejando individualmente los 151 retornos existentes, el nuevo retorno de Piedra y las referencias bíblicas de las 27 fichas."
+  },
+  "controles_cierre": {
+    "registros": 27,
+    "computables": 146,
+    "esperadas": 146,
+    "faltantes": [],
+    "extra": [],
+    "desajustes": [],
+    "capas": true,
+    "orden": true,
+    "mirra": 0,
+    "propuestas": 5,
+    "duplicados": 0
+  }
 }
