@@ -213,3 +213,12 @@ Aprobación expresa b.4a–f. Coherencia de subfases, 26 dependencias, mapa de 2
 ## HOM-04a — Control adicional y sincronización de estado (2026-12-10)
 
 Control independiente de matriz r2: 455 parejas únicas, paridad de 36 listas y de los textos con los 1533 versículos BES, 216 E/5 R/234 C, 221 menciones, 202 conservadas, 19 altas, ocho bajas, 603 referencias; cero errores de paridad. Barrido adicional de variantes: 26 coincidencias descartadas (prenda genérica, objeto distinto o identidad no demostrada), ninguna nueva computable. Lectura directa de seis escenas y notas pertinentes, incluidas 191 y 194. Control en hom04a-control-adicional.json (83855bd). Plan general sincronizado con cierre de Materiales y apertura de Objetos (c30cc27). Ocho propuestas HOM-04a.1–8 siguen pendientes de aprobación. Sin nueva auditoría XML exhaustiva ni control integral de 36 HTML, sin integración ni publicación.
+
+
+## HOM-04a — Cierre definitivo documental (2026-12-10)
+
+Aprobacion expresa HOM-04a.1–8. Revalidacion de las 455 parejas unicas con los 1533 versiculos BES, 216 E/5 R/234 C, 221 menciones, 19 altas, ocho bajas, 202 conservadas, 603 referencias y 26 variantes descartadas; cero errores o propuestas pendientes. Matriz aprobada (c99b4a5), acta de cierre (136bedf). Sin integracion ni publicacion.
+
+## HOM-04b y HOM-04b.1 — Apertura, inventario y cotejo de tres capas (2026-12-10)
+
+Lectura directa de los tres catalogos y comparacion individual de las 36 fichas y 36 modales. Paridades de identidad, nombre, titulo, transliteracion, menciones historicas, referencias, retornos, relaciones, bibliografia, cuerpo y parrafos modales correctas. 221 elementos historicos (210 exactos y 11 rangos/listas) pasan a 221 computables (19 altas, ocho bajas exactas, 11 rangos fuera del indice); 15 listas cambian, 21 intactas, cero discrepancias. Inventario: 213 retornos unicos (13 contextuales, 21 computables sin retorno), 227 ocurrencias entrantes/202 pares (tres no computables, 22 computables sin entrante propio). Inventario (a16d498), cotejo (baa5673). Cinco propuestas HOM-04b.1a–e pendientes; comprobacion directa de destinos y enlaces en b.2/b.3; no se modifican catalogos de produccion ni se publica.
