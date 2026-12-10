@@ -1,0 +1,294 @@
+{
+  "fase": "HOM-03b.4",
+  "fecha": "2026-12-10",
+  "estado": "cotejo_documental_propuestas_pendientes",
+  "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom03b3-cierre.json",
+      "sha": "4869cdc7965473d3752f5a52a58f74d5f0d9c932"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b3-cotejo.json",
+      "sha": "c9100da4d6d3a584eabf58a899728fab25cc305b"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03b2-cotejo-r2.json",
+      "sha": "dd426bcabbbbb5ded2046a7cb528d75f4e109f22"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l3-notas.json",
+      "sha": "9cfff286b4c620b1a3d0f3e10811a1d2d9e6fcf9"
+    },
+    {
+      "path": "editorial/hom-menciones/hom03l4-addendum.json",
+      "sha": "ffd2c6e177c4882082c3c5bce1ca670b924fd8cf"
+    },
+    {
+      "path": "editorial/hom-menciones/hom02b4-cotejo.json",
+      "sha": "22a0f6f2f3cec5972113c45997584e639834c6c7"
+    }
+  ],
+  "dependencias": [
+    {
+      "path": "scripts/build.py",
+      "sha": "e4386cef9fea99c7b9c687379d88ffb4922e4539",
+      "tipo": "activo",
+      "hallazgo": "7–16: selecciona RIM y sale; HOM antes de RIM sólo con activación explícita y manifiesto válido; no usar la existencia del registro editorial como señal de activación."
+    },
+    {
+      "path": "scripts/build_registry.mjs",
+      "sha": "5a5d05da8c2f44be9bba82bb3974703de375e2a5",
+      "tipo": "activo",
+      "hallazgo": "10–16: delega RIM a Python; misma activación, validación y fallo cerrado para HOM y --registry."
+    },
+    {
+      "path": "scripts/stage_genesis_rim.py",
+      "sha": "fa1e2f9a154e1dc1196dd049f3559408524e0df5",
+      "tipo": "precedente activo",
+      "hallazgo": "48–66, 83–129: manifiesto con delta fijo 9/3/0, rutas de recursos RIM, metadatos exactos y worktree aislado. Crear stage HOM separado, no relajar stage RIM."
+    },
+    {
+      "path": "editorial/rim-instrumentos/rim06c-candidato.json",
+      "sha": "5e68b9c5ed65ac9958f8aa3eda39ccb343873486",
+      "tipo": "snapshot",
+      "hallazgo": "Inventario 992 archivos docs; preservar manifiesto histórico; base HOM es commit público RIM 3e6be655db7f38e5a356d6b33b7c48571dc1c759, no el candidato RIM anterior."
+    },
+    {
+      "path": "scripts/apply_rm06.py",
+      "sha": "a14450a9193fbbe490cf8b6cbf67ed39dbaa7cc8",
+      "tipo": "histórico",
+      "hallazgo": "25,60,70–83: 27 fichas, 5 dobles, 598/597, actualiza existentes; no crea nueva ficha. No ejecutar sobre candidato HOM."
+    },
+    {
+      "path": "scripts/build_registry_p9.py",
+      "sha": "d3c5364b6b81501787f00ece2336f6c188223d27",
+      "tipo": "histórico",
+      "hallazgo": "15–16,51–66: reconstruye desde instantánea P9, exige HTML, vuelve a cobertura RVR60/BES; mantener maestro vigente y superposición."
+    },
+    {
+      "path": "scripts/build_bibliography.py",
+      "sha": "5ae1579b7a3d257c96176f2aad124fb59d568d5f",
+      "tipo": "histórico",
+      "hallazgo": "16–24,125–154: sólo admite 69 entradas o rama RT05; estado actual RO05c con 330. No ejecutar; generar delta bibliográfico de HOM desde catálogo vigente y citas aprobadas."
+    },
+    {
+      "path": "scripts/apply_rt05_bibliography.py",
+      "sha": "be1e951f39ed032cf046bac0fd1495a3128705bf",
+      "tipo": "histórico",
+      "hallazgo": "6–8: restaura plantilla RT05; no reutilizar sobre HOM."
+    },
+    {
+      "path": "scripts/renumber_genesis_pa09a.py",
+      "sha": "6994326547b0d12d5a594d53074f82b2676126a0",
+      "tipo": "histórico",
+      "hallazgo": "23–61,64–113: patrón reversible, sufijos, retornos; constantes históricas 260/261 y base T9; nuevo mapa y prueba independiente."
+    },
+    {
+      "path": "scripts/check_hom01d.py",
+      "sha": "de937f989a9d52ce7383f2d4bc1184e905492c51",
+      "tipo": "histórico",
+      "hallazgo": "24–29,78: 156 fichas, 1112 pares, 262/263 notas; no reescribir auditoría; control HOM actual independiente."
+    },
+    {
+      "path": "scripts/check_rim06c.py",
+      "sha": "cc3b1bf42082a6b6fd9b40c04c0c9e88ea89eeaf",
+      "tipo": "histórico",
+      "hallazgo": "25–31,54–104: 598/597, 330, Materiales 27, note blob y escena completa; mantener nota 192 exacta, comparar sólo segmento estable en candidato, ejecutar original en snapshot RIM."
+    },
+    {
+      "path": "scripts/check_genesis_notes_pa09b_visual.py",
+      "sha": "ba63e2e46baeecf5c252f5f325b16b866b89340c",
+      "tipo": "histórico",
+      "hallazgo": "58–62: 260 notas y 33 escenas con notas; nueva prueba visual 264 notas y recuento derivado de candidato."
+    },
+    {
+      "path": "scripts/check_rm06.py",
+      "sha": "8ce285be5ce687cb850bc3817757487feecca438",
+      "tipo": "histórico",
+      "hallazgo": "17–65,71: 598/597, 156 enlaces, una figura/ficha, 271 entradas bibliográficas; preservar snapshot; Ládano dos figuras, 333 fuentes proyectadas."
+    },
+    {
+      "path": "data/materiales_revision.json",
+      "sha": "3b0d77b3618fb548ce16590b3746e82b3233c3e1",
+      "tipo": "override histórico",
+      "hallazgo": "12 titles/related/revised, 8 images; no tomar como fuente canónica vigente ni reactivar sobre fuente actual."
+    },
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5",
+      "tipo": "fuente activa",
+      "hallazgo": "Conservar registros ajenos al delta global HOM, alta materiales/ladano, sincronizar 28 fichas."
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08",
+      "tipo": "maestro activo",
+      "hallazgo": "598 rutas, 577 principales, 21 remisiones, BES ambas mitades; proyectar 599/578/21 con Ládano (sujeto a otras altas HOM)."
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec",
+      "tipo": "modal activo",
+      "hallazgo": "597 modales; proyectar 598, excepción Amorreo intacta; Ládano nuevo material_modal."
+    },
+    {
+      "path": "data/bibliography_apa7.json",
+      "sha": "5fbe3adc8f897531c65f54dba2d86ce3b92464a6",
+      "tipo": "bibliografía activa",
+      "hallazgo": "estado indice_consolidado_RO05c, 330 entradas; 333 proyectadas sin Heródoto; no notas enlazadas por número en JSON detectadas."
+    },
+    {
+      "path": "docs/bibliografia/index.html",
+      "sha": "3a743f673f51024d0772e155b06a2b2df97f58d8",
+      "tipo": "bibliografía publicada",
+      "hallazgo": "99 enlaces a notas, 43 afectados; simulación reversible de número y etiqueta; incorporar nuevas fuentes y retornos de ficha."
+    },
+    {
+      "path": "docs/apendices/materiales/index.html",
+      "sha": "47f01ec7cbfc845835fb812979a86c626a2b3a48",
+      "tipo": "índice",
+      "hallazgo": "27 filas entry-row, Ládano ausente; crear fila alfabética con transliteración, búsqueda y marca ilustración."
+    },
+    {
+      "path": "docs/apendices/index.html",
+      "sha": "74438ca8a8fef302bc6c80f6f3e9c4bbe668030f",
+      "tipo": "índice general",
+      "hallazgo": "Conservar enlace Materiales, revisar si metadatos/cifras visibles requieren actualización."
+    },
+    {
+      "path": "assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f",
+      "tipo": "interfaz",
+      "hallazgo": "14,26–30: material_modal/object_modal, enlace Abrir ficha completa; Piedra indirecta vía ficha completa; conservar igualdad con copia pública."
+    },
+    {
+      "path": "docs/assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f",
+      "tipo": "interfaz pública",
+      "hallazgo": "Mismo blob fuente, preservar igualdad después de cambios tribales HOM."
+    },
+    {
+      "path": "editorial/rim-instrumentos/rim06c-notas-activas.json",
+      "sha": "57551cc1b5ec28ca56564ac5501a51cf65b9a260",
+      "tipo": "nota protegida",
+      "hallazgo": "Gn 31:27 nota 192, HTML exacto cotejado en escena; no exigir igualdad de escena completa si otro delta aprobado incide en ella."
+    },
+    {
+      "path": "docs/genesis/30-25/index.html",
+      "sha": "f55cad35c49cf6d76b916eabca223c51a790fd8b",
+      "tipo": "escena protegida",
+      "hallazgo": "nota 192 exacta, Majano y Estela intactos; validar enlaces indirectos."
+    },
+    {
+      "path": "editorial/rim-instrumentos/rim06c1-inventario.json",
+      "sha": "f13cebb1863e0785292b8f51bd0f18fcc8279285",
+      "tipo": "inventario previo",
+      "hallazgo": "Dependencias históricas y cuatro fuentes BES fijadas; conservar hashes de BES y formato."
+    }
+  ],
+  "controles": {
+    "b3_cerrada": true,
+    "mapa_264": true,
+    "nota192_mapa": true,
+    "notas_ladano": [
+      {
+        "ref": "Gn 37:25",
+        "num": 217
+      },
+      {
+        "ref": "Gn 43:11",
+        "num": 238
+      }
+    ],
+    "notas_plata": [
+      {
+        "ref": "Gn 37:28",
+        "antes": 218,
+        "despues": 219
+      },
+      {
+        "ref": "Gn 45:22",
+        "antes": 238,
+        "despues": 240
+      }
+    ],
+    "materiales": 28,
+    "retornos": 154,
+    "menciones": 148,
+    "referencias": 535,
+    "ocurrencias": 159,
+    "dependencias_directas": 26,
+    "simulaciones_enlaces": [
+      {
+        "path": "docs/genesis/2/index.html",
+        "ref": "Gn 2:12",
+        "sha": "4d35a45584161516157b6b50abf40a1df7a1b419",
+        "coincidencias": 1,
+        "reversible": true,
+        "offset_BES": 58
+      },
+      {
+        "path": "docs/genesis/27/index.html",
+        "ref": "Gn 27:11",
+        "sha": "0487a3d3246858640b43998014956a3a1fe47103",
+        "coincidencias": 1,
+        "reversible": true
+      },
+      {
+        "path": "docs/genesis/47-27/index.html",
+        "ref": "Gn 49:11",
+        "sha": "61e498ce6a7e93adadfc0c37bdab359e955ece80",
+        "coincidencias": 1,
+        "reversible": true
+      }
+    ],
+    "bibliografia_simulacion": {
+      "sha": "3a743f673f51024d0772e155b06a2b2df97f58d8",
+      "enlaces_renumerados": 43,
+      "restaurados": 43,
+      "reversible": true
+    },
+    "nota192_html_exacto": true,
+    "actas_historicas_preservadas": true
+  },
+  "propuestas": [
+    {
+      "id": "HOM-03b.4a",
+      "criterio": "Fuente canónica = decisiones HOM aprobadas + base RIM fija. Superponer 28 fichas, alta Ládano en fuente/maestro/modal/HTML/índice, ajustes Mirra/Perfume, relaciones y referencias, 148 menciones y 154 retornos. Mantener excepciones, remisiones y BES. No usar generadores históricos como fuente."
+    },
+    {
+      "id": "HOM-03b.4b",
+      "criterio": "Aplicar sólo las tres modificaciones de enlaces de texto aprobadas (Piedra offset 58, Piel animal y Sangre), mantener Majano/Estela y acceso indirecto, preservar 159 ocurrencias proyectadas y probar navegación. No derivar menciones de enlaces."
+    },
+    {
+      "id": "HOM-03b.4c",
+      "criterio": "Integrar notas por ID editorial/ref estable, renumerar primero existentes una sola vez (217–236 +1, 237–262 +2) preservando sufijos, después insertar notas 217/238; actualizar todos los consumidores activos, incluidos 43 enlaces bibliográficos y etiquetas, mantener nota 192 exacta y BES. Verificar secuencia 264/265, reversión en memoria y prueba de no doble aplicación."
+    },
+    {
+      "id": "HOM-03b.4d",
+      "criterio": "Integrar bibliografía sobre 330 entradas vigentes + tres altas sin colisión, reutilizar cuatro fuentes, normalizar Heródoto antes de congelar total definitivo, mantener reservas HALOT/Zohary y aprobar recursos L-G1/L-G3 con licencia, hash y examen visual. No ejecutar build_bibliography histórico."
+    },
+    {
+      "id": "HOM-03b.4e",
+      "criterio": "Crear en HOM-06 stage y manifiesto HOM separados, base pública fija, delta permitido por fichero, inventario completo de blobs y hash de parche. Señal de activación explícita, ambos dispatchers HOM antes de RIM únicamente con manifiesto válido; si falta/está alterado bloquear sin escritura. Mantener RIM y demás snapshots intactos."
+    },
+    {
+      "id": "HOM-03b.4f",
+      "criterio": "Control independiente: dos builds limpios con hashes iguales, modo --check sin escritura en fuentes/docs, pruebas negativas de manifiesto ausente/malformado, archivo añadido/modificado, metadata divergente, symlink y doble aplicación. Ejecutar regresiones RT/RM/RO/RSV/RIM en sus snapshots, controles de candidato global y navegador 320/390/1280 px."
+    }
+  ],
+  "orden_integracion": [
+    "Fijar base pública RIM y actas finales HOM-02–05.",
+    "Consolidar catálogos, relaciones, referencias, bibliografía y recursos; preparar identidad y ficha nueva.",
+    "Aplicar enlaces aprobados por categoría y renumeración de notas existentes; insertar nuevas notas por ID estable.",
+    "Recomponer enlaces inversos y etiquetas desde escenas finales, verificar consumidores activos en todo docs y data.",
+    "Consolidar manifiesto candidato global, activar stage HOM en ambos dispatchers, ejecutar pruebas y regresiones aisladas."
+  ],
+  "limites": [
+    "Lectura directa de 26 dependencias concretas, no inventario exhaustivo de todos los archivos del árbol Git. Intentos de rutas históricas apply_rim06.py, apply_rim05_bibliography.py y publicar-instrumentos.yml devolvieron 404: no se incluyen como dependencias verificadas; descubrir workflows efectivos por árbol en HOM-06.",
+    "Simulaciones estáticas en memoria de tres cambios de enlaces y 43 enlaces bibliográficos; no se ejecutaron scripts Python/Node, build, navegador ni pruebas negativas reales. Simulación reversible anterior de ocho escenas se conserva como evidencia L.3.",
+    "333 bibliografía condicionada a normalización Heródoto; 599/598 globales condicionados a cambios de otras categorías. No modificar docs/data/scripts ni publicar."
+  ],
+  "publicacion_autorizada": false
+}
