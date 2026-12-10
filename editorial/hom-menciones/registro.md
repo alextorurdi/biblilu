@@ -245,3 +245,8 @@ Tres lotes de lectura de 34 escenas: 1533 versículos, 262 notas, 227 ocurrencia
 ## HOM-04b.3 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa a–e; control adicional 71b984b y revalidación de 11 fuentes, 227 ocurrencias de tres lotes, 225 conservadas, dos retiradas, 18 altas y 243 proyectadas (236 texto, siete nota); 216 pares directos, cinco indirectos, un par contextual Pozo Gn 37:24; 221 menciones, 234 retornos, 628 referencias. Cero discrepancias, faltantes o propuestas pendientes. Aprobaciones 83b8e71; acta 8594e54. HOM-04b.4 abierta; integración y pruebas operativas en HOM-06. Sin publicación.
+
+
+## HOM-04b.4 — Cotejo técnico y propuestas (2026-12-10)
+
+28 dependencias leídas; dispatchers RIM activos, stage HOM global previsto, generadores RO históricos incompatibles con decisiones HOM (apply_ro06.py reintroduce Arco Gn 49:23). Proyección determinista 36 fichas, 15 listas modificadas, 221 menciones, 234 retornos, 628 referencias y 243 ocurrencias; cero duplicados y divergencias de capas. Simulación reversible de 20 intervenciones en siete escenas, nota 192 exacta. Puerta nota 146→147 identificada en HTML, tres campos fuente y uno maestro; mapa de cinco R correcto, Cilicio 220→221. Relación canónica Ídolo/Terafín recíproca en fuente/maestro, ausente de modal; JS fuente/público idéntico. Seis propuestas pendientes a–f en hom04b4-cotejo.json (56f2bdd). Cotejo dirigido, no ejecución de generadores, workflows, reconstrucción ni navegador; inventario exhaustivo de workflows en HOM-06. No producción ni publicación.
