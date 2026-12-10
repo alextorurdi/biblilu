@@ -255,3 +255,8 @@ Aprobación expresa a–e; control adicional 71b984b y revalidación de 11 fuent
 ## HOM-04b.4 y HOM-04 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa a–f. Revalidadas 28 dependencias, seis fuentes y siete escenas sin divergencias; 20 intervenciones reversibles, 36 fichas, 221 menciones, 234 retornos, 628 referencias, 243 ocurrencias proyectadas y nota 192 protegida. Aprobaciones 593839b; acta e50ea3e. HOM-05a abierta. Integración y certificación operativa en HOM-06; sin publicación.
+
+
+## HOM-05a — Inventario y cotejo semántico preliminar (2026-12-10)
+
+46 fichas/maestro/modales, 36 principales y diez remisiones, 206 menciones históricas exactas, 254 retornos, 338 parejas activas (200 E, 3 R, 42 C, 93 D) y 443 indicios adicionales deduplicados: 781 parejas. Inventario dd2990c, rectificación del contador por clave canónica d43d08c (ninguna pareja alterada). Paridad de capas y BES 1533 versículos sin discrepancias. Primera pasada por 338 parejas con evidencia OSHB heredada, 46 fichas; clasificación preliminar 180 E/3 R/130 C/25 D; 72 D anteriores con resolución propuesta, 21 pendientes y cuatro nuevas D por solapamiento. Relectura directa de notas 55, 131, 157, 248 y 9; tres R conservadas. Se mantiene incertidumbre de taxonomía, anáfora, remisiones y Ángel de Jehová; 443 indicios conservados sin cierre semántico. Cotejo preliminar cfb1676. No nueva auditoría XML exhaustiva ni control final de HTML; no se solicitan aprobaciones definitivas aún. Pendientes cotejo de indicios, 25 D, revisión de solapamientos y propuestas finales. No integración ni publicación.
