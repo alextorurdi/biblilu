@@ -1,0 +1,72 @@
+{
+  "fase": "HOM-06c.1",
+  "estado": "cerrada_revalidacion_documental",
+  "base": "a5a2970c04c98a007d0089477791b8b066259041",
+  "dependencias": {
+    "total": 50,
+    "identicas": 40,
+    "modificadas": 10,
+    "ausentes": 0,
+    "workflows": 129
+  },
+  "workflows": {
+    "historicos_identicos": 125,
+    "nuevos": 4,
+    "ausentes": 0,
+    "filas": [
+      {
+        "path": "hom06b2-control.yml",
+        "permissions": "write",
+        "branch": "revision-hom-menciones",
+        "writes": [
+          "docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg"
+        ]
+      },
+      {
+        "path": "hom06b2-visual.yml",
+        "permissions": "read",
+        "branch": "revision-hom-menciones"
+      },
+      {
+        "path": "hom06b3-registry.yml",
+        "permissions": "write",
+        "branch": "revision-hom-menciones",
+        "writes": [
+          "data/entries.json",
+          "data/registro_maestro.json"
+        ]
+      },
+      {
+        "path": "hom06b3-final.yml",
+        "permissions": "read",
+        "branch": "revision-hom-menciones"
+      }
+    ]
+  },
+  "consumidores": [
+    {
+      "path": "scripts/apply_rm06.py",
+      "riesgo": "metadatos y HTML"
+    },
+    {
+      "path": "scripts/apply_ro06.py",
+      "riesgo": "metadatos y activos JS/CSS"
+    },
+    {
+      "path": "scripts/apply_rt06.py",
+      "riesgo": "metadatos de tribus"
+    },
+    {
+      "path": "scripts/renumber_genesis_pa09a.py",
+      "riesgo": "numeración histórica"
+    },
+    {
+      "path": "scripts/stage_genesis_ro.py",
+      "riesgo": "sustitución de docs"
+    }
+  ],
+  "estrategia": "HOM prioritario, reconstrucción aislada desde base pública inmutable mediante delta binario, manifiesto completo, rechazo de divergencias y dispatchers de sitio y registro; mantener capas anteriores históricas.",
+  "limites": "Cotejo documental de dependencias inventariadas y consumidores seleccionados; no demuestra seguridad de invocaciones directas de todos los scripts históricos ni reproducibilidad. Pruebas en HOM-06c.2–4.",
+  "siguiente": "HOM-06c.2",
+  "publicacion": false
+}
