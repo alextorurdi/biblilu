@@ -1,0 +1,73 @@
+[
+  {
+    "path": ".github/workflows/rsv03e2-academica.yml",
+    "sha": "b6b7fa18348c7e16ab730579526c1bf7d25373ec",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv03e2-academica.yml','scripts/apply_rsv03e2.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv03f1-academica.yml",
+    "sha": "bb2ef59f3aec8489ea2bc165af3a405b36c46176",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv03f1-academica.yml','scripts/apply_rsv03f1.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv03f2-academica.yml",
+    "sha": "576be8d99200c3b8d46c69f58fb2c5a2a980563b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv03f2-academica.yml','scripts/apply_rsv03f2.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv03g-auditoria.yml",
+    "sha": "0c198abb36f07ceef0797c8afb34dbf56309bd22",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv03g-auditoria.yml','scripts/check_rsv03g.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv04a-inventario.yml",
+    "sha": "1946c4c017004efed2e322b19a335754f4f08bbb",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04a-inventario.yml','scripts/audit_rsv04a.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv04b-commons.yml",
+    "sha": "a26676108f4de2e6e0079b7e0fa2e007daf94e39",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04b-commons.yml','scripts/audit_rsv04b_commons.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv04c1-locales.yml",
+    "sha": "be8aa92bb42f6b65683dbfb512276257be0fd84e",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04c1-locales.yml','scripts/apply_rsv04c1.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  },
+  {
+    "path": ".github/workflows/rsv04c2-commons.yml",
+    "sha": "c612d63a174c299a2ee5fe28032ee0a22279a901",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv04c2-commons.yml','scripts/apply_rsv04c2.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  }
+]
