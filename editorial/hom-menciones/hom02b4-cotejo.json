@@ -1,0 +1,146 @@
+{
+  "fase": "HOM-02b.4",
+  "estado": "propuestas_tecnicas_pendientes_aprobacion",
+  "fecha": "2026-12-10",
+  "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom02b3-consolidacion.json",
+      "sha": "18cbc0b46245a4f5604d217880728ea8880762dc"
+    },
+    {
+      "path": "scripts/build.py",
+      "sha": "e4386cef9fea99c7b9c687379d88ffb4922e4539"
+    },
+    {
+      "path": "scripts/build_registry.mjs",
+      "sha": "5a5d05da8c2f44be9bba82bb3974703de375e2a5"
+    },
+    {
+      "path": "scripts/stage_genesis_rim.py",
+      "sha": "fa1e2f9a154e1dc1196dd049f3559408524e0df5"
+    },
+    {
+      "path": "scripts/apply_rt06.py",
+      "sha": "82f25ef71c05a651be7a615ca039c468331c30c1"
+    },
+    {
+      "path": "scripts/check_rt06.py",
+      "sha": "ce4223d9815c209053322c13303ef05f1331019f"
+    },
+    {
+      "path": "scripts/build_registry_p9.py",
+      "sha": "d3c5364b6b81501787f00ece2336f6c188223d27"
+    },
+    {
+      "path": "scripts/build_t8_escenas.py",
+      "sha": "8c7f27c7379779d1b45862d121b8675b4a03ca2c"
+    },
+    {
+      "path": "scripts/check_rim06c.py",
+      "sha": "cc3b1bf42082a6b6fd9b40c04c0c9e88ea89eeaf"
+    },
+    {
+      "path": "assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f"
+    },
+    {
+      "path": "docs/assets/app.js",
+      "sha": "c927c24353236bbebeefb4f7c7b166af8b74067f"
+    }
+  ],
+  "hallazgos": [
+    {
+      "archivo": "scripts/build.py",
+      "lineas": "7–16",
+      "resultado": "El dispatcher actual selecciona RIM y sale antes de los generadores históricos. Una revisión HOM requiere una rama prioritaria solo cuando haya manifiesto HOM válido; preservar RIM en snapshots."
+    },
+    {
+      "archivo": "scripts/build_registry.mjs",
+      "lineas": "11–17",
+      "resultado": "El maestro delega en stage_genesis_rim.py --registry; debe seleccionar HOM de forma simétrica."
+    },
+    {
+      "archivo": "scripts/stage_genesis_rim.py",
+      "lineas": "48–128",
+      "resultado": "Reconstrucción fijada al commit y hash, delta exacto, rechazo de divergencia. Reutilizar patrón de reconstrucción; no alterar el manifiesto RIM ni sus contadores históricos."
+    },
+    {
+      "archivo": "scripts/apply_rt06.py",
+      "lineas": "16–38, 48–71",
+      "resultado": "El modelo histórico fuerza Hebreos a remisión con referencias vacías; no reejecutar sobre candidato HOM sin una capa posterior que preserve su identidad de cómputo y seis referencias."
+    },
+    {
+      "archivo": "scripts/check_rt06.py",
+      "lineas": "22–43",
+      "resultado": "Control histórico exige 232 retornos y menciones inalteradas; no relajar. Ejecutarlo contra snapshot RT, validar HOM con 247 y 134 propios."
+    },
+    {
+      "archivo": "scripts/build_registry_p9.py",
+      "lineas": "28–40, 56–61",
+      "resultado": "Constructor histórico resuelve canonical y relaciones; no utilizarlo como fuente activa para recomputar menciones."
+    },
+    {
+      "archivo": "scripts/build_t8_escenas.py",
+      "lineas": "108–118, 147",
+      "resultado": "Enlaces históricos dependen de data-entry, href y offsets en las escenas iniciales; no regenerar indiscriminadamente."
+    },
+    {
+      "archivo": "assets/app.js y docs/assets/app.js",
+      "lineas": "6–36",
+      "resultado": "Mismo blob; ya hay mapa relatedTribes y bloque de relación en modal; aprovecharlo, conservar enlaces existentes, no añadir interfaz ni atributos de escena."
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "HOM-02b.4a",
+      "criterio": "Mantener las 134 menciones y 247 retornos aprobados en fuente, maestro y catálogo modal. Identidad de cómputo por ID de ficha y lista aprobada; canonical solo navegación. No derivar menciones de disparadores HTML. Hebreos conserva seis, Israelitas 12, Amorreo sin modal ni cómputo."
+    },
+    {
+      "id": "HOM-02b.4b",
+      "criterio": "Aplicar exclusivamente las 27 intervenciones documentadas: 19 retirar marcado tribal redundante preservando palabras, dos reasignar solo Het, cinco reasignar Hebreos, una reasignar Jacob. Validar 98 pares directos, 36 indirectos y 101 ocurrencias tribales finales; no añadir botones, atributos, menús ni enlaces anidados. Conservar los 1533 versículos y 262 notas."
+    },
+    {
+      "id": "HOM-02b.4c",
+      "criterio": "Consolidar las 17 relaciones ordinarias en el campo related/relaciones_fichas existente; conservar todas las relaciones previas. Usar el bloque existente en modales de app.js y las relaciones ordinarias de fichas completas; no crear un nuevo tipo de relación. Validar 15 faltantes en ficha completa y 15 en modal, 14 ausentes en ambos; los dos app.js deben ser idénticos. Añadir solo relaciones aprobadas de este inventario, sin modificar cuerpos académicos."
+    },
+    {
+      "id": "HOM-02b.4d",
+      "criterio": "En HOM-06 preparar snapshot aislado y manifiesto HOM con delta permitido por fichero, hash de parche, inventario de blobs y base RIM fija. Priorizar HOM frente a RIM en ambos dispatchers cuando manifiesto completo exista; bloquear si el manifiesto activo falta o diverge, sin alterar constructores ni snapshots históricos."
+    },
+    {
+      "id": "HOM-02b.4e",
+      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales."
+    }
+  ],
+  "controles_estaticos": {
+    "menciones": 134,
+    "indirectas": 36,
+    "directas": 98,
+    "ocurrencias_tribales_finales_previstas": 101,
+    "ocurrencias_a_intervenir": 27,
+    "retirar_marcado": 19,
+    "reasignar_Het": 2,
+    "reasignar_Hebreos": 5,
+    "reasignar_Jacob": 1,
+    "menciones_sin_cobertura_documental": [],
+    "cobertura_no_aprobada": [],
+    "solapamientos": [],
+    "retornos": 247,
+    "relaciones": 17,
+    "relaciones_html": 2,
+    "relaciones_modal": 2,
+    "relaciones_alguna_interfaz": 3,
+    "relaciones_faltantes_ambas": 14,
+    "relaciones_faltantes_html": 15,
+    "relaciones_faltantes_modal": 15,
+    "destinos_invalidos": 0,
+    "app_fuente_publica_identica": true
+  },
+  "limitaciones": [
+    "Inventario y cotejo de consumidores por lectura directa; la simulación de pares no equivale a modificación HTML ni a prueba de navegador o generador.",
+    "La inclusión de los dos casos de hijos de Het es una interpretación documentada de la prioridad, revisable antes de integrar.",
+    "La integración operativa global sigue reservada a HOM-06 y publicación explícita a HOM-07."
+  ],
+  "publicacion_autorizada": false
+}
