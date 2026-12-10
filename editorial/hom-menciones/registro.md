@@ -183,3 +183,8 @@ hom03b2-cotejo-r2.json (6fd67c7) sustituye las propuestas pendientes de hom03b2-
 ## HOM-03b.2 — Cierre definitivo documental (2026-12-10)
 
 Aprobación expresa de r2 a–e; 28 fichas proyectadas, 151 retornos actuales y tres altas, 154 destinos (146 E, 2 R proyectadas, 6 C), 535 referencias (111 internas, 424 externas), 148 menciones proyectadas y cero duplicados o faltantes. 69 menciones cubiertas por rangos académicos, no referencias exactas individuales; mantienen retorno exacto. R inactivas. Acta hom03b2-cierre.json (4bf9db8). HOM-03b.3 abierta; cotejo directo de enlaces entrantes y propuestas. No producción ni publicación.
+
+
+## HOM-03b.3 — Cotejo individual y propuestas (2026-12-10)
+
+Cuatro lotes de lectura directa: 34 escenas, 1533 versículos, 262 notas, 158 ocurrencias de enlaces (156 texto y 2 nota), 145 parejas, paridad exacta con inventario. 143 E enlazadas, 2 C impropias (Piel animal Gn 27:11 y Sangre Gn 49:11) y 3 E sin enlace propio (Piedra Gn 2:12,31:48,31:51). Proponer alta Piedra Gn 2:12 separada de Ónice; mantener Majano/Estela en Gn 31:48,51 con acceso indirecto vía relaciones recíprocas fuente/HTML verificadas, prueba modal pendiente. Retirar dos enlaces C sin cambiar BES ni retornos. Incorporar R Ládano notas 217/238, preservar Perfume; Plata notas antiguas 218/238 pasan a 219/240. Proyección 159 ocurrencias, 144 E directas + 2 R por nota + 2 E indirectas = 148 menciones, 154 retornos. Cinco propuestas pendientes en hom03b3-cotejo.json (71894d8). Sin cambios operativos ni publicación; generadores y pruebas en b.4/HOM-06.
