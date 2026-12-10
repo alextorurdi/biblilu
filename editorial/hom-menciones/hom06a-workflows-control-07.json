@@ -1,0 +1,70 @@
+[
+  {
+    "path": ".github/workflows/ro05b-objetos.yml",
+    "sha": "186a1babd088e5195ea8a2be7b774146fbf5ad4d",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro05b-objetos.yml','scripts/prepare_ro05b_objetos.py','scripts/check_ro05b_objetos.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro05c-integracion.yml",
+    "sha": "7f9891c39870e3a9e1b99a5da66270a6e3beade4",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro05c-integracion.yml','scripts/prepare_ro05c_objetos.py','scripts/check_ro05c_integrado_objetos.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro05c-objetos.yml",
+    "sha": "f9ae19c27bcb5ecd5eaec777b7959ed659586781",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro05c-objetos.yml','scripts/check_ro05c_objetos.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/ro06-integracion.yml",
+    "sha": "79ad40f1bad7142162b82c32caad9e95e30fe413",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro06-integracion.yml','scripts/apply_ro06.py','scripts/check_ro06_visual.py','scripts/check_ro05f_objetos.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:refs/heads/revision-ro-objetos"
+    ]
+  },
+  {
+    "path": ".github/workflows/ro07-prepublicacion.yml",
+    "sha": "ed6ca9a462fc2928a9f5995aa1d5d1936816b762",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-ro-objetos]\n    paths: ['.github/workflows/ro07-prepublicacion.yml','scripts/stage_genesis_ro.py','scripts/check_ro07.py','scripts/check_ro07_preservation.py','scripts/check_ro07_visual.py','scripts/build.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv00-inventario.yml",
+    "sha": "11c5ba77dda19aea09f1b754c632d563ab6a2f39",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv00-inventario.yml','scripts/audit_rsv00.py']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv01-indice.yml",
+    "sha": "eda99cea978003a7d53cc0813f5a8ba5e8bcf0b6",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv01-indice.yml','scripts/check_rsv01.py','docs/apendices/animales/index.html']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rsv02-estructura.yml",
+    "sha": "db540032ba6722b6fe532030a253c23887f09a9c",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rsv-seres-vivos]\n    paths: ['.github/workflows/rsv02-estructura.yml','scripts/apply_rsv02_structure.py','scripts/check_rsv02.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rsv-seres-vivos"
+    ]
+  }
+]
