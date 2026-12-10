@@ -98,7 +98,7 @@
     },
     {
       "id": "HOM-02b.4b",
-      "criterio": "Aplicar exclusivamente las 27 intervenciones documentadas: 19 retirar marcado tribal redundante preservando palabras, dos reasignar solo Het, cinco reasignar Hebreos, una reasignar Jacob. Validar 98 pares directos, 36 indirectos y 101 ocurrencias tribales finales; no añadir botones, atributos, menús ni enlaces anidados. Conservar los 1533 versículos y 262 notas."
+      "criterio": "Aplicar exclusivamente las 32 intervenciones documentadas: 19 retirar marcado tribal redundante preservando palabras, siete reasignar sintagma completo hijos de Het a Heteos (EX01; conservar dos enlaces existentes), cinco reasignar Hebreos y una reasignar Jacob. Validar 107 pares directos, 27 indirectos y 110 ocurrencias tribales finales. No extrapolar EX01 a hijos de Israel u otras expresiones; no añadir botones, atributos, menús ni enlaces anidados. Conservar 1533 versículos y 262 notas."
     },
     {
       "id": "HOM-02b.4c",
@@ -110,17 +110,16 @@
     },
     {
       "id": "HOM-02b.4e",
-      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales."
+      "criterio": "Control HOM independiente: paridad de 47 registros/46 modales, conjuntos de 134 menciones/247 retornos, cobertura directa/indirecta, 17 relaciones con destinos válidos, navegación en 320/390/1280 px, 1533 versículos y 262 notas/263 llamadas, regresión por snapshots de RT/RM/RO/RSV/RIM, preservación de archivos fuera del delta. No certificar ni publicar antes de pruebas reales. Comprobar nueve enlaces de hijos de Het a Heteos, ausencia de enlaces anidados y tratamiento contextual intacto de hijos de Israel."
     }
   ],
   "controles_estaticos": {
     "menciones": 134,
-    "indirectas": 36,
-    "directas": 98,
-    "ocurrencias_tribales_finales_previstas": 101,
-    "ocurrencias_a_intervenir": 27,
+    "indirectas": 27,
+    "directas": 107,
+    "ocurrencias_tribales_finales_previstas": 110,
+    "ocurrencias_a_intervenir": 32,
     "retirar_marcado": 19,
-    "reasignar_Het": 2,
     "reasignar_Hebreos": 5,
     "reasignar_Jacob": 1,
     "menciones_sin_cobertura_documental": [],
@@ -135,12 +134,15 @@
     "relaciones_faltantes_html": 15,
     "relaciones_faltantes_modal": 15,
     "destinos_invalidos": 0,
-    "app_fuente_publica_identica": true
+    "app_fuente_publica_identica": true,
+    "reasignar_Het_a_tribus": 7,
+    "conservar_Het_tribal": 2
   },
   "limitaciones": [
     "Inventario y cotejo de consumidores por lectura directa; la simulación de pares no equivale a modificación HTML ni a prueba de navegador o generador.",
-    "La inclusión de los dos casos de hijos de Het es una interpretación documentada de la prioridad, revisable antes de integrar.",
-    "La integración operativa global sigue reservada a HOM-06 y publicación explícita a HOM-07."
+    "La integración operativa global sigue reservada a HOM-06 y publicación explícita a HOM-07.",
+    "EX01 está aprobada; los cambios operativos siguen pendientes de integración y prueba."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "excepcion": "hom02b3-excepcion-hijos-de-het.json"
 }
