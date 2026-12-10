@@ -1,0 +1,64 @@
+[
+  {
+    "path": ".github/workflows/rt01-tribus.yml",
+    "sha": "e200d95b3fc1b2470c81525381451271638a490f",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt01-tribus.yml','scripts/check_rt01_tribus.py','docs/apendices/tribus/index.html']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rt02-control.yml",
+    "sha": "543bcec453be5d8b9db89fa49609bd45cb8cf9d3",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt02-control.yml','scripts/check_rt02_tribus.py','docs/apendices/tribus/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rt02-tribus.yml",
+    "sha": "5351766eb320ca37928c85aae3513def3ef458c5",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt02-tribus.yml','scripts/prepare_rt02_tribus.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rt-tribus"
+    ]
+  },
+  {
+    "path": ".github/workflows/rt02b-tribus.yml",
+    "sha": "37bad43c6715f3b90d699ee0eff3f9c989a9cf6b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt02b-tribus.yml','scripts/prepare_rt02b_tribus.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:revision-rt-tribus"
+    ]
+  },
+  {
+    "path": ".github/workflows/rt04-control.yml",
+    "sha": "05ff4dc77a2f6d7a151a6a2a699e3fc5f0360e98",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt04-control.yml','scripts/check_atlas.py','scripts/check_rt04_visual.py','assets/atlas/**','docs/assets/atlas/**','docs/apendices/atlas-pueblos/**','docs/apendices/tribus/**']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rt05-integracion.yml",
+    "sha": "bdddab347eebf76c1efca5076e82f7137488fb19",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt05-integracion.yml','scripts/check_rt05.py','scripts/apply_rt05_bibliography.py','scripts/build_bibliography.py','scripts/check_bibliography.py','docs/apendices/tribus/**','docs/bibliografia/index.html','data/bibliography_apa7.json']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rt06-integracion.yml",
+    "sha": "10813f2af5ffa6fedb8c1004c9bc757580a36614",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt06-integracion.yml','scripts/check_rt06.py','scripts/check_rt06_visual.py','scripts/apply_rt06.py','assets/app.js','docs/assets/app.js','docs/assets/entries.json','data/entries.json','data/registro_maestro.json']",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/rt07-control.yml",
+    "sha": "b3e90bb4804449d500de4077bf6b9a871b6abd2c",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-rt-tribus]\n    paths: ['.github/workflows/rt07-control.yml','scripts/stage_genesis_rt.py','scripts/check_rt07.py','scripts/check_rt06_visual.py','editorial/rt-tribus/rt07-candidato.json']",
+    "permissions": []
+  }
+]
