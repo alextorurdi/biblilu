@@ -1,0 +1,82 @@
+[
+  {
+    "path": ".github/workflows/nav01.yml",
+    "sha": "08bfff983e5cac8f59460c129c6c2fcf7faf954b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [revision-nav-01]\n    paths: ['.github/workflows/nav01.yml','scripts/normalize_navigation.py','scripts/build.py','scripts/stage_genesis_rt.py','scripts/check_navigation_visual.py']",
+    "permissions": [
+      "  contents: write",
+      "            git push origin HEAD:revision-nav-01"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-p2-bes.yml",
+    "sha": "6229a8a2b02e6dcb0d035eb9ae183de3744b24b9",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - '.github/workflows/preparar-p2-bes.yml'\n      - 'scripts/marcar_dialogos_bes_p2.py'\n      - 'scripts/test_marcado_bes_p2.py'\n      - 'scripts/prepare_genesis_p2.py'\n      - 'scripts/auditar_fase2_bes.py'\n      - 'data/genesis_25_50_bes.json'\n      - 'editorial/p2-parrafos-genesis-25-50.json'\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "            git push"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-pa09a.yml",
+    "sha": "88a72afa018e02d745d27beac9ee3da2857672d6",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [correccion-pa-09a-genesis]\n    paths: ['.github/workflows/preparar-pa09a.yml', 'scripts/renumber_genesis_pa09a.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:correccion-pa-09a-genesis"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-pa09b.yml",
+    "sha": "9bbdb0c83677c384071dd1c76461a61cfff4e326",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [correccion-pa-09b-genesis]\n    paths: ['.github/workflows/preparar-pa09b.yml','scripts/unify_genesis_notes_pa09b.py','scripts/check_genesis_notes_pa09b_visual.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:correccion-pa-09b-genesis"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-pa09c.yml",
+    "sha": "c8249cd585def5722f634a9201ac919c534f1c2b",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [correccion-pa-09c-genesis]\n    paths: ['.github/workflows/preparar-pa09c.yml','scripts/remove_genesis_note_prefixes_pa09c.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:correccion-pa-09c-genesis"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-pa09d.yml",
+    "sha": "8095439096ba752c1d8c6dd87ba9d3408a8f69d1",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [correccion-pa-09d-genesis]\n    paths: ['.github/workflows/preparar-pa09d.yml','scripts/fix_genesis_note_margins_pa09d.py','scripts/check_genesis_notes_pa09b_visual.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:correccion-pa-09d-genesis"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-pa09e.yml",
+    "sha": "5dd2390ae70c00cd3f344fff33a1cdd5cb4bb2c9",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [correccion-pa-09e-genesis]\n    paths: ['.github/workflows/preparar-pa09e.yml','scripts/restore_genesis_float_nav_pa09e.py','scripts/check_genesis_float_nav_pa09e.py']",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:correccion-pa-09e-genesis"
+    ]
+  },
+  {
+    "path": ".github/workflows/preparar-publicacion-t9.yml",
+    "sha": "475dbcec5885e6c03f5a2a02eeeb77c164cd698e",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [publicacion-t9-genesis-bes2026]\n    paths:\n      - '.github/workflows/preparar-publicacion-t9.yml'\n      - 'scripts/prepare_genesis_t9.py'\n  workflow_dispatch:",
+    "permissions": [
+      "  contents: write",
+      "          git push origin HEAD:publicacion-t9-genesis-bes2026"
+    ]
+  }
+]
