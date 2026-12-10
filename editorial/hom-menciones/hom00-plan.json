@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM02_cerrada_HOM03L_plan_registrado_HOM03b2_pendiente",
+  "estado": "HOM02_cerrada_HOM03L1_propuestas_pendientes_HOM03b2_pendiente",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -214,9 +214,9 @@
     {
       "id": "HOM-03",
       "objetivo": "Propuestas RM: 27 fichas; referencias fuera de Génesis, rangos y materiales inferidos.",
-      "estado": "HOM03L_plan_registrado_HOM03b2_pendiente",
+      "estado": "HOM03L1_propuestas_pendientes_HOM03b2_pendiente",
       "inventario": "hom03a-inventario.json",
-      "siguiente": "HOM-03L.1",
+      "siguiente": "HOM-03L.1_aprobacion",
       "control": "hom03a-cotejo.json",
       "propuestas": [
         "HOM-03a.1",
@@ -310,10 +310,19 @@
       },
       "ampliacion_ladano": {
         "id": "HOM-03L",
-        "estado": "opcion_C_aprobada_plan_registrado",
+        "estado": "HOM03L1_propuestas_pendientes",
         "plan": "hom03l-plan.json",
-        "siguiente": "HOM-03L.1",
-        "dependencia": "Completar ampliacion antes del cierre HOM-03; HOM-03b.2a-e siguen pendientes."
+        "siguiente": "HOM-03L.1_aprobacion",
+        "dependencia": "Completar ampliacion antes del cierre HOM-03; HOM-03b.2a-e siguen pendientes.",
+        "control_l1": "hom03l1-cotejo.json",
+        "propuestas_l1": [
+          "HOM-03L.1a",
+          "HOM-03L.1b",
+          "HOM-03L.1c",
+          "HOM-03L.1d",
+          "HOM-03L.1e",
+          "HOM-03L.1f"
+        ]
       }
     },
     {
