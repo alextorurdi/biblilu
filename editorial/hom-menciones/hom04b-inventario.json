@@ -1,0 +1,1253 @@
+{
+  "fase": "HOM-04b",
+  "fecha": "2026-12-10",
+  "estado": "abierta_inventario_sincronizacion",
+  "base_editorial": "hom04a-matriz-aprobada.json",
+  "fuentes": [
+    {
+      "path": "editorial/hom-menciones/hom04a-matriz-aprobada.json",
+      "sha": "163e2fd47d7427e2d415a11bf23ecd900fca681f"
+    },
+    {
+      "path": "editorial/hom-menciones/hom04a-cierre.json",
+      "sha": "61f3c5ee77244ff1a0b11aa4019db629dfb95506"
+    },
+    {
+      "path": "data/entries.json",
+      "sha": "0e472c0fc7a6f8e0c1b59ab7aa640d930bba83c5"
+    },
+    {
+      "path": "data/registro_maestro.json",
+      "sha": "e5f94487fe521e72a79fc21fc6d5ed91b62efe08"
+    },
+    {
+      "path": "docs/assets/entries.json",
+      "sha": "ba330979468dfe6c5bc29fc38fc6e566a50ac8ec"
+    }
+  ],
+  "controles": {
+    "registros": 36,
+    "source": 36,
+    "master": 36,
+    "modal": 36,
+    "historicas": 221,
+    "exactas": 210,
+    "rangos": 11,
+    "computables": 221,
+    "altas": 19,
+    "bajas": 8,
+    "cambios_contenido": 15,
+    "cambios_solo_orden": 0,
+    "sin_cambio": 21,
+    "errores": [],
+    "retornos_ocurrencias": 213,
+    "retornos_pares": 213,
+    "retornos_no_computables": [
+      "objetos/abrevadero|Gn 24:14",
+      "objetos/arca-de-noe|Gn 6:13",
+      "objetos/arca-de-noe|Gn 9:1",
+      "objetos/arco-iris|Gn 9:12",
+      "objetos/arco-y-flechas|Gn 21:20",
+      "objetos/arco-y-flechas|Gn 49:23",
+      "objetos/espada-encendida|Gn 3:22",
+      "objetos/pozo|Gn 16:14",
+      "objetos/pozo|Gn 24:62",
+      "objetos/pozo|Gn 37:24",
+      "objetos/torre-de-babel|Gn 10:10",
+      "objetos/torre-de-babel|Gn 11:1",
+      "objetos/torre-de-babel|Gn 12:2"
+    ],
+    "computables_sin_retorno": [
+      "objetos/idolo|Gn 31:19",
+      "objetos/idolo|Gn 31:30",
+      "objetos/idolo|Gn 31:32",
+      "objetos/idolo|Gn 31:34",
+      "objetos/idolo|Gn 31:35",
+      "objetos/majano|Gn 31:46",
+      "objetos/majano|Gn 31:47",
+      "objetos/majano|Gn 31:52",
+      "objetos/puerta|Gn 18:1",
+      "objetos/puerta|Gn 18:10",
+      "objetos/puerta|Gn 18:2",
+      "objetos/puerta|Gn 19:1",
+      "objetos/puerta|Gn 43:19",
+      "objetos/terafin|Gn 31:30",
+      "objetos/terafin|Gn 31:32",
+      "objetos/tumba|Gn 23:20",
+      "objetos/tumba|Gn 23:4",
+      "objetos/tumba|Gn 23:6",
+      "objetos/tumba|Gn 23:9",
+      "objetos/tumba|Gn 49:30",
+      "objetos/tumba|Gn 50:13"
+    ],
+    "entrantes_ocurrencias": 227,
+    "entrantes_pares": 202,
+    "entrantes_no_computables": [
+      "objetos/arco-y-flechas|Gn 21:20",
+      "objetos/arco-y-flechas|Gn 49:23",
+      "objetos/pozo|Gn 37:24"
+    ],
+    "computables_sin_entrante": [
+      "objetos/altar|Gn 35:1",
+      "objetos/idolo|Gn 31:19",
+      "objetos/idolo|Gn 31:30",
+      "objetos/idolo|Gn 31:32",
+      "objetos/idolo|Gn 31:34",
+      "objetos/idolo|Gn 31:35",
+      "objetos/majano|Gn 31:46",
+      "objetos/majano|Gn 31:47",
+      "objetos/majano|Gn 31:52",
+      "objetos/puerta|Gn 18:1",
+      "objetos/puerta|Gn 18:10",
+      "objetos/puerta|Gn 18:2",
+      "objetos/puerta|Gn 19:1",
+      "objetos/puerta|Gn 43:19",
+      "objetos/terafin|Gn 31:30",
+      "objetos/terafin|Gn 31:32",
+      "objetos/tumba|Gn 23:20",
+      "objetos/tumba|Gn 23:4",
+      "objetos/tumba|Gn 23:6",
+      "objetos/tumba|Gn 23:9",
+      "objetos/tumba|Gn 49:30",
+      "objetos/tumba|Gn 50:13"
+    ]
+  },
+  "registros": [
+    {
+      "id": "objetos/abrevadero",
+      "nombre": "Abrevadero",
+      "actuales": 3,
+      "aprobadas": 3,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/24/index.html#gn-24-14",
+        "genesis/24/index.html#gn-24-20",
+        "genesis/30-25/index.html#gn-30-38",
+        "genesis/30-25/index.html#gn-30-41"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/altar",
+      "nombre": "Altar",
+      "actuales": 14,
+      "aprobadas": 11,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/6/index.html#gn-8-20",
+        "genesis/12/index.html#gn-12-7",
+        "genesis/12/index.html#gn-12-8",
+        "genesis/12/index.html#gn-13-4",
+        "genesis/12/index.html#gn-13-18",
+        "genesis/20/index.html#gn-22-9",
+        "genesis/35/index.html#gn-35-1",
+        "genesis/25-19/index.html#gn-26-25",
+        "genesis/33-18/index.html#gn-33-20",
+        "genesis/35/index.html#gn-35-3",
+        "genesis/35/index.html#gn-35-7"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/anillo",
+      "nombre": "Anillo",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/39/index.html#gn-41-42"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/arca-de-noe",
+      "nombre": "Arca de Noé",
+      "actuales": 26,
+      "aprobadas": 22,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/6/index.html#gn-6-13",
+        "genesis/6/index.html#gn-6-14",
+        "genesis/6/index.html#gn-6-16",
+        "genesis/6/index.html#gn-6-18",
+        "genesis/6/index.html#gn-6-19",
+        "genesis/6/index.html#gn-7-1",
+        "genesis/6/index.html#gn-7-7",
+        "genesis/6/index.html#gn-7-9",
+        "genesis/6/index.html#gn-7-13",
+        "genesis/6/index.html#gn-7-15",
+        "genesis/6/index.html#gn-7-16",
+        "genesis/6/index.html#gn-7-17",
+        "genesis/6/index.html#gn-7-18",
+        "genesis/6/index.html#gn-7-23",
+        "genesis/6/index.html#gn-8-1",
+        "genesis/6/index.html#gn-8-4",
+        "genesis/6/index.html#gn-8-6",
+        "genesis/6/index.html#gn-8-9",
+        "genesis/6/index.html#gn-8-13",
+        "genesis/6/index.html#gn-8-16",
+        "genesis/6/index.html#gn-8-19",
+        "genesis/6/index.html#gn-9-1",
+        "genesis/6/index.html#gn-9-10",
+        "genesis/6/index.html#gn-9-18"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/arco-iris",
+      "nombre": "Arco iris",
+      "actuales": 4,
+      "aprobadas": 3,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/6/index.html#gn-9-12",
+        "genesis/6/index.html#gn-9-13",
+        "genesis/6/index.html#gn-9-14",
+        "genesis/6/index.html#gn-9-16"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/arco-y-flechas",
+      "nombre": "Arco y flechas",
+      "actuales": 6,
+      "aprobadas": 4,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/20/index.html#gn-21-16",
+        "genesis/20/index.html#gn-21-20",
+        "genesis/27/index.html#gn-27-3",
+        "genesis/47-27/index.html#gn-48-22",
+        "genesis/47-27/index.html#gn-49-23",
+        "genesis/47-27/index.html#gn-49-24"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/aretes",
+      "nombre": "Aretes",
+      "actuales": 4,
+      "aprobadas": 4,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/24/index.html#gn-24-22",
+        "genesis/24/index.html#gn-24-30",
+        "genesis/24/index.html#gn-24-47",
+        "genesis/35/index.html#gn-35-4"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/baston",
+      "nombre": "Bastón",
+      "actuales": 4,
+      "aprobadas": 4,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/32/index.html#gn-32-10",
+        "genesis/38/index.html#gn-38-18",
+        "genesis/38/index.html#gn-38-25",
+        "genesis/47-27/index.html#gn-49-10"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/brazalete",
+      "nombre": "Brazalete",
+      "actuales": 3,
+      "aprobadas": 3,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/24/index.html#gn-24-22",
+        "genesis/24/index.html#gn-24-30",
+        "genesis/24/index.html#gn-24-47"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/cabana",
+      "nombre": "Cabaña",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/32/index.html#gn-33-17"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/cama",
+      "nombre": "Cama",
+      "actuales": 4,
+      "aprobadas": 4,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/47-27/index.html#gn-47-31",
+        "genesis/47-27/index.html#gn-48-2",
+        "genesis/47-27/index.html#gn-49-4",
+        "genesis/47-27/index.html#gn-49-33"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/canasta",
+      "nombre": "Canasta",
+      "actuales": 3,
+      "aprobadas": 3,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/39/index.html#gn-40-16",
+        "genesis/39/index.html#gn-40-17",
+        "genesis/39/index.html#gn-40-18"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/carro",
+      "nombre": "Carro",
+      "actuales": 7,
+      "aprobadas": 7,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/39/index.html#gn-41-43",
+        "genesis/45-4/index.html#gn-45-19",
+        "genesis/45-4/index.html#gn-45-21",
+        "genesis/45-4/index.html#gn-45-27",
+        "genesis/45-4/index.html#gn-46-5",
+        "genesis/45-4/index.html#gn-46-29",
+        "genesis/50/index.html#gn-50-9"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/cetro",
+      "nombre": "Cetro",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/47-27/index.html#gn-49-10"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/cilicio",
+      "nombre": "Cilicio",
+      "actuales": 0,
+      "aprobadas": 1,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/37/index.html#gn-37-34"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/cisterna",
+      "nombre": "Cisterna",
+      "actuales": 5,
+      "aprobadas": 5,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/37/index.html#gn-37-20",
+        "genesis/37/index.html#gn-37-22",
+        "genesis/37/index.html#gn-37-24",
+        "genesis/37/index.html#gn-37-28",
+        "genesis/37/index.html#gn-37-29"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/copa",
+      "nombre": "Copa",
+      "actuales": 10,
+      "aprobadas": 10,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/39/index.html#gn-40-11",
+        "genesis/39/index.html#gn-40-13",
+        "genesis/39/index.html#gn-40-21",
+        "genesis/41-46/index.html#gn-44-2",
+        "genesis/41-46/index.html#gn-44-5",
+        "genesis/41-46/index.html#gn-44-9",
+        "genesis/41-46/index.html#gn-44-10",
+        "genesis/41-46/index.html#gn-44-12",
+        "genesis/41-46/index.html#gn-44-16",
+        "genesis/41-46/index.html#gn-44-17"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/escalera-de-jacob",
+      "nombre": "Escalera de Jacob",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/27-41/index.html#gn-28-12"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/espada",
+      "nombre": "Espada",
+      "actuales": 4,
+      "aprobadas": 4,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/27/index.html#gn-27-40",
+        "genesis/33-18/index.html#gn-34-25",
+        "genesis/47-27/index.html#gn-48-22",
+        "genesis/47-27/index.html#gn-49-5"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/espada-encendida",
+      "nombre": "Espada encendida",
+      "actuales": 2,
+      "aprobadas": 1,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/2/index.html#gn-3-22",
+        "genesis/2/index.html#gn-3-24"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/estela",
+      "nombre": "Estela",
+      "actuales": 8,
+      "aprobadas": 8,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/27-41/index.html#gn-28-18",
+        "genesis/27-41/index.html#gn-28-22",
+        "genesis/30-25/index.html#gn-31-13",
+        "genesis/30-25/index.html#gn-31-45",
+        "genesis/30-25/index.html#gn-31-51",
+        "genesis/30-25/index.html#gn-31-52",
+        "genesis/35/index.html#gn-35-14",
+        "genesis/35/index.html#gn-35-20"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/idolo",
+      "nombre": "Ídolo",
+      "actuales": 2,
+      "aprobadas": 7,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/35/index.html#gn-35-2",
+        "genesis/35/index.html#gn-35-4"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/majano",
+      "nombre": "Majano",
+      "actuales": 2,
+      "aprobadas": 5,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/30-25/index.html#gn-31-48",
+        "genesis/30-25/index.html#gn-31-51"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/manto",
+      "nombre": "Manto",
+      "actuales": 3,
+      "aprobadas": 3,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/6/index.html#gn-9-23",
+        "genesis/25-19/index.html#gn-25-25",
+        "genesis/47-27/index.html#gn-49-11"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/mesa",
+      "nombre": "Mesa",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/41-46/index.html#gn-43-34"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/pozo",
+      "nombre": "Pozo",
+      "actuales": 27,
+      "aprobadas": 25,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/16/index.html#gn-16-14",
+        "genesis/20/index.html#gn-21-19",
+        "genesis/20/index.html#gn-21-25",
+        "genesis/20/index.html#gn-21-30",
+        "genesis/24/index.html#gn-24-11",
+        "genesis/24/index.html#gn-24-13",
+        "genesis/24/index.html#gn-24-16",
+        "genesis/24/index.html#gn-24-20",
+        "genesis/24/index.html#gn-24-29",
+        "genesis/24/index.html#gn-24-30",
+        "genesis/24/index.html#gn-24-42",
+        "genesis/24/index.html#gn-24-43",
+        "genesis/24/index.html#gn-24-45",
+        "genesis/24/index.html#gn-24-62",
+        "genesis/25-19/index.html#gn-26-15",
+        "genesis/25-19/index.html#gn-26-18",
+        "genesis/25-19/index.html#gn-26-19",
+        "genesis/25-19/index.html#gn-26-20",
+        "genesis/25-19/index.html#gn-26-21",
+        "genesis/25-19/index.html#gn-26-22",
+        "genesis/25-19/index.html#gn-26-25",
+        "genesis/25-19/index.html#gn-26-32",
+        "genesis/25-19/index.html#gn-26-33",
+        "genesis/29/index.html#gn-29-2",
+        "genesis/29/index.html#gn-29-3",
+        "genesis/29/index.html#gn-29-8",
+        "genesis/29/index.html#gn-29-10",
+        "genesis/37/index.html#gn-37-24"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/puerta",
+      "nombre": "Puerta",
+      "actuales": 12,
+      "aprobadas": 18,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/4/index.html#gn-4-7",
+        "genesis/6/index.html#gn-6-16",
+        "genesis/6/index.html#gn-7-16",
+        "genesis/18/index.html#gn-19-6",
+        "genesis/18/index.html#gn-19-9",
+        "genesis/18/index.html#gn-19-10",
+        "genesis/18/index.html#gn-19-11",
+        "genesis/20/index.html#gn-23-10",
+        "genesis/20/index.html#gn-23-18",
+        "genesis/24/index.html#gn-24-60",
+        "genesis/27-41/index.html#gn-28-17",
+        "genesis/33-18/index.html#gn-34-20",
+        "genesis/33-18/index.html#gn-34-24"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/saco",
+      "nombre": "Saco",
+      "actuales": 14,
+      "aprobadas": 14,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/41-46/index.html#gn-42-25",
+        "genesis/41-46/index.html#gn-42-27",
+        "genesis/41-46/index.html#gn-42-28",
+        "genesis/41-46/index.html#gn-42-35",
+        "genesis/41-46/index.html#gn-43-12",
+        "genesis/41-46/index.html#gn-43-18",
+        "genesis/41-46/index.html#gn-43-21",
+        "genesis/41-46/index.html#gn-43-22",
+        "genesis/41-46/index.html#gn-43-23",
+        "genesis/41-46/index.html#gn-44-1",
+        "genesis/41-46/index.html#gn-44-2",
+        "genesis/41-46/index.html#gn-44-8",
+        "genesis/41-46/index.html#gn-44-11",
+        "genesis/41-46/index.html#gn-44-12"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/sello-y-cordon",
+      "nombre": "Sello y Cordón",
+      "actuales": 2,
+      "aprobadas": 2,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/38/index.html#gn-38-18",
+        "genesis/38/index.html#gn-38-25"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/terafin",
+      "nombre": "Terafín",
+      "actuales": 3,
+      "aprobadas": 5,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/30-25/index.html#gn-31-19",
+        "genesis/30-25/index.html#gn-31-34",
+        "genesis/30-25/index.html#gn-31-35"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/tienda",
+      "nombre": "Tienda",
+      "actuales": 23,
+      "aprobadas": 21,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/4/index.html#gn-4-20",
+        "genesis/6/index.html#gn-9-21",
+        "genesis/6/index.html#gn-9-27",
+        "genesis/12/index.html#gn-12-8",
+        "genesis/12/index.html#gn-13-3",
+        "genesis/12/index.html#gn-13-5",
+        "genesis/12/index.html#gn-13-12",
+        "genesis/12/index.html#gn-13-18",
+        "genesis/18/index.html#gn-18-1",
+        "genesis/18/index.html#gn-18-2",
+        "genesis/18/index.html#gn-18-6",
+        "genesis/18/index.html#gn-18-9",
+        "genesis/18/index.html#gn-18-10",
+        "genesis/24/index.html#gn-24-67",
+        "genesis/25-19/index.html#gn-25-27",
+        "genesis/25-19/index.html#gn-26-25",
+        "genesis/30-25/index.html#gn-31-25",
+        "genesis/30-25/index.html#gn-31-33",
+        "genesis/30-25/index.html#gn-31-34",
+        "genesis/33-18/index.html#gn-33-19",
+        "genesis/35/index.html#gn-35-21"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/torre-de-babel",
+      "nombre": "Torre de Babel",
+      "actuales": 5,
+      "aprobadas": 2,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/10/index.html#gn-10-10",
+        "genesis/11/index.html#gn-11-4",
+        "genesis/11/index.html#gn-11-5",
+        "genesis/12/index.html#gn-12-2",
+        "genesis/11/index.html#gn-11-1"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/tumba",
+      "nombre": "Tumba",
+      "actuales": 6,
+      "aprobadas": 8,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/35/index.html#gn-35-20",
+        "genesis/50/index.html#gn-50-5"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/tunica",
+      "nombre": "Túnica",
+      "actuales": 6,
+      "aprobadas": 5,
+      "cambia_lista": true,
+      "retornos": [
+        "genesis/37/index.html#gn-37-3",
+        "genesis/37/index.html#gn-37-23",
+        "genesis/37/index.html#gn-37-31",
+        "genesis/37/index.html#gn-37-32",
+        "genesis/37/index.html#gn-37-33"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/velo",
+      "nombre": "Velo",
+      "actuales": 3,
+      "aprobadas": 3,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/24/index.html#gn-24-65",
+        "genesis/38/index.html#gn-38-14",
+        "genesis/38/index.html#gn-38-19"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    },
+    {
+      "id": "objetos/yugo",
+      "nombre": "Yugo",
+      "actuales": 1,
+      "aprobadas": 1,
+      "cambia_lista": false,
+      "retornos": [
+        "genesis/27/index.html#gn-27-40"
+      ],
+      "controles": {
+        "historica": true,
+        "source_master": true,
+        "source_modal": true,
+        "canonical": true,
+        "title": true,
+        "name": true,
+        "transliteration": true,
+        "references": true,
+        "returns": true,
+        "related": true,
+        "bibliography": true,
+        "body": true,
+        "route": true,
+        "unique": true
+      }
+    }
+  ],
+  "subfases": [
+    {
+      "id": "HOM-04b.1",
+      "objetivo": "Sincronizacion documental de tres capas"
+    },
+    {
+      "id": "HOM-04b.2",
+      "objetivo": "Cotejo individual de referencias y retornos HTML"
+    },
+    {
+      "id": "HOM-04b.3",
+      "objetivo": "Cotejo individual de enlaces entrantes, prioridades y solapamientos"
+    },
+    {
+      "id": "HOM-04b.4",
+      "objetivo": "Generadores y controles de reproducibilidad"
+    }
+  ],
+  "limites": [
+    "Censo de retornos y entrantes a partir de datos y evidencia HOM-04a, no comprobacion directa de todos los HTML.",
+    "Sin cambios operativos ni publicacion."
+  ],
+  "publicacion_autorizada": false
+}
