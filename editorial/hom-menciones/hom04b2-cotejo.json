@@ -1,6 +1,6 @@
 {
   "fase": "HOM-04b.2",
-  "estado": "cotejo_documental_propuestas_pendientes",
+  "estado": "cerrada_aprobada_documentalmente",
   "fecha": "2026-12-10",
   "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
@@ -107,23 +107,28 @@
   "propuestas": [
     {
       "id": "HOM-04b.2a",
-      "criterio": "Conservar 213 retornos actuales (200 computables y 13 contextuales), todos verificados individualmente en ficha y destino; no retirar contextuales por exclusión del cómputo. Mantener enlaces académicos fuera de Referencias sin convertirlos automáticamente en retornos."
+      "criterio": "Conservar 213 retornos actuales (200 computables y 13 contextuales), todos verificados individualmente en ficha y destino; no retirar contextuales por exclusión del cómputo. Mantener enlaces académicos fuera de Referencias sin convertirlos automáticamente en retornos.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.2b",
-      "criterio": "Incorporar 21 retornos exactos verificados en Ídolo (5), Majano (3), Puerta (5), Terafín (2) y Tumba (6); total 234 (216 E, 5 R, 13 C). Dos ya están enlazados en cuerpo de Puerta, conservarlos y añadir acceso en Referencias sin alterar cuerpo."
+      "criterio": "Incorporar 21 retornos exactos verificados en Ídolo (5), Majano (3), Puerta (5), Terafín (2) y Tumba (6); total 234 (216 E, 5 R, 13 C). Dos ya están enlazados en cuerpo de Puerta, conservarlos y añadir acceso en Referencias sin alterar cuerpo.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.2c",
-      "criterio": "Preservar 603 referencias normalizadas existentes (451 externas, 152 internas, 44 internas de rango/capítulo). Formalizar 25 referencias exactas de menciones sin cobertura en la lista documental normalizada: 18 ya visibles como retornos y siete nuevas con los retornos propuestos. Proyección lógica 628 (451 externas, 177 internas), sin duplicar visualmente las 18 ya enlazadas; 115 menciones cubiertas por rangos no requieren nueva referencia académica exacta."
+      "criterio": "Preservar 603 referencias normalizadas existentes (451 externas, 152 internas, 44 internas de rango/capítulo). Formalizar 25 referencias exactas de menciones sin cobertura en la lista documental normalizada: 18 ya visibles como retornos y siete nuevas con los retornos propuestos. Proyección lógica 628 (451 externas, 177 internas), sin duplicar visualmente las 18 ya enlazadas; 115 menciones cubiertas por rangos no requieren nueva referencia académica exacta.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.2d",
-      "criterio": "Corregir etiqueta de Puerta Gn 24:60 de nota 146 a 147 (llamada y nota verificadas); conservar destino exacto. Mantener las cinco R con notas 135, 147, 190, 203 y Cilicio 220→221 según mapa Ládano; no cambiar notas reales ni BES."
+      "criterio": "Corregir etiqueta de Puerta Gn 24:60 de nota 146 a 147 (llamada y nota verificadas); conservar destino exacto. Mantener las cinco R con notas 135, 147, 190, 203 y Cilicio 220→221 según mapa Ládano; no cambiar notas reales ni BES.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.2e",
-      "criterio": "Sincronizar en HOM-06 fuente, maestro, ficha HTML y derivados; conservar bibliografía, texto y relaciones. No crear enlaces entrantes por esta fase: cotejarlos en b.3. Verificar navegador y reproducibilidad en HOM-06."
+      "criterio": "Sincronizar en HOM-06 fuente, maestro, ficha HTML y derivados; conservar bibliografía, texto y relaciones. No crear enlaces entrantes por esta fase: cotejarlos en b.3. Verificar navegador y reproducibilidad en HOM-06.",
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -7821,5 +7826,36 @@
     "628 es proyección de referencias normalizadas lógicas, no número de hipervínculos ni de menciones; 18 ya visibles como retorno, siete nuevas. El formato de almacenamiento y presentación deberá preservar la separación de capas.",
     "Sin modificaciones de producción ni publicación."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-04b.2a",
+      "HOM-04b.2b",
+      "HOM-04b.2c",
+      "HOM-04b.2d",
+      "HOM-04b.2e"
+    ],
+    "literal": "Apruebo HOM-04b.2a, HOM-04b.2b, HOM-04b.2c, HOM-04b.2d, HOM-04b.2e. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-04b.2 y comienza HOM-04b.3, cotejando individualmente las 227 ocurrencias de enlaces entrantes, las 22 menciones sin enlace propio y los posibles solapamientos, aplicando las políticas de prioridad y presentación aprobadas."
+  },
+  "controles_cierre": {
+    "fichas": 36,
+    "escenas": 34,
+    "retornos_actuales": 213,
+    "altas": 21,
+    "retornos": 234,
+    "clases": {
+      "E": 216,
+      "R": 5,
+      "C": 13
+    },
+    "menciones": 221,
+    "refs_actuales": 603,
+    "refs_nuevas": 25,
+    "refs_proyectadas": 628,
+    "faltantes": [],
+    "extra": [],
+    "errores": [],
+    "pendientes": []
+  }
 }
