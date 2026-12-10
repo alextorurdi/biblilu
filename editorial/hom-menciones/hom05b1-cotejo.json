@@ -1,7 +1,7 @@
 {
   "fase": "HOM-05b.1",
   "fecha": "2026-12-10",
-  "estado": "cotejo_individual_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "data/entries.json",
@@ -151,27 +151,27 @@
     {
       "id": "HOM-05b.1a",
       "criterio": "Sincronizar las 205 menciones aprobadas en source.mentions, maestro.menciones_registradas y modal.mentions: cuatro altas, cinco bajas; conservar todas las referencias y accesos documentales.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.1b",
       "criterio": "Orden numérico por capítulo y versículo de listas de menciones; no reordenar otros campos. Distinguir cambios de contenido y de orden.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.1c",
       "criterio": "Preservar 46 IDs, 36 principales y diez remisiones, incluido cómputo autónomo de Becerro, Carnero, Cordero, Pichón, Vaca, Viña y Almendra; Burro, Matorral y Asno montés sin cómputo autónomo, Onagro con uno. Mantener Ángel de Jehová con diez menciones.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.1d",
       "criterio": "Preservar living_modal, títulos, nombres, transliteraciones, cuerpo académico, referencias, retornos, bibliografía, relaciones, rutas y estructura de remisiones. Separar acceso contextual de mención computable. Cotejar destinos y etiquetas de referencias en b.2.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.1e",
       "criterio": "Reservar integración operativa global a HOM-06. Cotejar ocurrencias entrantes y prioridades en b.3, generadores en b.4; no cambiar BES ni publicar.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     }
   ],
   "filas": [
@@ -6695,5 +6695,28 @@
     "No se han modificado los tres JSON ni se ha ejecutado ningún generador; proyección documental pendiente de aprobación.",
     "Retornos y enlaces entrantes se cruzan con inventario, no se revalidan aún los destinos HTML individuales, tarea de b.2/b.3."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-05b.1a",
+      "HOM-05b.1b",
+      "HOM-05b.1c",
+      "HOM-05b.1d",
+      "HOM-05b.1e"
+    ],
+    "literal": "Apruebo HOM-05b.1a, HOM-05b.1b, HOM-05b.1c, HOM-05b.1d y HOM-05b.1e. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-05b.1 y comienza HOM-05b.2, cotejando individualmente los 254 retornos existentes, los tres adicionales y las referencias bíblicas de las 46 fichas de Seres vivos."
+  },
+  "controles_cierre": {
+    "fuentes_revalidadas": 7,
+    "registros": 46,
+    "capas": 138,
+    "menciones": 205,
+    "listas_modificadas_por_capa": 8,
+    "campos_modificados_proyectados": 24,
+    "simulacion_reversible": true,
+    "errores": [],
+    "integracion": "HOM-06",
+    "publicacion": false
+  }
 }
