@@ -1,0 +1,61 @@
+[
+  {
+    "path": ".github/workflows/sincronizar-onomastico-p3.yml",
+    "sha": "6cdf29a5ea7c168d0ae52706d0f50750e66f980c",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [main]\n    paths:\n      - 'data/entries.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t0-importar-bes-genesis.yml",
+    "sha": "780e2de196bc2e1137fe5c0d0c40253d50425ec5",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches: [genesis-transicion-bes2026]\n    paths:\n      - '.github/workflows/t0-importar-bes-genesis.yml'\n      - 'scripts/import_bes_genesis_t0.py'",
+    "permissions": [
+      "  contents: write",
+      "            git push origin HEAD:refs/heads/genesis-transicion-bes2026"
+    ]
+  },
+  {
+    "path": ".github/workflows/t2-borradores-browser.yml",
+    "sha": "e155a6714a14265222ad9b275cd0f00c4a5f57ee",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - '.github/workflows/t2-borradores-browser.yml'\n      - 'scripts/test_t2_borradores_browser.mjs'\n      - 'editorial/t2-genesis-1-24/borradores/**'\n      - 'data/genesis_1_24_bes_formato.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t4-borradores-browser.yml",
+    "sha": "6437588f3cfbff956ce68f653c5a08c9fb7778ed",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - '.github/workflows/t4-borradores-browser.yml'\n      - 'scripts/test_t4_borradores_browser.mjs'\n      - 'editorial/t4-genesis-1-24/candidato/**'\n      - 'data/genesis_1_24_bes_formato.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t5-candidato-browser.yml",
+    "sha": "c5f841bf6b8e98a9c51c20b453af346716c554eb",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - '.github/workflows/t5-candidato-browser.yml'\n      - 'scripts/build_t5_candidato.mjs'\n      - 'scripts/build_t5_visores.mjs'\n      - 'scripts/test_t5_visores.mjs'\n      - 'scripts/test_t5_candidato_browser.mjs'\n      - 'editorial/t5-genesis-1-24/recursos/**'\n      - 'editorial/t5-genesis-1-24/plan-insercion-recursos.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t6-candidato-browser.yml",
+    "sha": "116f3bcf5a3e4efeb162382bea4aaa65d804ff72",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - '.github/workflows/t6-candidato-browser.yml'\n      - 'scripts/build_t6_candidato.mjs'\n      - 'editorial/t6-genesis-1-24/plan-revision-notas.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t7-candidato.yml",
+    "sha": "2166b426ed609ba797acf040de80e4796e42ab32",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - '.github/workflows/t7-candidato.yml'\n      - 'scripts/build_t7_candidato.mjs'\n      - 'editorial/t7-genesis-1-24/parche-pa07.json'\n  workflow_dispatch:",
+    "permissions": []
+  },
+  {
+    "path": ".github/workflows/t8-integracion.yml",
+    "sha": "99c0a604ff5710cf4a2979b3d8fe1d32706c42e9",
+    "ok": true,
+    "triggers": "on:\n  push:\n    branches:\n      - genesis-transicion-bes2026\n    paths:\n      - 'scripts/build_t8_fichas.py'\n      - 'scripts/build_t8_escenas.py'\n      - 'scripts/test_t8_static.py'\n      - 'scripts/test_t8_browser.py'\n      - 'scripts/package_t8.py'\n      - 'scripts/build_t[5-7]_candidato.mjs'\n      - 'scripts/build_t5_visores.mjs'\n      - '.github/workflows/t8-integracion.yml'\n  workflow_dispatch:",
+    "permissions": []
+  }
+]
