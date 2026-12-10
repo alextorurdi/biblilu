@@ -1,0 +1,1570 @@
+{
+  "fase": "HOM-02b.3",
+  "estado": "consolidada_documentalmente_politica_aprobada",
+  "fecha": "2026-12-10",
+  "autorizacion_politica": "Vamos a hacer una cosa, los apéndices Onomástico y de Lugares tienen prioridad. Así, términos como \"Aja la egipcia\" o \"\"Ur de los caldeos\" dirigentes sólo a una ficha en lugares o en el Onomástico. En cualquier caso estas fichas ya estarían relacionadas con las tribus en la propia ficha. Así no complicamos ni la lectura ni la estructura subyacente. Fijate que podemos solucionar con esta política.",
+  "continuacion": "Revisa el estado y continua",
+  "alcance": "Aplicar la política editorial explícita a las propuestas reformuladas, sin interpretar la continuación como autorización de publicación ni de un cambio de arquitectura.",
+  "decision_derivada": "Homogeneizar Gn 25:10 y 49:32 con los seis casos de hijos de Het ya vinculados a Het. Conservar «hijos de » como texto y vincular solo Het a Onomástico. Se documenta como interpretación de la política, no como aprobación individual literal.",
+  "criterios": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES.",
+  "controles": {
+    "menciones": 134,
+    "indirectas": 36,
+    "directas": 98,
+    "ocurrencias_tribales_finales_previstas": 101,
+    "ocurrencias_a_intervenir": 27,
+    "retirar_marcado": 19,
+    "reasignar_Het": 2,
+    "reasignar_Hebreos": 5,
+    "reasignar_Jacob": 1,
+    "menciones_sin_cobertura_documental": [],
+    "cobertura_no_aprobada": [],
+    "solapamientos": [],
+    "retornos": 247,
+    "relaciones": 17,
+    "relaciones_html": 2,
+    "relaciones_modal": 2,
+    "relaciones_alguna_interfaz": 3,
+    "relaciones_faltantes_ambas": 14,
+    "relaciones_faltantes_html": 15,
+    "relaciones_faltantes_modal": 15,
+    "destinos_invalidos": 0,
+    "app_fuente_publica_identica": true
+  },
+  "pares_indirectos": [
+    {
+      "id": "tribus/cananeo",
+      "ref": "Gn 50:11",
+      "primary": "lugares/canaan",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/caldeos",
+      "ref": "Gn 11:28",
+      "primary": "lugares/ur-de-los-caldeos",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/caldeos",
+      "ref": "Gn 11:31",
+      "primary": "lugares/ur-de-los-caldeos",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/caldeos",
+      "ref": "Gn 15:7",
+      "primary": "lugares/ur-de-los-caldeos",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/israelitas",
+      "ref": "Gn 42:5",
+      "primary": "onomastico/jacob",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/israelitas",
+      "ref": "Gn 45:21",
+      "primary": "onomastico/jacob",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/israelitas",
+      "ref": "Gn 46:8",
+      "primary": "onomastico/jacob",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/israelitas",
+      "ref": "Gn 50:25",
+      "primary": "onomastico/jacob",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/juda",
+      "ref": "Gn 49:8",
+      "primary": "onomastico/juda",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/juda",
+      "ref": "Gn 49:9",
+      "primary": "onomastico/juda",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:3",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:5",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:7",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:16",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:18",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:20",
+      "primary": "onomastico/het",
+      "motivo": "prioridad de enlace ya existente"
+    },
+    {
+      "id": "tribus/hebreos",
+      "primary": "onomastico/abraham",
+      "ref": "Gn 14:13",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/amorreos",
+      "primary": "onomastico/mamre",
+      "ref": "Gn 14:13",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/egipcios",
+      "primary": "onomastico/agar",
+      "ref": "Gn 16:1",
+      "motivo": "persona identificada por nombre y gentilicio"
+    },
+    {
+      "id": "tribus/egipcios",
+      "primary": "onomastico/agar",
+      "ref": "Gn 16:3",
+      "motivo": "persona identificada por nombre y gentilicio"
+    },
+    {
+      "id": "tribus/egipcios",
+      "primary": "onomastico/agar",
+      "ref": "Gn 21:9",
+      "motivo": "persona identificada por nombre y gentilicio"
+    },
+    {
+      "id": "tribus/egipcios",
+      "primary": "onomastico/agar",
+      "ref": "Gn 25:12",
+      "motivo": "persona identificada por nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/efron",
+      "ref": "Gn 23:10",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/efron",
+      "ref": "Gn 49:29",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/efron",
+      "ref": "Gn 49:30",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/efron",
+      "ref": "Gn 50:13",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/zohar-heteo",
+      "ref": "Gn 25:9",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/beeri-heteo",
+      "ref": "Gn 26:34",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/elon-padre-de-basemat",
+      "ref": "Gn 26:34",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "primary": "onomastico/elon-padre-de-basemat",
+      "ref": "Gn 36:2",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heveo",
+      "primary": "onomastico/hamor",
+      "ref": "Gn 34:2",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heveo",
+      "primary": "onomastico/zibeon-hijo-de-seir",
+      "ref": "Gn 36:2",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/horeos",
+      "primary": "onomastico/seir-horeo",
+      "ref": "Gn 36:20",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/cananeo",
+      "primary": "onomastico/sua-suegro-de-juda",
+      "ref": "Gn 38:2",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/egipcios",
+      "primary": "onomastico/potifar",
+      "ref": "Gn 39:1",
+      "motivo": "nombre y gentilicio"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 25:10",
+      "primary": "onomastico/het"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 49:32",
+      "primary": "onomastico/het"
+    }
+  ],
+  "pares_directos": [
+    "tribus/amalecitas|Gn 14:7",
+    "tribus/amonitas|Gn 19:38",
+    "tribus/amorreos|Gn 10:16",
+    "tribus/amorreos|Gn 14:7",
+    "tribus/amorreos|Gn 15:16",
+    "tribus/amorreos|Gn 15:21",
+    "tribus/amorreos|Gn 48:22",
+    "tribus/araceo|Gn 10:17",
+    "tribus/arvadeo|Gn 10:18",
+    "tribus/aser|Gn 49:20",
+    "tribus/benjamin|Gn 49:27",
+    "tribus/cadmoneos|Gn 15:19",
+    "tribus/cananeo|Gn 10:18",
+    "tribus/cananeo|Gn 10:19",
+    "tribus/cananeo|Gn 12:6",
+    "tribus/cananeo|Gn 13:7",
+    "tribus/cananeo|Gn 15:21",
+    "tribus/cananeo|Gn 24:3",
+    "tribus/cananeo|Gn 24:37",
+    "tribus/cananeo|Gn 28:1",
+    "tribus/cananeo|Gn 28:6",
+    "tribus/cananeo|Gn 28:8",
+    "tribus/cananeo|Gn 34:30",
+    "tribus/cananeo|Gn 46:10",
+    "tribus/ceneos|Gn 15:19",
+    "tribus/cenezeos|Gn 15:19",
+    "tribus/dan|Gn 49:16",
+    "tribus/dan|Gn 49:17",
+    "tribus/edomitas|Gn 36:43",
+    "tribus/edomitas|Gn 36:9",
+    "tribus/egipcios|Gn 12:12",
+    "tribus/egipcios|Gn 12:14",
+    "tribus/egipcios|Gn 39:2",
+    "tribus/egipcios|Gn 39:5",
+    "tribus/egipcios|Gn 41:55",
+    "tribus/egipcios|Gn 41:56",
+    "tribus/egipcios|Gn 43:32",
+    "tribus/egipcios|Gn 45:2",
+    "tribus/egipcios|Gn 46:34",
+    "tribus/egipcios|Gn 47:15",
+    "tribus/egipcios|Gn 47:20",
+    "tribus/egipcios|Gn 50:11",
+    "tribus/egipcios|Gn 50:3",
+    "tribus/emitas|Gn 14:5",
+    "tribus/ferezeo|Gn 13:7",
+    "tribus/ferezeo|Gn 15:20",
+    "tribus/ferezeo|Gn 34:30",
+    "tribus/filisteos|Gn 10:14",
+    "tribus/filisteos|Gn 21:32",
+    "tribus/filisteos|Gn 21:34",
+    "tribus/filisteos|Gn 26:1",
+    "tribus/filisteos|Gn 26:14",
+    "tribus/filisteos|Gn 26:15",
+    "tribus/filisteos|Gn 26:18",
+    "tribus/filisteos|Gn 26:8",
+    "tribus/gad|Gn 49:19",
+    "tribus/gergeseo|Gn 10:16",
+    "tribus/gergeseo|Gn 15:21",
+    "tribus/hamateo|Gn 10:18",
+    "tribus/hebreos|Gn 39:14",
+    "tribus/hebreos|Gn 39:17",
+    "tribus/hebreos|Gn 40:15",
+    "tribus/hebreos|Gn 41:12",
+    "tribus/hebreos|Gn 43:32",
+    "tribus/heteo|Gn 15:20",
+    "tribus/heteo|Gn 27:46",
+    "tribus/heveo|Gn 10:17",
+    "tribus/horeos|Gn 14:6",
+    "tribus/horeos|Gn 36:21",
+    "tribus/horeos|Gn 36:29",
+    "tribus/horeos|Gn 36:30",
+    "tribus/isacar|Gn 49:14",
+    "tribus/ismaelitas|Gn 37:25",
+    "tribus/ismaelitas|Gn 37:27",
+    "tribus/ismaelitas|Gn 37:28",
+    "tribus/ismaelitas|Gn 39:1",
+    "tribus/israelitas|Gn 32:32",
+    "tribus/israelitas|Gn 34:7",
+    "tribus/israelitas|Gn 36:31",
+    "tribus/israelitas|Gn 47:27",
+    "tribus/israelitas|Gn 48:20",
+    "tribus/israelitas|Gn 49:16",
+    "tribus/israelitas|Gn 49:28",
+    "tribus/israelitas|Gn 49:7",
+    "tribus/jebuseo|Gn 10:16",
+    "tribus/jebuseo|Gn 15:21",
+    "tribus/juda|Gn 49:10",
+    "tribus/madianitas|Gn 36:35",
+    "tribus/madianitas|Gn 37:28",
+    "tribus/madianitas|Gn 37:36",
+    "tribus/moabitas|Gn 19:37",
+    "tribus/neftali|Gn 49:21",
+    "tribus/refaitas|Gn 14:5",
+    "tribus/refaitas|Gn 15:20",
+    "tribus/sineo|Gn 10:17",
+    "tribus/zabulon|Gn 49:13",
+    "tribus/zemareo|Gn 10:18",
+    "tribus/zuzitas|Gn 14:5"
+  ],
+  "ocurrencias_directas_previstas": [
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 10:14",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/jebuseo",
+      "href": "../../apendices/tribus/jebuseo/index.html",
+      "text": "jebuseos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/gergeseo",
+      "href": "../../apendices/tribus/gergeseo/index.html",
+      "text": "gergeseos",
+      "ref": "Gn 10:16",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/araceo",
+      "href": "../../apendices/tribus/araceo/index.html",
+      "text": "araceos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/sineo",
+      "href": "../../apendices/tribus/sineo/index.html",
+      "text": "sineos",
+      "ref": "Gn 10:17",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/arvadeo",
+      "href": "../../apendices/tribus/arvadeo/index.html",
+      "text": "arvadeos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/zemareo",
+      "href": "../../apendices/tribus/zemareo/index.html",
+      "text": "zemareos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/hamateo",
+      "href": "../../apendices/tribus/hamateo/index.html",
+      "text": "hamateos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 10:18",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 10:19",
+      "path": "docs/genesis/10/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 12:6",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 12:12",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 12:14",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 13:7",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 13:7",
+      "path": "docs/genesis/12/index.html"
+    },
+    {
+      "id": "tribus/refaitas",
+      "href": "../../apendices/tribus/refaitas/index.html",
+      "text": "refaítas",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/zuzitas",
+      "href": "../../apendices/tribus/zuzitas/index.html",
+      "text": "zuzim",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/emitas",
+      "href": "../../apendices/tribus/emitas/index.html",
+      "text": "emim",
+      "ref": "Gn 14:5",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 14:6",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amalecitas",
+      "href": "../../apendices/tribus/amalecitas/index.html",
+      "text": "amalecitas",
+      "ref": "Gn 14:7",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 14:7",
+      "path": "docs/genesis/14/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 15:16",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/ceneos",
+      "href": "../../apendices/tribus/ceneos/index.html",
+      "text": "ceneos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cenezeos",
+      "href": "../../apendices/tribus/cenezeos/index.html",
+      "text": "cenezeos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cadmoneos",
+      "href": "../../apendices/tribus/cadmoneos/index.html",
+      "text": "cadmoneos",
+      "ref": "Gn 15:19",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "heteos",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/refaitas",
+      "href": "../../apendices/tribus/refaitas/index.html",
+      "text": "refaítas",
+      "ref": "Gn 15:20",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/gergeseo",
+      "href": "../../apendices/tribus/gergeseo/index.html",
+      "text": "gergeseos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/jebuseo",
+      "href": "../../apendices/tribus/jebuseo/index.html",
+      "text": "jebuseos",
+      "ref": "Gn 15:21",
+      "path": "docs/genesis/15/index.html"
+    },
+    {
+      "id": "tribus/moabitas",
+      "href": "../../apendices/tribus/moabitas/index.html",
+      "text": "moabitas",
+      "ref": "Gn 19:37",
+      "path": "docs/genesis/18/index.html"
+    },
+    {
+      "id": "tribus/amonitas",
+      "href": "../../apendices/tribus/amonitas/index.html",
+      "text": "amonitas",
+      "ref": "Gn 19:38",
+      "path": "docs/genesis/18/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 21:32",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 21:34",
+      "path": "docs/genesis/20/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 24:3",
+      "path": "docs/genesis/24/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 24:37",
+      "path": "docs/genesis/24/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:1",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:8",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:14",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:15",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/filisteos",
+      "href": "../../apendices/tribus/filisteos/index.html",
+      "text": "filisteos",
+      "ref": "Gn 26:18",
+      "path": "docs/genesis/25-19/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hititas",
+      "ref": "Gn 27:46",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hititas",
+      "ref": "Gn 27:46",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:1",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:6",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeas",
+      "ref": "Gn 28:8",
+      "path": "docs/genesis/27-41/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "israelitas",
+      "ref": "Gn 32:32",
+      "path": "docs/genesis/32/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 34:7",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeos",
+      "ref": "Gn 34:30",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/ferezeo",
+      "href": "../../apendices/tribus/ferezeo/index.html",
+      "text": "ferezeos",
+      "ref": "Gn 34:30",
+      "path": "docs/genesis/33-18/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "edomitas",
+      "ref": "Gn 36:9",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:21",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:29",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeos",
+      "ref": "Gn 36:30",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "israelitas",
+      "ref": "Gn 36:31",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 36:35",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "Edom",
+      "ref": "Gn 36:43",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/edomitas",
+      "href": "../../apendices/tribus/edomitas/index.html",
+      "text": "edomitas",
+      "ref": "Gn 36:43",
+      "path": "docs/genesis/36/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:25",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:27",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 37:28",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 37:28",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/madianitas",
+      "href": "../../apendices/tribus/madianitas/index.html",
+      "text": "madianitas",
+      "ref": "Gn 37:36",
+      "path": "docs/genesis/37/index.html"
+    },
+    {
+      "id": "tribus/ismaelitas",
+      "href": "../../apendices/tribus/ismaelitas/index.html",
+      "text": "ismaelitas",
+      "ref": "Gn 39:1",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:2",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:5",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/hebreos",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:14",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/hebreos",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:17",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/hebreos",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 40:15",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/hebreos",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 41:12",
+      "path": "docs/genesis/39/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 41:55",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 41:56",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/hebreos",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 45:2",
+      "path": "docs/genesis/41-46/index.html"
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananea",
+      "ref": "Gn 46:10",
+      "path": "docs/genesis/45-4/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 46:34",
+      "path": "docs/genesis/45-4/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 47:15",
+      "path": "docs/genesis/47-13/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 47:20",
+      "path": "docs/genesis/47-13/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 47:27",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 48:20",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreos",
+      "ref": "Gn 48:22",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:7",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/juda",
+      "href": "../../apendices/tribus/juda/index.html",
+      "text": "Judá",
+      "ref": "Gn 49:10",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/zabulon",
+      "href": "../../apendices/tribus/zabulon/index.html",
+      "text": "Zabulón",
+      "ref": "Gn 49:13",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/isacar",
+      "href": "../../apendices/tribus/isacar/index.html",
+      "text": "Isacar",
+      "ref": "Gn 49:14",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/dan",
+      "href": "../../apendices/tribus/dan/index.html",
+      "text": "Dan",
+      "ref": "Gn 49:16",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:16",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/dan",
+      "href": "../../apendices/tribus/dan/index.html",
+      "text": "Dan",
+      "ref": "Gn 49:17",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/gad",
+      "href": "../../apendices/tribus/gad/index.html",
+      "text": "Gad",
+      "ref": "Gn 49:19",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/aser",
+      "href": "../../apendices/tribus/aser/index.html",
+      "text": "Aser",
+      "ref": "Gn 49:20",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/neftali",
+      "href": "../../apendices/tribus/neftali/index.html",
+      "text": "Neftalí",
+      "ref": "Gn 49:21",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/benjamin",
+      "href": "../../apendices/tribus/benjamin/index.html",
+      "text": "Benjamín",
+      "ref": "Gn 49:27",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:28",
+      "path": "docs/genesis/47-27/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 50:3",
+      "path": "docs/genesis/50/index.html"
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcios",
+      "ref": "Gn 50:11",
+      "path": "docs/genesis/50/index.html"
+    }
+  ],
+  "cambios_propuestos": [
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 14:13",
+      "path": "docs/genesis/14/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/hebreos",
+      "destinos_primarios": [
+        "onomastico/abraham"
+      ]
+    },
+    {
+      "id": "tribus/amorreos",
+      "href": "../../apendices/tribus/amorreos/index.html",
+      "text": "amorreo",
+      "ref": "Gn 14:13",
+      "path": "docs/genesis/14/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/amorreos",
+      "destinos_primarios": [
+        "onomastico/mamre"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 16:1",
+      "path": "docs/genesis/16/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/egipcios",
+      "destinos_primarios": [
+        "onomastico/agar"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 16:3",
+      "path": "docs/genesis/16/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/egipcios",
+      "destinos_primarios": [
+        "onomastico/agar"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 21:9",
+      "path": "docs/genesis/20/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/egipcios",
+      "destinos_primarios": [
+        "onomastico/agar"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 23:10",
+      "path": "docs/genesis/20/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/efron"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 25:9",
+      "path": "docs/genesis/25/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/zohar-heteo"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hijos de Het",
+      "ref": "Gn 25:10",
+      "path": "docs/genesis/25/index.html",
+      "accion": "reasignar_solo_Het_a_onomastico",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/het"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcia",
+      "ref": "Gn 25:12",
+      "path": "docs/genesis/25/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/egipcios",
+      "destinos_primarios": [
+        "onomastico/agar"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 26:34",
+      "path": "docs/genesis/25-19/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/beeri-heteo",
+        "onomastico/elon-padre-de-basemat"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 26:34",
+      "path": "docs/genesis/25-19/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/beeri-heteo",
+        "onomastico/elon-padre-de-basemat"
+      ]
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveo",
+      "ref": "Gn 34:2",
+      "path": "docs/genesis/33-18/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heveo",
+      "destinos_primarios": [
+        "onomastico/hamor"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 36:2",
+      "path": "docs/genesis/36/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/elon-padre-de-basemat"
+      ]
+    },
+    {
+      "id": "tribus/heveo",
+      "href": "../../apendices/tribus/heveo/index.html",
+      "text": "heveo",
+      "ref": "Gn 36:2",
+      "path": "docs/genesis/36/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heveo",
+      "destinos_primarios": [
+        "onomastico/zibeon-hijo-de-seir"
+      ]
+    },
+    {
+      "id": "tribus/horeos",
+      "href": "../../apendices/tribus/horeos/index.html",
+      "text": "horeo",
+      "ref": "Gn 36:20",
+      "path": "docs/genesis/36/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/horeos",
+      "destinos_primarios": [
+        "onomastico/seir-horeo"
+      ]
+    },
+    {
+      "id": "tribus/cananeo",
+      "href": "../../apendices/tribus/cananeo/index.html",
+      "text": "cananeo",
+      "ref": "Gn 38:2",
+      "path": "docs/genesis/38/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/cananeo",
+      "destinos_primarios": [
+        "onomastico/sua-suegro-de-juda"
+      ]
+    },
+    {
+      "id": "tribus/egipcios",
+      "href": "../../apendices/tribus/egipcios/index.html",
+      "text": "egipcio",
+      "ref": "Gn 39:1",
+      "path": "docs/genesis/39/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/egipcios",
+      "destinos_primarios": [
+        "onomastico/potifar"
+      ]
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:14",
+      "path": "docs/genesis/39/index.html",
+      "accion": "reasignar_tribu",
+      "destino": "tribus/hebreos"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 39:17",
+      "path": "docs/genesis/39/index.html",
+      "accion": "reasignar_tribu",
+      "destino": "tribus/hebreos"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 40:15",
+      "path": "docs/genesis/39/index.html",
+      "accion": "reasignar_tribu",
+      "destino": "tribus/hebreos"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreo",
+      "ref": "Gn 41:12",
+      "path": "docs/genesis/39/index.html",
+      "accion": "reasignar_tribu",
+      "destino": "tribus/hebreos"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "hebreos",
+      "ref": "Gn 43:32",
+      "path": "docs/genesis/41-46/index.html",
+      "accion": "reasignar_tribu",
+      "destino": "tribus/hebreos"
+    },
+    {
+      "id": "tribus/israelitas",
+      "href": "../../apendices/tribus/israelitas/index.html",
+      "text": "Israel",
+      "ref": "Gn 49:24",
+      "path": "docs/genesis/47-27/index.html",
+      "accion": "reasignar_onomastico",
+      "destino": "onomastico/jacob"
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 49:29",
+      "path": "docs/genesis/47-27/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/efron"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 49:30",
+      "path": "docs/genesis/47-27/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/efron"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hijos de Het",
+      "ref": "Gn 49:32",
+      "path": "docs/genesis/47-27/index.html",
+      "accion": "reasignar_solo_Het_a_onomastico",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/het"
+      ]
+    },
+    {
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "text": "hitita",
+      "ref": "Gn 50:13",
+      "path": "docs/genesis/50/index.html",
+      "accion": "retirar_solo_marcado_tribal_conservar_texto_y_enlace_primario",
+      "id_semantico": "tribus/heteo",
+      "destinos_primarios": [
+        "onomastico/efron"
+      ]
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "lugares/canaan",
+      "destino": "tribus/cananeo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "lugares/ur-de-los-caldeos",
+      "destino": "tribus/caldeos",
+      "existente_html": false,
+      "existente_modal": true,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/jacob",
+      "destino": "tribus/israelitas",
+      "existente_html": true,
+      "existente_modal": true,
+      "existente_maestro": true,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/juda",
+      "destino": "tribus/juda",
+      "existente_html": true,
+      "existente_modal": false,
+      "existente_maestro": true,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/abraham",
+      "destino": "tribus/hebreos",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/mamre",
+      "destino": "tribus/amorreos",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/agar",
+      "destino": "tribus/egipcios",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/efron",
+      "destino": "tribus/heteo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/zohar-heteo",
+      "destino": "tribus/heteo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/beeri-heteo",
+      "destino": "tribus/heteo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/elon-padre-de-basemat",
+      "destino": "tribus/heteo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/hamor",
+      "destino": "tribus/heveo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/zibeon-hijo-de-seir",
+      "destino": "tribus/heveo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/seir-horeo",
+      "destino": "tribus/horeos",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/sua-suegro-de-juda",
+      "destino": "tribus/cananeo",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    },
+    {
+      "origen": "onomastico/potifar",
+      "destino": "tribus/egipcios",
+      "existente_html": false,
+      "existente_modal": false,
+      "existente_maestro": false,
+      "origen_source": true,
+      "destino_source": true,
+      "origen_modal": true,
+      "destino_modal": true
+    }
+  ],
+  "pendientes_operativos": [
+    "Integrar enlaces y relaciones en HOM-06 tras las aprobaciones técnicas",
+    "Verificar navegación en navegador y reproducibilidad"
+  ],
+  "siguiente": "HOM-02b.4",
+  "publicacion_autorizada": false
+}
