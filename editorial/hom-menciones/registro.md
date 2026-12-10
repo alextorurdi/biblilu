@@ -68,3 +68,8 @@ Aprobadas HOM-02b.2a–e; 47 registros, 232 retornos ratificados y 15 altas, 247
 ## HOM-02b.3 — Cotejo de enlaces entrantes (2026-12-10)
 
 Relectura independiente de las 34 escenas y 1533 versículos en tres lotes: 123 ocurrencias tribales, 119 pares, paridad íntegra con HOM-00; 112 pares computables enlazados, 22 computables sin enlace propio y siete entradas no computables. Seis reasignaciones Hebreos/Israelitas propuestas, un enlace contextual Israelitas Gn 49:24 a resolver, 16 solapamientos con Lugares/Onomástico para acceso secundario sin perder enlaces existentes. Cinco propuestas pendientes. No se modifica BES, notas ni producción; viabilidad técnica en b.4 y HOM-06.
+
+
+## HOM-02b.3 — Prioridad Onomástico y Lugares (2026-12-10)
+
+Política expresa del usuario: un único enlace primario en expresiones que identifican persona/lugar con gentilicio; relaciones ordinarias entre fichas, sin navegación secundaria especial ni cambios BES. 16 solapamientos previos y 18 pares adicionales (19 ocurrencias). Se conservan 134 menciones/247 retornos. Propuesta de 100 pares directos y 34 indirectos, o 98/36 si se homogeneizan Gn 25:10 y 49:32. Comprobadas 17 relaciones distintas en HTML: dos existentes, 15 sin hipervínculo. Propuestas reformuladas en hom02b3-politica-prioridad.json, pendientes de conformidad para aplicación; sustituye propuestas originales de b.3. Sin cambios operativos ni publicación.
