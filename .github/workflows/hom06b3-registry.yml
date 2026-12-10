@@ -1,0 +1,27 @@
+name: HOM-06b.3 registry control
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom06b3-registry.yml'
+      - 'scripts/sync_hom06b3_registry.py'
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/sync_hom06b3_registry.py
+      - name: Record candidate diff
+        if: success()
+        run: git diff --stat && git diff -- data/entries.json data/registro_maestro.json > build/hom06b3/catalogs.patch
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom06b3-registry-control
+          path: build/hom06b3/
