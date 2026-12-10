@@ -222,3 +222,12 @@ Aprobacion expresa HOM-04a.1–8. Revalidacion de las 455 parejas unicas con los
 ## HOM-04b y HOM-04b.1 — Apertura, inventario y cotejo de tres capas (2026-12-10)
 
 Lectura directa de los tres catalogos y comparacion individual de las 36 fichas y 36 modales. Paridades de identidad, nombre, titulo, transliteracion, menciones historicas, referencias, retornos, relaciones, bibliografia, cuerpo y parrafos modales correctas. 221 elementos historicos (210 exactos y 11 rangos/listas) pasan a 221 computables (19 altas, ocho bajas exactas, 11 rangos fuera del indice); 15 listas cambian, 21 intactas, cero discrepancias. Inventario: 213 retornos unicos (13 contextuales, 21 computables sin retorno), 227 ocurrencias entrantes/202 pares (tres no computables, 22 computables sin entrante propio). Inventario (a16d498), cotejo (baa5673). Cinco propuestas HOM-04b.1a–e pendientes; comprobacion directa de destinos y enlaces en b.2/b.3; no se modifican catalogos de produccion ni se publica.
+
+
+## HOM-04b.1 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa a–e; relectura de tres catálogos y matriz aprobada, 36 fichas, 221 pares, 15 cambios, orden numérico, sin faltantes, extras ni errores. Aprobaciones f5d98cd; acta 2bd5ed4. Sin integración ni publicación.
+
+## HOM-04b.2 — Cotejo directo de retornos y referencias (2026-12-10)
+
+Lectura de 34 escenas (1533 anclajes únicos) y 36 fichas HTML, seis lotes. 213 retornos actuales comprobados en sección Referencias y destino, 21 altas válidas: total 234 (216 E, 5 R, 13 C). 285 ocurrencias de enlaces a Génesis en fichas completas, diez destinos adicionales de cuerpo fuera de Referencias, dos de ellos coinciden con altas de Puerta. Paridad de texto documental de 36 fichas, 603 referencias normalizadas (451 externas, 152 internas, 44 de rango/capítulo); 25 computables sin cobertura en lista normalizada (18 ya visibles como retornos y siete nuevas), proyección lógica 628, 115 computables cubiertas solo por rango. Etiqueta Puerta Gn 24:60 nota 146 desactualizada: llamada real 147; cinco R locales contrastadas, Cilicio 220→221. Cero destinos inválidos, faltantes o extras en sección Referencias. Cotejo 631c908, cinco propuestas pendientes. No revisión exegética de referencias externas ni navegador; no se modifica producción.
