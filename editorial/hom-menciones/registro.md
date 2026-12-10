@@ -178,3 +178,8 @@ Aprobación expresa L.4a–d. Verificados siete blobs, cierres L.1–3, dos dest
 ## HOM-03b.2 — Propuestas revisadas r2 (2026-12-10)
 
 hom03b2-cotejo-r2.json (6fd67c7) sustituye las propuestas pendientes de hom03b2-cotejo.json, preservado como evidencia histórica. 27 fichas actuales y una nueva proyectada; 151 retornos existentes más Piedra y dos Ládano = 154 (146 E, 2 R proyectadas, 6 C). 532 referencias existentes más tres = 535 (424 externas, 111 internas; 25 rangos/capítulos). Dos anclajes de Ládano cotejados directamente, notas 217/238 todavía no integradas. HOM-03b.2a–e revisadas pendientes de aprobación. Sin producción ni publicación.
+
+
+## HOM-03b.2 — Cierre definitivo documental (2026-12-10)
+
+Aprobación expresa de r2 a–e; 28 fichas proyectadas, 151 retornos actuales y tres altas, 154 destinos (146 E, 2 R proyectadas, 6 C), 535 referencias (111 internas, 424 externas), 148 menciones proyectadas y cero duplicados o faltantes. 69 menciones cubiertas por rangos académicos, no referencias exactas individuales; mantienen retorno exacto. R inactivas. Acta hom03b2-cierre.json (4bf9db8). HOM-03b.3 abierta; cotejo directo de enlaces entrantes y propuestas. No producción ni publicación.
