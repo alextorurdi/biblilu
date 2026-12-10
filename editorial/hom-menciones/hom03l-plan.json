@@ -1,0 +1,133 @@
+{
+  "fase": "HOM-03L",
+  "fecha": "2026-12-10",
+  "estado": "opcion_C_aprobada_plan_registrado",
+  "aprobacion": {
+    "literal": "Apruebo la opción C, planifica la creación de la ficha y las notas",
+    "decision": "Conservar Mirra independiente; crear Ládano y dos notas editoriales de recuperación."
+  },
+  "base": {
+    "matriz": "hom03a-matriz-aprobada.json",
+    "cierre": "hom03b1-cierre.json",
+    "retornos": "hom03b2-cotejo.json",
+    "estado_b2": "propuestas_pendientes_no_aprobadas"
+  },
+  "alcance": {
+    "nueva": {
+      "id": "materiales/ladano",
+      "titulo_propuesto": "Ládano (lōṭ)",
+      "hebreo": "לֹט",
+      "strong": "H3910",
+      "ruta": "docs/apendices/materiales/ladano/index.html",
+      "identificacion": "Resina aromática, probablemente ládano de Cistus spp.; no fijar especie bíblica ni equivalencia botánica categórica."
+    },
+    "mirra": {
+      "id": "materiales/mirra",
+      "titulo_propuesto": "Mirra (mōr)",
+      "strong": "H4753",
+      "menciones": 0,
+      "conservar_ruta": true,
+      "ajustes": "Separar lōṭ del título, transliteración, etimología e identidad léxica; conservar referencias Gn 37:25 y 43:11 como contraste traductológico contextual; trasladar hechos relativos a lōṭ a Ládano y preservar hechos de la mirra propiamente dicha."
+    },
+    "perfume": {
+      "id": "materiales/perfume",
+      "menciones_E": [
+        "Gn 37:25",
+        "Gn 43:11"
+      ],
+      "ajustes": "Mantener enlaces de texto y dos E de clase genérica; relación ordinaria con Ládano. No contar dos veces la misma pareja ficha-versículo."
+    }
+  },
+  "notas": [
+    {
+      "id_editorial": "HOM-03L-N1",
+      "ref": "Gn 37:25",
+      "escena": "Venta",
+      "ruta": "docs/genesis/37/index.html",
+      "blob_verificado": "ca53cb019927ed2fb427f8ff66125d712bc38ce2",
+      "anclaje": "perfumes",
+      "texto_propuesto": "Entre los productos aromáticos del texto hebreo figura el lōṭ (לֹט), traducido tradicionalmente como «mirra», aunque probablemente designa el ládano, una resina aromática de ciertas especies de jara. La identificación exacta es discutida.",
+      "enlace": "materiales/ladano",
+      "segmento_enlazado": "ládano",
+      "retorno": "genesis/37/index.html#gn-37-25",
+      "clase_candidata": "R"
+    },
+    {
+      "id_editorial": "HOM-03L-N2",
+      "ref": "Gn 43:11",
+      "escena": "Hambre",
+      "ruta": "docs/genesis/41-46/index.html",
+      "blob_verificado": "a7a61c354cd72781bda62240262d7a5595bb1457",
+      "anclaje": "perfume",
+      "texto_propuesto": "El hebreo lōṭ (לֹט), también mencionado en Gn 37:25, designa probablemente el ládano, una resina aromática distinta de la mirra propiamente dicha (mōr). Su identificación botánica no es segura.",
+      "enlace": "materiales/ladano",
+      "segmento_enlazado": "ládano",
+      "retorno": "genesis/41-46/index.html#gn-43-11",
+      "clase_candidata": "R"
+    }
+  ],
+  "criterios": [
+    "Notas editoriales propias; no modificar BES 2026; marcador fuera del enlace existente de Perfume.",
+    "Numeración definitiva según orden bíblico y sistema vigente; auditar impacto sobre identificadores fn/fnref, retornos y referencias cruzadas antes de integrar, sin asignar números definitivos todavía.",
+    "Enlace en cada nota a Ládano; no enlazar Mirra como mención recuperada; relación ordinaria entre fichas; mantener enlaces genéricos E de Perfume.",
+    "Clasificación R propuesta para las dos parejas de Ládano, condicionada a aprobación de identificación con reserva, redacción y control del modelo C; no computar hasta integración de notas.",
+    "No inferir otros materiales de las listas ni alterar la decisión sobre Bálsamo."
+  ],
+  "bibliografia_candidata": [
+    {
+      "fuente": "Brown, Driver y Briggs (1906), entrada לֹט",
+      "url": "https://www.blueletterbible.org/lexicon/h3910/nasb20/wlc/",
+      "uso": "Alternativas léxicas; cotejar edición y ancla existente."
+    },
+    {
+      "fuente": "UBS, Plants and Trees in the Bible, §4.2.5",
+      "url": "https://freely-given.org/OBD/UBS/Flora/4.2.5.htm",
+      "uso": "Identificación propuesta y contexto de traducción; verificar metadatos de edición antes de APA 7."
+    },
+    {
+      "fuente": "Royal Botanic Gardens, Kew, Medicinal Plant Names Services: labdanum",
+      "url": "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=labdanum",
+      "uso": "Resina de especies de Cistus; no prueba identidad del lema bíblico."
+    }
+  ],
+  "subfases": [
+    {
+      "id": "HOM-03L.1",
+      "objetivo": "Cotejo filológico y botánico, verificar las dos ocurrencias OSHB y bibliografía; delimitación y reserva documental."
+    },
+    {
+      "id": "HOM-03L.2",
+      "objetivo": "Redactar ficha académica completa, modal, etimología, hechos, características/usos, simbolismo (sin simbolismo específico demostrado), referencias y relaciones; proponer ajustes Mirra y Perfume. Seleccionar ilustración de resina y verificar licencia y pie."
+    },
+    {
+      "id": "HOM-03L.3",
+      "objetivo": "Proponer notas finales con enlace de recuperación, anclaje, fuente editorial persistente y estrategia de numeración; obtener aprobación explícita."
+    },
+    {
+      "id": "HOM-03L.4",
+      "objetivo": "Addendum de matrices a/b.1/b.2 y revisión de enlaces b.3/generadores b.4; preservar actas previas y actualizar inventarios, referencias, conteos y pruebas; no dar por aprobadas las propuestas b.2 pendientes."
+    },
+    {
+      "id": "HOM-03L.5",
+      "objetivo": "Controles de consistencia documental y cierre de ampliación; integración aislada en HOM-06 y publicación solo en HOM-07 con autorización expresa."
+    }
+  ],
+  "proyeccion_condicional": {
+    "fichas": 28,
+    "modales": 28,
+    "E": 146,
+    "R": 2,
+    "menciones": 148,
+    "retornos": 154,
+    "retornos_C": 6,
+    "referencias_normalizadas": 535,
+    "condicion": "Si se aprueban HOM-03b.2 y los cambios de HOM-03L sin otras altas/bajas; referencias incluyen dos nuevas en Ládano y Gn 2:12 en Piedra; las 532 actuales permanecen."
+  },
+  "limites": [
+    "No se han creado ficha, notas, recursos ni cambios operativos.",
+    "El plan y las redacciones son propuestas; solo la opción C está aprobada.",
+    "No se asignan números de notas ni se altera la numeración actual hasta auditar dependencias.",
+    "No se reabre la matriz aprobada: addendum versionado."
+  ],
+  "publicacion_autorizada": false
+}
