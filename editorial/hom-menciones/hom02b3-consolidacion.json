@@ -1,20 +1,19 @@
 {
   "fase": "HOM-02b.3",
-  "estado": "consolidada_documentalmente_politica_aprobada",
+  "estado": "consolidada_documentalmente_politica_y_excepcion_aprobadas",
   "fecha": "2026-12-10",
   "autorizacion_politica": "Vamos a hacer una cosa, los apéndices Onomástico y de Lugares tienen prioridad. Así, términos como \"Aja la egipcia\" o \"\"Ur de los caldeos\" dirigentes sólo a una ficha en lugares o en el Onomástico. En cualquier caso estas fichas ya estarían relacionadas con las tribus en la propia ficha. Así no complicamos ni la lectura ni la estructura subyacente. Fijate que podemos solucionar con esta política.",
   "continuacion": "Revisa el estado y continua",
   "alcance": "Aplicar la política editorial explícita a las propuestas reformuladas, sin interpretar la continuación como autorización de publicación ni de un cambio de arquitectura.",
-  "decision_derivada": "Homogeneizar Gn 25:10 y 49:32 con los seis casos de hijos de Het ya vinculados a Het. Conservar «hijos de » como texto y vincular solo Het a Onomástico. Se documenta como interpretación de la política, no como aprobación individual literal.",
+  "decision_derivada": "Revocada la homogeneización a Onomástico de hijos de Het: EX01 aprobada explícitamente. Nueve sintagmas completos a Heteos; se mantiene el criterio contextual de hijos de Israel.",
   "criterios": "En una unidad nominal que identifica una persona o lugar y simultáneamente contiene un gentilicio, conservar un único destino primario de Onomástico o Lugares. No crear accesos secundarios de escena, atributos nuevos, menús ni enlaces anidados. Mantener cómputo semántico y retornos de Tribus. No aplicar prioridad a referentes tribales independientes que coexistan en el versículo. Relaciones ordinarias entre fichas; no cambiar BES.",
   "controles": {
     "menciones": 134,
-    "indirectas": 36,
-    "directas": 98,
-    "ocurrencias_tribales_finales_previstas": 101,
-    "ocurrencias_a_intervenir": 27,
+    "indirectas": 27,
+    "directas": 107,
+    "ocurrencias_tribales_finales_previstas": 110,
+    "ocurrencias_a_intervenir": 32,
     "retirar_marcado": 19,
-    "reasignar_Het": 2,
     "reasignar_Hebreos": 5,
     "reasignar_Jacob": 1,
     "menciones_sin_cobertura_documental": [],
@@ -29,7 +28,9 @@
     "relaciones_faltantes_html": 15,
     "relaciones_faltantes_modal": 15,
     "destinos_invalidos": 0,
-    "app_fuente_publica_identica": true
+    "app_fuente_publica_identica": true,
+    "reasignar_Het_a_tribus": 7,
+    "conservar_Het_tribal": 2
   },
   "pares_indirectos": [
     {
@@ -93,42 +94,6 @@
       "motivo": "prioridad de enlace ya existente"
     },
     {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:3",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:5",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:7",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:16",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:18",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 23:20",
-      "primary": "onomastico/het",
-      "motivo": "prioridad de enlace ya existente"
-    },
-    {
       "id": "tribus/hebreos",
       "primary": "onomastico/abraham",
       "ref": "Gn 14:13",
@@ -163,12 +128,6 @@
       "primary": "onomastico/agar",
       "ref": "Gn 25:12",
       "motivo": "persona identificada por nombre y gentilicio"
-    },
-    {
-      "id": "tribus/heteo",
-      "primary": "onomastico/efron",
-      "ref": "Gn 23:10",
-      "motivo": "nombre y gentilicio"
     },
     {
       "id": "tribus/heteo",
@@ -241,16 +200,6 @@
       "primary": "onomastico/potifar",
       "ref": "Gn 39:1",
       "motivo": "nombre y gentilicio"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 25:10",
-      "primary": "onomastico/het"
-    },
-    {
-      "id": "tribus/heteo",
-      "ref": "Gn 49:32",
-      "primary": "onomastico/het"
     }
   ],
   "pares_directos": [
@@ -319,7 +268,16 @@
     "tribus/hebreos|Gn 41:12",
     "tribus/hebreos|Gn 43:32",
     "tribus/heteo|Gn 15:20",
+    "tribus/heteo|Gn 23:10",
+    "tribus/heteo|Gn 23:16",
+    "tribus/heteo|Gn 23:18",
+    "tribus/heteo|Gn 23:20",
+    "tribus/heteo|Gn 23:3",
+    "tribus/heteo|Gn 23:5",
+    "tribus/heteo|Gn 23:7",
+    "tribus/heteo|Gn 25:10",
     "tribus/heteo|Gn 27:46",
+    "tribus/heteo|Gn 49:32",
     "tribus/heveo|Gn 10:17",
     "tribus/horeos|Gn 14:6",
     "tribus/horeos|Gn 36:21",
@@ -1060,6 +1018,69 @@
       "text": "egipcios",
       "ref": "Gn 50:11",
       "path": "docs/genesis/50/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:3",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:5",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:7",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:10",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:16",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:18",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 23:20",
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 25:10",
+      "text": "hijos de Het",
+      "path": "docs/genesis/25/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
+    },
+    {
+      "id": "tribus/heteo",
+      "ref": "Gn 49:32",
+      "text": "hijos de Het",
+      "path": "docs/genesis/47-27/index.html",
+      "href": "../../apendices/tribus/heteo/index.html"
     }
   ],
   "cambios_propuestos": [
@@ -1145,18 +1166,6 @@
       "id_semantico": "tribus/heteo",
       "destinos_primarios": [
         "onomastico/zohar-heteo"
-      ]
-    },
-    {
-      "id": "tribus/heteo",
-      "href": "../../apendices/tribus/heteo/index.html",
-      "text": "hijos de Het",
-      "ref": "Gn 25:10",
-      "path": "docs/genesis/25/index.html",
-      "accion": "reasignar_solo_Het_a_onomastico",
-      "id_semantico": "tribus/heteo",
-      "destinos_primarios": [
-        "onomastico/het"
       ]
     },
     {
@@ -1350,18 +1359,6 @@
     {
       "id": "tribus/heteo",
       "href": "../../apendices/tribus/heteo/index.html",
-      "text": "hijos de Het",
-      "ref": "Gn 49:32",
-      "path": "docs/genesis/47-27/index.html",
-      "accion": "reasignar_solo_Het_a_onomastico",
-      "id_semantico": "tribus/heteo",
-      "destinos_primarios": [
-        "onomastico/het"
-      ]
-    },
-    {
-      "id": "tribus/heteo",
-      "href": "../../apendices/tribus/heteo/index.html",
       "text": "hitita",
       "ref": "Gn 50:13",
       "path": "docs/genesis/50/index.html",
@@ -1370,6 +1367,97 @@
       "destinos_primarios": [
         "onomastico/efron"
       ]
+    },
+    {
+      "ref": "Gn 23:3",
+      "offset": 70,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"79\" data-ref=\"23:3\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:5",
+      "offset": 4,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"13\" data-ref=\"23:5\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:7",
+      "offset": 75,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"84\" data-ref=\"23:7\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:10",
+      "offset": 41,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"50\" data-ref=\"23:10\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:16",
+      "offset": 62,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"71\" data-ref=\"23:16\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:18",
+      "offset": 47,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"56\" data-ref=\"23:18\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
+    },
+    {
+      "ref": "Gn 23:20",
+      "offset": 39,
+      "text": "hijos de Het",
+      "path": "docs/genesis/20/index.html",
+      "sha": "7c1f0a9bd6b36c0ecf89b3230e0beafea11b3c44",
+      "existing": "hijos de <a class=\"entry-link term onomastico\" data-entry=\"onomastico/het\" data-inicio=\"48\" data-ref=\"23:20\" href=\"../../apendices/onomastico/het/index.html\">Het</a>",
+      "id": "tribus/heteo",
+      "href": "../../apendices/tribus/heteo/index.html",
+      "accion": "sustituir_enlace_onomastico_por_sintagma_tribal_completo",
+      "origen": "onomastico/het",
+      "destino": "tribus/heteo"
     }
   ],
   "relaciones": [
@@ -1426,7 +1514,8 @@
       "origen_source": true,
       "destino_source": true,
       "origen_modal": true,
-      "destino_modal": true
+      "destino_modal": true,
+      "motivo": "Relación genealógica ordinaria pertinente, no requerida para acceso a la excepción tribal"
     },
     {
       "origen": "onomastico/abraham",
@@ -1566,5 +1655,6 @@
     "Verificar navegación en navegador y reproducibilidad"
   ],
   "siguiente": "HOM-02b.4",
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "excepcion": "hom02b3-excepcion-hijos-de-het.json"
 }
