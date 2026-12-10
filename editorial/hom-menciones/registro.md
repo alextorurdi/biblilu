@@ -138,3 +138,12 @@ Opción C aprobada expresamente: conservar Mirra independiente, crear Ládano (l
 ## HOM-03L.1 — Cotejo documental de Ládano (2026-12-10)
 
 OSHB fijado: 1533 versículos; H3910 dos ocurrencias (Gn 37:25 y 43:11, wālōṭ), H4753 cero, H3876 treinta. BDB/Strong/Koops respaldan ládano probable, HALOT recoge alternativa Pistacia mutica; Kew diferencia C. creticus oriental y C. ladanifer occidental. Cuatro fuentes reutilizables (BDB, HALOT, Koops, Kew), tres altas APA7 propuestas (Lardos 2011, Frazão 2022 y 2024); Heródoto contextual. Reserva de cotejo visual/edición HALOT y acceso Zohary. Seis propuestas HOM-03L.1a–f pendientes en hom03l1-cotejo.json. No cambios operativos, no publicación; HOM-03b.2a–e permanecen pendientes.
+
+
+## HOM-03L.1 — Cierre documental definitivo (2026-12-10)
+
+Seis propuestas aprobadas; dos ocurrencias H3910 y ninguna H4753 en 1533 versículos; cuatro IDs existentes y tres altas propuestas sin colisión. Acta hom03l1-cierre.json (a009b3b). Reservas HALOT/Zohary conservadas.
+
+## HOM-03L.2 — Candidato editorial (2026-12-10)
+
+Ficha completa Ládano (lōṭ), modal y dos R candidatas condicionadas a notas; ajustes de Mirra (mōr), Perfume y relaciones recíprocas; referencias y bibliografías de fichas previas preservadas. Tres imágenes candidatas con autor/licencia verificados en Commons: L-G1 resina sólida moderna (dominio público), L-G2 espirales museísticas (CC BY 4.0), L-G3 Cistus creticus (CC BY-SA 4.0, opcional). No descarga ni examen visual del binario. Siete fuentes aprobadas asignadas; autoría Frazão 2022 confirmada, sin corrección necesaria; Heródoto pendiente normalización. Seis propuestas HOM-03L.2a–f en hom03l2-candidato.json (20b0943). HOM-03b.2 permanece pendiente. Sin modificaciones operativas ni publicación.
