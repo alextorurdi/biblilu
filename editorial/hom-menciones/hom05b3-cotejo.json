@@ -1,6 +1,6 @@
 {
   "fase": "HOM-05b.3",
-  "estado": "propuestas_definitivas_pendientes_aprobacion",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom05b3-entrantes-01.json",
@@ -3005,27 +3005,27 @@
     {
       "id": "HOM-05b.3a",
       "criterio": "Conservar ocurrencias compatibles con matriz y repeticiones justificadas; no duplicar cómputo.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.3b",
       "criterio": "Redirigir asno salvaje Gn 16:12 de Asno montés a Onagro; preservar remisión y retornos.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.3c",
       "criterio": "Prioridad Lugares Gn 12:6,13:18,18:1; acceso indirecto Encina. Gn 14:13 conservar encinas y agrupar Mamre el amorreo en Onomástico; Gn 35:4,8 conservar enlaces separados. Añadir relaciones recíprocas Encina/Mamre lugar y Mamre persona/Amorreos (al menos acceso desde Mamre); confirmar modal y navegación en HOM-06.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.3d",
       "criterio": "Retirar cuatro enlaces imprecisos; conservar 25 enlaces de notas contextuales cotejados en 20 notas, sin cómputo, y retornos documentales.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.3e",
       "criterio": "Preservar tres menciones Ángel de Jehová ordenadas por editor, tres R y BES; sincronizar destinos y relaciones en HOM-06.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     }
   ],
   "limites": [
@@ -3321,5 +3321,60 @@
     "enlaces_contextuales_notas": 25,
     "intervenciones_simuladas": 9,
     "texto_visible_intacto": true
+  },
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "literal": "apruebo, sigo",
+    "ids": [
+      "HOM-05b.3a",
+      "HOM-05b.3b",
+      "HOM-05b.3c",
+      "HOM-05b.3d",
+      "HOM-05b.3e"
+    ]
+  },
+  "control_final": {
+    "sources": [
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-01.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-02.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-03.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-04.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-05.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-entrantes-06.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-notas-01.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-notas-02.json",
+        "match": true
+      }
+    ],
+    "ocurrencias": 247,
+    "pares": 234,
+    "directas": 202,
+    "indirectas": 3,
+    "proyectadas": 240,
+    "justificaciones": true,
+    "simulacion": true,
+    "notas": true
   }
 }
