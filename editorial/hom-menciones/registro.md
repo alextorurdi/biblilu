@@ -82,3 +82,8 @@ Política aprobada y continuación expresa; aplicación documental sin aprobaci�
 ## HOM-02b.4 — Cotejo técnico y propuestas (2026-12-10)
 
 Lectura directa de los dispatchers build.py/build_registry.mjs, stage RIM, scripts históricos RT/P9/T8 y app.js. RIM es prioridad activa; HOM deberá precederlo únicamente con manifiesto aprobado y reproducible. Relación modal ya existe en relatedTribes (Ur de los caldeos y Jacob); aprovechar mecanismo sin alterar estructura de escenas. Cinco propuestas técnicas pendientes, registradas en hom02b4-cotejo.json. No se ejecutan generadores ni navegador, no se modifica producción. HOM-06 integra, HOM-07 autoriza publicación.
+
+
+## HOM-02b.3 — EX01, excepción expresa hijos de Het (2026-12-10)
+
+Usuario aprueba explícitamente la excepción: el sintagma completo hijos de Het se refiere al pueblo y enlaza a Heteos; no extrapolar a hijos de Israel ni otras fórmulas. Cotejo de los 1533 versículos BES: nueve casos (Gn 23:3,5,7,10,16,18,20;25:10;49:32), siete reasignaciones y dos enlaces existentes conservados. Gn 23:10 mantiene Efrón en Onomástico, elimina el marcado redundante de hitita y enlaza el sintagma tribal, una única mención. Revocada la propuesta de dirigir hijos de Het a Onomástico. Nuevo modelo: 107 pares directos, 27 indirectos, 110 ocurrencias previstas, 32 intervenciones (19 retiradas de marcado, siete reasignaciones de sintagma, cinco Hebreos y una Jacob); 134 menciones, 247 retornos y 17 relaciones ordinarias preservados. Sin pérdidas, solapamientos ni destinos inválidos en simulación. EX01 registrada en hom02b3-excepcion-hijos-de-het.json; actualizadas política, consolidación y propuestas HOM-02b.4. Sin cambios operativos ni publicación.
