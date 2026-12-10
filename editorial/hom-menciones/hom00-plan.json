@@ -1,7 +1,7 @@
 {
   "fase": "HOM-00",
   "fecha": "2026-12-09",
-  "estado": "HOM02_cerrada_HOM03b1_propuestas_pendientes",
+  "estado": "HOM02_cerrada_HOM03b2_propuestas_pendientes",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "rama": "revision-hom-menciones",
   "origen": {
@@ -214,9 +214,9 @@
     {
       "id": "HOM-03",
       "objetivo": "Propuestas RM: 27 fichas; referencias fuera de Génesis, rangos y materiales inferidos.",
-      "estado": "HOM03a_cerrada_HOM03b1_propuestas_pendientes",
+      "estado": "HOM03b1_cerrada_HOM03b2_propuestas_pendientes",
       "inventario": "hom03a-inventario.json",
-      "siguiente": "HOM-03b.1_aprobacion",
+      "siguiente": "HOM-03b.2_aprobacion",
       "control": "hom03a-cotejo.json",
       "propuestas": [
         "HOM-03a.1",
@@ -273,6 +273,39 @@
         "rangos": 5,
         "externas": 87,
         "discrepancias": [],
+        "duplicados": 0
+      },
+      "cierre_b1": "hom03b1-cierre.json",
+      "control_b2": "hom03b2-cotejo.json",
+      "propuestas_b2": [
+        "HOM-03b.2a",
+        "HOM-03b.2b",
+        "HOM-03b.2c",
+        "HOM-03b.2d",
+        "HOM-03b.2e"
+      ],
+      "controles_b2": {
+        "registros": 27,
+        "escenas": 23,
+        "retornos_actuales": 151,
+        "altas": 1,
+        "destinos_validos": 152,
+        "actuales_en_html": 151,
+        "ocurrencias_html": 198,
+        "extra_html": [],
+        "faltantes_html": [],
+        "desajustes_referencias": [],
+        "referencias_normalizadas": 532,
+        "externas": 424,
+        "internas": 108,
+        "rangos_internos": 25,
+        "referencias_nuevas": 1,
+        "referencias_normalizadas_propuestas": 533,
+        "computables": 146,
+        "contextuales": 6,
+        "retornos_propuestos": 152,
+        "computables_sin_retorno": [],
+        "computables_sin_ref_propuesta": [],
         "duplicados": 0
       }
     },
