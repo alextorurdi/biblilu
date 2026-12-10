@@ -128,3 +128,8 @@ Aprobación expresa HOM-03b.1a–e; 27 fichas, 146 menciones idénticas a matriz
 ## HOM-03b.2 — Cotejo de referencias y retornos (2026-12-10)
 
 Lectura directa de 27 fichas y 23 escenas en seis lotes; 151 retornos actuales presentes en HTML (198 ocurrencias), un nuevo destino Piedra Gn 2:12 válido, total 152 destinos únicos por ficha-versículo, 146 E y seis C. Sin faltantes, extras, discrepancias de referencias ni destinos inválidos. 532 referencias normalizadas existentes (424 externas, 108 internas, 25 de estas rangos/capítulos), se propone añadir solo Gn 2:12 en Piedra, total 533. Cinco propuestas HOM-03b.2a–e pendientes de aprobación, documentadas en hom03b2-cotejo.json (2210b5d). Cotejo estático, no navegación real ni revisión exegética de referencias externas. No cambios de producción, no publicación.
+
+
+## HOM-03L — Ampliación Ládano (2026-12-10)
+
+Opción C aprobada expresamente: conservar Mirra independiente, crear Ládano (lōṭ) y dos notas editoriales en Gn 37:25 y 43:11. Plan hom03l-plan.json: fuentes candidatas, reserva botánica, propuesta de título Mirra (mōr), preservación de Perfume E, dos R candidatas condicionadas a aprobación e integración, numeración por auditar y addendum versionado. Proyección condicionada: 28 fichas/modales, 148 menciones, 154 retornos, 535 referencias normalizadas. HOM-03b.2a–e permanecen pendientes. No cambios operativos ni publicación.
