@@ -1,7 +1,7 @@
 {
   "fase": "HOM-04b.4",
   "fecha": "2026-12-10",
-  "estado": "cotejo_documental_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_documental",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "fuentes": [
     {
@@ -458,37 +458,37 @@
       "id": "HOM-04b.4a",
       "titulo": "Catálogos y referencias",
       "criterio": "Superponer matriz y cierres aprobados a RIM fijo: 36 fichas y modales, 221 menciones, 234 retornos, 628 referencias lógicas; sincronizar 15 listas modificadas en fuente/maestro/modal; regenerar sólo derivados afectados, sin reintroducir Arco histórico. Mantener 13 contextuales, 451 externas y evitar duplicación visual de las 18 referencias ya enlazadas.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.4b",
       "titulo": "Enlaces de escenas",
       "criterio": "Aplicar 20 intervenciones aprobadas por anclaje estable y fragmento exacto, no por sustitución global ni offsets HTML después de otros deltas; respetar metadatos de marcado vigentes y validar data-entry/href. 243 ocurrencias (236 texto,7 nota), 216 pares directos,5 indirectos; preservar BES y comprobar VIS01/EX01 y orden combinado.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.4c",
       "titulo": "Relación modal Ídolo/Terafín",
       "criterio": "Derivar del enlace canónico recíproco existente un acceso explícito a Ídolo en modal Terafín; conservar títulos, párrafos, cierre/foco y enlace a ficha completa. No duplicar una mención ni crear enlace simultáneo sobre el mismo sintagma. Verificar los cinco accesos indirectos reales y paridad assets/app.js/docs/assets/app.js.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.4d",
       "titulo": "Etiquetas y numeración",
       "criterio": "Corregir Puerta Gn 24:60 nota 146→147 en ficha HTML, fuente text/body/references y maestro referencias_biblicas; no renumerar la nota real. Usar mapa ratificado para Cilicio 220→221; conservar 135/147/190/203 y nota 192 byte a byte; revisar todos los derivados y aplicar mapa global una sola vez.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.4e",
       "titulo": "Generadores y aislamiento",
       "criterio": "Usar stage HOM global aprobado en HOM-03b.4, no otro constructor por apéndice; activación explícita, manifiesto válido, base pública RIM 3e6be65, delta permitido, inventario completo y hash de parche; ambas entradas Python/Node y modo --check sin escritura en docs/data; preservar snapshots y no ejecutar apply_ro06.py ni verificadores históricos sobre candidato HOM.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-04b.4f",
       "titulo": "Controles independientes",
       "criterio": "En HOM-06 ejecutar dos reconstrucciones limpias con igualdad de hashes, comparación de tres capas y 36 HTML, validación 234 destinos, preservación de BES y 38 imágenes RO, 221 menciones, 628 referencias, 243 ocurrencias y cinco accesos indirectos; navegador real 320/390/1280, pruebas negativas de manifiesto, symlink, extra/modificado, metadata y doble aplicación, regresiones snapshots RT/RM/RO/RSV/RIM y verificación pública sólo en HOM-07 autorizado.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     }
   ],
   "limites": [
@@ -496,5 +496,42 @@
     "No se encontró scripts/check_ro06.py; los controles RO reales cotejados se identifican en dependencias. Inventario exhaustivo de workflows y pruebas operativas reservado a HOM-06.",
     "Offsets de simulación son posiciones de caracteres JS en HTML base, no offsets BES ni instrucciones para edición posterior. No se modificaron catálogos, generadores, escenas ni producción."
   ],
-  "publicacion_autorizada": false
+  "publicacion_autorizada": false,
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-04b.4a",
+      "HOM-04b.4b",
+      "HOM-04b.4c",
+      "HOM-04b.4d",
+      "HOM-04b.4e",
+      "HOM-04b.4f"
+    ],
+    "literal": "Apruebo HOM-04b.4a, HOM-04b.4b, HOM-04b.4c, HOM-04b.4d, HOM-04b.4e y HOM-04b.4f. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-04b.4 y HOM-04, y comienza HOM-05a, realizando el inventario y cotejo semántico individual de las 46 fichas de Seres vivos."
+  },
+  "controles_cierre": {
+    "dependencias": 28,
+    "dependencias_discrepantes": [],
+    "fuentes_discrepantes": [],
+    "escenas_discrepantes": [],
+    "escenas": 7,
+    "intervenciones": 20,
+    "fichas": 36,
+    "menciones": 221,
+    "retornos": 234,
+    "referencias": 628,
+    "ocurrencias": 243,
+    "directas": 216,
+    "indirectas": 5,
+    "clases": {
+      "E": 216,
+      "R": 5,
+      "C": 234
+    },
+    "cierres": true,
+    "nota192": true,
+    "notas": true,
+    "pendientes": [],
+    "errores": []
+  }
 }
