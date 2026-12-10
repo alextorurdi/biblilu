@@ -1,6 +1,6 @@
 {
   "fase": "HOM-05b.4",
-  "estado": "propuestas_definitivas_pendientes_aprobacion",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "data/entries.json",
@@ -843,32 +843,32 @@
     {
       "id": "HOM-05b.4a",
       "criterio": "Sincronizar 46 fichas, 205 menciones, 257 retornos y 521 referencias visibles; preservar cuerpos, bibliografía, imágenes y remisiones. Conservar 112 marcas P6 históricas, 112 asociaciones bibliográficas y 36 WebP RSV; no equiparar los 265 retornos históricos totales (incluyen prosa) con 254 reference_links. Preservar 11 destinos académicos fuera de Referencias; rectificar cinco etiquetas y añadir tres exactas sin eliminar rangos.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.4b",
       "criterio": "Aplicar nueve intervenciones aprobadas y conservar 240 ocurrencias, 202 accesos directos y tres indirectos; preservar BES y notas. Anclajes por referencia y fragmento exacto, verificar href/data-entry, data-inicio existente (incluidas fusiones), no anidamiento, texto idéntico y composición de deltas Tribus/Materiales/Objetos. No renumerar notas localmente.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.4c",
       "criterio": "Generar relaciones desde catálogo canónico para Encina/More/Mamre y Mamre/Amorreos, sin duplicar grupos modales ni fusionar homónimos. Usar related/relaciones_fichas ordinarios, sin nuevo tipo de relación, conservar todos los accesos existentes; mismo mecanismo modal global aprobado, sin duplicar grupos; Encina/More ya recíproca, añadir Encina/Mamre lugar y acceso Mamre persona/Amorreos. No fusionar homónimos.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.4d",
       "criterio": "Stage HOM único sobre RIM fijo, prioridad en build.py y build_registry.mjs, bloqueo si falta manifiesto, preservación de históricos. Base pública RIM 3e6be655db7f38e5a356d6b33b7c48571dc1c759; activación explícita, manifiesto válido, delta permitido por fichero, inventario completo, hash de parche, --check sin escritura en docs/data; impedir symlinks y restauración histórica.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.4e",
       "criterio": "Controles estáticos y negativos independientes, inventario dinámico, verificación de notas 55,131,157 y 192, pruebas de regresión de cuatro apéndices e instrumentos. Aplicar mapa global Ládano una sola vez (217–236 +1, 237–262 +2); notas R 55/131/157 no cambian, nota 192 exacta. Verificar 1533 versículos, 264 notas y 265 llamadas proyectadas globales, referencias y consumidores; preservar CSS divergente histórico y JS idéntico.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     },
     {
       "id": "HOM-05b.4f",
       "criterio": "Integrar workflows y verificador público sólo tras autorización; dos reconstrucciones reproducibles, comparación de hashes y navegación DOM en HOM-06. Navegador 320/390/1280, manifiesto ausente/malformado, archivo extra/modificado, metadata divergente, symlink, doble aplicación; regresiones RT/RM/RO/RSV/RIM en snapshots; verificación pública sólo HOM-07 autorizado.",
-      "estado": "pendiente_aprobacion"
+      "estado": "aprobada"
     }
   ],
   "limites": [
@@ -904,5 +904,98 @@
       "path": "editorial/rsv-seres-vivos/rsv06b5b-matriz.json",
       "sha": "51ded59d2b4af769ddcb52d6c431239d3e2f173e"
     }
-  ]
+  ],
+  "aprobacion": {
+    "literal": "apruebo y sigue",
+    "ids": [
+      "HOM-05b.4a",
+      "HOM-05b.4b",
+      "HOM-05b.4c",
+      "HOM-05b.4d",
+      "HOM-05b.4e",
+      "HOM-05b.4f"
+    ]
+  },
+  "control_final": {
+    "fuentes": [
+      {
+        "path": "data/entries.json",
+        "match": true
+      },
+      {
+        "path": "data/registro_maestro.json",
+        "match": true
+      },
+      {
+        "path": "docs/assets/entries.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b1-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b2-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b3-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/rsv-seres-vivos/rsv06c1-inventario.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom05b4-dependencias-rsv.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom04b4-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom03b4-cotejo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/hom-menciones/hom02b4-cotejo.json",
+        "match": true
+      }
+    ],
+    "dependencias": [
+      {
+        "path": "scripts/apply_rsv04c3.py",
+        "match": true
+      },
+      {
+        "path": "scripts/build_bibliography.py",
+        "match": true
+      },
+      {
+        "path": "scripts/normalize_navigation.py",
+        "match": true
+      },
+      {
+        "path": ".github/workflows/rsv06c-control.yml",
+        "match": true
+      },
+      {
+        "path": "editorial/rsv-seres-vivos/rsv06c4-control-final.json",
+        "match": true
+      },
+      {
+        "path": "editorial/rsv-seres-vivos/rsv06a-modelo.json",
+        "match": true
+      },
+      {
+        "path": "editorial/rsv-seres-vivos/rsv06b5b-matriz.json",
+        "match": true
+      }
+    ],
+    "fichas": 46,
+    "menciones": 205,
+    "retornos": 257,
+    "duplicados": 0
+  }
 }
