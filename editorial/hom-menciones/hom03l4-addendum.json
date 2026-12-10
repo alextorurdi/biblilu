@@ -1,7 +1,7 @@
 {
   "fase": "HOM-03L.4",
   "fecha": "2026-12-10",
-  "estado": "integracion_documental_consolidada_pendiente_HOM03b2_y_HOM06",
+  "estado": "cerrada_definitivamente_documental",
   "fuentes": [
     {
       "path": "editorial/hom-menciones/hom03l3-notas.json",
@@ -5606,7 +5606,7 @@
       "id": "D8",
       "archivo": "scripts/check_rm06.py",
       "sha": "8ce285be5ce687cb850bc3817757487feecca438",
-      "accion": "No reutilizar cifras históricas 27/271 ni la cifra 333 del borrador sin definir su universo. Verificar por separado 28 fichas, 228 pares semánticos, 325 pares en unión con rangos, 148 menciones, 154 retornos y 535 referencias proyectadas."
+      "accion": "El histórico check_rm06.py fijaba 27 modales y 271 entradas de bibliografía global. En candidato comprobar 28 fichas y 333 entradas de bibliografía global (330 actuales + 3 altas, sin Heródoto); verificar por separado 228 pares semánticos, 325 unión de rangos, 148 menciones, 154 retornos y 535 referencias. No alterar prueba histórica."
     }
   ],
   "pruebas_preparadas": [
@@ -5642,24 +5642,102 @@
       "id": "L4-I01",
       "descripcion": "La dependencia D8 empleaba 333 sin universo definido; no coincide con unión deduplicada de 325. Se elimina como objetivo no justificado, sin alterar matrices ni pruebas históricas.",
       "estado": "corregida_documentalmente; cotejar métrica histórica en HOM-03b.4"
+    },
+    {
+      "id": "L4-I01-R",
+      "descripcion": "Cotejo directo de scripts/check_rm06.py y data/bibliography_apa7.json confirma que 333 sí es el total bibliográfico proyectado, no pares semánticos. Se precisa la métrica sin alterar cifras semánticas.",
+      "evidencia": [
+        {
+          "path": "scripts/check_rm06.py",
+          "sha": "8ce285be5ce687cb850bc3817757487feecca438"
+        },
+        {
+          "path": "data/bibliography_apa7.json",
+          "sha": "5fbe3adc8f897531c65f54dba2d86ce3b92464a6"
+        }
+      ],
+      "estado": "resuelta_documentalmente"
     }
   ],
   "propuestas": [
     {
       "id": "HOM-03L.4a",
-      "criterio": "Consolidar addendum versionado sin modificar matrices históricas."
+      "criterio": "Consolidar addendum versionado sin modificar matrices históricas.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.4b",
-      "criterio": "Adoptar proyecciones 28/228/148/154/535, manteniendo las dos R inactivas hasta HOM-06 y condición de HOM-03b.2."
+      "criterio": "Adoptar proyecciones 28/228/148/154/535, manteniendo las dos R inactivas hasta HOM-06 y condición de HOM-03b.2.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.4c",
-      "criterio": "Adoptar dependencias y controles de reproducibilidad, con separación explícita de métricas y no ejecución histórica."
+      "criterio": "Adoptar dependencias y controles de reproducibilidad, con separación explícita de métricas y no ejecución histórica.",
+      "estado": "aprobada"
     },
     {
       "id": "HOM-03L.4d",
-      "criterio": "Preservar reservas, recursos aprobados y pendientes; trasladar integración operativa y pruebas integrales a HOM-06."
+      "criterio": "Preservar reservas, recursos aprobados y pendientes; trasladar integración operativa y pruebas integrales a HOM-06.",
+      "estado": "aprobada"
     }
-  ]
+  ],
+  "aprobacion": {
+    "fecha": "2026-12-10",
+    "ids": [
+      "HOM-03L.4a",
+      "HOM-03L.4b",
+      "HOM-03L.4c",
+      "HOM-03L.4d"
+    ],
+    "literal": "Apruebo HOM-03L.4a, HOM-03L.4b, HOM-03L.4c y HOM-03L.4d. Registra las decisiones, realiza los controles finales, cierra definitivamente HOM-03L y retoma HOM-03b.2, actualizando las propuestas pendientes de referencias y retornos para incluir Ládano."
+  },
+  "controles_cierre": {
+    "errores": [],
+    "fuentes_coincidentes": 7,
+    "subfases_previas_cerradas": 3,
+    "fichas": 28,
+    "parejas_semanticas": 228,
+    "union_rangos": 325,
+    "menciones_proyectadas": 148,
+    "retornos_proyectados": 154,
+    "clases_retornos": {
+      "E": 146,
+      "C": 6,
+      "R": 2
+    },
+    "referencias_proyectadas": 535,
+    "referencias_internas": 111,
+    "referencias_externas": 424,
+    "bibliografia_actual": 330,
+    "bibliografia_altas": 3,
+    "bibliografia_proyectada_sin_herodoto": 333,
+    "destinos": [
+      {
+        "ref": "Gn 37:25",
+        "href": "genesis/37/index.html#gn-37-25",
+        "path": "docs/genesis/37/index.html",
+        "blob": "ca53cb019927ed2fb427f8ff66125d712bc38ce2",
+        "blob_match": true,
+        "anchor_count": 1,
+        "perfume_preservado": true,
+        "nota_proyectada": 217,
+        "id_editorial": "HOM-03L-N1",
+        "nota_html_proyectada_correcta": true
+      },
+      {
+        "ref": "Gn 43:11",
+        "href": "genesis/41-46/index.html#gn-43-11",
+        "path": "docs/genesis/41-46/index.html",
+        "blob": "a7a61c354cd72781bda62240262d7a5595bb1457",
+        "blob_match": true,
+        "anchor_count": 1,
+        "perfume_preservado": true,
+        "nota_proyectada": 238,
+        "id_editorial": "HOM-03L-N2",
+        "nota_html_proyectada_correcta": true
+      }
+    ],
+    "duplicados": 0,
+    "R_activas": 0
+  }
 }
