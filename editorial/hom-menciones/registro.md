@@ -147,3 +147,16 @@ Seis propuestas aprobadas; dos ocurrencias H3910 y ninguna H4753 en 1533 versíc
 ## HOM-03L.2 — Candidato editorial (2026-12-10)
 
 Ficha completa Ládano (lōṭ), modal y dos R candidatas condicionadas a notas; ajustes de Mirra (mōr), Perfume y relaciones recíprocas; referencias y bibliografías de fichas previas preservadas. Tres imágenes candidatas con autor/licencia verificados en Commons: L-G1 resina sólida moderna (dominio público), L-G2 espirales museísticas (CC BY 4.0), L-G3 Cistus creticus (CC BY-SA 4.0, opcional). No descarga ni examen visual del binario. Siete fuentes aprobadas asignadas; autoría Frazão 2022 confirmada, sin corrección necesaria; Heródoto pendiente normalización. Seis propuestas HOM-03L.2a–f en hom03l2-candidato.json (20b0943). HOM-03b.2 permanece pendiente. Sin modificaciones operativas ni publicación.
+
+
+## HOM-03L.2 — Cierre documental definitivo (2026-12-10)
+
+Seis decisiones aprobadas y selección L-G1 principal, L-G3 complementaria, con pies aprobados. Candidato actualizado (4a7d889); acta hom03l2-cierre.json (e25d7b2). Descarga, comprobación visual y hashes pendientes de HOM-06.
+
+## HOM-03L.3 — Aprobaciones y rectificación de numeración (2026-12-10)
+
+Aprobación expresa de L.3a–f, textos, anclajes y política de enlaces preservados. La propuesta previa de números 218/237 no respetaba los anclajes reales y la secuencia global: la antigua 217 está en Gn 37:28 y la antigua 237 en Gn 44:16. Propuesta rectificada HOM-03L.3e-R: Gn 37:25 nota 217, Gn 43:11 nota 238; antiguas 217–236 +1 y 237–262 +2. Censo directo 34 escenas, 262 notas/263 llamadas, proyección 264/265, 46 notas renumeradas, ocho escenas afectadas, 43 enlaces bibliográficos afectados. Simulación reversible byte a byte de ocho escenas, sin colisiones ni desajustes. Registro hom03l3-notas.json (e5f35b0) y tres lotes de censo. Rectificación numérica pendiente de ratificación; no cierre definitivo de L.3 ni modificación HTML.
+
+## HOM-03L.4 — Preparación documental condicionada (2026-12-10)
+
+Addendum hom03l4-addendum.json (04e909d) conserva matrices históricas y añade dos parejas R candidatas para Ládano; 28 fichas/modales, 228 pares semánticos (146 E, 2 R, 80 C), 148 menciones proyectadas, 154 retornos (6 C), 535 referencias normalizadas proyectadas. Proyección determinista con orden de entrada inverso, sin duplicados ni menciones sin retorno. Ocho dependencias de generadores/controles revisadas; pruebas integrales de reproducibilidad, regresión y navegador preparadas, no ejecutadas. HOM-03b.2a–e pendientes y rectificación de números por ratificar; no activar R ni publicar. No cambios operativos.
