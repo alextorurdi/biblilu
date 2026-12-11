@@ -59,3 +59,7 @@ Aprobación expresa RUM-03d.1–4. Cotejo final de 8 cuerpos, 8 subtítulos lati
 ## RUM-04 — Inventario y propuestas gráficas (2026-12-11)
 
 Inventario de ocho fichas objetivo: cero figuras propias actuales. Esquema local diluvio-medidas.svg aprovechable; seis figuras didácticas principales propuestas, Kibrá/Qesitá sin figura, dos complementarias Codo. Fotos Beka/Siclo condicionadas a licencia; vara MET 15.3.1128 CC0 acreditada. Propuestas pendientes de aprobación, sin descargas ni integración.
+
+## RUM-04a/b — Aprobación y RUM-04c — Producción (2026-12-11)
+
+Aprobación expresa del inventario y selección B2, C1/C2/C3, D1, K0, Q0, F1, S1 y P1. Seis SVG originales almacenados; C2 descarga verificada mediante API Met (CC0) pendiente de ejecución; C3 reutilizado. B1/P2 excluidos por licencia no acreditada. Vista gráfica usa matriz académica de ocho fichas; enlaces y modales no certificados hasta RUM-05/06. Sin publicación.
