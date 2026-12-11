@@ -1,7 +1,7 @@
 {
   "fase": "RL-01c.3",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "aprobada_documental",
   "criterio": "HOM: resolver por referente y sintagma en cada contexto; no aplicar prioridad por nombre aislado. No intervenir en datos de Onomástico hasta su revisión salvo corrección cruzada explícitamente aprobada.",
   "propuestas": [
     {
@@ -56,27 +56,32 @@
           "seba-pozo",
           "Gn 26:33 pozo; 10:7,28,25:3 personas"
         ]
-      ]
+      ],
+      "aprobada": true
     },
     {
       "id": "RL-01c.3b",
       "accion": "Enoc: corregir dos enlaces personales erróneos, Gn 4:17 primera ocurrencia y 4:18, hacia onomastico/enoc-i; mantener segunda ocurrencia 4:17 hacia lugares/enoc por el acto de nombrar la ciudad. Retirar Gn 4:18 de menciones geográficas; conservar 4:17. Considerar doble evidencia de persona/ciudad en Gn 4:17 sin duplicar palabras ni crear enlaces anidados.",
-      "evidencia": "docs/genesis/4/index.html: los tres Enoc enlazan actualmente a lugares/enoc."
+      "evidencia": "docs/genesis/4/index.html: los tres Enoc enlazan actualmente a lugares/enoc.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.3c",
       "accion": "Sidón: añadir Gn 10:19 a lugares/sidon; enlace actual ya correcto. Retirar del cómputo personal Gn 10:19 al revisar Onomástico o como corrección cruzada aprobada; conservar Gn 10:15 personal y Gn 49:13 geográfico.",
-      "evidencia": "docs/genesis/10/index.html enlaza Sidón de 10:19 al lugar; registro maestro solo lo incluye en onomastico/sidon."
+      "evidencia": "docs/genesis/10/index.html enlaza Sidón de 10:19 al lugar; registro maestro solo lo incluye en onomastico/sidon.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.3d",
       "accion": "Mamre: conservar Gn 13:18 geográfico y Gn 14:13,24 personales. En Gn 14:13 mantener «Mamre el amorreo» como enlace personal y «encinas» como vínculo Seres vivos conforme HOM; evaluar valor geográfico contextual, no alta automática. Registrar Gn 13:18 personal como candidato a excluir en revisión Onomástico: no identificación personal explícita en ese pasaje.",
-      "evidencia": "docs/genesis/12/index.html y docs/genesis/14/index.html confirman destinos."
+      "evidencia": "docs/genesis/12/index.html y docs/genesis/14/index.html confirman destinos.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.3e",
       "accion": "Edom: preservar seis menciones territoriales y diferenciar alias de Esaú en Gn 25:30,36:1,8,19. Gn 36:43 Edom colectivo enlaza tribu, Esaú persona, edomitas tribu; mantener decisión HOM previa. Revisar falsos retornos personales de 32:3,36:17 en Onomástico. No alterar RT/HOM.",
-      "evidencia": "docs/genesis/36/index.html confirma enlaces en 36:17 y 36:43."
+      "evidencia": "docs/genesis/36/index.html confirma enlaces en 36:17 y 36:43.",
+      "aprobada": true
     }
   ],
   "diferidos": [
@@ -90,5 +95,17 @@
     }
   ],
   "limites": "Cotejo contextual de todos los grupos detectados por RL-01c.1; HTML verificado en casos de corrección señalados, no auditoría integral de enlaces entrantes ni de Onomástico. Los cambios se integrarán en RL-05/06 tras aprobación; conservar BES.",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "literal": "Apruebo RL-01c.3a, RL-01c.3b, RL-01c.3c, RL-01c.3d y RL-01c.3e. Registra las decisiones y continúa con RL-01c.4, cotejando individualmente los homónimos internos y los referentes geográficos múltiples.",
+    "ids": [
+      "RL-01c.3a",
+      "RL-01c.3b",
+      "RL-01c.3c",
+      "RL-01c.3d",
+      "RL-01c.3e"
+    ]
+  },
+  "siguiente": "RL-01c.4"
 }
