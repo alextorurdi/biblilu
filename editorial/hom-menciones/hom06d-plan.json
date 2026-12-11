@@ -1,0 +1,52 @@
+{
+  "fase": "HOM-06d",
+  "estado": "preparacion_documental_condicionada_al_cierre_06c",
+  "criterios": {
+    "base": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
+    "fichas": 157,
+    "menciones": 708,
+    "retornos": 892,
+    "entrantes": 752,
+    "notas": 264,
+    "versiculos": 1533,
+    "relaciones": 27
+  },
+  "lotes": [
+    {
+      "id": "HOM-06d.1",
+      "objetivo": "Control estático de rutas, anclas, catálogos, navegación, relaciones, recursos y bibliografía; distinguir incidencias preexistentes y nuevas"
+    },
+    {
+      "id": "HOM-06d.2",
+      "objetivo": "Navegador real: disparadores de fichas, modales, retornos, navegación de notas 217 y 238, precedencias y excepciones aprobadas, Ládano e índices"
+    },
+    {
+      "id": "HOM-06d.3",
+      "objetivo": "Controles visuales en 320, 390 y 1440 px, capturas, desbordamientos, foco y carga de imágenes"
+    },
+    {
+      "id": "HOM-06d.4",
+      "objetivo": "Regresión RT/RM/RO/RSV/RIM y controles negativos; cotejo de contenido no afectado y cierre"
+    }
+  ],
+  "precedentes": [
+    {
+      "path": "scripts/check_rim06d.py",
+      "reutilizable": "Navegador, modales, foco, búsquedas, navegación; recuentos históricos requieren adaptar"
+    },
+    {
+      "path": "scripts/check_rsv06d.py",
+      "reutilizable": "Pruebas de imágenes y fichas; modelos y recuentos históricos no equivalen a HOM"
+    },
+    {
+      "path": "scripts/check_navigation_visual.py",
+      "reutilizable": "Navegación superior y destinos"
+    },
+    {
+      "path": "scripts/check_ro07_preservation.py",
+      "reutilizable": "Método de comparación; aserciones exactas históricas no aplicables a escenas modificadas por HOM"
+    }
+  ],
+  "limites": "Preparación, no ejecución ni cierre de HOM-06d. No modificar pruebas históricas para simular éxito.",
+  "publicacion": false
+}
