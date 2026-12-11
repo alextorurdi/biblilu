@@ -1,0 +1,79 @@
+{
+  "fase": "RUM-06a",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "e515ab661674235df18a4548a6fe83e495132331",
+  "inventario": {
+    "cadena_rum": [
+      "scripts/build_rum01.py",
+      "scripts/build_rum02.py",
+      "scripts/build_rum04.py"
+    ],
+    "entradas_vigentes": [
+      "scripts/build.py",
+      "scripts/build_registry.mjs",
+      "scripts/stage_genesis_hom.py"
+    ],
+    "historicos_no_ejecutar": [
+      "scripts/build_registry_p9.py",
+      "scripts/build_bibliography.py"
+    ],
+    "controles": [
+      "scripts/check_rum01_browser.py",
+      "scripts/check_rum02_browser.py",
+      "scripts/check_rum04_browser.py",
+      "scripts/check_hom06d_regression.py"
+    ],
+    "dependencias": {
+      "python": "3.12",
+      "beautifulsoup4": "4.13.4",
+      "markdown": "3.7",
+      "Pillow": "11.1.0",
+      "playwright": "1.51.0",
+      "browser": "chromium",
+      "node": "necesario para punto de entrada registry"
+    }
+  },
+  "contratos": {
+    "catalogo_base": 599,
+    "maestro_base": 599,
+    "modales_base": 598,
+    "bibliografia_base": 334,
+    "catalogo_objetivo": 600,
+    "maestro_objetivo": 600,
+    "modales_objetivo": 599,
+    "bibliografia_objetivo": 338,
+    "medidas": 8,
+    "entrantes": 23,
+    "retornos": 18
+  },
+  "propuestas": [
+    {
+      "id": "RUM-06a.1",
+      "decision": "Reusar cadena RUM01→02→04 en build aislado, aplicar matriz RUM06 como superposición; no tocar docs/data de trabajo."
+    },
+    {
+      "id": "RUM-06a.2",
+      "decision": "Actualizar catálogo, maestro, modales y medidas_revision de forma coherente; conservar remisiones y datos ajenos; alta Beka única."
+    },
+    {
+      "id": "RUM-06a.3",
+      "decision": "Integrar bibliografía APA 338 desde candidato y reconstruir enlaces/retornos bibliográficos solo donde corresponda; no ejecutar generador histórico."
+    },
+    {
+      "id": "RUM-06a.4",
+      "decision": "Aplicar dos cambios de enlaces en escenas 24 y 27-41 con comparación de texto visible, anclas y notas; mantener 23 entrantes y 18 retornos."
+    },
+    {
+      "id": "RUM-06a.5",
+      "decision": "Preparar manifiesto RUM y adaptadores build.py y build_registry.mjs con prioridad superior a HOM únicamente tras certificar candidato; conservar bloqueo por manifiesto ausente y reconstrucción inmutable."
+    },
+    {
+      "id": "RUM-06a.6",
+      "decision": "Controles de lista permitida de archivos, hashes, dos regeneraciones independientes, regresión HOM/RIM/RSV/RO/RM/RT, navegador 320/390/1440, enlaces y modales; sin publicación."
+    }
+  ],
+  "limites": [
+    "Inspección estática de generadores y contratos; no se ha ejecutado build ni CI de RUM-06.",
+    "Objetivos de totales sujetos a comprobación de claves y remisiones durante integración."
+  ]
+}

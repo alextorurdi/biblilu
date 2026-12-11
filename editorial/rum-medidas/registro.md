@@ -119,3 +119,7 @@ Aprobación expresa RUM-05c.1–4. Recuento de 88 parejas y 18 anclas canónicas
 ## RUM-05d y RUM-05 — Cierre editorial (2026-12-11)
 
 Aprobación expresa RUM-05d.1–4. Cotejo del maestro: reciprocidad existente Codo/Arca, Siclo/Aretes y Siclo/Brazalete. Incorporar Beka↔Aretes y Seá↔Siclo como relaciones contextuales; Kibrá sin relaciones. Doce relaciones dirigidas desde Medidas, cero destinos inválidos o reciprocidades pendientes en candidato lógico. RUM-06 abierta con matriz consolidada de ocho fichas, 18 retornos y 23 entrantes. Sin generación HTML ni publicación.
+
+## RUM-06a — Inventario y propuestas técnicas (2026-12-11)
+
+Cotejo estático de cadena RUM01/02/04, puntos de entrada HOM, generadores históricos y contratos. Catálogo/maestro 599→600, modales 598→599, bibliografía 334→338. Seis propuestas pendientes; no ejecución ni publicación.
