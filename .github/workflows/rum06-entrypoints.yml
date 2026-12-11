@@ -1,0 +1,62 @@
+name: RUM final entrypoint controls
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - '.github/workflows/rum06-entrypoints.yml'
+      - 'scripts/build.py'
+      - 'scripts/build_registry.mjs'
+      - 'scripts/stage_genesis_rum.py'
+      - 'editorial/rum-medidas/rum06-reconstruction.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  entrypoints:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - name: Reject invalid arguments and missing candidate
+        run: |
+          if python scripts/build.py --invalid; then exit 1; fi
+          if node scripts/build_registry.mjs --invalid; then exit 1; fi
+          if python scripts/build.py --check; then exit 1; fi
+      - run: python scripts/build.py
+      - run: node scripts/build_registry.mjs
+      - name: Check both entrypoints and unchanged inventory
+        run: |
+          sha256sum build/rum-reconstruction/inventory.json build/rum-reconstruction/registro_maestro.json > /tmp/rum-before.sha
+          python scripts/build.py --check
+          node scripts/build_registry.mjs --check
+          sha256sum -c /tmp/rum-before.sha
+      - name: Reject tampered site and registry
+        run: |
+          printf '\n' >> build/rum-reconstruction/site/index.html
+          if python scripts/build.py --check; then exit 1; fi
+          if python scripts/build.py; then exit 1; fi
+          printf '\n' >> build/rum-reconstruction/registro_maestro.json
+          if node scripts/build_registry.mjs --check; then exit 1; fi
+          if node scripts/build_registry.mjs; then exit 1; fi
+          rm -rf build/rum-reconstruction
+      - name: Reconstruct clean candidate
+        run: |
+          python scripts/build.py
+          node scripts/build_registry.mjs
+          sha256sum -c /tmp/rum-before.sha
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum-final-entrypoints
+          path: |
+            build/rum-reconstruction/inventory.json
+            build/rum-reconstruction/registro_maestro.json
