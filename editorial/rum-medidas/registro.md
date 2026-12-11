@@ -35,3 +35,11 @@ Aprobación expresa de las seis propuestas, incluida alta de Beka. Alcance objet
 ## RUM-03b — Propuestas académicas (2026-12-11)
 
 Cotejo de cinco versículos BES y formas hebreas WLC/BDB: diezmo nominal Gn 14:20 y verbal Gn 28:22; quinto verbal Gn 41:34 y nominal Gn 47:24,26. Cuatro propuestas con dos cuerpos candidatos completos, subtítulos exclusivamente transliterados, sin cambios de BES. Pendiente aprobación.
+
+## RUM-03b — Cierre editorial (2026-12-11)
+
+Aprobación expresa RUM-03b.1–4. Diezmo y Quinto aprobados; cinco menciones proyectadas y subtítulos latinos. Integración y cotejo bibliográfico pendientes.
+
+## RUM-03c — Propuestas académicas (2026-12-11)
+
+Kibrá y Qesitá revisadas individualmente contra P3/P4 y BDB H3530/H7192; Sperber 1968 p. 265 consultada y 1971 localizado. Valores desconocidos, hipótesis etimológicas y ponderales explícitas, tres menciones computables proyectadas, notas 210/245 preservadas. Cuatro propuestas y dos cuerpos candidatos completos pendientes de aprobación. Sin publicación.
