@@ -1,0 +1,35 @@
+name: RUM reconstruction manifest candidate
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - 'scripts/stage_genesis_rum.py'
+      - 'editorial/rum-medidas/rum06-reconstruction.json'
+      - '.github/workflows/rum06-reconstruction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconstruction:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - run: python scripts/stage_genesis_rum.py
+      - run: python scripts/stage_genesis_rum.py --check
+      - run: python scripts/stage_genesis_rum.py --registry
+      - run: python scripts/stage_genesis_rum.py --registry --check
+      - run: git diff --exit-code
+      - run: sha256sum build/rum-reconstruction/inventory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum-reconstruction
+          path: |
+            build/rum-reconstruction/inventory.json
+            build/rum-reconstruction/registro_maestro.json
