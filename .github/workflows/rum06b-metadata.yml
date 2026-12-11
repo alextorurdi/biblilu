@@ -1,0 +1,28 @@
+name: RUM-06b metadata candidate
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - 'scripts/build_rum06b_metadata.py'
+      - '.github/workflows/rum06b-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_rum06b_metadata.py
+      - run: cp build/rum06b/report.json /tmp/rum06b-report.json
+      - run: python scripts/build_rum06b_metadata.py
+      - run: cmp /tmp/rum06b-report.json build/rum06b/report.json
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum06b-metadata
+          path: build/rum06b/

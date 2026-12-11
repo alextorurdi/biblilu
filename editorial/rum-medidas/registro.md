@@ -123,3 +123,7 @@ Aprobación expresa RUM-05d.1–4. Cotejo del maestro: reciprocidad existente Co
 ## RUM-06a — Inventario y propuestas técnicas (2026-12-11)
 
 Cotejo estático de cadena RUM01/02/04, puntos de entrada HOM, generadores históricos y contratos. Catálogo/maestro 599→600, modales 598→599, bibliografía 334→338. Seis propuestas pendientes; no ejecución ni publicación.
+
+## RUM-06a — Cierre editorial (2026-12-11)
+
+Aprobación expresa de RUM-06a.1–6. RUM-06b abierta: constructor aislado de cinco archivos de metadatos y workflow de doble ejecución; controles CI pendientes. Sin publicación.
