@@ -1,0 +1,80 @@
+{
+  "fase": "RL-01b",
+  "fecha": "2026-12-11",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "aprobacion": {
+    "literal": "mantén la política HOM por lo demás, apruebo y continúa",
+    "politica": "HOM-00.3 y HOM-01d: identidad consolidada, especificidad y relaciones no idénticas valoradas individualmente; sin excepción general para Lugares.",
+    "decisiones": [
+      {
+        "id": "lugares/bela",
+        "principal": "lugares/zoar",
+        "accion": "conservar remisión sin menciones propias"
+      },
+      {
+        "id": "lugares/cades",
+        "principal": "lugares/en-mispat",
+        "accion": "conservar remisión sin menciones propias"
+      },
+      {
+        "id": "lugares/tigris",
+        "principal": "lugares/hidekel",
+        "accion": "conservar remisión sin menciones propias"
+      },
+      {
+        "id": "lugares/quiriat-arba",
+        "principal": "lugares/hebron",
+        "accion": "proyectar eliminación de duplicidad Gn 35:27 en remisión y redirigir enlace de Quiriat-arba a Hebrón, conservando expresión y ruta; ejecutar al integrar RL-05/06"
+      }
+    ]
+  },
+  "auditoria": {
+    "run": 48785294310,
+    "job": 149983971437,
+    "resultado": "success",
+    "paginas": 107,
+    "remisiones": 5,
+    "redirecciones": 2,
+    "retornos_html": 514,
+    "titulos_discrepantes": 0,
+    "remisiones_incorrectas": 0,
+    "enlaces_rutas_rotas": 0,
+    "mapas_asociados_sin_enlace": 0,
+    "limite": "no valida anclajes individuales ni semántica de retornos"
+  },
+  "macpela": {
+    "estado": "propuesta_pendiente_aprobacion",
+    "criterio": "topónimo del emplazamiento frente a cueva concreta; no equivalencia estricta, mantener navegación relacionada y evidencias diferenciadas",
+    "fuentes": [
+      "data/genesis_1_24_bes.json",
+      "data/genesis_25_50_bes.json",
+      "https://biblehub.com/hebrew/hammachpelah_4375.htm",
+      "https://www.biblegateway.com/passage/?search=Genesis+23&version=WLC"
+    ],
+    "macpela": [
+      "Gn 23:9",
+      "Gn 23:17",
+      "Gn 23:19",
+      "Gn 25:9",
+      "Gn 49:30",
+      "Gn 50:13"
+    ],
+    "cueva_candidatos": [
+      "Gn 23:9",
+      "Gn 23:11",
+      "Gn 23:17",
+      "Gn 23:19",
+      "Gn 23:20",
+      "Gn 25:9",
+      "Gn 49:29",
+      "Gn 49:30",
+      "Gn 49:32",
+      "Gn 50:13"
+    ],
+    "contextual_pendiente": [
+      "Gn 50:5"
+    ],
+    "propuesta": "Conservar Macpela como ficha principal y Cueva de Macpela como remisión por especificidad, con menciones propias justificadas. No sumar automáticamente menciones de cueva a Macpela ni viceversa; cotejar originales y solapamientos de sintagma en RL-05. Proponer enlace al término más específico donde corresponda; conservar texto BES, rutas y relación. No aplicar cambios hasta aprobación."
+  },
+  "publicacion": false
+}
