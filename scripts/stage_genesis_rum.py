@@ -36,23 +36,31 @@ def main(check=False,registry=False):
             require((report['escenas'],report['versiculos'],report['notas'],report['entrantes'],report['retornos'])==(34,1533,264,23,18),'controls')
             meta=json.loads((b/'report.json').read_text())['archivos']
             require(meta==m['metadata_sha256'],'metadata mismatch')
+            inventory_bytes=(json.dumps(got,sort_keys=True,indent=2)+'\n').encode('utf-8')
+            require(hashlib.sha256(inventory_bytes).hexdigest()==m['inventory_sha256'],'certified inventory digest mismatch')
             if 'site_sha256' in m:
                 require(got==m['site_sha256'],'certified site mismatch')
             else:
-                require(not m.get('release_ready'),'missing certified inventory')
+                require(bool(m.get('inventory_sha256')),'missing certified inventory')
             out=R/'build/rum-reconstruction'
             require(not (R/'build').is_symlink() and not out.is_symlink(),'unsafe output')
-            out.mkdir(parents=True,exist_ok=True)
+            if not check:out.mkdir(parents=True,exist_ok=True)
+            else:require(out.is_dir(),'candidate missing; reconstruct first')
             if registry:
                 source=b/'data/registro_maestro.json'
                 dest=out/'registro_maestro.json'
                 if dest.exists():require(digest(dest)==digest(source),'registry divergent')
                 elif not check:shutil.copyfile(source,dest)
+                else:raise RuntimeError('registry missing')
             else:
                 dest=out/'site'
                 if dest.exists():require(inventory(dest)==got,'candidate divergent')
                 elif not check:shutil.copytree(b/'site',dest)
-            (out/'inventory.json').write_text(json.dumps(got,sort_keys=True,indent=2)+'\n')
+                else:raise RuntimeError('site missing')
+            ip=out/'inventory.json'
+            if ip.exists() or ip.is_symlink():require(digest(ip)==m['inventory_sha256'],'local inventory divergent')
+            elif not check:ip.write_bytes(inventory_bytes)
+            else:raise RuntimeError('inventory missing')
             print('RUM RECONSTRUCTION OK',len(got),len(meta),'registry' if registry else 'site')
         finally:run('git','worktree','remove','--force',str(w))
 if __name__=='__main__':
