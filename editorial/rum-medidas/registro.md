@@ -67,3 +67,7 @@ Aprobación expresa del inventario y selección B2, C1/C2/C3, D1, K0, Q0, F1, S1
 ## RUM-04c — Corrección de adquisición C2 (2026-12-11)
 
 Ejecución 48753730737 fallida: API Met devuelve JSON sin objectNumber. Se sustituye por fotografía original donada por Met a Commons, CC0, mismo inventario 15.3.1128, 4000×2250, 314774 bytes, SHA-1 publicado c50abc7c4ab58a763a53e2416edde532e79d6b82. El generador exige coincidencia antes de optimizar. B1/P2 siguen excluidos. Control pendiente.
+
+## RUM-04c — Integración verificada (2026-12-11)
+
+48754308543 satisfactoria: C2 descargada con checksum original coincidente, WebP 1400×788, 11022 bytes; 8 figuras, 6 fichas ilustradas, 2 sin figura, 24 combinaciones de navegador. Artefacto 16503689769. SHA-256 local de todos los recursos fijado en manifiesto y generador. RUM-04d abierta, control adicional pendiente; copia WebP aún en artefacto, no en blob permanente. B1/P2 excluidos. Sin publicación.

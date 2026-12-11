@@ -35,6 +35,7 @@ for rec in M['recursos']:
     elif 'origen' in rec:shutil.copyfile(R/rec['origen'],p)
     else:assert sha(p)==sha(R/'docs'/rec['archivo'])
     assert p.is_file()
+    if rec.get('sha256_local'):assert sha(p)==rec['sha256_local'],('resource hash',rec['id'])
     rec.update({'sha256_local':sha(p),'bytes_local':p.stat().st_size})
     report.append(rec)
 # Full approved academic text, with legacy returns/bibliography as provisional supplements.
