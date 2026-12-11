@@ -23,3 +23,7 @@ Aprobación expresa RUM-02.1–5. Se prepara candidato aislado sobre RUM-01; se 
 ## RUM-03a — Propuestas académicas (2026-12-11)
 
 Codo, Seá y Siclo cotejados con BES y análisis hebreo, BDB, Stone (2014), tabla ABS y ficha editorial Kletter (1998). Mantener equivalencias aproximadas; Gn 24:22 beqaʿ y diez de oro, no sustantivo siclo; Gn 20:16 candidato contextual. Cinco propuestas con cuerpos candidatos completos pendientes de aprobación. Sin integración ni publicación.
+
+## RUM-03a — Precisión editorial y propuesta de Beka (2026-12-11)
+
+El editor indica que los subtítulos no deben contener grafía hebrea. Se ratifica transliteración latina exclusiva en índice, ficha y modal; grafía original reservada a Etimología. Se añade RUM-03a.6 como propuesta de alta de Beka, no autorizada aún; lema autónomo, Gn 24:22 y Ex 38:26, relación Siclo, evidencia arqueológica posterior. Sin cambio de alcance ni publicación hasta aprobación.
