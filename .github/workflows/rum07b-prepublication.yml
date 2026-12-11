@@ -1,0 +1,36 @@
+name: RUM-07b prepublication
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - '.github/workflows/rum07b-prepublication.yml'
+      - 'scripts/check_rum07b.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  preflight:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Confirm Pages source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}'
+      - run: python scripts/check_rum07b.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum07b-prepublication
+          path: build/rum07b/
