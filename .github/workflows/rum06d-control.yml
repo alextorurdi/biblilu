@@ -1,0 +1,31 @@
+name: RUM-06d regression and browser
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - 'scripts/check_rum06d.py'
+      - '.github/workflows/rum06d-control.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0 playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_rum06d.py
+      - run: python scripts/check_rum06b_browser.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rum06d-regression
+          path: |
+            build/rum06b/*.json
+            build/rum06b/*.png
