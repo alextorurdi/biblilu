@@ -1,0 +1,29 @@
+name: HOM-06d responsive visual audit
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom06d-visual.yml'
+      - 'scripts/check_hom06d_visual.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual:
+    if: github.ref == 'refs/heads/revision-hom-menciones'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_hom06d_visual.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom06d-visual
+          path: build/hom06d/visual/
