@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a graphics preview from approved RUM-03 text and RUM-02 site.
 RUM-05 will reconcile biblical links, bibliography and related entries."""
-import hashlib,json,shutil,subprocess,sys,io,urllib.request
+import hashlib,json,shutil,subprocess,sys
 from pathlib import Path
 from bs4 import BeautifulSoup
 import markdown
@@ -17,22 +17,16 @@ if O.exists():shutil.rmtree(O)
 shutil.copytree(B,O)
 out=O/'assets/rum04-medidas';out.mkdir()
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def get(url):
-    req=urllib.request.Request(url,headers={'User-Agent':'BIBLILU editorial project (Open Access)'})
-    with urllib.request.urlopen(req,timeout=30) as resp:return resp.read(),resp.geturl()
 report=[]
 for rec in M['recursos']:
     rec=dict(rec); p=O/rec['archivo']
+    if 'origen' in rec:shutil.copyfile(R/rec['origen'],p)
     if rec['id']=='C2':
-        # Museum-donated Commons file: CC0 verified against the file page and Met accession.
-        image,final=get(rec['imagen_fuente'])
-        assert hashlib.sha1(image).hexdigest()==rec['sha1_original_esperado'],'unexpected original checksum'
-        assert len(image)==rec['bytes_original_esperados'],'unexpected original length'
-        im=Image.open(io.BytesIO(image));im.load();orig_size=im.size
-        assert list(orig_size)==rec['dimensiones_original_esperadas']
-        im.thumbnail((1400,1400));im.convert('RGB').save(p,'WEBP',quality=90)
-        rec.update({'estado':'descargado_verificado','url_final':final,'sha1_original':hashlib.sha1(image).hexdigest(),'sha256_original':hashlib.sha256(image).hexdigest(),'dimensiones_original':orig_size,'dimensiones_local':im.size})
-    elif 'origen' in rec:shutil.copyfile(R/rec['origen'],p)
+        assert rec['estado']=='archivado_localmente'
+        with Image.open(p) as im:
+            im.load()
+            assert im.format=='WEBP' and list(im.size)==rec['dimensiones_local']
+    elif 'origen' in rec:assert sha(p)==sha(R/rec['origen'])
     else:assert sha(p)==sha(R/'docs'/rec['archivo'])
     assert p.is_file()
     if rec.get('sha256_local'):assert sha(p)==rec['sha256_local'],('resource hash',rec['id'])

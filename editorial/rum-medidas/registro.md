@@ -75,3 +75,7 @@ Ejecución 48753730737 fallida: API Met devuelve JSON sin objectNumber. Se susti
 ## RUM-04d — Reproducibilidad (2026-12-11)
 
 Segunda ejecución 48754658804 satisfactoria con los ocho SHA-256 fijados, 24 controles navegador; artefacto 16506680072. Se prepara archivo permanente de la fotografía WebP directamente del artefacto validado mediante workflow restringido a rama de revisión, con hash exacto antes de commit. Cierre RUM-04d pendiente de este control y revisión gráfica final.
+
+## RUM-04d — Archivo local y control final (2026-12-11)
+
+48755284872 success, job 149881030999, commit 105851d: fotografía WebP archivada con SHA-256 certificado. El generador pasa a copiar exclusivamente recursos locales y verificar su integridad. Se amplían pruebas de navegador: geometría SVG, cajas de figura, pies y respuesta HTTP local. Cierre pendiente de la nueva ejecución; inspección manual de capturas no certificada.
