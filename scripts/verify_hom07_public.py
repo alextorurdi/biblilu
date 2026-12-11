@@ -7,22 +7,56 @@ from urllib.request import Request,urlopen
 import stage_genesis_hom as hom
 R=Path(__file__).resolve().parents[1]
 E=R/'editorial/hom-menciones'
-m,_,expected=hom.load()
-hom.compare(hom.inventory(R/'docs'),expected)
-assert hashlib.sha256(hom.git('-c','core.quotePath=true','diff','--binary','--full-index','--no-ext-diff','--no-renames',m['base_publica'],m['candidato'],'--','docs')).hexdigest()==m['sha256_patch']
 parser=argparse.ArgumentParser()
 parser.add_argument('--preflight',action='store_true')
 args=parser.parse_args()
-paths={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in expected if p!='docs/.nojekyll'}
-assert paths and len(expected)==996
-if args.preflight:
-    assert not m['publicacion_autorizada']
-    print('HOM PUBLIC PREFLIGHT OK',len(paths),'HTTP resources; no public requests')
-    raise SystemExit(0)
-auth=json.loads((E/'hom07-autorizacion.json').read_text())
-assert m['publicacion_autorizada'] is True and auth['publicacion_autorizada'] is True
-assert auth['candidato']==m['candidato'] and auth['sha256_patch']==m['sha256_patch']
-assert not hom.git('diff',m['candidato'],'HEAD','--','docs')
+rum_manifest=R/'editorial/rum-medidas/rum06-reconstruction.json'
+rum=json.loads(rum_manifest.read_text()) if rum_manifest.exists() else {}
+if not args.preflight and rum.get('release_ready') is True:
+    # HOM remains an immutable historical checkpoint; validate its snapshot
+    # and compare the current site against only the authorized successor delta.
+    m=json.loads(hom.M.read_text())
+    auth=json.loads((E/'hom07-autorizacion.json').read_text())
+    assert m['publicacion_autorizada'] is True and auth['publicacion_autorizada'] is True
+    assert auth['candidato']==m['candidato'] and auth['sha256_patch']==m['sha256_patch']
+    expected=hom.tree(m['candidato'],'docs')
+    hom.compare(expected,m['inventario_docs'])
+    assert hashlib.sha256(hom.git('-c','core.quotePath=true','diff','--binary','--full-index','--no-ext-diff','--no-renames',m['base_publica'],m['candidato'],'--','docs')).hexdigest()==m['sha256_patch']
+    a=json.loads((R/'editorial/rum-medidas/rum07-autorizacion.json').read_text())
+    assert a['publicacion_autorizada'] is True and a['authorization_text']==rum['publication_authorization']
+    assert a['inventory_sha256']==rum['inventory_sha256'] and a['snapshot']==rum['snapshot']
+    hom.compare(hom.tree(rum['base_publica'],'docs'),expected)
+    current=hom.inventory(R/'docs')
+    changed={k for k in expected if expected[k]!=current.get(k)}
+    added=set(current)-set(expected)
+    allowed={'docs/'+p for p in ['index.html','apendices/index.html','assets/style.css','assets/entries.json','apendices/medidas/index.html','bibliografia/index.html','apendices/objetos/aretes/index.html','genesis/24/index.html','genesis/27-41/index.html']}
+    allowed|={'docs/apendices/medidas/'+k+'/index.html' for k in ['codo','diezmo','kibra','qesita','quinto','sea','siclo']}
+    assert changed==allowed and set(expected)<=set(current) and len(added)==8
+    assert added=={'docs/apendices/medidas/beka/index.html'}|{'docs/assets/rum04-medidas/'+k for k in ['beka.svg','codo.svg','diezmo.svg','quinto.svg','sea.svg','siclo.svg','vara-met.webp']}
+    for path,digest in m['metadatos'].items():
+        assert hom.tree(m['candidato'],path)[path][1]==digest,path
+        if path not in rum['metadata_sha256']:assert hom.blob(R/path)==digest,path
+    for path,digest in rum['metadata_sha256'].items():assert hashlib.sha256((R/path).read_bytes()).hexdigest()==digest,path
+    full={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in current}
+    assert hashlib.sha256((json.dumps(full,sort_keys=True,indent=2)+'\n').encode()).hexdigest()==rum['inventory_sha256']
+    paths={p:h for p,h in full.items() if 'docs/'+p in expected and 'docs/'+p not in changed and p!='.nojekyll'}
+    sentinels=sorted(set(paths)&{p.removeprefix('docs/') for p in m['modificados']+m['nuevos']})
+    print('HOM SUCCESSOR REGRESSION OK',len(expected)-len(changed),'unchanged files; authorized RUM delta',len(changed),len(added),flush=True)
+else:
+    m,_,expected=hom.load()
+    hom.compare(hom.inventory(R/'docs'),expected)
+    assert hashlib.sha256(hom.git('-c','core.quotePath=true','diff','--binary','--full-index','--no-ext-diff','--no-renames',m['base_publica'],m['candidato'],'--','docs')).hexdigest()==m['sha256_patch']
+    paths={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in expected if p!='docs/.nojekyll'}
+    assert paths and len(expected)==996
+    if args.preflight:
+        assert not m['publicacion_autorizada']
+        print('HOM PUBLIC PREFLIGHT OK',len(paths),'HTTP resources; no public requests')
+        raise SystemExit(0)
+    auth=json.loads((E/'hom07-autorizacion.json').read_text())
+    assert m['publicacion_autorizada'] is True and auth['publicacion_autorizada'] is True
+    assert auth['candidato']==m['candidato'] and auth['sha256_patch']==m['sha256_patch']
+    assert not hom.git('diff',m['candidato'],'HEAD','--','docs')
+    sentinels=[p.removeprefix('docs/') for p in m['modificados']+m['nuevos']]
 base='https://alextorurdi.github.io/biblilu/'
 def probe(p):
     try:
@@ -33,7 +67,6 @@ def probe(p):
     except Exception as e:return {'path':p,'ok':False,'error':str(e)}
 def batch(items):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:return list(pool.map(probe,items))
-sentinels=[p.removeprefix('docs/') for p in m['modificados']+m['nuevos']]
 for i in range(24):
     rows=batch(sentinels)
     if all(r['ok'] for r in rows):break
