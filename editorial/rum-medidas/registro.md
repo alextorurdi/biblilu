@@ -103,3 +103,11 @@ Aprobación expresa RUM-05a.2a–e. Candidato bibliográfico de 338 registros (3
 ## RUM-05b — Cotejo de referencias (2026-12-11)
 
 {"fichas":8,"total_parejas":88,"genesis":30,"apoyo_extragenesis":58,"menciones_proyectadas":18,"contexto_genesis":11,"pendiente":1}. Expansión de referencias abreviadas por pareja ficha/versículo y distinción de menciones, contexto, candidato y apoyo extragenésico. Tres propuestas pendientes; HOM formal RUM-05c. Sin publicación.
+
+## RUM-05b — Cierre editorial (2026-12-11)
+
+Aprobación expresa RUM-05b.1–3. 88 parejas, 30 textos BES revalidados, 58 referencias extragenésicas con reservas preservadas.
+
+## RUM-05c — Cotejo HOM (2026-12-11)
+
+22 entrantes y 27 retornos cotejados, 16 E + 2 R, 12 C + 58 A. Gn20:16 C propuesto; Beka reasignar medio siclo, Diezmo añadir enlace Gn28:22. 23 entrantes y 18 retornos canónicos proyectados. Cuatro propuestas pendientes; sin integración.
