@@ -1,0 +1,103 @@
+{
+  "fase": "RL-01c.2",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "control": {
+    "registros_examinados": 107,
+    "menciones_registradas": 379,
+    "registros_con_menciones_sin_coincidencia_de_nombre_o_variantes": 7,
+    "pares": 8,
+    "observacion": "Búsqueda literal normalizada y cotejo de denominaciones en las referencias registradas; no es certificación semántica HOM. Rehoboot carece de menciones y no entra en los ocho pares."
+  },
+  "propuestas": [
+    {
+      "id": "RL-01c.2a",
+      "accion": "Normalizar títulos visibles a BES, conservar IDs y variantes históricas",
+      "cambios": [
+        [
+          "lugares/astarot-carnaim",
+          "Astarot-carnaim",
+          "Astarot Karnaim"
+        ],
+        [
+          "lugares/hazezontamar",
+          "Hazezontamar",
+          "Hazezon-tamar"
+        ],
+        [
+          "lugares/moriah",
+          "Moriah",
+          "Moria"
+        ],
+        [
+          "lugares/jehova-proveera",
+          "Jehová-proveerá",
+          "El Señor proveerá"
+        ],
+        [
+          "lugares/bet-el",
+          "Bet-el",
+          "Betel"
+        ],
+        [
+          "lugares/shur",
+          "Shur",
+          "Sur"
+        ],
+        [
+          "lugares/pozo-del-viviente-que-me-ve",
+          "Pozo del Viviente-que-me-ve",
+          "Beer-lahai-roi"
+        ],
+        [
+          "lugares/eufrates",
+          "Eúfrates",
+          "Éufrates"
+        ],
+        [
+          "lugares/hoba",
+          "Hobá",
+          "Hoba"
+        ],
+        [
+          "lugares/resen",
+          "Resén",
+          "Resen"
+        ],
+        [
+          "lugares/save-quiriataim",
+          "Save-quiriataim",
+          "Save Quiriataim"
+        ],
+        [
+          "lugares/zeboim",
+          "Zeboím",
+          "Zeboim"
+        ],
+        [
+          "lugares/rehobot-del-rio",
+          "Rehobot junto al Río",
+          "Rehobot junto al río"
+        ]
+      ],
+      "nota": "Rehobot junto al río conserva calificador de identidad, coma en texto BES no necesaria en título; alias literal con coma. Las denominaciones históricas pasan a variantes de búsqueda sin nuevas fichas."
+    },
+    {
+      "id": "RL-01c.2b",
+      "accion": "Proponer Tigris como denominación principal visible y Hidekel como remisión, por coherencia con BES; requiere modificar explícitamente la decisión previa de RL-01b. Alternativa: conservar Hidekel como principal y Tigris como remisión, excepción documentada a título BES. No ejecutar cambio sin aprobación.",
+      "evidencia": "Gn 2:14, enlace actual Tigris→lugares/hidekel; conservar ambos IDs y rutas."
+    },
+    {
+      "id": "RL-01c.2c",
+      "accion": "Conservar Rehoboot sin menciones propias; mantener ficha y agregar Rehobot-ir como variante histórica de búsqueda, no como topónimo de BES. Gn 10:11 dice amplias calles de Nínive; nota 70 actual no recupera referente independiente y nota 71 actual es de descendientes de Cam. Respetar decisión T de eliminar explicación en nota; no crear enlace ni nota. Revisar cuerpo en RL-03 y clasificación D/C en RL-05.",
+      "evidencia": "HTML de Gn 10:11 y notas 70/71; diagnóstico T4 histórico no representa estado final."
+    },
+    {
+      "id": "RL-01c.2d",
+      "accion": "Conservar variantes registradas (12 fichas, 19 valores) salvo normalizar redundancias de búsqueda. Añadir Cades a En-Mispat como alias de identidad, Padán a Padán-aram (Gn 48:7), Rehobot, junto al río a Rehobot junto al río; asociar otras remisiones de identidad como alias explícitos sin duplicar menciones; Cueva de Macpela no alias de identidad.",
+      "reserva": "Betel/Luz/El-Betel y Belén/Efrata conservan identificación contextual; Galaad regional frente al hito del pacto y variantes de Rehobot requieren RL-01c.4. No generalizar alias a otros pasajes o libros."
+    }
+  ],
+  "siguiente": "RL-01c.3",
+  "publicacion": false
+}
