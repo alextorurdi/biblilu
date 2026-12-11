@@ -1,0 +1,3848 @@
+{
+  "fase": "RL-01e",
+  "estado": "propuestas_pendientes",
+  "fecha": "2026-12-11",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "fuentes": [
+    "editorial/rl-lugares/rl01c5-candidato-consolidado.json",
+    "editorial/rl-lugares/rl01d-clasificacion-geografica.json",
+    "editorial/rl-lugares/rl01a-inventario.json",
+    "docs/apendices/lugares/index.html",
+    "docs/assets/mapas/catalogo.json",
+    "data/entries.json",
+    "docs/assets/entries.json",
+    "data/registro_maestro.json",
+    "docs/assets/app.js",
+    "docs/apendices/lugares/bela-2/index.html",
+    "docs/apendices/lugares/gerar-2/index.html",
+    "docs/apendices/lugares/tigris/index.html"
+  ],
+  "control": {
+    "filas_base": 107,
+    "filas_proyectadas": 106,
+    "ids_unicos": 106,
+    "fuente": 107,
+    "maestro": 107,
+    "modal": 107,
+    "busquedas_formas_correctas": true,
+    "iconos_base": 56,
+    "iconos_proyectados": 67,
+    "asociaciones_ids_base": 68,
+    "cambios_icono": 14,
+    "colisiones_exactas_normalizadas": [
+      {
+        "forma": "bela",
+        "ids": [
+          "lugares/bela",
+          "lugares/zoar"
+        ]
+      },
+      {
+        "forma": "cades",
+        "ids": [
+          "lugares/cades",
+          "lugares/en-mispat"
+        ]
+      },
+      {
+        "forma": "quiriat arba",
+        "ids": [
+          "lugares/hebron",
+          "lugares/quiriat-arba"
+        ]
+      }
+    ]
+  },
+  "criterio_busqueda": "Normalización real del filtro: NFD sin tildes y minúsculas, coincidencia substring. Variantes de espacios y guiones propuestas solo para este índice; no modificar app.js global. Coincidencias múltiples legítimas no redirigen automáticamente.",
+  "remisiones": [
+    {
+      "id": "lugares/bela",
+      "principal": "lugares/zoar",
+      "tipo": "identidad"
+    },
+    {
+      "id": "lugares/cades",
+      "principal": "lugares/en-mispat",
+      "tipo": "identidad"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "principal": "lugares/hebron",
+      "tipo": "identidad"
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "principal": "lugares/macpela",
+      "tipo": "especificidad",
+      "nota": "no sinonimia; rótulo Macpela compartido no ubica cueva exacta"
+    }
+  ],
+  "redirecciones": [
+    {
+      "origen": "lugares/bela-2",
+      "destino_actual": "lugares/bela",
+      "destino_propuesto": "lugares/bela",
+      "estado": "existente verificada; remisión visible a Zoar"
+    },
+    {
+      "origen": "lugares/gerar-2",
+      "destino_actual": "lugares/gerar",
+      "destino_propuesto": "lugares/gerar",
+      "estado": "existente verificada"
+    },
+    {
+      "origen": "lugares/tigris",
+      "destino_actual": "remision_html_a_hidekel",
+      "destino_propuesto": "lugares/hidekel",
+      "estado": "redirección técnica proyectada, preservar artículo Ríos del Edén en ficha principal"
+    }
+  ],
+  "mapa_tigris": {
+    "mapa": "familia",
+    "indice_rotulo": 14,
+    "entradas_actuales": [
+      "lugares/hidekel",
+      "lugares/tigris"
+    ],
+    "entradas_propuestas": [
+      "lugares/hidekel"
+    ]
+  },
+  "paran": {
+    "observacion": "Sin asociación propia en catálogo, HTML sin bloque de mapas, dos enlaces HTML a Gn 14:6; distinguir retorno de apoyo y mención canónica en RL-05. El-Parán conserva asociación guerra-2."
+  },
+  "propuestas": [
+    {
+      "id": "RL-01e.1",
+      "accion": "Adoptar candidato de 106 filas ordenadas por título español; sincronizar fuente, maestro, modal e índice en RL-06. Mantener títulos aprobados, subtítulos históricos explícitos, Macpela sin calificador de cueva."
+    },
+    {
+      "id": "RL-01e.2",
+      "accion": "Preservar todas las formas actuales de búsqueda, agregar variantes aprobadas y formas tipográficas locales, mantener resultados múltiples legítimos. Rehobot-ir: añadir Rehobot Ir y Rebohot-ir como variantes tipográficas; no resolver por alias global."
+    },
+    {
+      "id": "RL-01e.3",
+      "accion": "Mantener cuatro remisiones y las dos redirecciones históricas; transformar Tigris antigua en redirección a ID hidekel, sin cadena automática adicional; preservar artículo relacionado."
+    },
+    {
+      "id": "RL-01e.4",
+      "accion": "Corregir los 14 indicadores discrepantes: quitar Parán, añadir 13 con asociación directa; retirar fila Tigris antigua, conservar icono en ID hidekel y deduplicar rótulo familia. Indicador significa representación existente, no certeza de localización."
+    },
+    {
+      "id": "RL-01e.5",
+      "accion": "Diferir comprobaciones de geometrías, asociaciones de remisiones, contexto Encina de More y precisión a RL-04; enlaces de Parán a RL-05 y reconstrucción del índice y pruebas de navegador a RL-06."
+    }
+  ],
+  "registros": [
+    {
+      "id": "lugares/abel-mizraim",
+      "ruta": "abel-mizraim/index.html",
+      "titulo_actual": "Abel-mizraim (Atad)",
+      "titulo_propuesto": "Abel-mizraim (Atad)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Atad"
+      ],
+      "formas_busqueda": [
+        "Abel-mizraim (Atad)",
+        "Atad"
+      ],
+      "data_search_actual": "abel-mizraim (atad) abel-mizraim (atad) atad",
+      "data_search_propuesto": "abel-mizraim (atad) abel-mizraim (atad) atad Abel-mizraim (Atad) Atad Abel mizraim (Atad)",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/abel-mizraim",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 1
+    },
+    {
+      "id": "lugares/acad",
+      "ruta": "acad/index.html",
+      "titulo_actual": "Acad",
+      "titulo_propuesto": "Acad",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Acad"
+      ],
+      "data_search_actual": "acad acad  ",
+      "data_search_propuesto": "acad acad Acad",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Acad?",
+          "index": 15
+        }
+      ],
+      "principal": "lugares/acad",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 2
+    },
+    {
+      "id": "lugares/adma",
+      "ruta": "adma/index.html",
+      "titulo_actual": "Adma",
+      "titulo_propuesto": "Adma",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Adma"
+      ],
+      "data_search_actual": "adma adma  ",
+      "data_search_propuesto": "adma adma Adma",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?",
+          "index": 34
+        }
+      ],
+      "principal": "lugares/adma",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 3
+    },
+    {
+      "id": "lugares/adulam",
+      "ruta": "adulam/index.html",
+      "titulo_actual": "Adulam",
+      "titulo_propuesto": "Adulam",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Adulam"
+      ],
+      "data_search_actual": "adulam adulam",
+      "data_search_propuesto": "adulam adulam Adulam",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/adulam",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 4
+    },
+    {
+      "id": "lugares/alon-bacut",
+      "ruta": "alon-bacut/index.html",
+      "titulo_actual": "Alón-bacut",
+      "titulo_propuesto": "Alón-bacut",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Alón-bacut"
+      ],
+      "data_search_actual": "alón-bacut alón-bacut",
+      "data_search_propuesto": "alón-bacut alón-bacut Alón-bacut Alón bacut",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/alon-bacut",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 5
+    },
+    {
+      "id": "lugares/asiria",
+      "ruta": "asiria/index.html",
+      "titulo_actual": "Asiria",
+      "titulo_propuesto": "Asiria",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Asiria"
+      ],
+      "data_search_actual": "asiria asiria  ",
+      "data_search_propuesto": "asiria asiria Asiria",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Asur (Asiria)",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/asiria",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 6
+    },
+    {
+      "id": "lugares/astarot-carnaim",
+      "ruta": "astarot-carnaim/index.html",
+      "titulo_actual": "Astarot-carnaim",
+      "titulo_propuesto": "Astarot Karnaim",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Astarot-carnaim"
+      ],
+      "formas_busqueda": [
+        "Astarot Karnaim",
+        "Astarot-carnaim"
+      ],
+      "data_search_actual": "astarot-carnaim astarot-carnaim  ",
+      "data_search_propuesto": "astarot-carnaim astarot-carnaim Astarot Karnaim Astarot-carnaim Astarot carnaim",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Astarot Karnaim (?)",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/astarot-carnaim",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 7
+    },
+    {
+      "id": "lugares/avit",
+      "ruta": "avit/index.html",
+      "titulo_actual": "Avit",
+      "titulo_propuesto": "Avit",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Avit"
+      ],
+      "data_search_actual": "avit avit",
+      "data_search_propuesto": "avit avit Avit",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/avit",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 8
+    },
+    {
+      "id": "lugares/babel",
+      "ruta": "babel/index.html",
+      "titulo_actual": "Babel",
+      "titulo_propuesto": "Babel",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Babel"
+      ],
+      "data_search_actual": "babel babel  ",
+      "data_search_propuesto": "babel babel Babel",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Babel",
+          "index": 13
+        }
+      ],
+      "principal": "lugares/babel",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 9
+    },
+    {
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "ruta": "pozo-del-viviente-que-me-ve/index.html",
+      "titulo_actual": "Pozo del Viviente-que-me-ve (Beer-lajai-roi)",
+      "titulo_propuesto": "Beer-lahai-roi",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Beer-lahai-roi",
+        "Pozo del Viviente-que-me-ve",
+        "Beer-lajai-roi"
+      ],
+      "formas_busqueda": [
+        "Beer-lahai-roi",
+        "Pozo del Viviente-que-me-ve",
+        "Pozo del Viviente-que-me-ve (Beer-lajai-roi)",
+        "Beer-lajai-roi"
+      ],
+      "data_search_actual": "pozo del viviente-que-me-ve (beer-lajai-roi) pozo del viviente-que-me-ve   Beer-lahai-roi",
+      "data_search_propuesto": "pozo del viviente-que-me-ve (beer-lajai-roi) pozo del viviente-que-me-ve   Beer-lahai-roi Beer-lahai-roi Pozo del Viviente-que-me-ve Pozo del Viviente-que-me-ve (Beer-lajai-roi) Beer-lajai-roi Beer lahai roi Pozo del Viviente que me ve Pozo del Viviente que me ve (Beer lajai roi) Beer lajai roi",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/pozo-del-viviente-que-me-ve",
+      "tipo": "pozo",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 10
+    },
+    {
+      "id": "lugares/beerseba",
+      "ruta": "beerseba/index.html",
+      "titulo_actual": "Beerseba",
+      "titulo_propuesto": "Beerseba",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Beerseba"
+      ],
+      "data_search_actual": "beerseba beerseba  ",
+      "data_search_propuesto": "beerseba beerseba Beerseba",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Beerseba*",
+          "index": 10
+        },
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Beerseba",
+          "index": 2
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Beerseba",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/beerseba",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 11
+    },
+    {
+      "id": "lugares/bela",
+      "ruta": "bela/index.html",
+      "titulo_actual": "Bela",
+      "titulo_propuesto": "Bela",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Bela"
+      ],
+      "data_search_actual": "bela bela  ",
+      "data_search_propuesto": "bela bela Bela",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/zoar",
+      "tipo": "remision_identidad",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 12
+    },
+    {
+      "id": "lugares/belen",
+      "ruta": "belen/index.html",
+      "titulo_actual": "Belén (Efrata)",
+      "titulo_propuesto": "Belén (Efrata)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Belén",
+        "Efrata",
+        "Efratá"
+      ],
+      "formas_busqueda": [
+        "Belén (Efrata)",
+        "Belén",
+        "Efrata",
+        "Efratá"
+      ],
+      "data_search_actual": "belén (efrata) belén (efrata) belén efrata efratá",
+      "data_search_propuesto": "belén (efrata) belén (efrata) belén efrata efratá Belén (Efrata) Belén Efrata Efratá",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Efrata / Belén",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/belen",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 13
+    },
+    {
+      "id": "lugares/bered",
+      "ruta": "bered/index.html",
+      "titulo_actual": "Bered",
+      "titulo_propuesto": "Bered",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Bered"
+      ],
+      "data_search_actual": "bered bered  ",
+      "data_search_propuesto": "bered bered Bered",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/bered",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 14
+    },
+    {
+      "id": "lugares/bet-el",
+      "ruta": "bet-el/index.html",
+      "titulo_actual": "Bet-el",
+      "titulo_propuesto": "Betel",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Betel",
+        "El-Betel",
+        "Luz",
+        "Bet-el"
+      ],
+      "formas_busqueda": [
+        "Betel",
+        "Bet-el",
+        "El-Betel",
+        "Luz"
+      ],
+      "data_search_actual": "bet-el bet-el   Betel Luz El-Betel",
+      "data_search_propuesto": "bet-el bet-el   Betel Luz El-Betel Betel Bet-el El-Betel Luz Bet el El Betel",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Betel",
+          "index": 3
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Betel",
+          "index": 2
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Betel",
+          "index": 1
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Betel",
+          "index": 1
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Betel",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/bet-el",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 15
+    },
+    {
+      "id": "lugares/bosra",
+      "ruta": "bosra/index.html",
+      "titulo_actual": "Bosra",
+      "titulo_propuesto": "Bosra",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Bosra"
+      ],
+      "data_search_actual": "bosra bosra",
+      "data_search_propuesto": "bosra bosra Bosra",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/bosra",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 16
+    },
+    {
+      "id": "lugares/cades",
+      "ruta": "cades/index.html",
+      "titulo_actual": "Cades",
+      "titulo_propuesto": "Cades",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Cades"
+      ],
+      "data_search_actual": "cades cades  ",
+      "data_search_propuesto": "cades cades Cades",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades",
+          "index": 6
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/en-mispat",
+      "tipo": "remision_identidad",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 17
+    },
+    {
+      "id": "lugares/cala",
+      "ruta": "cala/index.html",
+      "titulo_actual": "Cala",
+      "titulo_propuesto": "Cala",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Cala"
+      ],
+      "data_search_actual": "cala cala  ",
+      "data_search_propuesto": "cala cala Cala",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Cala",
+          "index": 17
+        }
+      ],
+      "principal": "lugares/cala",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 18
+    },
+    {
+      "id": "lugares/calne",
+      "ruta": "calne/index.html",
+      "titulo_actual": "Calne",
+      "titulo_propuesto": "Calne",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Calne"
+      ],
+      "data_search_actual": "calne calne  ",
+      "data_search_propuesto": "calne calne Calne",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/calne",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 19
+    },
+    {
+      "id": "lugares/canaan",
+      "ruta": "canaan/index.html",
+      "titulo_actual": "Canaán",
+      "titulo_propuesto": "Canaán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Canaán"
+      ],
+      "data_search_actual": "canaán canaán  ",
+      "data_search_propuesto": "canaán canaán Canaán",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Canaán",
+          "index": 10
+        },
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Canaán",
+          "index": 5
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "CANAÁN",
+          "index": 1
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "CANAÁN",
+          "index": 3
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "CANAÁN",
+          "index": 2
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "CANAÁN",
+          "index": 3
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Sur de Canaán",
+          "index": 7
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "CANAÁN",
+          "index": 9
+        },
+        {
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Canaán",
+          "index": 0
+        },
+        {
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Canaán",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/canaan",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 20
+    },
+    {
+      "id": "lugares/ciudad-de-nacor",
+      "ruta": "ciudad-de-nacor/index.html",
+      "titulo_actual": "Ciudad de Nacor",
+      "titulo_propuesto": "Ciudad de Nacor",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Ciudad de Nacor"
+      ],
+      "data_search_actual": "ciudad de nacor ciudad de nacor  ",
+      "data_search_propuesto": "ciudad de nacor ciudad de nacor Ciudad de Nacor",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Ciudad de Nacor (?)",
+          "index": 4
+        }
+      ],
+      "principal": "lugares/ciudad-de-nacor",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 21
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "ruta": "cueva-de-macpela/index.html",
+      "titulo_actual": "Cueva de Macpela",
+      "titulo_propuesto": "Cueva de Macpela",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Cueva de Macpela"
+      ],
+      "data_search_actual": "cueva de macpela cueva de macpela  ",
+      "data_search_propuesto": "cueva de macpela cueva de macpela Cueva de Macpela",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela",
+          "index": 8
+        }
+      ],
+      "principal": "lugares/macpela",
+      "tipo": "remision_especificidad",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 22
+    },
+    {
+      "id": "lugares/cus",
+      "ruta": "cus/index.html",
+      "titulo_actual": "Cus",
+      "titulo_propuesto": "Cus",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Cus"
+      ],
+      "data_search_actual": "cus cus  ",
+      "data_search_propuesto": "cus cus Cus",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/cus",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 23
+    },
+    {
+      "id": "lugares/damasco",
+      "ruta": "damasco/index.html",
+      "titulo_actual": "Damasco",
+      "titulo_propuesto": "Damasco",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Damasco"
+      ],
+      "data_search_actual": "damasco damasco  ",
+      "data_search_propuesto": "damasco damasco Damasco",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Damasco",
+          "index": 4
+        }
+      ],
+      "principal": "lugares/damasco",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 24
+    },
+    {
+      "id": "lugares/dan",
+      "ruta": "dan/index.html",
+      "titulo_actual": "Dan",
+      "titulo_propuesto": "Dan",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Dan"
+      ],
+      "data_search_actual": "dan dan  ",
+      "data_search_propuesto": "dan dan Dan",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Dan",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/dan",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 25
+    },
+    {
+      "id": "lugares/dinaba",
+      "ruta": "dinaba/index.html",
+      "titulo_actual": "Dinaba",
+      "titulo_propuesto": "Dinaba",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Dinaba"
+      ],
+      "data_search_actual": "dinaba dinaba",
+      "data_search_propuesto": "dinaba dinaba Dinaba",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/dinaba",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 26
+    },
+    {
+      "id": "lugares/dotan",
+      "ruta": "dotan/index.html",
+      "titulo_actual": "Dotán",
+      "titulo_propuesto": "Dotán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Dotán"
+      ],
+      "data_search_actual": "dotán dotán",
+      "data_search_propuesto": "dotán dotán Dotán",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Dotán",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/dotan",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 27
+    },
+    {
+      "id": "lugares/eden",
+      "ruta": "eden/index.html",
+      "titulo_actual": "Edén",
+      "titulo_propuesto": "Edén",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Edén"
+      ],
+      "data_search_actual": "edén edén  ",
+      "data_search_propuesto": "edén edén Edén",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/eden",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 28
+    },
+    {
+      "id": "lugares/edom",
+      "ruta": "edom/index.html",
+      "titulo_actual": "Edom (territorio)",
+      "titulo_propuesto": "Edom (territorio)",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Edom (territorio)"
+      ],
+      "data_search_actual": "edom (territorio) edom (territorio)",
+      "data_search_propuesto": "edom (territorio) edom (territorio) Edom (territorio)",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Edom",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/edom",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 29
+    },
+    {
+      "id": "lugares/egipto",
+      "ruta": "egipto/index.html",
+      "titulo_actual": "Egipto",
+      "titulo_propuesto": "Egipto",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Egipto"
+      ],
+      "data_search_actual": "egipto egipto  ",
+      "data_search_propuesto": "egipto egipto Egipto",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Mizraim (Egipto)",
+          "index": 1
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Egipto",
+          "index": 4
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "EGIPTO",
+          "index": 3
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "EGIPTO",
+          "index": 7
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "EGIPTO",
+          "index": 5
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Egipto",
+          "index": 3
+        },
+        {
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Egipto",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/egipto",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 30
+    },
+    {
+      "id": "lugares/jehova-proveera",
+      "ruta": "jehova-proveera/index.html",
+      "titulo_actual": "Jehová-proveerá (Yahweh Yir’eh)",
+      "titulo_propuesto": "El Señor proveerá",
+      "subtitulo_propuesto": "Yahweh Yir’eh",
+      "variantes": [
+        "Jehová-proveerá",
+        "Yahweh Yir’eh"
+      ],
+      "formas_busqueda": [
+        "El Señor proveerá",
+        "Yahweh Yir’eh",
+        "Jehová-proveerá",
+        "Jehová-proveerá (Yahweh Yir’eh)"
+      ],
+      "data_search_actual": "jehová-proveerá (yahweh yir’eh) jehová-proveerá  ",
+      "data_search_propuesto": "jehová-proveerá (yahweh yir’eh) jehová-proveerá El Señor proveerá Yahweh Yir’eh Jehová-proveerá Jehová-proveerá (Yahweh Yir’eh) Jehová proveerá Jehová proveerá (Yahweh Yir’eh)",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/jehova-proveera",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 31
+    },
+    {
+      "id": "lugares/el-paran",
+      "ruta": "el-paran/index.html",
+      "titulo_actual": "El-Parán",
+      "titulo_propuesto": "El-Parán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "El-Parán"
+      ],
+      "data_search_actual": "El-Parán Lugar situado junto al desierto de Parán, mencionado como el extremo meridional de la campaña militar de Quedorlaomer y sus aliados.\n\n### Hechos bíblicos\n\nLos reyes aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6).\n\n### Ubicación\n\nTradicionalmente identificado con la antigua ciudad de Elat, situada en el extremo septentrional del golfo de Áqaba (Brown et al., 1906; Ryle, 1921). Alternativamente, Elitzur ha propuesto su identificación con la llanura del Arabá, que delimita por el oeste la región montañosa de Seir. Su ubicación exacta permanece incierta.\n\n### Etimología\n\nDel hebreo אֵיל פָּארָן (*ʾêl pāʾrān*), generalmente interpretado como «terebinto de Parán», aunque también se ha propuesto el significado de «llanura de Parán», en consonancia con la tradición de los tárgumes arameos.\n\nVer también [[lugares/paran|Parán]].\n\n### Referencias\n\nGn 14:6.",
+      "data_search_propuesto": "El-Parán Lugar situado junto al desierto de Parán, mencionado como el extremo meridional de la campaña militar de Quedorlaomer y sus aliados.\n\n### Hechos bíblicos\n\nLos reyes aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6).\n\n### Ubicación\n\nTradicionalmente identificado con la antigua ciudad de Elat, situada en el extremo septentrional del golfo de Áqaba (Brown et al., 1906; Ryle, 1921). Alternativamente, Elitzur ha propuesto su identificación con la llanura del Arabá, que delimita por el oeste la región montañosa de Seir. Su ubicación exacta permanece incierta.\n\n### Etimología\n\nDel hebreo אֵיל פָּארָן (*ʾêl pāʾrān*), generalmente interpretado como «terebinto de Parán», aunque también se ha propuesto el significado de «llanura de Parán», en consonancia con la tradición de los tárgumes arameos.\n\nVer también [[lugares/paran|Parán]].\n\n### Referencias\n\nGn 14:6. El-Parán El Parán",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "El-Parán (?)",
+          "index": 5
+        }
+      ],
+      "principal": "lugares/el-paran",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 32
+    },
+    {
+      "id": "lugares/elam",
+      "ruta": "elam/index.html",
+      "titulo_actual": "Elam",
+      "titulo_propuesto": "Elam",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Elam"
+      ],
+      "data_search_actual": "elam elam  ",
+      "data_search_propuesto": "elam elam Elam",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Elam",
+          "index": 2
+        },
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elam",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/elam",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 33
+    },
+    {
+      "id": "lugares/elasar",
+      "ruta": "elasar/index.html",
+      "titulo_actual": "Elasar",
+      "titulo_propuesto": "Elasar",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Elasar"
+      ],
+      "data_search_actual": "elasar elasar  ",
+      "data_search_propuesto": "elasar elasar Elasar",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elasar (?)",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/elasar",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 34
+    },
+    {
+      "id": "lugares/en-mispat",
+      "ruta": "en-mispat/index.html",
+      "titulo_actual": "En-Mispat",
+      "titulo_propuesto": "En-Mispat",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Cades"
+      ],
+      "formas_busqueda": [
+        "En-Mispat",
+        "Cades"
+      ],
+      "data_search_actual": "en-mispat en-mispat  ",
+      "data_search_propuesto": "en-mispat en-mispat En-Mispat Cades En Mispat",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades",
+          "index": 6
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/en-mispat",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 35
+    },
+    {
+      "id": "lugares/enaim",
+      "ruta": "enaim/index.html",
+      "titulo_actual": "Enaim",
+      "titulo_propuesto": "Enaim",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Enaim"
+      ],
+      "data_search_actual": "enaim enaim",
+      "data_search_propuesto": "enaim enaim Enaim",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/enaim",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 36
+    },
+    {
+      "id": "lugares/encina-de-more",
+      "ruta": "encina-de-more/index.html",
+      "titulo_actual": "Encina de More",
+      "titulo_propuesto": "Encina de More",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Encina de More"
+      ],
+      "data_search_actual": "Encina de More Lugar señalado por un gran árbol en las proximidades de Siquem.\n\n### Hechos bíblicos\n\nAbram llegó a Siquem, junto a la encina de More, donde el Señor le prometió la tierra para su descendencia y Abram edificó un altar (Gn 12:6-7).\n\n### Ubicación\n\nEn las inmediaciones de [[lugares/siquem|Siquem]]. La ubicación precisa del árbol es desconocida. No debe identificarse automáticamente con el collado de More (Jue 7:1).\n\n### Etimología\n\nDel hebreo אֵלוֹן מוֹרֶה (*ʾēlôn môreh*), expresión que puede entenderse como «gran árbol de More». El segundo elemento se ha relacionado con la raíz hebrea yrh, que expresa la idea de enseñar o indicar; su sentido toponímico exacto es incierto.\n\nVer también [[animales/encina|Encina]].\n\n### Referencias\n\nGn 12:6-7.",
+      "data_search_propuesto": "Encina de More Lugar señalado por un gran árbol en las proximidades de Siquem.\n\n### Hechos bíblicos\n\nAbram llegó a Siquem, junto a la encina de More, donde el Señor le prometió la tierra para su descendencia y Abram edificó un altar (Gn 12:6-7).\n\n### Ubicación\n\nEn las inmediaciones de [[lugares/siquem|Siquem]]. La ubicación precisa del árbol es desconocida. No debe identificarse automáticamente con el collado de More (Jue 7:1).\n\n### Etimología\n\nDel hebreo אֵלוֹן מוֹרֶה (*ʾēlôn môreh*), expresión que puede entenderse como «gran árbol de More». El segundo elemento se ha relacionado con la raíz hebrea yrh, que expresa la idea de enseñar o indicar; su sentido toponímico exacto es incierto.\n\nVer también [[animales/encina|Encina]].\n\n### Referencias\n\nGn 12:6-7. Encina de More",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/encina-de-more",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 37
+    },
+    {
+      "id": "lugares/enoc",
+      "ruta": "enoc/index.html",
+      "titulo_actual": "Enoc",
+      "titulo_propuesto": "Enoc",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Enoc"
+      ],
+      "data_search_actual": "enoc enoc  ",
+      "data_search_propuesto": "enoc enoc Enoc",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/enoc",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 38
+    },
+    {
+      "id": "lugares/erec",
+      "ruta": "erec/index.html",
+      "titulo_actual": "Erec",
+      "titulo_propuesto": "Erec",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Erec"
+      ],
+      "data_search_actual": "erec erec  ",
+      "data_search_propuesto": "erec erec Erec",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Erec",
+          "index": 14
+        }
+      ],
+      "principal": "lugares/erec",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 39
+    },
+    {
+      "id": "lugares/esec",
+      "ruta": "esec/index.html",
+      "titulo_actual": "Esec (pozo)",
+      "titulo_propuesto": "Esec (pozo)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Pozo de Esec"
+      ],
+      "formas_busqueda": [
+        "Esec (pozo)",
+        "Pozo de Esec"
+      ],
+      "data_search_actual": "esec (pozo) esec (pozo) pozo de esec",
+      "data_search_propuesto": "esec (pozo) esec (pozo) pozo de esec Esec (pozo) Pozo de Esec",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/esec",
+      "tipo": "pozo",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 40
+    },
+    {
+      "id": "lugares/eufrates",
+      "ruta": "eufrates/index.html",
+      "titulo_actual": "Eúfrates",
+      "titulo_propuesto": "Éufrates",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Eúfrates"
+      ],
+      "formas_busqueda": [
+        "Éufrates",
+        "Eúfrates"
+      ],
+      "data_search_actual": "eúfrates eúfrates  ",
+      "data_search_propuesto": "eúfrates eúfrates Éufrates Eúfrates",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Éufrates",
+          "index": 6
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Éufrates",
+          "index": 13
+        }
+      ],
+      "principal": "lugares/eufrates",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 41
+    },
+    {
+      "id": "lugares/galaad",
+      "ruta": "galaad/index.html",
+      "titulo_actual": "Galaad (región)",
+      "titulo_propuesto": "Galaad (región)",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Galaad (región)"
+      ],
+      "data_search_actual": "galaad (región) galaad (región)",
+      "data_search_propuesto": "galaad (región) galaad (región) Galaad (región)",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Galaad",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/galaad",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 42
+    },
+    {
+      "id": "lugares/gaza",
+      "ruta": "gaza/index.html",
+      "titulo_actual": "Gaza",
+      "titulo_propuesto": "Gaza",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Gaza"
+      ],
+      "data_search_actual": "gaza gaza  ",
+      "data_search_propuesto": "gaza gaza Gaza",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gaza",
+          "index": 31
+        }
+      ],
+      "principal": "lugares/gaza",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 43
+    },
+    {
+      "id": "lugares/gerar",
+      "ruta": "gerar/index.html",
+      "titulo_actual": "Gerar",
+      "titulo_propuesto": "Gerar",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Gerar"
+      ],
+      "data_search_actual": "gerar gerar  ",
+      "data_search_propuesto": "gerar gerar Gerar",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gerar?",
+          "index": 32
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Gerar*",
+          "index": 9
+        },
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Gerar",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/gerar",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 44
+    },
+    {
+      "id": "lugares/gihon",
+      "ruta": "gihon/index.html",
+      "titulo_actual": "Gihón",
+      "titulo_propuesto": "Gihón",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Gihón"
+      ],
+      "data_search_actual": "gihón gihón  ",
+      "data_search_propuesto": "gihón gihón Gihón",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/gihon",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 45
+    },
+    {
+      "id": "lugares/goim",
+      "ruta": "goim/index.html",
+      "titulo_actual": "Goim",
+      "titulo_propuesto": "Goim",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Goim"
+      ],
+      "data_search_actual": "goim goim  ",
+      "data_search_propuesto": "goim goim Goim",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Goim (?)",
+          "index": 4
+        }
+      ],
+      "principal": "lugares/goim",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 46
+    },
+    {
+      "id": "lugares/gomorra",
+      "ruta": "gomorra/index.html",
+      "titulo_actual": "Gomorra",
+      "titulo_propuesto": "Gomorra",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Gomorra"
+      ],
+      "data_search_actual": "gomorra gomorra  ",
+      "data_search_propuesto": "gomorra gomorra Gomorra",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?",
+          "index": 33
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra",
+          "index": 8
+        }
+      ],
+      "principal": "lugares/gomorra",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 47
+    },
+    {
+      "id": "lugares/gosen",
+      "ruta": "gosen/index.html",
+      "titulo_actual": "Gosén",
+      "titulo_propuesto": "Gosén",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Gosén"
+      ],
+      "data_search_actual": "gosén gosén",
+      "data_search_propuesto": "gosén gosén Gosén",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Gosén",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/gosen",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 48
+    },
+    {
+      "id": "lugares/hai",
+      "ruta": "hai/index.html",
+      "titulo_actual": "Hai",
+      "titulo_propuesto": "Hai",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Hai"
+      ],
+      "data_search_actual": "hai hai  ",
+      "data_search_propuesto": "hai hai Hai",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/hai",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 49
+    },
+    {
+      "id": "lugares/ham",
+      "ruta": "ham/index.html",
+      "titulo_actual": "Ham",
+      "titulo_propuesto": "Ham",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Ham"
+      ],
+      "data_search_actual": "ham ham  ",
+      "data_search_propuesto": "ham ham Ham",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Ham (?)",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/ham",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 50
+    },
+    {
+      "id": "lugares/haran",
+      "ruta": "haran/index.html",
+      "titulo_actual": "Harán",
+      "titulo_propuesto": "Harán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Harán"
+      ],
+      "data_search_actual": "harán harán  ",
+      "data_search_propuesto": "harán harán Harán",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Harán",
+          "index": 8
+        },
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Harán",
+          "index": 1
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Harán",
+          "index": 2
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Harán",
+          "index": 2
+        },
+        {
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Harán",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/haran",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 51
+    },
+    {
+      "id": "lugares/havila",
+      "ruta": "havila/index.html",
+      "titulo_actual": "Havila",
+      "titulo_propuesto": "Havila",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Havila"
+      ],
+      "data_search_actual": "havila havila  ",
+      "data_search_propuesto": "havila havila Havila",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/havila",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 52
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "ruta": "hazezontamar/index.html",
+      "titulo_actual": "Hazezontamar",
+      "titulo_propuesto": "Hazezon-tamar",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Hazezontamar"
+      ],
+      "formas_busqueda": [
+        "Hazezon-tamar",
+        "Hazezontamar"
+      ],
+      "data_search_actual": "hazezontamar hazezontamar  ",
+      "data_search_propuesto": "hazezontamar hazezontamar Hazezon-tamar Hazezontamar Hazezon tamar",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Hazezon-tamar (?)",
+          "index": 7
+        }
+      ],
+      "principal": "lugares/hazezontamar",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 53
+    },
+    {
+      "id": "lugares/hebron",
+      "ruta": "hebron/index.html",
+      "titulo_actual": "Hebrón",
+      "titulo_propuesto": "Hebrón",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Quiriat-arba"
+      ],
+      "formas_busqueda": [
+        "Hebrón",
+        "Quiriat-arba"
+      ],
+      "data_search_actual": "hebrón hebrón  ",
+      "data_search_propuesto": "hebrón hebrón Hebrón Quiriat-arba Quiriat arba",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón",
+          "index": 2
+        },
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón",
+          "index": 1
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón",
+          "index": 7
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón",
+          "index": 9
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón",
+          "index": 4
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón",
+          "index": 7
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Hebrón",
+          "index": 3
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Hebrón",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/hebron",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 54
+    },
+    {
+      "id": "lugares/hoba",
+      "ruta": "hoba/index.html",
+      "titulo_actual": "Hobá",
+      "titulo_propuesto": "Hoba",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Hobá"
+      ],
+      "formas_busqueda": [
+        "Hoba",
+        "Hobá"
+      ],
+      "data_search_actual": "hobá hobá  ",
+      "data_search_propuesto": "hobá hobá Hoba Hobá",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hoba (?)",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/hoba",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 55
+    },
+    {
+      "id": "lugares/jaboc",
+      "ruta": "jaboc/index.html",
+      "titulo_actual": "Jaboc",
+      "titulo_propuesto": "Jaboc",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Jaboc"
+      ],
+      "data_search_actual": "jaboc jaboc",
+      "data_search_propuesto": "jaboc jaboc Jaboc",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Jaboc",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/jaboc",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 56
+    },
+    {
+      "id": "lugares/jordan",
+      "ruta": "jordan/index.html",
+      "titulo_actual": "Jordán",
+      "titulo_propuesto": "Jordán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Jordán"
+      ],
+      "data_search_actual": "jordán jordán  ",
+      "data_search_propuesto": "jordán jordán Jordán",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Jordán",
+          "index": 7
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Jordán",
+          "index": 15
+        }
+      ],
+      "principal": "lugares/jordan",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 57
+    },
+    {
+      "id": "lugares/lasa",
+      "ruta": "lasa/index.html",
+      "titulo_actual": "Lasa",
+      "titulo_propuesto": "Lasa",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Lasa"
+      ],
+      "data_search_actual": "lasa lasa  ",
+      "data_search_propuesto": "lasa lasa Lasa",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Lasa?",
+          "index": 35
+        }
+      ],
+      "principal": "lugares/lasa",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 58
+    },
+    {
+      "id": "lugares/pacto-jacob-laban",
+      "ruta": "pacto-jacob-laban/index.html",
+      "titulo_actual": "Lugar del pacto Jacob–Labán",
+      "titulo_propuesto": "Lugar del pacto Jacob–Labán",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Galaad (hito del pacto)",
+        "Galeed",
+        "Jegar-sahaduta",
+        "Mizpa"
+      ],
+      "formas_busqueda": [
+        "Lugar del pacto Jacob–Labán",
+        "Galaad (hito del pacto)",
+        "Galeed",
+        "Jegar-sahaduta",
+        "Mizpa"
+      ],
+      "data_search_actual": "lugar del pacto jacob–labán lugar del pacto jacob–labán jegar-sahaduta galeed galaad (hito del pacto) mizpa",
+      "data_search_propuesto": "lugar del pacto jacob–labán lugar del pacto jacob–labán jegar-sahaduta galeed galaad (hito del pacto) mizpa Lugar del pacto Jacob–Labán Galaad (hito del pacto) Galeed Jegar-sahaduta Mizpa Lugar del pacto Jacob Labán Jegar sahaduta",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/pacto-jacob-laban",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 59
+    },
+    {
+      "id": "lugares/macpela",
+      "ruta": "macpela/index.html",
+      "titulo_actual": "Macpela (cueva de)",
+      "titulo_propuesto": "Macpela",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Macpela (cueva de)"
+      ],
+      "formas_busqueda": [
+        "Macpela",
+        "Macpela (cueva de)"
+      ],
+      "data_search_actual": "macpela (cueva de) macpela  ",
+      "data_search_propuesto": "macpela (cueva de) macpela Macpela Macpela (cueva de)",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela",
+          "index": 8
+        }
+      ],
+      "principal": "lugares/macpela",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 60
+    },
+    {
+      "id": "lugares/mahanaim",
+      "ruta": "mahanaim/index.html",
+      "titulo_actual": "Mahanaim",
+      "titulo_propuesto": "Mahanaim",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Mahanaim"
+      ],
+      "data_search_actual": "mahanaim mahanaim",
+      "data_search_propuesto": "mahanaim mahanaim Mahanaim",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Mahanaim",
+          "index": 0
+        }
+      ],
+      "principal": "lugares/mahanaim",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 61
+    },
+    {
+      "id": "lugares/mamre",
+      "ruta": "mamre/index.html",
+      "titulo_actual": "Mamre",
+      "titulo_propuesto": "Mamre",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Mamre"
+      ],
+      "data_search_actual": "mamre mamre  ",
+      "data_search_propuesto": "mamre mamre Mamre",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mamre",
+          "index": 5
+        }
+      ],
+      "principal": "lugares/mamre",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 62
+    },
+    {
+      "id": "lugares/mar-salado",
+      "ruta": "mar-salado/index.html",
+      "titulo_actual": "Mar Salado",
+      "titulo_propuesto": "Mar Salado",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Mar Muerto"
+      ],
+      "formas_busqueda": [
+        "Mar Salado",
+        "Mar Muerto"
+      ],
+      "data_search_actual": "mar salado mar salado  ",
+      "data_search_propuesto": "mar salado mar salado Mar Salado Mar Muerto",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Mar Muerto",
+          "index": 8
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mar Muerto",
+          "index": 6
+        }
+      ],
+      "principal": "lugares/mar-salado",
+      "tipo": "masa_agua",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 63
+    },
+    {
+      "id": "lugares/masreca",
+      "ruta": "masreca/index.html",
+      "titulo_actual": "Masreca",
+      "titulo_propuesto": "Masreca",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Masreca"
+      ],
+      "data_search_actual": "masreca masreca",
+      "data_search_propuesto": "masreca masreca Masreca",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/masreca",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 64
+    },
+    {
+      "id": "lugares/mesa",
+      "ruta": "mesa/index.html",
+      "titulo_actual": "Mesa",
+      "titulo_propuesto": "Mesa",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Mesa"
+      ],
+      "data_search_actual": "mesa mesa  ",
+      "data_search_propuesto": "mesa mesa Mesa",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/mesa",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 65
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "ruta": "mesopotamia/index.html",
+      "titulo_actual": "Mesopotamia (Aram-Naharaim)",
+      "titulo_propuesto": "Mesopotamia",
+      "subtitulo_propuesto": "Aram-Naharaim",
+      "variantes": [
+        "Aram-Naharaim"
+      ],
+      "formas_busqueda": [
+        "Mesopotamia",
+        "Aram-Naharaim",
+        "Mesopotamia (Aram-Naharaim)"
+      ],
+      "data_search_actual": "mesopotamia (aram-naharaim) mesopotamia  ",
+      "data_search_propuesto": "mesopotamia (aram-naharaim) mesopotamia Mesopotamia Aram-Naharaim Mesopotamia (Aram-Naharaim) Aram Naharaim Mesopotamia (Aram Naharaim)",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "MESOPOTAMIA",
+          "index": 5
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "ALTA MESOPOTAMIA",
+          "index": 6
+        }
+      ],
+      "principal": "lugares/mesopotamia",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 66
+    },
+    {
+      "id": "lugares/migdal-eder",
+      "ruta": "migdal-eder/index.html",
+      "titulo_actual": "Migdal-eder",
+      "titulo_propuesto": "Migdal-eder",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Migdal-eder"
+      ],
+      "data_search_actual": "migdal-eder migdal-eder",
+      "data_search_propuesto": "migdal-eder migdal-eder Migdal-eder Migdal eder",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/migdal-eder",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 67
+    },
+    {
+      "id": "lugares/moab",
+      "ruta": "moab/index.html",
+      "titulo_actual": "Moab",
+      "titulo_propuesto": "Moab",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Moab"
+      ],
+      "data_search_actual": "moab moab  ",
+      "data_search_propuesto": "moab moab Moab",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/moab",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 68
+    },
+    {
+      "id": "lugares/montes-de-ararat",
+      "ruta": "montes-de-ararat/index.html",
+      "titulo_actual": "Montes de Ararat",
+      "titulo_propuesto": "Montes de Ararat",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Montes de Ararat"
+      ],
+      "data_search_actual": "Montes de Ararat Región montañosa asociada al antiguo territorio de Urartu, al norte de Mesopotamia.\n\n### Hechos bíblicos\n\nEl arca de Noé se detuvo sobre los montes de Ararat al descender las aguas del diluvio (Gn 8:4).\n\n### Ubicación\n\nEl nombre bíblico Ararat se relaciona con Urartu, en las tierras altas de Armenia y regiones próximas al lago de Van. El relato habla de montes en plural y no permite identificar una cumbre concreta. La identificación tradicional con el actual monte Ararat no constituye una localización demostrada.\n\n### Etimología\n\nDel hebreo אֲרָרָט (*ʾărārāṭ*), nombre geográfico relacionado con el acadio Urarṭu.\n\n### Referencias\n\nGn 8:4; 2 R 19:37; Is 37:38; Jer 51:27.",
+      "data_search_propuesto": "Montes de Ararat Región montañosa asociada al antiguo territorio de Urartu, al norte de Mesopotamia.\n\n### Hechos bíblicos\n\nEl arca de Noé se detuvo sobre los montes de Ararat al descender las aguas del diluvio (Gn 8:4).\n\n### Ubicación\n\nEl nombre bíblico Ararat se relaciona con Urartu, en las tierras altas de Armenia y regiones próximas al lago de Van. El relato habla de montes en plural y no permite identificar una cumbre concreta. La identificación tradicional con el actual monte Ararat no constituye una localización demostrada.\n\n### Etimología\n\nDel hebreo אֲרָרָט (*ʾărārāṭ*), nombre geográfico relacionado con el acadio Urarṭu.\n\n### Referencias\n\nGn 8:4; 2 R 19:37; Is 37:38; Jer 51:27. Montes de Ararat",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "ararat",
+          "escena": "6",
+          "rotulo": "Ararat / Urartu",
+          "index": 12
+        }
+      ],
+      "principal": "lugares/montes-de-ararat",
+      "tipo": "relieve_valle",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 69
+    },
+    {
+      "id": "lugares/moriah",
+      "ruta": "moriah/index.html",
+      "titulo_actual": "Moriah",
+      "titulo_propuesto": "Moria",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Moriah"
+      ],
+      "formas_busqueda": [
+        "Moria",
+        "Moriah"
+      ],
+      "data_search_actual": "moriah moriah  ",
+      "data_search_propuesto": "moriah moriah Moria Moriah",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Moria (?)",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/moriah",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 70
+    },
+    {
+      "id": "lugares/neguev",
+      "ruta": "neguev/index.html",
+      "titulo_actual": "Neguev",
+      "titulo_propuesto": "Neguev",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Neguev"
+      ],
+      "data_search_actual": "neguev neguev  ",
+      "data_search_propuesto": "neguev neguev Neguev",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Neguev",
+          "index": 4
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Neguev",
+          "index": 3
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "NÉGUEV",
+          "index": 4
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "NÉGUEV",
+          "index": 4
+        }
+      ],
+      "principal": "lugares/neguev",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 71
+    },
+    {
+      "id": "lugares/nilo",
+      "ruta": "nilo/index.html",
+      "titulo_actual": "Nilo",
+      "titulo_propuesto": "Nilo",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Nilo"
+      ],
+      "data_search_actual": "nilo nilo",
+      "data_search_propuesto": "nilo nilo Nilo",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/nilo",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 72
+    },
+    {
+      "id": "lugares/ninive",
+      "ruta": "ninive/index.html",
+      "titulo_actual": "Nínive",
+      "titulo_propuesto": "Nínive",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Nínive"
+      ],
+      "data_search_actual": "nínive nínive  ",
+      "data_search_propuesto": "nínive nínive Nínive",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Nínive",
+          "index": 16
+        }
+      ],
+      "principal": "lugares/ninive",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 73
+    },
+    {
+      "id": "lugares/nod",
+      "ruta": "nod/index.html",
+      "titulo_actual": "Nod",
+      "titulo_propuesto": "Nod",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Nod"
+      ],
+      "data_search_actual": "nod nod  ",
+      "data_search_propuesto": "nod nod Nod",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/nod",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 74
+    },
+    {
+      "id": "lugares/on",
+      "ruta": "on/index.html",
+      "titulo_actual": "On",
+      "titulo_propuesto": "On",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "On"
+      ],
+      "data_search_actual": "on on",
+      "data_search_propuesto": "on on On",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/on",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 75
+    },
+    {
+      "id": "lugares/padan-aram",
+      "ruta": "padan-aram/index.html",
+      "titulo_actual": "Padán-aram",
+      "titulo_propuesto": "Padán-aram",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Padán"
+      ],
+      "formas_busqueda": [
+        "Padán-aram",
+        "Padán"
+      ],
+      "data_search_actual": "padán-aram padán-aram",
+      "data_search_propuesto": "padán-aram padán-aram Padán-aram Padán Padán aram",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/padan-aram",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 76
+    },
+    {
+      "id": "lugares/paran",
+      "ruta": "paran/index.html",
+      "titulo_actual": "Parán",
+      "titulo_propuesto": "Parán",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Parán"
+      ],
+      "data_search_actual": "parán parán  ",
+      "data_search_propuesto": "parán parán Parán",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/paran",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 77
+    },
+    {
+      "id": "lugares/pau",
+      "ruta": "pau/index.html",
+      "titulo_actual": "Pau",
+      "titulo_propuesto": "Pau",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Pau"
+      ],
+      "data_search_actual": "pau pau",
+      "data_search_propuesto": "pau pau Pau",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/pau",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 78
+    },
+    {
+      "id": "lugares/peniel",
+      "ruta": "peniel/index.html",
+      "titulo_actual": "Peniel",
+      "titulo_propuesto": "Peniel",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Peniel"
+      ],
+      "data_search_actual": "peniel peniel",
+      "data_search_propuesto": "peniel peniel Peniel",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Peniel",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/peniel",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 79
+    },
+    {
+      "id": "lugares/pison",
+      "ruta": "pison/index.html",
+      "titulo_actual": "Pisón",
+      "titulo_propuesto": "Pisón",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Pisón"
+      ],
+      "data_search_actual": "pisón pisón  ",
+      "data_search_propuesto": "pisón pisón Pisón",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/pison",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 80
+    },
+    {
+      "id": "lugares/quezib",
+      "ruta": "quezib/index.html",
+      "titulo_actual": "Quezib",
+      "titulo_propuesto": "Quezib",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Quezib"
+      ],
+      "data_search_actual": "quezib quezib",
+      "data_search_propuesto": "quezib quezib Quezib",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/quezib",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 81
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "ruta": "quiriat-arba/index.html",
+      "titulo_actual": "Quiriat-arba",
+      "titulo_propuesto": "Quiriat-arba",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Quiriat-arba"
+      ],
+      "data_search_actual": "quiriat-arba quiriat-arba  ",
+      "data_search_propuesto": "quiriat-arba quiriat-arba Quiriat-arba Quiriat arba",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón",
+          "index": 2
+        },
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón",
+          "index": 1
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón",
+          "index": 7
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón",
+          "index": 9
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón",
+          "index": 4
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón",
+          "index": 7
+        }
+      ],
+      "principal": "lugares/hebron",
+      "tipo": "remision_identidad",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 82
+    },
+    {
+      "id": "lugares/rameses",
+      "ruta": "rameses/index.html",
+      "titulo_actual": "Ramesés",
+      "titulo_propuesto": "Ramesés",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Ramesés"
+      ],
+      "data_search_actual": "ramesés ramesés",
+      "data_search_propuesto": "ramesés ramesés Ramesés",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/rameses",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 83
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "ruta": "rehobot-pozo/index.html",
+      "titulo_actual": "Rehobot (pozo)",
+      "titulo_propuesto": "Rehobot (pozo)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Pozo de Rehobot"
+      ],
+      "formas_busqueda": [
+        "Rehobot (pozo)",
+        "Pozo de Rehobot"
+      ],
+      "data_search_actual": "rehobot (pozo) rehobot (pozo) pozo de rehobot",
+      "data_search_propuesto": "rehobot (pozo) rehobot (pozo) pozo de rehobot Rehobot (pozo) Pozo de Rehobot",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Rehobot (pozo)",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/rehobot-pozo",
+      "tipo": "pozo",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 84
+    },
+    {
+      "id": "lugares/rehobot-del-rio",
+      "ruta": "rehobot-del-rio/index.html",
+      "titulo_actual": "Rehobot junto al Río",
+      "titulo_propuesto": "Rehobot junto al río",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Rehobot junto al Río",
+        "Rehobot, junto al río"
+      ],
+      "formas_busqueda": [
+        "Rehobot junto al río",
+        "Rehobot junto al Río",
+        "Rehobot, junto al río"
+      ],
+      "data_search_actual": "rehobot junto al río rehobot junto al río rehobot junto al río",
+      "data_search_propuesto": "rehobot junto al río rehobot junto al río rehobot junto al río Rehobot junto al río Rehobot junto al Río Rehobot, junto al río",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/rehobot-del-rio",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 85
+    },
+    {
+      "id": "lugares/rehoboot",
+      "ruta": "rehoboot/index.html",
+      "titulo_actual": "Rehoboot",
+      "titulo_propuesto": "Rehobot-ir",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Rehoboot",
+        "Rebohot-ir",
+        "Rehobot Ir"
+      ],
+      "formas_busqueda": [
+        "Rehobot-ir",
+        "Rehoboot",
+        "Rebohot-ir",
+        "Rehobot Ir"
+      ],
+      "data_search_actual": "rehoboot rehoboot  ",
+      "data_search_propuesto": "rehoboot rehoboot Rehobot-ir Rehoboot Rebohot-ir Rehobot Ir Rehobot ir Rebohot ir",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/rehoboot",
+      "tipo": "referente_o_tipo_discutido",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 86
+    },
+    {
+      "id": "lugares/resen",
+      "ruta": "resen/index.html",
+      "titulo_actual": "Resén",
+      "titulo_propuesto": "Resen",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Resén"
+      ],
+      "formas_busqueda": [
+        "Resen",
+        "Resén"
+      ],
+      "data_search_actual": "resén resén  ",
+      "data_search_propuesto": "resén resén Resen Resén",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/resen",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 87
+    },
+    {
+      "id": "lugares/salem",
+      "ruta": "salem/index.html",
+      "titulo_actual": "Salem",
+      "titulo_propuesto": "Salem",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Salem"
+      ],
+      "data_search_actual": "salem salem  ",
+      "data_search_propuesto": "salem salem Salem",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/salem",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 88
+    },
+    {
+      "id": "lugares/save",
+      "ruta": "save/index.html",
+      "titulo_actual": "Save",
+      "titulo_propuesto": "Save",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Valle del Rey",
+        "Valle de Save"
+      ],
+      "formas_busqueda": [
+        "Save",
+        "Valle del Rey",
+        "Valle de Save"
+      ],
+      "data_search_actual": "save save  ",
+      "data_search_propuesto": "save save Save Valle del Rey Valle de Save",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/save",
+      "tipo": "relieve_valle",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 89
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "ruta": "save-quiriataim/index.html",
+      "titulo_actual": "Save-quiriataim",
+      "titulo_propuesto": "Save Quiriataim",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Save-quiriataim"
+      ],
+      "formas_busqueda": [
+        "Save Quiriataim",
+        "Save-quiriataim"
+      ],
+      "data_search_actual": "save-quiriataim save-quiriataim  ",
+      "data_search_propuesto": "save-quiriataim save-quiriataim Save Quiriataim Save-quiriataim Save quiriataim",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/save-quiriataim",
+      "tipo": "relieve_valle",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 90
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "ruta": "seba-pozo/index.html",
+      "titulo_actual": "Seba (pozo)",
+      "titulo_propuesto": "Seba (pozo)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Pozo de Seba"
+      ],
+      "formas_busqueda": [
+        "Seba (pozo)",
+        "Pozo de Seba"
+      ],
+      "data_search_actual": "seba (pozo) seba (pozo) pozo de seba",
+      "data_search_propuesto": "seba (pozo) seba (pozo) pozo de seba Seba (pozo) Pozo de Seba",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Seba (pozo)",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/seba-pozo",
+      "tipo": "pozo",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 91
+    },
+    {
+      "id": "lugares/sefar",
+      "ruta": "sefar/index.html",
+      "titulo_actual": "Sefar",
+      "titulo_propuesto": "Sefar",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Sefar"
+      ],
+      "data_search_actual": "sefar sefar  ",
+      "data_search_propuesto": "sefar sefar Sefar",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Séfar?",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/sefar",
+      "tipo": "relieve_valle",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 92
+    },
+    {
+      "id": "lugares/seir",
+      "ruta": "seir/index.html",
+      "titulo_actual": "Seir",
+      "titulo_propuesto": "Seir",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Seir"
+      ],
+      "data_search_actual": "seir seir  ",
+      "data_search_propuesto": "seir seir Seir",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Seir",
+          "index": 4
+        },
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Seir",
+          "index": 4
+        },
+        {
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Seir",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/seir",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 93
+    },
+    {
+      "id": "lugares/sidim",
+      "ruta": "sidim/index.html",
+      "titulo_actual": "Sidim",
+      "titulo_propuesto": "Sidim",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Sidim"
+      ],
+      "data_search_actual": "sidim sidim  ",
+      "data_search_propuesto": "sidim sidim Sidim",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Sidim (aprox.)",
+          "index": 8
+        }
+      ],
+      "principal": "lugares/sidim",
+      "tipo": "relieve_valle",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 94
+    },
+    {
+      "id": "lugares/sidon",
+      "ruta": "sidon/index.html",
+      "titulo_actual": "Sidón",
+      "titulo_propuesto": "Sidón",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Sidón"
+      ],
+      "data_search_actual": "sidón sidón  ",
+      "data_search_propuesto": "sidón sidón Sidón",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sidón",
+          "index": 22
+        }
+      ],
+      "principal": "lugares/sidon",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 95
+    },
+    {
+      "id": "lugares/sinar",
+      "ruta": "sinar/index.html",
+      "titulo_actual": "Sinar",
+      "titulo_propuesto": "Sinar",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Sinar"
+      ],
+      "data_search_actual": "sinar sinar  ",
+      "data_search_propuesto": "sinar sinar Sinar",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sinar",
+          "index": 18
+        },
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Sinar",
+          "index": 2
+        }
+      ],
+      "principal": "lugares/sinar",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 96
+    },
+    {
+      "id": "lugares/siquem",
+      "ruta": "siquem/index.html",
+      "titulo_actual": "Siquem",
+      "titulo_propuesto": "Siquem",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Siquem"
+      ],
+      "data_search_actual": "siquem siquem  ",
+      "data_search_propuesto": "siquem siquem Siquem",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Siquem",
+          "index": 2
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Siquem",
+          "index": 1
+        },
+        {
+          "mapa": "p6-24-2",
+          "escena": "33-18",
+          "rotulo": "Siquem",
+          "index": 0
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Siquem",
+          "index": 0
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Siquem",
+          "index": 1
+        }
+      ],
+      "principal": "lugares/siquem",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 97
+    },
+    {
+      "id": "lugares/sitna",
+      "ruta": "sitna/index.html",
+      "titulo_actual": "Sitna (pozo)",
+      "titulo_propuesto": "Sitna (pozo)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Pozo de Sitna"
+      ],
+      "formas_busqueda": [
+        "Sitna (pozo)",
+        "Pozo de Sitna"
+      ],
+      "data_search_actual": "sitna (pozo) sitna (pozo) pozo de sitna",
+      "data_search_propuesto": "sitna (pozo) sitna (pozo) pozo de sitna Sitna (pozo) Pozo de Sitna",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/sitna",
+      "tipo": "pozo",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 98
+    },
+    {
+      "id": "lugares/sodoma",
+      "ruta": "sodoma/index.html",
+      "titulo_actual": "Sodoma",
+      "titulo_propuesto": "Sodoma",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Sodoma"
+      ],
+      "data_search_actual": "sodoma sodoma  ",
+      "data_search_propuesto": "sodoma sodoma Sodoma",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?",
+          "index": 33
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Sodoma (zona discutida)",
+          "index": 3
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra",
+          "index": 8
+        }
+      ],
+      "principal": "lugares/sodoma",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 99
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "ruta": "sucot-jacob/index.html",
+      "titulo_actual": "Sucot (de Jacob)",
+      "titulo_propuesto": "Sucot (de Jacob)",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Sucot de Jacob"
+      ],
+      "formas_busqueda": [
+        "Sucot (de Jacob)",
+        "Sucot de Jacob"
+      ],
+      "data_search_actual": "sucot (de jacob) sucot (de jacob) sucot de jacob",
+      "data_search_propuesto": "sucot (de jacob) sucot (de jacob) sucot de jacob Sucot (de Jacob) Sucot de Jacob",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Sucot de Jacob",
+          "index": 3
+        }
+      ],
+      "principal": "lugares/sucot-jacob",
+      "tipo": "paraje_hito",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 100
+    },
+    {
+      "id": "lugares/shur",
+      "ruta": "shur/index.html",
+      "titulo_actual": "Shur",
+      "titulo_propuesto": "Sur",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Sur",
+        "Shur"
+      ],
+      "formas_busqueda": [
+        "Sur",
+        "Shur"
+      ],
+      "data_search_actual": "shur shur   Sur",
+      "data_search_propuesto": "shur shur   Sur Sur Shur",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "SUR",
+          "index": 5
+        }
+      ],
+      "principal": "lugares/shur",
+      "tipo": "territorio_region",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 101
+    },
+    {
+      "id": "lugares/hidekel",
+      "ruta": "hidekel/index.html",
+      "titulo_actual": "Hidekel",
+      "titulo_propuesto": "Tigris",
+      "subtitulo_propuesto": "Hidekel",
+      "variantes": [
+        "Hidekel"
+      ],
+      "formas_busqueda": [
+        "Tigris",
+        "Hidekel"
+      ],
+      "data_search_actual": "hidekel hidekel  ",
+      "data_search_propuesto": "hidekel hidekel Tigris Hidekel",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Tigris",
+          "index": 14
+        }
+      ],
+      "principal": "lugares/hidekel",
+      "tipo": "curso_fluvial",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 102
+    },
+    {
+      "id": "lugares/timnat",
+      "ruta": "timnat/index.html",
+      "titulo_actual": "Timnat",
+      "titulo_propuesto": "Timnat",
+      "subtitulo_propuesto": null,
+      "variantes": [],
+      "formas_busqueda": [
+        "Timnat"
+      ],
+      "data_search_actual": "timnat timnat",
+      "data_search_propuesto": "timnat timnat Timnat",
+      "control_busqueda": true,
+      "icono_actual": false,
+      "icono_propuesto": false,
+      "asociaciones": [],
+      "principal": "lugares/timnat",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 103
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "ruta": "ur-de-los-caldeos/index.html",
+      "titulo_actual": "Ur de los Caldeos (Ur Kasdim)",
+      "titulo_propuesto": "Ur de los Caldeos",
+      "subtitulo_propuesto": "Ur Kasdim",
+      "variantes": [
+        "Ur Kasdim"
+      ],
+      "formas_busqueda": [
+        "Ur de los Caldeos",
+        "Ur Kasdim",
+        "Ur de los Caldeos (Ur Kasdim)"
+      ],
+      "data_search_actual": "ur de los caldeos (ur kasdim) ur de los caldeos  ",
+      "data_search_propuesto": "ur de los caldeos (ur kasdim) ur de los caldeos Ur de los Caldeos Ur Kasdim Ur de los Caldeos (Ur Kasdim)",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Ur",
+          "index": 6
+        }
+      ],
+      "principal": "lugares/ur-de-los-caldeos",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 104
+    },
+    {
+      "id": "lugares/zeboim",
+      "ruta": "zeboim/index.html",
+      "titulo_actual": "Zeboím",
+      "titulo_propuesto": "Zeboim",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Zeboím"
+      ],
+      "formas_busqueda": [
+        "Zeboim",
+        "Zeboím"
+      ],
+      "data_search_actual": "zeboím zeboím  ",
+      "data_search_propuesto": "zeboím zeboím Zeboim Zeboím",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?",
+          "index": 34
+        }
+      ],
+      "principal": "lugares/zeboim",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 105
+    },
+    {
+      "id": "lugares/zoar",
+      "ruta": "zoar/index.html",
+      "titulo_actual": "Zoar",
+      "titulo_propuesto": "Zoar",
+      "subtitulo_propuesto": null,
+      "variantes": [
+        "Bela"
+      ],
+      "formas_busqueda": [
+        "Zoar",
+        "Bela"
+      ],
+      "data_search_actual": "zoar zoar  ",
+      "data_search_propuesto": "zoar zoar Zoar Bela",
+      "control_busqueda": true,
+      "icono_actual": true,
+      "icono_propuesto": true,
+      "asociaciones": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)",
+          "index": 11
+        }
+      ],
+      "principal": "lugares/zoar",
+      "tipo": "asentamiento",
+      "coincidencias_base": {
+        "fuente": true,
+        "maestro": true,
+        "modal": true,
+        "indice": true
+      },
+      "orden": 106
+    }
+  ],
+  "siguiente": "RL-02 tras aprobación y cierre de RL-01e/RL-01",
+  "publicacion": false
+}
