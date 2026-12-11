@@ -1,0 +1,30 @@
+name: RUM-06b bibliography candidate
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - 'scripts/build_rum06b_bibliography.py'
+      - '.github/workflows/rum06b-bibliography.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bibliography:
+    runs-on: ubuntu-24.04
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - run: python scripts/build_rum06b_bibliography.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum06b-bibliography
+          path: |
+            build/rum06b/bibliography-report.json
+            build/rum06b/site/bibliografia/index.html
+            build/rum06b/site/apendices/medidas/
+            build/rum06b/site/apendices/objetos/aretes/
