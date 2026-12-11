@@ -90,9 +90,16 @@ def modal(page,a,k):
     assert d.locator('#dialog-title').evaluate('(n)=>n.firstChild.textContent')==model['name'],k
     assert d.locator('a.button').get_attribute('href').endswith('apendices/'+model['canonical']+'/index.html'),k
     assert d.locator('img,figure').count()==0,k
-    expected_text=model.get('paragraphs',[model.get('body')])
+    cat=k.split('/')[0]
+    # RT stores the approved summary in entry.body, not in tribe_modal.
+    expected_text=[models[k]['body']] if cat=='tribus' else model['paragraphs']
+    if cat=='tribus':
+        atlas=d.locator('.map-links a')
+        assert atlas.count()==1 and atlas.inner_text()==model['atlas_label'],(k,'atlas label')
+        assert atlas.get_attribute('href').endswith('#pueblo='+model['canonical'].replace('/','%2F')),(k,'atlas target')
     if model.get('referral'):expected_text=expected_text+['Ver '+model['referral']['name']+' ↗']
-    assert d.locator('.dialog-text').all_inner_texts()==expected_text,k
+    actual=d.locator('.dialog-text').all_inner_texts()
+    assert actual==expected_text,(k,'modal paragraphs',actual,expected_text)
     assert d.evaluate('(d)=>{let r=d.getBoundingClientRect();return d.scrollWidth<=d.clientWidth+2&&r.left>=-1&&r.right<=innerWidth+1&&r.top>=-1&&r.bottom<=innerHeight+1}'),k
     assert d.evaluate('(d)=>document.activeElement===d.querySelector(".close")'),k
     page.keyboard.press('Escape');d.wait_for(state='hidden')
