@@ -91,3 +91,7 @@ Reintento 48755642394 job 149883273076 success: 8 hashes, 6 geometrías SVG, 24 
 ## RUM-05a.1 — Cotejo inicial de fuentes
 
 Seis registros preexistentes identificados; propuestas Stone 2014, ABS, SAHD De Hoop/van ’t Veld 2023, Kletter 1998 con reserva y Sperber 1968 pendiente de cotejo de solapamiento con 1971. Sin altas ni publicación.
+
+## RUM-05a.1 — Aprobación y RUM-05a.2 — Cotejo individual (2026-12-11)
+
+Aprobación expresa de RUM-05a.1a–d. Cuatro altas aprobadas en registro candidato (Stone, ABS, SAHD, Kletter con reserva). Matriz de ocho fichas con fuentes, localizadores y alcance. Reyburn/Fry reutilizable; H2569 distingue homónimo; precisión sáton y etimología Qesitá propuestas; Sperber 1968 alta aplazada por solapamiento parcial. Cinco propuestas pendientes. Sin modificación de bibliografía general ni publicación.
