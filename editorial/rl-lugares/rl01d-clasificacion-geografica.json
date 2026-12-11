@@ -1,6 +1,6 @@
 {
   "fase": "RL-01d",
-  "estado": "propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-11",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuentes": [
@@ -32,23 +32,28 @@
   "propuestas": [
     {
       "id": "RL-01d.1",
-      "accion": "Conservar tipología de los 89 registros no discutidos y sin cambio; matices narrativos y casos de tipo provisional según matriz."
+      "accion": "Conservar tipología de los 89 registros no discutidos y sin cambio; matices narrativos y casos de tipo provisional según matriz.",
+      "aprobada": true
     },
     {
       "id": "RL-01d.2",
-      "accion": "Reclasificar seis de los quince casos: En-Mispat, Hazezon-tamar, Salem, Save Quiriataim, Mahanaim, Peniel; las primeras cuatro con reserva provisional, las dos últimas parajes narrativos."
+      "accion": "Reclasificar seis de los quince casos: En-Mispat, Hazezon-tamar, Salem, Save Quiriataim, Mahanaim, Peniel; las primeras cuatro con reserva provisional, las dos últimas parajes narrativos.",
+      "aprobada": true
     },
     {
       "id": "RL-01d.3",
-      "accion": "Mantener nueve referentes con tipo indeterminado: Bered, Calne, Goim, Ham, Hoba, Lasa, Mesa, Rehobot-ir, Enaim; no eliminarlos ni asignar geometría por defecto."
+      "accion": "Mantener nueve referentes con tipo indeterminado: Bered, Calne, Goim, Ham, Hoba, Lasa, Mesa, Rehobot-ir, Enaim; no eliminarlos ni asignar geometría por defecto.",
+      "aprobada": true
     },
     {
       "id": "RL-01d.4",
-      "accion": "Reclasificar Moria como territorio/región y Sucot de Jacob como paraje de asentamiento narrativo, preservando identidades."
+      "accion": "Reclasificar Moria como territorio/región y Sucot de Jacob como paraje de asentamiento narrativo, preservando identidades.",
+      "aprobada": true
     },
     {
       "id": "RL-01d.5",
-      "accion": "Adoptar matriz de 106 registros como dato editorial interno; conservar orden alfabético, separar evidencia textual de identificación y geometría; revisar 16 tipos provisionales en RL-03 y cartografía RL-04."
+      "accion": "Adoptar matriz de 106 registros como dato editorial interno; conservar orden alfabético, separar evidencia textual de identificación y geometría; revisar 16 tipos provisionales en RL-03 y cartografía RL-04.",
+      "aprobada": true
     }
   ],
   "registros": [
@@ -2985,5 +2990,31 @@
     }
   ],
   "siguiente": "RL-01e",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "literal": "Apruebo RL-01d.1, RL-01d.2, RL-01d.3, RL-01d.4 y RL-01d.5. Registra las decisiones, realiza los controles finales, cierra RL-01d y comienza RL-01e, cotejando individualmente el índice, las variantes de búsqueda, las remisiones, las redirecciones y los 14 indicadores cartográficos discrepantes.",
+    "ids": [
+      "RL-01d.1",
+      "RL-01d.2",
+      "RL-01d.3",
+      "RL-01d.4",
+      "RL-01d.5"
+    ]
+  },
+  "cierre": {
+    "controles": {
+      "registros": 106,
+      "ids_unicos": 106,
+      "identidades_coinciden": true,
+      "referencias_localizadas": 389,
+      "referencias_no_localizadas": 0,
+      "cambios": 8,
+      "indeterminados": 9,
+      "provisionales": 16,
+      "remisiones": 4,
+      "propuestas": 5
+    },
+    "reservas": "16 tipos provisionales, 9 indeterminados en RL-03; certeza y precisión cartográfica en RL-04; referencias y semántica en RL-05."
+  }
 }
