@@ -63,3 +63,7 @@ Inventario de ocho fichas objetivo: cero figuras propias actuales. Esquema local
 ## RUM-04a/b — Aprobación y RUM-04c — Producción (2026-12-11)
 
 Aprobación expresa del inventario y selección B2, C1/C2/C3, D1, K0, Q0, F1, S1 y P1. Seis SVG originales almacenados; C2 descarga verificada mediante API Met (CC0) pendiente de ejecución; C3 reutilizado. B1/P2 excluidos por licencia no acreditada. Vista gráfica usa matriz académica de ocho fichas; enlaces y modales no certificados hasta RUM-05/06. Sin publicación.
+
+## RUM-04c — Corrección de adquisición C2 (2026-12-11)
+
+Ejecución 48753730737 fallida: API Met devuelve JSON sin objectNumber. Se sustituye por fotografía original donada por Met a Commons, CC0, mismo inventario 15.3.1128, 4000×2250, 314774 bytes, SHA-1 publicado c50abc7c4ab58a763a53e2416edde532e79d6b82. El generador exige coincidencia antes de optimizar. B1/P2 siguen excluidos. Control pendiente.

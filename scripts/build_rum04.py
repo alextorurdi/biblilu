@@ -24,12 +24,14 @@ report=[]
 for rec in M['recursos']:
     rec=dict(rec); p=O/rec['archivo']
     if rec['id']=='C2':
-        raw,_=get(rec['api']); obj=json.loads(raw)
-        assert obj['objectNumber']=='15.3.1128' and obj['isPublicDomain'] is True
-        image,final=get(obj['primaryImage'])
+        # Museum-donated Commons file: CC0 verified against the file page and Met accession.
+        image,final=get(rec['imagen_fuente'])
+        assert hashlib.sha1(image).hexdigest()==rec['sha1_original_esperado'],'unexpected original checksum'
+        assert len(image)==rec['bytes_original_esperados'],'unexpected original length'
         im=Image.open(io.BytesIO(image));im.load();orig_size=im.size
+        assert list(orig_size)==rec['dimensiones_original_esperadas']
         im.thumbnail((1400,1400));im.convert('RGB').save(p,'WEBP',quality=90)
-        rec.update({'url_final':final,'sha256_original':hashlib.sha256(image).hexdigest(),'dimensiones_original':orig_size,'dimensiones_local':im.size})
+        rec.update({'estado':'descargado_verificado','url_final':final,'sha1_original':hashlib.sha1(image).hexdigest(),'sha256_original':hashlib.sha256(image).hexdigest(),'dimensiones_original':orig_size,'dimensiones_local':im.size})
     elif 'origen' in rec:shutil.copyfile(R/rec['origen'],p)
     else:assert sha(p)==sha(R/'docs'/rec['archivo'])
     assert p.is_file()
@@ -44,7 +46,7 @@ def figure(h,rec):
     link.append(h.new_tag('img',src=url,alt=rec['alt'],loading='lazy',decoding='async'));f.append(link)
     cap=h.new_tag('figcaption');cap.string=rec['pie']
     if rec['id']=='C2':
-        for label,url in [('Fuente',rec['fuente']),('CC0','https://creativecommons.org/publicdomain/zero/1.0/')]:
+        for label,url in [('Fuente',rec['fuente']),('Archivo original',rec['pagina_archivo']),('CC0','https://creativecommons.org/publicdomain/zero/1.0/')]:
             cap.append(' · ');tag=h.new_tag('a',href=url);tag.string=label;cap.append(tag)
     f.append(cap);return f
 rows=[]
