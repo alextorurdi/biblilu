@@ -1,6 +1,6 @@
 {
   "fase": "HOM-06d.3",
-  "estado": "controles_visuales_superados_revalidacion_integral_pendiente",
+  "estado": "cerrada_definitivamente",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "commit_visual": "49bb34c8a0f0cf0c5c89e1765d1a9a64d3ca93ee",
   "run_visual": 48723773014,
@@ -19,5 +19,13 @@
   "huella_nueva": "4a9fbb3768599656120ec2f5535796a4946ecb5a2fa6f4c141975e919dabe236",
   "limites": "225 comprobaciones automatizadas y 39 capturas; no inspeccion manual de todas las capturas. Revalidar reconstruccion, control estatico y regresion antes de cerrar HOM-06d.",
   "siguiente": "HOM-06d.4",
-  "publicacion": false
+  "publicacion": false,
+  "revalidacion": {
+    "runs": [
+      48724164019,
+      48724163908,
+      48726262654
+    ],
+    "conclusion": "success"
+  }
 }

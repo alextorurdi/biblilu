@@ -1,6 +1,6 @@
 {
   "fase": "HOM-06d.4",
-  "estado": "controles_en_ejecucion",
+  "estado": "cerrada_definitivamente",
   "base_publica": "3e6be655db7f38e5a356d6b33b7c48571dc1c759",
   "candidato": "49bb34c8a0f0cf0c5c89e1765d1a9a64d3ca93ee",
   "controles_previos": {
@@ -25,5 +25,29 @@
     "nuevos": 1,
     "eliminados": 0
   },
-  "publicacion": false
+  "publicacion": false,
+  "control_final": {
+    "run": 48726262654,
+    "commit": "bcfc976bdd05bc1afd16e9ba27c567a879bc7b73",
+    "conclusion": "success",
+    "busquedas": 54,
+    "disparadores_instrumentos": 12,
+    "pruebas_sinteticas": 26,
+    "ids_sinteticos": 13,
+    "errores_js": 0,
+    "git_diff_limpio": true
+  },
+  "incidencias_resueltas": [
+    {
+      "run": 48724553453,
+      "causa": "asercion de transliteracion anterior de Mirra",
+      "correccion": "b2f2df80702e6701e1c4cfd5abddbe33ec8d728e"
+    },
+    {
+      "run": 48725914556,
+      "causa": "lectura de resumen tribal desde campo incorrecto",
+      "correccion": "bcfc976bdd05bc1afd16e9ba27c567a879bc7b73"
+    }
+  ],
+  "siguiente": "HOM-07a"
 }
