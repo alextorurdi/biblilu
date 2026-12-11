@@ -147,3 +147,7 @@ RUM-06b.3 success 48766688116, job 149920080818, artefacto 16512298189; 338 refe
 ## RUM-06d.2 — Controles funcionales (2026-12-11)
 
 Preparado control de 23 enlaces entrantes y 18 retornos a dos resoluciones, incluyendo títulos, introducciones, categoría, destino completo, cierre, foco y búsqueda Beka. RUM-06d.1 aún en ejecución al consultar. Sin publicación.
+
+## RUM-06d.1 y RUM-06d.2 — Control (2026-12-11)
+
+Regresión 48767469235 satisfactoria, job 149922756258: 609 archivos protegidos, 334 referencias anteriores, 12 relaciones, 24 controles navegador y 6 SVG. Se cierra RUM-06d.1 técnicamente. Funcional 48767794784, job 149923858756, falló en comparación inner_text de categoría; CSS aplica uppercase. Corrección registrada en 5a4462733173b2329bfbbe4c1ffcfe37d4f0940b: texto DOM exacto, presentación casefold, selectores exactos y espera de foco. Nueva verificación pendiente. Sin cambio de sitio ni publicación.
