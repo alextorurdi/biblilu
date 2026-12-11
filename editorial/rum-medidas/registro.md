@@ -127,3 +127,7 @@ Cotejo estático de cadena RUM01/02/04, puntos de entrada HOM, generadores hist�
 ## RUM-06a — Cierre editorial (2026-12-11)
 
 Aprobación expresa de RUM-06a.1–6. RUM-06b abierta: constructor aislado de cinco archivos de metadatos y workflow de doble ejecución; controles CI pendientes. Sin publicación.
+
+## RUM-06b.1 — Cierre técnico (2026-12-11)
+
+48765748525 success, job 149916902434, artefacto 16512501710. Doble ejecución con cinco hashes idénticos; 600 catálogo/maestro, 599 modales, 338 bibliografía, 8 fichas, 18 menciones, 12 relaciones. RUM-06b.2 abierta con generador de sitio aislado y controles navegador pendientes. Sin publicación.
