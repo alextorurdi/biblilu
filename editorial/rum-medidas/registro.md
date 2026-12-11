@@ -163,3 +163,7 @@ Reconstrucción 48769915918: cuatro modalidades correctas. Inventario SHA-256 e7
 ## RUM-07a — Cierre de simulación (2026-12-11)
 
 Ejecución 48771070998, job 149935043573: success. RUM-07a SIMULATION OK 16 8 4 28; restauración de archivos ausentes, rechazo de divergencias y comprobación criptográfica correcta. Paquete de 28 archivos generado en simulación. Se cierra RUM-07a técnicamente y se inicia RUM-07b. Inspección visual humana completa no certificada. Sin autorización ni publicación.
+
+## RUM-07b — Cierre de prepublicación (2026-12-11)
+
+Ejecución 48771468747, job 149936393164: success. RUM-07b PREFLIGHT OK 45 15. Configuración Pages main/docs confirmada; 45 controles de navegación a 320/390/1440 px, 15 recorridos desde notas editoriales, sin errores JavaScript ni desbordamientos. Main permanece en 9e05bdca76ad0253d2864b73eb9a35661e9bc7f7. Manifiesto release_ready=false. RUM-07b cerrada técnicamente. RUM-07c abierta exclusivamente para autorización expresa de publicación del candidato con inventario SHA-256 e750f6a0bb7194765dcfc91952527fb3e5ce08978514c6d09c0e40a9820f6c0a. Inspección visual humana completa no certificada; sin despliegue.
