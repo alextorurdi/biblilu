@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """RO-07: independent reproducible staging over the immutable RM public base."""
+# Historical mutation is only permitted in a pre-HOM checkout.
+from pathlib import Path as _HomPath
+_hom_editorial = _HomPath(__file__).resolve().parents[1] / 'editorial/hom-menciones'
+if any(p.exists() or p.is_symlink() for p in (_hom_editorial/'hom06c-plan.json', _hom_editorial/'hom06c-candidato.json')):
+    raise SystemExit('HOM: procedimiento histórico bloqueado; usar un snapshot anterior aislado.')
+
 import argparse,hashlib,json,subprocess,tempfile,shutil,sys
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]

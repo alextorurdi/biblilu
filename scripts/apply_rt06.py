@@ -1,4 +1,10 @@
 """RT-06: synchronize tribal modal, source and registry data from approved pages."""
+# Historical mutation is only permitted in a pre-HOM checkout.
+from pathlib import Path as _HomPath
+_hom_editorial = _HomPath(__file__).resolve().parents[1] / 'editorial/hom-menciones'
+if any(p.exists() or p.is_symlink() for p in (_hom_editorial/'hom06c-plan.json', _hom_editorial/'hom06c-candidato.json')):
+    raise SystemExit('HOM: procedimiento histórico bloqueado; usar un snapshot anterior aislado.')
+
 import json,re,html
 from pathlib import Path
 from urllib.parse import unquote
