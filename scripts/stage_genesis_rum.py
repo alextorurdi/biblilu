@@ -19,6 +19,38 @@ def inventory(root):
         require(not p.is_symlink(),p)
         if p.is_file():out[p.relative_to(root).as_posix()]=digest(p)
     return out
+def production(b,w,got,meta,report,check,registry):
+    """Only enabled after explicit release approval in the manifest."""
+    docs=R/'docs'; data=R/'data'
+    require(not docs.is_symlink() and not data.is_symlink(),'unsafe production root')
+    baseline=inventory(w/'docs')
+    targets={}
+    if not registry:
+        for k,v in got.items():targets['docs/'+k]=(b/'site'/k,v,baseline.get(k))
+        if docs.exists():
+            require(set(inventory(docs))<=set(got),'unexpected production files')
+    for k,v in meta.items():
+        if not k.startswith('data/'):continue
+        if registry and k!='data/registro_maestro.json':continue
+        targets[k]=(b/k,v,digest(w/k) if (w/k).is_file() else None)
+    # Preflight every target before changing any file; reject unknown content.
+    pending=[]
+    for k,(source,expected,old) in targets.items():
+        dest=R/k
+        require(not any(p.is_symlink() for p in [dest,*dest.parents] if p!=R.parent),'unsafe production path '+k)
+        if dest.exists():
+            current=digest(dest)
+            if current==expected:continue
+            require(not check and current==old,'production divergent '+k)
+        else:require(not check,'production missing '+k)
+        pending.append((source,dest))
+    for source,dest in pending:
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(source,dest)
+    for k,(_,expected,_) in targets.items():require(digest(R/k)==expected,'production verification '+k)
+    if not registry:require(inventory(docs)==got,'production inventory')
+    print('RUM PRODUCTION OK',len(targets),len(pending),'registry' if registry else 'site')
+
 def main(check=False,registry=False):
     require(M.is_file() and not M.is_symlink(),'missing reconstruction manifest')
     m=json.loads(M.read_text())
@@ -42,6 +74,10 @@ def main(check=False,registry=False):
                 require(got==m['site_sha256'],'certified site mismatch')
             else:
                 require(bool(m.get('inventory_sha256')),'missing certified inventory')
+            if m.get('release_ready'):
+                require(m.get('publication_authorization'),'missing publication authorization')
+                production(b,w,got,meta,report,check,registry)
+                return
             out=R/'build/rum-reconstruction'
             require(not (R/'build').is_symlink() and not out.is_symlink(),'unsafe output')
             if not check:out.mkdir(parents=True,exist_ok=True)
