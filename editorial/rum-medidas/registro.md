@@ -143,3 +143,7 @@ RUM-06b.3 success 48766688116, job 149920080818, artefacto 16512298189; 338 refe
 ## RUM-06c — Control de integración (2026-12-11)
 
 48767148266 success, job 149921661319, artefacto 16513514115. 34 escenas, 1533 versículos, 264 notas, 23 entrantes y 18 retornos; doble reconstrucción idéntica. 996→1004 archivos, 16 modificados y 8 nuevos. Manifiesto definitivo pendiente. RUM-06d.1 abierta con control de regresión independiente y navegador sobre candidato integral. Sin publicación.
+
+## RUM-06d.2 — Controles funcionales (2026-12-11)
+
+Preparado control de 23 enlaces entrantes y 18 retornos a dos resoluciones, incluyendo títulos, introducciones, categoría, destino completo, cierre, foco y búsqueda Beka. RUM-06d.1 aún en ejecución al consultar. Sin publicación.
