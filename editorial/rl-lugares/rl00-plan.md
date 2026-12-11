@@ -1,5 +1,5 @@
 # RL-00 — Plan de revisión integral de Lugares
-Fecha: 2026-12-11. Estado: propuesta para aprobación. Base inmutable: fe05d3b01599d717fd62b05360c6c958751fd6f3. Sin publicación.
+Fecha: 2026-12-11. Estado: aprobado y cerrado definitivamente el 2026-12-11. Base inmutable: fe05d3b01599d717fd62b05360c6c958751fd6f3. Sin publicación.
 
 ## Inventario preliminar comprobado
 107 registros fuente, maestro, modales e índice; 102 principales y cinco remisiones (Bela→Zoar, Cades→En-Mispat, Cueva de Macpela→Macpela, Quiriat-arba→Hebrón, Tigris→Hidekel). Dos URLs históricas adicionales bela-2 y gerar-2; 379 menciones tanto catálogo como maestro (igualdad semántica pendiente). 27 registros maestro con relaciones frente a seis fuente. 26 mapas, 172 rótulos, 127 asociaciones a lugares, 68 IDs distintos; 56 iconos de mapa en índice (diferencia pendiente de explicación). Atlas publicado 44 features de tribus; GeoJSON P5 histórico 20 features. Solo tres cuerpos fuente presentan encabezados Markdown de Hechos bíblicos, Ubicación, Etimología y Referencias; HTML debe auditarse separadamente.
@@ -18,7 +18,7 @@ RL-00.5b Hitos físicos de orientación. Incorporar, dentro del encuadre y cuand
 
 RL-00.5c Separación del fondo físico y la interpretación histórica. Tres capas diferenciadas: (1) relieve, hidrografía, costas y masas de agua; (2) rótulos geográficos de orientación; (3) lugares bíblicos, trayectos, áreas y relaciones interpretativas. Las dos primeras deben ser visualmente subordinadas a la tercera. Señalar cuando la base representa geografía actual; no presentarla como reconstrucción exacta de la Antigüedad (cambios de cauces, costas, lagos y niveles del agua). No incorporar fronteras políticas modernas por defecto, ni confundir una localización actual con una identificación histórica. Las hipótesis tendrán simbología de incertidumbre explícita, conforme a RL-00.4. Preservar las geometrías y decisiones aprobadas de Tribus. Evaluar la coherencia de los 26 mapas existentes y el atlas, sin autorizar aún su sustitución ni integración pública.
 
-Estado: ampliación registrada por petición del usuario; pendiente de aprobación formal conjunta de RL-00. La búsqueda y comprobación individual de licencias, resoluciones, muestras y fuentes se realizará en RL-04.
+Estado: ampliación aprobada expresamente junto con RL-00 el 2026-12-11. La búsqueda y comprobación individual de licencias, resoluciones, muestras y fuentes se realizará en RL-04.
 
 RL-00.6 Menciones/relaciones: matriz individual de candidatos, E/R/C/A/X/D conforme HOM; separar referencias de apoyo de menciones canónicas, aplicar enlaces completos, retorno único por verso, remisiones y relaciones recíprocas justificadas. Conservar relaciones previas de otros apéndices salvo aprobación.
 RL-00.7 Integración y control: fuente/maestro/modal/HTML/mapas sincronizados, reconstrucción aislada reproducible, lista permitida de cambios, pruebas a 320/390/1440 px, búsqueda, mapa y navegación, regresiones de todos los apéndices, hashes y validación pública. Mantener main intacto hasta autorización expresa. Publicar solo tras preflight y verificar HTTP.
@@ -33,3 +33,6 @@ RL-00.7 Integración y control: fuente/maestro/modal/HTML/mapas sincronizados, r
 - RL-07: consolidación, prepublicación, autorización expresa, despliegue y verificación pública.
 ## Reservas
 La revisión anterior de Egipto se aplazó hasta Éxodo. No se ha resuelto la discrepancia de iconos ni se han cotejado las 379 menciones individualmente. No se han revisado fuentes externas ni verificado cada ficha HTML en RL-00 preliminar. Ningún cambio en documentos públicos.
+
+## Cierre RL-00 y apertura RL-01
+El usuario aprueba expresamente RL-00.1, RL-00.2, RL-00.3, RL-00.4, RL-00.5, RL-00.5a, RL-00.5b, RL-00.5c, RL-00.6 y RL-00.7. Se cierran todas las propuestas de RL-00 y se abre RL-01 para inventariar individualmente los 107 registros, dos redirecciones y dependencias. Sin autorización de publicación.
