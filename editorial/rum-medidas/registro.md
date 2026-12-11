@@ -15,3 +15,7 @@ Control 48731693945 satisfactorio: 7 iconos, 45 búsquedas, 21 navegaciones, 320
 ## RUM-02 — Aprobación e integración estructural (2026-12-11)
 
 Aprobación expresa RUM-02.1–5. Se prepara candidato aislado sobre RUM-01; se preservan contenido académico, enlaces, listas, tabla y bloques de menciones previos. Se normalizan títulos, apartados y ubicación de retornos. Los cuatro cuerpos fuente aplanados se reconstruyen desde HTML aprobado y se comprueba igualdad textual normalizada. RUM-03/05 conservan sus tareas pendientes. Sin publicación.
+
+## RUM-02 — Cierre definitivo (2026-12-11)
+
+48732625810 satisfactorio: 7 fichas, 4 cuerpos recuperados, 27 retornos preservados, 8 P6 reubicados, 21 combinaciones Chromium, 12 pruebas funcionales de retorno, 0 errores JS. Artefacto 16495028900. Sin cambios académicos ni publicación. RUM-03 abierta: lotes de unidades aproximadas, fracciones exactas y equivalencias desconocidas; Gn 28:22 y Gn 20:16 anotados como indicios para cotejo semántico y aprobación.
