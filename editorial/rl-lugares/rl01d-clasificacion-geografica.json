@@ -1,0 +1,2989 @@
+{
+  "fase": "RL-01d",
+  "estado": "propuestas_pendientes",
+  "fecha": "2026-12-11",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "fuentes": [
+    "editorial/rl-lugares/rl01c5-candidato-consolidado.json",
+    "data/entries.json",
+    "data/genesis_1_24_bes.json",
+    "data/genesis_25_50_bes.json"
+  ],
+  "criterio": "Tipo del referente narrativo, no identificación histórica, ni certeza de emplazamiento. Tipo provisional si la ficha propone interpretación no explícita en BES. Sin revisión académica externa; no publicar tipos ni cambiar IDs.",
+  "control": {
+    "registros": 106,
+    "referentes_discutidos_revisados": 15,
+    "cambios_tipo": 8,
+    "referencias_BES_resueltas": 389,
+    "referencias_BES_no_resueltas": [],
+    "tipos": {
+      "asentamiento": 40,
+      "territorio_region": 22,
+      "remision_identidad": 3,
+      "referente_o_tipo_discutido": 9,
+      "remision_especificidad": 1,
+      "paraje_hito": 13,
+      "curso_fluvial": 7,
+      "masa_agua": 1,
+      "pozo": 5,
+      "relieve_valle": 5
+    }
+  },
+  "propuestas": [
+    {
+      "id": "RL-01d.1",
+      "accion": "Conservar tipología de los 89 registros no discutidos y sin cambio; matices narrativos y casos de tipo provisional según matriz."
+    },
+    {
+      "id": "RL-01d.2",
+      "accion": "Reclasificar seis de los quince casos: En-Mispat, Hazezon-tamar, Salem, Save Quiriataim, Mahanaim, Peniel; las primeras cuatro con reserva provisional, las dos últimas parajes narrativos."
+    },
+    {
+      "id": "RL-01d.3",
+      "accion": "Mantener nueve referentes con tipo indeterminado: Bered, Calne, Goim, Ham, Hoba, Lasa, Mesa, Rehobot-ir, Enaim; no eliminarlos ni asignar geometría por defecto."
+    },
+    {
+      "id": "RL-01d.4",
+      "accion": "Reclasificar Moria como territorio/región y Sucot de Jacob como paraje de asentamiento narrativo, preservando identidades."
+    },
+    {
+      "id": "RL-01d.5",
+      "accion": "Adoptar matriz de 106 registros como dato editorial interno; conservar orden alfabético, separar evidencia textual de identificación y geometría; revisar 16 tipos provisionales en RL-03 y cartografía RL-04."
+    }
+  ],
+  "registros": [
+    {
+      "id": "lugares/acad",
+      "titulo": "Acad",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Centro del reino en 10:10; ciudad según ficha, identificación no probada por el versículo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:10",
+          "texto_BES": "Al principio su reino incluía Babel, Erec, Acad y Calne, en la tierra de Sinar."
+        }
+      ],
+      "fuente_ficha": "Ciudad mencionada entre las fundadas por Nimrod (Gn 10:10) y que se suele identificar con Akkad o Acadia. Ésta fue la capital del primer imperio conocido en la Historia, fundado por Sargón de Acad alrededor del 2300 a.C. Aunque su ubicación exacta si",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/adma",
+      "titulo": "Adma",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de la coalición de Gn 14; ubicación no deducible.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 14:2",
+          "texto_BES": "estos reyes hicieron guerra contra Bera, rey de Sodoma; Birsa, rey de Gomorra; Sinab, rey de Adma; Semeber, rey de Zeboim; y el rey de Bela, que es Zoar."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        }
+      ],
+      "fuente_ficha": "Una de las cinco ciudades de la llanura de Sidim (Génesis 10:19; 14:2), fue destruida por Dios debido a la corrupción y la maldad de sus habitantes (Gn 18–19; Dt 29:23). No se han identificado restos arqueológicos específicos de Adma, por lo que su l",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/asiria",
+      "titulo": "Asiria",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra de destino en 10:11 y referencia regional en 2:14; extensión histórica pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:14",
+          "texto_BES": "El tercer río se llamaba Tigris y corría al oriente de Asiria. El cuarto río era el Éufrates."
+        },
+        {
+          "ref": "Gn 10:11",
+          "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala."
+        }
+      ],
+      "fuente_ficha": "Antiguo imperio mesopotámico ubicado en el norte del actual Iraq y partes de Siria, conocido por su poderoso ejército y sus avances en administración y arquitectura. Aparte de su poderío militar, fue un estado que destacó por su eficiente administrac",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/astarot-carnaim",
+      "titulo": "Astarot Karnaim",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Lugar habitado asociado a refaítas; asentamiento según ficha, no prueba de sitio exacto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:5",
+          "texto_BES": "En el año catorce, Quedorlaomer y los reyes que estaban con él derrotaron a los refaítas en Astarot Karnaim, a los zuzim en Ham y a los emim en Save Quiriataim."
+        }
+      ],
+      "fuente_ficha": "Una de las ciudades conquistadas por Quedorlaomer y sus aliados durante su campaña en la región.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/babel",
+      "titulo": "Babel",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad y centro del reino; no confundir con torre.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:10",
+          "texto_BES": "Al principio su reino incluía Babel, Erec, Acad y Calne, en la tierra de Sinar."
+        },
+        {
+          "ref": "Gn 11:9",
+          "texto_BES": "Por eso la ciudad fue llamada Babel, porque allí el Señor confundió el idioma de toda la tierra y desde allí los dispersó por toda la tierra."
+        }
+      ],
+      "fuente_ficha": "Ciudad emblemática de Mesopotamia que formaba parte del Reino de Nimrod (Gn 10:10) y fue el escenario de la construcción de la Torre de Babel (Gn 11:1-9). Es generalmente identificada con Babilonia, Babel simboliza tanto el apogeo de la civilización ",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/beerseba",
+      "titulo": "Beerseba",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Nombre de ciudad en 26:33; uso territorial secundario y pozos independientes.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 21:14",
+          "texto_BES": "Abraham se levantó temprano por la mañana. Dio a Agar pan y un odre de agua, se los puso sobre los hombros y le entregó al muchacho. Luego la despidió. Ella salió y anduvo sin rumbo por el desierto de Beerseba."
+        },
+        {
+          "ref": "Gn 21:31",
+          "texto_BES": "Por eso aquel lugar fue llamado Beerseba, porque allí los dos hicieron un juramento."
+        },
+        {
+          "ref": "Gn 21:32",
+          "texto_BES": "Después de hacer un pacto en Beerseba, Abimelec y Ficol, jefe de su ejército, regresaron a la tierra de los filisteos."
+        },
+        {
+          "ref": "Gn 21:33",
+          "texto_BES": "Abraham plantó un árbol en Beerseba y allí adoró al Señor, el Dios eterno."
+        },
+        {
+          "ref": "Gn 22:19",
+          "texto_BES": "Abraham volvió con sus siervos, y juntos regresaron a Beerseba. Abraham siguió viviendo allí."
+        },
+        {
+          "ref": "Gn 26:23",
+          "texto_BES": "Desde allí Isaac subió a Beerseba."
+        },
+        {
+          "ref": "Gn 26:33",
+          "texto_BES": "Isaac llamó al pozo Seba. Por eso la ciudad se llama Beerseba hasta hoy."
+        },
+        {
+          "ref": "Gn 28:10",
+          "texto_BES": "Jacob salió de Beerseba y fue hacia Harán."
+        },
+        {
+          "ref": "Gn 46:1",
+          "texto_BES": "Israel partió con todo lo que tenía y llegó a Beerseba. Allí ofreció sacrificios al Dios de su padre Isaac."
+        },
+        {
+          "ref": "Gn 46:5",
+          "texto_BES": "Entonces Jacob salió de Beerseba. Sus hijos llevaron a su padre, a sus niños y a sus mujeres en los carros que el faraón había enviado."
+        }
+      ],
+      "fuente_ficha": "Ciudad y región del sur de Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/bela",
+      "titulo": "Bela",
+      "tipo_anterior": "remision_identidad",
+      "tipo_propuesto": "remision_identidad",
+      "estado_tipo": "remision",
+      "justificacion": "Remisión de identidad a Zoar, no nuevo asentamiento.",
+      "referencias_cotejadas": [],
+      "fuente_ficha": "Ver Zoar.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/bered",
+      "titulo": "Bered",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Entre Cades y Bered sitúa la fuente; no indica si Bered era población o región.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 16:14",
+          "texto_BES": "Por eso aquella fuente fue llamada Beer-lahai-roi. Está entre Cades y Bered."
+        }
+      ],
+      "fuente_ficha": "Posible localidad o región mencionada en relación con el encuentro de Agar con el ángel del Señor mientras huía de Sara. Está asociada a un pozo conocido como Beer-lajai-roi (Pozo del Viviente-que-me-ve).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/bet-el",
+      "titulo": "Betel",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad nombrada en 28:19, con Luz y El-Betel contextual.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:8",
+          "texto_BES": "Desde allí pasó a la región montañosa al oriente de Betel y levantó su tienda, con Betel al occidente y Hai al oriente. Allí construyó un altar al Señor y adoró al Señor."
+        },
+        {
+          "ref": "Gn 13:3",
+          "texto_BES": "Desde el Neguev siguió viajando hasta Betel, al lugar donde antes había puesto su tienda, entre Betel y Hai."
+        },
+        {
+          "ref": "Gn 28:19",
+          "texto_BES": "Llamó Betel a aquel lugar, aunque antes la ciudad se llamaba Luz."
+        },
+        {
+          "ref": "Gn 31:13",
+          "texto_BES": "Yo soy el Dios de Betel, donde ungiste una piedra como pilar y me hiciste un voto. Ahora levántate, sal de esta tierra y vuelve a la tierra donde naciste”»."
+        },
+        {
+          "ref": "Gn 35:1",
+          "texto_BES": "Dios dijo a Jacob: «Levántate, ve a Betel y vive allí. Construye un altar al Dios que se te apareció cuando huías de tu hermano Esaú»."
+        },
+        {
+          "ref": "Gn 35:3",
+          "texto_BES": "Levantémonos y vayamos a Betel. Allí construiré un altar al Dios que me respondió cuando estaba en dificultad y que estuvo conmigo en todo mi camino»."
+        },
+        {
+          "ref": "Gn 35:6",
+          "texto_BES": "Jacob y toda la gente que estaba con él llegaron a Luz, es decir, Betel, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 35:7",
+          "texto_BES": "Allí construyó un altar y llamó al lugar El-Betel, porque allí Dios se le había aparecido cuando huía de su hermano."
+        },
+        {
+          "ref": "Gn 35:8",
+          "texto_BES": "Débora, la nodriza de Rebeca, murió y fue sepultada debajo de una encina cerca de Betel. Por eso llamaron al lugar Alón-bacut."
+        },
+        {
+          "ref": "Gn 35:15",
+          "texto_BES": "Jacob llamó Betel al lugar donde Dios había hablado con él."
+        },
+        {
+          "ref": "Gn 35:16",
+          "texto_BES": "Después salieron de Betel. Cuando todavía estaban a cierta distancia de Efrata, Raquel comenzó a dar a luz y tuvo un parto muy difícil."
+        },
+        {
+          "ref": "Gn 48:3",
+          "texto_BES": "Jacob dijo a José: «Dios, el que gobierna sobre todo, se me apareció en Luz, en la tierra de Canaán, y me bendijo."
+        }
+      ],
+      "fuente_ficha": "Ciudad de gran importancia histórica y espiritual en la tradición bíblica. Estaba situada al norte de Jerusalén, en la región montañosa de Canaán. Abram levantó un altar en un monte entre Bet-el y Hai (Gn 12:8) y posteriormente Jacob tuvo un sueño co",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/cades",
+      "titulo": "Cades",
+      "tipo_anterior": "remision_identidad",
+      "tipo_propuesto": "remision_identidad",
+      "estado_tipo": "remision",
+      "justificacion": "Remisión de identidad a En-Mispat; no duplicar ficha principal.",
+      "referencias_cotejadas": [],
+      "fuente_ficha": "Ver En-Mispat.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/cala",
+      "titulo": "Cala",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad construida en 10:11, separada de Nínive y Resen.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:11",
+          "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala."
+        },
+        {
+          "ref": "Gn 10:12",
+          "texto_BES": "También construyó Resen entre Nínive y Cala. Esta era una ciudad muy grande."
+        }
+      ],
+      "fuente_ficha": "Ciudad listada como una de las fundadas por Nimrod (Gn 10:11). Es identificada con el sitio arqueológico de Kalhu o Nimrud, ubicado cerca del río Tigris en el actual Irak. Durante el Imperio Neoasirio, especialmente bajo el reinado de Asurnasirpal II",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/calne",
+      "titulo": "Calne",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "BES enumera Calne en el reino; ficha registra lectura alternativa no toponímica. No decidir crítica textual aquí.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:10",
+          "texto_BES": "Al principio su reino incluía Babel, Erec, Acad y Calne, en la tierra de Sinar."
+        }
+      ],
+      "fuente_ficha": "Ciudad aparentemente mencionada entre las fundadas por Nimrod (Gn 10:10). Actualmente, se cree que es una expresión que significa “todas ellas” refiriéndose a las ciudades anteriormente en la lista. No sería por tanto un lugar físico; aunque Amos ref",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/canaan",
+      "titulo": "Canaán",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra o territorio; no persona ni población; límites según contexto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 11:31",
+          "texto_BES": "Taré tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Sarai, mujer de Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero llegaron a Harán y se quedaron allí."
+        },
+        {
+          "ref": "Gn 12:5",
+          "texto_BES": "Abram tomó a Sarai, su mujer, a Lot, hijo de su hermano, todos los bienes que habían reunido y los siervos que habían adquirido en Harán. Salieron para ir a la tierra de Canaán y llegaron allí."
+        },
+        {
+          "ref": "Gn 13:12",
+          "texto_BES": "Abram vivió en la tierra de Canaán, mientras Lot vivió entre las ciudades de la llanura y fue levantando sus tiendas cerca de Sodoma."
+        },
+        {
+          "ref": "Gn 16:3",
+          "texto_BES": "Después de que Abram había vivido diez años en la tierra de Canaán, Sarai tomó a Agar, su sierva egipcia, y se la dio a Abram como mujer."
+        },
+        {
+          "ref": "Gn 17:8",
+          "texto_BES": "Te daré a ti y a tu descendencia toda la tierra de Canaán, donde ahora vives como extranjero. Será su herencia para siempre, y yo seré su Dios»."
+        },
+        {
+          "ref": "Gn 23:2",
+          "texto_BES": "Murió en Quiriat-arba, es decir, Hebrón, en la tierra de Canaán. Abraham fue a llorar y guardar luto por Sara."
+        },
+        {
+          "ref": "Gn 23:19",
+          "texto_BES": "Después Abraham sepultó a Sara, su esposa, en la cueva del campo de Macpela, cerca de Mamre, es decir, Hebrón, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 31:18",
+          "texto_BES": "Puso en marcha todo su ganado y todos los bienes que había conseguido en Padán-aram, y se preparó para ir a Isaac, su padre, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 33:18",
+          "texto_BES": "Después de regresar de Padán-aram, Jacob llegó sano y salvo a la ciudad de Siquem, en la tierra de Canaán, y levantó su campamento frente a la ciudad."
+        },
+        {
+          "ref": "Gn 35:6",
+          "texto_BES": "Jacob y toda la gente que estaba con él llegaron a Luz, es decir, Betel, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 36:2",
+          "texto_BES": "Esaú tomó mujeres de Canaán: Ada, hija de Elón el hitita; Aholibama, hija de Aná y nieta de Zibeón el heveo;"
+        },
+        {
+          "ref": "Gn 36:5",
+          "texto_BES": "Aholibama dio a luz a Jeús, Jaalam y Coré. Estos fueron los hijos de Esaú que nacieron en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 36:6",
+          "texto_BES": "Esaú tomó a sus mujeres, sus hijos, sus hijas, toda la gente de su casa, su ganado, sus animales y todos los bienes que había conseguido en Canaán, y se fue lejos de su hermano Jacob."
+        },
+        {
+          "ref": "Gn 37:1",
+          "texto_BES": "Jacob vivía en la tierra de Canaán, donde su padre había vivido como extranjero."
+        },
+        {
+          "ref": "Gn 42:5",
+          "texto_BES": "Así los hijos de Israel fueron a comprar grano junto con otros que iban a Egipto, porque había hambre en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 42:7",
+          "texto_BES": "José reconoció a sus hermanos en cuanto los vio, pero fingió no conocerlos y les habló con dureza: «¿De dónde vienen?». Ellos respondieron: «De la tierra de Canaán, para comprar alimento»."
+        },
+        {
+          "ref": "Gn 42:13",
+          "texto_BES": "Ellos respondieron: «Tus siervos somos doce hermanos, hijos de un mismo hombre en la tierra de Canaán. El menor está ahora con nuestro padre, y otro ya no está»."
+        },
+        {
+          "ref": "Gn 42:29",
+          "texto_BES": "Cuando llegaron a la tierra de Canaán, contaron a Jacob, su padre, todo lo sucedido:"
+        },
+        {
+          "ref": "Gn 42:32",
+          "texto_BES": "Somos doce hermanos, hijos de un mismo padre. Uno ya no está, y el menor está ahora con nuestro padre en la tierra de Canaán”."
+        },
+        {
+          "ref": "Gn 44:8",
+          "texto_BES": "Nosotros te devolvimos desde Canaán el dinero que encontramos en nuestros sacos. ¿Cómo podríamos robar plata u oro de la casa de tu señor?"
+        },
+        {
+          "ref": "Gn 45:17",
+          "texto_BES": "Entonces el faraón dijo a José: «Di a tus hermanos: “Carguen sus animales y regresen a la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 45:25",
+          "texto_BES": "Ellos salieron de Egipto y llegaron a la tierra de Canaán, donde estaba Jacob, su padre."
+        },
+        {
+          "ref": "Gn 46:6",
+          "texto_BES": "También llevaron su ganado y todos los bienes que habían adquirido en la tierra de Canaán. Así Jacob y toda su familia llegaron a Egipto."
+        },
+        {
+          "ref": "Gn 46:12",
+          "texto_BES": "Los hijos de Judá fueron Er, Onán, Sela, Pérez y Zera. Er y Onán habían muerto en la tierra de Canaán. Los hijos de Pérez fueron Hezrón y Hamul."
+        },
+        {
+          "ref": "Gn 46:31",
+          "texto_BES": "José dijo a sus hermanos y a la familia de su padre: «Iré a informar al faraón: “Mis hermanos y la familia de mi padre han venido a mí desde la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 47:1",
+          "texto_BES": "José fue a informar al faraón: «Mi padre y mis hermanos han llegado de la tierra de Canaán con sus ovejas, su ganado y todo lo que tienen. Ahora están en la tierra de Gosén»."
+        },
+        {
+          "ref": "Gn 47:4",
+          "texto_BES": "También dijeron: «Hemos venido a vivir por un tiempo en esta tierra porque no hay pasto para nuestros rebaños en Canaán. El hambre es muy fuerte allí. Por favor, permite que tus siervos vivan en la tierra de Gosén»."
+        },
+        {
+          "ref": "Gn 47:13",
+          "texto_BES": "El hambre era tan fuerte que no había alimento en ningún lugar. Egipto y Canaán sufrían mucho por causa del hambre."
+        },
+        {
+          "ref": "Gn 47:14",
+          "texto_BES": "José reunió todo el dinero que había en Egipto y Canaán a cambio del grano que compraban, y llevó el dinero a la casa del faraón."
+        },
+        {
+          "ref": "Gn 47:15",
+          "texto_BES": "Cuando se acabó el dinero en Egipto y Canaán, todos los egipcios fueron a José y dijeron: «Danos alimento. ¿Por qué hemos de morir delante de ti? Ya no tenemos dinero»."
+        },
+        {
+          "ref": "Gn 48:3",
+          "texto_BES": "Jacob dijo a José: «Dios, el que gobierna sobre todo, se me apareció en Luz, en la tierra de Canaán, y me bendijo."
+        },
+        {
+          "ref": "Gn 48:7",
+          "texto_BES": "Cuando yo regresaba de Padán, Raquel murió a mi lado en la tierra de Canaán, cuando todavía faltaba cierta distancia para llegar a Efrata. La sepulté allí, junto al camino a Efrata, es decir, Belén»."
+        },
+        {
+          "ref": "Gn 49:30",
+          "texto_BES": "en la cueva del campo de Macpela, cerca de Mamre, en la tierra de Canaán. Abraham compró ese campo a Efrón el hitita como lugar de sepultura."
+        },
+        {
+          "ref": "Gn 50:5",
+          "texto_BES": "“Mi padre me hizo jurar: ‘Cuando muera, entiérrame en la tumba que preparé para mí en la tierra de Canaán’. Permíteme ahora ir a enterrar a mi padre y después regresaré”»."
+        },
+        {
+          "ref": "Gn 50:11",
+          "texto_BES": "Cuando los habitantes de Canaán vieron el duelo en Atad, dijeron: «Los egipcios están haciendo un gran duelo». Por eso llamaron a aquel lugar Abel-mizraim, al otro lado del Jordán."
+        },
+        {
+          "ref": "Gn 50:13",
+          "texto_BES": "Lo llevaron a la tierra de Canaán y lo sepultaron en la cueva del campo de Macpela, cerca de Mamre, el campo que Abraham había comprado a Efrón el hitita como propiedad para sepultura."
+        }
+      ],
+      "fuente_ficha": "Tierra prometida por Dios a Abraham (Gn 12:7). Abarcaba la región situada entre el río Jordán y el mar Mediterráneo, incluyendo partes del actual Israel, Líbano, Jordania y Siria. Conocida como un cruce de culturas y rutas comerciales, Canaán fue hab",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "titulo": "Cueva de Macpela",
+      "tipo_anterior": "remision_especificidad",
+      "tipo_propuesto": "remision_especificidad",
+      "estado_tipo": "remision",
+      "justificacion": "Cueva física en el emplazamiento de Macpela, remisión por especificidad, no sinonimia.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 23:9",
+          "texto_BES": "Pídanle que me venda la cueva de Macpela, que está al final de su campo. Que me la venda por su precio completo como propiedad para sepultura entre ustedes»."
+        },
+        {
+          "ref": "Gn 23:11",
+          "texto_BES": "«No, señor mío. Escúchame. Te doy el campo y también la cueva que está en él. Delante de mi pueblo te la doy para que sepultes a tu esposa»."
+        },
+        {
+          "ref": "Gn 23:17",
+          "texto_BES": "Así el campo de Efrón en Macpela, cerca de Mamre, junto con la cueva y todos los árboles que había dentro y alrededor del campo,"
+        },
+        {
+          "ref": "Gn 23:19",
+          "texto_BES": "Después Abraham sepultó a Sara, su esposa, en la cueva del campo de Macpela, cerca de Mamre, es decir, Hebrón, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 23:20",
+          "texto_BES": "Así el campo y la cueva pasaron de los hijos de Het a Abraham como propiedad para sepultura."
+        },
+        {
+          "ref": "Gn 25:9",
+          "texto_BES": "Sus hijos Isaac e Ismael lo sepultaron en la cueva de Macpela, en el campo de Efrón hijo de Zohar el hitita, cerca de Mamre."
+        },
+        {
+          "ref": "Gn 49:29",
+          "texto_BES": "Después les dio estas instrucciones: «Estoy por reunirme con mi pueblo. Sepúltenme con mis padres en la cueva del campo de Efrón el hitita,"
+        },
+        {
+          "ref": "Gn 49:30",
+          "texto_BES": "en la cueva del campo de Macpela, cerca de Mamre, en la tierra de Canaán. Abraham compró ese campo a Efrón el hitita como lugar de sepultura."
+        },
+        {
+          "ref": "Gn 49:32",
+          "texto_BES": "El campo y la cueva fueron comprados a los hijos de Het»."
+        },
+        {
+          "ref": "Gn 50:13",
+          "texto_BES": "Lo llevaron a la tierra de Canaán y lo sepultaron en la cueva del campo de Macpela, cerca de Mamre, el campo que Abraham había comprado a Efrón el hitita como propiedad para sepultura."
+        }
+      ],
+      "fuente_ficha": "Ver [[lugares/macpela|Macpela]].",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/cus",
+      "titulo": "Cus",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra circundada por Gihón; no persona ni identificación automática con Kush.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:13",
+          "texto_BES": "El segundo río se llamaba Gihón y rodeaba toda la tierra de Cus."
+        }
+      ],
+      "fuente_ficha": "Región rodeada por el río Gihón (Gn 2:13). Se desconoce su ubicación actual; aunque tradicionalmente se asocia a Etiopía.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/damasco",
+      "titulo": "Damasco",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Referencia urbana para la persecución en 14:15; no prueba de extensión histórica.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:15",
+          "texto_BES": "Durante la noche Abram dividió a sus hombres en grupos, atacó a los reyes y los derrotó. Los persiguió hasta Hoba, al norte de Damasco."
+        },
+        {
+          "ref": "Gn 15:2",
+          "texto_BES": "Abram respondió: «Señor Dios, ¿qué me darás? No tengo hijos, y Eliezer de Damasco heredará todo lo que tengo»."
+        }
+      ],
+      "fuente_ficha": "Una de las ciudades más importantes de Oriente Medio y una de las más antiguas del mundo. En todas las épocas ha sido una metrópolis clave en la región de Oriente Medio: ya fuera bajo Roma, Bizancio, el Califato o el Imperio Otomano, la actual capita",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/dan",
+      "titulo": "Dan",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Destino de persecución en 14:14; asentamiento según ficha, identificación histórica pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:14",
+          "texto_BES": "Cuando Abram oyó que su pariente había sido tomado prisionero, reunió a trescientos dieciocho hombres entrenados que habían nacido en su casa y salió en persecución hasta Dan."
+        }
+      ],
+      "fuente_ficha": "Lugar conocido como el límite norte de Israel en varios relatos y asociado con la migración de la tribu de Dan.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/eden",
+      "titulo": "Edén",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región y jardín distinguidos dentro de ficha única; no emplazamiento demostrado.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:8",
+          "texto_BES": "El Señor Dios plantó un jardín en Edén, al oriente, y allí puso al hombre que había formado."
+        },
+        {
+          "ref": "Gn 2:10",
+          "texto_BES": "De Edén salía un río que regaba el jardín. Desde allí se dividía en cuatro ríos."
+        },
+        {
+          "ref": "Gn 2:15",
+          "texto_BES": "El Señor Dios tomó al hombre y lo puso en el jardín de Edén para que lo cultivara y lo cuidara."
+        },
+        {
+          "ref": "Gn 3:23",
+          "texto_BES": "Por eso el Señor Dios lo expulsó del jardín de Edén para que trabajara la tierra de la que había sido tomado."
+        },
+        {
+          "ref": "Gn 3:24",
+          "texto_BES": "Expulsó al hombre y puso al oriente del jardín de Edén querubines y una espada de fuego que giraba en todas direcciones, para guardar el camino hacia el árbol de la vida."
+        },
+        {
+          "ref": "Gn 4:16",
+          "texto_BES": "Caín se alejó de la presencia del Señor y vivió en la tierra de Nod, al oriente de Edén."
+        }
+      ],
+      "fuente_ficha": "Región o localidad al este de la cuál, Dios plantó un huerto o jardín al principio de los tiempos (Gn 2:8). Éste estaba poblado por “todo árbol delicioso a la vista, y bueno para comer” (Gn 2:9). En su centro se encontraban el Árbol de la Vida y el Á",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/egipto",
+      "titulo": "Egipto",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "País/territorio; mantener texto histórico de ficha sin revisión hasta Éxodo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:10",
+          "texto_BES": "Hubo hambre en aquella tierra, y Abram bajó a Egipto para vivir allí por un tiempo, porque el hambre era muy fuerte."
+        },
+        {
+          "ref": "Gn 12:11",
+          "texto_BES": "Cuando estaba por entrar en Egipto, dijo a Sarai, su mujer: «Sé que eres una mujer muy hermosa."
+        },
+        {
+          "ref": "Gn 12:14",
+          "texto_BES": "Cuando Abram entró en Egipto, los egipcios vieron que Sarai era muy hermosa."
+        },
+        {
+          "ref": "Gn 13:1",
+          "texto_BES": "Abram salió de Egipto y fue al Neguev con su mujer, con todo lo que tenía y con Lot."
+        },
+        {
+          "ref": "Gn 13:10",
+          "texto_BES": "Lot miró toda la llanura del Jordán y vio que estaba bien regada. Esto fue antes de que el Señor destruyera Sodoma y Gomorra. La región era como el jardín del Señor y como la tierra de Egipto en dirección a Zoar."
+        },
+        {
+          "ref": "Gn 21:21",
+          "texto_BES": "Vivió en el desierto de Parán, y su madre le consiguió una mujer de Egipto."
+        },
+        {
+          "ref": "Gn 25:18",
+          "texto_BES": "Sus descendientes vivieron desde Havila hasta Sur, al oriente de Egipto. Se establecieron frente a todos sus hermanos."
+        },
+        {
+          "ref": "Gn 26:2",
+          "texto_BES": "El Señor se apareció a Isaac y le dijo: «No bajes a Egipto. Quédate en la tierra que yo te mostraré."
+        },
+        {
+          "ref": "Gn 37:25",
+          "texto_BES": "Luego se sentaron a comer. Al levantar la vista, vieron una caravana de ismaelitas que venía de Galaad rumbo a Egipto. Sus camellos llevaban especias y perfumes."
+        },
+        {
+          "ref": "Gn 37:28",
+          "texto_BES": "Cuando pasaron unos comerciantes madianitas, sacaron a José del pozo y lo vendieron a los ismaelitas por veinte piezas de plata. Ellos llevaron a José a Egipto."
+        },
+        {
+          "ref": "Gn 37:36",
+          "texto_BES": "Mientras tanto, en Egipto, los madianitas vendieron a José a Potifar, un alto funcionario del faraón."
+        },
+        {
+          "ref": "Gn 39:1",
+          "texto_BES": "José fue llevado a Egipto. Potifar, un egipcio que era alto funcionario del faraón, lo compró a los ismaelitas que lo habían llevado allí."
+        },
+        {
+          "ref": "Gn 40:1",
+          "texto_BES": "Después de estas cosas, el copero principal y el panadero principal del faraón hicieron algo contra su señor, el rey de Egipto."
+        },
+        {
+          "ref": "Gn 40:5",
+          "texto_BES": "Una noche, el copero y el panadero del rey de Egipto tuvieron cada uno un sueño. Cada sueño tenía su propio significado."
+        },
+        {
+          "ref": "Gn 41:8",
+          "texto_BES": "Por la mañana estaba preocupado. Mandó llamar a todos los sabios y adivinos de Egipto y les contó sus sueños, pero ninguno pudo interpretarlos."
+        },
+        {
+          "ref": "Gn 41:19",
+          "texto_BES": "Después salieron otras siete vacas muy flacas y feas. Nunca había visto vacas tan malas en toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:29",
+          "texto_BES": "Vendrán siete años de gran abundancia en toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:33",
+          "texto_BES": "Ahora el faraón debe buscar un hombre sabio y prudente y ponerlo a cargo de la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:36",
+          "texto_BES": "Ese alimento quedará guardado para los siete años de hambre que vendrán sobre Egipto, para que el país no sea destruido por el hambre»."
+        },
+        {
+          "ref": "Gn 41:41",
+          "texto_BES": "El faraón añadió: «Mira, te pongo a cargo de toda la tierra de Egipto»."
+        },
+        {
+          "ref": "Gn 41:43",
+          "texto_BES": "Lo hizo subir en su segundo carro, y delante de él gritaban: «¡Abran paso!». Así lo puso a cargo de toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:44",
+          "texto_BES": "El faraón dijo a José: «Yo soy el faraón, pero sin tu orden nadie hará nada en toda la tierra de Egipto»."
+        },
+        {
+          "ref": "Gn 41:45",
+          "texto_BES": "El faraón dio a José el nombre Zafnat-panea y le dio como mujer a Asenat, hija de Potifera, sacerdote de On. José recorrió toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:46",
+          "texto_BES": "José tenía treinta años cuando se presentó ante el faraón, rey de Egipto. Después salió de la presencia del faraón y recorrió todo Egipto."
+        },
+        {
+          "ref": "Gn 41:53",
+          "texto_BES": "Terminaron los siete años de abundancia en Egipto,"
+        },
+        {
+          "ref": "Gn 41:54",
+          "texto_BES": "y comenzaron los siete años de hambre, como José había dicho. Había hambre en todas las tierras, pero en todo Egipto había alimento."
+        },
+        {
+          "ref": "Gn 41:55",
+          "texto_BES": "Cuando toda la tierra de Egipto comenzó a sufrir hambre, el pueblo pidió alimento al faraón. Él dijo a todos los egipcios: «Vayan a José y hagan lo que él les diga»."
+        },
+        {
+          "ref": "Gn 41:56",
+          "texto_BES": "El hambre se extendió por toda la tierra. José abrió los almacenes y vendió grano a los egipcios, porque el hambre era muy fuerte en Egipto."
+        },
+        {
+          "ref": "Gn 41:57",
+          "texto_BES": "De todas las tierras venían a Egipto para comprar grano a José, porque el hambre era muy fuerte en todas partes."
+        },
+        {
+          "ref": "Gn 42:1",
+          "texto_BES": "Cuando Jacob supo que había grano en Egipto, dijo a sus hijos: «¿Por qué se quedan mirándose unos a otros?"
+        },
+        {
+          "ref": "Gn 42:2",
+          "texto_BES": "He oído que hay grano en Egipto. Bajen allá y compren alimento para nosotros, para que vivamos y no muramos»."
+        },
+        {
+          "ref": "Gn 42:3",
+          "texto_BES": "Entonces diez hermanos de José bajaron a Egipto para comprar grano."
+        },
+        {
+          "ref": "Gn 42:5",
+          "texto_BES": "Así los hijos de Israel fueron a comprar grano junto con otros que iban a Egipto, porque había hambre en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 42:6",
+          "texto_BES": "José era el gobernador de Egipto y el que vendía grano a toda la gente. Cuando sus hermanos llegaron, se inclinaron delante de él rostro en tierra."
+        },
+        {
+          "ref": "Gn 43:2",
+          "texto_BES": "Cuando se acabó el grano que habían traído de Egipto, su padre les dijo: «Vuelvan y compren un poco más de alimento»."
+        },
+        {
+          "ref": "Gn 43:15",
+          "texto_BES": "Los hombres tomaron el regalo, el doble de dinero y a Benjamín. Bajaron a Egipto y se presentaron ante José."
+        },
+        {
+          "ref": "Gn 45:4",
+          "texto_BES": "José les dijo: «Acérquense a mí, por favor». Ellos se acercaron, y él dijo: «Yo soy José, su hermano, a quien ustedes vendieron para que fuera llevado a Egipto."
+        },
+        {
+          "ref": "Gn 45:8",
+          "texto_BES": "Así que no fueron ustedes quienes me enviaron aquí, sino Dios. Él me ha hecho como padre del faraón, señor de toda su casa y gobernador de toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 45:9",
+          "texto_BES": "Regresen pronto a mi padre y díganle: “Tu hijo José dice: Dios me ha hecho señor de todo Egipto. Baja a verme sin demora."
+        },
+        {
+          "ref": "Gn 45:13",
+          "texto_BES": "Cuéntenle a mi padre toda la autoridad que tengo en Egipto y todo lo que han visto. Tráiganlo aquí pronto»."
+        },
+        {
+          "ref": "Gn 45:18",
+          "texto_BES": "Traigan a su padre y a sus familias y vuelvan a mí. Yo les daré lo mejor de la tierra de Egipto y comerán de lo mejor del país”."
+        },
+        {
+          "ref": "Gn 45:19",
+          "texto_BES": "También diles: “Tomen carros de Egipto para sus niños y sus mujeres, traigan a su padre y regresen."
+        },
+        {
+          "ref": "Gn 45:20",
+          "texto_BES": "No se preocupen por sus bienes, porque lo mejor de toda la tierra de Egipto será de ustedes”»."
+        },
+        {
+          "ref": "Gn 45:23",
+          "texto_BES": "A su padre le envió diez asnos cargados con las mejores cosas de Egipto y diez asnas cargadas con grano, pan y alimento para el viaje."
+        },
+        {
+          "ref": "Gn 45:25",
+          "texto_BES": "Ellos salieron de Egipto y llegaron a la tierra de Canaán, donde estaba Jacob, su padre."
+        },
+        {
+          "ref": "Gn 45:26",
+          "texto_BES": "Le dijeron: «¡José todavía vive! Él gobierna toda la tierra de Egipto». Jacob quedó inmóvil, porque no podía creerles."
+        },
+        {
+          "ref": "Gn 46:3",
+          "texto_BES": "Dios dijo: «Yo soy Dios, el Dios de tu padre. No tengas miedo de bajar a Egipto, porque allí haré de ti una gran nación."
+        },
+        {
+          "ref": "Gn 46:4",
+          "texto_BES": "Yo bajaré contigo a Egipto y también te haré volver. Y cuando mueras, José estará a tu lado»."
+        },
+        {
+          "ref": "Gn 46:6",
+          "texto_BES": "También llevaron su ganado y todos los bienes que habían adquirido en la tierra de Canaán. Así Jacob y toda su familia llegaron a Egipto."
+        },
+        {
+          "ref": "Gn 46:8",
+          "texto_BES": "Estos son los nombres de los hijos de Israel que fueron a Egipto: Jacob y sus hijos. Rubén era el hijo mayor de Jacob."
+        },
+        {
+          "ref": "Gn 46:20",
+          "texto_BES": "En Egipto, Asenat, hija de Potifera, sacerdote de On, dio a José dos hijos: Manasés y Efraín."
+        },
+        {
+          "ref": "Gn 46:26",
+          "texto_BES": "Las personas que fueron con Jacob a Egipto y que descendían directamente de él eran sesenta y seis, sin contar las mujeres de sus hijos."
+        },
+        {
+          "ref": "Gn 46:27",
+          "texto_BES": "José tuvo dos hijos en Egipto. En total, setenta personas de la familia de Jacob fueron a Egipto."
+        },
+        {
+          "ref": "Gn 47:6",
+          "texto_BES": "Toda la tierra de Egipto está delante de ti. Haz que tu padre y tus hermanos vivan en la mejor parte del país. Que vivan en Gosén. Y si sabes que entre ellos hay hombres capaces, ponlos a cargo de mi ganado»."
+        },
+        {
+          "ref": "Gn 47:11",
+          "texto_BES": "José instaló a su padre y a sus hermanos en Egipto y les dio tierras en la mejor parte del país, en la región de Ramesés, como el faraón había ordenado."
+        },
+        {
+          "ref": "Gn 47:13",
+          "texto_BES": "El hambre era tan fuerte que no había alimento en ningún lugar. Egipto y Canaán sufrían mucho por causa del hambre."
+        },
+        {
+          "ref": "Gn 47:14",
+          "texto_BES": "José reunió todo el dinero que había en Egipto y Canaán a cambio del grano que compraban, y llevó el dinero a la casa del faraón."
+        },
+        {
+          "ref": "Gn 47:15",
+          "texto_BES": "Cuando se acabó el dinero en Egipto y Canaán, todos los egipcios fueron a José y dijeron: «Danos alimento. ¿Por qué hemos de morir delante de ti? Ya no tenemos dinero»."
+        },
+        {
+          "ref": "Gn 47:20",
+          "texto_BES": "Así José compró para el faraón toda la tierra de Egipto, porque los egipcios vendieron sus campos debido al hambre. Toda la tierra pasó a ser propiedad del faraón."
+        },
+        {
+          "ref": "Gn 47:21",
+          "texto_BES": "En cuanto al pueblo, José hizo que quedara al servicio del faraón por todo Egipto."
+        },
+        {
+          "ref": "Gn 47:26",
+          "texto_BES": "José estableció como ley sobre las tierras de Egipto, que todavía existe, que una quinta parte de la cosecha pertenece al faraón. Solo las tierras de los sacerdotes no pasaron a ser del faraón."
+        },
+        {
+          "ref": "Gn 47:27",
+          "texto_BES": "Israel vivió en la tierra de Egipto, en la región de Gosén. Allí adquirieron propiedades, tuvieron muchos hijos y se multiplicaron mucho."
+        },
+        {
+          "ref": "Gn 47:28",
+          "texto_BES": "Jacob vivió diecisiete años en Egipto. En total vivió ciento cuarenta y siete años."
+        },
+        {
+          "ref": "Gn 47:29",
+          "texto_BES": "Cuando se acercaba el momento de su muerte, Israel llamó a su hijo José y le dijo: «Si cuento con tu favor, pon tu mano debajo de mi muslo y prométeme que me tratarás con bondad y fidelidad. No me entierres en Egipto."
+        },
+        {
+          "ref": "Gn 47:30",
+          "texto_BES": "Cuando muera y me reúna con mis padres, sácame de Egipto y entiérrame donde ellos están sepultados». José respondió: «Haré lo que me pides»."
+        },
+        {
+          "ref": "Gn 48:5",
+          "texto_BES": "Ahora tus dos hijos, Efraín y Manasés, que te nacieron en Egipto antes de que yo viniera aquí, serán míos. Serán considerados como Rubén y Simeón."
+        },
+        {
+          "ref": "Gn 50:7",
+          "texto_BES": "José fue a enterrar a su padre. Con él fueron todos los funcionarios del faraón, los principales de su casa y los jefes de la tierra de Egipto,"
+        },
+        {
+          "ref": "Gn 50:14",
+          "texto_BES": "Después de sepultar a su padre, José regresó a Egipto con sus hermanos y todos los que habían ido con él."
+        },
+        {
+          "ref": "Gn 50:22",
+          "texto_BES": "José siguió viviendo en Egipto con toda la familia de su padre. Vivió ciento diez años."
+        },
+        {
+          "ref": "Gn 50:26",
+          "texto_BES": "José murió a los ciento diez años. Prepararon su cuerpo con especias y lo pusieron en un ataúd en Egipto."
+        }
+      ],
+      "fuente_ficha": "Descipción. Situado a lo largo del río Nilo, el Egipto antiguo floreció gracias a su rica tierra fértil y su ubicación estratégica, que le permitió desarrollarse como una potencia agrícola, comercial y militar. Su historia abarca más de 3,000 años, d",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/elam",
+      "titulo": "Elam",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Dominio del rey Quedorlaomer; región política, no capital.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:1",
+          "texto_BES": "En tiempos de Amrafel, rey de Sinar; Arioc, rey de Elasar; Quedorlaomer, rey de Elam; y Tidal, rey de Goim,"
+        },
+        {
+          "ref": "Gn 14:9",
+          "texto_BES": "Lucharon contra Quedorlaomer, rey de Elam; Tidal, rey de Goim; Amrafel, rey de Sinar; y Arioc, rey de Elasar. Eran cuatro reyes contra cinco."
+        }
+      ],
+      "fuente_ficha": "Reino situado al este del río Tigris, en el actual suroeste de Irán. Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interact",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/elasar",
+      "titulo": "Elasar",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Dominio de Arioc; entidad política textual, extensión y posible ciudad centro pendientes.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:1",
+          "texto_BES": "En tiempos de Amrafel, rey de Sinar; Arioc, rey de Elasar; Quedorlaomer, rey de Elam; y Tidal, rey de Goim,"
+        },
+        {
+          "ref": "Gn 14:9",
+          "texto_BES": "Lucharon contra Quedorlaomer, rey de Elam; Tidal, rey de Goim; Amrafel, rey de Sinar; y Arioc, rey de Elasar. Eran cuatro reyes contra cinco."
+        }
+      ],
+      "fuente_ficha": "Uno de los reinos que combatieron del lado de Elam, en su guerra contra las ciudades de Canaán (Gn 14).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/en-mispat",
+      "titulo": "En-Mispat",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Gn 14:7 equipara Cades; 16:14 y 20:1 lo usan como referencia espacial. Ficha indica oasis/localidad; sitio geográfico genérico, no identificar con una fuente concreta.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:7",
+          "texto_BES": "Luego regresaron a En-mispat, que es Cades, y destruyeron toda la región de los amalecitas y también a los amorreos que vivían en Hazezon-tamar."
+        },
+        {
+          "ref": "Gn 16:14",
+          "texto_BES": "Por eso aquella fuente fue llamada Beer-lahai-roi. Está entre Cades y Bered."
+        },
+        {
+          "ref": "Gn 20:1",
+          "texto_BES": "Abraham salió de allí hacia la región del Neguev. Vivió entre Cades y Sur, y por un tiempo se quedó en Gerar."
+        }
+      ],
+      "fuente_ficha": "Lugar asociado con eventos importantes en la historia de los patriarcas y las campañas militares, alternativamente recibe el nombre de Cades.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/enoc",
+      "titulo": "Enoc",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad nombrada por Caín en 4:17; no persona de 4:18.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 4:17",
+          "texto_BES": "Caín tuvo relaciones con su mujer. Ella quedó embarazada y dio a luz a Enoc. Caín construyó una ciudad y le puso el nombre de su hijo Enoc."
+        }
+      ],
+      "fuente_ficha": "Ciudad fundada por Caín en honor a su hijo en la región de Nod. (Gn 4:17).  Se desconoce su ubicación actual.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/erec",
+      "titulo": "Erec",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Centro del reino de Nimrod; asentamiento según ficha.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:10",
+          "texto_BES": "Al principio su reino incluía Babel, Erec, Acad y Calne, en la tierra de Sinar."
+        }
+      ],
+      "fuente_ficha": "Ciudad mencionada entre las fundadas por Nimrod (Gn 10:10) y que probablemente sea una trasliteración hebrea del nombre Uruk [Jacobsen, 1939]. Uruk fue una ciudad sumeria localizada al sur de Mesopotamia. Es el lugar más antiguo del que se tienen ves",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/eufrates",
+      "titulo": "Éufrates",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Río explícito; no reconstruir cauce antiguo a partir del moderno.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:14",
+          "texto_BES": "El tercer río se llamaba Tigris y corría al oriente de Asiria. El cuarto río era el Éufrates."
+        },
+        {
+          "ref": "Gn 15:18",
+          "texto_BES": "Ese día el Señor hizo un pacto con Abram y le dijo: «A tu descendencia le doy esta tierra, desde el río de Egipto hasta el gran río Éufrates:"
+        }
+      ],
+      "fuente_ficha": "Es el más occidental de los ríos que definen los límites de Mesopotamia, actualmente nace en Turquía, atraviesa Siria e Iraq y desemboca en el Golfo Pérsico. Fue uno de los cuatro ríos que atravesaban el huerto de Edén (Gn 2:14).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/gaza",
+      "titulo": "Gaza",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Punto de límite de Canaán; asentamiento según ficha.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        }
+      ],
+      "fuente_ficha": "Una de las más antiguas del mundo, fue un importante centro comercial y estratégico en la antigüedad debido a su ubicación en la costa del Mediterráneo, en la ruta que conectaba Egipto con Canaán y Mesopotamia. Mencionada en textos egipcios, asirios ",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/gerar",
+      "titulo": "Gerar",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Localidad y ámbito de residencia; distinguir ciudad de valle o región circundante.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 20:1",
+          "texto_BES": "Abraham salió de allí hacia la región del Neguev. Vivió entre Cades y Sur, y por un tiempo se quedó en Gerar."
+        },
+        {
+          "ref": "Gn 20:2",
+          "texto_BES": "Abraham decía de Sara, su mujer: «Es mi hermana». Entonces Abimelec, rey de Gerar, mandó traer a Sara."
+        },
+        {
+          "ref": "Gn 26:1",
+          "texto_BES": "Hubo hambre en la tierra, además del hambre que había habido en tiempos de Abraham. Isaac fue a Gerar, donde estaba Abimelec, rey de los filisteos."
+        },
+        {
+          "ref": "Gn 26:6",
+          "texto_BES": "Isaac se quedó en Gerar."
+        },
+        {
+          "ref": "Gn 26:17",
+          "texto_BES": "Isaac se fue de allí, levantó su campamento en el valle de Gerar y se quedó a vivir allí."
+        },
+        {
+          "ref": "Gn 26:20",
+          "texto_BES": "Pero los pastores de Gerar discutieron con los pastores de Isaac y dijeron: «El agua es nuestra». Por eso Isaac llamó al pozo Esec, porque habían discutido con él."
+        },
+        {
+          "ref": "Gn 26:26",
+          "texto_BES": "Abimelec fue desde Gerar a ver a Isaac, acompañado por Ahuzat, su consejero, y Ficol, jefe de su ejército."
+        }
+      ],
+      "fuente_ficha": "Ciudad filistea situada en el sur de Canaán, mencionada en el contexto de Abraham e Isaac.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/gihon",
+      "titulo": "Gihón",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Río explícito de Edén; identidad y ubicación desconocidas no cambian su tipo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:13",
+          "texto_BES": "El segundo río se llamaba Gihón y rodeaba toda la tierra de Cus."
+        }
+      ],
+      "fuente_ficha": "Río que atravesaba el huerto de Edén y rodeaba toda la tierra de Cus (Gn 2:13). Se desconoce el nombre actual de este río.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/goim",
+      "titulo": "Goim",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Título real en 14:1,9; puede designar pueblos, coalición o dominio. Tipo geográfico no establecido.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:1",
+          "texto_BES": "En tiempos de Amrafel, rey de Sinar; Arioc, rey de Elasar; Quedorlaomer, rey de Elam; y Tidal, rey de Goim,"
+        },
+        {
+          "ref": "Gn 14:9",
+          "texto_BES": "Lucharon contra Quedorlaomer, rey de Elam; Tidal, rey de Goim; Amrafel, rey de Sinar; y Arioc, rey de Elasar. Eran cuatro reyes contra cinco."
+        }
+      ],
+      "fuente_ficha": "Lugar geográfico sin identificar asociado a Tidal, uno de los reyes que combatieron del lado de Quedorlaomer, rey de Elam, en su guerra contra las ciudades de Canaán (Gn 14). Goim significa “pueblos” o “naciones”, así que se ha propuesto que en vez d",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/gomorra",
+      "titulo": "Gomorra",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de la coalición; localización discutida no cambia tipo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 13:10",
+          "texto_BES": "Lot miró toda la llanura del Jordán y vio que estaba bien regada. Esto fue antes de que el Señor destruyera Sodoma y Gomorra. La región era como el jardín del Señor y como la tierra de Egipto en dirección a Zoar."
+        },
+        {
+          "ref": "Gn 14:2",
+          "texto_BES": "estos reyes hicieron guerra contra Bera, rey de Sodoma; Birsa, rey de Gomorra; Sinab, rey de Adma; Semeber, rey de Zeboim; y el rey de Bela, que es Zoar."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        },
+        {
+          "ref": "Gn 14:10",
+          "texto_BES": "El valle de Sidim estaba lleno de pozos de asfalto. Cuando los reyes de Sodoma y Gomorra huyeron, cayeron allí. Los demás escaparon a las montañas."
+        },
+        {
+          "ref": "Gn 14:11",
+          "texto_BES": "Los cuatro reyes tomaron todos los bienes y alimentos de Sodoma y Gomorra y se fueron."
+        },
+        {
+          "ref": "Gn 18:20",
+          "texto_BES": "El Señor dijo: «El clamor contra Sodoma y Gomorra es muy grande, y su pecado es muy grave."
+        },
+        {
+          "ref": "Gn 19:24",
+          "texto_BES": "Entonces el Señor hizo llover desde el cielo fuego y humo ardiente sobre Sodoma y Gomorra."
+        },
+        {
+          "ref": "Gn 19:28",
+          "texto_BES": "Miró hacia Sodoma y Gomorra y hacia toda la llanura, y vio que de la tierra subía humo como el humo de un horno."
+        }
+      ],
+      "fuente_ficha": "Una de las cinco ciudades de la llanura de Sidim (Génesis 10:19; 14:2), es conocida principalmente por su destrucción divina debido a la corrupción y la maldad de sus habitantes (Génesis 18-19). Durante el reinado de Birsa, la ciudad estuvo sometida ",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/hai",
+      "titulo": "Hai",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Lugar cercano a Betel; asentamiento según ficha, identificación arqueológica pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:8",
+          "texto_BES": "Desde allí pasó a la región montañosa al oriente de Betel y levantó su tienda, con Betel al occidente y Hai al oriente. Allí construyó un altar al Señor y adoró al Señor."
+        },
+        {
+          "ref": "Gn 13:3",
+          "texto_BES": "Desde el Neguev siguió viajando hasta Betel, al lugar donde antes había puesto su tienda, entre Betel y Hai."
+        }
+      ],
+      "fuente_ficha": "Ciudad cananea ubicada en la región montañosa de Canaán, al este de Bet-el. Su nombre, que significa \"montón de ruinas\" en hebreo. Se cree que está relacionada con el sitio arqueológico de et-Tell cerca de Betin en Cisjordania.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/ham",
+      "titulo": "Ham",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Gn 14:5 sitúa a los zuzim en Ham; no determina ciudad, región ni tipo concreto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:5",
+          "texto_BES": "En el año catorce, Quedorlaomer y los reyes que estaban con él derrotaron a los refaítas en Astarot Karnaim, a los zuzim en Ham y a los emim en Save Quiriataim."
+        }
+      ],
+      "fuente_ficha": "Uno de los sitios donde Quedorlaomer y sus aliados derrotaron a los zuzitas durante su campaña militar en Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/haran",
+      "titulo": "Harán",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de itinerario y residencia; separar personaje homónimo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 11:31",
+          "texto_BES": "Taré tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Sarai, mujer de Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero llegaron a Harán y se quedaron allí."
+        },
+        {
+          "ref": "Gn 11:32",
+          "texto_BES": "Taré vivió doscientos cinco años y murió en Harán."
+        },
+        {
+          "ref": "Gn 12:4",
+          "texto_BES": "Abram se fue como el Señor le había dicho, y Lot fue con él. Abram tenía setenta y cinco años cuando salió de Harán."
+        },
+        {
+          "ref": "Gn 12:5",
+          "texto_BES": "Abram tomó a Sarai, su mujer, a Lot, hijo de su hermano, todos los bienes que habían reunido y los siervos que habían adquirido en Harán. Salieron para ir a la tierra de Canaán y llegaron allí."
+        },
+        {
+          "ref": "Gn 27:43",
+          "texto_BES": "Ahora, hijo mío, haz lo que te digo. Huye a Harán, a casa de mi hermano Labán."
+        },
+        {
+          "ref": "Gn 28:10",
+          "texto_BES": "Jacob salió de Beerseba y fue hacia Harán."
+        },
+        {
+          "ref": "Gn 29:4",
+          "texto_BES": "Jacob preguntó a los pastores: «Hermanos, ¿de dónde son?». Ellos respondieron: «De Harán»."
+        }
+      ],
+      "fuente_ficha": "Ciudad de Mesopotamia que fue un importante centro comercial, cultural y religioso por su situación en las rutas que comunicaban Asia Menor con Oriente Próximo. También fue un centro de culto al dios lunar Sin.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/havila",
+      "titulo": "Havila",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra de Gn 2:11 y referencia territorial de 25:18 sin equiparar ambos referentes.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:11",
+          "texto_BES": "El primero se llamaba Pisón y rodeaba toda la tierra de Havila, donde hay oro."
+        },
+        {
+          "ref": "Gn 25:18",
+          "texto_BES": "Sus descendientes vivieron desde Havila hasta Sur, al oriente de Egipto. Se establecieron frente a todos sus hermanos."
+        }
+      ],
+      "fuente_ficha": "Región conocida por su abundancia de oro, bedelio y ónice, rodeada por el río Pisón (Gn 2:11-12).  Se desconoce su ubicación actual.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "titulo": "Hazezon-tamar",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Amorreos vivían allí en 14:7; ficha propone oasis de En-gadi. Asentamiento o lugar habitado probable, no equivalencia ni coordenada confirmada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:7",
+          "texto_BES": "Luego regresaron a En-mispat, que es Cades, y destruyeron toda la región de los amalecitas y también a los amorreos que vivían en Hazezon-tamar."
+        }
+      ],
+      "fuente_ficha": "Lugar relacionado con los amorreos y como uno de los puntos conquistados por Quedorlaomer y sus aliados durante su campaña militar en Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/hebron",
+      "titulo": "Hebrón",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad explícita; Quiriat-arba remisión, Mamre y Macpela separados.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 13:18",
+          "texto_BES": "Entonces Abram movió su tienda y fue a vivir junto a las encinas de Mamre, cerca de Hebrón. Allí construyó un altar al Señor."
+        },
+        {
+          "ref": "Gn 23:2",
+          "texto_BES": "Murió en Quiriat-arba, es decir, Hebrón, en la tierra de Canaán. Abraham fue a llorar y guardar luto por Sara."
+        },
+        {
+          "ref": "Gn 23:19",
+          "texto_BES": "Después Abraham sepultó a Sara, su esposa, en la cueva del campo de Macpela, cerca de Mamre, es decir, Hebrón, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 35:27",
+          "texto_BES": "Jacob llegó a donde estaba su padre Isaac, en Mamre, cerca de Quiriat-arba, es decir, Hebrón, donde habían vivido Abraham e Isaac."
+        },
+        {
+          "ref": "Gn 37:14",
+          "texto_BES": "Israel le dijo: «Ve y mira si tus hermanos están bien y si el ganado está bien. Luego vuelve y cuéntame». Así lo envió desde el valle de Hebrón, y José llegó a Siquem."
+        }
+      ],
+      "fuente_ficha": "Ciudad montañosa en Judá con gran relevancia en la historia bíblica, mencionada como un centro político, religioso y familiar durante el período patriarcal y posterior. Además de su rica herencia bíblica, Hebrón es reconocida por sus viñedos, olivare",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/hidekel",
+      "titulo": "Tigris",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Río Tigris, identidad consolidada; no ficha duplicada Hidekel.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:14",
+          "texto_BES": "El tercer río se llamaba Tigris y corría al oriente de Asiria. El cuarto río era el Éufrates."
+        }
+      ],
+      "fuente_ficha": "Nombre hebreo del río Tigris. Es el más oriental de los dos ríos que definen los límites de Mesopotamia, actualmente nace en Turquía, atraviesa Iraq y desemboca en el Golfo Pérsico. Fue uno de los cuatro ríos que atravesaban el huerto de Edén (Gn 2:1",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/hoba",
+      "titulo": "Hoba",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Destino al norte de Damasco; tipo específico no indicado; localidad es hipótesis.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:15",
+          "texto_BES": "Durante la noche Abram dividió a sus hombres en grupos, atacó a los reyes y los derrotó. Los persiguió hasta Hoba, al norte de Damasco."
+        }
+      ],
+      "fuente_ficha": "Lugar al norte de Damasco donde Abraham alcanzó y derrotó a los reyes que habían capturado a Lot.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/jehova-proveera",
+      "titulo": "El Señor proveerá",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Lugar nombrado por Abraham; no afirmar monte del Templo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 22:14",
+          "texto_BES": "Abraham llamó a aquel lugar «El Señor proveerá». Por eso hasta hoy se dice: «En el monte del Señor se proveerá»."
+        }
+      ],
+      "fuente_ficha": "Nombre dado al lugar donde Abraham estuvo a punto de sacrificar a Isaac, pero Dios proveyó un carnero como sustituto.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/jordan",
+      "titulo": "Jordán",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Curso fluvial; no confundir llanura y vado con río.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 13:10",
+          "texto_BES": "Lot miró toda la llanura del Jordán y vio que estaba bien regada. Esto fue antes de que el Señor destruyera Sodoma y Gomorra. La región era como el jardín del Señor y como la tierra de Egipto en dirección a Zoar."
+        },
+        {
+          "ref": "Gn 13:11",
+          "texto_BES": "Lot escogió para sí toda la llanura del Jordán y se fue hacia el oriente. Así se separaron el uno del otro."
+        },
+        {
+          "ref": "Gn 32:10",
+          "texto_BES": "No soy digno de toda la bondad y fidelidad que has mostrado a tu siervo. Crucé este Jordán solo con mi bastón, y ahora he llegado a formar dos grupos."
+        },
+        {
+          "ref": "Gn 50:10",
+          "texto_BES": "Cuando llegaron al lugar donde se trillaba el grano en Atad, al otro lado del Jordán, hicieron allí un gran duelo. José guardó luto por su padre durante siete días."
+        },
+        {
+          "ref": "Gn 50:11",
+          "texto_BES": "Cuando los habitantes de Canaán vieron el duelo en Atad, dijeron: «Los egipcios están haciendo un gran duelo». Por eso llamaron a aquel lugar Abel-mizraim, al otro lado del Jordán."
+        }
+      ],
+      "fuente_ficha": "Es el río que actualmente define la frontera oriental de Israel. Tiene una longitud de unos 250 kilómetros y fluye desde el monte Hermón (que divide Israel, Líbano y Siria), atravesando el mar de Galilea, y desemboca finalmente en el mar Muerto, el p",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/lasa",
+      "titulo": "Lasa",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Extremo de delimitación de Canaán; no indica si manantial, población o región.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        }
+      ],
+      "fuente_ficha": "Lugar mencionado como límite del territorio de Canaán (Gn 10:19).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/macpela",
+      "titulo": "Macpela",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Campo y emplazamiento funerario; cueva subordinada pero con menciones propias pendientes.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 23:9",
+          "texto_BES": "Pídanle que me venda la cueva de Macpela, que está al final de su campo. Que me la venda por su precio completo como propiedad para sepultura entre ustedes»."
+        },
+        {
+          "ref": "Gn 23:17",
+          "texto_BES": "Así el campo de Efrón en Macpela, cerca de Mamre, junto con la cueva y todos los árboles que había dentro y alrededor del campo,"
+        },
+        {
+          "ref": "Gn 23:19",
+          "texto_BES": "Después Abraham sepultó a Sara, su esposa, en la cueva del campo de Macpela, cerca de Mamre, es decir, Hebrón, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 25:9",
+          "texto_BES": "Sus hijos Isaac e Ismael lo sepultaron en la cueva de Macpela, en el campo de Efrón hijo de Zohar el hitita, cerca de Mamre."
+        },
+        {
+          "ref": "Gn 49:30",
+          "texto_BES": "en la cueva del campo de Macpela, cerca de Mamre, en la tierra de Canaán. Abraham compró ese campo a Efrón el hitita como lugar de sepultura."
+        },
+        {
+          "ref": "Gn 50:13",
+          "texto_BES": "Lo llevaron a la tierra de Canaán y lo sepultaron en la cueva del campo de Macpela, cerca de Mamre, el campo que Abraham había comprado a Efrón el hitita como propiedad para sepultura."
+        }
+      ],
+      "fuente_ficha": "Lugar de sepultura de los patriarcas y matriarcas bíblicos, adquirida por Abraham como heredad perpetua en la región de Hebrón, en la tierra de Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/mamre",
+      "titulo": "Mamre",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Paraje asociado a encinas y Hebrón; distinto del personaje y de la especie.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 13:18",
+          "texto_BES": "Entonces Abram movió su tienda y fue a vivir junto a las encinas de Mamre, cerca de Hebrón. Allí construyó un altar al Señor."
+        },
+        {
+          "ref": "Gn 18:1",
+          "texto_BES": "El Señor se apareció a Abraham junto a las encinas de Mamre, mientras él estaba sentado a la entrada de su tienda a la hora más calurosa del día."
+        },
+        {
+          "ref": "Gn 23:17",
+          "texto_BES": "Así el campo de Efrón en Macpela, cerca de Mamre, junto con la cueva y todos los árboles que había dentro y alrededor del campo,"
+        },
+        {
+          "ref": "Gn 23:19",
+          "texto_BES": "Después Abraham sepultó a Sara, su esposa, en la cueva del campo de Macpela, cerca de Mamre, es decir, Hebrón, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 25:9",
+          "texto_BES": "Sus hijos Isaac e Ismael lo sepultaron en la cueva de Macpela, en el campo de Efrón hijo de Zohar el hitita, cerca de Mamre."
+        },
+        {
+          "ref": "Gn 35:27",
+          "texto_BES": "Jacob llegó a donde estaba su padre Isaac, en Mamre, cerca de Quiriat-arba, es decir, Hebrón, donde habían vivido Abraham e Isaac."
+        },
+        {
+          "ref": "Gn 49:30",
+          "texto_BES": "en la cueva del campo de Macpela, cerca de Mamre, en la tierra de Canaán. Abraham compró ese campo a Efrón el hitita como lugar de sepultura."
+        },
+        {
+          "ref": "Gn 50:13",
+          "texto_BES": "Lo llevaron a la tierra de Canaán y lo sepultaron en la cueva del campo de Macpela, cerca de Mamre, el campo que Abraham había comprado a Efrón el hitita como propiedad para sepultura."
+        }
+      ],
+      "fuente_ficha": "Lugar asociado con Abraham y su vida en Canaán, descrito como un sitio cercano a Hebrón donde habitó durante un tiempo y tuvo encuentros significativos con Dios.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/mar-salado",
+      "titulo": "Mar Salado",
+      "tipo_anterior": "masa_agua",
+      "tipo_propuesto": "masa_agua",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Masa de agua; distinta del valle de Sidim.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:3",
+          "texto_BES": "Estos cinco últimos unieron sus fuerzas en el valle de Sidim, que es el mar Salado."
+        }
+      ],
+      "fuente_ficha": "Cuerpo de agua mencionado como un límite geográfico y un punto de referencia en varios relatos bíblicos.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/mesa",
+      "titulo": "Mesa",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Límite de territorio de Joctán; población, región o accidente sin resolver.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:30",
+          "texto_BES": "Su territorio se extendía desde Mesa hasta Sefar, en las montañas del oriente."
+        }
+      ],
+      "fuente_ficha": "Accidente geográfico sin determinar relacionado con los límites del territorio ocupado por Joctán y sus descendientes (Gn 10:30).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/moab",
+      "titulo": "Moab",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región geográfica en 36:35, no personaje.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:35",
+          "texto_BES": "Cuando Husam murió, Hadad, hijo de Bedad, reinó en su lugar. Hadad había derrotado a los madianitas en la región de Moab, y su ciudad se llamaba Avit."
+        }
+      ],
+      "fuente_ficha": "Región montañosa al este del mar Muerto, mencionada frecuentemente como el territorio habitado por los descendientes de Moab, hijo de Lot.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/moriah",
+      "titulo": "Moria",
+      "tipo_anterior": "relieve_valle",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Gn 22:2 dice tierra de Moria y uno de sus montes: región, no monte único.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 22:2",
+          "texto_BES": "Dios le dijo: «Toma a tu hijo Isaac, tu único hijo amado, y ve a la tierra de Moria. Allí ofrécelo como ofrenda quemada sobre uno de los montes que te mostraré»."
+        }
+      ],
+      "fuente_ficha": "Lugar montañoso mencionado en la narrativa bíblica, identificado como el sitio donde Abraham fue instruido para ofrecer a Isaac como sacrificio y, posteriormente, como el lugar donde Salomón construyó el templo.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/neguev",
+      "titulo": "Neguev",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región territorial; no limitarla a fronteras modernas.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:9",
+          "texto_BES": "Después Abram continuó su viaje hacia el Neguev."
+        },
+        {
+          "ref": "Gn 13:1",
+          "texto_BES": "Abram salió de Egipto y fue al Neguev con su mujer, con todo lo que tenía y con Lot."
+        },
+        {
+          "ref": "Gn 13:3",
+          "texto_BES": "Desde el Neguev siguió viajando hasta Betel, al lugar donde antes había puesto su tienda, entre Betel y Hai."
+        },
+        {
+          "ref": "Gn 20:1",
+          "texto_BES": "Abraham salió de allí hacia la región del Neguev. Vivió entre Cades y Sur, y por un tiempo se quedó en Gerar."
+        },
+        {
+          "ref": "Gn 24:62",
+          "texto_BES": "Isaac había regresado de Beer-lahai-roi y vivía en el Neguev."
+        }
+      ],
+      "fuente_ficha": "Vasta región desértica situada en el sur de Israel, que abarca aproximadamente la mitad del territorio del país. Su nombre, que en hebreo significa \"seco\" o \"sur\", refleja tanto su clima árido como su ubicación geográfica. El paisaje se compone de va",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/ninive",
+      "titulo": "Nínive",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad construida en 10:11; Rehobot-ir no se fusiona.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:11",
+          "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala."
+        },
+        {
+          "ref": "Gn 10:12",
+          "texto_BES": "También construyó Resen entre Nínive y Cala. Esta era una ciudad muy grande."
+        }
+      ],
+      "fuente_ficha": "Capital del Imperio Asirio en su apogeo durante los siglos VIII y VII a.C. Fue una de las ciudades fundadas por Nimrod (Gn 10:11) y estaba ubicada en la actual Mosul (Irak) a orillas del río Tigris. Nínive destacó por su esplendor arquitectónico, inc",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/nod",
+      "titulo": "Nod",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra al este de Edén; emplazamiento incierto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 4:16",
+          "texto_BES": "Caín se alejó de la presencia del Señor y vivió en la tierra de Nod, al oriente de Edén."
+        }
+      ],
+      "fuente_ficha": "Región al oriente de Edén donde Caín vivió tras su castigo (Gn 4:16).  Se desconoce su ubicación actual.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/paran",
+      "titulo": "Parán",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Desierto/región; El-Parán separado, no equiparar retornos.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 21:21",
+          "texto_BES": "Vivió en el desierto de Parán, y su madre le consiguió una mujer de Egipto."
+        }
+      ],
+      "fuente_ficha": "Región desértica usada como un área de tránsito y asentamiento temporal durante el recorrido del pueblo de Israel por el desierto.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/pison",
+      "titulo": "Pisón",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Río explícito; no identificación moderna por su nombre.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 2:11",
+          "texto_BES": "El primero se llamaba Pisón y rodeaba toda la tierra de Havila, donde hay oro."
+        }
+      ],
+      "fuente_ficha": "Río que atravesaba el huerto de Edén y rodeaba toda la tierra de Havila (Gn 2:11). Se desconoce el nombre actual de este río.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "titulo": "Beer-lahai-roi",
+      "tipo_anterior": "pozo",
+      "tipo_propuesto": "pozo",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Fuente/pozo nombrado Beer-lahai-roi; tipo hídrico puntual, distinguir fuente natural o pozo en RL-03.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 16:14",
+          "texto_BES": "Por eso aquella fuente fue llamada Beer-lahai-roi. Está entre Cades y Bered."
+        },
+        {
+          "ref": "Gn 24:62",
+          "texto_BES": "Isaac había regresado de Beer-lahai-roi y vivía en el Neguev."
+        },
+        {
+          "ref": "Gn 25:11",
+          "texto_BES": "Después de la muerte de Abraham, Dios bendijo a su hijo Isaac. Isaac vivía cerca de Beer-lahai-roi."
+        }
+      ],
+      "fuente_ficha": "Pozo asociado con el encuentro de Agar y el ángel del Señor, donde recibió la promesa sobre su hijo Ismael. Este lugar se convierte en un símbolo de provisión divina en momentos de angustia.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "titulo": "Quiriat-arba",
+      "tipo_anterior": "remision_identidad",
+      "tipo_propuesto": "remision_identidad",
+      "estado_tipo": "remision",
+      "justificacion": "Remisión de identidad a Hebrón; mención duplicada retirada en candidato.",
+      "referencias_cotejadas": [],
+      "fuente_ficha": "Ver Hebrón.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/rehoboot",
+      "titulo": "Rehobot-ir",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "BES interpreta amplias calles de Nínive; otra lectura topónimo independiente. Mantener tipo discutido y nota R.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:11",
+          "texto_BES": "De esa tierra salió hacia Asiria y construyó Nínive con sus amplias calles, y Cala."
+        }
+      ],
+      "fuente_ficha": "Ciudad asiria listada entre las fundadas por Nimrod (Gn 10:11). Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria. Por otro lado, su nombre Rehobot-ir es similar a la expresión rehovot ir qu",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/resen",
+      "titulo": "Resen",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad entre Nínive y Cala, ubicación exacta pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:12",
+          "texto_BES": "También construyó Resen entre Nínive y Cala. Esta era una ciudad muy grande."
+        }
+      ],
+      "fuente_ficha": "Ciudad asiria listada entre las fundadas por Nimrod (Gn 10:11). Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria junto al río Tigris cerca de Nínive.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/salem",
+      "titulo": "Salem",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Melquisedec rey de Salem; ficha propone reino y relación con Jerusalén. Centro habitado/político probable, no ciudad explícita ni identificación demostrada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:18",
+          "texto_BES": "Melquisedec, rey de Salem y sacerdote del Dios Altísimo, llevó pan y vino."
+        }
+      ],
+      "fuente_ficha": "Reino de Melquisedec, quien era su rey y sacerdote del Dios Altísimo.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/save",
+      "titulo": "Save",
+      "tipo_anterior": "relieve_valle",
+      "tipo_propuesto": "relieve_valle",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Valle explícito en 14:17; distinto de Save Quiriataim.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:17",
+          "texto_BES": "Cuando Abram regresó después de derrotar a Quedorlaomer y a los reyes que estaban con él, el rey de Sodoma salió a recibirlo en el valle de Save, que es el Valle del Rey."
+        }
+      ],
+      "fuente_ficha": "Lugar donde Abraham se reunió con Melquisedec, rey de Salem, tras su victoria sobre Quedorlaomer y los reyes aliados.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "titulo": "Save Quiriataim",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "relieve_valle",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Gn 14:5 no explicita valle; interpretación de llanura en ficha. Relieve/llanura provisional, revisar etimología y traducciones en RL-03.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:5",
+          "texto_BES": "En el año catorce, Quedorlaomer y los reyes que estaban con él derrotaron a los refaítas en Astarot Karnaim, a los zuzim en Ham y a los emim en Save Quiriataim."
+        }
+      ],
+      "fuente_ficha": "Uno de los sitios conquistados por Quedorlaomer y sus aliados durante su campaña en Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sefar",
+      "titulo": "Sefar",
+      "tipo_anterior": "relieve_valle",
+      "tipo_propuesto": "relieve_valle",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Referencia a montañas de oriente; monte o área montañosa, no cumbre exacta.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:30",
+          "texto_BES": "Su territorio se extendía desde Mesa hasta Sefar, en las montañas del oriente."
+        }
+      ],
+      "fuente_ficha": "Monte o región montañosa que marca uno de los límites del territorio ocupado por Joctán y sus descendientes (Gn 10:30).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/seir",
+      "titulo": "Seir",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región montañosa/montes; no identificar toda su extensión con Edom.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:6",
+          "texto_BES": "También derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán, cerca del desierto."
+        },
+        {
+          "ref": "Gn 32:3",
+          "texto_BES": "Jacob envió mensajeros delante de él a su hermano Esaú, a la tierra de Seir, en la región de Edom."
+        },
+        {
+          "ref": "Gn 33:14",
+          "texto_BES": "Pase mi señor delante de su siervo. Yo avanzaré poco a poco, al paso del ganado y de los niños, hasta llegar a Seir, donde está mi señor»."
+        },
+        {
+          "ref": "Gn 33:16",
+          "texto_BES": "Ese mismo día Esaú regresó por su camino a Seir."
+        },
+        {
+          "ref": "Gn 36:8",
+          "texto_BES": "Por eso Esaú se estableció en la región montañosa de Seir. Esaú es Edom."
+        },
+        {
+          "ref": "Gn 36:9",
+          "texto_BES": "Estos son los descendientes de Esaú, padre de los edomitas, en la región montañosa de Seir."
+        },
+        {
+          "ref": "Gn 36:30",
+          "texto_BES": "Disón, Ezer y Disán. Estos fueron los jefes horeos por sus grupos en la tierra de Seir."
+        }
+      ],
+      "fuente_ficha": "Región montañosa habitada originalmente por los horeos antes de ser ocupada por los descendientes de Esaú.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/shur",
+      "titulo": "Sur",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Desierto/región de tránsito; no emplazamiento único.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 16:7",
+          "texto_BES": "Un ángel del Señor encontró a Agar junto a una fuente de agua en el desierto, en el camino a Sur."
+        },
+        {
+          "ref": "Gn 20:1",
+          "texto_BES": "Abraham salió de allí hacia la región del Neguev. Vivió entre Cades y Sur, y por un tiempo se quedó en Gerar."
+        },
+        {
+          "ref": "Gn 25:18",
+          "texto_BES": "Sus descendientes vivieron desde Havila hasta Sur, al oriente de Egipto. Se establecieron frente a todos sus hermanos."
+        }
+      ],
+      "fuente_ficha": "Región desértica al noreste de Egipto, que aparece frecuentemente en las narrativas relacionadas con los viajes de los patriarcas y los israelitas. Situada en el límite entre Canaán y Egipto, servía como una ruta importante para el comercio y el trán",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sidim",
+      "titulo": "Sidim",
+      "tipo_anterior": "relieve_valle",
+      "tipo_propuesto": "relieve_valle",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Valle explícito; relación narrativa con Mar Salado, no sinonimia de tipo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:3",
+          "texto_BES": "Estos cinco últimos unieron sus fuerzas en el valle de Sidim, que es el mar Salado."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        },
+        {
+          "ref": "Gn 14:10",
+          "texto_BES": "El valle de Sidim estaba lleno de pozos de asfalto. Cuando los reyes de Sodoma y Gomorra huyeron, cayeron allí. Los demás escaparon a las montañas."
+        }
+      ],
+      "fuente_ficha": "Valle donde se libró la batalla entre Quedorlaomer y sus aliados y las ciudades de Canaán. Incluía las llamadas ciudades de la llanura: Sodoma, Gomorra, Adma, Zeboím y Zoar (Bela).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sidon",
+      "titulo": "Sidón",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Asentamiento como límite en 10:19 y referencia en 49:13; personaje separado.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 49:13",
+          "texto_BES": "Zabulón vivirá junto al mar y será lugar para barcos. Su territorio llegará hasta Sidón."
+        }
+      ],
+      "fuente_ficha": "Una de las ciudades más antiguas del mundo. Fue un destacado puerto fenicio ubicado en la costa del actual Líbano. Fundada sobre el tercer milenio a.C., Sidón floreció como un importante centro marítimo y comercial, exportando productos como vidrio, ",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sinar",
+      "titulo": "Sinar",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Tierra de Sinar y dominio de rey; extensión no idéntica a Mesopotamia.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:10",
+          "texto_BES": "Al principio su reino incluía Babel, Erec, Acad y Calne, en la tierra de Sinar."
+        },
+        {
+          "ref": "Gn 11:2",
+          "texto_BES": "Al avanzar desde el oriente, la gente encontró una llanura en la tierra de Sinar y se estableció allí."
+        },
+        {
+          "ref": "Gn 14:1",
+          "texto_BES": "En tiempos de Amrafel, rey de Sinar; Arioc, rey de Elasar; Quedorlaomer, rey de Elam; y Tidal, rey de Goim,"
+        },
+        {
+          "ref": "Gn 14:9",
+          "texto_BES": "Lucharon contra Quedorlaomer, rey de Elam; Tidal, rey de Goim; Amrafel, rey de Sinar; y Arioc, rey de Elasar. Eran cuatro reyes contra cinco."
+        }
+      ],
+      "fuente_ficha": "Región donde se ubican varias ciudades fundadas por Nimrod: Babel, Acad y Erec (Gn 10:10). Debido a la identificación de esas ciudades con Babilonia, Acadia y Uruk, se acepta comúnmente que Sinar es el nombre hebreo de Mesopotamia. Como es bien conoc",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/siquem",
+      "titulo": "Siquem",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad/localidad; distinguir personaje y encina de More.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:6",
+          "texto_BES": "Abram atravesó la tierra hasta llegar a Siquem, junto a la encina de More. En ese tiempo los cananeos vivían en aquella tierra."
+        },
+        {
+          "ref": "Gn 33:18",
+          "texto_BES": "Después de regresar de Padán-aram, Jacob llegó sano y salvo a la ciudad de Siquem, en la tierra de Canaán, y levantó su campamento frente a la ciudad."
+        },
+        {
+          "ref": "Gn 35:4",
+          "texto_BES": "Ellos entregaron a Jacob todos los dioses extranjeros que tenían y los aretes de sus orejas. Jacob los enterró debajo de la encina que estaba cerca de Siquem."
+        },
+        {
+          "ref": "Gn 37:12",
+          "texto_BES": "Un día sus hermanos fueron a cuidar las ovejas de su padre cerca de Siquem."
+        },
+        {
+          "ref": "Gn 37:13",
+          "texto_BES": "Israel dijo a José: «Tus hermanos están cuidando las ovejas en Siquem. Quiero enviarte a verlos». José respondió: «Aquí estoy»."
+        },
+        {
+          "ref": "Gn 37:14",
+          "texto_BES": "Israel le dijo: «Ve y mira si tus hermanos están bien y si el ganado está bien. Luego vuelve y cuéntame». Así lo envió desde el valle de Hebrón, y José llegó a Siquem."
+        }
+      ],
+      "fuente_ficha": "Una de las ciudades más antiguas de Canaán, tenía un profundo significado histórico, religioso y geográfico. Estaba situada en el corazón de la región montañosa, entre los montes Ebal y Gerizim, en la región de Samaria. Su ubicación estratégica la co",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sodoma",
+      "titulo": "Sodoma",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad explícita en 19 y coalición de 14; ubicación pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 13:10",
+          "texto_BES": "Lot miró toda la llanura del Jordán y vio que estaba bien regada. Esto fue antes de que el Señor destruyera Sodoma y Gomorra. La región era como el jardín del Señor y como la tierra de Egipto en dirección a Zoar."
+        },
+        {
+          "ref": "Gn 13:12",
+          "texto_BES": "Abram vivió en la tierra de Canaán, mientras Lot vivió entre las ciudades de la llanura y fue levantando sus tiendas cerca de Sodoma."
+        },
+        {
+          "ref": "Gn 13:13",
+          "texto_BES": "Los habitantes de Sodoma eran muy malos y pecaban mucho contra el Señor."
+        },
+        {
+          "ref": "Gn 14:2",
+          "texto_BES": "estos reyes hicieron guerra contra Bera, rey de Sodoma; Birsa, rey de Gomorra; Sinab, rey de Adma; Semeber, rey de Zeboim; y el rey de Bela, que es Zoar."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        },
+        {
+          "ref": "Gn 14:10",
+          "texto_BES": "El valle de Sidim estaba lleno de pozos de asfalto. Cuando los reyes de Sodoma y Gomorra huyeron, cayeron allí. Los demás escaparon a las montañas."
+        },
+        {
+          "ref": "Gn 14:11",
+          "texto_BES": "Los cuatro reyes tomaron todos los bienes y alimentos de Sodoma y Gomorra y se fueron."
+        },
+        {
+          "ref": "Gn 14:12",
+          "texto_BES": "También se llevaron a Lot, hijo del hermano de Abram, junto con todos sus bienes, porque Lot vivía en Sodoma."
+        },
+        {
+          "ref": "Gn 14:17",
+          "texto_BES": "Cuando Abram regresó después de derrotar a Quedorlaomer y a los reyes que estaban con él, el rey de Sodoma salió a recibirlo en el valle de Save, que es el Valle del Rey."
+        },
+        {
+          "ref": "Gn 14:21",
+          "texto_BES": "El rey de Sodoma dijo a Abram: «Dame las personas y quédate con los bienes»."
+        },
+        {
+          "ref": "Gn 14:22",
+          "texto_BES": "Pero Abram respondió al rey de Sodoma: «He jurado al Señor, el Dios Altísimo, creador del cielo y de la tierra,"
+        },
+        {
+          "ref": "Gn 18:16",
+          "texto_BES": "Los hombres se levantaron y miraron hacia Sodoma. Abraham los acompañó parte del camino."
+        },
+        {
+          "ref": "Gn 18:20",
+          "texto_BES": "El Señor dijo: «El clamor contra Sodoma y Gomorra es muy grande, y su pecado es muy grave."
+        },
+        {
+          "ref": "Gn 18:22",
+          "texto_BES": "Los hombres se volvieron de allí y fueron hacia Sodoma, pero Abraham permaneció delante del Señor."
+        },
+        {
+          "ref": "Gn 18:26",
+          "texto_BES": "El Señor respondió: «Si encuentro cincuenta justos en la ciudad de Sodoma, perdonaré todo el lugar por causa de ellos»."
+        },
+        {
+          "ref": "Gn 19:1",
+          "texto_BES": "Al anochecer, los dos ángeles llegaron a Sodoma. Lot estaba sentado a la entrada de la ciudad. Cuando los vio, se levantó para recibirlos y se inclinó rostro en tierra."
+        },
+        {
+          "ref": "Gn 19:4",
+          "texto_BES": "Antes de que se acostaran, todos los hombres de Sodoma, jóvenes y ancianos, de todas partes de la ciudad, rodearon la casa."
+        },
+        {
+          "ref": "Gn 19:24",
+          "texto_BES": "Entonces el Señor hizo llover desde el cielo fuego y humo ardiente sobre Sodoma y Gomorra."
+        },
+        {
+          "ref": "Gn 19:28",
+          "texto_BES": "Miró hacia Sodoma y Gomorra y hacia toda la llanura, y vio que de la tierra subía humo como el humo de un horno."
+        }
+      ],
+      "fuente_ficha": "Una de las cinco ciudades de la llanura de Sidim (Génesis 10:19; 14:2), es conocida principalmente por su destrucción divina debido a la corrupción y la maldad de sus habitantes (Génesis 18-19). Ubicada cerca del Mar Muerto, su localización sigue sie",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "titulo": "Ur de los Caldeos",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de origen según ficha; hipótesis de emplazamiento no decide tipo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 11:28",
+          "texto_BES": "Harán murió en presencia de su padre Taré, en Ur de los caldeos, la tierra donde había nacido."
+        },
+        {
+          "ref": "Gn 11:31",
+          "texto_BES": "Taré tomó a su hijo Abram, a su nieto Lot, hijo de Harán, y a su nuera Sarai, mujer de Abram. Salieron juntos de Ur de los caldeos para ir a la tierra de Canaán, pero llegaron a Harán y se quedaron allí."
+        },
+        {
+          "ref": "Gn 15:7",
+          "texto_BES": "El Señor le dijo: «Yo soy el Señor, que te saqué de Ur de los caldeos para darte esta tierra como herencia»."
+        }
+      ],
+      "fuente_ficha": "Ciudad de origen de Abraham. Allí falleció su hermano Harán (Gn 11:28). Se suele identificar con la ciudad sumeria de Ur que estaba localizada al sur de Mesopotamia junto al río Eúfrates. Originalmente se cree que pudo haber sido una ciudad costera p",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/zeboim",
+      "titulo": "Zeboim",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de la coalición; identificación no confirmada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 10:19",
+          "texto_BES": "El territorio de los cananeos se extendía desde Sidón hasta Gaza, en dirección a Gerar, y hasta Lasa, en dirección a Sodoma, Gomorra, Adma y Zeboim."
+        },
+        {
+          "ref": "Gn 14:2",
+          "texto_BES": "estos reyes hicieron guerra contra Bera, rey de Sodoma; Birsa, rey de Gomorra; Sinab, rey de Adma; Semeber, rey de Zeboim; y el rey de Bela, que es Zoar."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        }
+      ],
+      "fuente_ficha": "Una de las cinco ciudades de la llanura de Sidim (Génesis 10:19; 14:2), fue destruida por Dios debido a la corrupción y la maldad de sus habitantes (Gn 18–19; Dt 29:23). No se han identificado restos arqueológicos específicos de Zeboim, por lo que su",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/zoar",
+      "titulo": "Zoar",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de refugio de Lot, Bela remisión.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 13:10",
+          "texto_BES": "Lot miró toda la llanura del Jordán y vio que estaba bien regada. Esto fue antes de que el Señor destruyera Sodoma y Gomorra. La región era como el jardín del Señor y como la tierra de Egipto en dirección a Zoar."
+        },
+        {
+          "ref": "Gn 14:2",
+          "texto_BES": "estos reyes hicieron guerra contra Bera, rey de Sodoma; Birsa, rey de Gomorra; Sinab, rey de Adma; Semeber, rey de Zeboim; y el rey de Bela, que es Zoar."
+        },
+        {
+          "ref": "Gn 14:8",
+          "texto_BES": "Entonces los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, salieron y prepararon sus fuerzas para la batalla en el valle de Sidim."
+        },
+        {
+          "ref": "Gn 19:22",
+          "texto_BES": "Apresúrate y huye allí, porque no puedo hacer nada hasta que llegues». Por eso la ciudad fue llamada Zoar."
+        },
+        {
+          "ref": "Gn 19:23",
+          "texto_BES": "El sol ya había salido cuando Lot llegó a Zoar."
+        },
+        {
+          "ref": "Gn 19:30",
+          "texto_BES": "Lot salió de Zoar y fue a vivir a las montañas con sus dos hijas, porque tenía miedo de quedarse en Zoar. Él y sus hijas vivieron en una cueva."
+        }
+      ],
+      "fuente_ficha": "Antigua ciudad de la región del mar Muerto, también llamada Bela (Gn 14:2, 8). Formaba parte de la coalición de cinco ciudades que se enfrentó a los reyes encabezados por Quedorlaomer en el valle de Sidim.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "titulo": "Mesopotamia",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región del viaje a Nacor; distinguir Aram-Naharaim de Mesopotamia moderna.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 24:10",
+          "texto_BES": "El siervo tomó diez camellos de su señor y toda clase de regalos. Partió hacia Mesopotamia, a la ciudad de Nacor."
+        }
+      ],
+      "fuente_ficha": "Región histórica del Medio Oriente asociada a las tierras situadas entre los ríos Tigris y Éufrates, donde surgieron importantes ciudades y reinos de la Antigüedad.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/ciudad-de-nacor",
+      "titulo": "Ciudad de Nacor",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad explícita en 24:10; identificación con Harán no asumida.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 24:10",
+          "texto_BES": "El siervo tomó diez camellos de su señor y toda clase de regalos. Partió hacia Mesopotamia, a la ciudad de Nacor."
+        }
+      ],
+      "fuente_ficha": "Localidad de la [[lugares/mesopotamia|Mesopotamia]] septentrional mencionada como destino del criado de Abraham durante la búsqueda de esposa para Isaac (Gn 24:10).",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/abel-mizraim",
+      "titulo": "Abel-mizraim (Atad)",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Era/lugar de duelo y denominación narrativa; no ciudad arqueológica.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 50:10",
+          "texto_BES": "Cuando llegaron al lugar donde se trillaba el grano en Atad, al otro lado del Jordán, hicieron allí un gran duelo. José guardó luto por su padre durante siete días."
+        },
+        {
+          "ref": "Gn 50:11",
+          "texto_BES": "Cuando los habitantes de Canaán vieron el duelo en Atad, dijeron: «Los egipcios están haciendo un gran duelo». Por eso llamaron a aquel lugar Abel-mizraim, al otro lado del Jordán."
+        }
+      ],
+      "fuente_ficha": "Lugar de duelo mencionado durante el traslado del cuerpo de Jacob desde Egipto hasta Canaán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/adulam",
+      "titulo": "Adulam",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Hira de Adulam; asentamiento probable según ficha, posible uso regional.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 38:1",
+          "texto_BES": "Por aquel tiempo, Judá se alejó de sus hermanos y fue a vivir cerca de un hombre de Adulam llamado Hira."
+        },
+        {
+          "ref": "Gn 38:12",
+          "texto_BES": "Pasó bastante tiempo y murió la mujer de Judá, hija de Súa. Después del tiempo de duelo, Judá fue a Timnat, donde estaban esquilando sus ovejas. Su amigo Hira de Adulam fue con él."
+        }
+      ],
+      "fuente_ficha": "Localidad o región de Judá asociada al personaje Hira y al relato de Judá y Tamar.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/alon-bacut",
+      "titulo": "Alón-bacut",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Paraje de sepultura bajo encina; no confundir árbol y lugar.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 35:8",
+          "texto_BES": "Débora, la nodriza de Rebeca, murió y fue sepultada debajo de una encina cerca de Betel. Por eso llamaron al lugar Alón-bacut."
+        }
+      ],
+      "fuente_ficha": "Paraje cercano a Betel cuyo nombre recuerda la muerte de Débora, nodriza de Rebeca.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/avit",
+      "titulo": "Avit",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de Hadad en 36:35; ubicación pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:35",
+          "texto_BES": "Cuando Husam murió, Hadad, hijo de Bedad, reinó en su lugar. Hadad había derrotado a los madianitas en la región de Moab, y su ciudad se llamaba Avit."
+        }
+      ],
+      "fuente_ficha": "Ciudad vinculada a Hadad, rey de Edom y vencedor de los madianitas en la región de Moab.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/belen",
+      "titulo": "Belén (Efrata)",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Localidad/Efrata por equivalencia narrativa; no afirmar coordenada del sepulcro.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 35:16",
+          "texto_BES": "Después salieron de Betel. Cuando todavía estaban a cierta distancia de Efrata, Raquel comenzó a dar a luz y tuvo un parto muy difícil."
+        },
+        {
+          "ref": "Gn 35:19",
+          "texto_BES": "Raquel murió y fue sepultada en el camino a Efrata, es decir, Belén."
+        },
+        {
+          "ref": "Gn 48:7",
+          "texto_BES": "Cuando yo regresaba de Padán, Raquel murió a mi lado en la tierra de Canaán, cuando todavía faltaba cierta distancia para llegar a Efrata. La sepulté allí, junto al camino a Efrata, es decir, Belén»."
+        }
+      ],
+      "fuente_ficha": "Localidad de Canaán identificada con Efrata en el relato de la muerte de Raquel.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/bosra",
+      "titulo": "Bosra",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Procedencia de Jobab; asentamiento según ficha, no capital probada por texto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:33",
+          "texto_BES": "Cuando Bela murió, Jobab, hijo de Zera de Bosra, reinó en su lugar."
+        }
+      ],
+      "fuente_ficha": "Población relacionada con Jobab, monarca de Edom.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/dinaba",
+      "titulo": "Dinaba",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de Bela explícita en 36:32.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:32",
+          "texto_BES": "Bela, hijo de Beor, fue rey de Edom, y su ciudad se llamaba Dinaba."
+        }
+      ],
+      "fuente_ficha": "Ciudad mencionada como sede del reinado de Bela, hijo de Beor, en Edom.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/dotan",
+      "titulo": "Dotán",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Destino de pastoreo en 37:17; asentamiento según ficha, texto no describe urbanismo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 37:17",
+          "texto_BES": "El hombre dijo: «Ya se fueron de aquí. Los oí decir: “Vamos a Dotán”». Entonces José siguió a sus hermanos y los encontró en Dotán."
+        }
+      ],
+      "fuente_ficha": "Lugar al que se desplazaron los hermanos de José con sus rebaños antes de venderlo.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/edom",
+      "titulo": "Edom (territorio)",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Territorio de Esaú en 32:3; no persona ni tribu.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 32:3",
+          "texto_BES": "Jacob envió mensajeros delante de él a su hermano Esaú, a la tierra de Seir, en la región de Edom."
+        },
+        {
+          "ref": "Gn 36:16",
+          "texto_BES": "Coré, Gatam y Amalec. Estos fueron los jefes descendientes de Elifaz en la tierra de Edom, y eran descendientes de Ada."
+        },
+        {
+          "ref": "Gn 36:17",
+          "texto_BES": "De Reuel, hijo de Esaú, vinieron los jefes Nahat, Zera, Sama y Miza. Estos fueron los jefes descendientes de Reuel en la tierra de Edom, y eran descendientes de Basemat, mujer de Esaú."
+        },
+        {
+          "ref": "Gn 36:21",
+          "texto_BES": "Disón, Ezer y Disán. Estos fueron los jefes de los horeos, descendientes de Seir, en la tierra de Edom."
+        },
+        {
+          "ref": "Gn 36:31",
+          "texto_BES": "Estos son los reyes que gobernaron en la tierra de Edom antes de que hubiera rey sobre los israelitas."
+        },
+        {
+          "ref": "Gn 36:32",
+          "texto_BES": "Bela, hijo de Beor, fue rey de Edom, y su ciudad se llamaba Dinaba."
+        }
+      ],
+      "fuente_ficha": "Reino histórico hacia el sureste de Israel asociado con Esaú y sus descendientes.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/enaim",
+      "titulo": "Enaim",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "estado_tipo": "indeterminado",
+      "justificacion": "Junto al camino hacia Timnat; puede ser paraje o localidad, no resuelto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 38:14",
+          "texto_BES": "Entonces se quitó la ropa de viuda, se cubrió con un velo y se sentó cerca de Enaim, en el camino a Timnat. Lo hizo porque veía que Sela ya era adulto, pero no se la habían dado como mujer."
+        },
+        {
+          "ref": "Gn 38:21",
+          "texto_BES": "Preguntó a los hombres del lugar: «¿Dónde está la prostituta que estaba junto al camino, cerca de Enaim?». Ellos respondieron: «Aquí no ha habido ninguna prostituta»."
+        }
+      ],
+      "fuente_ficha": "Paraje o población junto al camino hacia Timnat donde Tamar se sentó cubierta con un velo.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/esec",
+      "titulo": "Esec (pozo)",
+      "tipo_anterior": "pozo",
+      "tipo_propuesto": "pozo",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Pozo disputado explícito, distinto de Gerar.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 26:20",
+          "texto_BES": "Pero los pastores de Gerar discutieron con los pastores de Isaac y dijeron: «El agua es nuestra». Por eso Isaac llamó al pozo Esec, porque habían discutido con él."
+        }
+      ],
+      "fuente_ficha": "Pozo excavado por los siervos de Isaac y disputado por los pastores de Gerar.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/galaad",
+      "titulo": "Galaad (región)",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región montañosa; distinguir nombre del pacto.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 31:21",
+          "texto_BES": "Huyó con todo lo que tenía, cruzó el río y se dirigió hacia la región montañosa de Galaad."
+        },
+        {
+          "ref": "Gn 31:23",
+          "texto_BES": "Tomó consigo a sus parientes, lo persiguió durante siete días y lo alcanzó en la región montañosa de Galaad."
+        },
+        {
+          "ref": "Gn 31:25",
+          "texto_BES": "Cuando Labán alcanzó a Jacob, Jacob había levantado su tienda en la región montañosa. Labán y sus parientes también levantaron sus tiendas allí, en Galaad."
+        },
+        {
+          "ref": "Gn 37:25",
+          "texto_BES": "Luego se sentaron a comer. Al levantar la vista, vieron una caravana de ismaelitas que venía de Galaad rumbo a Egipto. Sus camellos llevaban especias y perfumes."
+        }
+      ],
+      "fuente_ficha": "Región montañosa al este del Jordán mencionada en el viaje de Jacob al salir de la casa de Labán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/gosen",
+      "titulo": "Gosén",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Territorio de asentamiento de Jacob; no ciudad ni identidad exacta con Ramesés.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 45:10",
+          "texto_BES": "Vivirás en la tierra de Gosén, cerca de mí, tú, tus hijos, tus nietos, tus ovejas, tu ganado y todo lo que tienes."
+        },
+        {
+          "ref": "Gn 46:28",
+          "texto_BES": "Jacob envió a Judá delante de él para que fuera a José y recibiera instrucciones acerca de Gosén. Así llegaron a la tierra de Gosén."
+        },
+        {
+          "ref": "Gn 46:29",
+          "texto_BES": "José preparó su carro y fue a Gosén para recibir a Israel, su padre. Cuando llegó ante él, lo abrazó y lloró largo tiempo sobre su cuello."
+        },
+        {
+          "ref": "Gn 46:34",
+          "texto_BES": "respondan: “Tus siervos hemos cuidado ganado desde nuestra juventud hasta ahora, como nuestros padres”. Así podrán vivir en la tierra de Gosén, porque los egipcios consideran detestables a los pastores»."
+        },
+        {
+          "ref": "Gn 47:1",
+          "texto_BES": "José fue a informar al faraón: «Mi padre y mis hermanos han llegado de la tierra de Canaán con sus ovejas, su ganado y todo lo que tienen. Ahora están en la tierra de Gosén»."
+        },
+        {
+          "ref": "Gn 47:4",
+          "texto_BES": "También dijeron: «Hemos venido a vivir por un tiempo en esta tierra porque no hay pasto para nuestros rebaños en Canaán. El hambre es muy fuerte allí. Por favor, permite que tus siervos vivan en la tierra de Gosén»."
+        },
+        {
+          "ref": "Gn 47:6",
+          "texto_BES": "Toda la tierra de Egipto está delante de ti. Haz que tu padre y tus hermanos vivan en la mejor parte del país. Que vivan en Gosén. Y si sabes que entre ellos hay hombres capaces, ponlos a cargo de mi ganado»."
+        },
+        {
+          "ref": "Gn 47:27",
+          "texto_BES": "Israel vivió en la tierra de Egipto, en la región de Gosén. Allí adquirieron propiedades, tuvieron muchos hijos y se multiplicaron mucho."
+        },
+        {
+          "ref": "Gn 50:8",
+          "texto_BES": "además de toda la familia de José, sus hermanos y la familia de su padre. Solo dejaron en la tierra de Gosén a sus niños, sus ovejas y su ganado."
+        }
+      ],
+      "fuente_ficha": "Territorio egipcio asignado a la familia de Jacob para residir cerca de José.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/jaboc",
+      "titulo": "Jaboc",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Curso de agua y vado; no reducir río al punto de cruce.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 32:22",
+          "texto_BES": "Durante la noche se levantó, tomó a sus dos mujeres, sus dos siervas y sus once hijos, y cruzó el vado del Jaboc."
+        }
+      ],
+      "fuente_ficha": "Curso de agua cuyo vado atravesó Jacob con su familia antes del encuentro con Esaú.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/pacto-jacob-laban",
+      "titulo": "Lugar del pacto Jacob–Labán",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Lugar del pacto y nombre aplicado al montón; distinguir región y objetos.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 31:47",
+          "texto_BES": "Labán llamó al montón Jegar-sahaduta, y Jacob lo llamó Galaad."
+        },
+        {
+          "ref": "Gn 31:48",
+          "texto_BES": "Labán dijo: «Este montón de piedras es hoy testigo entre tú y yo». Por eso fue llamado Galaad."
+        },
+        {
+          "ref": "Gn 31:49",
+          "texto_BES": "También fue llamado Mizpa, porque Labán dijo: «Que el Señor nos vigile cuando estemos lejos el uno del otro."
+        }
+      ],
+      "fuente_ficha": "Lugar específico donde Jacob y Labán confirmaron su reconciliación mediante un conjunto de piedras.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/mahanaim",
+      "titulo": "Mahanaim",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Gn 32:2 nombra aquel lugar; paraje narrativo, posterior asentamiento como dimensión histórica pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 32:2",
+          "texto_BES": "Cuando Jacob los vio, dijo: «Este es el ejército de Dios». Por eso llamó a aquel lugar Mahanaim."
+        }
+      ],
+      "fuente_ficha": "Lugar nombrado por Jacob tras el encuentro con los ángeles de Dios.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/masreca",
+      "titulo": "Masreca",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Procedencia de Samla; localidad según ficha, no forma urbana demostrada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:36",
+          "texto_BES": "Cuando Hadad murió, Samla de Masreca reinó en su lugar."
+        }
+      ],
+      "fuente_ficha": "Localidad asociada con Samla, uno de los monarcas de Edom.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/migdal-eder",
+      "titulo": "Migdal-eder",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Hito de itinerario; torre/topónimo no equivale a ciudad.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 35:21",
+          "texto_BES": "Israel siguió su viaje y levantó su tienda más allá de Migdal-eder."
+        }
+      ],
+      "fuente_ficha": "Lugar que Jacob dejó atrás al continuar su viaje después de sepultar a Raquel.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/nilo",
+      "titulo": "Nilo",
+      "tipo_anterior": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Curso fluvial del sueño de faraón; no fijar un punto del relato.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 41:1",
+          "texto_BES": "Dos años después, el faraón tuvo un sueño. Estaba de pie junto al río Nilo."
+        },
+        {
+          "ref": "Gn 41:17",
+          "texto_BES": "Entonces el faraón dijo a José: «En mi sueño yo estaba de pie junto al Nilo."
+        }
+      ],
+      "fuente_ficha": "Gran curso fluvial de Egipto, el río más largo de Áfricay uno de los más largos del mundo.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/on",
+      "titulo": "On",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Centro sacerdotal y ciudad según ficha; asociación con Heliópolis pendiente de revisión bibliográfica.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 41:45",
+          "texto_BES": "El faraón dio a José el nombre Zafnat-panea y le dio como mujer a Asenat, hija de Potifera, sacerdote de On. José recorrió toda la tierra de Egipto."
+        },
+        {
+          "ref": "Gn 41:50",
+          "texto_BES": "Antes de que comenzaran los años de hambre, Asenat, hija de Potifera, sacerdote de On, dio a José dos hijos."
+        },
+        {
+          "ref": "Gn 46:20",
+          "texto_BES": "En Egipto, Asenat, hija de Potifera, sacerdote de On, dio a José dos hijos: Manasés y Efraín."
+        }
+      ],
+      "fuente_ficha": "Ciudad egipcia conocida como centro sacerdotal y vinculada al matrimonio de José.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/padan-aram",
+      "titulo": "Padán-aram",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región de parentela y viaje; distinguir Harán.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 25:20",
+          "texto_BES": "Isaac tenía cuarenta años cuando tomó como mujer a Rebeca, hija de Betuel el arameo de Padán-aram y hermana de Labán el arameo."
+        },
+        {
+          "ref": "Gn 28:2",
+          "texto_BES": "Ve a Padán-aram, a la casa de Betuel, padre de tu madre. Allí toma como mujer a una de las hijas de Labán, hermano de tu madre."
+        },
+        {
+          "ref": "Gn 28:5",
+          "texto_BES": "Así Isaac envió a Jacob, y él fue a Padán-aram, a casa de Labán, hijo de Betuel el arameo y hermano de Rebeca, madre de Jacob y Esaú."
+        },
+        {
+          "ref": "Gn 28:6",
+          "texto_BES": "Esaú supo que Isaac había bendecido a Jacob y lo había enviado a Padán-aram para tomar allí una mujer, y que al bendecirlo le había ordenado que no tomara mujer de entre las cananeas."
+        },
+        {
+          "ref": "Gn 28:7",
+          "texto_BES": "También supo que Jacob había obedecido a su padre y a su madre y había ido a Padán-aram."
+        },
+        {
+          "ref": "Gn 31:18",
+          "texto_BES": "Puso en marcha todo su ganado y todos los bienes que había conseguido en Padán-aram, y se preparó para ir a Isaac, su padre, en la tierra de Canaán."
+        },
+        {
+          "ref": "Gn 33:18",
+          "texto_BES": "Después de regresar de Padán-aram, Jacob llegó sano y salvo a la ciudad de Siquem, en la tierra de Canaán, y levantó su campamento frente a la ciudad."
+        },
+        {
+          "ref": "Gn 35:9",
+          "texto_BES": "Cuando Jacob regresó de Padán-aram, Dios se le apareció otra vez y lo bendijo."
+        },
+        {
+          "ref": "Gn 35:26",
+          "texto_BES": "Los hijos de Zilpa, sierva de Lea, fueron Gad y Aser. Estos fueron los hijos de Jacob nacidos en Padán-aram."
+        },
+        {
+          "ref": "Gn 46:15",
+          "texto_BES": "Estos fueron los hijos que Lea dio a Jacob en Padán-aram, además de su hija Dina. En total eran treinta y tres personas."
+        },
+        {
+          "ref": "Gn 48:7",
+          "texto_BES": "Cuando yo regresaba de Padán, Raquel murió a mi lado en la tierra de Canaán, cuando todavía faltaba cierta distancia para llegar a Efrata. La sepulté allí, junto al camino a Efrata, es decir, Belén»."
+        }
+      ],
+      "fuente_ficha": "Región aramea relacionada con Harán y la parentela de Rebeca y Labán.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/pau",
+      "titulo": "Pau",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Ciudad de Hadar explícita; ubicación pendiente.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:39",
+          "texto_BES": "Cuando Baal-hanán murió, Hadar reinó en su lugar. Su ciudad se llamaba Pau. Su mujer se llamaba Mehetabel, hija de Matred y nieta de Mezaab."
+        }
+      ],
+      "fuente_ficha": "Ciudad vinculada con Hadar, rey de Edom.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/peniel",
+      "titulo": "Peniel",
+      "tipo_anterior": "referente_o_tipo_discutido",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Gn 32:30 nombra aquel lugar y 32:31 lo usa como paso; paraje narrativo, asentamiento posterior por estudiar.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 32:30",
+          "texto_BES": "Jacob llamó a aquel lugar Peniel, porque dijo: «He visto a Dios cara a cara y sigo con vida»."
+        },
+        {
+          "ref": "Gn 32:31",
+          "texto_BES": "El sol salió cuando Jacob pasó por Peniel, y caminaba cojeando por causa de su cadera."
+        }
+      ],
+      "fuente_ficha": "Lugar nombrado por Jacob después de luchar durante la noche y expresar que había visto a Dios cara a cara.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/quezib",
+      "titulo": "Quezib",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Lugar del nacimiento de Sela; localidad según ficha, no ciudad explícita.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 38:5",
+          "texto_BES": "Después tuvo otro hijo y lo llamó Sela. Judá estaba en Quezib cuando nació."
+        }
+      ],
+      "fuente_ficha": "Localidad citada al mencionar el nacimiento de Sela, hijo de Judá.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/rameses",
+      "titulo": "Ramesés",
+      "tipo_anterior": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Región explícita en 47:11; no reducir a ciudad ramésida.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 47:11",
+          "texto_BES": "José instaló a su padre y a sus hermanos en Egipto y les dio tierras en la mejor parte del país, en la región de Ramesés, como el faraón había ordenado."
+        }
+      ],
+      "fuente_ficha": "Región egipcia donde José asentó a su padre y a sus hermanos según la orden del faraón.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "titulo": "Rehobot (pozo)",
+      "tipo_anterior": "pozo",
+      "tipo_propuesto": "pozo",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Pozo nombrado por Isaac, distinto de los otros Rehobot.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 26:22",
+          "texto_BES": "Se fue de allí y cavó otro pozo. Por este no hubo discusión, así que lo llamó Rehobot y dijo: «Ahora el Señor nos ha dado espacio, y prosperaremos en esta tierra»."
+        }
+      ],
+      "fuente_ficha": "Pozo que Isaac excavó después de las disputas por Esec y Sitna.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/rehobot-del-rio",
+      "titulo": "Rehobot junto al río",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "provisional_documental",
+      "justificacion": "Procedencia de Saúl; asentamiento probable según ficha, río no identificado.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 36:37",
+          "texto_BES": "Cuando Samla murió, Saúl de Rehobot, junto al río, reinó en su lugar."
+        }
+      ],
+      "fuente_ficha": "Lugar de origen de Saúl, uno de los reyes que figuran en la lista de Edom.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "titulo": "Seba (pozo)",
+      "tipo_anterior": "pozo",
+      "tipo_propuesto": "pozo",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Pozo nombrado en 26:33; Beerseba ciudad distinta.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 26:33",
+          "texto_BES": "Isaac llamó al pozo Seba. Por eso la ciudad se llama Beerseba hasta hoy."
+        }
+      ],
+      "fuente_ficha": "Pozo nombrado por Isaac después de reanudar los acuerdos con Abimelec.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sitna",
+      "titulo": "Sitna (pozo)",
+      "tipo_anterior": "pozo",
+      "tipo_propuesto": "pozo",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Pozo disputado explícito.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 26:21",
+          "texto_BES": "Cavaron otro pozo, pero también discutieron por él. Por eso Isaac lo llamó Sitna."
+        }
+      ],
+      "fuente_ficha": "Segundo pozo disputado durante la estancia de Isaac en la región de Gerar.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "titulo": "Sucot (de Jacob)",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Gn 33:17 narra que Jacob construyó casa y refugios y dio nombre al lugar. Paraje de asentamiento narrativo, no ciudad preexistente demostrada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 33:17",
+          "texto_BES": "Jacob fue a Sucot. Allí construyó una casa para sí y refugios para su ganado. Por eso llamó Sucot a aquel lugar."
+        }
+      ],
+      "fuente_ficha": "Lugar al que Jacob llegó después de reconciliarse con Esaú y donde construyó refugios para su ganado.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/timnat",
+      "titulo": "Timnat",
+      "tipo_anterior": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Localidad de la esquila según ficha; no equiparar homónimos externos.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 38:12",
+          "texto_BES": "Pasó bastante tiempo y murió la mujer de Judá, hija de Súa. Después del tiempo de duelo, Judá fue a Timnat, donde estaban esquilando sus ovejas. Su amigo Hira de Adulam fue con él."
+        },
+        {
+          "ref": "Gn 38:13",
+          "texto_BES": "Tamar recibió la noticia: «Tu suegro va a Timnat a esquilar sus ovejas»."
+        },
+        {
+          "ref": "Gn 38:14",
+          "texto_BES": "Entonces se quitó la ropa de viuda, se cubrió con un velo y se sentó cerca de Enaim, en el camino a Timnat. Lo hizo porque veía que Sela ya era adulto, pero no se la habían dado como mujer."
+        }
+      ],
+      "fuente_ficha": "Localidad vinculada al viaje de Judá a la esquila y al encuentro de Tamar con él.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/el-paran",
+      "titulo": "El-Parán",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Hito extremo de itinerario cerca del desierto, no el desierto mismo.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 14:6",
+          "texto_BES": "También derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán, cerca del desierto."
+        }
+      ],
+      "fuente_ficha": "Lugar situado junto al desierto de Parán, mencionado como el extremo meridional de la campaña militar de Quedorlaomer y sus aliados.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/encina-de-more",
+      "titulo": "Encina de More",
+      "tipo_anterior": "paraje_hito",
+      "tipo_propuesto": "paraje_hito",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Paraje junto a Siquem marcado por árbol, no especie ni ciudad.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 12:6",
+          "texto_BES": "Abram atravesó la tierra hasta llegar a Siquem, junto a la encina de More. En ese tiempo los cananeos vivían en aquella tierra."
+        }
+      ],
+      "fuente_ficha": "Lugar señalado por un gran árbol en las proximidades de Siquem.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    },
+    {
+      "id": "lugares/montes-de-ararat",
+      "titulo": "Montes de Ararat",
+      "tipo_anterior": "relieve_valle",
+      "tipo_propuesto": "relieve_valle",
+      "estado_tipo": "sustentado_por_relato_o_ficha",
+      "justificacion": "Montes en plural; relieve regional, no cumbre moderna determinada.",
+      "referencias_cotejadas": [
+        {
+          "ref": "Gn 8:4",
+          "texto_BES": "El día diecisiete del séptimo mes, el arca se detuvo sobre los montes de Ararat."
+        }
+      ],
+      "fuente_ficha": "Región montañosa asociada al antiguo territorio de Urartu, al norte de Mesopotamia.",
+      "certeza_identidad_historica": "pendiente_RL03",
+      "precision_cartografica": "pendiente_RL04"
+    }
+  ],
+  "siguiente": "RL-01e",
+  "publicacion": false
+}
