@@ -95,3 +95,11 @@ Seis registros preexistentes identificados; propuestas Stone 2014, ABS, SAHD De 
 ## RUM-05a.1 — Aprobación y RUM-05a.2 — Cotejo individual (2026-12-11)
 
 Aprobación expresa de RUM-05a.1a–d. Cuatro altas aprobadas en registro candidato (Stone, ABS, SAHD, Kletter con reserva). Matriz de ocho fichas con fuentes, localizadores y alcance. Reyburn/Fry reutilizable; H2569 distingue homónimo; precisión sáton y etimología Qesitá propuestas; Sperber 1968 alta aplazada por solapamiento parcial. Cinco propuestas pendientes. Sin modificación de bibliografía general ni publicación.
+
+## RUM-05a — Cierre editorial (2026-12-11)
+
+Aprobación expresa RUM-05a.2a–e. Candidato bibliográfico de 338 registros (334+4), sin duplicados. Ocho fichas vinculadas a fuentes válidas; dos precisiones de cuerpo Seá/Qesitá. Reservas de acceso preservadas. No se altera bibliografía de producción.
+
+## RUM-05b — Cotejo de referencias (2026-12-11)
+
+{"fichas":8,"total_parejas":88,"genesis":30,"apoyo_extragenesis":58,"menciones_proyectadas":18,"contexto_genesis":11,"pendiente":1}. Expansión de referencias abreviadas por pareja ficha/versículo y distinción de menciones, contexto, candidato y apoyo extragenésico. Tres propuestas pendientes; HOM formal RUM-05c. Sin publicación.
