@@ -83,3 +83,11 @@ Segunda ejecución 48754658804 satisfactoria con los ocho SHA-256 fijados, 24 co
 ## RUM-04d — Reintento de CI y preparación de RUM-05 (2026-12-11)
 
 48755642394, job 149882251950, error externo apt Microsoft HTTP 403 antes de build; reintento solicitado. Preinventario RUM-05 de ocho fichas, 18 parejas proyectadas, Gn 20:16 pendiente, seis registros bibliográficos preexistentes y fuentes candidatas. Sin apertura formal de RUM-05 ni cierre de RUM-04.
+
+## RUM-04 — Cierre técnico definitivo (2026-12-11)
+
+Reintento 48755642394 job 149883273076 success: 8 hashes, 6 geometrías SVG, 24 combinaciones navegador, 24 geometrías de figuras, generación local. Artefacto 16506271722. Inspección humana integral no certificada, reserva explícita. RUM-05 abierta.
+
+## RUM-05a.1 — Cotejo inicial de fuentes
+
+Seis registros preexistentes identificados; propuestas Stone 2014, ABS, SAHD De Hoop/van ’t Veld 2023, Kletter 1998 con reserva y Sperber 1968 pendiente de cotejo de solapamiento con 1971. Sin altas ni publicación.

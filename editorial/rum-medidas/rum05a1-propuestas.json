@@ -1,0 +1,76 @@
+{
+  "fase": "RUM-05a.1",
+  "estado": "propuestas_pendientes_aprobacion",
+  "propuestas": [
+    {
+      "id": "RUM-05a.1a",
+      "decision": "Reutilizar BDB como fuente lexicográfica principal; conservar los seis registros preexistentes sin duplicarlos; precisar distinción BHS/LXX/Vulgata como ediciones primarias y HALOT como respaldo con acceso no certificado."
+    },
+    {
+      "id": "RUM-05a.1b",
+      "decision": "Alta de Stone 2014, American Bible Society y De Hoop/van ’t Veld 2023 como tres fuentes verificadas.",
+      "fuentes": [
+        {
+          "id": "bib-stone-2014-cubit",
+          "apa": "Stone, M. H. (2014). The cubit: A history and measurement commentary. *Journal of Anthropology, 2014*, Article 489757. https://doi.org/10.1155/2014/489757",
+          "fichas": [
+            "medidas/codo"
+          ],
+          "nivel": "contenido consultado, especialmente discusión 45/52,5 cm y variabilidad"
+        },
+        {
+          "id": "bib-american-bible-society-sf-weights-measures",
+          "apa": "American Bible Society. (s. f.). *Weights and measures in ancient Israel*. https://www.americanbible.org/engage/bible-resources/articles/weights-and-measures-in-ancient-israel/",
+          "fichas": [
+            "medidas/beka",
+            "medidas/codo",
+            "medidas/sea",
+            "medidas/siclo"
+          ],
+          "nivel": "tabla consultada; fuente divulgativa, aproximaciones y relaciones convencionales, no reconstrucción universal"
+        },
+        {
+          "id": "bib-de-hoop-van-t-veld-2023-beka",
+          "apa": "De Hoop, R., & van ’t Veld, B. (2023). בֶּקַע bèqaʿ – half a shekel (beka). En *Semantics of Ancient Hebrew Database*. https://sahd-online.com/words/beqa3/",
+          "fichas": [
+            "medidas/beka"
+          ],
+          "nivel": "entrada consultada, primera publicación 2021-02-16, actualización 2023-05-16; dos ocurrencias bíblicas, 35 epigráficas registradas, raíz partir"
+        }
+      ]
+    },
+    {
+      "id": "RUM-05a.1c",
+      "decision": "Proponer Kletter 1998 como bibliografía especializada de apoyo con reserva de acceso, sin atribuir páginas ni peso patriarcal.",
+      "fuente": {
+        "id": "bib-kletter-1998-economic-keystones",
+        "apa": "Kletter, R. (1998). *Economic keystones: The weight system of the kingdom of Judah*. Sheffield Academic Press.",
+        "fichas": [
+          "medidas/beka",
+          "medidas/siclo"
+        ],
+        "nivel": "ficha editorial y resumen consultados; monografía no leída íntegramente; no citar páginas ni atribuir valor de Génesis",
+        "url": "https://www.bloomsbury.com/uk/economic-keystones-9781850759201/"
+      }
+    },
+    {
+      "id": "RUM-05a.1d",
+      "decision": "Mantener Sperber 1971; texto accesible en reproducción OCR parcialmente cotejada; hipótesis de paso semántico de oveja a moneda, no hecho probado. Localizar 1968 como fuente complementaria, decidir alta tras cotejar solapamiento.",
+      "fuente": {
+        "id": "bib-sperber-1968-notes-kesitah",
+        "apa": "Sperber, D. (1968). Notes on the kesitah. *Revue des études juives, 127*(2–3), 265–268. https://doi.org/10.3406/rjuiv.1968.1601",
+        "fichas": [
+          "medidas/qesita"
+        ],
+        "nivel": "metadatos y p. 265 consultados; texto íntegro no certificado; comparar solapamiento con 1971 antes de alta definitiva"
+      },
+      "url_1971": "https://www.academia.edu/38045217/Daniel_Sperber_A_Note_on_the_Word_Kesitah_Acta_Antiqua_vol_19_no_1_2_1971_37_39"
+    }
+  ],
+  "limites": [
+    "No se afirma acceso íntegro a HALOT, Kletter ni totalidad de Sperber 1968/1971.",
+    "No se ha añadido todavía ningún registro a data/bibliography_apa7.json.",
+    "Cotejo por ficha y localizadores exactos en siguiente lote RUM-05a.2."
+  ],
+  "publicacion": false
+}
