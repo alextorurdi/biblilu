@@ -4,6 +4,18 @@ if __name__ == '__main__':
  import sys
  from pathlib import Path as _Path
  _root_rsv=_Path(__file__).resolve().parents[1]
+ _rum_manifest=_root_rsv/'editorial/rum-medidas/rum06-reconstruction.json'
+ if _rum_manifest.exists() or _rum_manifest.is_symlink():
+  import json as _rum_json
+  if _rum_manifest.is_symlink():
+   raise SystemExit('RUM: manifiesto no puede ser enlace simbólico.')
+  _rum_state=_rum_json.loads(_rum_manifest.read_text())
+  if _rum_state.get('entrypoints_candidate'):
+   if sys.argv[1:] not in ([],['--check']):
+    raise SystemExit('RUM: usar build.py [--check].')
+   from stage_genesis_rum import main as _regenerate_rum
+   _regenerate_rum(check='--check' in sys.argv[1:])
+   raise SystemExit(0)
  _hom_manifest=_root_rsv/'editorial/hom-menciones/hom06c-candidato.json'
  _hom_plan=_root_rsv/'editorial/hom-menciones/hom06c-plan.json'
  if _hom_manifest.exists() or _hom_manifest.is_symlink():
