@@ -31,3 +31,7 @@ El editor indica que los subtítulos no deben contener grafía hebrea. Se ratifi
 ## RUM-03a — Cierre editorial (2026-12-11)
 
 Aprobación expresa de las seis propuestas, incluida alta de Beka. Alcance objetivo ocho fichas; inventarios y certificados históricos de siete fichas intactos. Redacción candidata Beka en rum03a-beka.json, con subtítulo exclusivamente transliterado y enlace previsto «medio siclo» Gn 24:22. RUM-03b abierta. Sin integración ni publicación.
+
+## RUM-03b — Propuestas académicas (2026-12-11)
+
+Cotejo de cinco versículos BES y formas hebreas WLC/BDB: diezmo nominal Gn 14:20 y verbal Gn 28:22; quinto verbal Gn 41:34 y nominal Gn 47:24,26. Cuatro propuestas con dos cuerpos candidatos completos, subtítulos exclusivamente transliterados, sin cambios de BES. Pendiente aprobación.
