@@ -1,0 +1,98 @@
+{
+  "fase": "RUM-00",
+  "fecha": "2026-12-11",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base_publica": "9e05bdca76ad0253d2864b73eb9a35661e9bc7f7",
+  "precedentes": [
+    "RT",
+    "RM",
+    "RO",
+    "RSV",
+    "RIM",
+    "HOM-MENCIONES"
+  ],
+  "alcance": {
+    "ids": [
+      "medidas/codo",
+      "medidas/diezmo",
+      "medidas/kibra",
+      "medidas/qesita",
+      "medidas/quinto",
+      "medidas/sea",
+      "medidas/siclo"
+    ],
+    "libro": "Génesis 1–50 BES 2026",
+    "conservar_rutas": true,
+    "publicacion_autorizada": false
+  },
+  "fases": [
+    [
+      "RUM-00",
+      "Inventario, modelo y criterios"
+    ],
+    [
+      "RUM-01",
+      "Índice, denominación, búsqueda e iconografía"
+    ],
+    [
+      "RUM-02",
+      "Estructura uniforme de fichas"
+    ],
+    [
+      "RUM-03",
+      "Revisión académica, léxica y metrológica de las siete fichas"
+    ],
+    [
+      "RUM-04",
+      "Inventario gráfico, propuestas y licencias"
+    ],
+    [
+      "RUM-05",
+      "Bibliografía, referencias, menciones, retornos, entrantes y relaciones"
+    ],
+    [
+      "RUM-06",
+      "Modal específico, sincronización, generación reproducible, controles y regresión HOM"
+    ],
+    [
+      "RUM-07",
+      "Certificación, autorización expresa, publicación y verificación pública"
+    ]
+  ],
+  "propuestas": [
+    {
+      "id": "RUM-00.1",
+      "decision": "Base HOM cerrada, rama aislada revision-unidades-medidas, revisión de las siete fichas existentes; no altas ni bajas sin aprobación."
+    },
+    {
+      "id": "RUM-00.2",
+      "decision": "Nombre visible propuesto Unidades y medidas; conservar medidas/ y IDs; índice alfabético con transliteración cuando se justifique, icono sujeto a criterio gráfico aprobado."
+    },
+    {
+      "id": "RUM-00.3",
+      "decision": "Introducción; Hechos bíblicos; Características, equivalencias y usos (adaptación metrológica del modelo común); Simbolismo solo donde haya fundamento; Etimología; Referencias; Bibliografía de apoyo; Fichas relacionadas; omitir apartados vacíos. Separar hechos y estimaciones."
+    },
+    {
+      "id": "RUM-00.4",
+      "decision": "Distinguir equivalencias exactas (fracciones), estimadas (codo, seá, siclo) y desconocidas (kibrá, qesitá); no inventar valores, moneda acuñada ni equivalencias modernas fijas."
+    },
+    {
+      "id": "RUM-00.5",
+      "decision": "Prioridad Onomástico/Lugares y expresión completa, no homógrafos. Modelo HOM E/R/C/A/X/D: recuperar matriz y definiciones originales, menciones Génesis únicas por referencia, retornos contextuales separados; notas Kibrá y Plata/Siclo preservadas salvo aprobación expresa; no modificar texto BES. Conservar descartes P3."
+    },
+    {
+      "id": "RUM-00.6",
+      "decision": "Modelo measure_modal con name, transliteration cuando proceda, canonical, paragraphs; body breve/modal_body alineados con introducción; sin secciones ni figuras en modal, enlace a ficha completa."
+    },
+    {
+      "id": "RUM-00.7",
+      "decision": "Bibliografía APA7 y verificaciones de fuentes; gráficos con procedencia/licencia, distinguir esquemas didácticos y hallazgos; no exigir ilustración si no aporta valor. Generación y regresiones aisladas, autorización de publicación independiente."
+    }
+  ],
+  "reservas": [
+    "Semana, unidades de tiempo ordinarias y tres días de camino descartados por decisión P3; Efa/Gera como personas, sea/seas como verbo y al cabo de no son menciones de medidas.",
+    "Kibrá y Qesitá sin equivalencia moderna segura; no inferir Siclo/Plata de Gn 33:19.",
+    "No se ha efectuado aún el cotejo académico externo ni el barrido automatizado de 34 escenas."
+  ],
+  "siguiente": "RUM-01"
+}
