@@ -11,3 +11,7 @@ Aprobación expresa RUM-01.1–5. Revalidación RUM-00 corregida satisfactoria (
 ## RUM-01 — Cierre definitivo (2026-12-11)
 
 Control 48731693945 satisfactorio: 7 iconos, 45 búsquedas, 21 navegaciones, 320/390/1440 px, 0 errores JS, 996 archivos, 11 modificaciones limitadas al candidato. Artefacto 16493609823. Originales nuevos provisionales. RUM-02 abierta con cotejo estructural de siete fichas y cinco propuestas pendientes.
+
+## RUM-02 — Aprobación e integración estructural (2026-12-11)
+
+Aprobación expresa RUM-02.1–5. Se prepara candidato aislado sobre RUM-01; se preservan contenido académico, enlaces, listas, tabla y bloques de menciones previos. Se normalizan títulos, apartados y ubicación de retornos. Los cuatro cuerpos fuente aplanados se reconstruyen desde HTML aprobado y se comprueba igualdad textual normalizada. RUM-03/05 conservan sus tareas pendientes. Sin publicación.
