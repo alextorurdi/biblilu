@@ -155,3 +155,7 @@ Regresión 48767469235 satisfactoria, job 149922756258: 609 archivos protegidos,
 ## RUM-06d.2 — Cierre funcional (2026-12-11)
 
 La ejecución 48768773124 falló por un error de sintaxis introducido en la corrección del test. Restaurado desde el original y corregido en 6dc5120580a12d46a6bf0855cbfdf76e372bafe9. Ejecución 48769223677, job 149928739949: success; 46 modales y 36 retornos funcionales a 390 y 1440 px, búsqueda Beka, foco, categoría, texto y destino correctos. RUM-06d.2 cerrada. Pendiente manifiesto definitivo y puntos de entrada. Sin publicación.
+
+## RUM-06 — Cierre de integración aislada (2026-12-11)
+
+Reconstrucción 48769915918: cuatro modalidades correctas. Inventario SHA-256 e750f6a0bb7194765dcfc91952527fb3e5ce08978514c6d09c0e40a9820f6c0a. Control final 48770366443, job 149932635842: success, ambos generadores, rechazo de argumentos, ausencia, manipulación del sitio y maestro, reconstrucción limpia y hashes idénticos. Cierre RUM-06c y RUM-06d en candidato aislado; RUM-06 cerrada en ese alcance. RUM-07a iniciada conforme al plan 8f693546b105d98df5bdddf41b2a05a821eace52. Pendiente certificar restauración de producción pospublicación y revisión visual humana; no se autoriza publicación. Main permanece en 9e05bdca76ad0253d2864b73eb9a35661e9bc7f7.
