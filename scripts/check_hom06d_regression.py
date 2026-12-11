@@ -42,7 +42,12 @@ for p in sorted(delta):
     if not p.startswith('docs/apendices/') or p.count('/')!=4 or not p.endswith('index.html'):continue
     x,y=soup(old(p)),soup(read(p))
     for selector in ('article figure','article img','article h1'):
-        assert signature(x,selector)==signature(y,selector),(p,selector)
+        before_sig,after_sig=signature(x,selector),signature(y,selector)
+        if p=='docs/apendices/materiales/mirra/index.html' and selector=='article h1':
+            assert len(before_sig)==len(after_sig)==1 and 'mōr/lōṭ' in before_sig[0]
+            assert before_sig[0].replace('mōr/lōṭ','mōr')==after_sig[0],(p,selector)
+        else:
+            assert before_sig==after_sig,(p,selector)
     checked_fichas.append(p)
 index_rows={}
 for cat in cats:
@@ -54,7 +59,12 @@ for cat in cats:
     assert before.keys()<=after.keys(),cat
     assert set(after)-set(before)==({'ladano/index.html'} if cat=='materiales' else set()),cat
     for k in before:
-        assert before[k]==after[k],(cat,k,before[k],after[k])
+        if cat=='materiales' and k=='mirra/index.html':
+            t,label,tail=before[k]
+            assert 'mōr/lōṭ' in t and 'mōr/lōṭ' in label
+            assert after[k]==(t.replace('mōr/lōṭ','mōr'),label.replace('mōr/lōṭ','mōr'),tail),(cat,k)
+        else:
+            assert before[k]==after[k],(cat,k,before[k],after[k])
     index_rows[cat]=len(after)
 scenes=json.loads((E/'hom00-inventario.json').read_text())['escenas']
 real=set()
