@@ -1,0 +1,33 @@
+name: HOM-06d narrow screen correction
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom06d-overflow-fix.yml'
+      - 'docs/genesis/index.html'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Calculate candidate delta fingerprint
+        run: |
+          set -o pipefail
+          git -c core.quotePath=true diff --binary --full-index --no-ext-diff --no-renames 3e6be655db7f38e5a356d6b33b7c48571dc1c759 HEAD -- docs | sha256sum
+      - run: python scripts/check_hom06d_visual.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom06d-visual-corrected
+          path: build/hom06d/visual/
