@@ -1,0 +1,24 @@
+{
+  "fase": "HOM-06d.2",
+  "estado": "cerrada_controles_funcionales",
+  "control": {
+    "run": 48722888532,
+    "conclusion": "success",
+    "disparadores_reales": 143,
+    "casos_prioridad": 13,
+    "relaciones": 27,
+    "notas_ladano": 2,
+    "retornos_ladano": 2,
+    "amorreo_redirect": true,
+    "js_errors": 0
+  },
+  "incidencia_resuelta": {
+    "run": 48722726456,
+    "causa": "get_text(strip=True) eliminaba espacios entre nodos internos del enlace",
+    "correccion": "84d968961163db8e047f880e266292b43a7036dd",
+    "contenido_web_modificado": false
+  },
+  "limites": "Una prueba de disparador real por identificador encontrado, no una prueba de clic individual para cada una de las 752 ocurrencias. Los 14 registros restantes del catálogo HOM no se han certificado por disparador real en este control. Controles visuales y regresiones posteriores.",
+  "siguiente": "HOM-06d.3",
+  "publicacion": false
+}
