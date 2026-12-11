@@ -313,3 +313,7 @@ Proyección documental 46 fichas, 205 menciones, 257 retornos, 521 referencias, 
 ## HOM-05b.4 y HOM-05 — Cierre definitivo documental
 
 Aprobación expresa a–f. Once fuentes y siete dependencias RSV revalidadas por SHA, 46 fichas, 205 menciones, 257 retornos, 521 referencias proyectadas, 240 ocurrencias, sin duplicados. HOM-05 cerrada en alcance documental; HOM-06 abierta para integración aislada. Sin publicación ni certificación operativa.
+
+## HOM-06 y HOM-07 — Cierre definitivo (2026-12-11)
+
+Integración, reproducibilidad y controles estáticos, funcionales, visuales y de regresión superados (48726262654). Certificación y prepublicación satisfactorias (48726735632, 48726735603, 48727543199). Autorización expresa registrada en abed804; publicación mediante avance de main sin forzar. GitHub Pages 48728487381 y verificación pública HOM 48728489152 satisfactorias: 995/995 recursos HTTP idénticos, pruebas Chromium a 320/390/1440 px, notas 217 y 238, imágenes Ládano y navegación correctas; sin errores JS en la muestra. Edición consolidada y controles históricos satisfactorios; verificadores públicos RIM/T9 sustituidos por HOM. Balance: 157 fichas, 708 menciones, 892 retornos, 752 entrantes, 27 relaciones, 1533 versículos BES y 264 notas; 996 archivos, 64 modificados, cuatro nuevos, cero eliminados. HOM-MENCIONES cerrada definitivamente. Actas: hom06-cierre.json, hom07b-certificacion.json, hom07d-cierre.json y hom-cierre.json. No se afirma clic individual en todos los enlaces ni verificación de todos los externos.
