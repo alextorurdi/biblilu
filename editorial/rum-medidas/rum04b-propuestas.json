@@ -1,0 +1,179 @@
+{
+  "fase": "RUM-04b",
+  "estado": "propuestas_pendientes_aprobacion",
+  "criterios": {
+    "modelo": "RIM/RM/RO/RSV: figura principal antes de introducción, complementaria dentro de sección pertinente, ampliación, alt, pie, procedencia, licencia, copia local; iconografía conceptual independiente de figura.",
+    "tipos": [
+      "documental",
+      "didáctico",
+      "reutilizado",
+      "sin ilustración"
+    ],
+    "prohibiciones": [
+      "No equiparar pesas de Edad del Hierro con patrón patriarcal.",
+      "No representar moneda acuñada como siclo de Génesis ni qesitá como objeto identificado.",
+      "No inventar capacidad de recipiente arqueológico ni longitud de Kibrá.",
+      "No descargar ni publicar fotografías sin licencia acreditada."
+    ]
+  },
+  "propuestas": [
+    {
+      "id": "RUM-04b.1",
+      "ficha": "medidas/beka",
+      "opciones": [
+        {
+          "id": "B1",
+          "tipo": "fotografia_documental_condicional",
+          "fuente": "https://en.parks.org.il/new/a-beka-weight-from-the-first-temple-period-was-discovered-in-the-emek-tzurim-sifting-project-in-jerusalem/",
+          "licencia": "no acreditada; bloquear copia hasta permiso",
+          "pie": "Pesa de piedra con inscripción beka, época del Primer Templo, Jerusalén. Ejemplo posterior a los relatos patriarcales.",
+          "alt": "Pequeña pesa de piedra con inscripción paleohebrea"
+        },
+        {
+          "id": "B2",
+          "tipo": "esquema_original",
+          "pie": "Relación ponderal convencional: dos bekas equivalen a un siclo. Los gramos son orientativos. · BIBLILU.",
+          "alt": "Dos mitades iguales representan dos bekas frente a un siclo"
+        }
+      ],
+      "recomendacion": "B2 principal; B1 solo si licencia acreditada",
+      "icono": "balanza; media unidad"
+    },
+    {
+      "id": "RUM-04b.2",
+      "ficha": "medidas/codo",
+      "opciones": [
+        {
+          "id": "C1",
+          "tipo": "esquema_original",
+          "pie": "El codo como medida antropométrica y comparación orientativa de los patrones común y largo. · BIBLILU.",
+          "alt": "Antebrazo y mano, con líneas desde codo a dedo medio y barras comparativas"
+        },
+        {
+          "id": "C2",
+          "tipo": "fotografia_documental",
+          "fuente": "https://www.metmuseum.org/art/collection/search/557017",
+          "imagen_pagina": "https://commons.wikimedia.org/wiki/File:Cubit_measuring_rod_MET_LC-15_3_1128_EGDP026824.jpg",
+          "licencia": "CC0 verificada en página del archivo",
+          "autor": "The Metropolitan Museum of Art; Gustavo Camps (metadatos)",
+          "inventario": "15.3.1128",
+          "pie": "Vara egipcia de medición, Reino Medio, ca. 1981–1640 a. C., Lisht. Ejemplo comparativo, no patrón hebreo identificado. · The Met, Rogers Fund, 1915 · CC0.",
+          "alt": "Vara de madera egipcia utilizada para medir"
+        },
+        {
+          "id": "C3",
+          "tipo": "reutilizado",
+          "path": "docs/assets/diluvio-medidas.svg",
+          "pie": "Dimensiones del Arca de Noé según Génesis 6:15–16, convertidas de manera orientativa con un codo de 45 cm. Esquema original de BIBLILU.",
+          "alt": "Esquema de las dimensiones del Arca de Noé en codos"
+        }
+      ],
+      "recomendacion": "C1 principal; C2 y C3 complementarias"
+    },
+    {
+      "id": "RUM-04b.3",
+      "ficha": "medidas/diezmo",
+      "opciones": [
+        {
+          "id": "D1",
+          "tipo": "esquema_original",
+          "pie": "Una de diez partes iguales representa el diezmo (10 %). · BIBLILU.",
+          "alt": "Diez partes iguales, una destacada"
+        }
+      ],
+      "recomendacion": "D1 principal; no escena religiosa como sustituto de la magnitud"
+    },
+    {
+      "id": "RUM-04b.4",
+      "ficha": "medidas/kibra",
+      "opciones": [
+        {
+          "id": "K0",
+          "tipo": "sin_ilustracion",
+          "razon": "Sin longitud identificable."
+        },
+        {
+          "id": "K1",
+          "tipo": "esquema_conceptual",
+          "pie": "Trecho de camino de longitud indeterminada, sin escala. · BIBLILU.",
+          "alt": "Línea de camino entre dos puntos, sin valor ni escala"
+        }
+      ],
+      "recomendacion": "K0, conservar icono conceptual de distancia sin escala"
+    },
+    {
+      "id": "RUM-04b.5",
+      "ficha": "medidas/qesita",
+      "opciones": [
+        {
+          "id": "Q0",
+          "tipo": "sin_ilustracion",
+          "razon": "Naturaleza y equivalencia desconocidas."
+        }
+      ],
+      "recomendacion": "Q0; icono conceptual de valor sin forma monetaria"
+    },
+    {
+      "id": "RUM-04b.6",
+      "ficha": "medidas/quinto",
+      "opciones": [
+        {
+          "id": "F1",
+          "tipo": "esquema_original",
+          "pie": "Una de cinco partes iguales representa el quinto (20 %); las cuatro restantes, el 80 %. · BIBLILU.",
+          "alt": "Cinco partes iguales, una destacada"
+        }
+      ],
+      "recomendacion": "F1 principal, misma familia gráfica que D1"
+    },
+    {
+      "id": "RUM-04b.7",
+      "ficha": "medidas/sea",
+      "opciones": [
+        {
+          "id": "S1",
+          "tipo": "esquema_original",
+          "pie": "Tres seás equivalen convencionalmente a un efa; con 7,3 litros por seá, unos 22 litros en total. · BIBLILU.",
+          "alt": "Tres recipientes esquemáticos iguales, agrupados en un efa"
+        }
+      ],
+      "recomendacion": "S1 principal; no asignar forma arqueológica ni kg"
+    },
+    {
+      "id": "RUM-04b.8",
+      "ficha": "medidas/siclo",
+      "opciones": [
+        {
+          "id": "P1",
+          "tipo": "esquema_original",
+          "pie": "Balanza de platillos: el metal se pesa frente a una pesa patrón. Representación conceptual, no reconstrucción de una transacción concreta. · BIBLILU.",
+          "alt": "Balanza de platillos con metal y pesa patrón"
+        },
+        {
+          "id": "P2",
+          "tipo": "documental_condicional",
+          "fuente": "https://mushecht2.haifa.ac.il/index.php?Itemid=183&catid=219&id=446%3Aweights&lang=en&option=com_content&view=article",
+          "licencia": "no acreditada; bloquear copia",
+          "pie": "Pesas de Judá, Edad del Hierro tardía, siglos VIII–VI a. C. · Museo Hecht. Ejemplos ponderales posteriores al contexto patriarcal.",
+          "alt": "Conjunto de pesas de piedra de Judá"
+        }
+      ],
+      "recomendacion": "P1 principal; P2 solo con licencia y denominación individual verificadas"
+    }
+  ],
+  "resumen_recomendado": {
+    "fichas_con_figura": 6,
+    "fichas_sin_figura": 2,
+    "recursos_principales_originales": 6,
+    "complementarios_autorizables": 2,
+    "fotografias_condicionales": 2
+  },
+  "controles_siguientes": [
+    "Aprobar selección y pies",
+    "Crear SVG propios con title/desc, dimensiones y contraste",
+    "Descargar C2 de fuente verificada, registrar hash y optimizar",
+    "No integrar B1/P2 sin permiso",
+    "Validar accesibilidad, enlaces, ampliación, 320/390/1440, preservar RUM-03 y archivos de otros apéndices"
+  ],
+  "publicacion": false
+}

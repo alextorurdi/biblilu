@@ -51,3 +51,11 @@ Aprobación expresa RUM-03c.1–4. Kibrá y Qesitá cerradas editorialmente; tre
 ## RUM-03d — Consolidación (2026-12-11)
 
 Matriz de ocho fichas con 18 parejas ficha/versículo cotejadas con BES, una contextual pendiente Gn 20:16, ocho subtítulos latinos, ocho cuerpos, siete comprobaciones aritméticas y tres ajustes de consolidación documentados. Cuatro propuestas de ratificación; integración y bibliografía final pendientes.
+
+## RUM-03 — Cierre definitivo editorial (2026-12-11)
+
+Aprobación expresa RUM-03d.1–4. Cotejo final de 8 cuerpos, 8 subtítulos latinos, 18 parejas exactas BES, 7 cálculos y 3 ajustes aprobados. Reserva bibliográfica RUM-05 y Gn 20:16 pendiente. Sin publicación.
+
+## RUM-04 — Inventario y propuestas gráficas (2026-12-11)
+
+Inventario de ocho fichas objetivo: cero figuras propias actuales. Esquema local diluvio-medidas.svg aprovechable; seis figuras didácticas principales propuestas, Kibrá/Qesitá sin figura, dos complementarias Codo. Fotos Beka/Siclo condicionadas a licencia; vara MET 15.3.1128 CC0 acreditada. Propuestas pendientes de aprobación, sin descargas ni integración.
