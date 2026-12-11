@@ -1,6 +1,6 @@
 {
   "fase": "RL-01c.2",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "aprobada_documental",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "control": {
     "registros_examinados": 107,
@@ -80,11 +80,12 @@
           "Rehobot junto al río"
         ]
       ],
-      "nota": "Rehobot junto al río conserva calificador de identidad, coma en texto BES no necesaria en título; alias literal con coma. Las denominaciones históricas pasan a variantes de búsqueda sin nuevas fichas."
+      "nota": "Rehobot junto al río conserva calificador de identidad, coma en texto BES no necesaria en título; alias literal con coma. Las denominaciones históricas pasan a variantes de búsqueda sin nuevas fichas.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.2b",
-      "accion": "Proponer Tigris como denominación principal visible y Hidekel como remisión, por coherencia con BES; requiere modificar explícitamente la decisión previa de RL-01b. Alternativa: conservar Hidekel como principal y Tigris como remisión, excepción documentada a título BES. No ejecutar cambio sin aprobación.",
+      "accion": "Unificar: conservar ID lugares/hidekel y su contenido, renombrar a Tigris, subtítulo Hidekel y variante de buscador. Retirar lugares/tigris de catálogo, maestro, modales e índice; preservar su URL como redirección HTML a la ficha consolidada. Deduplicar rótulo Tigris del mapa familia; mantener Gn 2:14 y destino existente. Sustituye decisión RL-01b exclusivamente en esta pareja. No crear remisión Hidekel independiente.",
       "evidencia": "Gn 2:14, enlace actual Tigris→lugares/hidekel; conservar ambos IDs y rutas.",
       "cotejo": {
         "grado": "Confirmada para identidad hidrográfica; no implica identificación de Edén ni continuidad exacta del cauce.",
@@ -93,8 +94,9 @@
           "https://www.blueletterbible.org/lexicon/h2313/nlt/wlc/",
           "https://www.studylight.org/dictionaries/eng/hdb/h/hiddekel.html"
         ],
-        "estado": "recomendacion_pendiente_aprobacion"
-      }
+        "estado": "aprobado"
+      },
+      "aprobada": true
     },
     {
       "id": "RL-01c.2c",
@@ -106,14 +108,34 @@
         "https://classic.net.bible.org/passage.php?passage=Gen+10%3A11&theme=false",
         "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=99"
       ],
-      "estado": "revisada_por_propuesta_usuario_pendiente_aprobacion_texto"
+      "estado": "aprobada_nota_R",
+      "aprobada": true
     },
     {
       "id": "RL-01c.2d",
       "accion": "Conservar variantes registradas (12 fichas, 19 valores) salvo normalizar redundancias de búsqueda. Añadir Cades a En-Mispat como alias de identidad, Padán a Padán-aram (Gn 48:7), Rehobot, junto al río a Rehobot junto al río; asociar otras remisiones de identidad como alias explícitos sin duplicar menciones; Cueva de Macpela no alias de identidad.",
-      "reserva": "Betel/Luz/El-Betel y Belén/Efrata conservan identificación contextual; Galaad regional frente al hito del pacto y variantes de Rehobot requieren RL-01c.4. No generalizar alias a otros pasajes o libros."
+      "reserva": "Betel/Luz/El-Betel y Belén/Efrata conservan identificación contextual; Galaad regional frente al hito del pacto y variantes de Rehobot requieren RL-01c.4. No generalizar alias a otros pasajes o libros.",
+      "aprobada": true
     }
   ],
   "siguiente": "RL-01c.3",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "literal": "apruebo el cambio de Tigris y Hidekel propuesto, apruebo **RL-01c.2c**  y el resto de propuestas pendientes",
+    "ids": [
+      "RL-01c.2a",
+      "RL-01c.2b",
+      "RL-01c.2c",
+      "RL-01c.2d"
+    ]
+  },
+  "proyeccion": {
+    "registros": 106,
+    "principales": 102,
+    "remisiones": 4,
+    "redirecciones": 3,
+    "altas_menciones_R": 1
+  },
+  "limite": "Cambios proyectados, no aplicados a sitio ni metadatos de producción; numeración nota y controles en RL-05/06."
 }
