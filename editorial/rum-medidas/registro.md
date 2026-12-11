@@ -19,3 +19,7 @@ Aprobación expresa RUM-02.1–5. Se prepara candidato aislado sobre RUM-01; se 
 ## RUM-02 — Cierre definitivo (2026-12-11)
 
 48732625810 satisfactorio: 7 fichas, 4 cuerpos recuperados, 27 retornos preservados, 8 P6 reubicados, 21 combinaciones Chromium, 12 pruebas funcionales de retorno, 0 errores JS. Artefacto 16495028900. Sin cambios académicos ni publicación. RUM-03 abierta: lotes de unidades aproximadas, fracciones exactas y equivalencias desconocidas; Gn 28:22 y Gn 20:16 anotados como indicios para cotejo semántico y aprobación.
+
+## RUM-03a — Propuestas académicas (2026-12-11)
+
+Codo, Seá y Siclo cotejados con BES y análisis hebreo, BDB, Stone (2014), tabla ABS y ficha editorial Kletter (1998). Mantener equivalencias aproximadas; Gn 24:22 beqaʿ y diez de oro, no sustantivo siclo; Gn 20:16 candidato contextual. Cinco propuestas con cuerpos candidatos completos pendientes de aprobación. Sin integración ni publicación.
