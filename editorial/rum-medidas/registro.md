@@ -7,3 +7,7 @@ Aprobación expresa de RUM-00.1–7. Base HOM 9e05bdca76ad0253d2864b73eb9a35661e
 ## RUM-01 — Aprobación y candidato (2026-12-11)
 
 Aprobación expresa RUM-01.1–5. Revalidación RUM-00 corregida satisfactoria (48730537355). Candidato aislado reproducible, controles pendientes; las transliteraciones nuevas se mantienen provisionales hasta RUM-03. No se toca docs ni main.
+
+## RUM-01 — Cierre definitivo (2026-12-11)
+
+Control 48731693945 satisfactorio: 7 iconos, 45 búsquedas, 21 navegaciones, 320/390/1440 px, 0 errores JS, 996 archivos, 11 modificaciones limitadas al candidato. Artefacto 16493609823. Originales nuevos provisionales. RUM-02 abierta con cotejo estructural de siete fichas y cinco propuestas pendientes.
