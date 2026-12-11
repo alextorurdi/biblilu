@@ -27,3 +27,7 @@ Codo, Seá y Siclo cotejados con BES y análisis hebreo, BDB, Stone (2014), tabl
 ## RUM-03a — Precisión editorial y propuesta de Beka (2026-12-11)
 
 El editor indica que los subtítulos no deben contener grafía hebrea. Se ratifica transliteración latina exclusiva en índice, ficha y modal; grafía original reservada a Etimología. Se añade RUM-03a.6 como propuesta de alta de Beka, no autorizada aún; lema autónomo, Gn 24:22 y Ex 38:26, relación Siclo, evidencia arqueológica posterior. Sin cambio de alcance ni publicación hasta aprobación.
+
+## RUM-03a — Cierre editorial (2026-12-11)
+
+Aprobación expresa de las seis propuestas, incluida alta de Beka. Alcance objetivo ocho fichas; inventarios y certificados históricos de siete fichas intactos. Redacción candidata Beka en rum03a-beka.json, con subtítulo exclusivamente transliterado y enlace previsto «medio siclo» Gn 24:22. RUM-03b abierta. Sin integración ni publicación.

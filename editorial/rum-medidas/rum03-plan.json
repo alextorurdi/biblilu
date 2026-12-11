@@ -1,6 +1,6 @@
 {
   "fase": "RUM-03",
-  "estado": "RUM-03a_propuestas_pendientes_aprobacion",
+  "estado": "abierta_RUM-03b",
   "base_publica": "9e05bdca76ad0253d2864b73eb9a35661e9bc7f7",
   "metodo": "Revisión individual de texto BES, hebreo, literatura académica y referencias. Separar fuente leída, ficha editorial y propuesta; no aplicar cambios sin aprobación.",
   "lotes": [
@@ -9,9 +9,11 @@
       "fichas": [
         "medidas/codo",
         "medidas/sea",
-        "medidas/siclo"
+        "medidas/siclo",
+        "medidas/beka"
       ],
-      "objetivo": "Unidades de equivalencia aproximada; contexto histórico y patrones variables."
+      "objetivo": "Unidades de equivalencia aproximada; contexto histórico y patrones variables.",
+      "estado": "cerrada_editorialmente"
     },
     {
       "id": "RUM-03b",
@@ -31,7 +33,7 @@
     },
     {
       "id": "RUM-03d",
-      "objetivo": "Cotejo consolidado de los siete textos, originales y simbolismo; preparar propuestas definitivas."
+      "objetivo": "Cotejo consolidado de los ocho textos, originales y simbolismo; preparar propuestas definitivas."
     }
   ],
   "hallazgos_preliminares": [
@@ -56,7 +58,7 @@
     },
     {
       "id": "medidas/beka",
-      "estado": "alta propuesta, no autorizada; RUM-03a.6"
+      "estado": "alta expresamente aprobada; integración técnica pendiente"
     }
   ],
   "fuentes_iniciales": [
@@ -77,5 +79,14 @@
     }
   ],
   "publicacion": false,
-  "criterio_editorial_ratificado": "En el subtítulo de la ficha, el índice y el modal solo se muestra la transliteración latina; la grafía hebrea se reserva al apartado Etimología. No introducirla en los subtítulos de propuestas o fichas."
+  "criterio_editorial_ratificado": "En el subtítulo de la ficha, el índice y el modal solo se muestra la transliteración latina; la grafía hebrea se reserva al apartado Etimología. No introducirla en los subtítulos de propuestas o fichas.",
+  "alcance_actualizado": {
+    "base": 7,
+    "altas": [
+      "medidas/beka"
+    ],
+    "total": 8,
+    "aprobacion": "RUM-03a.6 expresa",
+    "preservar_inventarios_historicos": true
+  }
 }
