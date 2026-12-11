@@ -1,0 +1,33 @@
+name: HOM-07b publication preflight
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom07-prepublicacion.yml'
+      - 'scripts/verify_hom07_public.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    if: github.ref == 'refs/heads/revision-hom-menciones'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml==6.0.2
+      - run: python scripts/verify_hom07_public.py --preflight
+      - name: Validate workflow YAML and publication guard
+        run: |
+          python - <<'PY'
+          import yaml,pathlib
+          p=pathlib.Path('.github/workflows')
+          for n in ['hom07-publico.yml','rim07-publico.yml','verificar-despliegue-t9.yml','hom07-prepublicacion.yml']:
+              x=yaml.safe_load((p/n).read_text()); assert x['jobs']
+          assert not pathlib.Path('editorial/hom-menciones/hom07-autorizacion.json').exists()
+          PY
+      - run: git diff --exit-code

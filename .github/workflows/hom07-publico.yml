@@ -1,0 +1,37 @@
+name: HOM-07d public verification
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'editorial/hom-menciones/hom07-autorizacion.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  public:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Confirm Pages source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
+          python -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}'
+      - run: python scripts/verify_hom07_public.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom07-public
+          path: build/hom07-public/

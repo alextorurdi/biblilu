@@ -21,21 +21,30 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Determine active edition
+        id: edition
+        run: |
+          if test -f editorial/hom-menciones/hom07-autorizacion.json; then echo 'historical=false' >> "$GITHUB_OUTPUT"; else echo 'historical=true' >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
+        if: steps.edition.outputs.historical == 'true'
         with:
           python-version: '3.12'
-      - run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
+      - if: steps.edition.outputs.historical == 'true'
+        run: python -m pip install beautifulsoup4==4.13.4 playwright==1.51.0
       - name: Confirmar fuente y manifiesto
+        if: steps.edition.outputs.historical == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/pages" > "$RUNNER_TEMP/pages.json"
           python3 -c 'import json,os; p=json.load(open(os.environ["RUNNER_TEMP"]+"/pages.json")); assert p["source"]=={"branch":"main","path":"/docs"}; print("Pages:",p["html_url"],p["status"],p["source"])'
           python scripts/build.py --check
-      - run: google-chrome --version
-      - run: python scripts/verify_genesis_t9_deployed.py
+      - if: steps.edition.outputs.historical == 'true'
+        run: google-chrome --version
+      - if: steps.edition.outputs.historical == 'true'
+        run: python scripts/verify_genesis_t9_deployed.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.edition.outputs.historical == 'true'
         with:
           name: biblilu-t9-verificacion-publica
           path: build/t9-public/
