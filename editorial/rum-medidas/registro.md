@@ -79,3 +79,7 @@ Segunda ejecución 48754658804 satisfactoria con los ocho SHA-256 fijados, 24 co
 ## RUM-04d — Archivo local y control final (2026-12-11)
 
 48755284872 success, job 149881030999, commit 105851d: fotografía WebP archivada con SHA-256 certificado. El generador pasa a copiar exclusivamente recursos locales y verificar su integridad. Se amplían pruebas de navegador: geometría SVG, cajas de figura, pies y respuesta HTTP local. Cierre pendiente de la nueva ejecución; inspección manual de capturas no certificada.
+
+## RUM-04d — Reintento de CI y preparación de RUM-05 (2026-12-11)
+
+48755642394, job 149882251950, error externo apt Microsoft HTTP 403 antes de build; reintento solicitado. Preinventario RUM-05 de ocho fichas, 18 parejas proyectadas, Gn 20:16 pendiente, seis registros bibliográficos preexistentes y fuentes candidatas. Sin apertura formal de RUM-05 ni cierre de RUM-04.
