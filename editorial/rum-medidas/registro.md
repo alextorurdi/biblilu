@@ -43,3 +43,11 @@ Aprobación expresa RUM-03b.1–4. Diezmo y Quinto aprobados; cinco menciones pr
 ## RUM-03c — Propuestas académicas (2026-12-11)
 
 Kibrá y Qesitá revisadas individualmente contra P3/P4 y BDB H3530/H7192; Sperber 1968 p. 265 consultada y 1971 localizado. Valores desconocidos, hipótesis etimológicas y ponderales explícitas, tres menciones computables proyectadas, notas 210/245 preservadas. Cuatro propuestas y dos cuerpos candidatos completos pendientes de aprobación. Sin publicación.
+
+## RUM-03c — Cierre editorial (2026-12-11)
+
+Aprobación expresa RUM-03c.1–4. Kibrá y Qesitá cerradas editorialmente; tres menciones proyectadas y preservación de notas. RUM-03d abierta.
+
+## RUM-03d — Consolidación (2026-12-11)
+
+Matriz de ocho fichas con 18 parejas ficha/versículo cotejadas con BES, una contextual pendiente Gn 20:16, ocho subtítulos latinos, ocho cuerpos, siete comprobaciones aritméticas y tres ajustes de consolidación documentados. Cuatro propuestas de ratificación; integración y bibliografía final pendientes.
