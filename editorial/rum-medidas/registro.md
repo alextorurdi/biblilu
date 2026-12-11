@@ -151,3 +151,7 @@ Preparado control de 23 enlaces entrantes y 18 retornos a dos resoluciones, incl
 ## RUM-06d.1 y RUM-06d.2 — Control (2026-12-11)
 
 Regresión 48767469235 satisfactoria, job 149922756258: 609 archivos protegidos, 334 referencias anteriores, 12 relaciones, 24 controles navegador y 6 SVG. Se cierra RUM-06d.1 técnicamente. Funcional 48767794784, job 149923858756, falló en comparación inner_text de categoría; CSS aplica uppercase. Corrección registrada en 5a4462733173b2329bfbbe4c1ffcfe37d4f0940b: texto DOM exacto, presentación casefold, selectores exactos y espera de foco. Nueva verificación pendiente. Sin cambio de sitio ni publicación.
+
+## RUM-06d.2 — Cierre funcional (2026-12-11)
+
+La ejecución 48768773124 falló por un error de sintaxis introducido en la corrección del test. Restaurado desde el original y corregido en 6dc5120580a12d46a6bf0855cbfdf76e372bafe9. Ejecución 48769223677, job 149928739949: success; 46 modales y 36 retornos funcionales a 390 y 1440 px, búsqueda Beka, foco, categoría, texto y destino correctos. RUM-06d.2 cerrada. Pendiente manifiesto definitivo y puntos de entrada. Sin publicación.
