@@ -159,3 +159,7 @@ La ejecución 48768773124 falló por un error de sintaxis introducido en la corr
 ## RUM-06 — Cierre de integración aislada (2026-12-11)
 
 Reconstrucción 48769915918: cuatro modalidades correctas. Inventario SHA-256 e750f6a0bb7194765dcfc91952527fb3e5ce08978514c6d09c0e40a9820f6c0a. Control final 48770366443, job 149932635842: success, ambos generadores, rechazo de argumentos, ausencia, manipulación del sitio y maestro, reconstrucción limpia y hashes idénticos. Cierre RUM-06c y RUM-06d en candidato aislado; RUM-06 cerrada en ese alcance. RUM-07a iniciada conforme al plan 8f693546b105d98df5bdddf41b2a05a821eace52. Pendiente certificar restauración de producción pospublicación y revisión visual humana; no se autoriza publicación. Main permanece en 9e05bdca76ad0253d2864b73eb9a35661e9bc7f7.
+
+## RUM-07a — Cierre de simulación (2026-12-11)
+
+Ejecución 48771070998, job 149935043573: success. RUM-07a SIMULATION OK 16 8 4 28; restauración de archivos ausentes, rechazo de divergencias y comprobación criptográfica correcta. Paquete de 28 archivos generado en simulación. Se cierra RUM-07a técnicamente y se inicia RUM-07b. Inspección visual humana completa no certificada. Sin autorización ni publicación.
