@@ -1,0 +1,32 @@
+name: RUM-07a publication simulation
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - '.github/workflows/rum07a-simulation.yml'
+      - 'scripts/check_rum07a.py'
+      - 'scripts/stage_genesis_rum.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulation:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - run: python scripts/check_rum07a.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum07a-release-delta
+          path: build/rum07a/
