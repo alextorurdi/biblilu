@@ -59,7 +59,8 @@ def load():
     added, deleted = expected.keys()-original.keys(), original.keys()-expected.keys()
     modified = {k for k in expected.keys()&original.keys() if expected[k]!=original[k]}
     require((len(original),len(expected),len(modified),len(added),len(deleted)) ==
-            (m['archivos_base'],m['archivos_candidato'],63,4,0), 'unexpected delta')
+            (m['archivos_base'],m['archivos_candidato'],64,4,0), 'unexpected delta')
+    require('docs/genesis/index.html' in modified and expected['docs/genesis/index.html'][1]=='92b6cedcefb030064cd042983b9fe2ed79566181', 'narrow-screen fix differs')
     require(added==set(m['nuevos']) and modified==set(m['modificados']) and deleted==set(m['eliminados']), 'delta differs')
     require(added == {'docs/apendices/materiales/ladano/index.html', 'docs/assets/rm04-materiales/ladano-principal-resina.jpg', 'docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus.jpg', 'docs/assets/rm04-materiales/ladano-complementaria-cistus-creticus-web.jpg'}, 'unexpected new paths')
     for path, digest in m['metadatos'].items():
