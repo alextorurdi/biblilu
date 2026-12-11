@@ -21,7 +21,7 @@ for k,x in sorted(A.items()):
     p=R/'docs/apendices'/k/'index.html'; h=soup(p); a=h.select_one('article')
     assert a and h.select_one('h1'),k
     links=[]
-    for l in a.select('a[href]'):
+    for l in h.select('main a[href]'):
         href=l['href']; u=urlsplit(href)
         if '/genesis/' not in u.path:continue
         target=(p.parent/unquote(u.path)).resolve()
@@ -48,7 +48,7 @@ for p in sorted((R/'docs/genesis').glob('*/index.html')):
         rows.append(row)
     incoming.extend(rows);scenes.append({'path':p.relative_to(R).as_posix(),'verses':len(verses),'notes':len(notes),'incoming':len(rows)})
 assert len(scenes)==34 and verse_count==1533 and note_count==264
-report={'base':'9e05bdca76ad0253d2864b73eb9a35661e9bc7f7','records':fichas,'scenes':scenes,'incoming':incoming,'totals':{'fichas':len(fichas),'parity':sum(x['parity'] for x in fichas),'verses':verse_count,'notes':note_count,'incoming':len(incoming),'incoming_by_id':dict(Counter(x['id'] for x in incoming)),'returns':sum(len(x['html_returns']) for x in fichas),'invalid_returns':sum(not l['valid'] for x in fichas for l in x['html_returns']),'figures':sum(x['figures'] for x in fichas)}}
+report={'base':'9e05bdca76ad0253d2864b73eb9a35661e9bc7f7','records':fichas,'scenes':scenes,'incoming':incoming,'totals':{'fichas':len(fichas),'parity':sum(x['parity'] for x in fichas),'verses':verse_count,'notes':note_count,'incoming':len(incoming),'incoming_by_id':dict(Counter(x['id'] for x in incoming)),'returns':sum(len(x['html_returns']) for x in fichas),'unique_returns':sum(len(set(l['href'] for l in x['html_returns'])) for x in fichas),'p6_returns':sum(bool(l['p6']) for x in fichas for l in x['html_returns']),'invalid_returns':sum(not l['valid'] for x in fichas for l in x['html_returns']),'figures':sum(x['figures'] for x in fichas)}}
 out=R/'build/rum00';out.mkdir(parents=True,exist_ok=True)
 (out/'inventory.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(report,ensure_ascii=False,indent=2))

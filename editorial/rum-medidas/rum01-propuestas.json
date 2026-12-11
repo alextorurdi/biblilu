@@ -1,0 +1,130 @@
+{
+  "fase": "RUM-01",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "9e05bdca76ad0253d2864b73eb9a35661e9bc7f7",
+  "indice_actual": {
+    "filas": 7,
+    "nombre": "Pesos, medidas y monedas",
+    "transliteraciones_visibles": 3,
+    "iconos": 3,
+    "orden": "alfabético"
+  },
+  "propuestas": [
+    {
+      "id": "RUM-01.1",
+      "decision": "Cambiar denominación visible a Unidades y medidas en índice, tarjeta general, rutas de navegación y etiquetas de categoría; conservar IDs, URL y clase medidas."
+    },
+    {
+      "id": "RUM-01.2",
+      "decision": "Mantener siete entradas alfabéticas, misma estructura de filas, contador, etiqueta de búsqueda, flecha y estilo de transliteración que Instrumentos musicales. Transliteraciones nuevas definitivas tras RUM-03."
+    },
+    {
+      "id": "RUM-01.3",
+      "decision": "Ampliar búsqueda con variantes castellanas y originales aprobados y términos metrológicos específicos; no generar vínculos bíblicos ni nuevas fichas desde aliases de búsqueda."
+    },
+    {
+      "id": "RUM-01.4",
+      "decision": "Iconografía funcional uniforme inspirada en RIM: regla para Codo/Kibrá, fracción para Diezmo/Quinto, recipiente para Seá, símbolo de valor sin representación monetaria para Qesitá y balanza para Siclo. Etiquetas accesibles distinguen distancia/valor desconocidos y peso."
+    },
+    {
+      "id": "RUM-01.5",
+      "decision": "Preservar estructura global, estilos de categoría y navegación; validar siete destinos, búsquedas, accesibilidad y 320/390/1440 px en candidato aislado; integrar valores originales finales tras RUM-03."
+    }
+  ],
+  "filas": [
+    {
+      "id": "codo",
+      "name": "Codo",
+      "original": "ʾammāh",
+      "search": [
+        "codo",
+        "longitud",
+        "codo común",
+        "codo largo"
+      ],
+      "icon": "regla"
+    },
+    {
+      "id": "diezmo",
+      "name": "Diezmo",
+      "original": null,
+      "search": [
+        "diezmo",
+        "décima parte",
+        "fracción",
+        "10 %"
+      ],
+      "icon": "fracción"
+    },
+    {
+      "id": "kibra",
+      "name": "Kibrá",
+      "original": null,
+      "original_pendiente": "kibrāh",
+      "search": [
+        "kibrá",
+        "kibra",
+        "cierta distancia",
+        "trecho"
+      ],
+      "icon": "regla; distancia desconocida"
+    },
+    {
+      "id": "qesita",
+      "name": "Qesitá",
+      "original": null,
+      "original_pendiente": "qəśîṭāh",
+      "search": [
+        "qesitá",
+        "qesita",
+        "quesitá",
+        "quesitás",
+        "valor",
+        "monedas"
+      ],
+      "icon": "valor sin moneda"
+    },
+    {
+      "id": "quinto",
+      "name": "Quinto",
+      "original": null,
+      "search": [
+        "quinto",
+        "quinta parte",
+        "fracción",
+        "20 %"
+      ],
+      "icon": "fracción"
+    },
+    {
+      "id": "sea",
+      "name": "Seá",
+      "original": "səʾāh",
+      "search": [
+        "seá",
+        "sea",
+        "capacidad",
+        "medida de áridos"
+      ],
+      "icon": "recipiente"
+    },
+    {
+      "id": "siclo",
+      "name": "Siclo",
+      "original": "šeqel",
+      "search": [
+        "siclo",
+        "siclos",
+        "peso",
+        "valor",
+        "shekel"
+      ],
+      "icon": "balanza"
+    }
+  ],
+  "limites": [
+    "No asignar un lema único a Diezmo/Quinto antes del cotejo hebreo contextual.",
+    "Iconos conceptuales, no indicadores de existencia de ilustración; no presentar Kibrá como longitud definida ni Qesitá como moneda acuñada."
+  ],
+  "publicacion": false
+}
