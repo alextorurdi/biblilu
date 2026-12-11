@@ -1,0 +1,34 @@
+name: RUM-06c links and repeatability
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - 'scripts/build_rum06c.py'
+      - '.github/workflows/rum06c-control.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - run: python scripts/build_rum06c.py
+      - run: cp build/rum06b/integration-report.json /tmp/rum06c.json
+      - run: rm -rf build/rum01 build/rum02 build/rum06b
+      - run: python scripts/build_rum06c.py
+      - run: cmp /tmp/rum06c.json build/rum06b/integration-report.json
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rum06c-integration
+          path: |
+            build/rum06b/integration-report.json
+            build/rum06b/site/apendices/medidas/
+            build/rum06b/site/genesis/24/index.html
+            build/rum06b/site/genesis/27-41/index.html

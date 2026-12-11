@@ -135,3 +135,7 @@ Aprobación expresa de RUM-06a.1–6. RUM-06b abierta: constructor aislado de ci
 ## RUM-06b.2 — Cierre técnico (2026-12-11)
 
 48766091021 success, job 149918056796, artefacto 16512003131; 24 combinaciones navegador, 6 SVG, 24 geometrías de figuras. Inspección humana no certificada. RUM-06b.3 abierta con integración bibliográfica y relaciones HTML aisladas, CI pendiente. Sin publicación.
+
+## RUM-06b — Cierre técnico (2026-12-11)
+
+RUM-06b.3 success 48766688116, job 149920080818, artefacto 16512298189; 338 referencias, 4 altas, 21 vínculos y 12 relaciones. Cierre conjunto de RUM-06b. RUM-06c abierta con generador de enlaces y retornos, inventario SHA-256 y doble reconstrucción. CI pendiente; sin publicación.
