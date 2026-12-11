@@ -1,0 +1,28 @@
+name: RL-01b HTML inventory
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl01b-control.yml'
+      - 'scripts/audit_rl01b.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/revision-lugares'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/audit_rl01b.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rl01b-inventory
+          path: build/rl01b/
