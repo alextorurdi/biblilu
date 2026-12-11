@@ -3,3 +3,7 @@
 ## RUM-00 — Cierre definitivo (2026-12-11)
 
 Aprobación expresa de RUM-00.1–7. Base HOM 9e05bdca76ad0253d2864b73eb9a35661e9bc7f7. Inventario 7 fichas, 34 escenas, 1533 versículos, 264 notas, 22 entrantes, 27 retornos HTML (19 en artículos y 8 P6 exteriores), 16 destinos únicos ficha/versículo, 0 inválidos, 0 figuras. La verificación directa complementaria corrige el alcance del auditor inicial. No se modifican fichas públicas. RUM-01 abierta: cinco propuestas de índice pendientes de aprobación.
+
+## RUM-01 — Aprobación y candidato (2026-12-11)
+
+Aprobación expresa RUM-01.1–5. Revalidación RUM-00 corregida satisfactoria (48730537355). Candidato aislado reproducible, controles pendientes; las transliteraciones nuevas se mantienen provisionales hasta RUM-03. No se toca docs ni main.
