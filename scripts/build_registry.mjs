@@ -8,6 +8,17 @@ import {fileURLToPath} from "node:url";
 import {dirname,resolve} from "node:path";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const homPathExists=p=>{try{lstatSync(resolve(ROOT,p));return true;}catch(e){if(e.code==="ENOENT")return false;throw e;}};
+if(homPathExists("editorial/rum-medidas/rum06-reconstruction.json")){
+  const manifest=resolve(ROOT,"editorial/rum-medidas/rum06-reconstruction.json");
+  if(lstatSync(manifest).isSymbolicLink())throw new Error("RUM: manifiesto no puede ser enlace simbólico");
+  const state=JSON.parse(readFileSync(manifest,"utf8"));
+  if(state.entrypoints_candidate){
+    const args=process.argv.slice(2);
+    if(args.length>1 || (args.length===1 && args[0]!=="--check"))throw new Error("RUM: argumentos no admitidos");
+    const r=spawnSync("python3",[resolve(ROOT,"scripts/stage_genesis_rum.py"),"--registry",...args],{stdio:"inherit"});
+    process.exit(r.status??1);
+  }
+}
 if(homPathExists("editorial/hom-menciones/hom06c-candidato.json")){
   const args=process.argv.slice(2);
   if(args.length>1 || (args.length===1 && args[0]!=="--check")) throw new Error("HOM: argumentos no admitidos");
