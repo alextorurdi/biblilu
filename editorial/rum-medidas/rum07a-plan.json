@@ -1,0 +1,29 @@
+{
+  "fase": "RUM-07a",
+  "estado": "preparado_condicionado_a_cierre_RUM06",
+  "base_publica": "9e05bdca76ad0253d2864b73eb9a35661e9bc7f7",
+  "snapshot": "ee68b8ca25db23f6dc6bac984459e9479717108d",
+  "inventario_sha256": "e750f6a0bb7194765dcfc91952527fb3e5ce08978514c6d09c0e40a9820f6c0a",
+  "control_entrada": 48770366443,
+  "alcance": {
+    "docs_originales": 996,
+    "docs_finales": 1004,
+    "docs_modificados": 16,
+    "docs_nuevos": 8,
+    "data_modificados": [
+      "data/entries.json",
+      "data/registro_maestro.json",
+      "data/medidas_revision.json",
+      "data/bibliography_apa7.json"
+    ]
+  },
+  "controles": [
+    "Verificar que main sigue en la base aprobada.",
+    "Reconstruir en worktree separado y comprobar inventario SHA-256 y cinco hashes de metadatos.",
+    "Preparar delta exacto de publicación incluyendo los cuatro archivos data y los 24 archivos docs.",
+    "Comprobar que modo de reconstrucción posterior a publicación puede restaurar docs y data y que check compara producción; no activar antes de autorización.",
+    "Revisión visual humana de las capturas: no certificada.",
+    "No modificar main ni ejecutar despliegue hasta autorización expresa."
+  ],
+  "publicacion_autorizada": false
+}
