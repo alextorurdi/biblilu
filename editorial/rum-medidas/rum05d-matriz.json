@@ -1,12 +1,13 @@
 {
   "fase": "RUM-05d",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "cerrado_editorialmente",
   "base": "0f86c72102fbd7fcd5c77224eb04cf5a290aae0e",
   "relaciones": [
     {
       "id": "medidas/beka",
       "related": [
-        "medidas/siclo"
+        "medidas/siclo",
+        "objetos/aretes"
       ]
     },
     {
@@ -39,7 +40,9 @@
     },
     {
       "id": "medidas/sea",
-      "related": []
+      "related": [
+        "medidas/siclo"
+      ]
     },
     {
       "id": "medidas/siclo",
@@ -47,7 +50,8 @@
         "medidas/beka",
         "medidas/qesita",
         "objetos/aretes",
-        "objetos/brazalete"
+        "objetos/brazalete",
+        "medidas/sea"
       ]
     }
   ],
@@ -70,8 +74,33 @@
     }
   ],
   "limites": [
-    "Cotejo de relaciones proyectadas de la matriz; reciprocidad externa y nuevos enlaces contextuales pendientes de contraste con catálogo maestro y aprobación.",
-    "Sin generación HTML ni publicación."
+    "Reciprocidad comprobada en registro maestro y candidato lógico; Beka y cambios aún no generados en HTML."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "ids": [
+      "RUM-05d.1",
+      "RUM-05d.2",
+      "RUM-05d.3",
+      "RUM-05d.4"
+    ]
+  },
+  "cambios_externos": [
+    {
+      "id": "objetos/aretes",
+      "add": [
+        "medidas/beka"
+      ]
+    }
+  ],
+  "control": {
+    "fichas": 8,
+    "relaciones_dirigidas_desde_medidas": 12,
+    "destinos_invalidos": [],
+    "reciprocidades_pendientes": [],
+    "relaciones_externas_previas_verificadas": 3,
+    "entrantes_proyectados": 23,
+    "retornos_canonicos": 18
+  }
 }
