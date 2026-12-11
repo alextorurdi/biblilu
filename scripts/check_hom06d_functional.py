@@ -19,7 +19,7 @@ for path in load(E/'hom00-inventario.json')['escenas']:
         for a in section.select('a[data-entry]'):
             id=a['data-entry']
             if id.split('/')[0] in cats:
-                triggers.setdefault(id,(path.removeprefix('docs/'),section['id'],id,a.get_text(strip=True)))
+                triggers.setdefault(id,(path.removeprefix('docs/'),section['id'],id,' '.join(a.get_text().split())))
 assert triggers and all(id in models for id in triggers),set(triggers)-models.keys()
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
@@ -44,7 +44,7 @@ def modal(page,path,anchor,id,label):
         parent=nd
     else:parent=page.locator('#'+anchor)
     a=parent.locator(f'a[data-entry="{id}"]').filter(has_text=label).first
-    assert a.count() and a.inner_text().strip()==label,(path,anchor,id,label)
+    assert a.count() and ' '.join(a.inner_text().split())==label,(path,anchor,id,label)
     href=a.get_attribute('href')
     a.click()
     d=page.locator('#entry-dialog');d.wait_for(state='visible')
