@@ -1,0 +1,38 @@
+name: HOM-06c restoration and repeatability
+on:
+  push:
+    branches: [revision-hom-menciones]
+    paths:
+      - '.github/workflows/hom06c-repeatability.yml'
+      - 'scripts/check_hom06c_repeatability.py'
+      - 'scripts/stage_genesis_hom.py'
+      - 'editorial/hom-menciones/hom06c-candidato.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  repeatability:
+    if: github.ref == 'refs/heads/revision-hom-menciones'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4 pillow
+      - run: python scripts/check_hom06c_repeatability.py
+      - run: python scripts/check_hom06b3_final.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hom06c-repeatability
+          path: |
+            build/hom06c-control/
+            build/hom06b3/final-control.json
