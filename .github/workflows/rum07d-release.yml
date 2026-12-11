@@ -1,0 +1,61 @@
+name: RUM-07d authorized release preparation
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths:
+      - '.github/workflows/rum07d-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4 markdown==3.7 Pillow==11.1.0
+      - name: Verify authorization and base
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          e=Path('editorial/rum-medidas')
+          a=json.loads((e/'rum07-autorizacion.json').read_text())
+          m=json.loads((e/'rum06-reconstruction.json').read_text())
+          assert a['publicacion_autorizada'] is True and m['release_ready'] is True
+          assert a['authorization_text']==m['publication_authorization']
+          assert a['inventory_sha256']==m['inventory_sha256'] and a['snapshot']==m['snapshot']
+          assert subprocess.check_output(['git','rev-parse','origin/main'],text=True).strip()==a['base_publica']
+          assert not subprocess.check_output(['git','diff','origin/main','HEAD','--','docs','data'])
+          PY
+      - run: python scripts/build.py
+      - run: python scripts/build.py --check
+      - run: node scripts/build_registry.mjs --check
+      - name: Verify exact release delta
+        run: |
+          git add -- docs data
+          python - <<'PY'
+          import subprocess
+          rows=[x.split('\t') for x in subprocess.check_output(['git','diff','--cached','--name-status'],text=True).splitlines()]
+          assert len(rows)==28,rows
+          assert sum(s=='M' and p.startswith('docs/') for s,p in rows)==16
+          assert sum(s=='A' and p.startswith('docs/') for s,p in rows)==8
+          assert {p for s,p in rows if s=='M' and p.startswith('data/')}=={'data/entries.json','data/registro_maestro.json','data/medidas_revision.json','data/bibliography_apa7.json'}
+          assert all(s in ('A','M') for s,p in rows)
+          print('RUM RELEASE DELTA OK',len(rows))
+          PY
+      - name: Commit certified package on candidate branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RUM-07d: aplicar paquete autorizado de Unidades y medidas"
+          git push origin HEAD:refs/heads/revision-unidades-medidas
+          git rev-parse HEAD
