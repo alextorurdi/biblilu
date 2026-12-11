@@ -1,6 +1,6 @@
 {
   "fase": "RUM-05c",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "aprobado_cierre_editorial",
   "base": "9e05bdca76ad0253d2864b73eb9a35661e9bc7f7",
   "politicas": [
     "editorial/hom-menciones/hom00-plan.json",
@@ -22,7 +22,9 @@
     "retornos_unicos_historicos": 16,
     "retornos_canonicos_proyectados": 18,
     "retornos_invalidos": 0,
-    "docs_y_data_identicos_base": true
+    "docs_y_data_identicos_base": true,
+    "anclas_canonicas_revalidadas": 18,
+    "correccion_ruta": "Gn 28:22: 27 → 27-41; ancla y expresión verificadas en HTML"
   },
   "registros": [
     {
@@ -182,7 +184,7 @@
           "rotulo": "décima parte",
           "fuente_original": "https://biblehub.com/text/genesis/28-22.htm",
           "entrantes_proyectados": 1,
-          "retorno_canonico": "../../../genesis/27/index.html#gn-28-22"
+          "retorno_canonico": "../../../genesis/27-41/index.html#gn-28-22"
         },
         {
           "ref": "Lv 27:30",
@@ -1298,9 +1300,10 @@
     {
       "id": "medidas/diezmo",
       "ref": "Gn 28:22",
-      "scene": "27",
+      "scene": "27-41",
       "label": "décima parte",
-      "accion": "alta_enlace"
+      "accion": "alta_enlace",
+      "anchor": "gn-28-22"
     }
   ],
   "retornos_existentes": [
@@ -1550,7 +1553,7 @@
     {
       "id": "medidas/diezmo",
       "ref": "Gn 28:22",
-      "href": "../../../genesis/27/index.html#gn-28-22"
+      "href": "../../../genesis/27-41/index.html#gn-28-22"
     },
     {
       "id": "medidas/kibra",
@@ -1664,5 +1667,14 @@
     "Lectura directa previa de 14 escenas pertinentes y 22 enlaces, siete fichas y 27 retornos; docs/data coinciden exactamente con base certificada RUM-00 de 34 escenas. No nueva concordancia OSHB integral; cotejo léxico con concordancias e interlineales.",
     "La ruta de Gn28:22 y los cambios de offsets se verificarán contra HTML y texto fuente en integración. No se modifican escenas ni notas."
   ],
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "ids": [
+      "RUM-05c.1",
+      "RUM-05c.2",
+      "RUM-05c.3",
+      "RUM-05c.4"
+    ]
+  }
 }

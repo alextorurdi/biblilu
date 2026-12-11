@@ -111,3 +111,7 @@ Aprobación expresa RUM-05b.1–3. 88 parejas, 30 textos BES revalidados, 58 ref
 ## RUM-05c — Cotejo HOM (2026-12-11)
 
 22 entrantes y 27 retornos cotejados, 16 E + 2 R, 12 C + 58 A. Gn20:16 C propuesto; Beka reasignar medio siclo, Diezmo añadir enlace Gn28:22. 23 entrantes y 18 retornos canónicos proyectados. Cuatro propuestas pendientes; sin integración.
+
+## RUM-05c — Cierre editorial (2026-12-11)
+
+Aprobación expresa RUM-05c.1–4. Recuento de 88 parejas y 18 anclas canónicas verificado; corregida ruta Gn 28:22 de 27 a 27-41, texto y ancla comprobados. 23 entrantes proyectados; integración pendiente. RUM-05d abierta con inventario de relaciones de ocho fichas y propuestas de sincronización. Sin publicación.

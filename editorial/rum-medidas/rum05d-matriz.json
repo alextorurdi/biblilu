@@ -1,0 +1,77 @@
+{
+  "fase": "RUM-05d",
+  "estado": "propuestas_pendientes_aprobacion",
+  "base": "0f86c72102fbd7fcd5c77224eb04cf5a290aae0e",
+  "relaciones": [
+    {
+      "id": "medidas/beka",
+      "related": [
+        "medidas/siclo"
+      ]
+    },
+    {
+      "id": "medidas/codo",
+      "related": [
+        "objetos/arca-de-noe"
+      ]
+    },
+    {
+      "id": "medidas/diezmo",
+      "related": [
+        "medidas/quinto"
+      ]
+    },
+    {
+      "id": "medidas/kibra",
+      "related": []
+    },
+    {
+      "id": "medidas/qesita",
+      "related": [
+        "medidas/siclo"
+      ]
+    },
+    {
+      "id": "medidas/quinto",
+      "related": [
+        "medidas/diezmo"
+      ]
+    },
+    {
+      "id": "medidas/sea",
+      "related": []
+    },
+    {
+      "id": "medidas/siclo",
+      "related": [
+        "medidas/beka",
+        "medidas/qesita",
+        "objetos/aretes",
+        "objetos/brazalete"
+      ]
+    }
+  ],
+  "propuestas": [
+    {
+      "id": "RUM-05d.1",
+      "decision": "Ratificar Beka↔Siclo (equivalencia mitad); Qesitá↔Siclo (contraste, sin equivalencia demostrada); Diezmo↔Quinto (fracciones distintas)."
+    },
+    {
+      "id": "RUM-05d.2",
+      "decision": "Mantener Codo→Arca de Noé y Siclo→Aretes/Brazalete por contexto; no imponer reciprocidad en otros apéndices sin cotejar sus registros. Evaluar Beka→Aretes y Seá↔Siclo por Gn 24:22 y 2 R 7:1,16,18 respectivamente como relaciones contextuales, no equivalencias."
+    },
+    {
+      "id": "RUM-05d.3",
+      "decision": "Mantener Kibrá sin relación obligatoria; no inferir equivalencias ni crear fichas ausentes. Validar Beka en candidato, único destino todavía no publicado."
+    },
+    {
+      "id": "RUM-05d.4",
+      "decision": "Sincronizar ocho fichas, catálogo, maestro, modales, bibliografía, figuras, índice, menciones y retornos en candidato aislado; preservar BES y notas, validar generadores y regresión en RUM-06."
+    }
+  ],
+  "limites": [
+    "Cotejo de relaciones proyectadas de la matriz; reciprocidad externa y nuevos enlaces contextuales pendientes de contraste con catálogo maestro y aprobación.",
+    "Sin generación HTML ni publicación."
+  ],
+  "publicacion": false
+}
