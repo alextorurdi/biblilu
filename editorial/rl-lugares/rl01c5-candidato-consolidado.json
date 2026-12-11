@@ -1,6 +1,6 @@
 {
   "fase": "RL-01c.5",
-  "estado": "candidato_consolidado_pendiente_control_y_aprobacion",
+  "estado": "aprobada_documental",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fecha": "2026-12-11",
   "fuentes": [
@@ -2154,22 +2154,74 @@
   "propuestas": [
     {
       "id": "RL-01c.5a",
-      "accion": "Consolidar identidad y título de 106 registros conforme a aprobaciones; retirada de tigris con redirección y sin duplicar la identidad."
+      "accion": "Consolidar identidad y título de 106 registros conforme a aprobaciones; retirada de tigris con redirección y sin duplicar la identidad.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.5b",
-      "accion": "Conservar variantes históricas y contextuales; variantes_candidatas no constituye diccionario final ni sinonimia universal; verificar colisiones en RL-01d/e y no equiparar Cueva de Macpela."
+      "accion": "Conservar variantes históricas y contextuales; variantes_candidatas no constituye diccionario final ni sinonimia universal; verificar colisiones en RL-01d/e y no equiparar Cueva de Macpela.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.5c",
-      "accion": "Consolidar cuatro ajustes proyectados a pares de menciones; conservar candidatos propios de Cueva de Macpela sin computarlos aún; nota R no integrada y cotejo semántico pendiente RL-05."
+      "accion": "Consolidar cuatro ajustes proyectados a pares de menciones; conservar candidatos propios de Cueva de Macpela sin computarlos aún; nota R no integrada y cotejo semántico pendiente RL-05.",
+      "aprobada": true
     },
     {
       "id": "RL-01c.5d",
-      "accion": "Usar clasificación provisional como punto de partida RL-01d: tipo del referente textual independiente de certeza histórica y precisión espacial; permitir tipo discutido, remisiones y notas contextuales. No implica publicar categorías en índice."
+      "accion": "Usar clasificación provisional como punto de partida RL-01d: tipo del referente textual independiente de certeza histórica y precisión espacial; permitir tipo discutido, remisiones y notas contextuales. No implica publicar categorías en índice.",
+      "aprobada": true
     }
   ],
   "limites": "No se alteran fuentes de producción ni se certifican menciones o localizaciones. Tipología inicial basada en descripción fuente y decisiones RL-01c, no investigación académica. Revisar variantes contextuales, clasificación ambigua y discrepancias HTML en fases siguientes.",
   "siguiente": "RL-01d",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-11",
+    "literal": "Apruebo RL-01c.5a, RL-01c.5b, RL-01c.5c y RL-01c.5d. Registra las decisiones, realiza los controles finales y cierra RL-01c. Continúa con RL-01d, cotejando individualmente la clasificación geográfica de las 106 fichas y los 15 referentes de naturaleza discutida.",
+    "ids": [
+      "RL-01c.5a",
+      "RL-01c.5b",
+      "RL-01c.5c",
+      "RL-01c.5d"
+    ]
+  },
+  "cierre_RL01c": {
+    "estado": "cerrado_definitivamente_en_alcance_documental",
+    "controles": {
+      "registros": 106,
+      "ids_unicos": 106,
+      "base_ids_coinciden": true,
+      "destinos_validos": true,
+      "remisiones": 4,
+      "propuestas_previas_aprobadas": true,
+      "diferencias_menciones": [
+        [
+          "lugares/enoc",
+          "-",
+          "Gn 4:18"
+        ],
+        [
+          "lugares/quiriat-arba",
+          "-",
+          "Gn 35:27"
+        ],
+        [
+          "lugares/rehoboot",
+          "+",
+          "Gn 10:11"
+        ],
+        [
+          "lugares/sidon",
+          "+",
+          "Gn 10:19"
+        ]
+      ],
+      "menciones_base": 379,
+      "menciones_candidato": 379,
+      "redirecciones": 3,
+      "macpela_candidatos": 10
+    },
+    "reservas": "Cotejo filológico y arqueológico RL-03; menciones y variantes semánticas RL-05; integración RL-06. Clasificación provisional a revisar RL-01d."
+  }
 }
