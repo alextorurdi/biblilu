@@ -71,3 +71,7 @@ Ejecución 48753730737 fallida: API Met devuelve JSON sin objectNumber. Se susti
 ## RUM-04c — Integración verificada (2026-12-11)
 
 48754308543 satisfactoria: C2 descargada con checksum original coincidente, WebP 1400×788, 11022 bytes; 8 figuras, 6 fichas ilustradas, 2 sin figura, 24 combinaciones de navegador. Artefacto 16503689769. SHA-256 local de todos los recursos fijado en manifiesto y generador. RUM-04d abierta, control adicional pendiente; copia WebP aún en artefacto, no en blob permanente. B1/P2 excluidos. Sin publicación.
+
+## RUM-04d — Reproducibilidad (2026-12-11)
+
+Segunda ejecución 48754658804 satisfactoria con los ocho SHA-256 fijados, 24 controles navegador; artefacto 16506680072. Se prepara archivo permanente de la fotografía WebP directamente del artefacto validado mediante workflow restringido a rama de revisión, con hash exacto antes de commit. Cierre RUM-04d pendiente de este control y revisión gráfica final.

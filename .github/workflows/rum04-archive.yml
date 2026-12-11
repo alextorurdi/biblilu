@@ -1,0 +1,39 @@
+name: RUM-04 archive verified resource
+on:
+  push:
+    branches: [revision-unidades-medidas]
+    paths: ['.github/workflows/rum04-archive.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/revision-unidades-medidas'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: rum04-graphics
+          run-id: 48754658804
+          github-token: ${{ github.token }}
+          path: /tmp/rum04
+      - name: Verify and preserve image
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          p=list(Path('/tmp/rum04').rglob('vara-met.webp'))
+          assert len(p)==1,p
+          raw=p[0].read_bytes()
+          assert len(raw)==11022
+          assert hashlib.sha256(raw).hexdigest()=='c4f76b55904fd3f216a78ba62ce0270a6ca925bb8115464d1803577940808f28'
+          out=Path('editorial/rum-medidas/recursos/vara-met.webp')
+          out.write_bytes(raw)
+          print('RUM-04 ARCHIVE OK',out,hashlib.sha256(raw).hexdigest())
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add editorial/rum-medidas/recursos/vara-met.webp
+          git commit -m "RUM-04d: conservar localmente fotografía CC0 verificada"
+          git push origin HEAD:revision-unidades-medidas
