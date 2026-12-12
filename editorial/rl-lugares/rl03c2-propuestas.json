@@ -1,0 +1,888 @@
+{
+  "fase": "RL-03c.2",
+  "estado": "propuestas_pendientes_aprobacion",
+  "fecha": "2026-12-12",
+  "base_RL02": "1ebce479a439bde8a309f4d6042bf79a708fcd2b",
+  "plan_RL03": "a0f24a13a53890462b623617f0a5da96183faa80",
+  "cierre_RL03c1": "a3e66f09704af2432c85ba5bbf2e03975c273250",
+  "fuentes": {
+    "BES": {
+      "autor": "BES 2026, BIBLILU",
+      "url": "data/genesis_1_24_bes.json",
+      "blob": "4f05134555dd24fb904139ad3801d9295400bf20",
+      "acceso": "texto cotejado directamente"
+    },
+    "MT": {
+      "autor": "Texto masorético, Mechon Mamre y Westminster Leningrad Codex",
+      "url": "https://www.mechon-mamre.org/p/pt/pt0114.htm",
+      "acceso": "texto hebreo consultado",
+      "contraste": "https://www.openbible.com/text/genesis/14-1.htm"
+    },
+    "Vallat": {
+      "autor": "Vallat, F. (1998; actualización 2016). Elam i. The history of Elam. Encyclopaedia Iranica, 8(3), 301–313.",
+      "url": "https://www.iranicaonline.org/articles/elam-i/",
+      "acceso": "artículo HTML, pasajes consultados"
+    },
+    "Carter": {
+      "autor": "Carter, E. (1998; actualización 2016). Elam ii. The archaeology of Elam. Encyclopaedia Iranica, 8(3), 313–325.",
+      "url": "https://www.iranicaonline.org/articles/elam-ii/",
+      "acceso": "artículo HTML, introducción y The setting consultados"
+    },
+    "Potts": {
+      "autor": "Potts, D. T. (2015). The archaeology of Elam: Formation and transformation of an ancient Iranian state (2nd ed.). Cambridge University Press.",
+      "url": "https://doi.org/10.1017/CBO9781316148501",
+      "acceso": "ficha editorial, resumen e índice; no monografía íntegra"
+    },
+    "JerElam": {
+      "autor": "Jericke, D. (2016; actualización 2023). Elam. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=29",
+      "acceso": "entrada HTML, descripción consultada"
+    },
+    "JerEll": {
+      "autor": "Jericke, D. (2016; actualización 2021). Ellasar. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=30",
+      "acceso": "entrada HTML completa consultada"
+    },
+    "Granerod": {
+      "autor": "Granerød, G. (2021). Abram the One from Beyond-the-River, and King Chedorlaomer of Elam (Genesis 14): Persia and the Formation of Judaean Ethnic Identity in a Late Patriarchal Narrative. Religions, 12(8), 632.",
+      "url": "https://doi.org/10.3390/rel12080632",
+      "acceso": "artículo abierto, resumen y secciones 2.2–2.3 consultadas"
+    },
+    "EllEnc": {
+      "autor": "Encyclopedia of the Bible. (s. f.). Ellasar. Bible Gateway.",
+      "url": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Ellasar",
+      "acceso": "extracto indexado completo; apertura directa falló",
+      "contraste": "https://www.biblicaltraining.org/library/ellasar"
+    },
+    "Larsa": {
+      "autor": "Ministère de la Culture (France). (s. f.). Larsa.",
+      "url": "https://archeologie.culture.gouv.fr/en/a-propos/larsa",
+      "acceso": "extracto indexado de sitio institucional"
+    },
+    "Astour": {
+      "autor": "Astour, M. C. (1992). The North Mesopotamian Kingdom of Ilānṣurā. En G. D. Young (Ed.), Mari in retrospect: Fifty years of Mari and Mari studies (pp. 1–33).",
+      "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040482/Details",
+      "acceso": "ficha bibliográfica; no se consultó artículo íntegro"
+    },
+    "NIV": {
+      "autor": "NIV Cultural Backgrounds Study Bible. (2016). Annotations for Genesis 14:1.",
+      "url": "https://www.uecf.net/books/niv-cultural-backgrounds-study-bible-ebook/chapter19.html",
+      "acceso": "extracto de nota reproducida en tercero; auxiliar, verificar edición RL-05"
+    }
+  },
+  "control": {
+    "fichas": 2,
+    "cobertura": true,
+    "ids_unicos": 2,
+    "unidades": 23,
+    "unidades_unicas": 23,
+    "fuentes_resueltas": true,
+    "html_cotejados": 2,
+    "referencias_BES": 9,
+    "transliteraciones": 2,
+    "previo_cerrado": true,
+    "familia_cobertura": 8,
+    "publicacion": false
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/elam",
+      "titulo": "Elam",
+      "propuesta": "RL-03c.2a",
+      "forma_original": "עֵילָם",
+      "transliteracion": "ʿēlām",
+      "variantes": [],
+      "tipo_actual": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+      "precision_geometrica_provisional": "regional, no frontera política fija",
+      "menciones_conservadas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Elam"
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elam"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "situar_despues_introduccion_geografica_o_mixta_provisional",
+        "asociaciones_indice": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Elam",
+            "index": 2
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elam",
+            "index": 1
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "tras_introduccion_provisional"
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/elam/index.html",
+        "sha": "114655c39ff977365e6b23ce4a6baee1615bc216",
+        "coincide": true
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/elam-A1",
+          "seccion": "Introducción",
+          "accion": "matizar",
+          "texto_anterior": "Reino situado al este del río Tigris, en el actual suroeste de Irán.",
+          "texto_propuesto": "Región histórica del suroeste del actual Irán, al este de Babilonia, donde se desarrollaron distintos reinos elamitas.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerElam",
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerElam",
+              "localizador": "Beschreibung, núcleo de Susa y regiones asociadas",
+              "estado_acceso": "entrada HTML, descripción consultada"
+            },
+            {
+              "fuente": "Vallat",
+              "localizador": "introducción, límites variables",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "geografía histórica",
+          "certeza_afirmacion": "confirmada regional",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A2",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "Entre sus centros principales se encontraban Susa, en la llanura de Susiana (Juzestán), y Anshan, en las tierras altas de Fars.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "Carter",
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Carter",
+              "localizador": "The setting, párrafos sobre Susa y Anshan",
+              "estado_acceso": "artículo HTML, introducción y The setting consultados"
+            },
+            {
+              "fuente": "Vallat",
+              "localizador": "introducción, Anshan y Susiana",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "arqueología y geografía histórica",
+          "certeza_afirmacion": "confirmada regional",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "La extensión política de Elam cambió con el tiempo, por lo que no se pueden reconstruir sus fronteras en la época de la narración de Génesis 14.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "Vallat",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "introducción",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,4,9",
+              "estado_acceso": "texto cotejado directamente"
+            }
+          ],
+          "evidencia_tipo": "historia y límite de inferencia",
+          "certeza_afirmacion": "desconocida para fecha narrativa",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A4",
+          "seccion": "Hechos bíblicos",
+          "accion": "conservar",
+          "texto_anterior": "Según Génesis, Quedorlaomer reinó allí durante la época de Abraham y su poder se extendía hasta Canaán.",
+          "texto_propuesto": "Génesis 14:1,9 presenta a Quedorlaomer como rey de Elam y miembro de la coalición de cuatro reyes.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "BES",
+            "MT"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,9",
+              "estado_acceso": "texto cotejado directamente"
+            },
+            {
+              "fuente": "MT",
+              "localizador": "Gn 14:1,9",
+              "estado_acceso": "texto hebreo consultado"
+            }
+          ],
+          "evidencia_tipo": "texto bíblico",
+          "certeza_afirmacion": "explícita en relato",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A5",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Según Génesis, Quedorlaomer reinó allí durante la época de Abraham y su poder se extendía hasta Canaán.",
+          "texto_propuesto": "Según el relato, los cinco reyes del valle de Sidim habían estado sometidos a Quedorlaomer durante doce años y se rebelaron en el decimotercero.",
+          "pasajes_BES": "Gn 14:2–4",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:2–4",
+              "estado_acceso": "texto cotejado directamente"
+            }
+          ],
+          "evidencia_tipo": "texto bíblico",
+          "certeza_afirmacion": "explícita en relato",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A6",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": "Según Génesis, Quedorlaomer reinó allí durante la época de Abraham y su poder se extendía hasta Canaán.",
+          "texto_propuesto": "La expedición de los cuatro reyes se presenta como respuesta a esa rebelión; el pasaje no establece un dominio permanente de Elam sobre toda Canaán.",
+          "pasajes_BES": "Gn 14:4–9",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:4–9",
+              "estado_acceso": "texto cotejado directamente"
+            }
+          ],
+          "evidencia_tipo": "texto bíblico y límite de inferencia",
+          "certeza_afirmacion": "explícita en relato / límite",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A7",
+          "seccion": "Historia y arqueología",
+          "accion": "matizar",
+          "texto_anterior": "Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.",
+          "texto_propuesto": "Elam está documentado en fuentes mesopotámicas desde el tercer milenio a. C.",
+          "pasajes_BES": "Gn 14:1,9 (contexto)",
+          "fuentes": [
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "The Old Elamite period, introducción histórica previa",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "historia extrabíblica",
+          "certeza_afirmacion": "confirmada",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A8",
+          "seccion": "Historia y arqueología",
+          "accion": "matizar",
+          "texto_anterior": "Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.",
+          "texto_propuesto": "Susa y Anshan desempeñaron papeles importantes en distintos períodos; Susa no debe presentarse como la única capital de Elam durante toda su historia.",
+          "pasajes_BES": "Gn 14:1,9 (contexto)",
+          "fuentes": [
+            "Carter",
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Carter",
+              "localizador": "The setting",
+              "estado_acceso": "artículo HTML, introducción y The setting consultados"
+            },
+            {
+              "fuente": "Vallat",
+              "localizador": "introducción y períodos dinásticos",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "historia extrabíblica",
+          "certeza_afirmacion": "confirmada",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A9",
+          "seccion": "Historia y arqueología",
+          "accion": "conservar",
+          "texto_anterior": "Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.",
+          "texto_propuesto": "Los elamitas mantuvieron relaciones comerciales y políticas con Mesopotamia, que incluyeron tanto alianzas como enfrentamientos.",
+          "pasajes_BES": "Gn 14:1,9 (contexto)",
+          "fuentes": [
+            "Carter",
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Carter",
+              "localizador": "The setting, intercambios",
+              "estado_acceso": "artículo HTML, introducción y The setting consultados"
+            },
+            {
+              "fuente": "Vallat",
+              "localizador": "The Old Elamite period, dinastía de los sukkalmahs",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "historia extrabíblica",
+          "certeza_afirmacion": "confirmada",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A10",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": "Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.",
+          "texto_propuesto": "En el siglo XVIII a. C., los documentos de Mari reflejan la influencia del gobernante elamita Siwe-palar-huppak en Mesopotamia.",
+          "pasajes_BES": "Gn 14:1,9 (contexto)",
+          "fuentes": [
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "The Old Elamite period, pasaje Siwe-palar-huppak",
+              "estado_acceso": "artículo HTML, pasajes consultados"
+            }
+          ],
+          "evidencia_tipo": "historia extrabíblica; paralelo contextual, no sincronismo",
+          "certeza_afirmacion": "confirmada",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A11",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": "Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.",
+          "texto_propuesto": "Aunque los elementos del nombre Quedorlaomer tienen paralelos elamitas, las fuentes consultadas no permiten identificar con seguridad a este rey ni corroborar independientemente la campaña narrada.",
+          "pasajes_BES": "Gn 14:1–9",
+          "fuentes": [
+            "Granerod",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Granerod",
+              "localizador": "§2.2, discusión de nombres",
+              "estado_acceso": "artículo abierto, resumen y secciones 2.2–2.3 consultadas"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1–9",
+              "estado_acceso": "texto cotejado directamente"
+            }
+          ],
+          "evidencia_tipo": "onomástica comparada y reserva historiográfica",
+          "certeza_afirmacion": "desconocida para rey y campaña",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elam-A12",
+          "seccion": "Relaciones (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Distinguir la entidad geográfica de Elam, hijo de Sem, en Gn 10:22; remisión contextual al Onomástico, sin crear mención directa del lugar.",
+          "pasajes_BES": "Gn 10:22; 14:1,9",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:22; 14:1,9",
+              "estado_acceso": "texto cotejado directamente"
+            }
+          ],
+          "evidencia_tipo": "control semántico",
+          "certeza_afirmacion": "explícita distinción contextual",
+          "certeza_identidad": "confirmada",
+          "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+          "precision_geometrica_provisional": "regional, no frontera política fija",
+          "justificacion": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "No inferir control de toda Canaán ni datar Génesis 14 por las dinastías elamitas. Separar Elam persona (Gn 10:22) del topónimo; relación contextual con el mapa Sem no equivale a mención directa.",
+      "dependencia_RL04_RL05_RL06": "Conservar asociaciones sem y guerra-1 hasta RL-04; revisar que representen región y no ciudad o frontera fija; mapa Sem exige distinguir genealogía y territorio. No trazar imperio hacia Canaán.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/elasar",
+      "titulo": "Elasar",
+      "propuesta": "RL-03c.2b",
+      "forma_original": "אֶלָּסָר",
+      "transliteracion": "ʾellāsār",
+      "variantes": [],
+      "tipo_actual": "territorio_region",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "precision_geometrica_provisional": "ninguna como identificación principal",
+      "menciones_conservadas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elasar (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elasar (?)",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/elasar/index.html",
+        "sha": "460853f26d3604f2bcd7404e32872fdc9c948e21",
+        "coincide": true
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/elasar-A1",
+          "seccion": "Introducción",
+          "accion": "matizar",
+          "texto_anterior": "Uno de los reinos que combatieron del lado de Elam, en su guerra contra las ciudades de Canaán (Gn 14).",
+          "texto_propuesto": "Entidad política cuyo rey, Arioc, formó parte de la coalición de cuatro reyes encabezada en el relato por Quedorlaomer, rey de Elam.",
+          "pasajes_BES": "Gn 14:1,4–5,9",
+          "fuentes": [
+            "BES",
+            "MT"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,4–5,9",
+              "estado_acceso": "texto cotejado directamente"
+            },
+            {
+              "fuente": "MT",
+              "localizador": "Gn 14:1,9",
+              "estado_acceso": "texto hebreo consultado"
+            }
+          ],
+          "evidencia_tipo": "texto bíblico",
+          "certeza_afirmacion": "explícita en relato",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A2",
+          "seccion": "Ubicación e identificación",
+          "accion": "conservar",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "No se conoce su localización ni se ha establecido una identificación extrabíblica segura.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerEll",
+            "EllEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, conclusión",
+              "estado_acceso": "entrada HTML completa consultada"
+            },
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            }
+          ],
+          "evidencia_tipo": "evaluación histórica",
+          "certeza_afirmacion": "desconocida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "Una identificación tradicional es Larsa, ciudad de la Mesopotamia meridional identificada con Tell es-Senkereh.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerEll",
+            "Larsa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, propuesta Larsa",
+              "estado_acceso": "entrada HTML completa consultada"
+            },
+            {
+              "fuente": "Larsa",
+              "localizador": "descripción del yacimiento",
+              "estado_acceso": "extracto indexado de sitio institucional"
+            }
+          ],
+          "evidencia_tipo": "hipótesis; localización de Larsa confirmada, identidad bíblica no",
+          "certeza_afirmacion": "posible sin preferencia",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "La equivalencia con Larsa presenta dificultades lingüísticas e históricas; la identificación antigua de Arioc con Eri-Aku perdió fundamento al revisarse la lectura del nombre a Warad-Sin.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "EllEnc",
+            "JerEll"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar, discusión Eri-Aku/Warad-Sin",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            },
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, objeciones a Larsa",
+              "estado_acceso": "entrada HTML completa consultada"
+            }
+          ],
+          "evidencia_tipo": "historia de la investigación",
+          "certeza_afirmacion": "discutida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "También se ha propuesto Ilānṣurā, reino o centro del norte de Mesopotamia atestiguado en el entorno de los archivos de Mari.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "EllEnc",
+            "NIV",
+            "Astour"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar, propuesta Ilanzura",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            },
+            {
+              "fuente": "NIV",
+              "localizador": "nota a Gn 14:1, Ilan-Sura",
+              "estado_acceso": "extracto de nota reproducida en tercero; auxiliar, verificar edición RL-05"
+            },
+            {
+              "fuente": "Astour",
+              "localizador": "ficha bibliográfica, pp. 1–33",
+              "estado_acceso": "ficha bibliográfica; no se consultó artículo íntegro"
+            }
+          ],
+          "evidencia_tipo": "hipótesis; existencia del topónimo antiguo, no equivalencia bíblica",
+          "certeza_afirmacion": "posible sin preferencia",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A6",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "La semejanza entre los nombres de Elasar e Ilānṣurā no basta para identificarlos.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "EllEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar, argumento fonético",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            }
+          ],
+          "evidencia_tipo": "evaluación filológica",
+          "certeza_afirmacion": "discutida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A7",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "Se ha sugerido asimismo Asur a partir de una grafía cuneiforme, pero esta propuesta también presenta dificultades filológicas y contextuales.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerEll"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, Asur e ideograma A.LA5.SAR",
+              "estado_acceso": "entrada HTML completa consultada"
+            }
+          ],
+          "evidencia_tipo": "hipótesis toponímica",
+          "certeza_afirmacion": "discutida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A8",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su ubicación exacta es desconocida. Tradicionalmente se ha identificado con Larsa, importante ciudad de la antigua Mesopotamia meridional, en el actual Irak. Sin embargo, esta identificación presenta dificultades lingüísticas e históricas. Otra propuesta la relaciona con Ilānṣurā, localidad conocida por fuentes mesopotámicas y situada en el norte de Mesopotamia, cuya ubicación precisa también es discutida. Ninguna de estas identificaciones ha podido demostrarse de forma concluyente.",
+          "texto_propuesto": "Ninguna de estas hipótesis permite asignar un emplazamiento concreto a Elasar.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerEll",
+            "EllEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, conclusión",
+              "estado_acceso": "entrada HTML completa consultada"
+            },
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            }
+          ],
+          "evidencia_tipo": "síntesis de incertidumbre",
+          "certeza_afirmacion": "desconocida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A9",
+          "seccion": "Tipología (control interno)",
+          "accion": "corregir",
+          "texto_anterior": null,
+          "texto_propuesto": "Clasificar provisionalmente como referente o tipo discutido: el título rey no decide entre una región y un centro urbano que da nombre a su reino.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "MT",
+            "JerEll"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT",
+              "localizador": "Gn 14:1,9",
+              "estado_acceso": "texto hebreo consultado"
+            },
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, Herrschaftsgebiet y objeción regional",
+              "estado_acceso": "entrada HTML completa consultada"
+            }
+          ],
+          "evidencia_tipo": "decisión editorial propuesta",
+          "certeza_afirmacion": "discutida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A10",
+          "seccion": "Etimología (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "No atribuir una etimología segura ni identificar Elasar con Telasar de 2 R 19:12 e Is 37:12; Jericke distingue filológicamente los topónimos.",
+          "pasajes_BES": "Gn 14:1,9; 2 R 19:12; Is 37:12",
+          "fuentes": [
+            "JerEll",
+            "EllEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, Telassar",
+              "estado_acceso": "entrada HTML completa consultada"
+            },
+            {
+              "fuente": "EllEnc",
+              "localizador": "entrada Ellasar, meaning uncertain",
+              "estado_acceso": "extracto indexado completo; apertura directa falló"
+            }
+          ],
+          "evidencia_tipo": "reserva filológica; no nuevo apartado si vacío",
+          "certeza_afirmacion": "desconocida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/elasar-A11",
+          "seccion": "Alternativas (control interno)",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "Registrar también tradiciones anatolias de recepción y la asociación con Urartu propuesta por Na’aman; no tratarlas como demostración de identidad o fecha de composición.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "JerEll",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Beschreibung, Génesis apócrifo y Vulgata",
+              "estado_acceso": "entrada HTML completa consultada"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "§2.2, resumen de Na’aman 2015",
+              "estado_acceso": "artículo abierto, resumen y secciones 2.2–2.3 consultadas"
+            }
+          ],
+          "evidencia_tipo": "tradición e hipótesis literaria",
+          "certeza_afirmacion": "discutida",
+          "certeza_identidad": "discutida",
+          "certeza_ubicacion": "desconocida",
+          "precision_geometrica_provisional": "ninguna como identificación principal",
+          "justificacion": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "La expresión rey de Elasar indica ámbito de gobierno, pero no permite decidir si el topónimo es ciudad, reino o región. No adoptar Larsa, Ilānṣurā ni Asur. Hipótesis septentrional de Na'aman y tradiciones anatolias registradas como alternativas de investigación, no incluidas como identificación principal. Mantener ID y menciones directas.",
+      "dependencia_RL04_RL05_RL06": "Propuesta RL-04: no mostrar punto único Elasar (?) ni icono de mapa como localización de la ficha; preservar asociación heredada hasta aprobación cartográfica; se admite mapa contextual de coalición sin marcador asignado, o hipótesis múltiples claramente etiquetadas si se aprueban.",
+      "decision": "pendiente_aprobacion"
+    }
+  ],
+  "controles_cruzados_familia": [
+    "Sinar y Elam distintos; Elasar no asignado a Mesopotamia meridional por agrupación de trabajo.",
+    "Los cuatro reyes forman coalición en Gn 14; no extrapolar identificación de los reyes desde topónimos confirmados.",
+    "Elam región, Elam persona y elamitas diferenciados; Gn 10:22 no nueva mención L.",
+    "Ninguna nueva coordenada, ninguna modificación de BES, HTML o mapas."
+  ],
+  "siguiente": "RL-03d.1 según plan, tras aprobar RL-03c.2 y cerrar familia RL-03c",
+  "limites": "No se consultaron íntegramente Potts 2015 ni Astour 1992; fuentes parciales explicitadas. El acceso directo a EllEnc falló, pero extracto y reproducción disponibles. No CI ni publicación; tipología y mapas son propuestas. No se adopta una cronología de composición de Génesis 14.",
+  "publicacion": false
+}
