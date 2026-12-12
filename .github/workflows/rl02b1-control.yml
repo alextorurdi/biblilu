@@ -1,0 +1,27 @@
+name: RL-02b.1 structural candidate control
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl02b1-control.yml'
+      - 'scripts/audit_rl02b1.py'
+      - 'editorial/rl-lugares/rl02b1-candidato.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/revision-lugares'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/audit_rl02b1.py
+      - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rl02b1-cotejo-html
+          path: build/rl02b1/
