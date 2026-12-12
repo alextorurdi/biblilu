@@ -1,6 +1,6 @@
 {
   "fase": "RL-02b.1",
-  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuente": "editorial/rl-lugares/rl02b1-candidato.json",
@@ -34,23 +34,28 @@
   "propuestas": [
     {
       "id": "RL-02b.1a",
-      "accion": "Aprobar las 34 introducciones y cuatro apartados estructurados por ficha, normalizando 31 Localización y 3 Ubicación, sin reescritura académica."
+      "accion": "Aprobar las 34 introducciones y cuatro apartados estructurados por ficha, normalizando 31 Localización y 3 Ubicación, sin reescritura académica.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.1b",
-      "accion": "Conservar íntegramente los bloques HTML de 26 bibliografías y 13 fichas con relaciones, incluidas las 28 fichas con palabras añadidas; mantener los enlaces y textos heredados. Renombrar Fuentes citadas a Bibliografía de apoyo, separar los dos Ver también explícitos. Verificar fuentes y destinos en RL-05."
+      "accion": "Conservar íntegramente los bloques HTML de 26 bibliografías y 13 fichas con relaciones, incluidas las 28 fichas con palabras añadidas; mantener los enlaces y textos heredados. Renombrar Fuentes citadas a Bibliografía de apoyo, separar los dos Ver también explícitos. Verificar fuentes y destinos en RL-05.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.1c",
-      "accion": "Preparar 13 bloques cartográficos directos (11 nuevos, 2 reubicados) y el contextual Encina de More tras Ubicación e identificación; sin modificar geometrías. Mantener reserva RL-04."
+      "accion": "Preparar 13 bloques cartográficos directos (11 nuevos, 2 reubicados) y el contextual Encina de More tras Ubicación e identificación; sin modificar geometrías. Mantener reserva RL-04.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.1d",
-      "accion": "Consolidar retiro exclusivo del residuo editorial de Timnat, sin alterar el resto del contenido; mantener campos de transliteración pendientes de RL-03 y preservación de alias."
+      "accion": "Consolidar retiro exclusivo del residuo editorial de Timnat, sin alterar el resto del contenido; mantener campos de transliteración pendientes de RL-03 y preservación de alias.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.1e",
-      "accion": "Adoptar candidato estructurado y matriz de bloques heredados como insumos de ficha y modal. Conservar 85 ocurrencias de enlaces bíblicos en el inventario; validar integración, regresión visual y funcional en RL-06."
+      "accion": "Adoptar candidato estructurado y matriz de bloques heredados como insumos de ficha y modal. Conservar 85 ocurrencias de enlaces bíblicos en el inventario; validar integración, regresión visual y funcional en RL-06.",
+      "aprobada": true
     }
   ],
   "registros": [
@@ -1170,5 +1175,32 @@
   ],
   "siguiente": "RL-02b.2: 34 fichas con encabezados en línea",
   "limites": "No se generó sitio ni modal HTML nuevo. La reconstrucción de texto compara espacios normalizados y elimina solo marcadores de encabezado y residuo aprobado; bloques HTML heredados se conservan como insumos, no se verifican sus fuentes ni destinos todavía.",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02b.1a, RL-02b.1b, RL-02b.1c, RL-02b.1d y RL-02b.1e. Registra las decisiones, realiza los controles finales, cierra definitivamente RL-02b.1 y comienza RL-02b.2, homogeneizando individualmente las 34 fichas del segundo lote.",
+    "ids": [
+      "RL-02b.1a",
+      "RL-02b.1b",
+      "RL-02b.1c",
+      "RL-02b.1d",
+      "RL-02b.1e"
+    ]
+  },
+  "cierre_RL02b1": {
+    "estado": "cerrada_definitivamente_en_alcance_documental",
+    "controles": {
+      "fichas": 34,
+      "ids_unicos": 34,
+      "correspondencia": true,
+      "reconstruccion": 34,
+      "adiciones": 28,
+      "enlaces": 85,
+      "residuos": [
+        "lugares/timnat"
+      ],
+      "ejecucion": "success"
+    },
+    "reservas": "No se generó sitio ni modal HTML nuevo. La reconstrucción de texto compara espacios normalizados y elimina solo marcadores de encabezado y residuo aprobado; bloques HTML heredados se conservan como insumos, no se verifican sus fuentes ni destinos todavía."
+  }
 }
