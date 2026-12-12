@@ -1,0 +1,578 @@
+{
+  "fase": "RL-02b.3",
+  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "fecha": "2026-12-12",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "fuentes": [
+    "editorial/rl-lugares/rl02b3-candidato.json",
+    "editorial/rl-lugares/rl02b3-cotejo-html-1.json",
+    "editorial/rl-lugares/rl02b3-cotejo-html-2.json",
+    "editorial/rl-lugares/rl02b3-cotejo-html-3.json"
+  ],
+  "control": {
+    "fichas": 34,
+    "ids_unicos": 34,
+    "reconstruccion_literal": 34,
+    "modal_identico": 34,
+    "fragmentos": 76,
+    "apartados": 72,
+    "menciones": 143,
+    "menciones_proyectadas": 144,
+    "geografico_explicito": 29,
+    "mapas": 23,
+    "acciones_mapa": {
+      "reubicar_despues_geografia": 18,
+      "situar_despues_introduccion_geografica_o_mixta_provisional": 5,
+      "sin_bloque": 11
+    },
+    "adiciones_html": 1,
+    "fragmentos_presentacion_sin_duplicar": 34,
+    "correspondencia_html": true,
+    "html_leidos": 34,
+    "links_totales": 415,
+    "links_biblicos": 287,
+    "fichas_mapas_html": 23,
+    "referencias_adicionales": 6,
+    "relaciones": 5,
+    "articulos": 6,
+    "main_intacta": true,
+    "solo_documentacion_y_controles": true
+  },
+  "propuestas": [
+    {
+      "id": "RL-02b.3a",
+      "accion": "Aprobar las 34 introducciones, 76 fragmentos y 72 apartados propuestos; conservar orden fuente reconstruible y usar el orden editorial separado. No crear apartados vacíos, ni duplicar texto."
+    },
+    {
+      "id": "RL-02b.3b",
+      "accion": "Conservar frases de contenido mixto y sus citas sin reescritura académica. En especial Acad, Babel, Calne, Goim, Gaza, Nínive, Sinar y Siquem; revisar afirmaciones y terminología en RL-03."
+    },
+    {
+      "id": "RL-02b.3c",
+      "accion": "Conservar los 23 bloques cartográficos: 18 tras el apartado geográfico y cinco con ubicación integrada en introducción o frase mixta. Para Asiria, Elam, Éufrates y Gaza, posición provisional tras introducción; para Nínive, tras Hechos bíblicos (frase de ubicación incluida). Confirmar en RL-03/RL-04 sin geometrías nuevas."
+    },
+    {
+      "id": "RL-02b.3d",
+      "accion": "Preservar integralmente HTML heredado, relaciones, referencias adicionales y artículos; separar Ver también de Siquem sin perder texto ni anclaje; conservar adición de Babel. Cotejar destinos y citas en RL-05."
+    },
+    {
+      "id": "RL-02b.3e",
+      "accion": "Respetar Tigris con subtítulo Hidekel y ID lugares/hidekel; conservar mención R proyectada de Rehobot-ir en futura nota de Gn 10:11, sin integrarla todavía. Preparar campos de transliteración, adoptar candidato como insumo común de fichas y modales para RL-06."
+    }
+  ],
+  "registros": [
+    {
+      "id": "lugares/acad",
+      "titulo": "Acad",
+      "apartados": [
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": "La frase de ubicación incluye historia imperial y la última es una valoración histórica, no simbolismo bíblico; conservar como historia, sin adjudicar significado teológico.",
+      "html_sha": "f4c03d3ea111b26c765d50efd85bd9fb9f070d54",
+      "links_biblicos": 2,
+      "extras": [
+        "Artículos relacionados"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/adma",
+      "titulo": "Adma",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Etimología"
+      ],
+      "nota": null,
+      "html_sha": "5cf8bb3f4ee3f9644cd6c7a374b611f8194d1a4a",
+      "links_biblicos": 4,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/asiria",
+      "titulo": "Asiria",
+      "apartados": [
+        "Historia y arqueología"
+      ],
+      "nota": "La introducción contiene geografía y descripción histórica inseparables.",
+      "html_sha": "113c226ffca91a056cbcd42cbd12beb80f94040a",
+      "links_biblicos": 4,
+      "extras": [],
+      "mapas": "situar_despues_introduccion_geografica_o_mixta_provisional",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/babel",
+      "titulo": "Babel",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología",
+        "Etimología"
+      ],
+      "nota": "La identificación con Babilonia comparte frase con simbolismo; conservar frase completa bajo identificación y marcar contenido mixto.",
+      "html_sha": "c56a49a1c237baa5a93117cb2972256843beade6",
+      "links_biblicos": 4,
+      "extras": [
+        "Fichas relacionadas",
+        "Artículos relacionados"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 5
+    },
+    {
+      "id": "lugares/bet-el",
+      "titulo": "Betel",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología",
+        "Etimología"
+      ],
+      "nota": null,
+      "html_sha": "845579ed117f51f782c9f60753b401bf37fd43da",
+      "links_biblicos": 22,
+      "extras": [
+        "Fichas relacionadas",
+        "Referencias adicionales"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/cala",
+      "titulo": "Cala",
+      "apartados": [
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": null,
+      "html_sha": "0e4f97c52a75bc7877e56d0dfe590fb174c67b07",
+      "links_biblicos": 3,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/calne",
+      "titulo": "Calne",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": "La hipótesis léxica, identificación y referencia a Amós comparten argumento; mantener juntas.",
+      "html_sha": "9cc726a4b186745b50b02fa5e1decaa56c82dd16",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/canaan",
+      "titulo": "Canaán",
+      "apartados": [
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": null,
+      "html_sha": "29b3e42b37e5eb2d6338c44ddb540b52b37a6d89",
+      "links_biblicos": 80,
+      "extras": [
+        "Fichas relacionadas",
+        "Referencias adicionales"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/cus",
+      "titulo": "Cus",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "0742ed770ff80dd2c10c813184ac76f36077000e",
+      "links_biblicos": 6,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/eden",
+      "titulo": "Edén",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "c65b466021e4ed7a268a5aa54ec3210b9dd00516",
+      "links_biblicos": 18,
+      "extras": [
+        "Artículos relacionados"
+      ],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/elam",
+      "titulo": "Elam",
+      "apartados": [
+        "Hechos bíblicos",
+        "Historia y arqueología"
+      ],
+      "nota": "La primera frase ya contiene ubicación; no duplicarla.",
+      "html_sha": "114655c39ff977365e6b23ce4a6baee1615bc216",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "situar_despues_introduccion_geografica_o_mixta_provisional",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/enoc",
+      "titulo": "Enoc",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "17928cedac8310d999e8e4d9e5796b7890f8b3e4",
+      "links_biblicos": 3,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/erec",
+      "titulo": "Erec",
+      "apartados": [
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": null,
+      "html_sha": "41eae43574d51a7d71103b66c209d846bcba9f61",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/eufrates",
+      "titulo": "Éufrates",
+      "apartados": [
+        "Hechos bíblicos"
+      ],
+      "nota": "La introducción es geográfica completa; no duplicarla.",
+      "html_sha": "e1dad0cd1158d3bd8bcdf6eda9a5abc775a6529b",
+      "links_biblicos": 5,
+      "extras": [
+        "Artículos relacionados"
+      ],
+      "mapas": "situar_despues_introduccion_geografica_o_mixta_provisional",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/gaza",
+      "titulo": "Gaza",
+      "apartados": [
+        "Historia y arqueología"
+      ],
+      "nota": "La primera frase integra historia y ubicación; conservar íntegra; Sansón está integrado en una frase histórica.",
+      "html_sha": "c7bf13bb44725edb760b8a829f06eff645da3970",
+      "links_biblicos": 1,
+      "extras": [],
+      "mapas": "situar_despues_introduccion_geografica_o_mixta_provisional",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/gihon",
+      "titulo": "Gihón",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "c9113321372a9b8f07212b95001c91e6e132ad6c",
+      "links_biblicos": 3,
+      "extras": [
+        "Artículos relacionados"
+      ],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/goim",
+      "titulo": "Goim",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": "Etimología e hipótesis de identificación inseparables; conservar juntas.",
+      "html_sha": "abfdc634c696c3c0f2104406e8fa9ca9fae07e6d",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/gomorra",
+      "titulo": "Gomorra",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Simbolismo"
+      ],
+      "nota": null,
+      "html_sha": "367d3be3a747fab6b8f53dc34e7ed9bb5741eac7",
+      "links_biblicos": 19,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/hai",
+      "titulo": "Hai",
+      "apartados": [
+        "Ubicación e identificación",
+        "Etimología"
+      ],
+      "nota": "La introducción incluye geografía; conservar frase etimológica incompleta sin corregir en RL-02.",
+      "html_sha": "572988c13d61360ede7c16774c8aa274de1f039d",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/havila",
+      "titulo": "Havila",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "1187fa5647d7fcab9fa21c6170faa4c07d9db415",
+      "links_biblicos": 7,
+      "extras": [
+        "Referencias adicionales"
+      ],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/jordan",
+      "titulo": "Jordán",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "8243c3e3007527d9c2ec87c4f318e2f00f2a6941",
+      "links_biblicos": 9,
+      "extras": [
+        "Referencias adicionales"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/neguev",
+      "titulo": "Neguev",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología",
+        "Etimología"
+      ],
+      "nota": null,
+      "html_sha": "847ec1e19d44bc30ea8dcd5b02544b2fbbe2d187",
+      "links_biblicos": 5,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/ninive",
+      "titulo": "Nínive",
+      "apartados": [
+        "Hechos bíblicos",
+        "Historia y arqueología",
+        "Simbolismo"
+      ],
+      "nota": "Hechos y ubicación comparten frase; la frase final es historia con valoración cultural.",
+      "html_sha": "fbef69571768f298c0c855bc7f0c835a7d1e4d71",
+      "links_biblicos": 3,
+      "extras": [],
+      "mapas": "tras_Hechos_biblicos_provisional",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/nod",
+      "titulo": "Nod",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "545e7dd09b767636e835aca2465bef44aaa1e800",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/pison",
+      "titulo": "Pisón",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "a1b4947d7cf852968773331499b390117c6ab4f3",
+      "links_biblicos": 3,
+      "extras": [
+        "Artículos relacionados"
+      ],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/rehoboot",
+      "titulo": "Rehobot-ir",
+      "apartados": [
+        "Ubicación e identificación",
+        "Etimología"
+      ],
+      "nota": "Mantener decisión RL-01: mención R proyectada de Gn 10:11 en futura nota sobre amplias calles, no integrada aún.",
+      "html_sha": "76368dd75c178ed9ef0b866eb16d980ac65ee45f",
+      "links_biblicos": 1,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/resen",
+      "titulo": "Resen",
+      "apartados": [
+        "Ubicación e identificación"
+      ],
+      "nota": null,
+      "html_sha": "1220fb0896190bb179f224e0e0aacea835ab181f",
+      "links_biblicos": 2,
+      "extras": [],
+      "mapas": "sin_bloque",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/sidon",
+      "titulo": "Sidón",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": null,
+      "html_sha": "f975109cb0eb24868de193fbd1f8ea4818e75b80",
+      "links_biblicos": 2,
+      "extras": [
+        "Referencias adicionales"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/sinar",
+      "titulo": "Sinar",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología"
+      ],
+      "nota": "Identificación y alcance geográfico se mantienen juntos; no corregir equivalencia en RL-02.",
+      "html_sha": "8f4a69617b8ce205176f25aaa48ab2da5ee61012",
+      "links_biblicos": 5,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/siquem",
+      "titulo": "Siquem",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Fichas relacionadas"
+      ],
+      "nota": "La frase de Abraham y capitalidad mezcla relato e historia posterior; conservar junta.",
+      "html_sha": "d1d8c53c5f1abea6513bba3601087ec70f197859",
+      "links_biblicos": 12,
+      "extras": [
+        "Fichas relacionadas",
+        "Referencias adicionales"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/sodoma",
+      "titulo": "Sodoma",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Simbolismo"
+      ],
+      "nota": null,
+      "html_sha": "db1f3630e0f118e00c06bd849972d7fd3106bdfb",
+      "links_biblicos": 41,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/hidekel",
+      "titulo": "Tigris",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación"
+      ],
+      "nota": "Mantener ID principal lugares/hidekel, título Tigris, subtítulo histórico Hidekel; antigua remisión lugares/tigris excluida del índice por RL-01.",
+      "html_sha": "7734ee61924cf2f38153b985fafb7aa7381ea87f",
+      "links_biblicos": 3,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "titulo": "Ur de los Caldeos",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Historia y arqueología",
+        "Etimología"
+      ],
+      "nota": null,
+      "html_sha": "86b8ab697045713c1957079d8c3a8ba005aba3b5",
+      "links_biblicos": 4,
+      "extras": [
+        "Fichas relacionadas"
+      ],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    },
+    {
+      "id": "lugares/zeboim",
+      "titulo": "Zeboim",
+      "apartados": [
+        "Hechos bíblicos",
+        "Ubicación e identificación",
+        "Etimología"
+      ],
+      "nota": null,
+      "html_sha": "1af48fec3a320421a4b5fddfaf2ba5d21dbc178c",
+      "links_biblicos": 4,
+      "extras": [],
+      "mapas": "reubicar_despues_geografia",
+      "adiciones_tokens": 0
+    }
+  ],
+  "limites": "Control documental directo; sin workflow independiente de RL-02b.3, sin renderizado ni validación de destinos. La asignación semántica y orden de presentación son candidatos editoriales, no revisión académica. Para Nínive prevalece la posición provisional de este registro sobre el indicador genérico del candidato fuente.",
+  "siguiente": "RL-02b.4: cuatro remisiones",
+  "publicacion": false
+}
