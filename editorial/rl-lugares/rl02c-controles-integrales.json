@@ -1,6 +1,6 @@
 {
   "fase": "RL-02c",
-  "estado": "controles_integrales_documentales_satisfactorios_pendiente_aprobacion_cierre",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "candidato": {
@@ -1412,14 +1412,41 @@
   "propuestas": [
     {
       "id": "RL-02c.1",
-      "accion": "Aprobar candidato único de 106 registros, con tres plantillas y sincronización de metadatos de RL-01e (seis variantes y tres subtítulos), sin nuevas decisiones de identidad."
+      "accion": "Aprobar candidato único de 106 registros, con tres plantillas y sincronización de metadatos de RL-01e (seis variantes y tres subtítulos), sin nuevas decisiones de identidad.",
+      "aprobada": true
     },
     {
       "id": "RL-02c.2",
-      "accion": "Aprobar cierre documental de RL-02 tras controles; mantener reservas RL-03 filología y contenido académico, RL-04 mapas, RL-05 bibliografía, menciones y enlaces, RL-06 generación, renderizado y regresiones. No autorizar publicación."
+      "accion": "Aprobar cierre documental de RL-02 tras controles; mantener reservas RL-03 filología y contenido académico, RL-04 mapas, RL-05 bibliografía, menciones y enlaces, RL-06 generación, renderizado y regresiones. No autorizar publicación.",
+      "aprobada": true
     }
   ],
   "reservas": "Control documental reproducido directamente contra fuente, modal, maestro, índice y cuatro candidatos; para primer lote reconstrucción con normalización de espacios y encabezados más retiro aprobado de Timnat, no literal byte a byte; los otros dos lotes son reconstrucción literal. Inventario de enlaces 725 reconciliado, no validación de anclajes. HTML heredado del primer lote referenciado por matriz aprobada, artefacto de ejecución y base inmutable; resto por matrices preservadas. No se ha ejecutado workflow independiente RL-02c ni renderizado navegador. No se han modificado archivos públicos.",
   "siguiente": "RL-03: revisión académica individual",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02c.1 y RL-02c.2. Registra las decisiones, cierra definitivamente RL-02 y comienza RL-03, preparando la distribución de las fichas por familias geográficas y el protocolo de revisión académica individual.",
+    "ids": [
+      "RL-02c.1",
+      "RL-02c.2"
+    ]
+  },
+  "cierre_RL02": {
+    "estado": "cerrada_definitivamente_en_alcance_documental",
+    "controles": {
+      "registros": 106,
+      "ids_unicos": 106,
+      "cobertura": true,
+      "control_individual": 106,
+      "blobs": true,
+      "controles_integrales": true,
+      "principales": 102,
+      "remisiones": 4,
+      "propuestas_lotes": 20,
+      "main_intacta": true
+    },
+    "reservas": "Control documental reproducido directamente contra fuente, modal, maestro, índice y cuatro candidatos; para primer lote reconstrucción con normalización de espacios y encabezados más retiro aprobado de Timnat, no literal byte a byte; los otros dos lotes son reconstrucción literal. Inventario de enlaces 725 reconciliado, no validación de anclajes. HTML heredado del primer lote referenciado por matriz aprobada, artefacto de ejecución y base inmutable; resto por matrices preservadas. No se ha ejecutado workflow independiente RL-02c ni renderizado navegador. No se han modificado archivos públicos.",
+    "siguiente": "RL-03a: distribución geográfica y protocolo académico"
+  }
 }
