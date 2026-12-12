@@ -1,6 +1,6 @@
 {
   "fase": "RL-02b.3",
-  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuentes": [
@@ -41,23 +41,28 @@
   "propuestas": [
     {
       "id": "RL-02b.3a",
-      "accion": "Aprobar las 34 introducciones, 76 fragmentos y 72 apartados propuestos; conservar orden fuente reconstruible y usar el orden editorial separado. No crear apartados vacíos, ni duplicar texto."
+      "accion": "Aprobar las 34 introducciones, 76 fragmentos y 72 apartados propuestos; conservar orden fuente reconstruible y usar el orden editorial separado. No crear apartados vacíos, ni duplicar texto.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.3b",
-      "accion": "Conservar frases de contenido mixto y sus citas sin reescritura académica. En especial Acad, Babel, Calne, Goim, Gaza, Nínive, Sinar y Siquem; revisar afirmaciones y terminología en RL-03."
+      "accion": "Conservar frases de contenido mixto y sus citas sin reescritura académica. En especial Acad, Babel, Calne, Goim, Gaza, Nínive, Sinar y Siquem; revisar afirmaciones y terminología en RL-03.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.3c",
-      "accion": "Conservar los 23 bloques cartográficos: 18 tras el apartado geográfico y cinco con ubicación integrada en introducción o frase mixta. Para Asiria, Elam, Éufrates y Gaza, posición provisional tras introducción; para Nínive, tras Hechos bíblicos (frase de ubicación incluida). Confirmar en RL-03/RL-04 sin geometrías nuevas."
+      "accion": "Conservar los 23 bloques cartográficos: 18 tras el apartado geográfico y cinco con ubicación integrada en introducción o frase mixta. Para Asiria, Elam, Éufrates y Gaza, posición provisional tras introducción; para Nínive, tras Hechos bíblicos (frase de ubicación incluida). Confirmar en RL-03/RL-04 sin geometrías nuevas.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.3d",
-      "accion": "Preservar integralmente HTML heredado, relaciones, referencias adicionales y artículos; separar Ver también de Siquem sin perder texto ni anclaje; conservar adición de Babel. Cotejar destinos y citas en RL-05."
+      "accion": "Preservar integralmente HTML heredado, relaciones, referencias adicionales y artículos; separar Ver también de Siquem sin perder texto ni anclaje; conservar adición de Babel. Cotejar destinos y citas en RL-05.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.3e",
-      "accion": "Respetar Tigris con subtítulo Hidekel y ID lugares/hidekel; conservar mención R proyectada de Rehobot-ir en futura nota de Gn 10:11, sin integrarla todavía. Preparar campos de transliteración, adoptar candidato como insumo común de fichas y modales para RL-06."
+      "accion": "Respetar Tigris con subtítulo Hidekel y ID lugares/hidekel; conservar mención R proyectada de Rehobot-ir en futura nota de Gn 10:11, sin integrarla todavía. Preparar campos de transliteración, adoptar candidato como insumo común de fichas y modales para RL-06.",
+      "aprobada": true
     }
   ],
   "registros": [
@@ -574,5 +579,32 @@
   ],
   "limites": "Control documental directo; sin workflow independiente de RL-02b.3, sin renderizado ni validación de destinos. La asignación semántica y orden de presentación son candidatos editoriales, no revisión académica. Para Nínive prevalece la posición provisional de este registro sobre el indicador genérico del candidato fuente.",
   "siguiente": "RL-02b.4: cuatro remisiones",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02b.3a, RL-02b.3b, RL-02b.3c, RL-02b.3d y RL-02b.3e. Registra las decisiones, realiza los controles finales, cierra definitivamente RL-02b.3 y comienza RL-02b.4, homogeneizando individualmente las cuatro remisiones conforme a las decisiones aprobadas en RL-01.",
+    "ids": [
+      "RL-02b.3a",
+      "RL-02b.3b",
+      "RL-02b.3c",
+      "RL-02b.3d",
+      "RL-02b.3e"
+    ]
+  },
+  "cierre_RL02b3": {
+    "estado": "cerrada_definitivamente_en_alcance_documental",
+    "controles": {
+      "fichas": 34,
+      "ids_unicos": 34,
+      "correspondencia": true,
+      "reconstruccion_literal": 34,
+      "fragmentos_sin_duplicar": 34,
+      "modal_identico": 34,
+      "enlaces_biblicos": 287,
+      "mapas": 23,
+      "articulos": 6,
+      "main_intacta": true
+    },
+    "reservas": "Control documental directo; sin workflow independiente de RL-02b.3, sin renderizado ni validación de destinos. La asignación semántica y orden de presentación son candidatos editoriales, no revisión académica. Para Nínive prevalece la posición provisional de este registro sobre el indicador genérico del candidato fuente."
+  }
 }
