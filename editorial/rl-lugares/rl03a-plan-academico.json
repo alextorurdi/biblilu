@@ -1,6 +1,6 @@
 {
   "fase": "RL-03a",
-  "estado": "plan_y_distribucion_pendientes_aprobacion",
+  "estado": "cerrada_definitivamente",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuentes": [
@@ -1979,31 +1979,84 @@
   "propuestas": [
     {
       "id": "RL-03a.1",
-      "accion": "Aprobar las doce familias de trabajo, veinte sublotes y cobertura exacta de las 106 fichas; conservar orden público alfabético."
+      "accion": "Aprobar las doce familias de trabajo, veinte sublotes y cobertura exacta de las 106 fichas; conservar orden público alfabético.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     },
     {
       "id": "RL-03a.2",
-      "accion": "Aprobar protocolo de revisión por afirmación y jerarquía de evidencia; distinguir texto bíblico, fuentes extrabíblicas, arqueología, tradición y conjetura."
+      "accion": "Aprobar protocolo de revisión por afirmación y jerarquía de evidencia; distinguir texto bíblico, fuentes extrabíblicas, arqueología, tradición y conjetura.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     },
     {
       "id": "RL-03a.3",
-      "accion": "Aprobar cotejo filológico sistemático de las 106 fichas con sistema de otros apéndices, campos separados y no aplicabilidad justificada; confirmar convención en primer lote."
+      "accion": "Aprobar cotejo filológico sistemático de las 106 fichas con sistema de otros apéndices, campos separados y no aplicabilidad justificada; confirmar convención en primer lote.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     },
     {
       "id": "RL-03a.4",
-      "accion": "Aprobar escalas independientes de identidad, ubicación y precisión geométrica, con reservas y discrepancias explícitas; entregar restricciones a RL-04."
+      "accion": "Aprobar escalas independientes de identidad, ubicación y precisión geométrica, con reservas y discrepancias explícitas; entregar restricciones a RL-04.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     },
     {
       "id": "RL-03a.5",
-      "accion": "Aprobar control bibliográfico por afirmación y estados de acceso, trazabilidad y APA 7; mantener cotejo de enlaces/menciones para RL-05."
+      "accion": "Aprobar control bibliográfico por afirmación y estados de acceso, trazabilidad y APA 7; mantener cotejo de enlaces/menciones para RL-05.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     },
     {
       "id": "RL-03a.6",
-      "accion": "Aprobar excepción Egipto y restantes decisiones RL-01/RL-02, aprobación por sublotes y controles cruzados, cierre RL-03n antes de RL-04 sin publicación."
+      "accion": "Aprobar excepción Egipto y restantes decisiones RL-01/RL-02, aprobación por sublotes y controles cruzados, cierre RL-03n antes de RL-04 sin publicación.",
+      "decision": "aprobada",
+      "fecha_aprobacion": "2026-12-12"
     }
   ],
   "siguiente": "RL-03b.1: geografía primordial y diluvio",
   "cierre_previsto": "RL-03n: consolidación y controles integrales",
   "limites": "Asignaciones de trabajo no son nuevas identificaciones geográficas; Goim, Abel-mizraim, Rehobot junto al río, Elasar, Avit y otros discutidos conservan alternativas. No se han consultado fuentes académicas externas ni revisado afirmaciones en esta fase preparatoria. La precisión geométrica se determina en RL-04. No se modifica la web.",
-  "publicacion": false
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-12",
+    "controles_finales": {
+      "registros": 106,
+      "unicos": 106,
+      "familias": 12,
+      "sublotes": 20,
+      "principales": 102,
+      "remisiones": 4,
+      "faltantes": [],
+      "sobrantes": [],
+      "fuentes": [
+        {
+          "archivo": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+          "coincide": true
+        },
+        {
+          "archivo": "editorial/rl-lugares/rl02c-controles-integrales.json",
+          "coincide": true
+        },
+        {
+          "archivo": "editorial/rl-lugares/rl01d-clasificacion-geografica.json",
+          "coincide": true
+        },
+        {
+          "archivo": "editorial/rl-lugares/rl01e-controles-indice.json",
+          "coincide": true
+        },
+        {
+          "archivo": "editorial/rl-lugares/rl00-plan.md",
+          "coincide": true
+        }
+      ],
+      "remisiones_misma_familia": true,
+      "metadatos": true,
+      "propuestas": 6
+    },
+    "resultado": "satisfactorio",
+    "siguiente": "RL-03b.1",
+    "publicacion": false
+  }
 }
