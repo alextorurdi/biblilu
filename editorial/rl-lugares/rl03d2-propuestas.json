@@ -1,0 +1,1603 @@
+{
+  "fase": "RL-03d.2",
+  "estado": "propuestas_pendientes_aprobacion",
+  "fecha": "2026-12-12",
+  "base_RL02": "1ebce479a439bde8a309f4d6042bf79a708fcd2b",
+  "plan_RL03": "a0f24a13a53890462b623617f0a5da96183faa80",
+  "cierre_RL03d1": "ad8a9199cffdaae8eaac91217f692468df33fca5",
+  "fuentes": {
+    "BES": {
+      "autor": "BES 2026, BIBLILU",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "texto consultado directamente",
+      "localizador": "pasaje indicado"
+    },
+    "MT10": {
+      "autor": "Texto masorético, Sefaria",
+      "url": "https://www.sefaria.org/Genesis.10?lang=bi&vhe=hebrew%7CMiqra_according_to_the_Masorah&with=About",
+      "acceso": "texto visible",
+      "localizador": "Gn 10:11–12"
+    },
+    "MT25": {
+      "autor": "Westminster Leningrad Codex, BibleHub",
+      "url": "https://biblehub.com/text/genesis/25-20.htm",
+      "acceso": "texto interlineal visible",
+      "localizador": "Gn 25:20"
+    },
+    "MT2": {
+      "autor": "Westminster Leningrad Codex, BibleHub",
+      "url": "https://biblehub.com/text/genesis/2-14.htm",
+      "acceso": "texto interlineal indexado",
+      "localizador": "Gn 2:14"
+    },
+    "NET10": {
+      "autor": "Biblical Studies Press, NET Bible",
+      "url": "https://classic.net.bible.org/passage.php?passage=Gen+10%3A11-12",
+      "acceso": "texto y notas leídos",
+      "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar"
+    },
+    "NET14": {
+      "autor": "Biblical Studies Press, NET Bible",
+      "url": "https://classic.net.bible.org/passage.php?passage=Gen+14%3A1%2C2",
+      "acceso": "texto y nota visibles",
+      "localizador": "Gn 14:1, nota 3"
+    },
+    "JerPad": {
+      "autor": "Jericke, D. (2016; actualización 2023). Paddan-Aram. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=90",
+      "acceso": "extracto amplio indexado",
+      "localizador": "Beschreibung; Belege AT"
+    },
+    "Younger": {
+      "autor": "Younger, K. L., Jr. (2016). A Political History of the Arameans. SBL Press.",
+      "url": "https://doi.org/10.15699/9781628370843",
+      "acceso": "extracto de p. 99 indexado; PDF no accesible al abrir, no comprobación visual ni lectura íntegra",
+      "localizador": "p. 99, nn. 264–265; https://www.sbl-site.org/wp-content/uploads/2024/12/9781589831285.pdf#page=127"
+    },
+    "JerReh": {
+      "autor": "Jericke, D. (2016). Rehobot-Ir. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=99",
+      "acceso": "extracto amplio indexado; apertura directa fallida",
+      "localizador": "Namensformen AT; Beschreibung, rēbīt ninua"
+    },
+    "JerRes": {
+      "autor": "Jericke, D. (2016). Resen. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=100",
+      "acceso": "extractos indexados; apertura directa fallida",
+      "localizador": "Beschreibung, propuestas Dur-Sharrukin y pati-ḫegalli"
+    },
+    "JerEuf": {
+      "autor": "Jericke, D. (2015; actualización 2021). Eufrat. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=36",
+      "acceso": "extracto amplio indexado",
+      "localizador": "Namensformen AT; Belege AT; Beschreibung"
+    },
+    "JerTig": {
+      "autor": "Jericke, D. (2015, entrada actualizada). Tigris. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=117",
+      "acceso": "extracto indexado; fecha editorial exacta pendiente RL-05",
+      "localizador": "Namensformen AT; Belege AT; Beschreibung"
+    },
+    "Tidal": {
+      "autor": "Encyclopedia of the Bible (s. f.). Tidal. Bible Gateway.",
+      "url": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Tidal",
+      "acceso": "entrada indexada",
+      "localizador": "hipótesis de confederación, título, Gutium, Tudhalia"
+    },
+    "Granerod": {
+      "autor": "Granerød, G. (2021). Abram the One from Beyond-the-River, and King Chedorlaomer of Elam (Genesis 14). Religions, 12(8), 632.",
+      "url": "https://doi.org/10.3390/rel12080632",
+      "acceso": "extracto del artículo abierto",
+      "localizador": "discusión de Na'aman y cuatro regiones"
+    },
+    "Atlas": {
+      "autor": "Transboundary Waters Atlas (s. f.). Tigris-Euphrates/Shatt al Arab basin.",
+      "url": "https://transboundarywatersatlas.org/basins/tigr",
+      "acceso": "extracto visible; síntesis secundaria",
+      "localizador": "About the Tigris and Euphrates"
+    },
+    "Jotheri": {
+      "autor": "Jotheri, J., Altaweel, M., Tuji, A., Anma, R., Pennington, B., Rost, S., & Watanabe, C. (2018). Holocene fluvial and anthropogenic processes in the region of Uruk in southern Mesopotamia. Quaternary International.",
+      "url": "https://doi.org/10.1016/j.quaint.2017.11.037",
+      "acceso": "resumen y extracto; no artículo íntegro",
+      "localizador": "Abstract, redes paleofluviales y canales"
+    },
+    "LeDoare": {
+      "autor": "Le Doaré, M., Mura, M., & Giraud, J. (2023). Contribution to the mapping of ancient watercourses of the Uruk – Larsa region (Southern Mesopotamia, Iraq) through remote sensing. Journal of Archaeological Science: Reports.",
+      "url": "https://doi.org/10.1016/j.jasrep.2023.104021",
+      "acceso": "resumen y puntos destacados visibles",
+      "localizador": "Abstract; Highlights"
+    },
+    "UN": {
+      "autor": "UN ESCWA & BGR (2013). Inventory of shared water resources in Western Asia.",
+      "url": "https://digitallibrary.un.org/record/790315",
+      "acceso": "ficha bibliográfica; capítulos no consultados íntegros",
+      "localizador": "capítulos Euphrates River basin, Tigris River basin, Shatt Al Arab"
+    }
+  },
+  "control": {
+    "fichas": 6,
+    "cobertura": true,
+    "ids_unicos": 6,
+    "unidades": 41,
+    "unidades_unicas": 41,
+    "fuentes_resueltas": true,
+    "html_leidos": 6,
+    "hashes_coincidentes": 5,
+    "hash_no_disponible": [
+      "lugares/padan-aram"
+    ],
+    "referencias_BES_verificadas": true,
+    "previo_cerrado": true,
+    "familia_cobertura": true,
+    "familia_fichas": 12,
+    "publicacion": false
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/padan-aram",
+      "titulo": "Padán-aram",
+      "propuesta": "RL-03d.2a",
+      "forma_original": "פַּדַּן אֲרָם",
+      "transliteracion": "paddan ʾărām",
+      "subtitulo_historico": null,
+      "variantes": [
+        "Padán"
+      ],
+      "tipo_actual": "territorio_region",
+      "tipo_propuesto": "territorio_region",
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "regional probable; límites desconocidos",
+      "precision_geometrica_provisional": "área regional; sin mapa nuevo",
+      "menciones_conservadas": [
+        "Gn 25:20",
+        "Gn 28:2",
+        "Gn 28:5",
+        "Gn 28:6",
+        "Gn 28:7",
+        "Gn 31:18",
+        "Gn 33:18",
+        "Gn 35:9",
+        "Gn 35:26",
+        "Gn 46:15",
+        "Gn 48:7"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/padan-aram/index.html",
+        "sha": "de88324268832b99cbdf8002ca53ddd31a5f0af7",
+        "sha_esperado": null,
+        "coincide": null,
+        "lectura": true,
+        "nota": "Padán-aram tiene referencia de ejecución RL02, no hash individual en candidato."
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/padan-aram-A1",
+          "seccion": "Introducción",
+          "accion": "conservar",
+          "texto_anterior": "Región aramea relacionada con Harán y la parentela de Rebeca y Labán.",
+          "texto_propuesto": "Región de la Alta Mesopotamia vinculada con Harán y la familia de Rebeca y Labán.",
+          "pasajes_BES": "Gn 25:20; 28:2,5",
+          "fuentes": [
+            "BES",
+            "JerPad"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 25:20; 28:2,5",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "JerPad",
+              "localizador": "Beschreibung; Belege AT",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": "Gn 25:20 sitúa el origen de Rebeca en Padán-aram. Jacob viajó a la región y, más tarde, regresó a Canaán (Gn 28–35); la expresión reaparece en Gn 35:9 y 48:7.",
+          "texto_propuesto": "Gn 25:20 relaciona a Betuel, padre de Rebeca, y su familia con Padán-aram.",
+          "pasajes_BES": "Gn 25:20",
+          "fuentes": [
+            "BES",
+            "MT25"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 25:20",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT25",
+              "localizador": "Gn 25:20",
+              "estado_acceso": "texto interlineal visible"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A3",
+          "seccion": "Hechos bíblicos",
+          "accion": "matizar",
+          "texto_anterior": "Gn 25:20 sitúa el origen de Rebeca en Padán-aram. Jacob viajó a la región y, más tarde, regresó a Canaán (Gn 28–35); la expresión reaparece en Gn 35:9 y 48:7.",
+          "texto_propuesto": "Isaac envió a Jacob a Padán-aram; allí vivió con Labán y adquirió bienes antes de regresar a Canaán.",
+          "pasajes_BES": "Gn 28:2,5–7; 31:18; 33:18",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 28:2,5–7; 31:18; 33:18",
+              "estado_acceso": "texto consultado directamente"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A4",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": "Gn 25:20 sitúa el origen de Rebeca en Padán-aram. Jacob viajó a la región y, más tarde, regresó a Canaán (Gn 28–35); la expresión reaparece en Gn 35:9 y 48:7.",
+          "texto_propuesto": "Gn 35:9 menciona la bendición posterior al regreso; Gn 35:26 y 46:15 vinculan a los hijos de Jacob con Padán-aram. Gn 48:7 emplea la forma abreviada Padán.",
+          "pasajes_BES": "Gn 35:9,26; 46:15; 48:7",
+          "fuentes": [
+            "BES",
+            "JerPad"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 35:9,26; 46:15; 48:7",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "JerPad",
+              "localizador": "Beschreibung; Belege AT",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Padán-aram se identifica con una región de la Alta Mesopotamia, situada principalmente en la llanura de Harán y la cuenca superior del río Balij, al sureste de la actual Turquía.",
+          "texto_propuesto": "Corresponde al entorno de Harán, en la Alta Mesopotamia; Younger propone un ámbito más restringido que Aram-Naharaim, centrado en el alto Balij.",
+          "pasajes_BES": "Gn 25:20; 24:10; 29:4",
+          "fuentes": [
+            "JerPad",
+            "Younger"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerPad",
+              "localizador": "Beschreibung; Belege AT",
+              "estado_acceso": "extracto amplio indexado"
+            },
+            {
+              "fuente": "Younger",
+              "localizador": "p. 99, nn. 264–265; https://www.sbl-site.org/wp-content/uploads/2024/12/9781589831285.pdf#page=127",
+              "estado_acceso": "extracto de p. 99 indexado; PDF no accesible al abrir, no comprobación visual ni lectura íntegra"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A6",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Padán-aram se identifica con una región de la Alta Mesopotamia, situada principalmente en la llanura de Harán y la cuenca superior del río Balij, al sureste de la actual Turquía.",
+          "texto_propuesto": "No se conocen límites territoriales exactos; las dos denominaciones se solapan regionalmente, sin que deban equipararse como polígonos idénticos.",
+          "pasajes_BES": "Gn 24:10; 25:20",
+          "fuentes": [
+            "JerPad",
+            "Younger"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerPad",
+              "localizador": "Beschreibung; Belege AT",
+              "estado_acceso": "extracto amplio indexado"
+            },
+            {
+              "fuente": "Younger",
+              "localizador": "p. 99, nn. 264–265; https://www.sbl-site.org/wp-content/uploads/2024/12/9781589831285.pdf#page=127",
+              "estado_acceso": "extracto de p. 99 indexado; PDF no accesible al abrir, no comprobación visual ni lectura íntegra"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A7",
+          "seccion": "Etimología",
+          "accion": "matizar",
+          "texto_anterior": "Del hebreo פַּדַּן אֲרָם (paddan ʾărām), probablemente «campo de Aram» o «llanura de Aram», por comparación con términos arameos y árabes relacionados con las tierras de cultivo. Esta interpretación se ve respaldada por la expresión «campo de Aram» empleada en Os 12:12. Alternativamente, se ha propuesto una derivación del acadio padānu, «camino» (Younger, 2016; Jericke, 2016d).",
+          "texto_propuesto": "Se ha propuesto interpretar Padán como campo o llanura de Aram, por comparación lingüística y con la expresión campo de Aram de Os 12:12 (12:13 en numeración hebrea).",
+          "pasajes_BES": "Gn 25:20; Os 12:12",
+          "fuentes": [
+            "JerPad",
+            "Younger"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerPad",
+              "localizador": "Beschreibung; Belege AT",
+              "estado_acceso": "extracto amplio indexado"
+            },
+            {
+              "fuente": "Younger",
+              "localizador": "p. 99, nn. 264–265; https://www.sbl-site.org/wp-content/uploads/2024/12/9781589831285.pdf#page=127",
+              "estado_acceso": "extracto de p. 99 indexado; PDF no accesible al abrir, no comprobación visual ni lectura íntegra"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A8",
+          "seccion": "Etimología",
+          "accion": "conservar",
+          "texto_anterior": "Del hebreo פַּדַּן אֲרָם (paddan ʾărām), probablemente «campo de Aram» o «llanura de Aram», por comparación con términos arameos y árabes relacionados con las tierras de cultivo. Esta interpretación se ve respaldada por la expresión «campo de Aram» empleada en Os 12:12. Alternativamente, se ha propuesto una derivación del acadio padānu, «camino» (Younger, 2016; Jericke, 2016d).",
+          "texto_propuesto": "Otra propuesta relaciona Padán con el acadio padānu, camino o ruta. La etimología no es segura.",
+          "pasajes_BES": "Gn 25:20",
+          "fuentes": [
+            "Younger"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Younger",
+              "localizador": "p. 99, nn. 264–265; https://www.sbl-site.org/wp-content/uploads/2024/12/9781589831285.pdf#page=127",
+              "estado_acceso": "extracto de p. 99 indexado; PDF no accesible al abrir, no comprobación visual ni lectura íntegra"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/padan-aram-A9",
+          "seccion": "Referencias",
+          "accion": "matizar",
+          "texto_anterior": "Gn 25:20",
+          "texto_propuesto": "Conservar las once referencias directas aprobadas, incluida la forma Padán de Gn 48:7; evitar presentar Gn 35:26 como prueba de que Benjamín nació allí, pues Gn 35:16–18 lo sitúa en Canaán.",
+          "pasajes_BES": "Gn 25:20; 28:2,5–7; 31:18; 33:18; 35:9,26; 46:15; 48:7",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 25:20; 28:2,5–7; 31:18; 33:18; 35:9,26; 46:15; 48:7",
+              "estado_acceso": "texto consultado directamente"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/rehoboot",
+      "titulo": "Rehobot-ir",
+      "propuesta": "RL-03d.2b",
+      "forma_original": "רְחֹבֹת עִיר",
+      "transliteracion": "rəḥōḇōṯ ʿīr",
+      "subtitulo_historico": null,
+      "variantes": [
+        "Rehoboot",
+        "Rebohot-ir",
+        "Rehobot Ir"
+      ],
+      "tipo_actual": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida como ciudad independiente",
+      "precision_geometrica_provisional": "ninguna",
+      "menciones_conservadas": [
+        "Gn 10:11"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [],
+        "estado_html": null,
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/rehoboot/index.html",
+        "sha": "76368dd75c178ed9ef0b866eb16d980ac65ee45f",
+        "sha_esperado": "76368dd75c178ed9ef0b866eb16d980ac65ee45f",
+        "coincide": true,
+        "lectura": true,
+        "nota": null
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/rehoboot-A1",
+          "seccion": "Introducción",
+          "accion": "corregir",
+          "texto_anterior": "Ciudad asiria listada entre las fundadas por Nimrod (Gn 10:11).",
+          "texto_propuesto": "Expresión hebrea de Gn 10:11 que algunas traducciones presentan como el nombre Rehobot-ir y que la BES 2026 traduce en relación con las amplias calles de Nínive.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "BES",
+            "MT10",
+            "NET10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:11",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            },
+            {
+              "fuente": "NET10",
+              "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar",
+              "estado_acceso": "texto y notas leídos"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/rehoboot-A2",
+          "seccion": "Etimología",
+          "accion": "matizar",
+          "texto_anterior": "Por otro lado, su nombre Rehobot-ir es similar a la expresión rehovot ir que significa “calles de la ciudad, plazas públicas”; por lo que es posible que se refiera a Nínive mencionada justo antes en el versículo.",
+          "texto_propuesto": "La expresión puede interpretarse como espacios abiertos, plazas o calles de la ciudad.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "MT10",
+            "JerReh"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            },
+            {
+              "fuente": "JerReh",
+              "localizador": "Namensformen AT; Beschreibung, rēbīt ninua",
+              "estado_acceso": "extracto amplio indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/rehoboot-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria.",
+          "texto_propuesto": "Se discute si designa un asentamiento distinto o espacios y barrios de Nínive; no se ha establecido una localización independiente.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "JerReh",
+            "NET10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerReh",
+              "localizador": "Namensformen AT; Beschreibung, rēbīt ninua",
+              "estado_acceso": "extracto amplio indexado; apertura directa fallida"
+            },
+            {
+              "fuente": "NET10",
+              "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar",
+              "estado_acceso": "texto y notas leídos"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/rehoboot-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria.",
+          "texto_propuesto": "Los textos neoasirios contienen la expresión rēbīt ninua, relacionada con espacios o sectores de Nínive. Es un paralelo lingüístico, no una prueba definitiva del referente bíblico.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "JerReh"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerReh",
+              "localizador": "Namensformen AT; Beschreibung, rēbīt ninua",
+              "estado_acceso": "extracto amplio indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/rehoboot-A5",
+          "seccion": "Nota editorial (control interno)",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "La expresión hebrea tradicionalmente transcrita Rehobot-ir se interpreta en la BES como una descripción de Nínive. Algunas versiones la conservan como nombre de un lugar independiente, cuya identificación es incierta.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "BES",
+            "MT10",
+            "NET10",
+            "JerReh"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:11",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            },
+            {
+              "fuente": "NET10",
+              "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar",
+              "estado_acceso": "texto y notas leídos"
+            },
+            {
+              "fuente": "JerReh",
+              "localizador": "Namensformen AT; Beschreibung, rēbīt ninua",
+              "estado_acceso": "extracto amplio indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/rehoboot-A6",
+          "seccion": "Menciones (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Mantener mención R proyectada en la nota sobre amplias calles; no convertir en mención literal L ni introducir un enlace independiente sobre Nínive; conservar ID lugares/rehoboot.",
+          "pasajes_BES": "Gn 10:11",
+          "fuentes": [
+            "BES",
+            "MT10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:11",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/resen",
+      "titulo": "Resen",
+      "propuesta": "RL-03d.2c",
+      "forma_original": "רֶסֶן",
+      "transliteracion": "resen",
+      "subtitulo_historico": null,
+      "variantes": [
+        "Resén"
+      ],
+      "tipo_actual": "asentamiento",
+      "tipo_propuesto": "asentamiento",
+      "certeza_identidad": "discutida como referente histórico",
+      "certeza_ubicacion": "regional según relato; punto desconocido",
+      "precision_geometrica_provisional": "ninguna",
+      "menciones_conservadas": [
+        "Gn 10:12"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [],
+        "estado_html": null,
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/resen/index.html",
+        "sha": "1220fb0896190bb179f224e0e0aacea835ab181f",
+        "sha_esperado": "1220fb0896190bb179f224e0e0aacea835ab181f",
+        "coincide": true,
+        "lectura": true,
+        "nota": null
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/resen-A1",
+          "seccion": "Introducción",
+          "accion": "corregir",
+          "texto_anterior": "Ciudad asiria listada entre las fundadas por Nimrod (Gn 10:11).",
+          "texto_propuesto": "Asentamiento que Génesis 10:12 sitúa entre Nínive y Cala y cuya construcción atribuye la BES 2026 a Nimrod.",
+          "pasajes_BES": "Gn 10:11–12",
+          "fuentes": [
+            "BES",
+            "MT10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/resen-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "La atribución del constructor depende de la interpretación del sujeto de Gn 10:11, ya tratada en Asiria, Cala y Nínive.",
+          "pasajes_BES": "Gn 10:11–12",
+          "fuentes": [
+            "MT10",
+            "NET10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            },
+            {
+              "fuente": "NET10",
+              "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar",
+              "estado_acceso": "texto y notas leídos"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/resen-A3",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "La BES presenta la cláusula final como referida a Resen; el antecedente de la expresión hebrea la gran ciudad es discutido. La NET la refiere a Cala; no imponer otra lectura a la BES.",
+          "pasajes_BES": "Gn 10:12",
+          "fuentes": [
+            "BES",
+            "MT10",
+            "NET10"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:12",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT10",
+              "localizador": "Gn 10:11–12",
+              "estado_acceso": "texto visible"
+            },
+            {
+              "fuente": "NET10",
+              "localizador": "Gn 10:11–12, notas 1,4,6; nota 5 tiene error direccional, no usar",
+              "estado_acceso": "texto y notas leídos"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/resen-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "corregir",
+          "texto_anterior": "Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria junto al río Tigris cerca de Nínive.",
+          "texto_propuesto": "Nínive y Cala son emplazamientos conocidos, pero no se ha identificado arqueológicamente un asentamiento que corresponda con seguridad a Resen.",
+          "pasajes_BES": "Gn 10:12",
+          "fuentes": [
+            "JerRes"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerRes",
+              "localizador": "Beschreibung, propuestas Dur-Sharrukin y pati-ḫegalli",
+              "estado_acceso": "extractos indexados; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/resen-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria junto al río Tigris cerca de Nínive.",
+          "texto_propuesto": "Se han sugerido Dur-Sharrukin y estructuras hidráulicas asirias, entre otras propuestas. La ubicación de Dur-Sharrukin al norte de Nínive entra en tensión con la indicación bíblica entre Nínive y Cala.",
+          "pasajes_BES": "Gn 10:12",
+          "fuentes": [
+            "JerRes"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerRes",
+              "localizador": "Beschreibung, propuestas Dur-Sharrukin y pati-ḫegalli",
+              "estado_acceso": "extractos indexados; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/resen-A6",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Su identificación y localización es desconocida; si bien se cree que pudo ser una ciudad importante de Asiria junto al río Tigris cerca de Nínive.",
+          "texto_propuesto": "No inferir que Resen estaba junto al cauce del Tigris ni su tamaño histórico solo a partir de la relación entre las dos ciudades.",
+          "pasajes_BES": "Gn 10:12",
+          "fuentes": [
+            "BES",
+            "JerRes"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:12",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "JerRes",
+              "localizador": "Beschreibung, propuestas Dur-Sharrukin y pati-ḫegalli",
+              "estado_acceso": "extractos indexados; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/goim",
+      "titulo": "Goim",
+      "propuesta": "RL-03d.2d",
+      "forma_original": "גּוֹיִם",
+      "transliteracion": "gōyim",
+      "subtitulo_historico": null,
+      "variantes": [],
+      "tipo_actual": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "precision_geometrica_provisional": "ninguna como identificación principal",
+      "menciones_conservadas": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Goim (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Goim (?)",
+            "index": 4
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/goim/index.html",
+        "sha": "abfdc634c696c3c0f2104406e8fa9ca9fae07e6d",
+        "sha_esperado": "abfdc634c696c3c0f2104406e8fa9ca9fae07e6d",
+        "coincide": true,
+        "lectura": true,
+        "nota": null
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/goim-A1",
+          "seccion": "Introducción",
+          "accion": "matizar",
+          "texto_anterior": "Lugar geográfico sin identificar asociado a Tidal, uno de los reyes que combatieron del lado de Quedorlaomer, rey de Elam, en su guerra contra las ciudades de Canaán (Gn 14).",
+          "texto_propuesto": "Denominación asociada a Tidal, uno de los cuatro reyes de la coalición de Quedorlaomer según Gn 14:1,9.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "BES",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,9",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "Gn 14:1, nota 3",
+              "estado_acceso": "texto y nota visibles"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/goim-A2",
+          "seccion": "Ubicación e identificación",
+          "accion": "corregir",
+          "texto_anterior": "Goim significa “pueblos” o “naciones”, así que se ha propuesto que en vez de un lugar físico, se refiera a una confederación de tribus o un adjetivo decorativo.",
+          "texto_propuesto": "El sustantivo hebreo gōyim significa naciones o pueblos. La BES conserva la transcripción Goim; otras versiones traducen rey de naciones.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NET14",
+              "localizador": "Gn 14:1, nota 3",
+              "estado_acceso": "texto y nota visibles"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/goim-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Goim significa “pueblos” o “naciones”, así que se ha propuesto que en vez de un lugar físico, se refiera a una confederación de tribus o un adjetivo decorativo.",
+          "texto_propuesto": "Se ha interpretado como título de un gobernante de varios pueblos o como designación de una entidad política no localizada, sin que exista certeza sobre su naturaleza.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "Tidal",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Tidal",
+              "localizador": "hipótesis de confederación, título, Gutium, Tudhalia",
+              "estado_acceso": "entrada indexada"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "Gn 14:1, nota 3",
+              "estado_acceso": "texto y nota visibles"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/goim-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Goim significa “pueblos” o “naciones”, así que se ha propuesto que en vez de un lugar físico, se refiera a una confederación de tribus o un adjetivo decorativo.",
+          "texto_propuesto": "Entre las identificaciones propuestas figura Gutium. También se ha relacionado el nombre personal Tidal con el nombre regio hitita Tudhalia, pero ese paralelo no demuestra dónde se encontraba Goim.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "Tidal",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Tidal",
+              "localizador": "hipótesis de confederación, título, Gutium, Tudhalia",
+              "estado_acceso": "entrada indexada"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión de Na'aman y cuatro regiones",
+              "estado_acceso": "extracto del artículo abierto"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/goim-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "retirar",
+          "texto_anterior": "Goim significa “pueblos” o “naciones”, así que se ha propuesto que en vez de un lugar físico, se refiera a una confederación de tribus o un adjetivo decorativo.",
+          "texto_propuesto": "Retirar adjetivo decorativo: gōyim es un sustantivo plural y un eventual título honorífico sería una interpretación, no una categoría gramatical.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "NET14",
+            "Tidal"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NET14",
+              "localizador": "Gn 14:1, nota 3",
+              "estado_acceso": "texto y nota visibles"
+            },
+            {
+              "fuente": "Tidal",
+              "localizador": "hipótesis de confederación, título, Gutium, Tudhalia",
+              "estado_acceso": "entrada indexada"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/goim-A6",
+          "seccion": "Cartografía (control interno)",
+          "accion": "matizar",
+          "texto_anterior": null,
+          "texto_propuesto": "No existe respaldo suficiente para ubicar Goim en una región concreta ni representarlo mediante un punto principal.",
+          "pasajes_BES": "Gn 14:1,9",
+          "fuentes": [
+            "Tidal",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Tidal",
+              "localizador": "hipótesis de confederación, título, Gutium, Tudhalia",
+              "estado_acceso": "entrada indexada"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión de Na'aman y cuatro regiones",
+              "estado_acceso": "extracto del artículo abierto"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/eufrates",
+      "titulo": "Éufrates",
+      "propuesta": "RL-03d.2e",
+      "forma_original": "פְּרָת",
+      "transliteracion": "pərāṯ",
+      "subtitulo_historico": null,
+      "variantes": [
+        "Eúfrates"
+      ],
+      "tipo_actual": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada como río actual; paleocauces variables",
+      "precision_geometrica_provisional": "lineal; escala y fecha por comprobar",
+      "menciones_conservadas": [
+        "Gn 2:14",
+        "Gn 15:18"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "Éufrates"
+          },
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Éufrates"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "situar_despues_introduccion_geografica_o_mixta_provisional",
+        "asociaciones_indice": [
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "Éufrates",
+            "index": 6
+          },
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Éufrates",
+            "index": 13
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "tras_introduccion_provisional"
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/eufrates/index.html",
+        "sha": "e1dad0cd1158d3bd8bcdf6eda9a5abc775a6529b",
+        "sha_esperado": "e1dad0cd1158d3bd8bcdf6eda9a5abc775a6529b",
+        "coincide": true,
+        "lectura": true,
+        "nota": null
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/eufrates-A1",
+          "seccion": "Introducción",
+          "accion": "corregir",
+          "texto_anterior": "Es el más occidental de los ríos que definen los límites de Mesopotamia, actualmente nace en Turquía, atraviesa Siria e Iraq y desemboca en el Golfo Pérsico.",
+          "texto_propuesto": "Río principal de Mesopotamia que nace en el este de Turquía y atraviesa Siria e Irak.",
+          "pasajes_BES": "Gn 2:14; 15:18",
+          "fuentes": [
+            "JerEuf",
+            "Atlas"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            },
+            {
+              "fuente": "Atlas",
+              "localizador": "About the Tigris and Euphrates",
+              "estado_acceso": "extracto visible; síntesis secundaria"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Fue uno de los cuatro ríos que atravesaban el huerto de Edén (Gn 2:14).",
+          "texto_propuesto": "Es el cuarto río del sistema descrito en Gn 2:10–14. El texto no afirma que los cuatro ríos atravesaran individualmente el jardín.",
+          "pasajes_BES": "Gn 2:10–14",
+          "fuentes": [
+            "BES",
+            "MT2"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:10–14",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A3",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": "Fue uno de los cuatro ríos que atravesaban el huerto de Edén (Gn 2:14).",
+          "texto_propuesto": "Gn 15:18 menciona el gran río Éufrates como uno de los límites de la tierra prometida a la descendencia de Abram.",
+          "pasajes_BES": "Gn 15:18",
+          "fuentes": [
+            "BES",
+            "JerEuf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 15:18",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": null,
+          "texto_propuesto": "Actualmente se une al Tigris cerca de Al-Qurnah, en el sur de Irak, formando el Shatt al-Arab que desemboca en el golfo Pérsico.",
+          "pasajes_BES": "Gn 2:14 (contexto)",
+          "fuentes": [
+            "Atlas",
+            "JerEuf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Atlas",
+              "localizador": "About the Tigris and Euphrates",
+              "estado_acceso": "extracto visible; síntesis secundaria"
+            },
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A5",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "Los cauces y canales de la llanura mesopotámica meridional han cambiado durante milenios; los mapas actuales no reproducen automáticamente los recorridos antiguos.",
+          "pasajes_BES": "Gn 2:14; 15:18 (contexto)",
+          "fuentes": [
+            "Jotheri",
+            "LeDoare"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Jotheri",
+              "localizador": "Abstract, redes paleofluviales y canales",
+              "estado_acceso": "resumen y extracto; no artículo íntegro"
+            },
+            {
+              "fuente": "LeDoare",
+              "localizador": "Abstract; Highlights",
+              "estado_acceso": "resumen y puntos destacados visibles"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A6",
+          "seccion": "Etimología",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "La forma hebrea pərāṯ se corresponde con el nombre acadio purattu; Éufrates es la denominación española procedente de la tradición griega.",
+          "pasajes_BES": "Gn 2:14",
+          "fuentes": [
+            "MT2",
+            "JerEuf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            },
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/eufrates-A7",
+          "seccion": "Menciones (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Gn 31:21 y 36:37 pueden referirse al Éufrates mediante el término río, pero no añadir mención directa nueva sin cotejo semántico RL-05.",
+          "pasajes_BES": "Gn 31:21; 36:37",
+          "fuentes": [
+            "JerEuf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18.",
+      "decision": "pendiente_aprobacion"
+    },
+    {
+      "id_ficha": "lugares/hidekel",
+      "titulo": "Tigris",
+      "propuesta": "RL-03d.2f",
+      "forma_original": "חִדֶּקֶל",
+      "transliteracion": "ḥiddeqel",
+      "subtitulo_historico": "Hidekel",
+      "variantes": [
+        "Hidekel"
+      ],
+      "tipo_actual": "curso_fluvial",
+      "tipo_propuesto": "curso_fluvial",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada como río actual; paleocauces variables",
+      "precision_geometrica_provisional": "lineal; escala y fecha por comprobar",
+      "menciones_conservadas": [
+        "Gn 2:14"
+      ],
+      "mapas_heredados": {
+        "asociaciones": [
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Tigris"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Tigris",
+            "index": 14
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "html_base": {
+        "path": "docs/apendices/lugares/hidekel/index.html",
+        "sha": "7734ee61924cf2f38153b985fafb7aa7381ea87f",
+        "sha_esperado": "7734ee61924cf2f38153b985fafb7aa7381ea87f",
+        "coincide": true,
+        "lectura": true,
+        "nota": null
+      },
+      "matriz_afirmaciones": [
+        {
+          "id_afirmacion": "lugares/hidekel-A1",
+          "seccion": "Introducción",
+          "accion": "corregir",
+          "texto_anterior": "Nombre hebreo del río Tigris.",
+          "texto_propuesto": "Río de Mesopotamia que en el texto hebreo de Gn 2:14 recibe el nombre Hidekel, identificado con el Tigris.",
+          "pasajes_BES": "Gn 2:14",
+          "fuentes": [
+            "BES",
+            "MT2",
+            "JerTig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            },
+            {
+              "fuente": "JerTig",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto indexado; fecha editorial exacta pendiente RL-05"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Fue uno de los cuatro ríos que atravesaban el huerto de Edén (Gn 2:14).",
+          "texto_propuesto": "Es el tercero de los cuatro ríos en que se divide el río que riega el jardín de Edén; Gn 2:14 indica que discurre al oriente de Asiria.",
+          "pasajes_BES": "Gn 2:10–14",
+          "fuentes": [
+            "BES",
+            "MT2"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:10–14",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Es el más oriental de los dos ríos que definen los límites de Mesopotamia, actualmente nace en Turquía, atraviesa Iraq y desemboca en el Golfo Pérsico.",
+          "texto_propuesto": "Nace en el este de Turquía, pasa por un breve tramo fronterizo con Siria y recorre Irak; recibe afluentes procedentes de las tierras altas situadas al este.",
+          "pasajes_BES": "Gn 2:14 (contexto)",
+          "fuentes": [
+            "Atlas",
+            "JerTig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Atlas",
+              "localizador": "About the Tigris and Euphrates",
+              "estado_acceso": "extracto visible; síntesis secundaria"
+            },
+            {
+              "fuente": "JerTig",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto indexado; fecha editorial exacta pendiente RL-05"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "corregir",
+          "texto_anterior": "Es el más oriental de los dos ríos que definen los límites de Mesopotamia, actualmente nace en Turquía, atraviesa Iraq y desemboca en el Golfo Pérsico.",
+          "texto_propuesto": "Se une al Éufrates cerca de Al-Qurnah, formando el Shatt al-Arab, que alcanza el golfo Pérsico.",
+          "pasajes_BES": "Gn 2:14 (contexto)",
+          "fuentes": [
+            "Atlas",
+            "JerEuf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Atlas",
+              "localizador": "About the Tigris and Euphrates",
+              "estado_acceso": "extracto visible; síntesis secundaria"
+            },
+            {
+              "fuente": "JerEuf",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto amplio indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A5",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "Los cauces de la llanura meridional han experimentado desplazamientos; no extrapolar el trazado moderno al contexto narrativo de Génesis.",
+          "pasajes_BES": "Gn 2:14 (contexto)",
+          "fuentes": [
+            "Jotheri",
+            "LeDoare"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Jotheri",
+              "localizador": "Abstract, redes paleofluviales y canales",
+              "estado_acceso": "resumen y extracto; no artículo íntegro"
+            },
+            {
+              "fuente": "LeDoare",
+              "localizador": "Abstract; Highlights",
+              "estado_acceso": "resumen y puntos destacados visibles"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A6",
+          "seccion": "Etimología",
+          "accion": "matizar",
+          "texto_anterior": null,
+          "texto_propuesto": "Hidekel es una forma tradicional de transcribir el hebreo ḥiddeqel; la Septuaginta emplea Tigris. La equivalencia léxica está establecida.",
+          "pasajes_BES": "Gn 2:14; Dan 10:4 (referencia de apoyo)",
+          "fuentes": [
+            "MT2",
+            "JerTig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            },
+            {
+              "fuente": "JerTig",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto indexado; fecha editorial exacta pendiente RL-05"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hidekel-A7",
+          "seccion": "Identidad (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Mantener título Tigris, subtítulo histórico Hidekel y variante de buscador. Incorporar transliteración en campo separado; conservar ID lugares/hidekel y excluir antigua ficha lugares/tigris del índice.",
+          "pasajes_BES": "Gn 2:14",
+          "fuentes": [
+            "BES",
+            "MT2",
+            "JerTig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto consultado directamente"
+            },
+            {
+              "fuente": "MT2",
+              "localizador": "Gn 2:14",
+              "estado_acceso": "texto interlineal indexado"
+            },
+            {
+              "fuente": "JerTig",
+              "localizador": "Namensformen AT; Belege AT; Beschreibung",
+              "estado_acceso": "extracto indexado; fecha editorial exacta pendiente RL-05"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; separar contraste externo",
+          "justificacion": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis.",
+      "decision": "pendiente_aprobacion"
+    }
+  ],
+  "controles_cruzados_familia": [
+    "Padán-aram y Mesopotamia/Aram-Naharaim: solapamiento, no límites idénticos; Harán confirmado, Ciudad de Nacor discutida.",
+    "Asiria, Cala, Nínive, Rehobot-ir y Resen: coherencia con sujeto ambiguo Gn 10:11; BES intacta; Rehobot-ir mención R proyectada, no L.",
+    "Éufrates y Tigris: mismo criterio que Edén, Gihón y Pisón; no afirmar cuatro ríos cruzando jardín; confluencia moderna no implica paleocauce idéntico.",
+    "Goim y Elasar: sin punto principal propuesto; no inferir adscripción regional de agrupación de trabajo."
+  ],
+  "siguiente": {
+    "id": "RL-03e.1",
+    "registros": [
+      {
+        "id": "lugares/damasco",
+        "titulo": "Damasco",
+        "tipo": "asentamiento",
+        "estado_tipo": "sustentado_por_relato_o_ficha",
+        "principal": "lugares/damasco",
+        "transliteracion_estado": "pendiente_cotejo_RL03",
+        "alcance": "revision_academica_integral",
+        "referencias_BES_RL01": [
+          "Gn 14:15",
+          "Gn 15:2"
+        ],
+        "nota": null
+      },
+      {
+        "id": "lugares/dan",
+        "titulo": "Dan",
+        "tipo": "asentamiento",
+        "estado_tipo": "provisional_documental",
+        "principal": "lugares/dan",
+        "transliteracion_estado": "pendiente_cotejo_RL03",
+        "alcance": "revision_academica_integral",
+        "referencias_BES_RL01": [
+          "Gn 14:14"
+        ],
+        "nota": null
+      },
+      {
+        "id": "lugares/hoba",
+        "titulo": "Hoba",
+        "tipo": "referente_o_tipo_discutido",
+        "estado_tipo": "indeterminado",
+        "principal": "lugares/hoba",
+        "transliteracion_estado": "pendiente_cotejo_RL03",
+        "alcance": "revision_academica_integral",
+        "referencias_BES_RL01": [
+          "Gn 14:15"
+        ],
+        "nota": null
+      },
+      {
+        "id": "lugares/sidon",
+        "titulo": "Sidón",
+        "tipo": "asentamiento",
+        "estado_tipo": "sustentado_por_relato_o_ficha",
+        "principal": "lugares/sidon",
+        "transliteracion_estado": "pendiente_cotejo_RL03",
+        "alcance": "revision_academica_integral",
+        "referencias_BES_RL01": [
+          "Gn 10:19",
+          "Gn 49:13"
+        ],
+        "nota": null
+      }
+    ]
+  },
+  "limites": "No CI, no publicación. Localizadores de fuentes indexadas y monografías parciales requieren RL-05; PDF de Younger no accesible al abrir, no comprobación visual; no afirmar lectura íntegra. Hash individual Padán-aram ausente en candidato RL02; página leída. No cambios de HTML, BES, mapas, menciones o IDs.",
+  "publicacion": false
+}
