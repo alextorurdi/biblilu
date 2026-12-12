@@ -1,6 +1,6 @@
 {
   "fase": "RL-02b.4",
-  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "control": {
@@ -601,26 +601,75 @@
   "propuestas": [
     {
       "id": "RL-02b.4a",
-      "accion": "Aprobar plantilla breve de identidad y textos propuestos de Bela, Cades y Quiriat-arba con destino directo a la ficha principal y referencias de apoyo, sin apartados vacíos ni menciones propias."
+      "accion": "Aprobar plantilla breve de identidad y textos propuestos de Bela, Cades y Quiriat-arba con destino directo a la ficha principal y referencias de apoyo, sin apartados vacíos ni menciones propias.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.4b",
-      "accion": "Aprobar plantilla diferenciada y texto breve de Cueva de Macpela; mantener su identidad específica, relación con Macpela y diez candidatos de menciones propias pendientes RL-05, más Gn 50:5 contextual pendiente. No contabilizar ni convertir en sinonimia."
+      "accion": "Aprobar plantilla diferenciada y texto breve de Cueva de Macpela; mantener su identidad específica, relación con Macpela y diez candidatos de menciones propias pendientes RL-05, más Gn 50:5 contextual pendiente. No contabilizar ni convertir en sinonimia.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.4c",
-      "accion": "Preservar cinco retornos heredados duplicados en matriz de auditoría; proyectar su consolidación en En-Mispat (3) y Hebrón (2), distinguiendo referencias de apoyo y retornos; cotejo y ejecución RL-05/06 conforme RL-01/HOM."
+      "accion": "Preservar cinco retornos heredados duplicados en matriz de auditoría; proyectar su consolidación en En-Mispat (3) y Hebrón (2), distinguiendo referencias de apoyo y retornos; cotejo y ejecución RL-05/06 conforme RL-01/HOM.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.4d",
-      "accion": "Mantener las diez asociaciones cartográficas heredadas como navegación contextual, sin duplicar geometrías ni afirmar ubicación exacta de Cueva de Macpela; verificar en RL-04. Mantener campos de transliteración y alias conforme RL-01e."
+      "accion": "Mantener las diez asociaciones cartográficas heredadas como navegación contextual, sin duplicar geometrías ni afirmar ubicación exacta de Cueva de Macpela; verificar en RL-04. Mantener campos de transliteración y alias conforme RL-01e.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.4e",
-      "accion": "Adoptar modelos de remisión comunes para ficha y modal. Mantener bela-2 y gerar-2 y proyectar redirección directa tigris a hidekel; trasladar artículo Ríos del Edén a ficha principal al integrar. No crear quinta remisión ni nueva fila de índice."
+      "accion": "Adoptar modelos de remisión comunes para ficha y modal. Mantener bela-2 y gerar-2 y proyectar redirección directa tigris a hidekel; trasladar artículo Ríos del Edén a ficha principal al integrar. No crear quinta remisión ni nueva fila de índice.",
+      "aprobada": true
     }
   ],
   "limites": "Control documental directo de cuatro remisiones y sus cuatro destinos, más tres rutas históricas/proyectadas y destino hidekel. No se ha modificado sitio, validado anclajes bíblicos ni ejecutado workflow independiente. Los nuevos textos breves son candidatos editoriales. Cotejo semántico de menciones en RL-05; integración en RL-06.",
   "siguiente": "RL-02c: consolidación y controles finales de RL-02",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02b.4a, RL-02b.4b, RL-02b.4c, RL-02b.4d y RL-02b.4e. Registra las decisiones, realiza los controles finales, cierra definitivamente RL-02b.4 y comienza RL-02c, consolidando el candidato estructural de las 106 fichas y realizando los controles integrales de RL-02.",
+    "ids": [
+      "RL-02b.4a",
+      "RL-02b.4b",
+      "RL-02b.4c",
+      "RL-02b.4d",
+      "RL-02b.4e"
+    ]
+  },
+  "cierre_RL02b4": {
+    "estado": "cerrada_definitivamente_en_alcance_documental",
+    "controles": {
+      "remisiones": 4,
+      "ids_unicos": 4,
+      "correspondencia": true,
+      "fuente_modal_identico": 4,
+      "destinos_directos": 4,
+      "asociaciones": 10,
+      "retornos_duplicados": 5,
+      "candidatos_cueva": 10,
+      "redirecciones": 3,
+      "lotes_previos_cerrados": [
+        {
+          "fase": "RL-02b.1",
+          "estado": "cerrada_definitivamente_en_alcance_documental",
+          "aprobadas": true
+        },
+        {
+          "fase": "RL-02b.2",
+          "estado": "cerrada_definitivamente_en_alcance_documental",
+          "aprobadas": true
+        },
+        {
+          "fase": "RL-02b.3",
+          "estado": "cerrada_definitivamente_en_alcance_documental",
+          "aprobadas": true
+        }
+      ],
+      "main_intacta": true
+    },
+    "reservas": "Control documental directo de cuatro remisiones y sus cuatro destinos, más tres rutas históricas/proyectadas y destino hidekel. No se ha modificado sitio, validado anclajes bíblicos ni ejecutado workflow independiente. Los nuevos textos breves son candidatos editoriales. Cotejo semántico de menciones en RL-05; integración en RL-06."
+  }
 }
