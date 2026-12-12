@@ -1,6 +1,6 @@
 {
   "fase": "RL-02b.2",
-  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuentes": [
@@ -56,23 +56,28 @@
   "propuestas": [
     {
       "id": "RL-02b.2a",
-      "accion": "Aprobar la segmentación literal de 34 fichas y 102 apartados, con 34 encabezados geográficos normalizados. Excluir falsos marcadores de Sidim y Egipto; no introducir apartados vacíos."
+      "accion": "Aprobar la segmentación literal de 34 fichas y 102 apartados, con 34 encabezados geográficos normalizados. Excluir falsos marcadores de Sidim y Egipto; no introducir apartados vacíos.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.2b",
-      "accion": "Preservar íntegramente el cuerpo académico de Egipto hasta Éxodo; aplicar solo presentación de las etapas existentes, normalizar etiqueta Descipción a Descripción y separar Localización sin cambiar fechas, afirmaciones ni referencias."
+      "accion": "Preservar íntegramente el cuerpo académico de Egipto hasta Éxodo; aplicar solo presentación de las etapas existentes, normalizar etiqueta Descipción a Descripción y separar Localización sin cambiar fechas, afirmaciones ni referencias.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.2c",
-      "accion": "Conservar íntegramente los 34 elementos main heredados, incluida la adición de Mamre, referencias adicionales, relaciones y todos los enlaces; no separar automáticamente citas parentéticas ambiguas, y cotejar referencias y destinos en RL-05."
+      "accion": "Conservar íntegramente los 34 elementos main heredados, incluida la adición de Mamre, referencias adicionales, relaciones y todos los enlaces; no separar automáticamente citas parentéticas ambiguas, y cotejar referencias y destinos en RL-05.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.2d",
-      "accion": "Conservar los 19 bloques cartográficos ya situados tras apartado geográfico y preparar la reubicación de los 8 restantes; preservar asociaciones del maestro y bloques heredados, sin cambiar geometrías; revisión RL-04."
+      "accion": "Conservar los 19 bloques cartográficos ya situados tras apartado geográfico y preparar la reubicación de los 8 restantes; preservar asociaciones del maestro y bloques heredados, sin cambiar geometrías; revisión RL-04.",
+      "aprobada": true
     },
     {
       "id": "RL-02b.2e",
-      "accion": "Adoptar candidato y matrices HTML como insumos comunes de ficha y modal; conservar alias, menciones y campos pendientes de transliteración; integración, renderizado y regresión en RL-06."
+      "accion": "Adoptar candidato y matrices HTML como insumos comunes de ficha y modal; conservar alias, menciones y campos pendientes de transliteración; integración, renderizado y regresión en RL-06.",
+      "aprobada": true
     }
   ],
   "registros": [
@@ -652,5 +657,30 @@
   ],
   "limites": "Control documental directo mediante lectura de 34 HTML y patrones de extracción, no prueba de navegador ni validación de destinos. No se ha generado nuevo HTML ni ejecutado un workflow independiente de RL-02b.2. Se preserva el main heredado completo; se difiere cotejo semántico y referencias a RL-05 y renderizado a RL-06.",
   "siguiente": "RL-02b.3: 34 fichas en prosa sin encabezados detectados",
-  "publicacion": false
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02b.2a, RL-02b.2b, RL-02b.2c, RL-02b.2d y RL-02b.2e. Registra las decisiones, realiza los controles finales, cierra definitivamente RL-02b.2 y comienza RL-02b.3, homogeneizando individualmente las 34 fichas en prosa sin encabezados.",
+    "ids": [
+      "RL-02b.2a",
+      "RL-02b.2b",
+      "RL-02b.2c",
+      "RL-02b.2d",
+      "RL-02b.2e"
+    ]
+  },
+  "cierre_RL02b2": {
+    "estado": "cerrada_definitivamente_en_alcance_documental",
+    "controles": {
+      "fichas": 34,
+      "ids_unicos": 34,
+      "correspondencia": true,
+      "reconstruccion_literal": 34,
+      "modal_identico": 34,
+      "enlaces_biblicos": 348,
+      "mapas": 27,
+      "main_intacta": true
+    },
+    "reservas": "Control documental directo mediante lectura de 34 HTML y patrones de extracción, no prueba de navegador ni validación de destinos. No se ha generado nuevo HTML ni ejecutado un workflow independiente de RL-02b.2. Se preserva el main heredado completo; se difiere cotejo semántico y referencias a RL-05 y renderizado a RL-06."
+  }
 }
