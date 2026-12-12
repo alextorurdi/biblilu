@@ -1,6 +1,6 @@
 {
   "fase": "RL-01e",
-  "estado": "propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-11",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "fuentes": [
@@ -114,23 +114,33 @@
   "propuestas": [
     {
       "id": "RL-01e.1",
-      "accion": "Adoptar candidato de 106 filas ordenadas por título español; sincronizar fuente, maestro, modal e índice en RL-06. Mantener títulos aprobados, subtítulos históricos explícitos, Macpela sin calificador de cueva."
+      "accion": "Adoptar candidato de 106 filas ordenadas por título español; sincronizar fuente, maestro, modal e índice en RL-06. Mantener títulos aprobados, subtítulos históricos explícitos, Macpela sin calificador de cueva.",
+      "aprobada": true
     },
     {
       "id": "RL-01e.2",
-      "accion": "Preservar todas las formas actuales de búsqueda, agregar variantes aprobadas y formas tipográficas locales, mantener resultados múltiples legítimos. Rehobot-ir: añadir Rehobot Ir y Rebohot-ir como variantes tipográficas; no resolver por alias global."
+      "accion": "Preservar todas las formas actuales de búsqueda, agregar variantes aprobadas y formas tipográficas locales, mantener resultados múltiples legítimos. Rehobot-ir: añadir Rehobot Ir y Rebohot-ir como variantes tipográficas; no resolver por alias global.",
+      "aprobada": true
     },
     {
       "id": "RL-01e.3",
-      "accion": "Mantener cuatro remisiones y las dos redirecciones históricas; transformar Tigris antigua en redirección a ID hidekel, sin cadena automática adicional; preservar artículo relacionado."
+      "accion": "Mantener cuatro remisiones y las dos redirecciones históricas; transformar Tigris antigua en redirección a ID hidekel, sin cadena automática adicional; preservar artículo relacionado.",
+      "aprobada": true
     },
     {
       "id": "RL-01e.4",
-      "accion": "Corregir los 14 indicadores discrepantes: quitar Parán, añadir 13 con asociación directa; retirar fila Tigris antigua, conservar icono en ID hidekel y deduplicar rótulo familia. Indicador significa representación existente, no certeza de localización."
+      "accion": "Corregir los 14 indicadores discrepantes: quitar Parán, añadir 13 con asociación directa; retirar fila Tigris antigua, conservar icono en ID hidekel y deduplicar rótulo familia. Indicador significa representación existente, no certeza de localización.",
+      "aprobada": true
     },
     {
       "id": "RL-01e.5",
-      "accion": "Diferir comprobaciones de geometrías, asociaciones de remisiones, contexto Encina de More y precisión a RL-04; enlaces de Parán a RL-05 y reconstrucción del índice y pruebas de navegador a RL-06."
+      "accion": "Diferir comprobaciones de geometrías, asociaciones de remisiones, contexto Encina de More y precisión a RL-04; enlaces de Parán a RL-05 y reconstrucción del índice y pruebas de navegador a RL-06.",
+      "aprobada": true
+    },
+    {
+      "id": "RL-01e.6",
+      "accion": "Transliteración latina sistemática de las formas originales de las 106 fichas, incluidas remisiones, con el mismo sistema y tratamiento visual de otros apéndices: en cursiva y tamaño secundario en índice, subtítulo en ficha y modelo modal; incorporar al buscador. Separar título BES, transliteración académica, grafía original y alias/denominaciones históricas; conservar Hidekel como alias de Tigris, además de su transliteración. RL-02 estructura de campos y presentación; RL-03 cotejo filológico individual; RL-05 respaldo bibliográfico; RL-06 integración y controles. No inventar equivalencias ni formas originales para denominaciones editoriales compuestas: registrar ausencia/no aplicabilidad justificada y componentes atestiguados.",
+      "aprobada": true
     }
   ],
   "registros": [
@@ -161,7 +171,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 1
+      "orden": 1,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/acad",
@@ -194,7 +216,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 2
+      "orden": 2,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/adma",
@@ -227,7 +261,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 3
+      "orden": 3,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/adulam",
@@ -253,7 +299,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 4
+      "orden": 4,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/alon-bacut",
@@ -279,7 +337,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 5
+      "orden": 5,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/asiria",
@@ -312,7 +382,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 6
+      "orden": 6,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/astarot-carnaim",
@@ -348,7 +430,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 7
+      "orden": 7,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/avit",
@@ -374,7 +468,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 8
+      "orden": 8,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/babel",
@@ -407,7 +513,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 9
+      "orden": 9,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/pozo-del-viviente-que-me-ve",
@@ -440,7 +558,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 10
+      "orden": 10,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/beerseba",
@@ -485,7 +615,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 11
+      "orden": 11,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/bela",
@@ -518,7 +660,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 12
+      "orden": 12,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/belen",
@@ -558,7 +712,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 13
+      "orden": 13,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/bered",
@@ -584,7 +750,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 14
+      "orden": 14,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/bet-el",
@@ -649,7 +827,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 15
+      "orden": 15,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/bosra",
@@ -675,7 +865,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 16
+      "orden": 16,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/cades",
@@ -714,7 +916,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 17
+      "orden": 17,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/cala",
@@ -747,7 +961,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 18
+      "orden": 18,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/calne",
@@ -773,7 +999,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 19
+      "orden": 19,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/canaan",
@@ -860,7 +1098,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 20
+      "orden": 20,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/ciudad-de-nacor",
@@ -893,7 +1143,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 21
+      "orden": 21,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/cueva-de-macpela",
@@ -926,7 +1188,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 22
+      "orden": 22,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/cus",
@@ -952,7 +1226,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 23
+      "orden": 23,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/damasco",
@@ -985,7 +1271,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 24
+      "orden": 24,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/dan",
@@ -1018,7 +1316,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 25
+      "orden": 25,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/dinaba",
@@ -1044,7 +1354,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 26
+      "orden": 26,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/dotan",
@@ -1077,7 +1399,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 27
+      "orden": 27,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/eden",
@@ -1103,7 +1437,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 28
+      "orden": 28,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/edom",
@@ -1136,7 +1482,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 29
+      "orden": 29,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/egipto",
@@ -1205,7 +1563,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 30
+      "orden": 30,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/jehova-proveera",
@@ -1237,7 +1607,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 31
+      "orden": 31,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/el-paran",
@@ -1270,7 +1652,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 32
+      "orden": 32,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/elam",
@@ -1309,7 +1703,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 33
+      "orden": 33,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/elasar",
@@ -1342,7 +1748,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 34
+      "orden": 34,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/en-mispat",
@@ -1384,7 +1802,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 35
+      "orden": 35,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/enaim",
@@ -1410,7 +1840,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 36
+      "orden": 36,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/encina-de-more",
@@ -1436,7 +1878,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 37
+      "orden": 37,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/enoc",
@@ -1462,7 +1916,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 38
+      "orden": 38,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/erec",
@@ -1495,7 +1961,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 39
+      "orden": 39,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/esec",
@@ -1524,7 +2002,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 40
+      "orden": 40,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/eufrates",
@@ -1566,7 +2056,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 41
+      "orden": 41,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/galaad",
@@ -1599,7 +2101,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 42
+      "orden": 42,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/gaza",
@@ -1632,7 +2146,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 43
+      "orden": 43,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/gerar",
@@ -1677,7 +2203,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 44
+      "orden": 44,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/gihon",
@@ -1703,7 +2241,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 45
+      "orden": 45,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/goim",
@@ -1736,7 +2286,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 46
+      "orden": 46,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/gomorra",
@@ -1775,7 +2337,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 47
+      "orden": 47,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/gosen",
@@ -1808,7 +2382,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 48
+      "orden": 48,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/hai",
@@ -1834,7 +2420,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 49
+      "orden": 49,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/ham",
@@ -1867,7 +2465,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 50
+      "orden": 50,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/haran",
@@ -1924,7 +2534,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 51
+      "orden": 51,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/havila",
@@ -1950,7 +2572,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 52
+      "orden": 52,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/hazezontamar",
@@ -1986,7 +2620,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 53
+      "orden": 53,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/hebron",
@@ -2064,7 +2710,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 54
+      "orden": 54,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/hoba",
@@ -2100,7 +2758,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 55
+      "orden": 55,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/jaboc",
@@ -2133,7 +2803,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 56
+      "orden": 56,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/jordan",
@@ -2172,7 +2854,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 57
+      "orden": 57,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/lasa",
@@ -2205,7 +2899,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 58
+      "orden": 58,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/pacto-jacob-laban",
@@ -2240,7 +2946,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 59
+      "orden": 59,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/macpela",
@@ -2276,7 +2994,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 60
+      "orden": 60,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/mahanaim",
@@ -2309,7 +3039,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 61
+      "orden": 61,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/mamre",
@@ -2342,7 +3084,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 62
+      "orden": 62,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/mar-salado",
@@ -2384,7 +3138,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 63
+      "orden": 63,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/masreca",
@@ -2410,7 +3176,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 64
+      "orden": 64,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/mesa",
@@ -2436,7 +3214,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 65
+      "orden": 65,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/mesopotamia",
@@ -2479,7 +3269,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 66
+      "orden": 66,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/migdal-eder",
@@ -2505,7 +3307,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 67
+      "orden": 67,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/moab",
@@ -2531,7 +3345,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 68
+      "orden": 68,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/montes-de-ararat",
@@ -2564,7 +3390,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 69
+      "orden": 69,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/moriah",
@@ -2600,7 +3438,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 70
+      "orden": 70,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/neguev",
@@ -2651,7 +3501,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 71
+      "orden": 71,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/nilo",
@@ -2677,7 +3539,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 72
+      "orden": 72,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/ninive",
@@ -2710,7 +3584,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 73
+      "orden": 73,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/nod",
@@ -2736,7 +3622,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 74
+      "orden": 74,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/on",
@@ -2762,7 +3660,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 75
+      "orden": 75,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/padan-aram",
@@ -2791,7 +3701,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 76
+      "orden": 76,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/paran",
@@ -2817,7 +3739,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 77
+      "orden": 77,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/pau",
@@ -2843,7 +3777,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 78
+      "orden": 78,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/peniel",
@@ -2876,7 +3822,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 79
+      "orden": 79,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/pison",
@@ -2902,7 +3860,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 80
+      "orden": 80,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/quezib",
@@ -2928,7 +3898,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 81
+      "orden": 81,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/quiriat-arba",
@@ -2991,7 +3973,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 82
+      "orden": 82,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/rameses",
@@ -3017,7 +4011,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 83
+      "orden": 83,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/rehobot-pozo",
@@ -3053,7 +4059,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 84
+      "orden": 84,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/rehobot-del-rio",
@@ -3084,7 +4102,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 85
+      "orden": 85,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/rehoboot",
@@ -3117,7 +4147,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 86
+      "orden": 86,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/resen",
@@ -3146,7 +4188,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 87
+      "orden": 87,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/salem",
@@ -3172,7 +4226,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 88
+      "orden": 88,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/save",
@@ -3210,7 +4276,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 89
+      "orden": 89,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/save-quiriataim",
@@ -3246,7 +4324,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 90
+      "orden": 90,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/seba-pozo",
@@ -3282,7 +4372,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 91
+      "orden": 91,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sefar",
@@ -3315,7 +4417,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 92
+      "orden": 92,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/seir",
@@ -3360,7 +4474,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 93
+      "orden": 93,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sidim",
@@ -3393,7 +4519,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 94
+      "orden": 94,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sidon",
@@ -3426,7 +4564,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 95
+      "orden": 95,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sinar",
@@ -3465,7 +4615,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 96
+      "orden": 96,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/siquem",
@@ -3522,7 +4684,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 97
+      "orden": 97,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sitna",
@@ -3551,7 +4725,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 98
+      "orden": 98,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sodoma",
@@ -3596,7 +4782,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 99
+      "orden": 99,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/sucot-jacob",
@@ -3632,7 +4830,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 100
+      "orden": 100,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/shur",
@@ -3669,7 +4879,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 101
+      "orden": 101,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/hidekel",
@@ -3705,7 +4927,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 102
+      "orden": 102,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/timnat",
@@ -3731,7 +4965,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 103
+      "orden": 103,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/ur-de-los-caldeos",
@@ -3768,7 +5014,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 104
+      "orden": 104,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/zeboim",
@@ -3804,7 +5062,19 @@
         "modal": true,
         "indice": true
       },
-      "orden": 105
+      "orden": 105,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     },
     {
       "id": "lugares/zoar",
@@ -3840,9 +5110,54 @@
         "modal": true,
         "indice": true
       },
-      "orden": 106
+      "orden": 106,
+      "transliteracion": {
+        "estado": "pendiente_cotejo_RL03",
+        "valor": null,
+        "original": null,
+        "fuente": null,
+        "visualizacion": [
+          "indice",
+          "subtitulo_ficha",
+          "modal",
+          "buscador"
+        ]
+      }
     }
   ],
-  "siguiente": "RL-02 tras aprobación y cierre de RL-01e/RL-01",
-  "publicacion": false
+  "siguiente": "RL-02a",
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-01e.1 a RL-01e.6. Incorpora el requisito de transliteración sistemática, registra las decisiones, realiza los controles finales, cierra definitivamente RL-01 y comienza RL-02.",
+    "ids": [
+      "RL-01e.1",
+      "RL-01e.2",
+      "RL-01e.3",
+      "RL-01e.4",
+      "RL-01e.5",
+      "RL-01e.6"
+    ]
+  },
+  "cierre_RL01": {
+    "estado": "cerrado_definitivamente_en_alcance_documental",
+    "controles": {
+      "filas": 106,
+      "ids": 106,
+      "identidades": true,
+      "orden": true,
+      "busqueda": true,
+      "remisiones": 4,
+      "redirecciones": 3,
+      "iconos": 67,
+      "discrepancias": 14,
+      "base": 107,
+      "cierre_b": "cerrada_definitivamente_documental",
+      "cierre_c": "cerrado_definitivamente_en_alcance_documental",
+      "cierre_d": "cerrada_definitivamente_en_alcance_documental",
+      "transliteracion_prevista": 106,
+      "propuestas_aprobadas": 6
+    },
+    "reservas": "16 tipos provisionales, 9 indeterminados y cotejo filológico RL-03; cartografía RL-04; semántica y bibliografía RL-05; aplicación real y pruebas navegador RL-06. Sin publicación."
+  }
 }
