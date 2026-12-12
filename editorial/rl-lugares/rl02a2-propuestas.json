@@ -1,6 +1,6 @@
 {
   "fase": "RL-02a.2",
-  "estado": "auditoria_completada_propuestas_pendientes",
+  "estado": "cerrada_definitivamente_en_alcance_documental",
   "fecha": "2026-12-12",
   "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
   "ejecucion": {
@@ -1527,30 +1527,67 @@
   "propuestas": [
     {
       "id": "RL-02a.2a",
-      "accion": "Preservar contenido fuente completo y las 30 adiciones HTML; cotejar individualmente contenido adicional, referencias, relaciones y fuentes antes de consolidar, no descartarlas al regenerar. Adoptar 34 Markdown, 34 en línea, 34 prosa y 4 remisiones como lotes estructurales de partida."
+      "accion": "Preservar contenido fuente completo y las 30 adiciones HTML; cotejar individualmente contenido adicional, referencias, relaciones y fuentes antes de consolidar, no descartarlas al regenerar. Adoptar 34 Markdown, 34 en línea, 34 prosa y 4 remisiones como lotes estructurales de partida.",
+      "aprobada": true
     },
     {
       "id": "RL-02a.2b",
-      "accion": "Uniformar estructura de las 102 fichas principales conforme RL-00.3. Normalizar Ubicación/Localización a Ubicación e identificación; conservar párrafos, citas, referencias, historia y simbolismo; no inventar texto ni apartados vacíos. Egipto: solo presentación/metadatos, preservar cuerpo académico hasta Éxodo."
+      "accion": "Uniformar estructura de las 102 fichas principales conforme RL-00.3. Normalizar Ubicación/Localización a Ubicación e identificación; conservar párrafos, citas, referencias, historia y simbolismo; no inventar texto ni apartados vacíos. Egipto: solo presentación/metadatos, preservar cuerpo académico hasta Éxodo.",
+      "aprobada": true
     },
     {
       "id": "RL-02a.2c",
-      "accion": "Preparar campo único y modelo visual de transliteración en índice, h1 y modal; 106 fichas sin subtítulo explícito; valor filológico pendiente RL-03. Separar alias y original, preservar Hidekel."
+      "accion": "Preparar campo único y modelo visual de transliteración en índice, h1 y modal; 106 fichas sin subtítulo explícito; valor filológico pendiente RL-03. Separar alias y original, preservar Hidekel.",
+      "aprobada": true
     },
     {
       "id": "RL-02a.2d",
-      "accion": "Colocar mapas inmediatamente tras Ubicación e identificación cuando corresponda; conservar 19 bloques ya situados tras encabezado geográfico, examinar 38 restantes (incluidas remisiones y Egipto), preparar los 11 bloques ausentes con asociación de catálogo. Encina de More: mantener contexto sin punto ni falsa asociación, revisar RL-04. No modificar geometrías ni indicadores en esta fase."
+      "accion": "Colocar mapas inmediatamente tras Ubicación e identificación cuando corresponda; conservar 19 bloques ya situados tras encabezado geográfico, examinar 38 restantes (incluidas remisiones y Egipto), preparar los 11 bloques ausentes con asociación de catálogo. Encina de More: mantener contexto sin punto ni falsa asociación, revisar RL-04. No modificar geometrías ni indicadores en esta fase.",
+      "aprobada": true
     },
     {
       "id": "RL-02a.2e",
-      "accion": "Unificar tratamiento de referencias, bibliografía y relaciones; preservar 725 ocurrencias de enlaces bíblicos (no equivalen a menciones), 7 fichas con artículos y adiciones HTML; certificar semántica y destinos en RL-05. Mantener cuatro remisiones, con tratamiento específico Cueva de Macpela."
+      "accion": "Unificar tratamiento de referencias, bibliografía y relaciones; preservar 725 ocurrencias de enlaces bíblicos (no equivalen a menciones), 7 fichas con artículos y adiciones HTML; certificar semántica y destinos en RL-05. Mantener cuatro remisiones, con tratamiento específico Cueva de Macpela.",
+      "aprobada": true
     },
     {
       "id": "RL-02a.2f",
-      "accion": "Eliminar exclusivamente el residuo editorial de Timnat en candidato estructural, con comprobación de diff; mantener Egipto sin reescritura. Preparar modelo modal estructurado y control de regresiones en RL-02b/RL-06."
+      "accion": "Eliminar exclusivamente el residuo editorial de Timnat en candidato estructural, con comprobación de diff; mantener Egipto sin reescritura. Preparar modelo modal estructurado y control de regresiones en RL-02b/RL-06.",
+      "aprobada": true
     }
   ],
   "limites": "Comparación secuencial de tokens insensible a puntuación y marcado, no certificación literal ni semántica; no validación de anclajes o visual en navegador; mapa tras encabezado geográfico es indicador estructural, no prueba de posición exacta. Los detalles de cada diferencia textual están en el artefacto de ejecución. Sin modificaciones de fichas de producción.",
-  "siguiente": "RL-02b tras aprobación y cierre de RL-02a",
-  "publicacion": false
+  "siguiente": "RL-02b.1",
+  "publicacion": false,
+  "aprobacion": {
+    "fecha": "2026-12-12",
+    "literal": "Apruebo RL-02a.2a, RL-02a.2b, RL-02a.2c, RL-02a.2d, RL-02a.2e y RL-02a.2f. Registra las decisiones, realiza los controles finales, cierra definitivamente RL-02a y comienza RL-02b con la homogeneización estructural individual del primer lote de 34 fichas.",
+    "ids": [
+      "RL-02a.2a",
+      "RL-02a.2b",
+      "RL-02a.2c",
+      "RL-02a.2d",
+      "RL-02a.2e",
+      "RL-02a.2f"
+    ]
+  },
+  "cierre_RL02a": {
+    "estado": "cerrado_definitivamente_en_alcance_documental",
+    "controles": {
+      "registros": 106,
+      "ids": 106,
+      "correspondencia": true,
+      "cobertura": true,
+      "adiciones": 30,
+      "ejecucion": "success",
+      "propuestas": 6,
+      "lotes": {
+        "markdown": 34,
+        "prosa_sin_encabezados_detectados": 34,
+        "encabezados_en_linea": 34,
+        "remision": 4
+      }
+    },
+    "reservas": "Cotejo de adiciones HTML y reorganización en RL-02b; filología RL-03; mapas RL-04; enlaces semánticos RL-05; integración RL-06."
+  }
 }
