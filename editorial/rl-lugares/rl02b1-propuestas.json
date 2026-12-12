@@ -1,0 +1,1174 @@
+{
+  "fase": "RL-02b.1",
+  "estado": "candidato_estructural_controlado_propuestas_pendientes",
+  "fecha": "2026-12-12",
+  "base": "fe05d3b01599d717fd62b05360c6c958751fd6f3",
+  "fuente": "editorial/rl-lugares/rl02b1-candidato.json",
+  "ejecucion": {
+    "run": 48953822144,
+    "job": 150567034672,
+    "conclusion": "success",
+    "artefacto": 16608325722,
+    "archivo": "build/rl02b1/cotejo-html.json"
+  },
+  "control": {
+    "fichas": 34,
+    "con_adiciones": 28,
+    "bloques_bibliografia": 26,
+    "bloques_relaciones": 13,
+    "enlaces_biblicos": 85,
+    "reconstruccion_fuente": 34,
+    "residuo_timnat": 1,
+    "apartados_geograficos": 34,
+    "localizacion_renombrada": 31,
+    "ubicacion_renombrada": 3,
+    "adiciones_html": 28,
+    "mapas_directos": 13,
+    "mapas_contextuales": 1,
+    "mapas_nuevos": 11,
+    "mapas_reubicar": 2,
+    "relaciones_fuente_movidas": 2,
+    "limpieza": 1,
+    "main_intacta": true
+  },
+  "propuestas": [
+    {
+      "id": "RL-02b.1a",
+      "accion": "Aprobar las 34 introducciones y cuatro apartados estructurados por ficha, normalizando 31 Localización y 3 Ubicación, sin reescritura académica."
+    },
+    {
+      "id": "RL-02b.1b",
+      "accion": "Conservar íntegramente los bloques HTML de 26 bibliografías y 13 fichas con relaciones, incluidas las 28 fichas con palabras añadidas; mantener los enlaces y textos heredados. Renombrar Fuentes citadas a Bibliografía de apoyo, separar los dos Ver también explícitos. Verificar fuentes y destinos en RL-05."
+    },
+    {
+      "id": "RL-02b.1c",
+      "accion": "Preparar 13 bloques cartográficos directos (11 nuevos, 2 reubicados) y el contextual Encina de More tras Ubicación e identificación; sin modificar geometrías. Mantener reserva RL-04."
+    },
+    {
+      "id": "RL-02b.1d",
+      "accion": "Consolidar retiro exclusivo del residuo editorial de Timnat, sin alterar el resto del contenido; mantener campos de transliteración pendientes de RL-03 y preservación de alias."
+    },
+    {
+      "id": "RL-02b.1e",
+      "accion": "Adoptar candidato estructurado y matriz de bloques heredados como insumos de ficha y modal. Conservar 85 ocurrencias de enlaces bíblicos en el inventario; validar integración, regresión visual y funcional en RL-06."
+    }
+  ],
+  "registros": [
+    {
+      "id": "lugares/abel-mizraim",
+      "titulo": "Abel-mizraim (Atad)",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 2,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/adulam",
+      "titulo": "Adulam",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Koehler, L., Baumgartner, W., & Stamm, J. J. (1994–2000)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-koehler-l-baumgartner-1994-45\">Koehler, L., Baumgartner, W., &amp; Stamm, J. J. (1994–2000)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Hira",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/onomastico/hira/index.html\">Hira</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 14,
+        "enlaces_biblicos": 2,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/alon-bacut",
+      "titulo": "Alón-bacut",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Débora (nodriza de Rebeca) Bet-el",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/onomastico/debora-nodriza-rebeca/index.html\">Débora (nodriza de Rebeca)</a></li><li><a href=\"../../../apendices/lugares/bet-el/index.html\">Bet-el</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 19,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/avit",
+      "titulo": "Avit",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Gesenius, W. (1857) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-gesenius-1857-lexicon\">Gesenius, W. (1857)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 8,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/belen",
+      "titulo": "Belén (Efrata)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Fitzmyer, J. A. (1981) Heider, G. C. (1999) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-fitzmyer-1981-luke\">Fitzmyer, J. A. (1981)</a></li><li><a href=\"../../../bibliografia/index.html#bib-heider-1999-lahmu\">Heider, G. C. (1999)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-25-1",
+            "escena": "35",
+            "rotulo": "Efrata / Belén",
+            "index": 2
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 13,
+        "enlaces_biblicos": 3,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/bosra",
+      "titulo": "Bosra",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Jericke, D. (2016a)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-bosra\">Jericke, D. (2016a)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 14,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/dinaba",
+      "titulo": "Dinaba",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Gesenius, W. (1857) Jericke, D. (2016b)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-gesenius-1857-lexicon\">Gesenius, W. (1857)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-dinaba\">Jericke, D. (2016b)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 8,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/dotan",
+      "titulo": "Dotán",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Elitzur, Y. (2004)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-elitzur-2004-place-names\">Elitzur, Y. (2004)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-27-2",
+            "escena": "37",
+            "rotulo": "Dotán",
+            "index": 2
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 5,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/edom",
+      "titulo": "Edom (territorio)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Bartlett, J. R. (1992)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-bartlett-1992-edom\">Bartlett, J. R. (1992)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Esaú (Edom) Edomitas",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/onomastico/esau/index.html\">Esaú (Edom)</a></li><li><a href=\"../../../apendices/tribus/edomitas/index.html\">Edomitas</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-26-1",
+            "escena": "36",
+            "rotulo": "Edom",
+            "index": 0
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 11,
+        "enlaces_biblicos": 6,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/el-paran",
+      "titulo": "El-Parán",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [
+        "Ver también [[lugares/paran|Parán]]."
+      ],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "El-Parán (?)",
+            "index": 5
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 5,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/enaim",
+      "titulo": "Enaim",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Adelman, R. (2012) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-adelman-2012-seduction\">Adelman, R. (2012)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 8,
+        "enlaces_biblicos": 2,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/encina-de-more",
+      "titulo": "Encina de More",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [
+        "Ver también [[animales/encina|Encina]]."
+      ],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "contextual",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "preservar_contexto"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 5,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/esec",
+      "titulo": "Esec (pozo)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 14,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/galaad",
+      "titulo": "Galaad (región)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Finkelstein, I., Koch, I., & Lipschits, O. (2011)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-finkelstein-koch-lipschits-2011-gilead\">Finkelstein, I., Koch, I., &amp; Lipschits, O. (2011)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-22-1",
+            "escena": "30-25",
+            "rotulo": "Galaad",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 18,
+        "enlaces_biblicos": 4,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/gosen",
+      "titulo": "Gosén",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Artzi, P. (2007)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-artzi-2007-goshen\">Artzi, P. (2007)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Egipto Ramesés",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/egipto/index.html\">Egipto</a></li><li><a href=\"../../../apendices/lugares/rameses/index.html\">Ramesés</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-31-10",
+            "escena": "45-4",
+            "rotulo": "Gosén",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 9,
+        "enlaces_biblicos": 9,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/jaboc",
+      "titulo": "Jaboc",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Arnold, B. T. (2009) Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-arnold-2009-genesis\">Arnold, B. T. (2009)</a></li><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Jaboc",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 15,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/pacto-jacob-laban",
+      "titulo": "Lugar del pacto Jacob–Labán",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Majano",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/objetos/majano/index.html\">Majano</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 3,
+        "enlaces_biblicos": 3,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/mahanaim",
+      "titulo": "Mahanaim",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Mahanaim",
+            "index": 0
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/masreca",
+      "titulo": "Masreca",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Gesenius, W. (1857) Jericke, D. (2016c) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-gesenius-1857-lexicon\">Gesenius, W. (1857)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-masreca\">Jericke, D. (2016c)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 11,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/migdal-eder",
+      "titulo": "Migdal-eder",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/montes-de-ararat",
+      "titulo": "Montes de Ararat",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "ararat",
+            "escena": "6",
+            "rotulo": "Ararat / Urartu",
+            "index": 12
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar"
+      },
+      "control": {
+        "adiciones_html": 0,
+        "enlaces_biblicos": 5,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/nilo",
+      "titulo": "Nilo",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Noonan, B. J. (2019) Piccolo, A. (2023)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-noonan-2019-loanwords\">Noonan, B. J. (2019)</a></li><li><a href=\"../../../bibliografia/index.html#bib-piccolo-2023-neilos\">Piccolo, A. (2023)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 9,
+        "enlaces_biblicos": 2,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/on",
+      "titulo": "On",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Aja Sánchez, J. R. (2009)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-aja-sanchez-2009-iunu\">Aja Sánchez, J. R. (2009)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Potifera",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/onomastico/potifera/index.html\">Potifera</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 10,
+        "enlaces_biblicos": 3,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/padan-aram",
+      "titulo": "Padán-aram",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Jericke, D. (2016d) Younger, K. L., Jr. (2016)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-padan-aram\">Jericke, D. (2016d)</a></li><li><a href=\"../../../bibliografia/index.html#bib-younger-2016-arameans\">Younger, K. L., Jr. (2016)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Harán Mesopotamia (Aram-Naharaim)",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/haran/index.html\">Harán</a></li><li><a href=\"../../../apendices/lugares/mesopotamia/index.html\">Mesopotamia (Aram-Naharaim)</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 16,
+        "enlaces_biblicos": 11,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/pau",
+      "titulo": "Pau",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Easton, M. G. (1897) Jericke, D. (2016e) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-easton-1897-dictionary\">Easton, M. G. (1897)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-pau\">Jericke, D. (2016e)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 12,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/peniel",
+      "titulo": "Peniel",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Peniel",
+            "index": 2
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 11,
+        "enlaces_biblicos": 2,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/quezib",
+      "titulo": "Quezib",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Elitzur, Y. (2004) Leuchter, M. (2013)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-elitzur-2004-place-names\">Elitzur, Y. (2004)</a></li><li><a href=\"../../../bibliografia/index.html#bib-leuchter-2013-genesis-38\">Leuchter, M. (2013)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 8,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/rameses",
+      "titulo": "Ramesés",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Jericke, D. (2016f)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-rameses\">Jericke, D. (2016f)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gosén",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gosen/index.html\">Gosén</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 8,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "titulo": "Rehobot (pozo)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Reyburn, W. D., & Fry, E. McG. (1997)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-reyburn-fry-1997-genesis\">Reyburn, W. D., &amp; Fry, E. McG. (1997)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Rehobot (pozo)",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 21,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/rehobot-del-rio",
+      "titulo": "Rehobot junto al río",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Reyburn, W. D., & Fry, E. McG. (1997)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-reyburn-fry-1997-genesis\">Reyburn, W. D., &amp; Fry, E. McG. (1997)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 18,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "titulo": "Seba (pozo)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Reyburn, W. D., & Fry, E. McG. (1997)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-reyburn-fry-1997-genesis\">Reyburn, W. D., &amp; Fry, E. McG. (1997)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Beerseba",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/beerseba/index.html\">Beerseba</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Seba (pozo)",
+            "index": 3
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 12,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/sitna",
+      "titulo": "Sitna (pozo)",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 14,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "titulo": "Sucot (de Jacob)",
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Cabaña",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/objetos/cabana/index.html\">Cabaña</a></li></ul>"
+          ]
+        }
+      ],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Sucot de Jacob",
+            "index": 3
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque"
+      },
+      "control": {
+        "adiciones_html": 3,
+        "enlaces_biblicos": 1,
+        "residuo_original": false,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    },
+    {
+      "id": "lugares/timnat",
+      "titulo": "Timnat",
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Jericke, D. (2016g) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-timna-bergland-ortsangaben-der-bibel\">Jericke, D. (2016g)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [],
+      "relaciones_explicitas_fuente": [],
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque"
+      },
+      "control": {
+        "adiciones_html": 17,
+        "enlaces_biblicos": 3,
+        "residuo_original": true,
+        "contenido_fuente_reconstruido": true
+      },
+      "reservas": "Cotejo bibliográfico, semántico y destinos en RL-05; transliteración en RL-03; cartografía RL-04; renderizado y regresión RL-06."
+    }
+  ],
+  "siguiente": "RL-02b.2: 34 fichas con encabezados en línea",
+  "limites": "No se generó sitio ni modal HTML nuevo. La reconstrucción de texto compara espacios normalizados y elimina solo marcadores de encabezado y residuo aprobado; bloques HTML heredados se conservan como insumos, no se verifican sus fuentes ni destinos todavía.",
+  "publicacion": false
+}
