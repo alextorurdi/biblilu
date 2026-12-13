@@ -1,6 +1,6 @@
 {
   "fase": "RL-03e.1",
-  "estado": "propuestas_pendientes_aprobacion",
+  "estado": "aprobacion_parcial",
   "fecha": "2026-12-12",
   "base_RL02": "1ebce479a439bde8a309f4d6042bf79a708fcd2b",
   "plan_RL03": "a0f24a13a53890462b623617f0a5da96183faa80",
@@ -225,7 +225,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A2",
@@ -252,7 +252,7 @@
           ],
           "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A3",
@@ -279,7 +279,7 @@
           ],
           "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A4",
@@ -306,7 +306,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A5",
@@ -333,7 +333,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A6",
@@ -366,7 +366,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A7",
@@ -387,7 +387,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A8",
@@ -408,7 +408,7 @@
           ],
           "evidencia_tipo": "histórica, geográfica o filológica",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         },
         {
           "id_afirmacion": "lugares/damasco-A9",
@@ -429,11 +429,16 @@
           ],
           "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
           "justificacion": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-          "decision": "pendiente"
+          "decision": "aprobada_en_version_ampliada"
         }
       ],
       "reservas": "Mantener mapa guerra-3; no convertir la ciudad en escenario de la batalla. No introducir cronología fundacional sin respaldo específico; contexto no Génesis marcado pendiente.",
-      "decision": "pendiente_aprobacion"
+      "decision": "aprobada_version_ampliada",
+      "fecha_aprobacion": "2026-12-14",
+      "redaccion_aprobada": {
+        "archivo": "editorial/rl-lugares/rl03A-p1-damasco.json",
+        "sha": "ae130c551d1dd79b9fa3c17fb9d6d48fd1aa3162"
+      }
     },
     {
       "id_ficha": "lugares/dan",
@@ -1362,5 +1367,9 @@
     ]
   },
   "limites": "Jericke: extractos indexados, varias aperturas fallidas; no afirmar lectura integral. Artículos y libros: acceso según matriz. Autoría DanGate y OCDS pendiente de metadatos completos; referencias fuera de Génesis pendientes RL-05. No CI ni publicación, ni cambios en HTML, mapas, menciones o corpus.",
-  "publicacion": false
+  "publicacion": false,
+  "control_aprobaciones": {
+    "aprobadas": 1,
+    "pendientes": 3
+  }
 }
