@@ -92,7 +92,8 @@
     "excepciones": [
       "lugares/egipto"
     ],
-    "redacciones_aprobadas": 1
+    "redacciones_aprobadas": 1,
+    "redacciones_pendientes_aprobacion": 3
   },
   "registro": [
     {
@@ -299,7 +300,7 @@
       "tipo": "territorio_region",
       "principal": "lugares/cus",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -344,7 +345,7 @@
       "tipo": "territorio_region",
       "principal": "lugares/eden",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -434,7 +435,7 @@
       "tipo": "asentamiento",
       "principal": "lugares/enoc",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1092,5 +1093,21 @@
       "publicacion": false
     }
   },
-  "siguiente": "RL-03A-RL-03b"
+  "siguiente": "RL-03A-RL-03b",
+  "retrospectiva": {
+    "fase": "RL-03A-RL-03b.1",
+    "archivo": "editorial/rl-lugares/rl03A-rl03b1-redacciones.json",
+    "fichas": [
+      "lugares/cus",
+      "lugares/eden",
+      "lugares/enoc"
+    ],
+    "restantes_RL03b": [
+      "Gihón",
+      "Havila",
+      "Nod",
+      "Pisón",
+      "Montes de Ararat"
+    ]
+  }
 }
