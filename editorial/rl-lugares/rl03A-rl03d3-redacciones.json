@@ -42,7 +42,7 @@
   ],
   "presentacion": {
     "orden_apartados": [
-      "Introducción",
+      "Descripción inicial",
       "Hechos bíblicos",
       "Ubicación e identificación",
       "Historia y arqueología",
@@ -80,8 +80,14 @@
     ],
     "fecha": "2026-12-14",
     "tratamiento_incertidumbre": {
-      "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
-      "reservas": "mantener en matriz interna y metadatos"
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
     }
   },
   "fuentes": {
@@ -174,10 +180,11 @@
       "precision_geometrica_provisional": "área regional; sin mapa nuevo",
       "secciones": [
         {
-          "titulo": "Introducción",
+          "titulo": "Descripción inicial",
           "parrafos": [
             "Región de la Alta Mesopotamia vinculada a Harán y al grupo familiar de Rebeca y Labán. En Génesis constituye el destino del viaje de Jacob desde Canaán y el lugar donde transcurre buena parte de su vida adulta, antes de regresar con su familia y sus bienes."
-          ]
+          ],
+          "mostrar_encabezado": false
         },
         {
           "titulo": "Hechos bíblicos",
@@ -191,14 +198,14 @@
         {
           "titulo": "Ubicación e identificación",
           "parrafos": [
-            "Padán-aram corresponde al norte de Mesopotamia, en el entorno de Harán, cerca de la actual frontera turco-siria. K. Lawson Younger propone que la denominación abarcaba principalmente el curso superior del Balij, afluente del Éufrates, y su llanura circundante. Aram-Naharaim, traducido Mesopotamia en Génesis 24:10, podría abarcar un espacio mayor. Las dos denominaciones se solapan, pero sus límites exactos no se conocen."
+            "Padán-aram corresponde al norte de Mesopotamia, en el entorno de Harán, cerca de la actual frontera turco-siria. K. Lawson Younger propone que la denominación abarcaba principalmente el curso superior del Balij, afluente del Éufrates, y su llanura circundante. Aram-Naharaim, traducido Mesopotamia en Génesis 24:10, podría abarcar un espacio mayor. Las dos denominaciones se solapan y sus límites son inciertos."
           ]
         },
         {
           "titulo": "Historia y arqueología",
           "parrafos": [
-            "La cuenca del Balij conserva testimonios de ocupación desde épocas prehistóricas. En Tell Hammam et-Turkman, al sur de Harán, las excavaciones han documentado asentamientos prehistóricos y vestigios de comunidades importantes durante los milenios tercero y segundo a. C. Este panorama sitúa el escenario geográfico del relato en un territorio con una larga historia de poblamiento, sin identificar esos vestigios con la familia patriarcal.",
-            "Las tradiciones de Génesis relacionan los orígenes familiares de Israel con los arameos de la Alta Mesopotamia. El parentesco entre las familias de Isaac, Rebeca y Labán explica los desplazamientos y matrimonios narrados. Esta conexión pertenece a la memoria genealógica del relato y no permite fechar por sí sola el origen de las entidades políticas arameas ni delimitar un reino llamado Padán-aram."
+            "La cuenca del Balij conserva testimonios de ocupación desde épocas prehistóricas. En Tell Hammam et-Turkman, al sur de Harán, las excavaciones han documentado asentamientos prehistóricos y vestigios de comunidades importantes durante los milenios tercero y segundo a. C. Este panorama sitúa el escenario geográfico del relato en un territorio con una larga historia de poblamiento.",
+            "Las tradiciones de Génesis relacionan los orígenes familiares de Israel con los arameos de la Alta Mesopotamia. El parentesco entre las familias de Isaac, Rebeca y Labán explica los desplazamientos y matrimonios narrados."
           ]
         },
         {
@@ -265,7 +272,7 @@
       "matriz_trazabilidad": [
         {
           "id": "lugares/padan-aram-R1",
-          "seccion": "Introducción",
+          "seccion": "Descripción inicial",
           "texto": "Región de la Alta Mesopotamia vinculada a Harán y al grupo familiar de Rebeca y Labán. En Génesis constituye el destino del viaje de Jacob desde Canaán y el lugar donde transcurre buena parte de su vida adulta, antes de regresar con su familia y sus bienes.",
           "referencias": "Gn 25:20; 28:2–7; 31:18",
           "fuentes": [
@@ -363,7 +370,7 @@
         {
           "id": "lugares/padan-aram-R6",
           "seccion": "Ubicación e identificación",
-          "texto": "Padán-aram corresponde al norte de Mesopotamia, en el entorno de Harán, cerca de la actual frontera turco-siria. K. Lawson Younger propone que la denominación abarcaba principalmente el curso superior del Balij, afluente del Éufrates, y su llanura circundante. Aram-Naharaim, traducido Mesopotamia en Génesis 24:10, podría abarcar un espacio mayor. Las dos denominaciones se solapan, pero sus límites exactos no se conocen.",
+          "texto": "Padán-aram corresponde al norte de Mesopotamia, en el entorno de Harán, cerca de la actual frontera turco-siria. K. Lawson Younger propone que la denominación abarcaba principalmente el curso superior del Balij, afluente del Éufrates, y su llanura circundante. Aram-Naharaim, traducido Mesopotamia en Génesis 24:10, podría abarcar un espacio mayor. Las dos denominaciones se solapan y sus límites son inciertos.",
           "referencias": "contexto geográfico; Gn 24:10; 28:2; 29:4",
           "fuentes": [
             "JerPad",
@@ -398,7 +405,7 @@
         {
           "id": "lugares/padan-aram-R7",
           "seccion": "Historia y arqueología",
-          "texto": "La cuenca del Balij conserva testimonios de ocupación desde épocas prehistóricas. En Tell Hammam et-Turkman, al sur de Harán, las excavaciones han documentado asentamientos prehistóricos y vestigios de comunidades importantes durante los milenios tercero y segundo a. C. Este panorama sitúa el escenario geográfico del relato en un territorio con una larga historia de poblamiento, sin identificar esos vestigios con la familia patriarcal.",
+          "texto": "La cuenca del Balij conserva testimonios de ocupación desde épocas prehistóricas. En Tell Hammam et-Turkman, al sur de Harán, las excavaciones han documentado asentamientos prehistóricos y vestigios de comunidades importantes durante los milenios tercero y segundo a. C. Este panorama sitúa el escenario geográfico del relato en un territorio con una larga historia de poblamiento.",
           "referencias": "contexto arqueológico",
           "fuentes": [
             "Akkermans"
@@ -415,7 +422,7 @@
         {
           "id": "lugares/padan-aram-R8",
           "seccion": "Historia y arqueología",
-          "texto": "Las tradiciones de Génesis relacionan los orígenes familiares de Israel con los arameos de la Alta Mesopotamia. El parentesco entre las familias de Isaac, Rebeca y Labán explica los desplazamientos y matrimonios narrados. Esta conexión pertenece a la memoria genealógica del relato y no permite fechar por sí sola el origen de las entidades políticas arameas ni delimitar un reino llamado Padán-aram.",
+          "texto": "Las tradiciones de Génesis relacionan los orígenes familiares de Israel con los arameos de la Alta Mesopotamia. El parentesco entre las familias de Isaac, Rebeca y Labán explica los desplazamientos y matrimonios narrados.",
           "referencias": "contexto histórico; Gn 25:20; 28:5",
           "fuentes": [
             "Younger",
@@ -506,8 +513,8 @@
           "decision": "pendiente_aprobacion"
         }
       ],
-      "reservas": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05. Sin apartado Simbolismo propio: contenido narrativo recogido en Hechos bíblicos. Página 99 y nota 266 de Younger leídas en extracción; captura fallida. No modificar la cartografía heredada ni confundir enlace a cartografía de revisión P5 con asociación de mapa.",
-      "palabras": 593
+      "reservas": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05. Sin apartado Simbolismo propio: contenido narrativo recogido en Hechos bíblicos. Página 99 y nota 266 de Younger leídas en extracción; captura fallida. No modificar la cartografía heredada ni confundir enlace a cartografía de revisión P5 con asociación de mapa. Control interno: el contexto arqueológico no identifica vestigios con la familia patriarcal; los datos genealógicos no permiten por sí solos fechar entidades políticas arameas ni delimitar un reino Padán-aram. Estas cautelas no se trasladan al texto público, conforme a instrucción expresa.",
+      "palabras": 554
     },
     {
       "id_ficha": "lugares/rehoboot",
@@ -524,10 +531,11 @@
       "precision_geometrica_provisional": "ninguna",
       "secciones": [
         {
-          "titulo": "Introducción",
+          "titulo": "Descripción inicial",
           "parrafos": [
             "Expresión hebrea de Génesis 10:11 que algunas traducciones presentan como el nombre de una ciudad asiria. La BES 2026 la interpreta como una descripción de Nínive y la traduce mediante las palabras «amplias calles»."
-          ]
+          ],
+          "mostrar_encabezado": false
         },
         {
           "titulo": "Hechos bíblicos",
@@ -538,7 +546,7 @@
         {
           "titulo": "Ubicación e identificación",
           "parrafos": [
-            "No se conoce una localización independiente de Rehobot-ir. Se ha propuesto que el nombre designaba plazas, vías amplias o sectores urbanos vinculados a Nínive. Los textos neoasirios, entre ellos las inscripciones de Senaquerib relativas a la ampliación de su capital, emplean expresiones como rēbīt ninua, referidas a espacios urbanos de Nínive. Este paralelo favorece la interpretación descriptiva, sin resolver definitivamente la sintaxis del pasaje bíblico."
+            "Su ubicación como ciudad independiente es incierta. Se ha propuesto que el nombre designaba plazas, vías amplias o sectores urbanos vinculados a Nínive. Los textos neoasirios, entre ellos las inscripciones de Senaquerib relativas a la ampliación de su capital, emplean expresiones como rēbīt ninua, referidas a espacios urbanos de Nínive. Este paralelo favorece la interpretación descriptiva."
           ]
         },
         {
@@ -588,7 +596,7 @@
       "matriz_trazabilidad": [
         {
           "id": "lugares/rehoboot-R1",
-          "seccion": "Introducción",
+          "seccion": "Descripción inicial",
           "texto": "Expresión hebrea de Génesis 10:11 que algunas traducciones presentan como el nombre de una ciudad asiria. La BES 2026 la interpreta como una descripción de Nínive y la traduce mediante las palabras «amplias calles».",
           "referencias": "Gn 10:11",
           "fuentes": [
@@ -647,7 +655,7 @@
         {
           "id": "lugares/rehoboot-R3",
           "seccion": "Ubicación e identificación",
-          "texto": "No se conoce una localización independiente de Rehobot-ir. Se ha propuesto que el nombre designaba plazas, vías amplias o sectores urbanos vinculados a Nínive. Los textos neoasirios, entre ellos las inscripciones de Senaquerib relativas a la ampliación de su capital, emplean expresiones como rēbīt ninua, referidas a espacios urbanos de Nínive. Este paralelo favorece la interpretación descriptiva, sin resolver definitivamente la sintaxis del pasaje bíblico.",
+          "texto": "Su ubicación como ciudad independiente es incierta. Se ha propuesto que el nombre designaba plazas, vías amplias o sectores urbanos vinculados a Nínive. Los textos neoasirios, entre ellos las inscripciones de Senaquerib relativas a la ampliación de su capital, emplean expresiones como rēbīt ninua, referidas a espacios urbanos de Nínive. Este paralelo favorece la interpretación descriptiva.",
           "referencias": "Gn 10:11; contexto neoasirio",
           "fuentes": [
             "JerReh",
@@ -697,8 +705,8 @@
           "decision": "pendiente_aprobacion"
         }
       ],
-      "reservas": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa. Sin Historia y arqueología autónoma ni Simbolismo; paralelo neoasirio en Ubicación. Conservar nota R proyectada, no enlace L. No crear marcador ni reemplazar ID.",
-      "palabras": 212,
+      "reservas": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa. Sin Historia y arqueología autónoma ni Simbolismo; paralelo neoasirio en Ubicación. Conservar nota R proyectada, no enlace L. No crear marcador ni reemplazar ID. Control interno: el paralelo rēbīt ninua no resuelve definitivamente la sintaxis del pasaje.",
+      "palabras": 203,
       "nota_editorial": {
         "estado": "proyectada_RL05_no_integrada",
         "pasaje": "Gn 10:11",
@@ -728,10 +736,11 @@
       "precision_geometrica_provisional": "ninguna",
       "secciones": [
         {
-          "titulo": "Introducción",
+          "titulo": "Descripción inicial",
           "parrafos": [
             "Asentamiento que Génesis 10:12 sitúa entre Nínive y Cala, en Asiria. La BES 2026 atribuye su construcción a Nimrod y lo presenta como una ciudad de grandes dimensiones."
-          ]
+          ],
+          "mostrar_encabezado": false
         },
         {
           "titulo": "Hechos bíblicos",
@@ -743,14 +752,14 @@
         {
           "titulo": "Ubicación e identificación",
           "parrafos": [
-            "Nínive y Cala corresponden a yacimientos conocidos del norte de Irak, pero la ubicación de Resen sigue sin establecerse. Entre las identificaciones propuestas figura Dur-Sharrukin, la capital fundada por Sargón II en la actual Jorsabad. Su emplazamiento al norte de Nínive, en lugar de entre las dos ciudades citadas, constituye una dificultad importante para esta hipótesis.",
-            "También se ha relacionado Resen con obras hidráulicas asirias, como el canal construido para abastecer los jardines de Cala. La asociación con el término acadio risnu ha sido cuestionada por su significado lingüístico. Otra hipótesis relaciona el nombre con manantiales o instalaciones del sistema de abastecimiento de la región de Nínive y Cala. Estos planteamientos explican posibles relaciones con el paisaje asirio, pero no identifican un asentamiento concreto."
+            "Nínive y Cala corresponden a yacimientos conocidos del norte de Irak; la ubicación de Resen es incierta. Entre las identificaciones propuestas figura Dur-Sharrukin, la capital fundada por Sargón II en la actual Jorsabad. Su emplazamiento al norte de Nínive, en lugar de entre las dos ciudades citadas, constituye una dificultad importante para esta hipótesis.",
+            "También se ha relacionado Resen con obras hidráulicas asirias, como el canal construido para abastecer los jardines de Cala. La asociación con el término acadio risnu ha sido cuestionada por su significado lingüístico. Otra hipótesis relaciona el nombre con manantiales o instalaciones del sistema de abastecimiento de la región de Nínive y Cala."
           ]
         },
         {
           "titulo": "Etimología",
           "parrafos": [
-            "El hebreo resen (רֶסֶן) coincide gráficamente con un sustantivo que significa freno o brida. La semejanza no demuestra que este sea el significado del topónimo. Brown, Driver y Briggs recogen una posible relación con el acadio rēš ēni, cabecera o nacimiento de una fuente. Se desconoce el origen exacto del nombre."
+            "El hebreo resen (רֶסֶן) coincide gráficamente con un sustantivo que significa freno o brida. Brown, Driver y Briggs recogen una posible relación con el acadio rēš ēni, cabecera o nacimiento de una fuente. Su etimología es incierta."
           ]
         }
       ],
@@ -789,7 +798,7 @@
       "matriz_trazabilidad": [
         {
           "id": "lugares/resen-R1",
-          "seccion": "Introducción",
+          "seccion": "Descripción inicial",
           "texto": "Asentamiento que Génesis 10:12 sitúa entre Nínive y Cala, en Asiria. La BES 2026 atribuye su construcción a Nimrod y lo presenta como una ciudad de grandes dimensiones.",
           "referencias": "Gn 10:11–12",
           "fuentes": [
@@ -853,7 +862,7 @@
         {
           "id": "lugares/resen-R4",
           "seccion": "Ubicación e identificación",
-          "texto": "Nínive y Cala corresponden a yacimientos conocidos del norte de Irak, pero la ubicación de Resen sigue sin establecerse. Entre las identificaciones propuestas figura Dur-Sharrukin, la capital fundada por Sargón II en la actual Jorsabad. Su emplazamiento al norte de Nínive, en lugar de entre las dos ciudades citadas, constituye una dificultad importante para esta hipótesis.",
+          "texto": "Nínive y Cala corresponden a yacimientos conocidos del norte de Irak; la ubicación de Resen es incierta. Entre las identificaciones propuestas figura Dur-Sharrukin, la capital fundada por Sargón II en la actual Jorsabad. Su emplazamiento al norte de Nínive, en lugar de entre las dos ciudades citadas, constituye una dificultad importante para esta hipótesis.",
           "referencias": "Gn 10:12",
           "fuentes": [
             "JerRes"
@@ -870,7 +879,7 @@
         {
           "id": "lugares/resen-R5",
           "seccion": "Ubicación e identificación",
-          "texto": "También se ha relacionado Resen con obras hidráulicas asirias, como el canal construido para abastecer los jardines de Cala. La asociación con el término acadio risnu ha sido cuestionada por su significado lingüístico. Otra hipótesis relaciona el nombre con manantiales o instalaciones del sistema de abastecimiento de la región de Nínive y Cala. Estos planteamientos explican posibles relaciones con el paisaje asirio, pero no identifican un asentamiento concreto.",
+          "texto": "También se ha relacionado Resen con obras hidráulicas asirias, como el canal construido para abastecer los jardines de Cala. La asociación con el término acadio risnu ha sido cuestionada por su significado lingüístico. Otra hipótesis relaciona el nombre con manantiales o instalaciones del sistema de abastecimiento de la región de Nínive y Cala.",
           "referencias": "contexto arqueológico y filológico",
           "fuentes": [
             "JerRes",
@@ -893,7 +902,7 @@
         {
           "id": "lugares/resen-R6",
           "seccion": "Etimología",
-          "texto": "El hebreo resen (רֶסֶן) coincide gráficamente con un sustantivo que significa freno o brida. La semejanza no demuestra que este sea el significado del topónimo. Brown, Driver y Briggs recogen una posible relación con el acadio rēš ēni, cabecera o nacimiento de una fuente. Se desconoce el origen exacto del nombre.",
+          "texto": "El hebreo resen (רֶסֶן) coincide gráficamente con un sustantivo que significa freno o brida. Brown, Driver y Briggs recogen una posible relación con el acadio rēš ēni, cabecera o nacimiento de una fuente. Su etimología es incierta.",
           "referencias": "contexto lingüístico",
           "fuentes": [
             "JerRes",
@@ -920,8 +929,8 @@
           "decision": "pendiente_aprobacion"
         }
       ],
-      "reservas": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05. Sin mapa ni Historia y arqueología autónoma ni Simbolismo. Mantener tipo asentamiento por presentación bíblica; no atribuir tamaño histórico ni proximidad al cauce del Tigris. Alternativa Nínive como antecedente de gran ciudad no incluida; reserva RL-05. Las nuevas objeciones y etimología se someten a aprobación textual, no cambian certeza.",
-      "palabras": 306
+      "reservas": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05. Sin mapa ni Historia y arqueología autónoma ni Simbolismo. Mantener tipo asentamiento por presentación bíblica; no atribuir tamaño histórico ni proximidad al cauce del Tigris. Alternativa Nínive como antecedente de gran ciudad no incluida; reserva RL-05. Las nuevas objeciones y etimología se someten a aprobación textual, no cambian certeza. Control interno: las hipótesis hidráulicas no identifican un asentamiento concreto; la semejanza gráfica con el sustantivo hebreo no establece la etimología.",
+      "palabras": 275
     }
   ],
   "control": {
@@ -940,7 +949,11 @@
     "etimologias": true,
     "previo_cerrado": true,
     "relaciones_resueltas": true,
-    "publicacion": false
+    "publicacion": false,
+    "descripcion_sin_encabezado": true,
+    "supresiones_usuario": true,
+    "nota_R_intacta": true,
+    "ids_intactos": true
   },
   "siguiente": "RL-03A-RL-03d.4",
   "siguiente_fichas": [
@@ -949,5 +962,19 @@
     "Tigris"
   ],
   "limites": "No CI, no publicación. PDF Younger: texto p.99–100 leído, captura visual fallida. Fuentes parciales registradas. Cotejo definitivo RL-05; no modificaciones HTML/BES, notas, mapas, menciones, IDs. Rehobot-ir R proyectada, no efectiva.",
-  "publicacion": false
+  "publicacion": false,
+  "revision_editorial": {
+    "fecha": "2026-12-14",
+    "estado": "revisada_pendiente_aprobacion",
+    "decisiones_usuario": [
+      "Descripción inicial sin epígrafe, modelo HOM.",
+      "Eliminar literalmente las dos cautelas indicadas de Padán-aram.",
+      "Reducir a una formulación natural por cuestión las reservas de localización, identificación o prueba; conservarlas internamente."
+    ],
+    "alcance": "Tres candidatas abiertas; nota R sin cambios; archivos cerrados inmutables",
+    "protocolo_actualizado": {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "35c9b37c0e5db96298658b0ec16fcbd15efc8f4d"
+    }
+  }
 }
