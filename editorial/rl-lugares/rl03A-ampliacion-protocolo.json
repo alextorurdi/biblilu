@@ -88,15 +88,15 @@
     "total": 106,
     "unicos": 106,
     "revisadas": 32,
-    "aprobadas": 29,
-    "pendientes_aprobacion": 3,
+    "aprobadas": 32,
+    "pendientes_aprobacion": 0,
     "restantes": 74,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
-    "redacciones_aprobadas": 29,
-    "redacciones_pendientes_aprobacion": 3
+    "redacciones_aprobadas": 32,
+    "redacciones_pendientes_aprobacion": 0
   },
   "registro": [
     {
@@ -320,8 +320,8 @@
       "titulo": "Dan",
       "tipo": "asentamiento",
       "principal": "lugares/dan",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -590,8 +590,8 @@
       "titulo": "Hoba",
       "tipo": "referente_o_tipo_discutido",
       "principal": "lugares/hoba",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -950,8 +950,8 @@
       "titulo": "Sidón",
       "tipo": "asentamiento",
       "principal": "lugares/sidon",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -1105,7 +1105,7 @@
       "lugares/hoba",
       "lugares/sidon"
     ],
-    "estado": "pendiente_doble_aprobacion",
+    "estado": "cerrada_definitivamente",
     "siguiente": "RL-03f.1",
     "siguiente_fichas": [
       "Alón-bacut",
@@ -1219,5 +1219,14 @@
       "motivo": "Gn 10:15 presenta al primogénito de Canaán, no afirma fundación de ciudad; revisar atribución «Probablemente fundador» y separar propuesta etimológica de hecho. No se modifica la ficha.",
       "sha": "832deb8bb57e56eb97d6d9a9b21e1320f8973a8f"
     }
-  ]
+  ],
+  "cierre_retrospectiva": {
+    "estado": "cerrada_definitivamente",
+    "fecha": "2026-12-14",
+    "total": 32,
+    "aprobadas": 32,
+    "pendientes": 0,
+    "siguiente": "RL-03f.1",
+    "restantes": 74
+  }
 }
