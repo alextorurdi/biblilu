@@ -1,0 +1,2424 @@
+{
+  "fase": "RL-03g.1",
+  "fecha": "2026-12-14",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "8a861d6d824506eb0b7e97a06fe9255c3bd33018"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+      "sha": "cf034505651a2c90d88834d3b8979bb47531cd06"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/lugares/adulam/index.html",
+      "sha": "35d5ae73612ea194d91902372f66f722ae216dbe"
+    },
+    {
+      "path": "docs/apendices/lugares/enaim/index.html",
+      "sha": "a41300c0f13efce28a8953d8ea5d171416af18c1"
+    },
+    {
+      "path": "docs/apendices/lugares/quezib/index.html",
+      "sha": "477f8ace68ef68aa27c0fa15ea1404dee9d4a7ed"
+    },
+    {
+      "path": "docs/apendices/lugares/timnat/index.html",
+      "sha": "22d402889db3edab2c681ac3a8537eb5f2e38a6c"
+    },
+    {
+      "path": "docs/apendices/lugares/belen/index.html",
+      "sha": "2b860fded3a174c770435a56ed65d3b5facb8d8a"
+    },
+    {
+      "path": "docs/apendices/lugares/migdal-eder/index.html",
+      "sha": "9a6ea010f867c78c57f26e56acdc9ed463584854"
+    },
+    {
+      "path": "docs/apendices/onomastico/hira/index.html",
+      "sha": "d02e888d960a2706239d2ee1603eeaba788d1101"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "JSON consultados directamente",
+      "localizador": "pasajes indicados"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "registros, menciones y mapas"
+    },
+    "Plan": {
+      "autor": "BIBLILU, RL-03a",
+      "url": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "RL-03g.1"
+    },
+    "JerAd": {
+      "autor": "Jericke, D. (2018). Adullam. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=3",
+      "acceso": "HTML consultado",
+      "localizador": "Descripción, ll. 34–36; referencias bíblicas"
+    },
+    "JerEn": {
+      "autor": "Jericke, D. Enajim. Ortsangaben der Bibel.",
+      "url": "https://odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=32",
+      "acceso": "HTML consultado",
+      "localizador": "Descripción, ll. 34–37; fecha editorial pendiente RL-05"
+    },
+    "JerTim": {
+      "autor": "Jericke, D. Timna, Bergland. Ortsangaben der Bibel.",
+      "url": "https://odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=118",
+      "acceso": "HTML consultado",
+      "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05"
+    },
+    "JerEf": {
+      "autor": "Jericke, D. (2016; actualización 2021). Efrata. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=28",
+      "acceso": "HTML consultado",
+      "localizador": "Descripción, ll. 42–46 y geografía"
+    },
+    "JerMig": {
+      "autor": "Jericke, D. (2017). Migdal-Eder. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=79",
+      "acceso": "HTML consultado",
+      "localizador": "Descripción, ll. 38–44"
+    },
+    "HALOT": {
+      "autor": "Koehler, L., Baumgartner, W., & Stamm, J. J. (1994–2000). The Hebrew and Aramaic Lexicon of the Old Testament, entrada עֲדֻלָּם.",
+      "url": "bibliografía heredada de ficha Adulam; https://brill.com/display/title/6093",
+      "acceso": "cita heredada y resultado indexado de entrada lexicográfica; no se ha consultado el volumen íntegro",
+      "localizador": "hipótesis edēlu; RL-05 verificar edición y página"
+    },
+    "AdLex": {
+      "autor": "Brown, Driver y Briggs (1906), entrada H5725.",
+      "url": "https://www.blueletterbible.org/lexicon/h5725/esv/wlc/0-2/",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "topónimo y gentilicio"
+    },
+    "EnLex": {
+      "autor": "Strong, J. (1890), entrada H5879.",
+      "url": "https://www.blueletterbible.org/lexicon/h5879/esv/wlc/0-3/",
+      "acceso": "extracto indexado",
+      "localizador": "dual y acepciones ojo/manantial"
+    },
+    "Adelman": {
+      "autor": "Adelman, R. (2012). Seduction and Recognition in the Story of Judah and Tamar and the Book of Ruth. Nashim, 23, 87–109.",
+      "url": "https://www.academia.edu/12425175/_Seduction_and_Recognition_in_the_Story_of_Judah_and_Tamar_and_the_Book_of_Ruth_in_Nashim_Vol_23_2012_87_109",
+      "acceso": "extracto indexado de separata",
+      "localizador": "interpretación de petaḥ ʿênayim y reconocimiento"
+    },
+    "Elitzur": {
+      "autor": "Elitzur, Y. (2014). Vayeshev: He Was At Chezib When She Bore Him. Torat Har Etzion.",
+      "url": "https://www.etzion.org.il/en/tanakh/studies-tanakh/core-studies-tanakh/vayeshev-%E2%80%9Che-was-chezib-when-she-bore-him%E2%80%9D",
+      "acceso": "HTML leído",
+      "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004"
+    },
+    "Elitzur2004": {
+      "autor": "Elitzur, Y. (2004). Ancient Place Names in the Holy Land: Preservation and History.",
+      "url": "https://www.eisenbrauns.org/books/titles/978-1-57506-071-2.html",
+      "acceso": "referencia heredada; no consultado íntegramente en este lote",
+      "localizador": "cotejo RL-05"
+    },
+    "Gass": {
+      "autor": "Gass, E. Elah Valley: Archaeological Survey. German Society for the Exploration of Palestine.",
+      "url": "https://www.palaestina-verein.de/wp/wordpress/?lang=en&portfolio=terebinthental-archaeologischer-survey",
+      "acceso": "HTML leído",
+      "localizador": "ll. 9–14, identificación y cerámica"
+    },
+    "ZissuGass": {
+      "autor": "Zissu, B., & Gass, E. (2012). The Identification of Biblical Achzib at Khirbet 'Ēn el-Kizbe in the Judean Shephelah, and the Origins of Shimon bar Kokhba. En Go Out and Study the Land, pp. 379–428.",
+      "url": "https://cris.iucc.ac.il/en/publications/the-identification-of-biblical-achzib-at-khirbet-%C4%93n-el-kizbe-in-t/",
+      "acceso": "ficha bibliográfica indexada; resultados de prospección en Gass",
+      "localizador": "identificación propuesta"
+    },
+    "Leuchter": {
+      "autor": "Leuchter, M. Genesis 38 in Social and Historical Perspective.",
+      "url": "https://www.academia.edu/44719001/Genesis_38_in_Social_and_Historical_Perspective",
+      "acceso": "extracto indexado y referencia heredada 2013; año y paginación por verificar RL-05",
+      "localizador": "contexto de ciudades; no se adopta datación compositiva"
+    },
+    "QezLex": {
+      "autor": "Strong, J. (1890), entrada H3580.",
+      "url": "https://biblehub.com/hebrew/3580.htm",
+      "acceso": "extracto indexado",
+      "localizador": "raíz kzb"
+    },
+    "TimLex": {
+      "autor": "Brown, Driver y Briggs (1906), entrada H8553.",
+      "url": "https://biblehub.com/bdb/8553.htm",
+      "acceso": "extracto indexado",
+      "localizador": "forma base, direccional, porción y homónimos"
+    },
+    "Leonard": {
+      "autor": "Leonard-Fleckman, M. (2024). Women as Landscapes. En Scribal Representations and Social Landscapes of the Iron Age Shephelah, pp. 101–129. Oxford University Press.",
+      "url": "https://doi.org/10.1093/9780197652992.003.0005",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Timnat de Génesis y de Sansón: relación discutida"
+    },
+    "Naaman": {
+      "autor": "Na'aman, N. (2014). The Settlement of the Ephrathites in Bethlehem and the Location of Rachel's Tomb. Revue Biblique 121(4), 516–529.",
+      "url": "https://cris.tau.ac.il/en/publications/the-settlement-of-the-ephrathites-in-bethlehem-and-the-location-o/",
+      "acceso": "resumen institucional leído",
+      "localizador": "dos tradiciones de ubicación y propuesta de migración"
+    },
+    "Nigro": {
+      "autor": "Nigro, L., Montanari, D., Ghayyada, M., & Yasine, J. (2018). Protecting and rehabilitating the archaeology of Bethlehem. Antiquity 92(365), e5.",
+      "url": "https://doi.org/10.15184/aqy.2018.219",
+      "acceso": "texto HTML y resumen consultados",
+      "localizador": "necrópolis del Bronce y Hierro, Khalet al-Jam'a y cronología"
+    },
+    "Nigro2019": {
+      "autor": "Nigro, L., Montanari, D., Cecconi, G., Ghayyada, M., & Yasine, J. (2019). Khalet al-Jam'a. A Bronze and Iron Ages necropolis near Bethlehem (Palestine): results of the 2019 archaeological excavations.",
+      "url": "https://iris.uniroma1.it/handle/11573/1355822",
+      "acceso": "resumen institucional indexado",
+      "localizador": "tumba A7, reutilización en Bronce y Hierro"
+    },
+    "UNESCO": {
+      "autor": "UNESCO. Birthplace of Jesus: Church of the Nativity and the Pilgrimage Route, Bethlehem.",
+      "url": "https://whc.unesco.org/en/list/1433/",
+      "acceso": "extracto institucional consultado",
+      "localizador": "basílica 339 y reconstrucción siglo VI; tradición cristiana"
+    },
+    "BelLex": {
+      "autor": "Brown, Driver y Briggs (1906), entrada H1035.",
+      "url": "https://biblehub.com/nasec/hebrew/1035.htm",
+      "acceso": "extracto indexado",
+      "localizador": "nombre casa de pan/alimento y distinción geográfica"
+    },
+    "EfLex": {
+      "autor": "Strong, J. (1890), H672.",
+      "url": "https://app.re-bible.org/en/word/H672",
+      "acceso": "extracto indexado",
+      "localizador": "Efrat/Efrata, asociación con fructificar"
+    },
+    "BelBible": {
+      "autor": "Bible Gateway. Rut 1:2; 4:11; Miq 5:2; Mt 2:6.",
+      "url": "https://www.biblegateway.com/passage/?search=Ruth+1%3A2%2CRuth+4%3A11%2CMicah+5%3A2%2CMatthew+2%3A6&version=NKJV",
+      "acceso": "extractos textuales consultados",
+      "localizador": "referencias posteriores"
+    },
+    "NatBible": {
+      "autor": "Bible Gateway. Miq 5:2; Mt 2:1–6; Lc 2:4–7.",
+      "url": "https://www.biblegateway.com/passage/?search=Micah+5%3A2%2C+Matthew+2%3A1-6%2C+Luke+2%3A4-7&version=NIV",
+      "acceso": "extractos textuales consultados",
+      "localizador": "nacimiento de Jesús"
+    },
+    "MigLex": {
+      "autor": "Strong, J. (1890), entrada H4029.",
+      "url": "https://biblehub.com/hebrew/4029.htm",
+      "acceso": "extracto indexado",
+      "localizador": "compuesto migdal y ʿeder"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/adulam",
+      "titulo": "Adulam",
+      "propuesta": "RL-03g.1a",
+      "nivel": "medio-breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "עֲדֻלָּם",
+      "transliteracion": "ʿăḏullām",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada como ciudad antigua",
+      "certeza_ubicacion": "probable, identificación ampliamente aceptada",
+      "precision_geometrica_provisional": "yacimiento candidato",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua localidad de la Sefelá de Judá, región de colinas situada entre la llanura costera y las montañas centrales. En Génesis se vincula a Hira, amigo de Judá, y a los acontecimientos de la historia de Judá y Tamar. Posteriormente aparece asociada a David y al reino de Judá."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Judá se alejó de sus hermanos y se estableció cerca de Hira, un hombre de Adulam. Allí conoció a la hija del cananeo Súa, con quien tuvo tres hijos: Er, Onán y Sela. Después de la muerte de su esposa, Hira acompañó a Judá en su viaje hacia Timnat y se encargó de llevar el cabrito con el que Judá pretendía recuperar los objetos entregados a Tamar (Gn 38:1–5,12,20–23).",
+            "Josué 12:15 menciona al rey de Adulam entre los soberanos derrotados por Israel, y Josué 15:35 incluye la ciudad en la heredad de Judá. En 1 Samuel 22:1, David se refugia en la cueva de Adulam, donde se reúnen con él sus familiares y otras personas. La ciudad vuelve a aparecer entre las fortificadas por Roboam (2 Cr 11:7) y en el lamento de Miqueas por las localidades de la Sefelá (Miq 1:15)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La identificación más aceptada sitúa Adulam en Khirbet esh-Sheikh Madhkur, aproximadamente cinco kilómetros al sudeste de Soco, en el sector oriental de la Sefelá. Las ruinas vecinas de Khirbet ʿId el-Ma conservan parcialmente el antiguo nombre. Los valles encajados y las cavidades naturales son características del paisaje de esta región."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Los materiales recogidos en superficie en Khirbet esh-Sheikh Madhkur indican ocupación durante la Edad del Hierro II, período al que corresponden varios de los testimonios bíblicos sobre la ciudad y el reino de Judá. El estudio de su situación y de los topónimos conservados ha sido especialmente importante para la identificación del asentamiento."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʿăḏullām (עֲדֻלָּם) se ha relacionado con el verbo acadio edēlu, cerrar, del que procedería una interpretación como recinto cerrado o lugar resguardado. Esta propuesta, recogida en el léxico de Koehler, Baumgartner y Stamm, es incierta. El gentilicio adullamí designa a los habitantes de la localidad."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 38:1",
+          "Gn 38:12"
+        ],
+        "apoyo": [
+          "Gn 38:1–5,12,20–23",
+          "Jos 12:15; 15:35",
+          "1 S 22:1–2",
+          "2 Cr 11:7",
+          "Miq 1:15"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/enaim",
+        "lugares/timnat",
+        "lugares/quezib",
+        "lugares/hebron",
+        "lugares/canaan",
+        "onomastico/hira"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerAd",
+        "AdLex",
+        "HALOT",
+        "RL02",
+        "Plan"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/adulam-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua localidad de la Sefelá de Judá, región de colinas situada entre la llanura costera y las montañas centrales. En Génesis se vincula a Hira, amigo de Judá, y a los acontecimientos de la historia de Judá y Tamar. Posteriormente aparece asociada a David y al reino de Judá.",
+          "referencias": "Gn 38:1,12; 1 S 22:1",
+          "fuentes": [
+            "BES",
+            "JerAd"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Judá se alejó de sus hermanos y se estableció cerca de Hira, un hombre de Adulam. Allí conoció a la hija del cananeo Súa, con quien tuvo tres hijos: Er, Onán y Sela. Después de la muerte de su esposa, Hira acompañó a Judá en su viaje hacia Timnat y se encargó de llevar el cabrito con el que Judá pretendía recuperar los objetos entregados a Tamar (Gn 38:1–5,12,20–23).",
+          "referencias": "Gn 38:1–5,12,20–23",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Josué 12:15 menciona al rey de Adulam entre los soberanos derrotados por Israel, y Josué 15:35 incluye la ciudad en la heredad de Judá. En 1 Samuel 22:1, David se refugia en la cueva de Adulam, donde se reúnen con él sus familiares y otras personas. La ciudad vuelve a aparecer entre las fortificadas por Roboam (2 Cr 11:7) y en el lamento de Miqueas por las localidades de la Sefelá (Miq 1:15).",
+          "referencias": "Jos 12:15; 15:35; 1 S 22:1–2; 2 Cr 11:7; Miq 1:15",
+          "fuentes": [
+            "JerAd",
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "AdLex",
+              "localizador": "topónimo y gentilicio",
+              "acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación más aceptada sitúa Adulam en Khirbet esh-Sheikh Madhkur, aproximadamente cinco kilómetros al sudeste de Soco, en el sector oriental de la Sefelá. Las ruinas vecinas de Khirbet ʿId el-Ma conservan parcialmente el antiguo nombre. Los valles encajados y las cavidades naturales son características del paisaje de esta región.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "JerAd"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Los materiales recogidos en superficie en Khirbet esh-Sheikh Madhkur indican ocupación durante la Edad del Hierro II, período al que corresponden varios de los testimonios bíblicos sobre la ciudad y el reino de Judá. El estudio de su situación y de los topónimos conservados ha sido especialmente importante para la identificación del asentamiento.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "JerAd"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-R6",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʿăḏullām (עֲדֻלָּם) se ha relacionado con el verbo acadio edēlu, cerrar, del que procedería una interpretación como recinto cerrado o lugar resguardado. Esta propuesta, recogida en el léxico de Koehler, Baumgartner y Stamm, es incierta. El gentilicio adullamí designa a los habitantes de la localidad.",
+          "referencias": "Gn 38:1,12; contexto lingüístico",
+          "fuentes": [
+            "HALOT",
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HALOT",
+              "localizador": "hipótesis edēlu; RL-05 verificar edición y página",
+              "acceso": "cita heredada y resultado indexado de entrada lexicográfica; no se ha consultado el volumen íntegro"
+            },
+            {
+              "fuente": "AdLex",
+              "localizador": "topónimo y gentilicio",
+              "acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/adulam-A1",
+          "texto": "Conservar asentamiento e identificación ampliamente aceptada con Khirbet esh-Sheikh Madhkur; diferenciar ruinas vecinas y cueva.",
+          "fuentes": [
+            "JerAd"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-A2",
+          "texto": "Mantener dos menciones y ausencia de mapa propio; no convertir el enlace P5 en asociación.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Plan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "RL-03g.1",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-A3",
+          "texto": "Incorporar historia posterior y hallazgos de superficie del Hierro II, no asignar datación patriarcal al yacimiento.",
+          "fuentes": [
+            "JerAd",
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerAd",
+              "localizador": "Descripción, ll. 34–36; referencias bíblicas",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "AdLex",
+              "localizador": "topónimo y gentilicio",
+              "acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/adulam-A4",
+          "texto": "Preservar hipótesis edēlu de HALOT como discutida; cotejar edición y página.",
+          "fuentes": [
+            "HALOT",
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HALOT",
+              "localizador": "hipótesis edēlu; RL-05 verificar edición y página",
+              "acceso": "cita heredada y resultado indexado de entrada lexicográfica; no se ha consultado el volumen íntegro"
+            },
+            {
+              "fuente": "AdLex",
+              "localizador": "topónimo y gentilicio",
+              "acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "La identificación de la cueva concreta queda fuera de esta ficha. HALOT consultado solo mediante extracto indexado y cita heredada, verificación RL-05.",
+      "palabras": 341,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 38:1",
+          "Gn 38:12"
+        ],
+        "plan": [
+          "Gn 38:1",
+          "Gn 38:12"
+        ],
+        "html_sha": "35d5ae73612ea194d91902372f66f722ae216dbe"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Koehler, L., Baumgartner, W., & Stamm, J. J. (1994–2000)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-koehler-l-baumgartner-1994-45\">Koehler, L., Baumgartner, W., &amp; Stamm, J. J. (1994–2000)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Hira",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/onomastico/hira/index.html\">Hira</a></li></ul>"
+          ]
+        }
+      ]
+    },
+    {
+      "id_ficha": "lugares/enaim",
+      "titulo": "Enaim",
+      "propuesta": "RL-03g.1b",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "עֵינַיִם",
+      "transliteracion": "ʿênayim",
+      "tipo": "referente_o_tipo_discutido",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "regional Sefelá/montañas de Judá; punto desconocido",
+      "precision_geometrica_provisional": "sin punto propio",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Paraje o población situado junto al camino hacia Timnat, donde Tamar se sentó cubierta con un velo para encontrarse con Judá. Su ubicación exacta es incierta."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Al saber que Judá se dirigía a Timnat para la esquila de sus ovejas, Tamar dejó sus vestidos de viuda y se sentó cerca de Enaim. Judá no la reconoció y le entregó como garantía su sello, el cordón y el bastón. Posteriormente, cuando Hira volvió para entregar el cabrito prometido, preguntó por la mujer a los hombres del lugar, que negaron haberla visto allí como prostituta (Gn 38:14–23)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El relato vincula Enaim con los desplazamientos entre Adulam y Timnat. Se ha propuesto identificarla con Enam, incluida en la lista de ciudades de la Sefelá de Josué 15:34. Las diferencias entre las formas hebreas y griegas de ambos nombres hacen discutida esta identificación. La Vulgata interpreta la expresión de Génesis 38:14 como una bifurcación del camino, en lugar de conservar un nombre propio."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʿênayim (עֵינַיִם) es una forma dual de ʿayin, ojo o manantial, y puede interpretarse como dos manantiales. Rachel Adelman señala que la expresión petaḥ ʿênayim, entrada de Enaim, permite también una lectura relacionada con la apertura de los ojos, en contraste con el hecho de que Judá no reconoció a Tamar."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 38:14",
+          "Gn 38:21"
+        ],
+        "apoyo": [
+          "Gn 38:14–23",
+          "Jos 15:34 (posible relación)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/adulam",
+        "lugares/timnat",
+        "lugares/quezib"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerEn",
+        "EnLex",
+        "Adelman",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/enaim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Paraje o población situado junto al camino hacia Timnat, donde Tamar se sentó cubierta con un velo para encontrarse con Judá. Su ubicación exacta es incierta.",
+          "referencias": "Gn 38:14,21",
+          "fuentes": [
+            "BES",
+            "JerEn"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerEn",
+              "localizador": "Descripción, ll. 34–37; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enaim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Al saber que Judá se dirigía a Timnat para la esquila de sus ovejas, Tamar dejó sus vestidos de viuda y se sentó cerca de Enaim. Judá no la reconoció y le entregó como garantía su sello, el cordón y el bastón. Posteriormente, cuando Hira volvió para entregar el cabrito prometido, preguntó por la mujer a los hombres del lugar, que negaron haberla visto allí como prostituta (Gn 38:14–23).",
+          "referencias": "Gn 38:14–23",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enaim-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "El relato vincula Enaim con los desplazamientos entre Adulam y Timnat. Se ha propuesto identificarla con Enam, incluida en la lista de ciudades de la Sefelá de Josué 15:34. Las diferencias entre las formas hebreas y griegas de ambos nombres hacen discutida esta identificación. La Vulgata interpreta la expresión de Génesis 38:14 como una bifurcación del camino, en lugar de conservar un nombre propio.",
+          "referencias": "Gn 38:14,21; Jos 15:34",
+          "fuentes": [
+            "JerEn"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEn",
+              "localizador": "Descripción, ll. 34–37; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enaim-R4",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ʿênayim (עֵינַיִם) es una forma dual de ʿayin, ojo o manantial, y puede interpretarse como dos manantiales. Rachel Adelman señala que la expresión petaḥ ʿênayim, entrada de Enaim, permite también una lectura relacionada con la apertura de los ojos, en contraste con el hecho de que Judá no reconoció a Tamar.",
+          "referencias": "Gn 38:14; contexto lingüístico",
+          "fuentes": [
+            "EnLex",
+            "Adelman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EnLex",
+              "localizador": "dual y acepciones ojo/manantial",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Adelman",
+              "localizador": "interpretación de petaḥ ʿênayim y reconocimiento",
+              "acceso": "extracto indexado de separata"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/enaim-A1",
+          "texto": "Conservar tipo discutido, distinguir posible Enam de Jos 15:34 y traducción no toponímica.",
+          "fuentes": [
+            "JerEn"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEn",
+              "localizador": "Descripción, ll. 34–37; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enaim-A2",
+          "texto": "Mantener dos menciones BES y ausencia de punto.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enaim-A3",
+          "texto": "Conservar etimología dual y lectura literaria atribuida a Adelman.",
+          "fuentes": [
+            "EnLex",
+            "Adelman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EnLex",
+              "localizador": "dual y acepciones ojo/manantial",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Adelman",
+              "localizador": "interpretación de petaḥ ʿênayim y reconocimiento",
+              "acceso": "extracto indexado de separata"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No fusionar con Enam ni crear coordenada. Verificar artículo de Adelman íntegro RL-05.",
+      "palabras": 213,
+      "base_RL02": {
+        "tipo": "referente_o_tipo_discutido",
+        "menciones": [
+          "Gn 38:14",
+          "Gn 38:21"
+        ],
+        "plan": [
+          "Gn 38:14",
+          "Gn 38:21"
+        ],
+        "html_sha": "a41300c0f13efce28a8953d8ea5d171416af18c1"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Adelman, R. (2012) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-adelman-2012-seduction\">Adelman, R. (2012)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/quezib",
+      "titulo": "Quezib",
+      "propuesta": "RL-03g.1c",
+      "nivel": "medio-breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "כְּזִיב",
+      "transliteracion": "kəzîḇ",
+      "tipo": "asentamiento",
+      "certeza_identidad": "probable como localidad de Judá",
+      "certeza_ubicacion": "regional probable; Khirbet ʿEn el-Kizbe candidato",
+      "precision_geometrica_provisional": "sin punto principal",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Localidad de la Sefelá de Judá mencionada en Génesis con motivo del nacimiento de Sela, el tercer hijo de Judá. Se ha relacionado con la Aczib de los libros de Josué y Miqueas."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 38:5 indica que Judá estaba en Quezib cuando su esposa dio a luz a Sela. La localidad forma parte del marco geográfico de la historia de Judá y Tamar, junto con Adulam, Enaim y Timnat. Primera de Crónicas 4:21–22 menciona a los descendientes de Sela y a unos hombres vinculados a Cozeba, nombre que se ha relacionado con Quezib."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La identificación habitual vincula Quezib con la Aczib de Judá, incluida entre las ciudades de la Sefelá (Jos 15:44) y mencionada en Miqueas 1:14. Debe distinguirse de la Aczib de la costa septentrional (Jos 19:29). Eusebio situaba las ruinas de la localidad de Judá en las proximidades de Adulam.",
+            "Entre los emplazamientos propuestos destaca Khirbet ʿEn el-Kizbe, junto a un manantial en las laderas que dominan el valle de Elá. La conservación del nombre y la posición respecto de las vías antiguas apoyan esta propuesta, desarrollada por Boaz Zissu y Erasmus Gass. La identificación exacta sigue siendo discutida."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La prospección de Khirbet ʿEn el-Kizbe documentó materiales cerámicos de la Edad del Hierro II, entre ellos un asa de jarra con sello lmlk, y restos de períodos persa, helenístico y romano. El yacimiento ofrece información sobre la ocupación de esta zona de la Sefelá y su relación con las rutas del valle."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo kəzîḇ (כְּזִיב) se relaciona con la raíz k-z-b, asociada al engaño o a la decepción. Esta raíz se emplea también para una corriente que deja de proporcionar agua. Yoel Elitzur recoge interpretaciones antiguas que explotan ese sentido en el contexto del nacimiento de Sela. Es posible que el nombre contenga un juego literario, además de su función geográfica."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 38:5"
+        ],
+        "apoyo": [
+          "Gn 38:5",
+          "Jos 15:44; 19:29 (distinción)",
+          "Miq 1:14",
+          "1 Cr 4:21–22"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/adulam",
+        "lugares/enaim",
+        "lugares/timnat",
+        "lugares/canaan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Elitzur",
+        "Gass",
+        "ZissuGass",
+        "QezLex",
+        "RL02",
+        "Elitzur2004",
+        "Leuchter"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/quezib-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Localidad de la Sefelá de Judá mencionada en Génesis con motivo del nacimiento de Sela, el tercer hijo de Judá. Se ha relacionado con la Aczib de los libros de Josué y Miqueas.",
+          "referencias": "Gn 38:5; Jos 15:44; Miq 1:14",
+          "fuentes": [
+            "BES",
+            "Elitzur"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 38:5 indica que Judá estaba en Quezib cuando su esposa dio a luz a Sela. La localidad forma parte del marco geográfico de la historia de Judá y Tamar, junto con Adulam, Enaim y Timnat. Primera de Crónicas 4:21–22 menciona a los descendientes de Sela y a unos hombres vinculados a Cozeba, nombre que se ha relacionado con Quezib.",
+          "referencias": "Gn 38:5; 1 Cr 4:21–22",
+          "fuentes": [
+            "BES",
+            "Elitzur"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación habitual vincula Quezib con la Aczib de Judá, incluida entre las ciudades de la Sefelá (Jos 15:44) y mencionada en Miqueas 1:14. Debe distinguirse de la Aczib de la costa septentrional (Jos 19:29). Eusebio situaba las ruinas de la localidad de Judá en las proximidades de Adulam.",
+          "referencias": "Jos 15:44; 19:29; Miq 1:14",
+          "fuentes": [
+            "Elitzur"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Entre los emplazamientos propuestos destaca Khirbet ʿEn el-Kizbe, junto a un manantial en las laderas que dominan el valle de Elá. La conservación del nombre y la posición respecto de las vías antiguas apoyan esta propuesta, desarrollada por Boaz Zissu y Erasmus Gass. La identificación exacta sigue siendo discutida.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Gass",
+            "ZissuGass"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gass",
+              "localizador": "ll. 9–14, identificación y cerámica",
+              "acceso": "HTML leído"
+            },
+            {
+              "fuente": "ZissuGass",
+              "localizador": "identificación propuesta",
+              "acceso": "ficha bibliográfica indexada; resultados de prospección en Gass"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "La prospección de Khirbet ʿEn el-Kizbe documentó materiales cerámicos de la Edad del Hierro II, entre ellos un asa de jarra con sello lmlk, y restos de períodos persa, helenístico y romano. El yacimiento ofrece información sobre la ocupación de esta zona de la Sefelá y su relación con las rutas del valle.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Gass"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gass",
+              "localizador": "ll. 9–14, identificación y cerámica",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo kəzîḇ (כְּזִיב) se relaciona con la raíz k-z-b, asociada al engaño o a la decepción. Esta raíz se emplea también para una corriente que deja de proporcionar agua. Yoel Elitzur recoge interpretaciones antiguas que explotan ese sentido en el contexto del nacimiento de Sela. Es posible que el nombre contenga un juego literario, además de su función geográfica.",
+          "referencias": "Gn 38:5; contexto lingüístico",
+          "fuentes": [
+            "QezLex",
+            "Elitzur"
+          ],
+          "localizadores": [
+            {
+              "fuente": "QezLex",
+              "localizador": "raíz kzb",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/quezib-A1",
+          "texto": "Conservar asentamiento; Aczib de Judá y Cozeba como identificaciones relacionadas, no equivalencia segura con yacimiento.",
+          "fuentes": [
+            "Elitzur",
+            "Gass",
+            "ZissuGass"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            },
+            {
+              "fuente": "Gass",
+              "localizador": "ll. 9–14, identificación y cerámica",
+              "acceso": "HTML leído"
+            },
+            {
+              "fuente": "ZissuGass",
+              "localizador": "identificación propuesta",
+              "acceso": "ficha bibliográfica indexada; resultados de prospección en Gass"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-A2",
+          "texto": "Distinguir Aczib septentrional; mantener mención única y mapa ninguno.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Elitzur"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-A3",
+          "texto": "Añadir resultados de prospección de Khirbet ʿEn el-Kizbe sin atribuirlos al nacimiento de Sela.",
+          "fuentes": [
+            "Gass"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gass",
+              "localizador": "ll. 9–14, identificación y cerámica",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/quezib-A4",
+          "texto": "Preservar raíz kzb y referencia heredada Elitzur/Leuchter; no afirmar interpretación literaria definitiva.",
+          "fuentes": [
+            "QezLex",
+            "Elitzur",
+            "Elitzur2004",
+            "Leuchter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "QezLex",
+              "localizador": "raíz kzb",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "ll. 19–37, ubicación y etimología; no sustituye cotejo de libro 2004",
+              "acceso": "HTML leído"
+            },
+            {
+              "fuente": "Elitzur2004",
+              "localizador": "cotejo RL-05",
+              "acceso": "referencia heredada; no consultado íntegramente en este lote"
+            },
+            {
+              "fuente": "Leuchter",
+              "localizador": "contexto de ciudades; no se adopta datación compositiva",
+              "acceso": "extracto indexado y referencia heredada 2013; año y paginación por verificar RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No presentar Tell el-Beida como opción descartada: la ficha previa la recoge, pero no se ha verificado aquí esa atribución precisa. Mantener como alternativa interna pendiente RL-05. Bibliografía heredada de Elitzur (2004) y Leuchter (2013) conservada para cotejo.",
+      "palabras": 305,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 38:5"
+        ],
+        "plan": [
+          "Gn 38:5"
+        ],
+        "html_sha": "477f8ace68ef68aa27c0fa15ea1404dee9d4a7ed"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Elitzur, Y. (2004) Leuchter, M. (2013)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-elitzur-2004-place-names\">Elitzur, Y. (2004)</a></li><li><a href=\"../../../bibliografia/index.html#bib-leuchter-2013-genesis-38\">Leuchter, M. (2013)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/timnat",
+      "titulo": "Timnat",
+      "propuesta": "RL-03g.1d",
+      "nivel": "medio-breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "תִּמְנָה",
+      "transliteracion": "timnāh",
+      "formas_adicionales": [
+        {
+          "original": "תִּמְנָתָה",
+          "transliteracion": "timnāṯāh",
+          "tipo": "direccional"
+        }
+      ],
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada como referente narrativo",
+      "certeza_ubicacion": "discutida entre emplazamientos de Judá y Sefelá",
+      "precision_geometrica_provisional": "sin punto principal",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Localidad de Canaán vinculada al viaje de Judá para la esquila de sus ovejas. El encuentro de Judá y Tamar narrado en Génesis tuvo lugar en el camino hacia Timnat, cerca de Enaim. Su emplazamiento exacto es discutido."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de guardar duelo por la muerte de su esposa, Judá se dirigió a Timnat con su amigo Hira de Adulam, donde estaban esquilando sus ovejas. Al conocer la noticia, Tamar, que esperaba que Judá cumpliera su compromiso de darle a Sela como esposo, se sentó junto al camino cerca de Enaim. El episodio se desarrolla en ese entorno rural (Gn 38:11–18).",
+            "El nombre Timnat aparece en otros pasajes bíblicos. Josué 15:57 menciona una localidad en las montañas de Judá, mientras que Josué 15:10 y 19:43 sitúan otra en el sector occidental. Esta última se asocia habitualmente con la Timnat del relato de Sansón (Jue 14)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Una de las principales propuestas identifica la Timnat de Génesis con Khirbet et-Tebbane, al noreste de Adulam, donde se conserva un nombre semejante y se han encontrado restos de la Edad del Hierro. La situación de otras localidades enumeradas junto a Timnat en Josué 15:55–57 ha motivado también la propuesta de Khirbet Ras et-Tawil, al noreste de Hebrón.",
+            "Otra hipótesis relaciona el lugar con Tel Batash, en el valle del Sorec, habitualmente identificado con la Timnat de Sansón. La conexión entre ambas Timnat permanece abierta en la investigación. Se distingue asimismo del lugar de sepultura de Josué, Timnat-sera o Timnat-heres, y del nombre personal Timna de Génesis 36."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo timnāh (תִּמְנָה) se relaciona habitualmente con la raíz m-n-h, contar o asignar, y se interpreta como porción o territorio adjudicado. En Génesis 38:12–14 aparece la forma direccional timnāṯāh, hacia Timnat."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 38:14"
+        ],
+        "apoyo": [
+          "Gn 38:11–18",
+          "Jos 15:10,55–57; 19:43,50; 24:30",
+          "Jue 2:9; 14",
+          "Gn 36 (distinción)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/adulam",
+        "lugares/enaim",
+        "lugares/quezib",
+        "lugares/hebron",
+        "lugares/canaan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerTim",
+        "TimLex",
+        "Leonard",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/timnat-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Localidad de Canaán vinculada al viaje de Judá para la esquila de sus ovejas. El encuentro de Judá y Tamar narrado en Génesis tuvo lugar en el camino hacia Timnat, cerca de Enaim. Su emplazamiento exacto es discutido.",
+          "referencias": "Gn 38:12–14",
+          "fuentes": [
+            "BES",
+            "JerTim"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de guardar duelo por la muerte de su esposa, Judá se dirigió a Timnat con su amigo Hira de Adulam, donde estaban esquilando sus ovejas. Al conocer la noticia, Tamar, que esperaba que Judá cumpliera su compromiso de darle a Sela como esposo, se sentó junto al camino cerca de Enaim. El episodio se desarrolla en ese entorno rural (Gn 38:11–18).",
+          "referencias": "Gn 38:11–18",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "El nombre Timnat aparece en otros pasajes bíblicos. Josué 15:57 menciona una localidad en las montañas de Judá, mientras que Josué 15:10 y 19:43 sitúan otra en el sector occidental. Esta última se asocia habitualmente con la Timnat del relato de Sansón (Jue 14).",
+          "referencias": "Jos 15:10,57; 19:43; Jue 14",
+          "fuentes": [
+            "JerTim",
+            "TimLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "TimLex",
+              "localizador": "forma base, direccional, porción y homónimos",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una de las principales propuestas identifica la Timnat de Génesis con Khirbet et-Tebbane, al noreste de Adulam, donde se conserva un nombre semejante y se han encontrado restos de la Edad del Hierro. La situación de otras localidades enumeradas junto a Timnat en Josué 15:55–57 ha motivado también la propuesta de Khirbet Ras et-Tawil, al noreste de Hebrón.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "JerTim"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otra hipótesis relaciona el lugar con Tel Batash, en el valle del Sorec, habitualmente identificado con la Timnat de Sansón. La conexión entre ambas Timnat permanece abierta en la investigación. Se distingue asimismo del lugar de sepultura de Josué, Timnat-sera o Timnat-heres, y del nombre personal Timna de Génesis 36.",
+          "referencias": "Jos 19:50; 24:30; Jue 2:9; Gn 36",
+          "fuentes": [
+            "JerTim",
+            "Leonard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Leonard",
+              "localizador": "Timnat de Génesis y de Sansón: relación discutida",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-R6",
+          "seccion": "Etimología",
+          "texto": "El hebreo timnāh (תִּמְנָה) se relaciona habitualmente con la raíz m-n-h, contar o asignar, y se interpreta como porción o territorio adjudicado. En Génesis 38:12–14 aparece la forma direccional timnāṯāh, hacia Timnat.",
+          "referencias": "Gn 38:12–14; contexto lingüístico",
+          "fuentes": [
+            "TimLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "TimLex",
+              "localizador": "forma base, direccional, porción y homónimos",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/timnat-A1",
+          "texto": "Mantener asentamiento y reconocer emplazamiento discutido; distinguir Timnat de montañas y Sefelá.",
+          "fuentes": [
+            "JerTim",
+            "Leonard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Leonard",
+              "localizador": "Timnat de Génesis y de Sansón: relación discutida",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-A2",
+          "texto": "Presentar Khirbet et-Tebbane, Ras et-Tawil y Tel Batash como hipótesis, no un punto confirmado.",
+          "fuentes": [
+            "JerTim"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-A3",
+          "texto": "Conservar tres menciones y ausencia de mapa; diferenciar antropónimo Timna y Timnat-sera.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "JerTim"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "JerTim",
+              "localizador": "Descripción, ll. 44–56; fecha editorial pendiente RL-05",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/timnat-A4",
+          "texto": "Mantener etimología y forma direccional.",
+          "fuentes": [
+            "TimLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "TimLex",
+              "localizador": "forma base, direccional, porción y homónimos",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No trasladar historia arqueológica de Tel Batash a la Timnat de Génesis como hecho; no asignar punto propio. RL-04 decidir representación contextual.",
+      "palabras": 284,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 38:14"
+        ],
+        "plan": [
+          "Gn 38:12",
+          "Gn 38:13",
+          "Gn 38:14"
+        ],
+        "html_sha": "22d402889db3edab2c681ac3a8537eb5f2e38a6c"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Jericke, D. (2016g) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-jericke-2016-timna-bergland-ortsangaben-der-bibel\">Jericke, D. (2016g)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/belen",
+      "titulo": "Belén (Efrata)",
+      "propuesta": "RL-03g.1e",
+      "nivel": "amplio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "בֵּית לֶחֶם",
+      "transliteracion": "bêṯ leḥem",
+      "formas_adicionales": [
+        {
+          "titulo": "Efrata",
+          "original": "אֶפְרָתָה",
+          "transliteracion": "ʾep̄rāṯāh"
+        }
+      ],
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada ciudad; Efrata equivalencia explícita en Gn",
+      "certeza_ubicacion": "confirmada ciudad; alcance histórico de Efrata y sepultura discutidos",
+      "precision_geometrica_provisional": "ciudad; sin punto separado para tumba",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua ciudad de las montañas de Judá, situada al sur de Jerusalén. Génesis la identifica con Efrata en el relato de la muerte de Raquel y del nacimiento de Benjamín. Posteriormente aparece como ciudad vinculada a Rut y al rey David y, en los evangelios de Mateo y Lucas, como lugar del nacimiento de Jesús."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Al salir de Betel rumbo a la región donde vivía Isaac, Jacob y su familia atravesaron el camino hacia Efrata. Cuando todavía faltaba cierta distancia, Raquel tuvo un parto difícil. Antes de morir llamó Benoni a su hijo, pero Jacob le dio el nombre de Benjamín. Raquel fue sepultada junto al camino y Jacob levantó un pilar sobre su tumba (Gn 35:16–20).",
+            "Génesis identifica expresamente Efrata con Belén en 35:19. Al final de su vida, Jacob recordó a José las circunstancias de la muerte y sepultura de su madre, repitiendo esta equivalencia (Gn 48:7). Después de la sepultura, la familia continuó el viaje más allá de Migdal-eder y llegó a Mamre, cerca de Hebrón (Gn 35:21,27).",
+            "El libro de Rut sitúa en Belén la familia de Elimelec y Noemí, que había emigrado a Moab a causa del hambre. Allí Noemí regresó acompañada por Rut, que se casó con Booz. La genealogía final del libro vincula a sus descendientes con David. Primera de Samuel 16 presenta a Belén como la localidad de Isaí, donde Samuel ungió a David.",
+            "Miqueas 5:2 (5:1 en la numeración hebrea) vincula a Belén Efrata con la venida de un gobernante de Israel. Mateo 2 relaciona esta profecía con el nacimiento de Jesús en Belén. Lucas 2:4–7 sitúa allí a José y María y narra el nacimiento del niño, al que María acostó en un pesebre."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Belén corresponde a la actual Bayt Laḥm, en Cisjordania, aproximadamente ocho kilómetros al sur de Jerusalén. Se asienta sobre las colinas calizas de la región montañosa, cerca de las vías que comunican Jerusalén con Hebrón. El relieve, los valles y las laderas aterrazadas caracterizan el paisaje de su entorno.",
+            "La identificación de Efrata con Belén está explícita en Génesis. Fuera de estos pasajes, se ha propuesto que Efrata fuera la denominación de una zona vinculada a los efrateos. Rut 1:2 presenta a una familia efratea originaria de Belén, mientras que otros textos utilizan este gentilicio en contextos relacionados con Efraín.",
+            "Respecto a la tumba de Raquel, 1 Samuel 10:2 la relaciona con el territorio de Benjamín y Jeremías 31:15 evoca el llanto de Raquel en Ramá. Nadav Na'aman propone que ambas tradiciones de localización, una al norte de Jerusalén y otra cerca de Belén, se relacionan con el desplazamiento de familias efraimitas hacia Judá. El monumento tradicional situado junto al camino entre Jerusalén y Belén pertenece a la tradición de identificación meridional."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Las excavaciones de rescate llevadas a cabo desde 2015 por la Universidad de Roma La Sapienza y las autoridades arqueológicas palestinas han revelado varias necrópolis en los alrededores de Belén. Entre ellas destacan Khalet al-Jam'a, Jebel Dhaher, Bardhaa y el-Atan. Sus sepulturas y ajuares documentan comunidades desde finales del tercer milenio a. C. y durante la Edad del Bronce Medio.",
+            "Algunas sepulturas fueron utilizadas de nuevo en períodos posteriores. En Khalet al-Jam'a, la excavación de la tumba A7 en 2019 documentó materiales de la Edad del Hierro junto a depósitos anteriores del Bronce. Estos hallazgos amplían el conocimiento de la población, la economía y las costumbres funerarias de la Belén anterior a la época clásica.",
+            "Durante la Antigüedad tardía, Belén adquirió especial relevancia como lugar de peregrinación cristiana. La basílica de la Natividad se terminó en el año 339 sobre la gruta venerada como lugar del nacimiento de Jesús. El edificio fue reconstruido en el siglo VI y conserva elementos de la primera basílica. La iglesia y el itinerario de peregrinación fueron inscritos en la Lista del Patrimonio Mundial en 2012."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Memoria y duelo.** En Génesis, Efrata queda vinculada al nacimiento de Benjamín y a la muerte de Raquel. El pilar levantado por Jacob perpetúa el recuerdo de su esposa. Jeremías 31:15 utiliza posteriormente la imagen de Raquel llorando por sus hijos.",
+            "**La ciudad de David y la esperanza mesiánica.** La genealogía de Rut y la historia de David relacionan Belén con la monarquía de Judá. La profecía de Miqueas y su recepción en Mateo presentan la localidad como lugar asociado a la esperanza de un gobernante de Israel. En la tradición cristiana, esta conexión alcanza especial importancia por los relatos del nacimiento de Jesús."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo bêṯ leḥem (בֵּית לֶחֶם) se entiende literalmente como casa del pan o del alimento, compuesto por la forma constructa de bayit, casa, y leḥem, pan o alimento. Efrata, ʾep̄rāṯāh (אֶפְרָתָה), presenta también la forma Efrat y se ha relacionado con la raíz p-r-h, fructificar, de donde deriva la interpretación tradicional de fecundidad. El sentido originario de esta última denominación es incierto."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 35:16",
+          "Gn 35:19",
+          "Gn 48:7"
+        ],
+        "apoyo": [
+          "Gn 35:16–21,27",
+          "Gn 48:7",
+          "Rut 1:1–2; 4:11–22",
+          "1 S 10:2; 16:1–13",
+          "1 R 11:26",
+          "Jer 31:15",
+          "Miq 5:2 (5:1 heb.)",
+          "Mt 2:1–6",
+          "Lc 2:4–7"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-25-1",
+            "escena": "35",
+            "rotulo": "Efrata / Belén",
+            "index": 2
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-25-1",
+            "escena": "35",
+            "rotulo": "Efrata / Belén",
+            "index": 2
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Belén",
+        "Efrata",
+        "Efratá"
+      ],
+      "relaciones_candidatas": [
+        "lugares/bet-el",
+        "lugares/migdal-eder",
+        "lugares/hebron",
+        "lugares/mamre",
+        "lugares/canaan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerEf",
+        "BelBible",
+        "NatBible",
+        "BelLex",
+        "Nigro",
+        "Naaman",
+        "Nigro2019",
+        "UNESCO",
+        "EfLex",
+        "RL02",
+        "Plan"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/belen-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua ciudad de las montañas de Judá, situada al sur de Jerusalén. Génesis la identifica con Efrata en el relato de la muerte de Raquel y del nacimiento de Benjamín. Posteriormente aparece como ciudad vinculada a Rut y al rey David y, en los evangelios de Mateo y Lucas, como lugar del nacimiento de Jesús.",
+          "referencias": "Gn 35:16–20; 48:7; Rut 1:2; Mt 2:1; Lc 2:4–7",
+          "fuentes": [
+            "BES",
+            "JerEf",
+            "BelBible",
+            "NatBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "BelBible",
+              "localizador": "referencias posteriores",
+              "acceso": "extractos textuales consultados"
+            },
+            {
+              "fuente": "NatBible",
+              "localizador": "nacimiento de Jesús",
+              "acceso": "extractos textuales consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Al salir de Betel rumbo a la región donde vivía Isaac, Jacob y su familia atravesaron el camino hacia Efrata. Cuando todavía faltaba cierta distancia, Raquel tuvo un parto difícil. Antes de morir llamó Benoni a su hijo, pero Jacob le dio el nombre de Benjamín. Raquel fue sepultada junto al camino y Jacob levantó un pilar sobre su tumba (Gn 35:16–20).",
+          "referencias": "Gn 35:16–20",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis identifica expresamente Efrata con Belén en 35:19. Al final de su vida, Jacob recordó a José las circunstancias de la muerte y sepultura de su madre, repitiendo esta equivalencia (Gn 48:7). Después de la sepultura, la familia continuó el viaje más allá de Migdal-eder y llegó a Mamre, cerca de Hebrón (Gn 35:21,27).",
+          "referencias": "Gn 35:19,21,27; 48:7",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "El libro de Rut sitúa en Belén la familia de Elimelec y Noemí, que había emigrado a Moab a causa del hambre. Allí Noemí regresó acompañada por Rut, que se casó con Booz. La genealogía final del libro vincula a sus descendientes con David. Primera de Samuel 16 presenta a Belén como la localidad de Isaí, donde Samuel ungió a David.",
+          "referencias": "Rut 1:1–2; 4:11–22; 1 S 16:1–13",
+          "fuentes": [
+            "JerEf",
+            "BelBible",
+            "BelLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "BelBible",
+              "localizador": "referencias posteriores",
+              "acceso": "extractos textuales consultados"
+            },
+            {
+              "fuente": "BelLex",
+              "localizador": "nombre casa de pan/alimento y distinción geográfica",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "Miqueas 5:2 (5:1 en la numeración hebrea) vincula a Belén Efrata con la venida de un gobernante de Israel. Mateo 2 relaciona esta profecía con el nacimiento de Jesús en Belén. Lucas 2:4–7 sitúa allí a José y María y narra el nacimiento del niño, al que María acostó en un pesebre.",
+          "referencias": "Miq 5:2; Mt 2:1–6; Lc 2:4–7",
+          "fuentes": [
+            "NatBible",
+            "BelBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NatBible",
+              "localizador": "nacimiento de Jesús",
+              "acceso": "extractos textuales consultados"
+            },
+            {
+              "fuente": "BelBible",
+              "localizador": "referencias posteriores",
+              "acceso": "extractos textuales consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Belén corresponde a la actual Bayt Laḥm, en Cisjordania, aproximadamente ocho kilómetros al sur de Jerusalén. Se asienta sobre las colinas calizas de la región montañosa, cerca de las vías que comunican Jerusalén con Hebrón. El relieve, los valles y las laderas aterrazadas caracterizan el paisaje de su entorno.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "JerEf",
+            "Nigro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Nigro",
+              "localizador": "necrópolis del Bronce y Hierro, Khalet al-Jam'a y cronología",
+              "acceso": "texto HTML y resumen consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación de Efrata con Belén está explícita en Génesis. Fuera de estos pasajes, se ha propuesto que Efrata fuera la denominación de una zona vinculada a los efrateos. Rut 1:2 presenta a una familia efratea originaria de Belén, mientras que otros textos utilizan este gentilicio en contextos relacionados con Efraín.",
+          "referencias": "Gn 35:19; 48:7; Rut 1:2; 1 R 11:26",
+          "fuentes": [
+            "BES",
+            "JerEf",
+            "BelBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "BelBible",
+              "localizador": "referencias posteriores",
+              "acceso": "extractos textuales consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R8",
+          "seccion": "Ubicación e identificación",
+          "texto": "Respecto a la tumba de Raquel, 1 Samuel 10:2 la relaciona con el territorio de Benjamín y Jeremías 31:15 evoca el llanto de Raquel en Ramá. Nadav Na'aman propone que ambas tradiciones de localización, una al norte de Jerusalén y otra cerca de Belén, se relacionan con el desplazamiento de familias efraimitas hacia Judá. El monumento tradicional situado junto al camino entre Jerusalén y Belén pertenece a la tradición de identificación meridional.",
+          "referencias": "1 S 10:2; Jer 31:15; contexto",
+          "fuentes": [
+            "Naaman",
+            "JerEf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Naaman",
+              "localizador": "dos tradiciones de ubicación y propuesta de migración",
+              "acceso": "resumen institucional leído"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones de rescate llevadas a cabo desde 2015 por la Universidad de Roma La Sapienza y las autoridades arqueológicas palestinas han revelado varias necrópolis en los alrededores de Belén. Entre ellas destacan Khalet al-Jam'a, Jebel Dhaher, Bardhaa y el-Atan. Sus sepulturas y ajuares documentan comunidades desde finales del tercer milenio a. C. y durante la Edad del Bronce Medio.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Nigro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Nigro",
+              "localizador": "necrópolis del Bronce y Hierro, Khalet al-Jam'a y cronología",
+              "acceso": "texto HTML y resumen consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Algunas sepulturas fueron utilizadas de nuevo en períodos posteriores. En Khalet al-Jam'a, la excavación de la tumba A7 en 2019 documentó materiales de la Edad del Hierro junto a depósitos anteriores del Bronce. Estos hallazgos amplían el conocimiento de la población, la economía y las costumbres funerarias de la Belén anterior a la época clásica.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Nigro2019",
+            "Nigro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Nigro2019",
+              "localizador": "tumba A7, reutilización en Bronce y Hierro",
+              "acceso": "resumen institucional indexado"
+            },
+            {
+              "fuente": "Nigro",
+              "localizador": "necrópolis del Bronce y Hierro, Khalet al-Jam'a y cronología",
+              "acceso": "texto HTML y resumen consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la Antigüedad tardía, Belén adquirió especial relevancia como lugar de peregrinación cristiana. La basílica de la Natividad se terminó en el año 339 sobre la gruta venerada como lugar del nacimiento de Jesús. El edificio fue reconstruido en el siglo VI y conserva elementos de la primera basílica. La iglesia y el itinerario de peregrinación fueron inscritos en la Lista del Patrimonio Mundial en 2012.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "UNESCO"
+          ],
+          "localizadores": [
+            {
+              "fuente": "UNESCO",
+              "localizador": "basílica 339 y reconstrucción siglo VI; tradición cristiana",
+              "acceso": "extracto institucional consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R12",
+          "seccion": "Simbolismo",
+          "texto": "**Memoria y duelo.** En Génesis, Efrata queda vinculada al nacimiento de Benjamín y a la muerte de Raquel. El pilar levantado por Jacob perpetúa el recuerdo de su esposa. Jeremías 31:15 utiliza posteriormente la imagen de Raquel llorando por sus hijos.",
+          "referencias": "Gn 35:16–20; Jer 31:15",
+          "fuentes": [
+            "BES",
+            "JerEf",
+            "Naaman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Naaman",
+              "localizador": "dos tradiciones de ubicación y propuesta de migración",
+              "acceso": "resumen institucional leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R13",
+          "seccion": "Simbolismo",
+          "texto": "**La ciudad de David y la esperanza mesiánica.** La genealogía de Rut y la historia de David relacionan Belén con la monarquía de Judá. La profecía de Miqueas y su recepción en Mateo presentan la localidad como lugar asociado a la esperanza de un gobernante de Israel. En la tradición cristiana, esta conexión alcanza especial importancia por los relatos del nacimiento de Jesús.",
+          "referencias": "Rut 4:17–22; Miq 5:2; Mt 2:1–6",
+          "fuentes": [
+            "JerEf",
+            "BelBible",
+            "NatBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "BelBible",
+              "localizador": "referencias posteriores",
+              "acceso": "extractos textuales consultados"
+            },
+            {
+              "fuente": "NatBible",
+              "localizador": "nacimiento de Jesús",
+              "acceso": "extractos textuales consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-R14",
+          "seccion": "Etimología",
+          "texto": "El hebreo bêṯ leḥem (בֵּית לֶחֶם) se entiende literalmente como casa del pan o del alimento, compuesto por la forma constructa de bayit, casa, y leḥem, pan o alimento. Efrata, ʾep̄rāṯāh (אֶפְרָתָה), presenta también la forma Efrat y se ha relacionado con la raíz p-r-h, fructificar, de donde deriva la interpretación tradicional de fecundidad. El sentido originario de esta última denominación es incierto.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "BelLex",
+            "EfLex",
+            "JerEf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BelLex",
+              "localizador": "nombre casa de pan/alimento y distinción geográfica",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "EfLex",
+              "localizador": "Efrat/Efrata, asociación con fructificar",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/belen-A1",
+          "texto": "Conservar título Belén (Efrata), variantes y equivalencia explícita Gn 35:19 y 48:7; no crear ficha Efrata independiente.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "JerEf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-A2",
+          "texto": "Distinguir ciudad identificada, posible región efratea y tradiciones de tumba de Raquel.",
+          "fuentes": [
+            "JerEf",
+            "Naaman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Naaman",
+              "localizador": "dos tradiciones de ubicación y propuesta de migración",
+              "acceso": "resumen institucional leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-A3",
+          "texto": "Incorporar excavaciones de necrópolis de Bronce y Hierro y contexto de la Natividad.",
+          "fuentes": [
+            "Nigro",
+            "Nigro2019",
+            "UNESCO"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Nigro",
+              "localizador": "necrópolis del Bronce y Hierro, Khalet al-Jam'a y cronología",
+              "acceso": "texto HTML y resumen consultados"
+            },
+            {
+              "fuente": "Nigro2019",
+              "localizador": "tumba A7, reutilización en Bronce y Hierro",
+              "acceso": "resumen institucional indexado"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "basílica 339 y reconstrucción siglo VI; tradición cristiana",
+              "acceso": "extracto institucional consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-A4",
+          "texto": "Conservar tres menciones y mapa Efrata/Belén, no asignar ubicación a sepultura.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Plan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "RL-03g.1",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/belen-A5",
+          "texto": "Mantener dos etimologías; reservar propuesta teofórica Laḫmu y bibliografía Fitzmyer/Heider hasta verificación específica.",
+          "fuentes": [
+            "BelLex",
+            "EfLex",
+            "JerEf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BelLex",
+              "localizador": "nombre casa de pan/alimento y distinción geográfica",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "EfLex",
+              "localizador": "Efrat/Efrata, asociación con fructificar",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "JerEf",
+              "localizador": "Descripción, ll. 42–46 y geografía",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No inferir parto o sepultura dentro de la ciudad. Mantener título y variantes aprobados. Se retira provisionalmente la hipótesis Laḫmu de texto público, sin eliminar bibliografía heredada (Fitzmyer 1981 y Heider 1999) del expediente de RL-05; no verificada en fuente primaria. No incorporar población moderna variable. No confundir Belén de Judá con homónima de Jos 19:15.",
+      "palabras": 804,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 35:16",
+          "Gn 35:19",
+          "Gn 48:7"
+        ],
+        "plan": [
+          "Gn 35:16",
+          "Gn 35:19",
+          "Gn 48:7"
+        ],
+        "html_sha": "2b860fded3a174c770435a56ed65d3b5facb8d8a"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Fitzmyer, J. A. (1981) Heider, G. C. (1999) Strong, J. (1890)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-fitzmyer-1981-luke\">Fitzmyer, J. A. (1981)</a></li><li><a href=\"../../../bibliografia/index.html#bib-heider-1999-lahmu\">Heider, G. C. (1999)</a></li><li><a href=\"../../../bibliografia/index.html#bib-strong-1890-concordance\">Strong, J. (1890)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/migdal-eder",
+      "titulo": "Migdal-eder",
+      "propuesta": "RL-03g.1f",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "מִגְדַּל־עֵדֶר",
+      "transliteracion": "miḡdal-ʿēḏer",
+      "tipo": "paraje_hito",
+      "certeza_identidad": "confirmada como hito narrativo",
+      "certeza_ubicacion": "discutida; entorno de Belén por contexto",
+      "precision_geometrica_provisional": "sin punto propio",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Paraje mencionado en el viaje de Jacob desde Betel hacia Hebrón, después de la muerte de Raquel. Su nombre significa torre del rebaño y su ubicación exacta es incierta."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de sepultar a Raquel junto al camino hacia Efrata, Israel continuó su viaje y levantó su tienda más allá de Migdal-eder. Durante su estancia en aquella región se produjo el episodio de Rubén y Bilha. El relato continúa con la llegada de Jacob al lugar donde vivía Isaac, cerca de Hebrón (Gn 35:19–22,27)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El contexto de Génesis sitúa Migdal-eder en el entorno de Belén. Jerónimo, en el siglo IV, menciona una torre a aproximadamente una milla de la ciudad. Se ha relacionado esa tradición con Khirbet Siyar al-Ghanam, ruinas de época bizantina próximas a Beit Sahour, al este de Belén.",
+            "Miqueas 4:8 emplea la expresión torre del rebaño en relación con la hija de Sion. Este pasaje ha motivado propuestas que sitúan Migdal-eder en Jerusalén, en el entorno del Ofel. El lenguaje profético de Miqueas admite una lectura figurada y explica la asociación del nombre con Sion."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El compuesto hebreo miḡdal-ʿēḏer (מִגְדַּל־עֵדֶר) reúne miḡdal, torre, y ʿēḏer, rebaño. Su significado literal es torre del rebaño, expresión que evoca un entorno pastoril."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 35:21"
+        ],
+        "apoyo": [
+          "Gn 35:19–22,27",
+          "Miq 4:8 (comparación)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/belen",
+        "lugares/bet-el",
+        "lugares/hebron",
+        "lugares/mamre"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerMig",
+        "MigLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/migdal-eder-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Paraje mencionado en el viaje de Jacob desde Betel hacia Hebrón, después de la muerte de Raquel. Su nombre significa torre del rebaño y su ubicación exacta es incierta.",
+          "referencias": "Gn 35:21",
+          "fuentes": [
+            "BES",
+            "JerMig",
+            "MigLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "MigLex",
+              "localizador": "compuesto migdal y ʿeder",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de sepultar a Raquel junto al camino hacia Efrata, Israel continuó su viaje y levantó su tienda más allá de Migdal-eder. Durante su estancia en aquella región se produjo el episodio de Rubén y Bilha. El relato continúa con la llegada de Jacob al lugar donde vivía Isaac, cerca de Hebrón (Gn 35:19–22,27).",
+          "referencias": "Gn 35:19–22,27",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "El contexto de Génesis sitúa Migdal-eder en el entorno de Belén. Jerónimo, en el siglo IV, menciona una torre a aproximadamente una milla de la ciudad. Se ha relacionado esa tradición con Khirbet Siyar al-Ghanam, ruinas de época bizantina próximas a Beit Sahour, al este de Belén.",
+          "referencias": "contexto geográfico y recepción",
+          "fuentes": [
+            "JerMig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Miqueas 4:8 emplea la expresión torre del rebaño en relación con la hija de Sion. Este pasaje ha motivado propuestas que sitúan Migdal-eder en Jerusalén, en el entorno del Ofel. El lenguaje profético de Miqueas admite una lectura figurada y explica la asociación del nombre con Sion.",
+          "referencias": "Miq 4:8",
+          "fuentes": [
+            "JerMig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-R5",
+          "seccion": "Etimología",
+          "texto": "El compuesto hebreo miḡdal-ʿēḏer (מִגְדַּל־עֵדֶר) reúne miḡdal, torre, y ʿēḏer, rebaño. Su significado literal es torre del rebaño, expresión que evoca un entorno pastoril.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "MigLex",
+            "JerMig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MigLex",
+              "localizador": "compuesto migdal y ʿeder",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/migdal-eder-A1",
+          "texto": "Conservar paraje/hito y una mención; no inferir construcción observada por Jacob ni punto propio.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-A2",
+          "texto": "Separar tradición de Jerónimo, ruinas bizantinas y lectura de Miqueas 4:8.",
+          "fuentes": [
+            "JerMig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/migdal-eder-A3",
+          "texto": "Conservar significado compuesto y transliteración.",
+          "fuentes": [
+            "MigLex",
+            "JerMig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MigLex",
+              "localizador": "compuesto migdal y ʿeder",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "JerMig",
+              "localizador": "Descripción, ll. 38–44",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No presentar Siyar al-Ghanam como torre de Génesis; no deducir ubicación de la profecía ni adoptar hipótesis de Jerusalén como hecho.",
+      "palabras": 201,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 35:21"
+        ],
+        "plan": [
+          "Gn 35:21"
+        ],
+        "html_sha": "9a6ea010f867c78c57f26e56acdc9ed463584854"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    }
+  ],
+  "control": {
+    "fichas": 6,
+    "ids_unicos": 6,
+    "unidades": 41,
+    "ids_unidades_unicos": true,
+    "decisiones_academicas": 23,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "descripcion_sin_encabezado": true,
+    "etimologias": true,
+    "previo_cerrado": true,
+    "relaciones_resueltas": true,
+    "publicacion": false
+  },
+  "siguiente": "RL-03g.2",
+  "siguiente_fichas": [
+    "Cueva de Macpela",
+    "Hebrón",
+    "Macpela",
+    "Mamre",
+    "Quiriat-arba"
+  ],
+  "limites": "No publicación ni CI. Cotejo de fuentes al nivel de acceso declarado; referencias posteriores, metadatos completos y enlaces cruzados definitivos en RL-05. HALOT, Elitzur 2004 y Leuchter: acceso parcial o heredado. Fitzmyer y Heider: hipótesis Laḫmu pendiente de comprobación, omitida del texto; no eliminación definitiva de bibliografía. Sin modificación de BES, HTML ni cartografía.",
+  "publicacion": false
+}
