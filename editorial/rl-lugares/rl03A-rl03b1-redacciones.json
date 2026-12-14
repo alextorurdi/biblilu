@@ -29,7 +29,23 @@
     "historia_y_arqueologia": {
       "subtitulos_internos": false
     },
-    "sin_secciones_vacias": true
+    "sin_secciones_vacias": true,
+    "orden_apartados": [
+      "Introducción",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato_preferente": "rótulo temático en negrita al inicio del párrafo, como HOM; no convertir en h3 obligatorio"
+    }
   },
   "fuentes": {
     "BES": {
@@ -99,6 +115,63 @@
       "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A10%2CGenesis+2%3A15%2CGenesis+3%3A23%2CGenesis+3%3A24%2CGenesis+4%3A16%2CGenesis+13%3A10%2CIsaiah+51%3A3%2CEzekiel+28%3A13%2CEzekiel+31%3A9%2CEzekiel+31%3A16%2CEzekiel+36%3A35%2CJoel+2%3A3&version=NIV",
       "acceso": "extractos de pasajes visibles, fuera de BES para profetas",
       "localizador": "Is 51:3; Ez 28:13; 36:35; Jl 2:3"
+    },
+    "BDB_Cus": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). A Hebrew and English lexicon of the Old Testament. Clarendon Press.",
+      "url": "https://encyclopaediabiblica.com/study/en/lexeme/H3568B",
+      "localizador": "entrada I. כּוּשׁ, §§ 2–3; formas egipcia Kōš, asiria Kûsu, Kaši y alternativa Kaššu",
+      "acceso": "entrada BDB reproducida, texto consultado; no usar la síntesis generada del sitio",
+      "ancla": "bib-brown-driver-briggs-1906-lexicon"
+    },
+    "BDB_HNK": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). A Hebrew and English lexicon of the Old Testament. Clarendon Press.",
+      "url": "https://biblehub.com/hebrew/2596.htm",
+      "localizador": "p. 335, חנך; imperativo Pr 22:6, Dt 20:5 y 1 R 8:63",
+      "acceso": "entrada lexicográfica reproducida, extracto consultado",
+      "ancla": "bib-brown-driver-briggs-1906-lexicon"
+    },
+    "IBC_Enoc": {
+      "autor": "Institute for Biblical Content. (s. f.). Biblical Hebrew for Linguists: Analytical Biblical Hebrew lexicon.",
+      "url": "https://lex.ibc.oarc.science/en/w/2585/",
+      "localizador": "H2585, חֲנוֹךְ; etimología marcada como interrogativa",
+      "acceso": "entrada HTML consultada"
+    },
+    "Strong_Enoc": {
+      "autor": "Strong, J. (1890). The exhaustive concordance of the Bible. Hunt & Eaton; Cranston & Curts.",
+      "url": "https://biblehub.com/strongs/hebrew/2585.htm",
+      "localizador": "H2585, derivación de H2596, initiated",
+      "acceso": "extracto reproducido del léxico consultado",
+      "ancla": "bib-strong-1890-concordance"
+    },
+    "Hess_heredada": {
+      "autor": "Hess, R. S. (2007). Israelite religions: An archaeological and biblical survey. Baker Academic.",
+      "localizador": "cita heredada de Onomástico Enoc I y II; página no especificada",
+      "acceso": "referencia cotejada en fichas del repositorio; pasaje exacto de la monografía no verificado; candidata para RL-05, no fundamento único",
+      "ancla": "bib-hess-r-2007-8",
+      "url": "docs/bibliografia/index.html#bib-hess-r-2007-8"
+    },
+    "Onom_Enoc": {
+      "autor": "BIBLILU. Fichas onomásticas de Enoc I y Enoc II.",
+      "url": "docs/apendices/onomastico/enoc-i/index.html",
+      "localizador": "Etimología de Enoc I y Enoc II",
+      "acceso": "dos páginas HTML del repositorio leídas directamente",
+      "archivos": [
+        {
+          "path": "docs/apendices/onomastico/enoc-i/index.html",
+          "sha": "9677c1bccc02c846f5ee612de3f7ccd935eccb25"
+        },
+        {
+          "path": "docs/apendices/onomastico/enoc-ii/index.html",
+          "sha": "f5ee02d9350ab873093130eacb19b673ec71fa46"
+        }
+      ]
+    },
+    "Onom_Cus": {
+      "autor": "BIBLILU. Ficha onomástica de Cus.",
+      "url": "docs/apendices/onomastico/cus/index.html",
+      "localizador": "Etimología",
+      "acceso": "página HTML leída directamente",
+      "sha": "86edafcf687060c91779e491eb8f83986c65f4c5"
     }
   },
   "registros": [
@@ -134,6 +207,13 @@
             "En numerosos pasajes bíblicos posteriores, Cus designa una región del valle del Nilo situada al sur de Egipto. Esta denominación se relaciona con la antigua Nubia y el reino de Kush, cuyo ámbito comprendió territorios de los actuales Egipto meridional y Sudán. Ezequiel 29:10, por ejemplo, utiliza Cus como referencia del límite meridional de Egipto. El nombre no debe confundirse con las fronteras de la actual Etiopía, aunque algunas traducciones bíblicas emplean esa denominación.",
             "La identificación africana ha favorecido la interpretación del Gihón como el Nilo, que ya se encuentra en Flavio Josefo. Sin embargo, también se ha propuesto que el Cus del relato de Edén correspondiera a una región mesopotámica relacionada con los casitas, hipótesis recogida en las notas de la NET Bible. Ninguna de las dos permite establecer de manera concluyente el emplazamiento de Cus en Génesis 2:13."
           ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo כּוּשׁ (kūš) presenta correspondencias con el nombre egipcio Kš (también transcrito Kōš en la bibliografía antigua), el asirio Kûsu y la forma Kaši documentada en las cartas de Amarna. Estas correspondencias se refieren al territorio africano conocido como Kush, pero el significado originario del nombre no está establecido (Brown et al., 1906).",
+            "Para el Cus de Génesis 2:13 se ha propuesto también una relación con la denominación babilónica Kaššu, aplicada a los casitas. Esta hipótesis, recogida ya por Brown et al. (1906), no demuestra que ambos nombres tengan el mismo origen ni resuelve la identificación del lugar."
+          ]
         }
       ],
       "referencias": {
@@ -156,11 +236,10 @@
       "relaciones_candidatas": [
         "lugares/gihon",
         "lugares/eden",
-        "lugares/egipto"
+        "lugares/egipto",
+        "onomastico/cus"
       ],
-      "relaciones_no_resueltas": [
-        "Cus (personaje; ID pendiente RL-05)"
-      ],
+      "relaciones_no_resueltas": [],
       "bibliografia": [
         "BES",
         "MT2",
@@ -168,7 +247,9 @@
         "CushEnc",
         "Ez29",
         "Josephus",
-        "NET2"
+        "NET2",
+        "BDB_Cus",
+        "Onom_Cus"
       ],
       "matriz_trazabilidad": [
         {
@@ -262,10 +343,56 @@
             }
           ],
           "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/cus-R5",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo כּוּשׁ (kūš) presenta correspondencias con el nombre egipcio Kš (también transcrito Kōš en la bibliografía antigua), el asirio Kûsu y la forma Kaši documentada en las cartas de Amarna. Estas correspondencias se refieren al territorio africano conocido como Kush, pero el significado originario del nombre no está establecido (Brown et al., 1906).",
+          "referencias": "Gn 2:13; Ez 29:10",
+          "fuentes": [
+            "BDB_Cus",
+            "Onom_Cus"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB_Cus",
+              "localizador": "entrada I. כּוּשׁ, §§ 2–3; formas egipcia Kōš, asiria Kûsu, Kaši y alternativa Kaššu",
+              "acceso": "entrada BDB reproducida, texto consultado; no usar la síntesis generada del sitio"
+            },
+            {
+              "fuente": "Onom_Cus",
+              "localizador": "Etimología",
+              "acceso": "página HTML leída directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/cus-R6",
+          "seccion": "Etimología",
+          "texto": "Para el Cus de Génesis 2:13 se ha propuesto también una relación con la denominación babilónica Kaššu, aplicada a los casitas. Esta hipótesis, recogida ya por Brown et al. (1906), no demuestra que ambos nombres tengan el mismo origen ni resuelve la identificación del lugar.",
+          "referencias": "Gn 2:13",
+          "fuentes": [
+            "BDB_Cus",
+            "NET2"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB_Cus",
+              "localizador": "entrada I. כּוּשׁ, §§ 2–3; formas egipcia Kōš, asiria Kûsu, Kaši y alternativa Kaššu",
+              "acceso": "entrada BDB reproducida, texto consultado; no usar la síntesis generada del sitio"
+            },
+            {
+              "fuente": "NET2",
+              "localizador": "Gn 2:8–15, notas a los versículos 8, 10–15",
+              "acceso": "texto HTML y notas consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
         }
       ],
       "reservas": "No desarrollar la historia del reino de Kush como si perteneciera al referente de Gn 2:13. No crear mención L a partir de Gn 10:6–8.",
-      "palabras": 208
+      "palabras": 308
     },
     {
       "id_ficha": "lugares/eden",
@@ -300,16 +427,8 @@
         {
           "titulo": "Ubicación e identificación",
           "parrafos": [
-            "La identificación del Tigris y el Éufrates con los grandes ríos de Mesopotamia proporciona una referencia reconocible dentro de la descripción bíblica. Sin embargo, no resuelve la localización del jardín, pues la identificación del Pisón y el Gihón, la extensión de Havila y Cus y la naturaleza del sistema de cuatro ríos siguen siendo inciertas. El reconocimiento de dos nombres geográficos no basta para reconstruir todo el conjunto.",
-            "Las interpretaciones antiguas no siempre situaron los cuatro cursos en una misma región reconocible. Flavio Josefo, en el siglo I d. C., relacionó el Pisón con el Ganges y el Gihón con el Nilo. La NET Bible recoge, en cambio, una interpretación mesopotámica de Cus. Estas lecturas ilustran el problema de conciliar las referencias del relato con la geografía conocida, pero no constituyen una demostración de la ubicación de Edén.",
-            "La descripción no indica distancias, coordenadas ni límites que permitan identificar Edén con un yacimiento determinado. Tampoco el hecho de que otros asentamientos se relacionen espacialmente con Edén, como Nod, proporciona una localización independiente. Por ello, no se conoce un emplazamiento comprobado del jardín ni puede asignársele un marcador geográfico preciso."
-          ]
-        },
-        {
-          "titulo": "Etimología",
-          "parrafos": [
-            "El nombre hebreo ʿēḏen se ha relacionado con términos semíticos que expresan deleite, abundancia o exuberancia. Alan R. Millard (1984) defendió esta relación frente a la propuesta que derivaba el topónimo de una voz sumeria y acadia relacionada con la llanura o estepa. Aunque ambas explicaciones han tenido presencia en la investigación, la etimología histórica del nombre no debe considerarse plenamente resuelta.",
-            "La expresión hebrea que sitúa el jardín al oriente contiene miqqedem, término susceptible de interpretaciones espaciales y, en otros contextos, temporales. Las traducciones antiguas no siempre reflejan de igual modo esta expresión ni el nombre Edén. La BES adopta la interpretación espacial y conserva Edén como topónimo (Gn 2:8). Ninguna elección traductológica por sí sola identifica el lugar."
+            "La identificación del Tigris y el Éufrates con los grandes ríos de Mesopotamia proporciona una referencia reconocible dentro de la descripción bíblica. Sin embargo, no resuelve la localización del jardín, pues la identificación del Pisón y el Gihón, la extensión de Havila y Cus y la naturaleza del sistema de cuatro ríos siguen siendo inciertas.",
+            "Las interpretaciones antiguas no siempre situaron los cuatro cursos en una misma región reconocible. Flavio Josefo, en el siglo I d. C., relacionó el Pisón con el Ganges y el Gihón con el Nilo. La NET Bible recoge, en cambio, una interpretación mesopotámica de Cus."
           ]
         },
         {
@@ -317,6 +436,13 @@
           "parrafos": [
             "En textos proféticos posteriores, Edén sirve como imagen de fertilidad y restauración. Isaías 51:3 compara la futura transformación de los espacios desolados de Sion con Edén, y Ezequiel 36:35 emplea la imagen del jardín para describir la recuperación de una tierra antes devastada. Joel 2:3 contrapone un paisaje semejante al jardín de Edén con la desolación que deja tras de sí la amenaza descrita en el pasaje.",
             "Ezequiel 28:13 también evoca Edén en un lamento dirigido al rey de Tiro. Estos usos muestran que el nombre adquirió una función literaria además de la geográfica que desempeña en Génesis. Su empleo como imagen de abundancia, pérdida o restauración no proporciona datos adicionales para localizar el jardín original."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʿēḏen se ha relacionado con términos semíticos que expresan deleite, abundancia o exuberancia. Alan R. Millard (1984) defendió esta relación frente a la propuesta que derivaba el topónimo de una voz sumeria y acadia relacionada con la llanura o estepa. Aunque ambas explicaciones han tenido presencia en la investigación, la etimología histórica del nombre no debe considerarse plenamente resuelta.",
+            "La expresión hebrea que sitúa el jardín al oriente contiene miqqedem, término susceptible de interpretaciones espaciales y, en otros contextos, temporales. Las traducciones antiguas no siempre reflejan de igual modo esta expresión ni el nombre Edén. La BES adopta la interpretación espacial y conserva Edén como topónimo (Gn 2:8). Ninguna elección traductológica por sí sola identifica el lugar."
           ]
         }
       ],
@@ -364,9 +490,9 @@
         "MT2",
         "NET2",
         "Josephus",
+        "Prophets",
         "Millard",
-        "Almond",
-        "Prophets"
+        "Almond"
       ],
       "matriz_trazabilidad": [
         {
@@ -492,7 +618,7 @@
         {
           "id": "lugares/eden-R7",
           "seccion": "Ubicación e identificación",
-          "texto": "La identificación del Tigris y el Éufrates con los grandes ríos de Mesopotamia proporciona una referencia reconocible dentro de la descripción bíblica. Sin embargo, no resuelve la localización del jardín, pues la identificación del Pisón y el Gihón, la extensión de Havila y Cus y la naturaleza del sistema de cuatro ríos siguen siendo inciertas. El reconocimiento de dos nombres geográficos no basta para reconstruir todo el conjunto.",
+          "texto": "La identificación del Tigris y el Éufrates con los grandes ríos de Mesopotamia proporciona una referencia reconocible dentro de la descripción bíblica. Sin embargo, no resuelve la localización del jardín, pues la identificación del Pisón y el Gihón, la extensión de Havila y Cus y la naturaleza del sistema de cuatro ríos siguen siendo inciertas.",
           "referencias": "Gn 2:10–14",
           "fuentes": [
             "BES",
@@ -515,7 +641,7 @@
         {
           "id": "lugares/eden-R8",
           "seccion": "Ubicación e identificación",
-          "texto": "Las interpretaciones antiguas no siempre situaron los cuatro cursos en una misma región reconocible. Flavio Josefo, en el siglo I d. C., relacionó el Pisón con el Ganges y el Gihón con el Nilo. La NET Bible recoge, en cambio, una interpretación mesopotámica de Cus. Estas lecturas ilustran el problema de conciliar las referencias del relato con la geografía conocida, pero no constituyen una demostración de la ubicación de Edén.",
+          "texto": "Las interpretaciones antiguas no siempre situaron los cuatro cursos en una misma región reconocible. Flavio Josefo, en el siglo I d. C., relacionó el Pisón con el Ganges y el Gihón con el Nilo. La NET Bible recoge, en cambio, una interpretación mesopotámica de Cus.",
           "referencias": "Gn 2:10–14",
           "fuentes": [
             "Josephus",
@@ -536,18 +662,35 @@
           "decision": "pendiente_aprobacion"
         },
         {
-          "id": "lugares/eden-R9",
-          "seccion": "Ubicación e identificación",
-          "texto": "La descripción no indica distancias, coordenadas ni límites que permitan identificar Edén con un yacimiento determinado. Tampoco el hecho de que otros asentamientos se relacionen espacialmente con Edén, como Nod, proporciona una localización independiente. Por ello, no se conoce un emplazamiento comprobado del jardín ni puede asignársele un marcador geográfico preciso.",
-          "referencias": "Gn 2:8–14; 4:16",
+          "id": "lugares/eden-R12",
+          "seccion": "Simbolismo",
+          "texto": "En textos proféticos posteriores, Edén sirve como imagen de fertilidad y restauración. Isaías 51:3 compara la futura transformación de los espacios desolados de Sion con Edén, y Ezequiel 36:35 emplea la imagen del jardín para describir la recuperación de una tierra antes devastada. Joel 2:3 contrapone un paisaje semejante al jardín de Edén con la desolación que deja tras de sí la amenaza descrita en el pasaje.",
+          "referencias": "Is 51:3; Ez 36:35; Jl 2:3",
           "fuentes": [
-            "BES"
+            "Prophets"
           ],
           "localizadores": [
             {
-              "fuente": "BES",
-              "localizador": "Gn 2:8–14; 4:16",
-              "acceso": "texto consultado directamente"
+              "fuente": "Prophets",
+              "localizador": "Is 51:3; Ez 28:13; 36:35; Jl 2:3",
+              "acceso": "extractos de pasajes visibles, fuera de BES para profetas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/eden-R13",
+          "seccion": "Simbolismo",
+          "texto": "Ezequiel 28:13 también evoca Edén en un lamento dirigido al rey de Tiro. Estos usos muestran que el nombre adquirió una función literaria además de la geográfica que desempeña en Génesis. Su empleo como imagen de abundancia, pérdida o restauración no proporciona datos adicionales para localizar el jardín original.",
+          "referencias": "Ez 28:13",
+          "fuentes": [
+            "Prophets"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Prophets",
+              "localizador": "Is 51:3; Ez 28:13; 36:35; Jl 2:3",
+              "acceso": "extractos de pasajes visibles, fuera de BES para profetas"
             }
           ],
           "decision": "pendiente_aprobacion"
@@ -603,44 +746,10 @@
             }
           ],
           "decision": "pendiente_aprobacion"
-        },
-        {
-          "id": "lugares/eden-R12",
-          "seccion": "Simbolismo",
-          "texto": "En textos proféticos posteriores, Edén sirve como imagen de fertilidad y restauración. Isaías 51:3 compara la futura transformación de los espacios desolados de Sion con Edén, y Ezequiel 36:35 emplea la imagen del jardín para describir la recuperación de una tierra antes devastada. Joel 2:3 contrapone un paisaje semejante al jardín de Edén con la desolación que deja tras de sí la amenaza descrita en el pasaje.",
-          "referencias": "Is 51:3; Ez 36:35; Jl 2:3",
-          "fuentes": [
-            "Prophets"
-          ],
-          "localizadores": [
-            {
-              "fuente": "Prophets",
-              "localizador": "Is 51:3; Ez 28:13; 36:35; Jl 2:3",
-              "acceso": "extractos de pasajes visibles, fuera de BES para profetas"
-            }
-          ],
-          "decision": "pendiente_aprobacion"
-        },
-        {
-          "id": "lugares/eden-R13",
-          "seccion": "Simbolismo",
-          "texto": "Ezequiel 28:13 también evoca Edén en un lamento dirigido al rey de Tiro. Estos usos muestran que el nombre adquirió una función literaria además de la geográfica que desempeña en Génesis. Su empleo como imagen de abundancia, pérdida o restauración no proporciona datos adicionales para localizar el jardín original.",
-          "referencias": "Ez 28:13",
-          "fuentes": [
-            "Prophets"
-          ],
-          "localizadores": [
-            {
-              "fuente": "Prophets",
-              "localizador": "Is 51:3; Ez 28:13; 36:35; Jl 2:3",
-              "acceso": "extractos de pasajes visibles, fuera de BES para profetas"
-            }
-          ],
-          "decision": "pendiente_aprobacion"
         }
       ],
       "reservas": "Preservar lectura BES jardín en Edén al oriente. No resolver historicidad o cosmología como hecho. Gn 13:10 referencia contextual (jardín del Señor), evaluar tipo HOM en RL-05; no crear mención L. El desarrollo de hipótesis fluviales pormenorizadas corresponde al artículo Ríos del Edén.",
-      "palabras": 827
+      "palabras": 738
     },
     {
       "id_ficha": "lugares/enoc",
@@ -677,7 +786,9 @@
         {
           "titulo": "Etimología",
           "parrafos": [
-            "El nombre de la ciudad procede, según el propio relato, del antropónimo Enoc. Esta relación expresa el origen del nombre dentro de la narración, sin establecer una etimología histórica independiente del topónimo."
+            "El nombre hebreo חֲנוֹךְ (ḥănōḵ) se relaciona habitualmente con la raíz semítica ḥnk (חנך), cuyo verbo hebreo ḥānaḵ significa dedicar, inaugurar o instruir. En Deuteronomio 20:5 se emplea para la inauguración de una casa; en 1 Reyes 8:63, para la dedicación del templo; y en Proverbios 22:6, para la educación de un joven (Brown et al., 1906).",
+            "A partir de esta raíz, el nombre se ha interpretado como «dedicado», «consagrado» o «iniciado» (Strong, 1890). También puede entenderse como una forma verbal imperativa, «dedica» o «instruye», interpretación recogida en la ficha onomástica de Enoc, hijo de Caín. El imperativo de la misma raíz se documenta en Proverbios 22:6. Estas interpretaciones son lingüísticamente posibles, pero no permiten determinar con certeza el sentido original del antropónimo.",
+            "Según Génesis 4:17, Caín dio a la ciudad el nombre de su hijo Enoc. Por tanto, la denominación del asentamiento procede narrativamente del antropónimo, sin que el pasaje afirme que la ciudad fuese objeto de una dedicación religiosa."
           ]
         }
       ],
@@ -687,7 +798,10 @@
         ],
         "apoyo": [
           "Gn 4:12–18",
-          "Gn 5:18–24"
+          "Gn 5:18–24",
+          "Dt 20:5",
+          "1 R 8:63",
+          "Pr 22:6"
         ]
       },
       "mapas": {
@@ -699,14 +813,20 @@
       },
       "relaciones_candidatas": [
         "lugares/nod",
-        "lugares/eden"
+        "lugares/eden",
+        "onomastico/enoc-i",
+        "onomastico/enoc-ii"
       ],
       "relaciones_no_resueltas": [
-        "Caín; Enoc hijo de Caín; Enoc descendiente de Set (IDs por cotejar RL-05)"
+        "Caín (ID por cotejar RL-05)"
       ],
       "bibliografia": [
         "BES",
-        "NET4"
+        "NET4",
+        "BDB_HNK",
+        "IBC_Enoc",
+        "Strong_Enoc",
+        "Onom_Enoc"
       ],
       "matriz_trazabilidad": [
         {
@@ -769,36 +889,91 @@
         {
           "id": "lugares/enoc-R4",
           "seccion": "Etimología",
-          "texto": "El nombre de la ciudad procede, según el propio relato, del antropónimo Enoc. Esta relación expresa el origen del nombre dentro de la narración, sin establecer una etimología histórica independiente del topónimo.",
+          "texto": "El nombre hebreo חֲנוֹךְ (ḥănōḵ) se relaciona habitualmente con la raíz semítica ḥnk (חנך), cuyo verbo hebreo ḥānaḵ significa dedicar, inaugurar o instruir. En Deuteronomio 20:5 se emplea para la inauguración de una casa; en 1 Reyes 8:63, para la dedicación del templo; y en Proverbios 22:6, para la educación de un joven (Brown et al., 1906).",
+          "referencias": "Dt 20:5; 1 R 8:63; Pr 22:6",
+          "fuentes": [
+            "BDB_HNK",
+            "IBC_Enoc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB_HNK",
+              "localizador": "p. 335, חנך; imperativo Pr 22:6, Dt 20:5 y 1 R 8:63",
+              "acceso": "entrada lexicográfica reproducida, extracto consultado"
+            },
+            {
+              "fuente": "IBC_Enoc",
+              "localizador": "H2585, חֲנוֹךְ; etimología marcada como interrogativa",
+              "acceso": "entrada HTML consultada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enoc-R5",
+          "seccion": "Etimología",
+          "texto": "A partir de esta raíz, el nombre se ha interpretado como «dedicado», «consagrado» o «iniciado» (Strong, 1890). También puede entenderse como una forma verbal imperativa, «dedica» o «instruye», interpretación recogida en la ficha onomástica de Enoc, hijo de Caín. El imperativo de la misma raíz se documenta en Proverbios 22:6. Estas interpretaciones son lingüísticamente posibles, pero no permiten determinar con certeza el sentido original del antropónimo.",
+          "referencias": "Pr 22:6",
+          "fuentes": [
+            "Strong_Enoc",
+            "IBC_Enoc",
+            "BDB_HNK",
+            "Onom_Enoc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Strong_Enoc",
+              "localizador": "H2585, derivación de H2596, initiated",
+              "acceso": "extracto reproducido del léxico consultado"
+            },
+            {
+              "fuente": "IBC_Enoc",
+              "localizador": "H2585, חֲנוֹךְ; etimología marcada como interrogativa",
+              "acceso": "entrada HTML consultada"
+            },
+            {
+              "fuente": "BDB_HNK",
+              "localizador": "p. 335, חנך; imperativo Pr 22:6, Dt 20:5 y 1 R 8:63",
+              "acceso": "entrada lexicográfica reproducida, extracto consultado"
+            },
+            {
+              "fuente": "Onom_Enoc",
+              "localizador": "Etimología de Enoc I y Enoc II",
+              "acceso": "dos páginas HTML del repositorio leídas directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/enoc-R6",
+          "seccion": "Etimología",
+          "texto": "Según Génesis 4:17, Caín dio a la ciudad el nombre de su hijo Enoc. Por tanto, la denominación del asentamiento procede narrativamente del antropónimo, sin que el pasaje afirme que la ciudad fuese objeto de una dedicación religiosa.",
           "referencias": "Gn 4:17",
           "fuentes": [
-            "BES",
-            "NET4"
+            "BES"
           ],
           "localizadores": [
             {
               "fuente": "BES",
               "localizador": "Gn 4:17",
               "acceso": "texto consultado directamente"
-            },
-            {
-              "fuente": "NET4",
-              "localizador": "Gn 4:12–17",
-              "acceso": "texto HTML y notas consultados"
             }
           ],
           "decision": "pendiente_aprobacion"
         }
       ],
       "reservas": "Primera ciudad mencionada en la secuencia narrativa, no primera ciudad histórica. Mantener separación entre ciudad y antropónimos; sin marcador ni mención Gn 4:18.",
-      "palabras": 207
+      "palabras": 336,
+      "bibliografia_candidata": [
+        "Hess_heredada"
+      ]
     }
   ],
   "control": {
     "fichas": 3,
     "ids_unicos": 3,
-    "unidades": 21,
-    "ids_unidades_unicos": 21,
+    "unidades": 24,
+    "ids_unidades_unicos": 24,
     "fuentes_resueltas": true,
     "matriz_sincronizada": true,
     "menciones_intactas": true,
@@ -806,7 +981,11 @@
     "academicas_preservadas": true,
     "mapas_intactos": true,
     "piloto_aprobado": true,
-    "publicacion": false
+    "publicacion": false,
+    "orden_correcto": true,
+    "pasajes_retirados": true,
+    "etimologias_completas": true,
+    "identidades_intactas": true
   },
   "siguiente": [
     "Gihón",
@@ -816,5 +995,35 @@
     "Montes de Ararat"
   ],
   "limites": "Matriz por párrafos y referencias, no verificación bibliográfica proposición por proposición. Millard y Almond: extractos/resumen, no lectura íntegra. Referencias y relaciones candidatas RL-05; no CI ni publicación. Edén se desarrolla sin relleno ni duplicar el artículo Ríos del Edén.",
-  "publicacion": false
+  "publicacion": false,
+  "revision_editorial": {
+    "fecha": "2026-12-14",
+    "estado": "aplicada_pendiente_aprobacion",
+    "decisiones": [
+      "Simbolismo antes de Etimología; subtítulos temáticos opcionales según HOM; Historia y arqueología sin subtítulos",
+      "Edén: retirar exclusivamente las cuatro unidades textuales solicitadas; conservar incertidumbre geográfica y resto de texto",
+      "Cus: incorporar etimología contrastada",
+      "Enoc: desarrollar etimología y cotejar Enoc I/II del Onomástico"
+    ],
+    "modelo_HOM": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "id_retirado": "lugares/eden-R9",
+    "nota": "Ad Fontes Library+1 era indicación de fuente de la interfaz, no contenido del repositorio; no aparece en el texto candidato. Hess se mantiene como referencia heredada candidata, sin atribuirle una consulta no efectuada."
+  }
 }
