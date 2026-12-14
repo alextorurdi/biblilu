@@ -1,0 +1,1990 @@
+{
+  "fase": "RL-03A-RL-03e.1",
+  "fecha": "2026-12-14",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "6cffe40163e6742f705824e5575ab2401808c7f0"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
+      "sha": "3b6e62d900efdf955e4347c381f5916f9058f53d"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03e1-propuestas.json",
+      "sha": "e0580efb36615c7c7602b71ff482695d07ae6124"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/lugares/dan/index.html",
+      "sha": "6737348abd250a1048359588ba673ae0c5678d60"
+    },
+    {
+      "path": "docs/apendices/lugares/hoba/index.html",
+      "sha": "b90242ee5f24b03c6072288fa0c917d1297dff7a"
+    },
+    {
+      "path": "docs/apendices/lugares/sidon/index.html",
+      "sha": "f975109cb0eb24868de193fbd1f8ea4818e75b80"
+    },
+    {
+      "path": "docs/apendices/onomastico/dan/index.html",
+      "sha": "a73049c19e2aa00a907a2012438df8bbfacf927f"
+    },
+    {
+      "path": "docs/apendices/onomastico/sidon/index.html",
+      "sha": "832deb8bb57e56eb97d6d9a9b21e1320f8973a8f"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU. BES 2026.",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "JSON consultados directamente",
+      "localizador": "pasajes indicados"
+    },
+    "JerDan": {
+      "autor": "Jericke, D. (2016). Dan. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=23",
+      "acceso": "HTML abierto y leído",
+      "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación"
+    },
+    "JerHoba": {
+      "autor": "Jericke, D. (2016; actualización 2019). Hoba. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=53",
+      "acceso": "HTML abierto y leído",
+      "localizador": "líneas 21–50: formas, región apu/upu, recepción, Helbón"
+    },
+    "JerSid": {
+      "autor": "Jericke, D. Sidon. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=110",
+      "acceso": "HTML abierto y leído",
+      "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05"
+    },
+    "NET14": {
+      "autor": "Biblical Studies Press. NET Bible, Gn 14:14–15.",
+      "url": "https://classic.net.bible.org/passage.php?mode=print&passage=Gen+14:14,15",
+      "acceso": "HTML leído",
+      "localizador": "líneas 2,10,17: Dan, orientación, notas 4 y 8"
+    },
+    "DanExc": {
+      "autor": "Nelson Glueck School of Biblical Archaeology. Tel Dan.",
+      "url": "https://ngsba.org/excavations/tel-dan/",
+      "acceso": "extracto institucional consultado",
+      "localizador": "hallazgos de Bronce y Hierro, inscripción aramea"
+    },
+    "DanGate": {
+      "autor": "The three-arched middle Bronze Age gate at Tel Dan — A structural investigation of an extraordinary archaeological site (2013). Construction and Building Materials, 41, 950–956.",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2012.07.015",
+      "acceso": "resumen editorial consultado",
+      "localizador": "puerta de mediados del siglo XVIII a. C., adobe y tres arcos; autoría por cotejar RL-05"
+    },
+    "DanLex": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). Hebrew and English Lexicon of the Old Testament, entrada דָּן.",
+      "url": "https://www.studylight.org/lexicons/eng/hebrew/1835.html",
+      "acceso": "extracto lexicográfico consultado",
+      "localizador": "nombre personal, tribu y topónimo"
+    },
+    "Granerod": {
+      "autor": "Granerød, G. (2021). Abram the One from Beyond-the-River, and King Chedorlaomer of Elam (Genesis 14). Religions, 12(8), 632.",
+      "url": "https://www.mdpi.com/2077-1444/12/8/632",
+      "acceso": "extracto indexado consultado",
+      "localizador": "Dan y 1QapGen XXII 10; no adoptar tesis de datación ni localizar ataque"
+    },
+    "HobaLex": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). Hebrew and English Lexicon of the Old Testament; Strong, entrada H2327.",
+      "url": "https://www.blueletterbible.org/lexicon/h2327/lsb/wlc/0-1/",
+      "acceso": "extracto de lexicones consultado",
+      "localizador": "Hoba, raíz asociada a ocultar (Strong), no certeza"
+    },
+    "SidExc": {
+      "autor": "Council for British Research in the Levant. 20 years of excavation in Sidon, Lebanon.",
+      "url": "https://www.cbrl.ac.uk/research-blog/20-years-of-excavation-in-sidon-lebanon/",
+      "acceso": "extracto indexado; apertura directa fallida",
+      "localizador": "enterramientos del II milenio, proyecto"
+    },
+    "SidCollege": {
+      "autor": "Österreichische Akademie der Wissenschaften. Nineteen years of excavation on Sidon's College site.",
+      "url": "https://www.oeaw.ac.at/oeai/medien/newsarchiv/news-detail/nineteen-years-of-excavation-on-sidons-college-site",
+      "acceso": "extracto institucional consultado",
+      "localizador": "tráfico marítimo III–II milenio, cerámica importada"
+    },
+    "SidHar": {
+      "autor": "Marriner, N., Morhange, C., & Doumet-Serhal, C. (2006). Geoarchaeology of Sidon's ancient harbours, Phoenicia. Journal of Archaeological Science, 33(11), 1514–1535.",
+      "url": "https://doi.org/10.1016/j.jas.2006.02.004",
+      "acceso": "resumen editorial indexado consultado, sin lectura PDF",
+      "localizador": "puertos naturales y comercio Edad del Hierro"
+    },
+    "OCDS": {
+      "autor": "Sidon (2016). Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.5916",
+      "acceso": "extracto editorial consultado",
+      "localizador": "dinastas aqueménidas, helenismo, comercio, industrias; autoría por cotejar RL-05"
+    },
+    "Louvre": {
+      "autor": "Musée du Louvre. Sarcophage d'Eshmunazor.",
+      "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010120357",
+      "acceso": "extracto de catálogo consultado",
+      "localizador": "procedencia, inscripción fenicia y rey de los sidonios"
+    },
+    "SidLex": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). Hebrew and English Lexicon of the Old Testament, entrada צִידוֹן.",
+      "url": "https://bruhman.bible/btb/lexicon/lemma/H6721",
+      "acceso": "extracto lexicográfico consultado",
+      "localizador": "grafías y correspondencias, no inferir traducción segura de BDB"
+    },
+    "SidBible": {
+      "autor": "Bible Gateway. 1 R 17:9; Lc 4:26; Mt 15:21–22 (NKJV/NIV).",
+      "url": "https://www.biblegateway.com/passage/?search=1+Kings+17%3A9%2CLuke+4%3A26%2CObadiah+20%2C2+Corinthians+4%3A7%2CMatthew+15%3A21-22&version=NKJV%3BNIV",
+      "acceso": "extractos textuales consultados",
+      "localizador": "pasajes indicados"
+    },
+    "OnomDan": {
+      "autor": "BIBLILU. Dan (Onomástico).",
+      "url": "docs/apendices/onomastico/dan/index.html",
+      "acceso": "HTML consultado directamente",
+      "localizador": "Etimología"
+    },
+    "OnomSid": {
+      "autor": "BIBLILU. Sidón (Onomástico).",
+      "url": "docs/apendices/onomastico/sidon/index.html",
+      "acceso": "HTML consultado directamente",
+      "localizador": "Identificación y Etimología"
+    }
+  },
+  "fuentes_academicas_heredadas": {
+    "BES": {
+      "autor": "BES 2026, BIBLILU",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "corpus consultado",
+      "localizador": "pasaje indicado"
+    },
+    "MT14": {
+      "autor": "Texto masorético, Mechon Mamre",
+      "url": "https://www.mechon-mamre.org/p/pt/pt0114.htm",
+      "acceso": "texto indexado y grafías contrastadas",
+      "localizador": "Gn 14:14–16"
+    },
+    "BDBD": {
+      "autor": "Brown, Driver y Briggs (1906), entrada דַּמֶּשֶׂק",
+      "url": "https://www.blueletterbible.org/lexicon/h1834/lut/wlc/",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "formas דַּמֶּשֶׂק y דַּמָּשֶׂק"
+    },
+    "NET15": {
+      "autor": "Biblical Studies Press, NET Bible",
+      "url": "https://classic.net.bible.org/passage.php?passage=Gen+15%3A2",
+      "acceso": "nota indexada",
+      "localizador": "Gn 15:2, nota 6"
+    },
+    "NET14": {
+      "autor": "Biblical Studies Press, NET Bible",
+      "url": "https://classic.net.bible.org/passage.php?mode=print&passage=Gen+14%3A14%2C15",
+      "acceso": "extracto indexado",
+      "localizador": "Gn 14:14–15"
+    },
+    "JerDam": {
+      "autor": "Jericke, D. (2016). Damaskus. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=22",
+      "acceso": "extracto indexado; apertura directa fallida",
+      "localizador": "Beschreibung, Gn 14:15"
+    },
+    "OCDD": {
+      "autor": "Jones, A. H. M., Kuhrt, A., y Spawforth, A. (2015). Damascus. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.2007",
+      "acceso": "extracto editorial visible",
+      "localizador": "oasis, comercio e historia antigua"
+    },
+    "Barada": {
+      "autor": "Chamberlain, M. (1995). The aʿyān of Damascus, 590/1193–750/1350. Knowledge and Social Practice in Medieval Damascus, pp. 27–68.",
+      "url": "https://doi.org/10.1017/CBO9780511563492.005",
+      "acceso": "resumen editorial visible",
+      "localizador": "llanura Ghūta y río Barada; no prueba de fecha patriarcal"
+    },
+    "UNESCO": {
+      "autor": "UNESCO. Ancient City of Damascus.",
+      "url": "https://whc.unesco.org/en/list/20/",
+      "acceso": "extracto institucional indexado",
+      "localizador": "descripción patrimonial; cronología urbana precisa no establecida aquí"
+    },
+    "JerDan": {
+      "autor": "Jericke, D. (2016). Dan. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=23",
+      "acceso": "extracto indexado",
+      "localizador": "referencias bíblicas y Tell el-Qāḍī"
+    },
+    "DanExc": {
+      "autor": "Nelson Glueck School of Biblical Archaeology. Tel Dan.",
+      "url": "https://ngsba.org/excavations/tel-dan/",
+      "acceso": "extracto institucional amplio",
+      "localizador": "localización, identificación con Laís, hallazgos de Edad del Bronce"
+    },
+    "DanGate": {
+      "autor": "Frances, R. (2013). The three-arched middle Bronze Age gate at Tel Dan. Construction and Building Materials, 41, 950–956.",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2012.07.015",
+      "acceso": "resumen editorial; metadatos de autoría completa por cotejar RL-05",
+      "localizador": "Abstract, puerta y datación"
+    },
+    "Granerod": {
+      "autor": "Granerød, G. (2021). Abram the One from Beyond-the-River, and King Chedorlaomer of Elam (Genesis 14). Religions, 12(8), 632.",
+      "url": "https://doi.org/10.3390/rel12080632",
+      "acceso": "extractos indexados de artículo abierto, no lectura integral",
+      "localizador": "discusión Dan, Jue 18:29 y Helbón en 1QapGen XXII 10"
+    },
+    "JerHoba": {
+      "autor": "Jericke, D. (2016; actualización 2019). Hoba. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=53",
+      "acceso": "extracto indexado; apertura directa fallida",
+      "localizador": "Beschreibung; tipo indeterminado, recepción y localizaciones propuestas"
+    },
+    "JerIndex": {
+      "autor": "Jericke, D. y colaboradores. Ortsangaben im Buch Genesis, índice.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/",
+      "acceso": "índice indexado",
+      "localizador": "Hoba: Ḥelbūn o región al norte de Damasco hacia Lebo-Hamat"
+    },
+    "HobaLex": {
+      "autor": "Biblical Hebrew for Linguists, entrada H2327",
+      "url": "https://lex.ibc.oarc.science/en/w/2327/",
+      "acceso": "extracto indexado",
+      "localizador": "etimología marcada como interrogativa"
+    },
+    "JerSid": {
+      "autor": "Jericke, D. (2015; actualización 2023). Sidon. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=110",
+      "acceso": "extracto indexado; apertura directa fallida",
+      "localizador": "Beschreibung, Gn 10:15 y topónimos"
+    },
+    "BDBS": {
+      "autor": "Brown, Driver y Briggs (1906), entrada צִידוֹן",
+      "url": "https://www.blueletterbible.org/lexicon/h6721/nkjv/wlc/0-1/",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "formas plenas y defectivas; Gn 10:15,19"
+    },
+    "SidExc": {
+      "autor": "Council for British Research in the Levant. 20 years of excavation in Sidon, Lebanon.",
+      "url": "https://www.cbrl.ac.uk/research-blog/20-years-of-excavation-in-sidon-lebanon/",
+      "acceso": "extracto institucional amplio",
+      "localizador": "ocupación desde finales del IV milenio"
+    },
+    "SidHar": {
+      "autor": "Marriner, N., Morhange, C., y Doumet-Serhal, C. (2006). Geoarchaeology of Sidon's ancient harbours, Phoenicia. Journal of Archaeological Science, 33(11), 1514–1535.",
+      "url": "https://doi.org/10.1016/j.jas.2006.02.004",
+      "acceso": "resumen editorial; no artículo íntegro",
+      "localizador": "Abstract, fases portuarias de Edad del Bronce e Hierro"
+    },
+    "OCDS": {
+      "autor": "Sidon (2016). Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.5916",
+      "acceso": "extracto editorial; autoría pendiente RL-05",
+      "localizador": "ciudad fenicia, comercio, industrias de púrpura y vidrio"
+    },
+    "NET49": {
+      "autor": "Biblical Studies Press, NET Bible",
+      "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=49&theme=false&verse=13",
+      "acceso": "texto indexado",
+      "localizador": "Gn 49:13"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/dan",
+      "titulo": "Dan",
+      "propuesta": "RL-03A-RL-03e.1a",
+      "propuesta_academica": "RL-03e.1b",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "דָּן",
+      "transliteracion": "dān",
+      "tipo": "asentamiento",
+      "certeza_identidad": "probable como referente Gn 14; confirmada Dan/Laís histórica",
+      "certeza_ubicacion": "probable referente bíblico; yacimiento confirmado",
+      "precision_geometrica_provisional": "yacimiento con reserva",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua ciudad del norte de Canaán, identificada habitualmente con Tel Dan, la antigua Laís. Génesis la menciona como el lugar hasta el que Abram persiguió a los reyes que habían capturado a Lot. En épocas posteriores fue un centro religioso de Israel y una referencia de su extensión hacia el norte."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Cuando Abram supo que Lot había sido capturado, reunió a trescientos dieciocho hombres de su casa y salió en persecución de los reyes hasta Dan. El relato continúa con la derrota de los adversarios, su persecución hasta Hoba, al norte de Damasco, y la recuperación de Lot y de los bienes (Gn 14:14–16).",
+            "Según Josué 19:47 y Jueces 18:27–31, miembros de la tribu de Dan ocuparon una ciudad anteriormente llamada Lesem o Laís, a la que dieron el nombre de su antepasado. Allí establecieron un santuario. Más adelante, Jeroboam I instaló en Dan uno de los dos becerros de oro que mandó fabricar, situando el otro en Betel (1 R 12:28–30).",
+            "Dan aparece repetidamente como referencia del extremo septentrional de Israel en la expresión «desde Dan hasta Beerseba», utilizada, entre otros pasajes, en el relato del censo ordenado por David (2 S 24:2)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La antigua Dan se identifica con Tel Dan, conocido también como Tell el-Qāḍī, al norte de Israel, en las proximidades de las estribaciones del monte Hermón. Junto al yacimiento brota uno de los principales afluentes que forman el Jordán. La abundancia de agua favorece una vegetación frondosa en el entorno. Es la identificación habitual del lugar mencionado en Génesis 14:14."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La ocupación del yacimiento se remonta a la Edad del Bronce. Entre los vestigios más destacados figura una puerta monumental de adobe, datada hacia mediados del siglo XVIII a. C. El pasadizo de la puerta conserva tres arcos completos, una singular muestra de la arquitectura de la época. Su extraordinaria conservación se debe en parte a que fue rellenada y cubierta durante la Antigüedad.",
+            "La identificación de la ciudad con Laís encuentra apoyo en la documentación antigua. Jericke considera probable que el nombre consignado en una lista de Tutmosis III corresponda a Laís. En el relato bíblico, su denominación Dan procede de la ocupación por los danitas; si Génesis 14 se refiere a esta misma ciudad, el nombre puede entenderse como la denominación posterior con la que era conocida por los lectores.",
+            "Los niveles de la Edad del Hierro han proporcionado restos de edificaciones domésticas, instalaciones relacionadas con el trabajo de los metales y un recinto de culto. Entre los hallazgos más conocidos se encuentra una inscripción real aramea fragmentaria, descubierta a partir de 1993, que menciona la casa de David y a un rey de Israel. La inscripción constituye un testimonio de las relaciones y conflictos entre los reinos de Israel y Aram-Damasco."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Los límites de Israel.** La expresión «desde Dan hasta Beerseba» designa el territorio de Israel mediante dos lugares situados en sus extremos norte y sur. Su uso reiterado convierte a Dan en una referencia de la totalidad del país en distintos relatos de la época de los jueces y de la monarquía."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo dān (דָּן) está relacionado con la raíz d-y-n, que expresa la acción de juzgar. Génesis 30:6 vincula el nombre personal de Dan con la justicia que Raquel considera haber recibido de Dios. Según Jueces 18:29, la ciudad recibió el nombre del hijo de Jacob del que descendían sus nuevos pobladores. La denominación anterior, Laís, se conserva en el relato de su ocupación."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:14"
+        ],
+        "apoyo": [
+          "Gn 14:14–16",
+          "Gn 30:6 (antropónimo)",
+          "Jos 19:47",
+          "Jue 18:27–31",
+          "Jue 20:1",
+          "1 S 3:20",
+          "2 S 24:2",
+          "1 R 12:28–30"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-3",
+            "escena": "14",
+            "rotulo": "Dan"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-3",
+            "escena": "14",
+            "rotulo": "Dan",
+            "index": 2
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/hoba",
+        "lugares/damasco",
+        "lugares/jordan",
+        "lugares/beerseba",
+        "lugares/bet-el",
+        "lugares/canaan",
+        "onomastico/dan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerDan",
+        "NET14",
+        "DanExc",
+        "DanGate",
+        "DanLex",
+        "OnomDan"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/dan-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua ciudad del norte de Canaán, identificada habitualmente con Tel Dan, la antigua Laís. Génesis la menciona como el lugar hasta el que Abram persiguió a los reyes que habían capturado a Lot. En épocas posteriores fue un centro religioso de Israel y una referencia de su extensión hacia el norte.",
+          "referencias": "Gn 14:14; contexto posterior",
+          "fuentes": [
+            "BES",
+            "JerDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Cuando Abram supo que Lot había sido capturado, reunió a trescientos dieciocho hombres de su casa y salió en persecución de los reyes hasta Dan. El relato continúa con la derrota de los adversarios, su persecución hasta Hoba, al norte de Damasco, y la recuperación de Lot y de los bienes (Gn 14:14–16).",
+          "referencias": "Gn 14:14–16",
+          "fuentes": [
+            "BES",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "líneas 2,10,17: Dan, orientación, notas 4 y 8",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Según Josué 19:47 y Jueces 18:27–31, miembros de la tribu de Dan ocuparon una ciudad anteriormente llamada Lesem o Laís, a la que dieron el nombre de su antepasado. Allí establecieron un santuario. Más adelante, Jeroboam I instaló en Dan uno de los dos becerros de oro que mandó fabricar, situando el otro en Betel (1 R 12:28–30).",
+          "referencias": "Jos 19:47; Jue 18:27–31; 1 R 12:28–30",
+          "fuentes": [
+            "JerDan",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "líneas 2,10,17: Dan, orientación, notas 4 y 8",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Dan aparece repetidamente como referencia del extremo septentrional de Israel en la expresión «desde Dan hasta Beerseba», utilizada, entre otros pasajes, en el relato del censo ordenado por David (2 S 24:2).",
+          "referencias": "2 S 24:2",
+          "fuentes": [
+            "JerDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "La antigua Dan se identifica con Tel Dan, conocido también como Tell el-Qāḍī, al norte de Israel, en las proximidades de las estribaciones del monte Hermón. Junto al yacimiento brota uno de los principales afluentes que forman el Jordán. La abundancia de agua favorece una vegetación frondosa en el entorno. Es la identificación habitual del lugar mencionado en Génesis 14:14.",
+          "referencias": "Gn 14:14; contexto geográfico",
+          "fuentes": [
+            "JerDan",
+            "DanExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "DanExc",
+              "localizador": "hallazgos de Bronce y Hierro, inscripción aramea",
+              "acceso": "extracto institucional consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "La ocupación del yacimiento se remonta a la Edad del Bronce. Entre los vestigios más destacados figura una puerta monumental de adobe, datada hacia mediados del siglo XVIII a. C. El pasadizo de la puerta conserva tres arcos completos, una singular muestra de la arquitectura de la época. Su extraordinaria conservación se debe en parte a que fue rellenada y cubierta durante la Antigüedad.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "DanExc",
+            "DanGate"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DanExc",
+              "localizador": "hallazgos de Bronce y Hierro, inscripción aramea",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "DanGate",
+              "localizador": "puerta de mediados del siglo XVIII a. C., adobe y tres arcos; autoría por cotejar RL-05",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "La identificación de la ciudad con Laís encuentra apoyo en la documentación antigua. Jericke considera probable que el nombre consignado en una lista de Tutmosis III corresponda a Laís. En el relato bíblico, su denominación Dan procede de la ocupación por los danitas; si Génesis 14 se refiere a esta misma ciudad, el nombre puede entenderse como la denominación posterior con la que era conocida por los lectores.",
+          "referencias": "Jos 19:47; Jue 18:29; Gn 14:14",
+          "fuentes": [
+            "JerDan",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "líneas 2,10,17: Dan, orientación, notas 4 y 8",
+              "acceso": "HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Los niveles de la Edad del Hierro han proporcionado restos de edificaciones domésticas, instalaciones relacionadas con el trabajo de los metales y un recinto de culto. Entre los hallazgos más conocidos se encuentra una inscripción real aramea fragmentaria, descubierta a partir de 1993, que menciona la casa de David y a un rey de Israel. La inscripción constituye un testimonio de las relaciones y conflictos entre los reinos de Israel y Aram-Damasco.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "DanExc",
+            "JerDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DanExc",
+              "localizador": "hallazgos de Bronce y Hierro, inscripción aramea",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R9",
+          "seccion": "Simbolismo",
+          "texto": "**Los límites de Israel.** La expresión «desde Dan hasta Beerseba» designa el territorio de Israel mediante dos lugares situados en sus extremos norte y sur. Su uso reiterado convierte a Dan en una referencia de la totalidad del país en distintos relatos de la época de los jueces y de la monarquía.",
+          "referencias": "Jue 20:1; 1 S 3:20; 2 S 24:2",
+          "fuentes": [
+            "JerDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dan-R10",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo dān (דָּן) está relacionado con la raíz d-y-n, que expresa la acción de juzgar. Génesis 30:6 vincula el nombre personal de Dan con la justicia que Raquel considera haber recibido de Dios. Según Jueces 18:29, la ciudad recibió el nombre del hijo de Jacob del que descendían sus nuevos pobladores. La denominación anterior, Laís, se conserva en el relato de su ocupación.",
+          "referencias": "Gn 30:6; Jue 18:29",
+          "fuentes": [
+            "BES",
+            "DanLex",
+            "JerDan",
+            "OnomDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "DanLex",
+              "localizador": "nombre personal, tribu y topónimo",
+              "acceso": "extracto lexicográfico consultado"
+            },
+            {
+              "fuente": "JerDan",
+              "localizador": "líneas 19–47: formas, Laís, referencias, inscripción, identificación",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "OnomDan",
+              "localizador": "Etimología",
+              "acceso": "HTML consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica_pendiente": [
+        {
+          "id_afirmacion": "lugares/dan-A1",
+          "seccion": "Introducción",
+          "accion": "matizar",
+          "texto_anterior": "Lugar conocido como el límite norte de Israel en varios relatos y asociado con la migración de la tribu de Dan.",
+          "texto_propuesto": "Asentamiento mencionado en Gn 14:14 como punto alcanzado por Abram durante la persecución de los reyes.",
+          "pasajes_BES": "Gn 14:14",
+          "fuentes": [
+            "BES",
+            "MT14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:14",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "MT14",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "texto indexado y grafías contrastadas"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Aparece en el relato de la persecución de Abraham hasta Hobá, al norte de Damasco, cuando rescata a Lot (Gn 14:14). También es conocido por ser el sitio donde los danitas se establecieron tras migrar desde su territorio original y donde erigieron un santuario idolátrico durante la época de los jueces (Jue 18:27-31). Más adelante, Dan se convirtió en una referencia geográfica recurrente para marcar los límites del reino de Israel, desde \"Dan hasta Beerseba\" (2 S 24:2).",
+          "texto_propuesto": "Abram persiguió a los reyes hasta Dan; el versículo siguiente relata su ataque nocturno y la persecución hasta Hoba, sin identificar explícitamente el lugar exacto del ataque.",
+          "pasajes_BES": "Gn 14:14–16",
+          "fuentes": [
+            "BES",
+            "MT14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "MT14",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "texto indexado y grafías contrastadas"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Identificado con la antigua ciudad de Laís, en el norte de Israel, cerca de las fuentes del río Jordán, ahora conocida como Tel Dan.",
+          "texto_propuesto": "La identificación habitual es Tel Dan, antigua Laís (Tell el-Qāḍī), junto a una de las fuentes del Jordán, en el norte de Israel.",
+          "pasajes_BES": "Gn 14:14",
+          "fuentes": [
+            "JerDan",
+            "DanExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "referencias bíblicas y Tell el-Qāḍī",
+              "estado_acceso": "extracto indexado"
+            },
+            {
+              "fuente": "DanExc",
+              "localizador": "localización, identificación con Laís, hallazgos de Edad del Bronce",
+              "estado_acceso": "extracto institucional amplio"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A4",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "El asentamiento estaba ocupado en la Edad del Bronce; entre sus hallazgos figura una puerta monumental de adobe con tres arcos, datada hacia el siglo XVIII a. C.",
+          "pasajes_BES": "Gn 14:14 (contexto)",
+          "fuentes": [
+            "DanExc",
+            "DanGate"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DanExc",
+              "localizador": "localización, identificación con Laís, hallazgos de Edad del Bronce",
+              "estado_acceso": "extracto institucional amplio"
+            },
+            {
+              "fuente": "DanGate",
+              "localizador": "Abstract, puerta y datación",
+              "estado_acceso": "resumen editorial; metadatos de autoría completa por cotejar RL-05"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A5",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": null,
+          "texto_propuesto": "Jue 18:29 atribuye el cambio de nombre de Laís a Dan a la instalación de los danitas, narrada después de los acontecimientos patriarcales.",
+          "pasajes_BES": "Gn 14:14; Jue 18:29",
+          "fuentes": [
+            "DanExc",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DanExc",
+              "localizador": "localización, identificación con Laís, hallazgos de Edad del Bronce",
+              "estado_acceso": "extracto institucional amplio"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión Dan, Jue 18:29 y Helbón en 1QapGen XXII 10",
+              "estado_acceso": "extractos indexados de artículo abierto, no lectura integral"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A6",
+          "seccion": "Historia y arqueología",
+          "accion": "matizar",
+          "texto_anterior": null,
+          "texto_propuesto": "Si se trata de la misma ciudad, el nombre Dan en Génesis podría reflejar una denominación posterior empleada para identificar el lugar a los lectores; no permite por sí solo fechar el relato ni demostrar o refutar la campaña.",
+          "pasajes_BES": "Gn 14:14; Jue 18:29",
+          "fuentes": [
+            "Granerod",
+            "DanExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión Dan, Jue 18:29 y Helbón en 1QapGen XXII 10",
+              "estado_acceso": "extractos indexados de artículo abierto, no lectura integral"
+            },
+            {
+              "fuente": "DanExc",
+              "localizador": "localización, identificación con Laís, hallazgos de Edad del Bronce",
+              "estado_acceso": "extracto institucional amplio"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A7",
+          "seccion": "Etimología",
+          "accion": "matizar",
+          "texto_anterior": "El nombre Dan significa \"juez\" en hebreo, posiblemente en referencia a la tribu o al acto de juicio. (Gn 14:14; Jue 18:27-31; 2 S 24:2)",
+          "texto_propuesto": "El nombre Dan se relaciona con la raíz hebrea d-y-n, juzgar; Jue 18:29 vincula el topónimo con el antepasado de la tribu. La explicación del nombre personal en Gn 30:6 pertenece al Onomástico.",
+          "pasajes_BES": "Gn 30:6; Jue 18:29",
+          "fuentes": [
+            "BES",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 30:6; Jue 18:29",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión Dan, Jue 18:29 y Helbón en 1QapGen XXII 10",
+              "estado_acceso": "extractos indexados de artículo abierto, no lectura integral"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/dan-A8",
+          "seccion": "Referencias (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Conservar Jue 18:27–31 y 2 S 24:2 como contexto posterior pendiente de cotejo en RL-05; no incorporarlos como menciones del corpus de Génesis.",
+          "pasajes_BES": "Jue 18:27–31; 2 S 24:2",
+          "fuentes": [
+            "JerDan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerDan",
+              "localizador": "referencias bíblicas y Tell el-Qāḍī",
+              "estado_acceso": "extracto indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia. No introducir apelativo puerta de Abraham como prueba; conservar identificación probable para Gn 14, confirmada Dan/Laís histórica. No situar el ataque exactamente en Dan. El pasaje 30:6 es antropónimo.",
+      "palabras": 575,
+      "cotejo_onomastico": {
+        "path": "docs/apendices/onomastico/dan/index.html",
+        "sha": "a73049c19e2aa00a907a2012438df8bbfacf927f"
+      }
+    },
+    {
+      "id_ficha": "lugares/hoba",
+      "titulo": "Hoba",
+      "propuesta": "RL-03A-RL-03e.1b",
+      "propuesta_academica": "RL-03e.1c",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "חוֹבָה",
+      "transliteracion": "ḥōḇāh",
+      "tipo": "referente_o_tipo_discutido",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "al norte de Damasco según relato; punto desconocido",
+      "precision_geometrica_provisional": "sin punto principal",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar o región al norte de Damasco hasta donde Abram persiguió a los reyes que habían capturado a Lot, según Génesis 14:15. Su ubicación exacta es incierta."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de perseguir a los reyes hasta Dan, Abram los derrotó y continuó su persecución hasta Hoba. El versículo siguiente relata la recuperación de Lot, de los demás cautivos y de sus bienes (Gn 14:14–16). Hoba marca así el punto más septentrional de la persecución descrita."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El hebreo sitúa Hoba a la izquierda de Damasco, expresión que equivale al norte cuando se toma el oriente como referencia. Así la traduce la BES. Se ha propuesto que el nombre designara una localidad o una región al norte de Damasco, relacionada con el territorio denominado apu o upu en documentos antiguos y que, según Jericke, se extendía hacia Lebo-Hamat.",
+            "El Apócrifo del Génesis, conservado entre los manuscritos de Qumrán, emplea el nombre Helbón al reelaborar el episodio (1QapGen XXII 10). Helbón suele identificarse con la actual Ḥelbūn, unos veinte kilómetros al norte de Damasco, y constituye otra de las propuestas de identificación."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ḥōḇāh (חוֹבָה) se ha relacionado con una raíz que significa ocultar o esconder, de donde procede la interpretación tradicional de escondite o lugar oculto. Se trata de una etimología incierta."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:15"
+        ],
+        "apoyo": [
+          "Gn 14:14–16",
+          "1QapGen XXII 10 (recepción extrabíblica)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-3",
+            "escena": "14",
+            "rotulo": "Hoba (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Etimología",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-3",
+            "escena": "14",
+            "rotulo": "Hoba (?)",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Hobá"
+      ],
+      "relaciones_candidatas": [
+        "lugares/dan",
+        "lugares/damasco"
+      ],
+      "relaciones_no_resueltas": [
+        "lugares/hamat"
+      ],
+      "bibliografia": [
+        "BES",
+        "JerHoba",
+        "NET14",
+        "Granerod",
+        "HobaLex"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/hoba-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar o región al norte de Damasco hasta donde Abram persiguió a los reyes que habían capturado a Lot, según Génesis 14:15. Su ubicación exacta es incierta.",
+          "referencias": "Gn 14:15",
+          "fuentes": [
+            "BES",
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerHoba",
+              "localizador": "líneas 21–50: formas, región apu/upu, recepción, Helbón",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/hoba-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de perseguir a los reyes hasta Dan, Abram los derrotó y continuó su persecución hasta Hoba. El versículo siguiente relata la recuperación de Lot, de los demás cautivos y de sus bienes (Gn 14:14–16). Hoba marca así el punto más septentrional de la persecución descrita.",
+          "referencias": "Gn 14:14–16",
+          "fuentes": [
+            "BES",
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerHoba",
+              "localizador": "líneas 21–50: formas, región apu/upu, recepción, Helbón",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/hoba-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "El hebreo sitúa Hoba a la izquierda de Damasco, expresión que equivale al norte cuando se toma el oriente como referencia. Así la traduce la BES. Se ha propuesto que el nombre designara una localidad o una región al norte de Damasco, relacionada con el territorio denominado apu o upu en documentos antiguos y que, según Jericke, se extendía hacia Lebo-Hamat.",
+          "referencias": "Gn 14:15; contexto geográfico",
+          "fuentes": [
+            "NET14",
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NET14",
+              "localizador": "líneas 2,10,17: Dan, orientación, notas 4 y 8",
+              "acceso": "HTML leído"
+            },
+            {
+              "fuente": "JerHoba",
+              "localizador": "líneas 21–50: formas, región apu/upu, recepción, Helbón",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/hoba-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "El Apócrifo del Génesis, conservado entre los manuscritos de Qumrán, emplea el nombre Helbón al reelaborar el episodio (1QapGen XXII 10). Helbón suele identificarse con la actual Ḥelbūn, unos veinte kilómetros al norte de Damasco, y constituye otra de las propuestas de identificación.",
+          "referencias": "1QapGen XXII 10; contexto geográfico",
+          "fuentes": [
+            "JerHoba",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerHoba",
+              "localizador": "líneas 21–50: formas, región apu/upu, recepción, Helbón",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "Dan y 1QapGen XXII 10; no adoptar tesis de datación ni localizar ataque",
+              "acceso": "extracto indexado consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/hoba-R5",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ḥōḇāh (חוֹבָה) se ha relacionado con una raíz que significa ocultar o esconder, de donde procede la interpretación tradicional de escondite o lugar oculto. Se trata de una etimología incierta.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "HobaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HobaLex",
+              "localizador": "Hoba, raíz asociada a ocultar (Strong), no certeza",
+              "acceso": "extracto de lexicones consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica_pendiente": [
+        {
+          "id_afirmacion": "lugares/hoba-A1",
+          "seccion": "Introducción",
+          "accion": "corregir",
+          "texto_anterior": "Lugar al norte de Damasco donde Abraham alcanzó y derrotó a los reyes que habían capturado a Lot.",
+          "texto_propuesto": "Lugar o región al norte de Damasco hasta donde Abram persiguió a los reyes según Gn 14:15.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "BES",
+            "MT14",
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:15",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "MT14",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "texto indexado y grafías contrastadas"
+            },
+            {
+              "fuente": "JerHoba",
+              "localizador": "Beschreibung; tipo indeterminado, recepción y localizaciones propuestas",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Es mencionada cuando Abraham persiguió a los ejércitos de Quedorlaomer y sus aliados tras la batalla en el valle de Sidim y rescató a Lot junto con los bienes y prisioneros.",
+          "texto_propuesto": "El relato distingue el ataque nocturno y la derrota de los reyes de la persecución posterior hasta Hoba; no sitúa explícitamente allí la batalla ni el rescate.",
+          "pasajes_BES": "Gn 14:14–16",
+          "fuentes": [
+            "BES",
+            "MT14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "MT14",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "texto indexado y grafías contrastadas"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A3",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Génesis 14:15 sitúa Hobá al norte de Damasco, en la región de la actual Siria. Su emplazamiento exacto es desconocido. Se ha propuesto identificarla con una antigua localidad llamada Hobá o Choba, al norte de Damasco, y también se han sugerido otras identificaciones basadas en fuentes antiguas. Ninguna cuenta con pruebas suficientes para considerarse definitiva.",
+          "texto_propuesto": "El hebreo sitúa Hoba a la izquierda de Damasco, expresión direccional entendida como al norte en la BES y otras traducciones.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "MT14",
+            "NET14"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MT14",
+              "localizador": "Gn 14:14–16",
+              "estado_acceso": "texto indexado y grafías contrastadas"
+            },
+            {
+              "fuente": "NET14",
+              "localizador": "Gn 14:14–15",
+              "estado_acceso": "extracto indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A4",
+          "seccion": "Ubicación e identificación",
+          "accion": "matizar",
+          "texto_anterior": "Génesis 14:15 sitúa Hobá al norte de Damasco, en la región de la actual Siria. Su emplazamiento exacto es desconocido. Se ha propuesto identificarla con una antigua localidad llamada Hobá o Choba, al norte de Damasco, y también se han sugerido otras identificaciones basadas en fuentes antiguas. Ninguna cuenta con pruebas suficientes para considerarse definitiva.",
+          "texto_propuesto": "No se ha establecido si Hoba designaba una localidad o una región ni se conoce su emplazamiento exacto.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerHoba",
+              "localizador": "Beschreibung; tipo indeterminado, recepción y localizaciones propuestas",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "añadir",
+          "texto_anterior": "Génesis 14:15 sitúa Hobá al norte de Damasco, en la región de la actual Siria. Su emplazamiento exacto es desconocido. Se ha propuesto identificarla con una antigua localidad llamada Hobá o Choba, al norte de Damasco, y también se han sugerido otras identificaciones basadas en fuentes antiguas. Ninguna cuenta con pruebas suficientes para considerarse definitiva.",
+          "texto_propuesto": "El Apócrifo del Génesis de Qumrán (1QapGen XXII 10) emplea Helbón en su reelaboración del episodio. Jericke registra Ḥelbūn y una zona septentrional hacia Lebo-Hamat como propuestas; no demuestran la identidad original.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "Granerod",
+            "JerIndex",
+            "JerHoba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Granerod",
+              "localizador": "discusión Dan, Jue 18:29 y Helbón en 1QapGen XXII 10",
+              "estado_acceso": "extractos indexados de artículo abierto, no lectura integral"
+            },
+            {
+              "fuente": "JerIndex",
+              "localizador": "Hoba: Ḥelbūn o región al norte de Damasco hacia Lebo-Hamat",
+              "estado_acceso": "índice indexado"
+            },
+            {
+              "fuente": "JerHoba",
+              "localizador": "Beschreibung; tipo indeterminado, recepción y localizaciones propuestas",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A6",
+          "seccion": "Etimología",
+          "accion": "matizar",
+          "texto_anterior": "El nombre hebreo *Hobá* (Ḥōbāh) se ha relacionado con la raíz *ḥābāh*, que significa «esconder» u «ocultar». Por ello, suele interpretarse como «escondite» o «lugar oculto» que podría (o no) estar relacionado con su posición estratégica.",
+          "texto_propuesto": "Se ha propuesto relacionar ḥōḇāh con una raíz que significa ocultar o esconder; la etimología es incierta y no permite inferir una posición estratégica.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "HobaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HobaLex",
+              "localizador": "etimología marcada como interrogativa",
+              "estado_acceso": "extracto indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/hoba-A7",
+          "seccion": "Cartografía (control interno)",
+          "accion": "matizar",
+          "texto_anterior": null,
+          "texto_propuesto": "Retirar el marcador puntual Hoba (?) durante RL-04, salvo representación específica de hipótesis; conservar el mapa como contexto del episodio sin reconstruir un itinerario exacto.",
+          "pasajes_BES": "Gn 14:15",
+          "fuentes": [
+            "JerHoba",
+            "JerIndex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerHoba",
+              "localizador": "Beschreibung; tipo indeterminado, recepción y localizaciones propuestas",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            },
+            {
+              "fuente": "JerIndex",
+              "localizador": "Hoba: Ḥelbūn o región al norte de Damasco hacia Lebo-Hamat",
+              "estado_acceso": "índice indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización. Sin Historia y arqueología ni Simbolismo autónomos. No identificar Helbón como hecho ni inferir función estratégica de la etimología. Retirar marcador Hoba (?) en RL-04 si se aprueba; preservar mapa contextual. No reconstruir itinerario ni localizar ataque o rescate.",
+      "palabras": 210
+    },
+    {
+      "id_ficha": "lugares/sidon",
+      "titulo": "Sidón",
+      "propuesta": "RL-03A-RL-03e.1c",
+      "propuesta_academica": "RL-03e.1d",
+      "nivel": "amplio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "צִידֹן",
+      "transliteracion": "ṣīḏōn",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "precision_geometrica_provisional": "ciudad/yacimiento",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua ciudad portuaria de la costa mediterránea, situada en el actual Líbano. Fue un importante centro cananeo durante la Edad del Bronce y, posteriormente, una de las principales ciudades fenicias, destacada por sus actividades comerciales y artesanales. Génesis la menciona en la descripción del territorio de los cananeos y en la bendición de Jacob a Zabulón."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "En Génesis 10:19, Sidón constituye la referencia septentrional de la descripción del territorio de los cananeos, que se prolonga hacia Gaza y las ciudades de la llanura. En el mismo capítulo, Sidón es también el nombre del primogénito de Canaán (Gn 10:15). El pasaje genealógico vincula este nombre con el linaje de Canaán, sin atribuir expresamente al personaje la fundación de la ciudad.",
+            "En la bendición de Jacob a sus hijos, Zabulón aparece asociado al mar y a los barcos; el alcance de su territorio se expresa mediante la referencia a Sidón (Gn 49:13). La ciudad y su entorno vuelven a aparecer en las descripciones territoriales de Josué, bajo la denominación de Gran Sidón (Jos 11:8; 19:28).",
+            "En el relato de Elías, Dios envía al profeta a Sarepta, en el territorio de Sidón, donde una viuda lo acoge durante la sequía (1 R 17:9). Los profetas mencionan a Sidón junto con Tiro en relación con el comercio marítimo y los acontecimientos que afectan a ambas ciudades, como en Isaías 23 y Ezequiel 27:8.",
+            "En el Nuevo Testamento, Jesús recuerda el episodio de la viuda de Sarepta (Lc 4:26). Mateo 15:21 sitúa su encuentro con una mujer cananea en la región de Tiro y Sidón. Más tarde, durante el viaje de Pablo hacia Roma, el barco hizo escala en Sidón (Hch 27:3)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La antigua Sidón corresponde a la actual Ṣaydā (Saida), en la costa libanesa, entre Beirut y Tiro. Se sitúa aproximadamente cuarenta kilómetros al norte de Tiro. El litoral presenta promontorios, arrecifes y ensenadas que ofrecieron abrigo natural a las embarcaciones. La ciudad antigua se encuentra parcialmente bajo la población moderna; las excavaciones urbanas y los estudios de sedimentos costeros permiten conocer distintas fases de su desarrollo."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Las excavaciones del llamado College Site han documentado una ocupación que se remonta al cuarto milenio a. C. En los niveles de la Edad del Bronce se han encontrado construcciones, cerámica y numerosos enterramientos. Entre los hallazgos del segundo milenio destacan las sepulturas y los restos de un edificio de culto de grandes dimensiones. Estos descubrimientos permiten estudiar las prácticas funerarias y religiosas de los habitantes de la antigua ciudad.",
+            "Los contactos marítimos de Sidón se remontan al tercer milenio a. C. Durante el segundo, la presencia de cerámicas y objetos procedentes de Egipto, Chipre y el Egeo refleja su participación en las redes comerciales del Mediterráneo oriental. En la Edad del Bronce tardía, las cartas de Amarna documentan el papel de la ciudad en el ámbito de influencia egipcio del Levante.",
+            "Durante la Edad del Hierro, Sidón se consolidó como una de las ciudades-estado fenicias. El aprovechamiento y acondicionamiento de sus espacios portuarios favoreció el intercambio de mercancías con diferentes regiones del Mediterráneo y del Próximo Oriente. Entre sus actividades artesanales, conocidas en la Antigüedad, destacaron la elaboración de tintes de púrpura y la producción de vidrio.",
+            "Durante el dominio persa aqueménida, la ciudad estuvo gobernada por dinastías locales y mantuvo contactos comerciales con el mundo griego. De esta época procede el sarcófago de Eshmunazar II, conservado en el Museo del Louvre, cuya inscripción fenicia contiene el título del rey de los sidonios y referencias a las construcciones religiosas de su reinado.",
+            "Tras la conquista de Alejandro Magno, Sidón quedó integrada en el mundo helenístico y, posteriormente, en el ámbito romano. La continuidad de la actividad portuaria explica la presencia de la ciudad en las narraciones del Nuevo Testamento."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ṣīḏōn (צִידֹן), escrito también con la grafía plena צִידוֹן, corresponde a la forma fenicia ṣdn y a las denominaciones acadias Ṣidūna y Ṣidūnu. De la forma griega Σιδών procede la denominación española Sidón. Se ha relacionado el nombre con una raíz semítica asociada a la caza y la pesca, de donde deriva la interpretación tradicional de ciudad de pescadores, recogida por Jericke. La ficha onomástica de Sidón recoge esta misma propuesta."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 49:13"
+        ],
+        "apoyo": [
+          "Gn 10:15 (antropónimo)",
+          "Gn 10:19",
+          "Gn 49:13",
+          "Jos 11:8; 19:28",
+          "1 R 17:9",
+          "Is 23",
+          "Ez 27:8",
+          "Lc 4:26",
+          "Mt 15:21",
+          "Hch 27:3"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sidón"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sidón",
+            "index": 22
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/canaan",
+        "lugares/gaza",
+        "lugares/gerar",
+        "lugares/lasa",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "onomastico/sidon"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JerSid",
+        "OCDS",
+        "SidBible",
+        "SidHar",
+        "SidExc",
+        "SidCollege",
+        "Louvre",
+        "SidLex",
+        "OnomSid"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sidon-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua ciudad portuaria de la costa mediterránea, situada en el actual Líbano. Fue un importante centro cananeo durante la Edad del Bronce y, posteriormente, una de las principales ciudades fenicias, destacada por sus actividades comerciales y artesanales. Génesis la menciona en la descripción del territorio de los cananeos y en la bendición de Jacob a Zabulón.",
+          "referencias": "Gn 10:19; 49:13",
+          "fuentes": [
+            "BES",
+            "JerSid",
+            "OCDS"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "OCDS",
+              "localizador": "dinastas aqueménidas, helenismo, comercio, industrias; autoría por cotejar RL-05",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Génesis 10:19, Sidón constituye la referencia septentrional de la descripción del territorio de los cananeos, que se prolonga hacia Gaza y las ciudades de la llanura. En el mismo capítulo, Sidón es también el nombre del primogénito de Canaán (Gn 10:15). El pasaje genealógico vincula este nombre con el linaje de Canaán, sin atribuir expresamente al personaje la fundación de la ciudad.",
+          "referencias": "Gn 10:15,19",
+          "fuentes": [
+            "BES",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En la bendición de Jacob a sus hijos, Zabulón aparece asociado al mar y a los barcos; el alcance de su territorio se expresa mediante la referencia a Sidón (Gn 49:13). La ciudad y su entorno vuelven a aparecer en las descripciones territoriales de Josué, bajo la denominación de Gran Sidón (Jos 11:8; 19:28).",
+          "referencias": "Gn 49:13; Jos 11:8; 19:28",
+          "fuentes": [
+            "BES",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "En el relato de Elías, Dios envía al profeta a Sarepta, en el territorio de Sidón, donde una viuda lo acoge durante la sequía (1 R 17:9). Los profetas mencionan a Sidón junto con Tiro en relación con el comercio marítimo y los acontecimientos que afectan a ambas ciudades, como en Isaías 23 y Ezequiel 27:8.",
+          "referencias": "1 R 17:9; Is 23; Ez 27:8",
+          "fuentes": [
+            "JerSid",
+            "SidBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "SidBible",
+              "localizador": "pasajes indicados",
+              "acceso": "extractos textuales consultados"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "En el Nuevo Testamento, Jesús recuerda el episodio de la viuda de Sarepta (Lc 4:26). Mateo 15:21 sitúa su encuentro con una mujer cananea en la región de Tiro y Sidón. Más tarde, durante el viaje de Pablo hacia Roma, el barco hizo escala en Sidón (Hch 27:3).",
+          "referencias": "Lc 4:26; Mt 15:21; Hch 27:3",
+          "fuentes": [
+            "SidBible",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidBible",
+              "localizador": "pasajes indicados",
+              "acceso": "extractos textuales consultados"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "La antigua Sidón corresponde a la actual Ṣaydā (Saida), en la costa libanesa, entre Beirut y Tiro. Se sitúa aproximadamente cuarenta kilómetros al norte de Tiro. El litoral presenta promontorios, arrecifes y ensenadas que ofrecieron abrigo natural a las embarcaciones. La ciudad antigua se encuentra parcialmente bajo la población moderna; las excavaciones urbanas y los estudios de sedimentos costeros permiten conocer distintas fases de su desarrollo.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "JerSid",
+            "SidHar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "SidHar",
+              "localizador": "puertos naturales y comercio Edad del Hierro",
+              "acceso": "resumen editorial indexado consultado, sin lectura PDF"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones del llamado College Site han documentado una ocupación que se remonta al cuarto milenio a. C. En los niveles de la Edad del Bronce se han encontrado construcciones, cerámica y numerosos enterramientos. Entre los hallazgos del segundo milenio destacan las sepulturas y los restos de un edificio de culto de grandes dimensiones. Estos descubrimientos permiten estudiar las prácticas funerarias y religiosas de los habitantes de la antigua ciudad.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "JerSid",
+            "SidExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "SidExc",
+              "localizador": "enterramientos del II milenio, proyecto",
+              "acceso": "extracto indexado; apertura directa fallida"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Los contactos marítimos de Sidón se remontan al tercer milenio a. C. Durante el segundo, la presencia de cerámicas y objetos procedentes de Egipto, Chipre y el Egeo refleja su participación en las redes comerciales del Mediterráneo oriental. En la Edad del Bronce tardía, las cartas de Amarna documentan el papel de la ciudad en el ámbito de influencia egipcio del Levante.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "SidCollege",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidCollege",
+              "localizador": "tráfico marítimo III–II milenio, cerámica importada",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la Edad del Hierro, Sidón se consolidó como una de las ciudades-estado fenicias. El aprovechamiento y acondicionamiento de sus espacios portuarios favoreció el intercambio de mercancías con diferentes regiones del Mediterráneo y del Próximo Oriente. Entre sus actividades artesanales, conocidas en la Antigüedad, destacaron la elaboración de tintes de púrpura y la producción de vidrio.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "SidHar",
+            "OCDS"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidHar",
+              "localizador": "puertos naturales y comercio Edad del Hierro",
+              "acceso": "resumen editorial indexado consultado, sin lectura PDF"
+            },
+            {
+              "fuente": "OCDS",
+              "localizador": "dinastas aqueménidas, helenismo, comercio, industrias; autoría por cotejar RL-05",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el dominio persa aqueménida, la ciudad estuvo gobernada por dinastías locales y mantuvo contactos comerciales con el mundo griego. De esta época procede el sarcófago de Eshmunazar II, conservado en el Museo del Louvre, cuya inscripción fenicia contiene el título del rey de los sidonios y referencias a las construcciones religiosas de su reinado.",
+          "referencias": "contexto histórico y epigráfico",
+          "fuentes": [
+            "OCDS",
+            "Louvre"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OCDS",
+              "localizador": "dinastas aqueménidas, helenismo, comercio, industrias; autoría por cotejar RL-05",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "procedencia, inscripción fenicia y rey de los sidonios",
+              "acceso": "extracto de catálogo consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Tras la conquista de Alejandro Magno, Sidón quedó integrada en el mundo helenístico y, posteriormente, en el ámbito romano. La continuidad de la actividad portuaria explica la presencia de la ciudad en las narraciones del Nuevo Testamento.",
+          "referencias": "contexto histórico; Hch 27:3",
+          "fuentes": [
+            "OCDS",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OCDS",
+              "localizador": "dinastas aqueménidas, helenismo, comercio, industrias; autoría por cotejar RL-05",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sidon-R12",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ṣīḏōn (צִידֹן), escrito también con la grafía plena צִידוֹן, corresponde a la forma fenicia ṣdn y a las denominaciones acadias Ṣidūna y Ṣidūnu. De la forma griega Σιδών procede la denominación española Sidón. Se ha relacionado el nombre con una raíz semítica asociada a la caza y la pesca, de donde deriva la interpretación tradicional de ciudad de pescadores, recogida por Jericke. La ficha onomástica de Sidón recoge esta misma propuesta.",
+          "referencias": "contexto lingüístico; Gn 10:15,19",
+          "fuentes": [
+            "JerSid",
+            "SidLex",
+            "OnomSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerSid",
+              "localizador": "líneas 17–49: nombres, Biblia, geografía, ocupación e historia; fecha editorial pendiente RL-05",
+              "acceso": "HTML abierto y leído"
+            },
+            {
+              "fuente": "SidLex",
+              "localizador": "grafías y correspondencias, no inferir traducción segura de BDB",
+              "acceso": "extracto lexicográfico consultado"
+            },
+            {
+              "fuente": "OnomSid",
+              "localizador": "Identificación y Etimología",
+              "acceso": "HTML consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica_pendiente": [
+        {
+          "id_afirmacion": "lugares/sidon-A1",
+          "seccion": "Introducción",
+          "accion": "matizar",
+          "texto_anterior": "Una de las ciudades más antiguas del mundo.",
+          "texto_propuesto": "Antigua ciudad portuaria de la costa del actual Líbano, importante centro cananeo y posteriormente fenicio.",
+          "pasajes_BES": "Gn 10:19; 49:13",
+          "fuentes": [
+            "OCDS",
+            "SidExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OCDS",
+              "localizador": "ciudad fenicia, comercio, industrias de púrpura y vidrio",
+              "estado_acceso": "extracto editorial; autoría pendiente RL-05"
+            },
+            {
+              "fuente": "SidExc",
+              "localizador": "ocupación desde finales del IV milenio",
+              "estado_acceso": "extracto institucional amplio"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A2",
+          "seccion": "Hechos bíblicos",
+          "accion": "corregir",
+          "texto_anterior": "Seguramente fue fundada por Sidón, primogénito de Canaán (Génesis 10:15).",
+          "texto_propuesto": "Gn 10:19 menciona Sidón como referencia septentrional del territorio cananeo.",
+          "pasajes_BES": "Gn 10:19",
+          "fuentes": [
+            "BES",
+            "BDBS"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:19",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "BDBS",
+              "localizador": "formas plenas y defectivas; Gn 10:15,19",
+              "estado_acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A3",
+          "seccion": "Hechos bíblicos",
+          "accion": "añadir",
+          "texto_anterior": "Seguramente fue fundada por Sidón, primogénito de Canaán (Génesis 10:15).",
+          "texto_propuesto": "Gn 49:13 menciona Sidón como referencia del alcance territorial de Zabulón en la bendición de Jacob; no demuestra control efectivo de la ciudad.",
+          "pasajes_BES": "Gn 49:13",
+          "fuentes": [
+            "BES",
+            "NET49"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 49:13",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "NET49",
+              "localizador": "Gn 49:13",
+              "estado_acceso": "texto indexado"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A4",
+          "seccion": "Hechos bíblicos",
+          "accion": "retirar",
+          "texto_anterior": "Seguramente fue fundada por Sidón, primogénito de Canaán (Génesis 10:15).",
+          "texto_propuesto": "Gn 10:15 presenta a Sidón como primogénito de Canaán, pero no afirma que fundara la ciudad. Conservar distinción entre topónimo y antropónimo, con relación contextual al Onomástico.",
+          "pasajes_BES": "Gn 10:15,19",
+          "fuentes": [
+            "BES",
+            "JerSid"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:15,19",
+              "estado_acceso": "corpus consultado"
+            },
+            {
+              "fuente": "JerSid",
+              "localizador": "Beschreibung, Gn 10:15 y topónimos",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            }
+          ],
+          "evidencia_tipo": "textual y/o decisión editorial; referencias fuera de Génesis pendientes",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A5",
+          "seccion": "Ubicación e identificación",
+          "accion": "conservar",
+          "texto_anterior": "Fue un destacado puerto fenicio ubicado en la costa del actual Líbano.",
+          "texto_propuesto": "Se identifica con Ṣaydā (Saida), en la costa libanesa, al norte de Tiro.",
+          "pasajes_BES": "Gn 10:19; 49:13",
+          "fuentes": [
+            "JerSid",
+            "BDBS"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerSid",
+              "localizador": "Beschreibung, Gn 10:15 y topónimos",
+              "estado_acceso": "extracto indexado; apertura directa fallida"
+            },
+            {
+              "fuente": "BDBS",
+              "localizador": "formas plenas y defectivas; Gn 10:15,19",
+              "estado_acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A6",
+          "seccion": "Historia y arqueología",
+          "accion": "matizar",
+          "texto_anterior": "Fundada sobre el tercer milenio a.C., Sidón floreció como un importante centro marítimo y comercial, exportando productos como vidrio, tintes púrpura y madera de cedro. Tuvo un impacto cultural significativo, influyendo en otras ciudades fenicias como Tiro y fundando colonias en el Mediterráneo.",
+          "texto_propuesto": "Las excavaciones del College Site documentan ocupación desde finales del cuarto milenio a. C.; no se debe confundir ocupación temprana con una fecha cierta de fundación urbana.",
+          "pasajes_BES": "Gn 10:19 (contexto)",
+          "fuentes": [
+            "SidExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidExc",
+              "localizador": "ocupación desde finales del IV milenio",
+              "estado_acceso": "extracto institucional amplio"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A7",
+          "seccion": "Historia y arqueología",
+          "accion": "añadir",
+          "texto_anterior": "Fundada sobre el tercer milenio a.C., Sidón floreció como un importante centro marítimo y comercial, exportando productos como vidrio, tintes púrpura y madera de cedro. Tuvo un impacto cultural significativo, influyendo en otras ciudades fenicias como Tiro y fundando colonias en el Mediterráneo.",
+          "texto_propuesto": "El estudio geoarqueológico de sus puertos documenta el aprovechamiento de ensenadas naturales durante la Edad del Bronce y transformaciones posteriores vinculadas con el comercio marítimo.",
+          "pasajes_BES": "Gn 10:19 (contexto)",
+          "fuentes": [
+            "SidHar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidHar",
+              "localizador": "Abstract, fases portuarias de Edad del Bronce e Hierro",
+              "estado_acceso": "resumen editorial; no artículo íntegro"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A8",
+          "seccion": "Historia y arqueología",
+          "accion": "matizar",
+          "texto_anterior": "Fundada sobre el tercer milenio a.C., Sidón floreció como un importante centro marítimo y comercial, exportando productos como vidrio, tintes púrpura y madera de cedro. Tuvo un impacto cultural significativo, influyendo en otras ciudades fenicias como Tiro y fundando colonias en el Mediterráneo.",
+          "texto_propuesto": "En época fenicia destacó por el comercio y actividades artesanales como la producción de púrpura y vidrio; no presentar el catálogo de exportaciones y colonias como hechos de la época de Génesis sin respaldo cronológico específico.",
+          "pasajes_BES": "Gn 10:19; 49:13 (contexto)",
+          "fuentes": [
+            "OCDS",
+            "SidHar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OCDS",
+              "localizador": "ciudad fenicia, comercio, industrias de púrpura y vidrio",
+              "estado_acceso": "extracto editorial; autoría pendiente RL-05"
+            },
+            {
+              "fuente": "SidHar",
+              "localizador": "Abstract, fases portuarias de Edad del Bronce e Hierro",
+              "estado_acceso": "resumen editorial; no artículo íntegro"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        },
+        {
+          "id_afirmacion": "lugares/sidon-A9",
+          "seccion": "Etimología (control interno)",
+          "accion": "conservar",
+          "texto_anterior": null,
+          "texto_propuesto": "Registrar grafía defectiva צִידֹן y variante plena צִידוֹן; no introducir etimología de pesca como segura sin estudio específico.",
+          "pasajes_BES": "Gn 10:19; 49:13",
+          "fuentes": [
+            "BDBS"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDBS",
+              "localizador": "formas plenas y defectivas; Gn 10:15,19",
+              "estado_acceso": "extracto lexicográfico indexado"
+            }
+          ],
+          "evidencia_tipo": "histórica, geográfica o filológica",
+          "justificacion": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico.",
+          "decision": "pendiente"
+        }
+      ],
+      "reservas": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico. Sin Simbolismo autónomo: evitar repetir episodios de la región. No afirmar fundación por Sidón ni fecha urbana exacta. La asociación con pesca es hipótesis lingüística. Mantener diferenciación entre cananeos y fenicios; no extrapolar actividades tardías a Génesis.",
+      "palabras": 697,
+      "cotejo_onomastico": {
+        "path": "docs/apendices/onomastico/sidon/index.html",
+        "sha": "832deb8bb57e56eb97d6d9a9b21e1320f8973a8f"
+      }
+    }
+  ],
+  "control": {
+    "fichas": 3,
+    "ids_unicos": 3,
+    "unidades": 27,
+    "ids_unidades_unicos": 27,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "academicas_pendientes_preservadas": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "descripcion_sin_encabezado": true,
+    "etimologias": true,
+    "previo_cerrado": true,
+    "damasco_no_reabierto": true,
+    "publicacion": false
+  },
+  "siguiente": "RL-03f.1",
+  "siguiente_fichas": [
+    "Alón-bacut",
+    "Betel",
+    "Canaán",
+    "Dotán",
+    "Encina de More",
+    "Hai",
+    "Siquem"
+  ],
+  "limites": "No CI, no publicación. Fuentes consultadas al nivel declarado. Referencias posteriores sustentadas por repertorio de Jericke y extractos; cotejo exhaustivo RL-05. No modificar HTML, BES, mapas, notas ni IDs. Damasco permanece cerrado. Incidencia Sidón Onomástico no se modifica. Las propuestas académicas siguen pendientes.",
+  "publicacion": false
+}
