@@ -318,6 +318,18 @@
       "url": "docs/apendices/animales/encina/index.html",
       "acceso": "HTML consultado directamente",
       "localizador": "cuerpo de ficha; cadd28f3add1328acde0bb36befc772df9946d3d"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "registro individual, mapas y menciones_proyectadas"
+    },
+    "Plan": {
+      "autor": "BIBLILU, RL-03a",
+      "url": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "familia RL-03f, sub_lotes RL-03f.1"
     }
   },
   "registros": [
@@ -502,38 +514,86 @@
           "fuentes": [
             "BES",
             "JerAl",
-            "OnomDeb",
-            "JerBet",
-            "BDBAl",
-            "Encina"
+            "RL02"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerAl",
+              "localizador": "Belege AT; Beschreibung, ll. 23–35",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/alon-bacut-A2",
           "texto": "Conservar distinción de ambas Déboras y de los árboles de Siquem y Betel.",
           "fuentes": [
-            "BES",
             "JerAl",
-            "OnomDeb",
-            "JerBet",
-            "BDBAl",
-            "Encina"
+            "BES",
+            "OnomDeb"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerAl",
+              "localizador": "Belege AT; Beschreibung, ll. 23–35",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "OnomDeb",
+              "localizador": "cuerpo de ficha; 3fa16d1a6e90c70d379184941bd741a942aff401",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/alon-bacut-A3",
           "texto": "Conservar etimología y mención Gn 35:8; añadir contexto Gn 24:59 como posibilidad.",
           "fuentes": [
-            "BES",
-            "JerAl",
-            "OnomDeb",
-            "JerBet",
             "BDBAl",
+            "BES",
+            "OnomDeb",
             "Encina"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BDBAl",
+              "localizador": "entrada אַלּוֹן בָּכוּת",
+              "acceso": "extracto lexicográfico indexado leído"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "OnomDeb",
+              "localizador": "cuerpo de ficha; 3fa16d1a6e90c70d379184941bd741a942aff401",
+              "acceso": "HTML consultado directamente"
+            },
+            {
+              "fuente": "Encina",
+              "localizador": "cuerpo de ficha; cadd28f3add1328acde0bb36befc772df9946d3d",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         }
       ],
       "reservas": "No equiparar la nodriza anónima con Débora de forma categórica. Sin mapa propio; no confundir enlace a cartografía P5 con asociación.",
@@ -956,11 +1016,16 @@
           "id": "lugares/bet-el-A1",
           "texto": "Identificar la ciudad con Beitin, distinguir posible santuario extraurbano discutido.",
           "fuentes": [
-            "BES",
-            "JerBet",
-            "BetExc"
+            "JerBet"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerBet",
+              "localizador": "Namensformen AT; Beschreibung, ll. 23–54",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            }
+          ]
         },
         {
           "id": "lugares/bet-el-A2",
@@ -968,9 +1033,26 @@
           "fuentes": [
             "BES",
             "JerBet",
-            "BetExc"
+            "RL02"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerBet",
+              "localizador": "Namensformen AT; Beschreibung, ll. 23–54",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/bet-el-A3",
@@ -980,17 +1062,51 @@
             "JerBet",
             "BetExc"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerBet",
+              "localizador": "Namensformen AT; Beschreibung, ll. 23–54",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "BetExc",
+              "localizador": "abstract; secuencia ocupacional Hierro I, IIB y helenística tardía",
+              "acceso": "resumen institucional consultado; extractos indexados de separata"
+            }
+          ]
         },
         {
           "id": "lugares/bet-el-A4",
           "texto": "Conservar las 12 menciones y cinco mapas; Gn 48:3 usa Luz.",
           "fuentes": [
             "BES",
-            "JerBet",
-            "BetExc"
+            "RL02",
+            "Plan"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "familia RL-03f, sub_lotes RL-03f.1",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         }
       ],
       "reservas": "Mantener inventario RL-02; en Gn 12:8 y 13:3 Betel es referencia al campamento situado entre Betel y Hai, no escenario urbano. Las referencias posteriores se cotejan definitivamente RL-05.",
@@ -1734,101 +1850,178 @@
           "id": "lugares/canaan-A1",
           "texto": "Confirmar tipología territorial y extensión variable; no igualar tierra prometida, región histórica y provincia egipcia.",
           "fuentes": [
-            "BES",
             "JerCan",
             "Kil",
-            "OnomCan",
-            "TrCan",
-            "UNESCOT",
             "Naaman",
-            "CanEgypt",
-            "CanCult",
-            "CanLex",
-            "CanEtym",
-            "CanWest",
-            "AstourMeta"
+            "BES"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerCan",
+              "localizador": "Beschreibung, ll. 37–46",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "Kil",
+              "localizador": "Introduction, entidad territorial, ciudades-estado, lengua y continuidad",
+              "acceso": "extracto editorial leído"
+            },
+            {
+              "fuente": "Naaman",
+              "localizador": "tesis de provincia egipcia",
+              "acceso": "resumen indexado leído"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ]
         },
         {
           "id": "lugares/canaan-A2",
           "texto": "Distinguir el antropónimo de Gn 9–10 y el gentilicio, preservando política HOM.",
           "fuentes": [
             "BES",
-            "JerCan",
-            "Kil",
             "OnomCan",
-            "TrCan",
-            "UNESCOT",
-            "Naaman",
-            "CanEgypt",
-            "CanCult",
-            "CanLex",
-            "CanEtym",
-            "CanWest",
-            "AstourMeta"
+            "TrCan"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "OnomCan",
+              "localizador": "cuerpo de ficha; e0a7665cccf4489191ad09091c428c877cfb58f9",
+              "acceso": "HTML consultado directamente"
+            },
+            {
+              "fuente": "TrCan",
+              "localizador": "cuerpo de ficha; 7f7b8494a8207f692b2a0a5cf72f55aa7765da1d",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/canaan-A3",
           "texto": "Ampliar cronología, ciudades-estado, documentación egipcia y continuidad arqueológica; evitar etnicidad uniforme.",
           "fuentes": [
-            "BES",
-            "JerCan",
             "Kil",
-            "OnomCan",
-            "TrCan",
             "UNESCOT",
-            "Naaman",
             "CanEgypt",
             "CanCult",
-            "CanLex",
-            "CanEtym",
-            "CanWest",
-            "AstourMeta"
+            "JerCan",
+            "Naaman"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "Kil",
+              "localizador": "Introduction, entidad territorial, ciudades-estado, lengua y continuidad",
+              "acceso": "extracto editorial leído"
+            },
+            {
+              "fuente": "UNESCOT",
+              "localizador": "Tell Balata, fortificaciones y redes de comercio; Labayu",
+              "acceso": "extractos institucionales indexados leídos; lista indicativa, no inscripción"
+            },
+            {
+              "fuente": "CanEgypt",
+              "localizador": "urbanización y relaciones con Egipto; autoría y fecha definitiva RL-05",
+              "acceso": "resumen institucional indexado"
+            },
+            {
+              "fuente": "CanCult",
+              "localizador": "Amarna, templos de las ciudades-estado; autoría RL-05",
+              "acceso": "extracto indexado leído"
+            },
+            {
+              "fuente": "JerCan",
+              "localizador": "Beschreibung, ll. 37–46",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "Naaman",
+              "localizador": "tesis de provincia egipcia",
+              "acceso": "resumen indexado leído"
+            }
+          ]
         },
         {
           "id": "lugares/canaan-A4",
           "texto": "Conservar 36 menciones proyectadas y diez asociaciones cartográficas; no añadir nuevos enlaces sin cotejo RL-05.",
           "fuentes": [
             "BES",
-            "JerCan",
-            "Kil",
-            "OnomCan",
-            "TrCan",
-            "UNESCOT",
-            "Naaman",
-            "CanEgypt",
-            "CanCult",
-            "CanLex",
-            "CanEtym",
-            "CanWest",
-            "AstourMeta"
+            "RL02",
+            "Plan"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "familia RL-03f, sub_lotes RL-03f.1",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/canaan-A5",
           "texto": "Presentar tres hipótesis etimológicas; no vincular significado a maldición de Noé como etimología demostrada.",
           "fuentes": [
-            "BES",
-            "JerCan",
-            "Kil",
-            "OnomCan",
-            "TrCan",
-            "UNESCOT",
-            "Naaman",
-            "CanEgypt",
-            "CanCult",
             "CanLex",
             "CanEtym",
             "CanWest",
-            "AstourMeta"
+            "AstourMeta",
+            "OnomCan",
+            "TrCan"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "CanLex",
+              "localizador": "topónimo y antropónimo, etimología dudosa",
+              "acceso": "extracto lexicográfico indexado"
+            },
+            {
+              "fuente": "CanEtym",
+              "localizador": "hipótesis etimológicas; no adoptar genealogía como derivación demostrada",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "CanWest",
+              "localizador": "hipótesis oeste, tierras bajas, púrpura",
+              "acceso": "extracto indexado leído, bibliografía definitiva RL-05"
+            },
+            {
+              "fuente": "AstourMeta",
+              "localizador": "kina'u / kin'anu, Occidente; DOI 10.1086/371830; no atribuir a Astour la tesis de púrpura sin cotejo",
+              "acceso": "ficha bibliográfica y resumen catalográfico, no artículo íntegro"
+            },
+            {
+              "fuente": "OnomCan",
+              "localizador": "cuerpo de ficha; e0a7665cccf4489191ad09091c428c877cfb58f9",
+              "acceso": "HTML consultado directamente"
+            },
+            {
+              "fuente": "TrCan",
+              "localizador": "cuerpo de ficha; 7f7b8494a8207f692b2a0a5cf72f55aa7765da1d",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         }
       ],
       "reservas": "Registrar incidencia de Onomástico sobre inferencia desde maldición. Ficha tribal Cananeo conserva etimología discutida; revisar atribución a Astour en RL-05 (su tesis catalogada es Occidente). No crear un contorno político único en RL-04.",
@@ -2160,57 +2353,103 @@
           "id": "lugares/dotan-A1",
           "texto": "Confirmar identificación habitual con Tell Dōtān y distinguir asentamiento del entorno donde transcurre Gn 37.",
           "fuentes": [
-            "BES",
             "JerDot",
-            "DotExc",
-            "DotWheaton",
-            "Elitzur",
-            "ElitzurExp",
-            "DotLex"
+            "BES"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerDot",
+              "localizador": "Beschreibung, ll. 39–45",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ]
         },
         {
           "id": "lugares/dotan-A2",
           "texto": "Conservar Gn 37:17 y mapa P6-27-2; no asignar pozo particular.",
           "fuentes": [
-            "BES",
-            "JerDot",
-            "DotExc",
-            "DotWheaton",
-            "Elitzur",
-            "ElitzurExp",
-            "DotLex"
+            "RL02",
+            "Plan",
+            "BES"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "familia RL-03f, sub_lotes RL-03f.1",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ]
         },
         {
           "id": "lugares/dotan-A3",
           "texto": "Añadir fases arqueológicas verificadas y referencia de Eliseo.",
           "fuentes": [
-            "BES",
             "JerDot",
             "DotExc",
-            "DotWheaton",
-            "Elitzur",
-            "ElitzurExp",
-            "DotLex"
+            "DotWheaton"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerDot",
+              "localizador": "Beschreibung, ll. 39–45",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "DotExc",
+              "localizador": "excavaciones, Bronce y Hierro; autoría editorial RL-05",
+              "acceso": "índice y extractos indexados leídos"
+            },
+            {
+              "fuente": "DotWheaton",
+              "localizador": "Joseph P. Free, campañas 1953–1964",
+              "acceso": "extracto institucional leído"
+            }
+          ]
         },
         {
           "id": "lugares/dotan-A4",
           "texto": "Conservar etimología tradicional como hipótesis; documentar acceso parcial a Elitzur.",
           "fuentes": [
-            "BES",
-            "JerDot",
-            "DotExc",
-            "DotWheaton",
+            "DotLex",
             "Elitzur",
-            "ElitzurExp",
-            "DotLex"
+            "ElitzurExp"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "DotLex",
+              "localizador": "formas y derivación incierta",
+              "acceso": "extracto lexicográfico indexado"
+            },
+            {
+              "fuente": "Elitzur",
+              "localizador": "pp. 283–290, 335, citadas en Elitzur, Vayeshev",
+              "acceso": "ficha editorial; contenido etimológico cotejado en extracto de exposición de Elitzur, no libro completo"
+            },
+            {
+              "fuente": "ElitzurExp",
+              "localizador": "dût, sufijos -an/-ain; referencia a libro 2004",
+              "acceso": "extracto indexado consultado"
+            }
+          ]
         }
       ],
       "reservas": "No equiparar pozo de José a cisterna excavada. Conservar mapa proyectado y bibliografía heredada. Identificación de posibles nombres egipcios discutida; omitida por escasez de evidencia.",
@@ -2395,29 +2634,68 @@
           "fuentes": [
             "BES",
             "JerMore",
-            "Encina"
+            "RL02"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerMore",
+              "localizador": "Namensformen AT; Beschreibung, ll. 19–43",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/encina-de-more-A2",
           "texto": "Distinguir otros árboles de Siquem y collado de More; no fusionar referentes ni añadir menciones sin aprobación.",
           "fuentes": [
             "BES",
-            "JerMore",
-            "Encina"
+            "JerMore"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerMore",
+              "localizador": "Namensformen AT; Beschreibung, ll. 19–43",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            }
+          ]
         },
         {
           "id": "lugares/encina-de-more-A3",
           "texto": "Conservar denominación BES encina; explicar alcance botánico del término y propuesta lingüística.",
           "fuentes": [
-            "BES",
             "JerMore",
             "Encina"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerMore",
+              "localizador": "Namensformen AT; Beschreibung, ll. 19–43",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "Encina",
+              "localizador": "cuerpo de ficha; cadd28f3add1328acde0bb36befc772df9946d3d",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         }
       ],
       "reservas": "Dt 11:30 presenta variantes textuales y localización discutida; no afirmar identidad física con otros árboles. Conservar acceso cartográfico contextual RL-02.",
@@ -2661,23 +2939,43 @@
           "id": "lugares/hai-A1",
           "texto": "Conservar asentamiento como tipo; identificación probable con et-Tell, alternativas no equivalentes.",
           "fuentes": [
-            "BES",
             "JerHai",
             "JerBet",
             "AiExc"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerHai",
+              "localizador": "Namensformen AT; Beschreibung, ll. 24–29, 44–57",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "JerBet",
+              "localizador": "Namensformen AT; Beschreibung, ll. 23–54",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "AiExc",
+              "localizador": "Bronce Antiguo, hiato y aldea Hierro I",
+              "acceso": "extracto indexado consultado; autoría institucional por confirmar RL-05"
+            }
+          ]
         },
         {
           "id": "lugares/hai-A2",
           "texto": "Corregir frase etimológica incompleta; explicar artículo hebreo y significado.",
           "fuentes": [
-            "BES",
-            "JerHai",
-            "JerBet",
-            "AiExc"
+            "JerHai"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerHai",
+              "localizador": "Namensformen AT; Beschreibung, ll. 24–29, 44–57",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            }
+          ]
         },
         {
           "id": "lugares/hai-A3",
@@ -2685,21 +2983,59 @@
           "fuentes": [
             "BES",
             "JerHai",
-            "JerBet",
-            "AiExc"
+            "AiExc",
+            "RL02"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerHai",
+              "localizador": "Namensformen AT; Beschreibung, ll. 24–29, 44–57",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "AiExc",
+              "localizador": "Bronce Antiguo, hiato y aldea Hierro I",
+              "acceso": "extracto indexado consultado; autoría institucional por confirmar RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/hai-A4",
           "texto": "Sin nuevo mapa/punto antes de RL-04.",
           "fuentes": [
-            "BES",
-            "JerHai",
-            "JerBet",
-            "AiExc"
+            "RL02",
+            "Plan",
+            "JerHai"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "familia RL-03f, sub_lotes RL-03f.1",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "JerHai",
+              "localizador": "Namensformen AT; Beschreibung, ll. 24–29, 44–57",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            }
+          ]
         }
       ],
       "reservas": "No usar ausencia del Bronce Reciente como datación automática de Génesis ni equiparar ciudad excavada con episodio de Josué. Evaluar mapa contextual y marcador con reserva en RL-04.",
@@ -3171,27 +3507,49 @@
           "id": "lugares/siquem-A1",
           "texto": "Confirmar Tell Balata y distinguir Neápolis/Nablus; corregir identificación imprecisa de la ficha vigente.",
           "fuentes": [
-            "BES",
             "JerSiq",
             "SiqExc",
-            "OnomSiq",
-            "UNESCOT",
-            "SiqLex"
+            "UNESCOT"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "JerSiq",
+              "localizador": "Beschreibung, ll. 52–72; Belege AT",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "SiqExc",
+              "localizador": "yacimiento al este de Nablus, estratigrafía; autoría/fecha RL-05",
+              "acceso": "extracto editorial indexado consultado"
+            },
+            {
+              "fuente": "UNESCOT",
+              "localizador": "Tell Balata, fortificaciones y redes de comercio; Labayu",
+              "acceso": "extractos institucionales indexados leídos; lista indicativa, no inscripción"
+            }
+          ]
         },
         {
           "id": "lugares/siquem-A2",
           "texto": "Separar antropónimo y topónimo según HOM; Gn 33:19 y 34 conservan enlaces al personaje.",
           "fuentes": [
             "BES",
-            "JerSiq",
-            "SiqExc",
-            "OnomSiq",
-            "UNESCOT",
-            "SiqLex"
+            "OnomSiq"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "OnomSiq",
+              "localizador": "cuerpo de ficha; 18a85f568b8466d2df12e4da9290d49a5838e985",
+              "acceso": "HTML consultado directamente"
+            }
+          ]
         },
         {
           "id": "lugares/siquem-A3",
@@ -3199,25 +3557,65 @@
           "fuentes": [
             "BES",
             "JerSiq",
-            "SiqExc",
-            "OnomSiq",
             "UNESCOT",
-            "SiqLex"
+            "SiqExc"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JerSiq",
+              "localizador": "Beschreibung, ll. 52–72; Belege AT",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            },
+            {
+              "fuente": "UNESCOT",
+              "localizador": "Tell Balata, fortificaciones y redes de comercio; Labayu",
+              "acceso": "extractos institucionales indexados leídos; lista indicativa, no inscripción"
+            },
+            {
+              "fuente": "SiqExc",
+              "localizador": "yacimiento al este de Nablus, estratigrafía; autoría/fecha RL-05",
+              "acceso": "extracto editorial indexado consultado"
+            }
+          ]
         },
         {
           "id": "lugares/siquem-A4",
           "texto": "Conservar seis menciones y cinco mapas; presentar capitalidad limitada al comienzo de Jeroboam según 1 R 12:25.",
           "fuentes": [
             "BES",
-            "JerSiq",
-            "SiqExc",
-            "OnomSiq",
-            "UNESCOT",
-            "SiqLex"
+            "RL02",
+            "Plan",
+            "JerSiq"
           ],
-          "decision": "pendiente_aprobacion"
+          "decision": "pendiente_aprobacion",
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registro individual, mapas y menciones_proyectadas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "familia RL-03f, sub_lotes RL-03f.1",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "JerSiq",
+              "localizador": "Beschreibung, ll. 52–72; Belege AT",
+              "acceso": "HTML consultado mediante apertura; apartados indicados"
+            }
+          ]
         }
       ],
       "reservas": "No afirmar que Nablus actual coincide espacialmente con la ciudad antigua ni adjudicar edificios concretos a episodios narrativos. No duplicar enlaces a antropónimo. No añadir mención Gn 34 sin mención literal geográfica.",
@@ -3259,7 +3657,21 @@
     "descripcion_sin_encabezado": true,
     "etimologias": true,
     "retrospectiva_cerrada": true,
-    "publicacion": false
+    "publicacion": false,
+    "fuentes_academicas_especificas": true,
+    "relaciones_geograficas_resueltas": true,
+    "relaciones_interapendices": {
+      "verificadas": [
+        "onomastico/debora-nodriza-rebeca",
+        "onomastico/canaan",
+        "onomastico/siquem-hijo-de-hamor",
+        "tribus/cananeo",
+        "animales/encina",
+        "objetos/altar",
+        "objetos/escalera-de-jacob"
+      ],
+      "estado": "existencia de fichas cotejada; hiperenlaces definitivos RL-05"
+    }
   },
   "siguiente": "RL-03g.1",
   "siguiente_fichas": [
@@ -3270,6 +3682,6 @@
     "Belén (Efrata)",
     "Migdal-eder"
   ],
-  "limites": "No publicación ni CI. Cotejo de fuentes al nivel de acceso declarado; referencias posteriores, metadatos completos y enlaces cruzados definitivos en RL-05. Las propuestas cartográficas no alteran asociaciones ni geometrías. La matriz académica recoge las decisiones por ficha; las fuentes concretas por párrafo están en la matriz de trazabilidad. Sin modificación de BES, HTML ni Onomástico.",
+  "limites": "No publicación ni CI. Cotejo de fuentes al nivel de acceso declarado; referencias posteriores, metadatos completos y enlaces cruzados definitivos en RL-05. Las propuestas cartográficas no alteran asociaciones ni geometrías. Matrices académica y textual con fuentes y localizadores por unidad; no se ha realizado cotejo exhaustivo de cada publicación íntegra. Sin modificación de BES, HTML ni Onomástico.",
   "publicacion": false
 }
