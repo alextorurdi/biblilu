@@ -81,7 +81,8 @@
     "Verificar explícitamente fuentes externas en cada nueva redacción; no dar por confirmado acceso heredado a partir de su registro. Si fuente no accesible, marcarla como candidata.",
     "Modelo aprobado sin subtítulos internos en Historia y arqueología; evitar detalles posteriores sin pertinencia bíblica o histórica. Mantener párrafos cronológicos; excepción motivada requiere aprobación.",
     "Aclaración editorial expresa 2026-12-14: Simbolismo (Simbología) precede a Etimología; puede incorporar rótulos temáticos opcionales en negrita al comienzo de párrafo según HOM (Oro, Arca de Noé, Serpiente). Historia y arqueología mantiene un único encabezado. La etimología debe explicar hipótesis lingüísticas, no limitarse al origen narrativo del nombre, cotejando Onomástico cuando haya homónimo. Si es desconocida, explicitarlo y documentar correspondencias sin inventar significados.",
-    "Aclaración editorial expresa 2026-12-14: expresar la incertidumbre de identificación o localización de forma breve y natural, preferentemente una sola vez por cuestión (p. ej., «su ubicación es incierta»). Evitar repetir advertencias de ausencia de prueba o corroboración en varios apartados. Distinguir hipótesis de hechos sin insistencia retórica; conservar niveles de certeza, reservas y justificación en la matriz interna y cartografía. No reabrir fichas ya aprobadas automáticamente."
+    "Aclaración editorial expresa 2026-12-14: expresar la incertidumbre de identificación o localización de forma breve y natural, preferentemente una sola vez por cuestión (p. ej., «su ubicación es incierta»). Evitar repetir advertencias de ausencia de prueba o corroboración en varios apartados. Distinguir hipótesis de hechos sin insistencia retórica; conservar niveles de certeza, reservas y justificación en la matriz interna y cartografía. No reabrir fichas ya aprobadas automáticamente.",
+    "Aclaración expresa del usuario (2026-12-14): la descripción inicial no llevará encabezado, conforme a HOM. El rótulo interno Descripción inicial no se renderiza. Aplicación transversal al integrar todos los candidatos en RL-06, incluidos los cerrados, sin reabrir textos aprobados. En la redacción pública basta una advertencia breve por cuestión; no añadir coletillas de falta de prueba a contextos históricos o hipótesis ya calificados."
   ],
   "control": {
     "total": 106,
@@ -1114,7 +1115,7 @@
   },
   "formato_editorial": {
     "orden_apartados": [
-      "Introducción",
+      "Descripción inicial",
       "Hechos bíblicos",
       "Ubicación e identificación",
       "Historia y arqueología",
@@ -1152,8 +1153,14 @@
     ],
     "fecha": "2026-12-14",
     "tratamiento_incertidumbre": {
-      "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
-      "reservas": "mantener en matriz interna y metadatos"
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
     }
   },
   "incidencias_transversales": [
@@ -1168,6 +1175,13 @@
       "id": "RL-03A-ASIRIA-GN25-18",
       "estado": "pendiente_cotejo_RL05",
       "motivo": "MT Gn 25:18 contiene referencia a Asiria según BDB; BES omite ese segmento. No añadir mención ni cambiar BES sin aprobación."
+    },
+    {
+      "id": "RL-03A-FORMATO-DESCRIPCION",
+      "estado": "norma_aprobada_integracion_pendiente",
+      "fecha": "2026-12-14",
+      "alcance": "Todas las fichas del apéndice; sin alterar archivos cerrados ni HTML público",
+      "control_RL06": "Comprobar que ningún bloque inicial renderice h2 Introducción o Descripción inicial; aplicar también a candidatos históricos."
     }
   ]
 }
