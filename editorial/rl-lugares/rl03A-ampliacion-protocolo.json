@@ -96,7 +96,7 @@
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 29,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 3
   },
   "registro": [
     {
@@ -321,7 +321,7 @@
       "tipo": "asentamiento",
       "principal": "lugares/dan",
       "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -591,7 +591,7 @@
       "tipo": "referente_o_tipo_discutido",
       "principal": "lugares/hoba",
       "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -951,7 +951,7 @@
       "tipo": "asentamiento",
       "principal": "lugares/sidon",
       "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1098,21 +1098,25 @@
   },
   "siguiente": "RL-03A-RL-03b",
   "retrospectiva": {
-    "fase": "RL-03A-RL-03d.4",
-    "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
+    "fase": "RL-03A-RL-03e.1",
+    "archivo": "editorial/rl-lugares/rl03A-rl03e1-redacciones.json",
     "fichas": [
-      "lugares/goim",
-      "lugares/eufrates",
-      "lugares/hidekel"
+      "lugares/dan",
+      "lugares/hoba",
+      "lugares/sidon"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03A-RL-03e.1",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03f.1",
     "siguiente_fichas": [
-      "Dan",
-      "Hoba",
-      "Sidón"
+      "Alón-bacut",
+      "Betel",
+      "Canaán",
+      "Dotán",
+      "Encina de More",
+      "Hai",
+      "Siquem"
     ],
-    "cierre_familia": {
+    "cierre_familia_previa": {
       "fase": "RL-03A-RL-03d",
       "estado": "cerrada_definitivamente",
       "fecha": "2026-12-14",
@@ -1207,6 +1211,13 @@
       "fecha": "2026-12-14",
       "alcance": "Todas las fichas del apéndice; sin alterar archivos cerrados ni HTML público",
       "control_RL06": "Comprobar que ningún bloque inicial renderice h2 Introducción o Descripción inicial; aplicar también a candidatos históricos."
+    },
+    {
+      "id": "RL-03A-ONOM-SIDON",
+      "estado": "pendiente_revision_onomastico",
+      "ficha": "onomastico/sidon",
+      "motivo": "Gn 10:15 presenta al primogénito de Canaán, no afirma fundación de ciudad; revisar atribución «Probablemente fundador» y separar propuesta etimológica de hecho. No se modifica la ficha.",
+      "sha": "832deb8bb57e56eb97d6d9a9b21e1320f8973a8f"
     }
   ]
 }
