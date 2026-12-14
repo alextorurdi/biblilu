@@ -95,7 +95,7 @@
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 17,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 3
   },
   "registro": [
     {
@@ -149,7 +149,7 @@
       "tipo": "territorio_region",
       "principal": "lugares/asiria",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -257,7 +257,7 @@
       "tipo": "asentamiento",
       "principal": "lugares/cala",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -284,7 +284,7 @@
       "tipo": "asentamiento",
       "principal": "lugares/ciudad-de-nacor",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1097,20 +1097,20 @@
   },
   "siguiente": "RL-03A-RL-03b",
   "retrospectiva": {
-    "fase": "RL-03A-RL-03c.3",
-    "archivo": "editorial/rl-lugares/rl03A-rl03c3-redacciones.json",
+    "fase": "RL-03A-RL-03d.1",
+    "archivo": "editorial/rl-lugares/rl03A-rl03d1-redacciones.json",
     "fichas": [
-      "lugares/elam",
-      "lugares/elasar"
+      "lugares/asiria",
+      "lugares/cala",
+      "lugares/ciudad-de-nacor"
     ],
-    "estado": "familia_RL03c_cerrada",
-    "siguiente": "RL-03A-RL-03d.1",
+    "estado": "pendiente_aprobacion",
+    "siguiente": "RL-03A-RL-03d.2",
     "siguiente_fichas": [
-      "Asiria",
-      "Cala",
-      "Ciudad de Nacor"
-    ],
-    "sha_redacciones": "107bef8e7ceadaffad9569d8c3e6ccfe36cb5a6a"
+      "Harán",
+      "Mesopotamia",
+      "Nínive"
+    ]
   },
   "formato_editorial": {
     "orden_apartados": [
@@ -1163,6 +1163,11 @@
       "ficha": "onomastico/elam",
       "motivo": "Etimología hebrea de eternidad no confirmada para topónimo; cotejar con Tribus Elamitas y documentación Elamtu/Ha(l)tamti. No se modifica la ficha.",
       "sha": "2a4c7f4a63c2deb967fbbcb1d276c815d0b9156e"
+    },
+    {
+      "id": "RL-03A-ASIRIA-GN25-18",
+      "estado": "pendiente_cotejo_RL05",
+      "motivo": "MT Gn 25:18 contiene referencia a Asiria según BDB; BES omite ese segmento. No añadir mención ni cambiar BES sin aprobación."
     }
   ]
 }
