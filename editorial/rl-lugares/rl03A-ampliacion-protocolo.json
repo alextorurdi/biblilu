@@ -87,16 +87,16 @@
   "control": {
     "total": 106,
     "unicos": 106,
-    "revisadas": 39,
+    "revisadas": 45,
     "aprobadas": 39,
-    "pendientes_aprobacion": 0,
-    "restantes": 67,
+    "pendientes_aprobacion": 6,
+    "restantes": 61,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 39,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 6
   },
   "registro": [
     {
@@ -131,8 +131,8 @@
       "titulo": "Adulam",
       "tipo": "asentamiento",
       "principal": "lugares/adulam",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -212,8 +212,8 @@
       "titulo": "Belén (Efrata)",
       "tipo": "asentamiento",
       "principal": "lugares/belen",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -419,8 +419,8 @@
       "titulo": "Enaim",
       "tipo": "referente_o_tipo_discutido",
       "principal": "lugares/enaim",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -698,8 +698,8 @@
       "titulo": "Migdal-eder",
       "tipo": "paraje_hito",
       "principal": "lugares/migdal-eder",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -824,8 +824,8 @@
       "titulo": "Quezib",
       "tipo": "asentamiento",
       "principal": "lugares/quezib",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1022,8 +1022,8 @@
       "titulo": "Timnat",
       "tipo": "asentamiento",
       "principal": "lugares/timnat",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1244,26 +1244,24 @@
     "restantes": 74
   },
   "revision_integral_actual": {
-    "fase": "RL-03f.1",
-    "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+    "fase": "RL-03g.1",
+    "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
     "fichas": [
-      "lugares/alon-bacut",
-      "lugares/bet-el",
-      "lugares/canaan",
-      "lugares/dotan",
-      "lugares/encina-de-more",
-      "lugares/hai",
-      "lugares/siquem"
+      "lugares/adulam",
+      "lugares/enaim",
+      "lugares/quezib",
+      "lugares/timnat",
+      "lugares/belen",
+      "lugares/migdal-eder"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03g.1",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03g.2",
     "siguiente_fichas": [
-      "Adulam",
-      "Enaim",
-      "Quezib",
-      "Timnat",
-      "Belén (Efrata)",
-      "Migdal-eder"
+      "Cueva de Macpela",
+      "Hebrón",
+      "Macpela",
+      "Mamre",
+      "Quiriat-arba"
     ]
   }
 }
