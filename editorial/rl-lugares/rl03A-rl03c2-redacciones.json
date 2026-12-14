@@ -1,0 +1,1192 @@
+{
+  "fase": "RL-03A-RL-03c.2",
+  "fecha": "2026-12-14",
+  "estado": "redacciones_integrales_pendientes_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "1300cd52e8739bc005ea8f36610ffb063c90a094"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-rl03c1-redacciones.json",
+      "sha": "eb5e8860b9efebdbf8404b2caabbf8f52cc32dff"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03c1-propuestas.json",
+      "sha": "a3e66f09704af2432c85ba5bbf2e03975c273250"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Introducción",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
+      "reservas": "mantener en matriz interna y metadatos"
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU. BES 2026.",
+      "url": "data/genesis_1_24_bes.json",
+      "acceso": "corpus leído directamente",
+      "localizador": "pasajes indicados"
+    },
+    "Uruk": {
+      "autor": "Department of Ancient Near Eastern Art. (2003). Uruk: The First City. Metropolitan Museum of Art.",
+      "url": "https://www.metmuseum.org/essays/uruk-the-first-city",
+      "acceso": "ensayo HTML leído",
+      "localizador": "párrafos sobre arquitectura, artes y Gilgamesh"
+    },
+    "Writing": {
+      "autor": "Department of Ancient Near Eastern Art. (2004). The Origins of Writing. Metropolitan Museum of Art.",
+      "url": "https://www.metmuseum.org/it/essays/the-origins-of-writing",
+      "acceso": "extractos HTML consultados",
+      "localizador": "párrafos sobre administración y primeras tablillas"
+    },
+    "Selz": {
+      "autor": "Selz, G. J. (2020). The Uruk phenomenon. En The Oxford History of the Ancient Near East, vol. 1, pp. 163–244.",
+      "url": "https://doi.org/10.1093/oso/9780190687854.003.0004",
+      "acceso": "resumen editorial; no capítulo íntegro",
+      "localizador": "Abstract"
+    },
+    "BakerU": {
+      "autor": "Baker, H. D. (2016; revisión 2024). Uruk, Hellenistic. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6650",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract"
+    },
+    "OraccU": {
+      "autor": "ePSD2. Unug/Uruk.",
+      "url": "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0048210.html",
+      "acceso": "resultado lexicográfico indexado",
+      "localizador": "o0048210"
+    },
+    "OraccLex": {
+      "autor": "ORACC. Digital Corpus of Cuneiform Lexical Texts, Q000156.",
+      "url": "https://oracc.museum.upenn.edu/dcclt/signlists/Q000156",
+      "acceso": "extracto indexado de lista de signos",
+      "localizador": "líneas 157–159"
+    },
+    "Jericke": {
+      "autor": "Jericke, D. Erech. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=34",
+      "acceso": "extracto indexado",
+      "localizador": "identificación con Uruk"
+    },
+    "Clayden": {
+      "autor": "Clayden, T. (2024). Sngr/Samḫarû/Sanḫara/Šinʿār and the implications for early Kassite history. KASKAL, n.s. 1, 33–68.",
+      "url": "https://doi.org/10.30687/KASKAL/5235-1939/2024/01/003",
+      "acceso": "resumen editorial leído; texto HTML íntegro no abrió",
+      "localizador": "Abstract; hipótesis de vinculación de nombres"
+    },
+    "BakerB": {
+      "autor": "Baker, H. D. Babylonia. Oxford Classical Dictionary.",
+      "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548548706",
+      "acceso": "fuente heredada, no reconfirmada en este turno; candidata RL-05",
+      "localizador": "resumen"
+    },
+    "Chron": {
+      "autor": "ORACC. Ancient Mesopotamian Gods and Goddesses: Mesopotamian history: the basics.",
+      "url": "https://oracc.museum.upenn.edu/amgg/mesopotamianhistory/",
+      "acceso": "extracto indexado",
+      "localizador": "tabla cronológica, Acad y Ur III"
+    },
+    "ShinarBible": {
+      "autor": "Bible Gateway. NIV/ESV/NASB.",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A1%2CGenesis+10%3A10%2CGenesis+11%3A2%2CGenesis+10%3A22%2CIsaiah+11%3A11%2CZechariah+5%3A11%2CDaniel+1%3A2&version=NIV%3BESV%3BNASB",
+      "acceso": "pasajes indexados; fuera de BES",
+      "localizador": "Is 11:11; Dn 1:2; Zac 5:11"
+    },
+    "Saggs": {
+      "autor": "Saggs, H. W. F. (1960). Ur of the Chaldees: A problem of identification. Iraq, 22, 200–209.",
+      "url": "https://doi.org/10.2307/4199686",
+      "acceso": "extracto editorial leído; no artículo íntegro",
+      "localizador": "Extract, argumentos Urfa y Tell al-Muqayyar"
+    },
+    "Hammer": {
+      "autor": "Hammer, E., & Di Michele, A. (2023). The suburbs of the early Mesopotamian city of Ur (Tell al-Muqayyar, Iraq). American Journal of Archaeology, 127(4), 449–479.",
+      "url": "https://doi.org/10.1086/725907",
+      "acceso": "texto HTML abierto, secciones consultadas",
+      "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios"
+    },
+    "Graves": {
+      "autor": "Department of Ancient Near Eastern Art. (2003). Ur: The Royal Graves. Metropolitan Museum of Art.",
+      "url": "https://www.metmuseum.org/zh/essays/ur-the-royal-graves",
+      "acceso": "extracto indexado",
+      "localizador": "cementerio real y Puabi"
+    },
+    "Puabi": {
+      "autor": "Penn Museum. Queen Puabi’s Headdress from the Royal Cemetery at Ur.",
+      "url": "https://collections.penn.museum/collections/highlights/neareast/puabi.php",
+      "acceso": "extracto indexado",
+      "localizador": "objeto y contexto funerario"
+    },
+    "Zig": {
+      "autor": "German, S. (2015). Ziggurat of Ur. Smarthistory.",
+      "url": "https://smarthistory.org/ziggurat-of-ur/",
+      "acceso": "extracto indexado",
+      "localizador": "Ur-Nammu, Nanna, ca. 2100 a. C."
+    },
+    "OraccUr": {
+      "autor": "ePSD2. Urim.",
+      "url": "https://oracc.museum.upenn.edu/epsd2/names/cbd/qpn-x-places/x000000550.html",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "Urim, variantes gráficas"
+    },
+    "Chaldeans": {
+      "autor": "Encyclopaedia Iranica. (1991). Chaldeans.",
+      "url": "https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes/",
+      "acceso": "entrada HTML leída",
+      "localizador": "atestiguación desde siglo IX a. C."
+    },
+    "UrBible": {
+      "autor": "ESV. Genesis 15:7; Joshua 24:2; Nehemiah 9:7; Acts 7:2,4.",
+      "url": "https://www.esv.org/Genesis%2B15%3A7%3BJoshua%2B24%3A2%3BNehemiah%2B9%3A7%3BActs%2B7%3A2%3BActs%2B7%3A4/",
+      "acceso": "resultado indexado; referencias externas a BES",
+      "localizador": "Jos 24:2; Neh 9:7; Hch 7:2,4"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/erec",
+      "titulo": "Erec",
+      "propuesta": "RL-03A-RL-03c.2a",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "אֶרֶךְ",
+      "transliteracion": "ʾereḵ",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "precision_geometrica_provisional": "yacimiento",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Antigua ciudad de Mesopotamia meridional identificada con Uruk, uno de los centros urbanos más importantes del cuarto milenio a. C. En Génesis 10:10 figura entre las primeras ciudades del reino de Nimrod, en la tierra de Sinar."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis presenta Erec junto a Babel, Acad y Calne al describir el comienzo del reino de Nimrod, hijo de Cus (Gn 10:8–10). Es la única mención directa de esta ciudad en Génesis."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Erec corresponde al yacimiento de Warka, en el sur del actual Irak, al sureste de Babilonia, en la llanura del bajo Éufrates. Su entorno formaba parte de la antigua región de Sumer."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Uruk dio nombre a una de las grandes etapas de la prehistoria tardía mesopotámica. Durante el cuarto milenio a. C. la concentración de población y la especialización de las actividades económicas favorecieron la formación de instituciones urbanas. La cultura material asociada a Uruk alcanzó otras regiones de Asia occidental, especialmente Siria, Anatolia e Irán (Selz, 2020).",
+            "Hacia 3200 a. C., Uruk destacaba por sus grandes construcciones de adobe. Algunos edificios monumentales se ornamentaban con mosaicos formados por pequeños conos de arcilla coloreados. Los objetos artísticos y las técnicas de fabricación documentados en el yacimiento muestran un alto grado de especialización artesanal.",
+            "Entre los hallazgos más importantes figuran las tablillas de arcilla con signos protocuneiformes, utilizadas en actividades de registro y gestión de recursos. La necesidad de contabilizar productos y distribuir raciones contribuyó al desarrollo de sistemas gráficos que precedieron a la escritura cuneiforme. Uruk constituye, por tanto, un lugar fundamental para estudiar las primeras etapas de la escritura mesopotámica.",
+            "Durante el período Dinástico Arcaico, Uruk continuó siendo una ciudad de relevancia política. La tradición literaria mesopotámica atribuyó a Gilgamesh la construcción de sus murallas. Este personaje, posiblemente un gobernante del tercer milenio a. C., se convirtió en protagonista de relatos que culminaron en la Epopeya de Gilgamesh.",
+            "La importancia de Uruk no se limitó a sus primeras etapas de urbanización. Todavía en época helenística, sus instituciones religiosas mantuvieron la arquitectura tradicional babilónica y la producción de documentos cuneiformes. Los recintos dedicados a Anu, Ištar y Nanaya desempeñaban un papel destacado en la ciudad, cuyos sacerdotes contribuyeron a conservar y transmitir el saber mesopotámico (Baker, 2016, revisión de 2024)."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "La forma hebrea ʾereḵ (אֶרֶךְ) corresponde al topónimo acadio Uruk, registrado también mediante el signo que representa el nombre sumerio Unug. Las listas léxicas cuneiformes permiten reconocer ambas denominaciones. La relación entre Unug y voces sumerias asociadas a la idea de morada ha sugerido posibles explicaciones del nombre; su origen último es incierto."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:10"
+        ],
+        "apoyo": [
+          "Gn 10:8–10"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Erec"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Erec",
+            "index": 14
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/babel",
+        "lugares/acad",
+        "lugares/calne",
+        "lugares/sinar",
+        "lugares/eufrates",
+        "lugares/ur-de-los-caldeos",
+        "onomastico/nimrod"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Jericke",
+        "Selz",
+        "BakerU",
+        "Uruk",
+        "Writing",
+        "OraccU",
+        "OraccLex"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/erec-R1",
+          "seccion": "Introducción",
+          "texto": "Antigua ciudad de Mesopotamia meridional identificada con Uruk, uno de los centros urbanos más importantes del cuarto milenio a. C. En Génesis 10:10 figura entre las primeras ciudades del reino de Nimrod, en la tierra de Sinar.",
+          "referencias": "Gn 10:10",
+          "fuentes": [
+            "BES",
+            "Jericke",
+            "Selz"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:10",
+              "acceso": "corpus leído directamente"
+            },
+            {
+              "fuente": "Jericke",
+              "localizador": "identificación con Uruk",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Selz",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial; no capítulo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis presenta Erec junto a Babel, Acad y Calne al describir el comienzo del reino de Nimrod, hijo de Cus (Gn 10:8–10). Es la única mención directa de esta ciudad en Génesis.",
+          "referencias": "Gn 10:8–10",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:8–10",
+              "acceso": "corpus leído directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Erec corresponde al yacimiento de Warka, en el sur del actual Irak, al sureste de Babilonia, en la llanura del bajo Éufrates. Su entorno formaba parte de la antigua región de Sumer.",
+          "referencias": "Gn 10:10 (contexto)",
+          "fuentes": [
+            "Jericke",
+            "BakerU"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Jericke",
+              "localizador": "identificación con Uruk",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "BakerU",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R4",
+          "seccion": "Historia y arqueología",
+          "texto": "Uruk dio nombre a una de las grandes etapas de la prehistoria tardía mesopotámica. Durante el cuarto milenio a. C. la concentración de población y la especialización de las actividades económicas favorecieron la formación de instituciones urbanas. La cultura material asociada a Uruk alcanzó otras regiones de Asia occidental, especialmente Siria, Anatolia e Irán (Selz, 2020).",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Selz"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Selz",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial; no capítulo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Hacia 3200 a. C., Uruk destacaba por sus grandes construcciones de adobe. Algunos edificios monumentales se ornamentaban con mosaicos formados por pequeños conos de arcilla coloreados. Los objetos artísticos y las técnicas de fabricación documentados en el yacimiento muestran un alto grado de especialización artesanal.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Uruk"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Uruk",
+              "localizador": "párrafos sobre arquitectura, artes y Gilgamesh",
+              "acceso": "ensayo HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Entre los hallazgos más importantes figuran las tablillas de arcilla con signos protocuneiformes, utilizadas en actividades de registro y gestión de recursos. La necesidad de contabilizar productos y distribuir raciones contribuyó al desarrollo de sistemas gráficos que precedieron a la escritura cuneiforme. Uruk constituye, por tanto, un lugar fundamental para estudiar las primeras etapas de la escritura mesopotámica.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Writing",
+            "Selz"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Writing",
+              "localizador": "párrafos sobre administración y primeras tablillas",
+              "acceso": "extractos HTML consultados"
+            },
+            {
+              "fuente": "Selz",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial; no capítulo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el período Dinástico Arcaico, Uruk continuó siendo una ciudad de relevancia política. La tradición literaria mesopotámica atribuyó a Gilgamesh la construcción de sus murallas. Este personaje, posiblemente un gobernante del tercer milenio a. C., se convirtió en protagonista de relatos que culminaron en la Epopeya de Gilgamesh.",
+          "referencias": "contexto histórico y literario",
+          "fuentes": [
+            "Uruk"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Uruk",
+              "localizador": "párrafos sobre arquitectura, artes y Gilgamesh",
+              "acceso": "ensayo HTML leído"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "La importancia de Uruk no se limitó a sus primeras etapas de urbanización. Todavía en época helenística, sus instituciones religiosas mantuvieron la arquitectura tradicional babilónica y la producción de documentos cuneiformes. Los recintos dedicados a Anu, Ištar y Nanaya desempeñaban un papel destacado en la ciudad, cuyos sacerdotes contribuyeron a conservar y transmitir el saber mesopotámico (Baker, 2016, revisión de 2024).",
+          "referencias": "contexto histórico posterior",
+          "fuentes": [
+            "BakerU"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BakerU",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/erec-R9",
+          "seccion": "Etimología",
+          "texto": "La forma hebrea ʾereḵ (אֶרֶךְ) corresponde al topónimo acadio Uruk, registrado también mediante el signo que representa el nombre sumerio Unug. Las listas léxicas cuneiformes permiten reconocer ambas denominaciones. La relación entre Unug y voces sumerias asociadas a la idea de morada ha sugerido posibles explicaciones del nombre; su origen último es incierto.",
+          "referencias": "Gn 10:10",
+          "fuentes": [
+            "OraccU",
+            "OraccLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OraccU",
+              "localizador": "o0048210",
+              "acceso": "resultado lexicográfico indexado"
+            },
+            {
+              "fuente": "OraccLex",
+              "localizador": "líneas 157–159",
+              "acceso": "extracto indexado de lista de signos"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Conservar mapa de Erec. No incorporar cifras de población de Algaze sin cotejo exacto. No presentar origen único universal de la escritura. La asociación léxica de morada no establece una derivación.",
+      "palabras": 422
+    },
+    {
+      "id_ficha": "lugares/sinar",
+      "titulo": "Sinar",
+      "propuesta": "RL-03A-RL-03c.2b",
+      "nivel": "intermedio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "שִׁנְעָר",
+      "transliteracion": "šinʿār",
+      "tipo": "territorio_region",
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "confirmada regional; límites indeterminados",
+      "precision_geometrica_provisional": "regional",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Región de Mesopotamia meridional, correspondiente en términos generales a Babilonia. En Génesis se presenta como el territorio de las primeras ciudades del reino de Nimrod y de la llanura en la que se establecieron los constructores de Babel."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:10 sitúa Babel, Erec, Acad y Calne en la tierra de Sinar. En Génesis 11:1–9, un grupo humano que compartía una misma lengua se establece en una llanura de esta región y emprende la construcción de una ciudad y una torre. El episodio culmina con la confusión de las lenguas y la dispersión de sus habitantes.",
+            "En Génesis 14:1,9, Amrafel aparece como rey de Sinar y miembro de la coalición de cuatro reyes enfrentada a los gobernantes de la región de Sodoma. Su identificación histórica permanece discutida.",
+            "El nombre reaparece en otros libros del Antiguo Testamento. Isaías 11:11 incluye Sinar entre las regiones de las que serían reunidos los supervivientes del pueblo de Dios. Daniel 1:2 sitúa en esta tierra el traslado de utensilios del templo de Jerusalén por Nabucodonosor. Zacarías 5:11 menciona Sinar como destino de la mujer que personifica la maldad en una visión profética."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Sinar se asocia a la llanura aluvial de los cursos inferiores del Tigris y el Éufrates, principalmente en el actual Irak. Comprende el ámbito de las ciudades de Sumer y Acad y de la posterior Babilonia. Sus límites exactos no están definidos; no equivale a toda Mesopotamia, que incluye también las regiones septentrionales y el territorio histórico de Asiria."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "En esta región se desarrollaron algunos de los principales núcleos de urbanización de la Antigüedad. Ciudades como Uruk y Ur concentraron actividades agrícolas, artesanales, religiosas y administrativas. El aprovechamiento de los recursos fluviales contribuyó a sostener comunidades urbanas y sistemas de organización cada vez más complejos.",
+            "Durante el tercer milenio a. C. coexistieron ciudades-estado y posteriormente se formaron poderes territoriales más amplios, entre ellos el Imperio acadio y el reino de la tercera dinastía de Ur. En el segundo milenio destacó Babilonia como centro político. Estos procesos históricos explican la diversidad de denominaciones regionales empleadas en las fuentes mesopotámicas y bíblicas."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo šinʿār (שִׁנְעָר) ha sido relacionado con el topónimo Sumer y con diversas denominaciones registradas en textos del segundo milenio a. C. Clayden (2024) estudia especialmente las correspondencias propuestas con el egipcio Sngr y las formas Samḫarû y Sanḫara, vinculando sus testimonios más antiguos a la historia de los casitas y del Éufrates medio. La equivalencia bíblica de Sinar con Babilonia es más clara que la derivación etimológica exacta del nombre."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:10",
+          "Gn 11:2",
+          "Gn 14:1",
+          "Gn 14:9"
+        ],
+        "apoyo": [
+          "Gn 10:10",
+          "Gn 11:1–9",
+          "Gn 14:1–9",
+          "Is 11:11",
+          "Dn 1:2",
+          "Zac 5:11"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sinar"
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Sinar"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sinar",
+            "index": 18
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Sinar",
+            "index": 2
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/babel",
+        "lugares/erec",
+        "lugares/acad",
+        "lugares/calne",
+        "lugares/mesopotamia",
+        "lugares/hidekel",
+        "lugares/eufrates",
+        "lugares/ur-de-los-caldeos"
+      ],
+      "relaciones_no_resueltas": [
+        "Amrafel"
+      ],
+      "bibliografia": [
+        "BES",
+        "Clayden",
+        "ShinarBible",
+        "Selz",
+        "Hammer",
+        "Chron"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sinar-R1",
+          "seccion": "Introducción",
+          "texto": "Región de Mesopotamia meridional, correspondiente en términos generales a Babilonia. En Génesis se presenta como el territorio de las primeras ciudades del reino de Nimrod y de la llanura en la que se establecieron los constructores de Babel.",
+          "referencias": "Gn 10:10; 11:2",
+          "fuentes": [
+            "BES",
+            "Clayden"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:10; 11:2",
+              "acceso": "corpus leído directamente"
+            },
+            {
+              "fuente": "Clayden",
+              "localizador": "Abstract; hipótesis de vinculación de nombres",
+              "acceso": "resumen editorial leído; texto HTML íntegro no abrió"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:10 sitúa Babel, Erec, Acad y Calne en la tierra de Sinar. En Génesis 11:1–9, un grupo humano que compartía una misma lengua se establece en una llanura de esta región y emprende la construcción de una ciudad y una torre. El episodio culmina con la confusión de las lenguas y la dispersión de sus habitantes.",
+          "referencias": "Gn 10:10; 11:1–9",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:10; 11:1–9",
+              "acceso": "corpus leído directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Génesis 14:1,9, Amrafel aparece como rey de Sinar y miembro de la coalición de cuatro reyes enfrentada a los gobernantes de la región de Sodoma. Su identificación histórica permanece discutida.",
+          "referencias": "Gn 14:1,9",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,9",
+              "acceso": "corpus leído directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "El nombre reaparece en otros libros del Antiguo Testamento. Isaías 11:11 incluye Sinar entre las regiones de las que serían reunidos los supervivientes del pueblo de Dios. Daniel 1:2 sitúa en esta tierra el traslado de utensilios del templo de Jerusalén por Nabucodonosor. Zacarías 5:11 menciona Sinar como destino de la mujer que personifica la maldad en una visión profética.",
+          "referencias": "Is 11:11; Dn 1:2; Zac 5:11",
+          "fuentes": [
+            "ShinarBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "ShinarBible",
+              "localizador": "Is 11:11; Dn 1:2; Zac 5:11",
+              "acceso": "pasajes indexados; fuera de BES"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Sinar se asocia a la llanura aluvial de los cursos inferiores del Tigris y el Éufrates, principalmente en el actual Irak. Comprende el ámbito de las ciudades de Sumer y Acad y de la posterior Babilonia. Sus límites exactos no están definidos; no equivale a toda Mesopotamia, que incluye también las regiones septentrionales y el territorio histórico de Asiria.",
+          "referencias": "Gn 10:10; 11:2 (contexto)",
+          "fuentes": [
+            "Clayden",
+            "Selz"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Clayden",
+              "localizador": "Abstract; hipótesis de vinculación de nombres",
+              "acceso": "resumen editorial leído; texto HTML íntegro no abrió"
+            },
+            {
+              "fuente": "Selz",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial; no capítulo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "En esta región se desarrollaron algunos de los principales núcleos de urbanización de la Antigüedad. Ciudades como Uruk y Ur concentraron actividades agrícolas, artesanales, religiosas y administrativas. El aprovechamiento de los recursos fluviales contribuyó a sostener comunidades urbanas y sistemas de organización cada vez más complejos.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Selz",
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Selz",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial; no capítulo íntegro"
+            },
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el tercer milenio a. C. coexistieron ciudades-estado y posteriormente se formaron poderes territoriales más amplios, entre ellos el Imperio acadio y el reino de la tercera dinastía de Ur. En el segundo milenio destacó Babilonia como centro político. Estos procesos históricos explican la diversidad de denominaciones regionales empleadas en las fuentes mesopotámicas y bíblicas.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Chron",
+            "Clayden"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Chron",
+              "localizador": "tabla cronológica, Acad y Ur III",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Clayden",
+              "localizador": "Abstract; hipótesis de vinculación de nombres",
+              "acceso": "resumen editorial leído; texto HTML íntegro no abrió"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sinar-R8",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo šinʿār (שִׁנְעָר) ha sido relacionado con el topónimo Sumer y con diversas denominaciones registradas en textos del segundo milenio a. C. Clayden (2024) estudia especialmente las correspondencias propuestas con el egipcio Sngr y las formas Samḫarû y Sanḫara, vinculando sus testimonios más antiguos a la historia de los casitas y del Éufrates medio. La equivalencia bíblica de Sinar con Babilonia es más clara que la derivación etimológica exacta del nombre.",
+          "referencias": "Gn 10:10 (contexto lingüístico)",
+          "fuentes": [
+            "Clayden"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Clayden",
+              "localizador": "Abstract; hipótesis de vinculación de nombres",
+              "acceso": "resumen editorial leído; texto HTML íntegro no abrió"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Mantener mapa regional y ambos vínculos; RL-04 delimitar sin abarcar toda Mesopotamia. No equiparar Sinar con Sumer exclusivamente ni con Asiria. Hipótesis Clayden se presenta atribuida; artículo íntegro no accesible.",
+      "palabras": 419
+    },
+    {
+      "id_ficha": "lugares/ur-de-los-caldeos",
+      "titulo": "Ur de los Caldeos",
+      "propuesta": "RL-03A-RL-03c.2c",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "אוּר כַּשְׂדִּים",
+      "transliteracion": "ʾūr kaśdīm",
+      "tipo": "asentamiento",
+      "certeza_identidad": "probable (Ur bíblica = Ur meridional)",
+      "certeza_ubicacion": "probable referente bíblico; yacimiento Ur confirmado",
+      "precision_geometrica_provisional": "yacimiento con etiqueta de identificación probable",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Lugar del que partió la familia de Abram rumbo a Canaán, según Génesis 11:31. Se identifica habitualmente con la antigua ciudad mesopotámica de Ur, uno de los centros políticos y religiosos más importantes de Sumer, en el sur del actual Irak."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 11:27–28 presenta la familia de Taré, padre de Abram, Nacor y Harán. Harán, padre de Lot, murió en Ur de los caldeos, su tierra natal, en vida de su padre.",
+            "Taré salió de Ur acompañado de Abram, Sarai y su nieto Lot con la intención de llegar a Canaán. La familia se estableció en Harán, donde murió Taré (Gn 11:31–32). Génesis 12:1–5 narra posteriormente la partida de Abram desde Harán hacia Canaán. La salida de Ur forma así parte del itinerario familiar que precede al establecimiento de los patriarcas en la tierra prometida.",
+            "En Génesis 15:7, Dios recuerda a Abram que lo sacó de Ur de los caldeos para entregarle la tierra como herencia. Nehemías 9:7 evoca asimismo su salida de Ur, mientras que Hechos 7:2–4 sitúa el llamamiento de Abraham en Mesopotamia antes de su estancia en Harán. Josué 24:2 recuerda la procedencia de sus antepasados de más allá del río y el culto que estos rendían a otros dioses."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La identificación más extendida corresponde a Tell al-Muqayyar, unos 16 kilómetros al suroeste de la actual Nasiriya, en Irak. También se ha defendido una identificación septentrional con Urfa, en la actual Turquía, a partir de tradiciones sobre Abraham y de la relación de su familia con la Alta Mesopotamia. Saggs (1960) expone los argumentos de este debate. La identificación con la Ur meridional es la más habitual.",
+            "El entorno de Ur en la Antigüedad era muy distinto del actual. La ciudad se encontraba junto a antiguos brazos del Éufrates, en un paisaje de canales, zonas húmedas y tierras cultivadas próximo al ámbito deltaico del golfo Pérsico. Los desplazamientos de los cauces y los cambios de la línea litoral modificaron esa relación con el agua. El estudio de Hammer y Di Michele (2023) combina información arqueológica y observación del terreno mediante imágenes aéreas y satelitales para reconstruir los cambios del poblamiento y la hidrología."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La historia del asentamiento se remonta a la prehistoria de Mesopotamia. Los restos de cerámica indican fases tempranas de ocupación que se desarrollaron a ritmos distintos en diferentes sectores. A lo largo del tercer milenio a. C., Ur adquirió relevancia como ciudad-estado, con áreas residenciales, religiosas y artesanales.",
+            "Las excavaciones dirigidas por Leonard Woolley durante las décadas de 1920 y 1930 dieron a conocer el Cementerio Real de Ur, cuyos enterramientos del tercer milenio contienen objetos de notable riqueza. Entre ellos destacan los adornos de oro y piedras de color asociados a la reina Puabi. Estos ajuares ilustran la especialización artesanal y el acceso de las élites urbanas a materiales procedentes de redes de intercambio.",
+            "Ur alcanzó nuevamente una posición central con la tercera dinastía de Ur, situada convencionalmente entre 2112 y 2004 a. C. Ur-Nammu y su sucesor Šulgi consolidaron un Estado territorial en el sur de Mesopotamia. El sumerio tuvo un papel destacado en su administración y se conservan numerosos documentos cuneiformes relacionados con la organización de recursos y actividades institucionales.",
+            "Uno de los monumentos más representativos de la ciudad es su gran zigurat, levantado hacia 2100 a. C. bajo Ur-Nammu en honor de Nanna, la divinidad lunar tutelar de Ur. Formaba parte de un recinto religioso que ocupaba un lugar central en la vida de la ciudad.",
+            "Tras la pérdida de su autonomía, Ur siguió habitada durante el segundo milenio a. C. Las investigaciones recientes han permitido estudiar zonas extramuros que no se limitaban al núcleo monumental. La distribución de los asentamientos periféricos y sus restos materiales muestra que el tamaño y la organización de la ciudad variaron a través de los siglos, en relación con su entorno agrícola y fluvial (Hammer y Di Michele, 2023)."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "La expresión hebrea ʾūr kaśdīm (אוּר כַּשְׂדִּים) significa «Ur de los caldeos». El nombre Ur corresponde, en la identificación meridional, a la ciudad registrada en textos sumerios como Urim. El significado originario de este topónimo es incierto.",
+            "El término kaśdīm designa a los caldeos, relacionados con los grupos conocidos en las fuentes asirias como Kaldu, documentados en Babilonia meridional desde el siglo IX a. C. Si se sitúa la época patriarcal en el segundo milenio a. C., el calificativo «de los caldeos» puede entenderse como una denominación geográfica posterior, familiar a los lectores del relato."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 11:28",
+          "Gn 11:31",
+          "Gn 15:7"
+        ],
+        "apoyo": [
+          "Gn 11:27–32",
+          "Gn 12:1–5",
+          "Gn 15:7",
+          "Jos 24:2",
+          "Neh 9:7",
+          "Hch 7:2–4"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "ur-haran",
+            "escena": "11-10",
+            "rotulo": "Ur"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "ur-haran",
+            "escena": "11-10",
+            "rotulo": "Ur",
+            "index": 6
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [
+        "Ur Kasdim"
+      ],
+      "relaciones_candidatas": [
+        "lugares/haran",
+        "lugares/canaan",
+        "lugares/sinar",
+        "lugares/erec",
+        "lugares/eufrates",
+        "lugares/babel"
+      ],
+      "relaciones_no_resueltas": [
+        "Abram",
+        "Taré",
+        "Sarai",
+        "Lot",
+        "Harán (personaje)",
+        "Caldeos (si existe ficha)"
+      ],
+      "bibliografia": [
+        "BES",
+        "Saggs",
+        "Hammer",
+        "UrBible",
+        "Graves",
+        "Puabi",
+        "Chron",
+        "Zig",
+        "OraccUr",
+        "Chaldeans"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/ur-de-los-caldeos-R1",
+          "seccion": "Introducción",
+          "texto": "Lugar del que partió la familia de Abram rumbo a Canaán, según Génesis 11:31. Se identifica habitualmente con la antigua ciudad mesopotámica de Ur, uno de los centros políticos y religiosos más importantes de Sumer, en el sur del actual Irak.",
+          "referencias": "Gn 11:31",
+          "fuentes": [
+            "BES",
+            "Saggs",
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 11:31",
+              "acceso": "corpus leído directamente"
+            },
+            {
+              "fuente": "Saggs",
+              "localizador": "Extract, argumentos Urfa y Tell al-Muqayyar",
+              "acceso": "extracto editorial leído; no artículo íntegro"
+            },
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 11:27–28 presenta la familia de Taré, padre de Abram, Nacor y Harán. Harán, padre de Lot, murió en Ur de los caldeos, su tierra natal, en vida de su padre.",
+          "referencias": "Gn 11:27–28",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 11:27–28",
+              "acceso": "corpus leído directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Taré salió de Ur acompañado de Abram, Sarai y su nieto Lot con la intención de llegar a Canaán. La familia se estableció en Harán, donde murió Taré (Gn 11:31–32). Génesis 12:1–5 narra posteriormente la partida de Abram desde Harán hacia Canaán. La salida de Ur forma así parte del itinerario familiar que precede al establecimiento de los patriarcas en la tierra prometida.",
+          "referencias": "Gn 11:31–12:5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 11:31–12:5",
+              "acceso": "corpus leído directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Génesis 15:7, Dios recuerda a Abram que lo sacó de Ur de los caldeos para entregarle la tierra como herencia. Nehemías 9:7 evoca asimismo su salida de Ur, mientras que Hechos 7:2–4 sitúa el llamamiento de Abraham en Mesopotamia antes de su estancia en Harán. Josué 24:2 recuerda la procedencia de sus antepasados de más allá del río y el culto que estos rendían a otros dioses.",
+          "referencias": "Gn 15:7; Jos 24:2; Neh 9:7; Hch 7:2–4",
+          "fuentes": [
+            "BES",
+            "UrBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 15:7; Jos 24:2; Neh 9:7; Hch 7:2–4",
+              "acceso": "corpus leído directamente"
+            },
+            {
+              "fuente": "UrBible",
+              "localizador": "Jos 24:2; Neh 9:7; Hch 7:2,4",
+              "acceso": "resultado indexado; referencias externas a BES"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación más extendida corresponde a Tell al-Muqayyar, unos 16 kilómetros al suroeste de la actual Nasiriya, en Irak. También se ha defendido una identificación septentrional con Urfa, en la actual Turquía, a partir de tradiciones sobre Abraham y de la relación de su familia con la Alta Mesopotamia. Saggs (1960) expone los argumentos de este debate. La identificación con la Ur meridional es la más habitual.",
+          "referencias": "Gn 11:28,31",
+          "fuentes": [
+            "Saggs",
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Saggs",
+              "localizador": "Extract, argumentos Urfa y Tell al-Muqayyar",
+              "acceso": "extracto editorial leído; no artículo íntegro"
+            },
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "El entorno de Ur en la Antigüedad era muy distinto del actual. La ciudad se encontraba junto a antiguos brazos del Éufrates, en un paisaje de canales, zonas húmedas y tierras cultivadas próximo al ámbito deltaico del golfo Pérsico. Los desplazamientos de los cauces y los cambios de la línea litoral modificaron esa relación con el agua. El estudio de Hammer y Di Michele (2023) combina información arqueológica y observación del terreno mediante imágenes aéreas y satelitales para reconstruir los cambios del poblamiento y la hidrología.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "La historia del asentamiento se remonta a la prehistoria de Mesopotamia. Los restos de cerámica indican fases tempranas de ocupación que se desarrollaron a ritmos distintos en diferentes sectores. A lo largo del tercer milenio a. C., Ur adquirió relevancia como ciudad-estado, con áreas residenciales, religiosas y artesanales.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones dirigidas por Leonard Woolley durante las décadas de 1920 y 1930 dieron a conocer el Cementerio Real de Ur, cuyos enterramientos del tercer milenio contienen objetos de notable riqueza. Entre ellos destacan los adornos de oro y piedras de color asociados a la reina Puabi. Estos ajuares ilustran la especialización artesanal y el acceso de las élites urbanas a materiales procedentes de redes de intercambio.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Graves",
+            "Puabi"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Graves",
+              "localizador": "cementerio real y Puabi",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Puabi",
+              "localizador": "objeto y contexto funerario",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Ur alcanzó nuevamente una posición central con la tercera dinastía de Ur, situada convencionalmente entre 2112 y 2004 a. C. Ur-Nammu y su sucesor Šulgi consolidaron un Estado territorial en el sur de Mesopotamia. El sumerio tuvo un papel destacado en su administración y se conservan numerosos documentos cuneiformes relacionados con la organización de recursos y actividades institucionales.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Chron",
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Chron",
+              "localizador": "tabla cronológica, Acad y Ur III",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Uno de los monumentos más representativos de la ciudad es su gran zigurat, levantado hacia 2100 a. C. bajo Ur-Nammu en honor de Nanna, la divinidad lunar tutelar de Ur. Formaba parte de un recinto religioso que ocupaba un lugar central en la vida de la ciudad.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Zig"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Zig",
+              "localizador": "Ur-Nammu, Nanna, ca. 2100 a. C.",
+              "acceso": "extracto indexado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Tras la pérdida de su autonomía, Ur siguió habitada durante el segundo milenio a. C. Las investigaciones recientes han permitido estudiar zonas extramuros que no se limitaban al núcleo monumental. La distribución de los asentamientos periféricos y sus restos materiales muestra que el tamaño y la organización de la ciudad variaron a través de los siglos, en relación con su entorno agrícola y fluvial (Hammer y Di Michele, 2023).",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Hammer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hammer",
+              "localizador": "introducción, contexto geográfico, historia de ocupación y suburbios",
+              "acceso": "texto HTML abierto, secciones consultadas"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R12",
+          "seccion": "Etimología",
+          "texto": "La expresión hebrea ʾūr kaśdīm (אוּר כַּשְׂדִּים) significa «Ur de los caldeos». El nombre Ur corresponde, en la identificación meridional, a la ciudad registrada en textos sumerios como Urim. El significado originario de este topónimo es incierto.",
+          "referencias": "Gn 11:28,31; 15:7",
+          "fuentes": [
+            "OraccUr",
+            "Saggs"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OraccUr",
+              "localizador": "Urim, variantes gráficas",
+              "acceso": "extracto lexicográfico indexado"
+            },
+            {
+              "fuente": "Saggs",
+              "localizador": "Extract, argumentos Urfa y Tell al-Muqayyar",
+              "acceso": "extracto editorial leído; no artículo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos-R13",
+          "seccion": "Etimología",
+          "texto": "El término kaśdīm designa a los caldeos, relacionados con los grupos conocidos en las fuentes asirias como Kaldu, documentados en Babilonia meridional desde el siglo IX a. C. Si se sitúa la época patriarcal en el segundo milenio a. C., el calificativo «de los caldeos» puede entenderse como una denominación geográfica posterior, familiar a los lectores del relato.",
+          "referencias": "Gn 11:28,31; 15:7",
+          "fuentes": [
+            "Chaldeans",
+            "Saggs"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Chaldeans",
+              "localizador": "atestiguación desde siglo IX a. C.",
+              "acceso": "entrada HTML leída"
+            },
+            {
+              "fuente": "Saggs",
+              "localizador": "Extract, argumentos Urfa y Tell al-Muqayyar",
+              "acceso": "extracto editorial leído; no artículo íntegro"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Conservar identificación probable y mapa del yacimiento; no introducir fecha de Abram ni fijar fecha de composición por calificativo. No afirmar que Ur fue puerto marítimo en todas las épocas. No confundir Harán personaje y ciudad.",
+      "palabras": 740
+    }
+  ],
+  "control": {
+    "fichas": 3,
+    "ids_unicos": 3,
+    "unidades": 30,
+    "ids_unidades_unicos": 30,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "academicas_preservadas": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "etimologias": true,
+    "previo_cerrado": true,
+    "cobertura_c1": true,
+    "publicacion": false
+  },
+  "siguiente": "RL-03A-RL-03c.3",
+  "siguiente_fichas": [
+    "Elam",
+    "Elasar"
+  ],
+  "limites": "Matriz por párrafo, no validación por proposición fina. Selz, Baker y Saggs solo resumen/extracto editorial; Clayden resumen (HTML del artículo falló); Hammer secciones HTML. Referencias externas indexadas y relaciones candidatas RL-05. No CI ni publicación.",
+  "publicacion": false
+}
