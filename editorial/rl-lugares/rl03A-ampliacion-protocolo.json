@@ -95,7 +95,7 @@
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 15,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 2
   },
   "registro": [
     {
@@ -392,7 +392,7 @@
       "tipo": "territorio_region",
       "principal": "lugares/elam",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -401,7 +401,7 @@
       "tipo": "territorio_region",
       "principal": "lugares/elasar",
       "estado_academico": "aprobada",
-      "estado_redaccion": "pendiente",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1097,20 +1097,19 @@
   },
   "siguiente": "RL-03A-RL-03b",
   "retrospectiva": {
-    "fase": "RL-03A-RL-03c.2",
-    "archivo": "editorial/rl-lugares/rl03A-rl03c2-redacciones.json",
+    "fase": "RL-03A-RL-03c.3",
+    "archivo": "editorial/rl-lugares/rl03A-rl03c3-redacciones.json",
     "fichas": [
-      "lugares/erec",
-      "lugares/sinar",
-      "lugares/ur-de-los-caldeos"
+      "lugares/elam",
+      "lugares/elasar"
     ],
-    "estado": "segundo_lote_RL03c_cerrado",
-    "siguiente": "RL-03A-RL-03c.3",
+    "estado": "pendiente_aprobacion",
+    "siguiente": "RL-03A-RL-03d.1",
     "siguiente_fichas": [
-      "Elam",
-      "Elasar"
-    ],
-    "sha_redacciones": "c2c6427ddbc40eb32d79855b21297520dc2e89a2"
+      "Asiria",
+      "Cala",
+      "Ciudad de Nacor"
+    ]
   },
   "formato_editorial": {
     "orden_apartados": [
@@ -1155,5 +1154,14 @@
       "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
       "reservas": "mantener en matriz interna y metadatos"
     }
-  }
+  },
+  "incidencias_transversales": [
+    {
+      "id": "RL-03A-ONOM-ELAM",
+      "estado": "pendiente_revision_onomastico",
+      "ficha": "onomastico/elam",
+      "motivo": "Etimología hebrea de eternidad no confirmada para topónimo; cotejar con Tribus Elamitas y documentación Elamtu/Ha(l)tamti. No se modifica la ficha.",
+      "sha": "2a4c7f4a63c2deb967fbbcb1d276c815d0b9156e"
+    }
+  ]
 }
