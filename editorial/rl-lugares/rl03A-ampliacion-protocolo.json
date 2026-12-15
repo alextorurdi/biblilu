@@ -87,16 +87,16 @@
   "control": {
     "total": 106,
     "unicos": 106,
-    "revisadas": 69,
+    "revisadas": 76,
     "aprobadas": 69,
-    "pendientes_aprobacion": 0,
-    "restantes": 37,
+    "pendientes_aprobacion": 7,
+    "restantes": 30,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 69,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 7
   },
   "registro": [
     {
@@ -122,8 +122,8 @@
       "titulo": "Adma",
       "tipo": "asentamiento",
       "principal": "lugares/adma",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -203,8 +203,8 @@
       "titulo": "Bela",
       "tipo": "remision_identidad",
       "principal": "lugares/zoar",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "remision_breve"
     },
     {
@@ -518,8 +518,8 @@
       "titulo": "Gomorra",
       "tipo": "asentamiento",
       "principal": "lugares/gomorra",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -941,8 +941,8 @@
       "titulo": "Sidim",
       "tipo": "relieve_valle",
       "principal": "lugares/sidim",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -986,8 +986,8 @@
       "titulo": "Sodoma",
       "tipo": "asentamiento",
       "principal": "lugares/sodoma",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1040,8 +1040,8 @@
       "titulo": "Zeboim",
       "tipo": "asentamiento",
       "principal": "lugares/zeboim",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1049,8 +1049,8 @@
       "titulo": "Zoar",
       "tipo": "asentamiento",
       "principal": "lugares/zoar",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     }
   ],
@@ -1269,6 +1269,18 @@
       "estado": "pendiente_RL04",
       "ficha": "lugares/neguev; lugares/shur; lugares/en-mispat; lugares/el-paran",
       "motivo": "Distinguir regiones bíblicas de límites modernos, oasis de tell y candidatos hipotéticos de puntos confirmados. Cades comparte navegación contextual sin geometría autónoma."
+    },
+    {
+      "id": "RL-03I-LLANURA-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "ficha": "lugares/adma; lugares/zeboim; lugares/sodoma; lugares/gomorra; lugares/sidim; lugares/zoar",
+      "motivo": "Marcadores compartidos/hipotéticos no equivalen a sitios identificados; revisar geometrías regionales, candidaturas y remisión Bela sin duplicación."
+    },
+    {
+      "id": "RL-03I-HAMMAM-RETRACTACION",
+      "estado": "pendiente_cotejo_RL05",
+      "ficha": "lugares/sodoma",
+      "motivo": "Artículo Scientific Reports 2021 retractado 24-04-2025, DOI 10.1038/s41598-025-99265-5; comprobar bibliografía transversal y evitar citarlo como prueba positiva."
     }
   ],
   "cierre_retrospectiva": {
@@ -1281,28 +1293,24 @@
     "restantes": 74
   },
   "revision_integral_actual": {
-    "fase": "RL-03h.2",
-    "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+    "fase": "RL-03i.1",
+    "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
     "fichas": [
-      "lugares/pozo-del-viviente-que-me-ve",
-      "lugares/bered",
-      "lugares/cades",
-      "lugares/el-paran",
-      "lugares/en-mispat",
-      "lugares/neguev",
-      "lugares/paran",
-      "lugares/shur"
+      "lugares/adma",
+      "lugares/bela",
+      "lugares/gomorra",
+      "lugares/sidim",
+      "lugares/sodoma",
+      "lugares/zeboim",
+      "lugares/zoar"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03i.1",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03i.2",
     "siguiente_fichas": [
-      "Adma",
-      "Bela",
-      "Gomorra",
-      "Sidim",
-      "Sodoma",
-      "Zeboim",
-      "Zoar"
+      "Abel-mizraim (Atad)",
+      "Hazezon-tamar",
+      "Lasa",
+      "Mar Salado"
     ]
   }
 }
