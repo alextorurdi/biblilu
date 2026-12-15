@@ -1,0 +1,2228 @@
+{
+  "fase": "RL-03k.1",
+  "fecha": "2026-12-15",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+      "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/onomastico/esau/index.html",
+      "sha": "241b933fa01d9d65309bf6bea682db1edd2dc052"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "localizador": "Gn 14; 25; 32–33; 36",
+      "acceso": "JSON consultados directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "registros y mapas",
+      "acceso": "JSON consultado"
+    },
+    "Post": {
+      "autor": "Pasajes posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+      "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+    },
+    "Knauf": {
+      "autor": "Knauf y Brown (2018; revisión 2025). Edom. Oxford Bibliographies.",
+      "url": "https://doi.org/10.1093/obo/9780195393361-0258",
+      "localizador": "introducción: extensión y geografía",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Early": {
+      "autor": "Levy et al. (2004). Reassessing the chronology of Biblical Edom. Antiquity 78, 865–879.",
+      "url": "https://doi.org/10.1017/S0003598X0011350X",
+      "localizador": "resumen: ocupación siglo XI y estructura siglo X",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Crit": {
+      "autor": "The Formation of Edom: An Archaeological Critique of the Early Edom Hypothesis (2022).",
+      "url": "https://doi.org/10.1086/720775",
+      "localizador": "hipótesis de continuidad Faynan–Edom y crítica",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Faynan": {
+      "autor": "Faynan, Nomads and the Western Negev in the Early Iron Age: A Critical Reappraisal (2023).",
+      "url": "https://doi.org/10.1080/00310328.2023.2277628",
+      "localizador": "controversia sobre el origen de Edom",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Anastasi": {
+      "autor": "Ancient Edom: The Tel Masos Polity from the tenth to the mid-ninth Century bc (2025).",
+      "url": "https://doi.org/10.1080/00310328.2025.2558276",
+      "localizador": "Papiro Anastasi VI, año 8 de Merneptah",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Bien": {
+      "autor": "Bienkowski (2014). Edom During the Iron Age II Period. Oxford Handbook of the Archaeology of the Levant, 782–794.",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199212972.013.052",
+      "localizador": "resumen: arqueología y continuidad persa",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "BienText": {
+      "autor": "Bienkowski (2014). Edom During the Iron Age II Period, extractos del mismo capítulo.",
+      "url": "https://www.academia.edu/60992421/Edom_During_the_Iron_Age_II_Period",
+      "localizador": "reyes tributarios; excavaciones",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Busayra": {
+      "autor": "Bienkowski (2002). Busayra Excavations by Crystal-M. Bennett, 1971–1980.",
+      "url": "https://www.jstor.org/stable/jj.608107",
+      "localizador": "ficha y extracto del informe final",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "BusayraHarvard": {
+      "autor": "Harvard, Shelby White and Leon Levy Program. Busayra Excavations by Crystal Bennett 1971–1980.",
+      "url": "https://whitelevy.fas.harvard.edu/publications/busayra-excavations-crystal-bennett-1971-1980",
+      "localizador": "interpretación administrativa y religiosa",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Doak": {
+      "autor": "Doak (2020). The Edomites. Ancient Israel’s Neighbors, pp. 122–145.",
+      "url": "https://doi.org/10.1093/oso/9780190690595.003.0006",
+      "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "DaRiva": {
+      "autor": "Da Riva (2020). The Nabonidus Inscription in Sela (Jordan): Epigraphic Study and Historical Meaning.",
+      "url": "https://cdli.earth/publications/1776889",
+      "localizador": "ficha bibliográfica",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Nabon": {
+      "autor": "Zeitschrift für Assyriologie und Vorderasiatische Archäologie 110(2), 2020.",
+      "url": "https://www.degruyterbrill.com/journal/key/zava/110/2/html",
+      "localizador": "resumen del trabajo de Da Riva: relieve e inscripción",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "EdomSouth": {
+      "autor": "Edom and Southern Jordan in the Iron Age (2022), The Ancient Israelite World, pp. 639–657.",
+      "url": "https://www.researchgate.net/publication/364317485_Edom_and_Southern_Jordan_in_the_Iron_Age_In_K_Keimer_G_A_Pierce_eds_The_Ancient_Israelite_World_Routledge_Worlds_AbingdonNew_York_Routledge_2022_639-657",
+      "localizador": "Faynan, Busayra y relaciones con Judá",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Idum": {
+      "autor": "Rajak (2015). Idumaea. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.3252",
+      "localizador": "anexión asmonea, Herodes, provincia romana",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Petra": {
+      "autor": "Tholbecq (2025). Petra during the Nabataean, Roman, and Byzantine Periods. Oxford Handbook of the Hellenistic and Roman Near East, 813–828.",
+      "url": "https://doi.org/10.1093/oxfordhb/9780190858155.013.53",
+      "localizador": "capital y anexión 106 d.C.",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "PetraUN": {
+      "autor": "UNESCO. Petra.",
+      "url": "https://whc.unesco.org/en/list/326",
+      "localizador": "descripción, arquitectura y gestión del agua",
+      "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Seir": {
+      "autor": "Jericke (2016; actualización 2023). Seïr. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=107",
+      "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+      "acceso": "entrada consultada directamente"
+    },
+    "Bosra": {
+      "autor": "Jericke (2016; actualización 2026). Bozra. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=20",
+      "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+      "acceso": "entrada consultada directamente"
+    },
+    "Dinaba": {
+      "autor": "Jericke (2016; actualización 2021). Dinhaba. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=24",
+      "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+      "acceso": "entrada consultada directamente"
+    },
+    "EdomLex": {
+      "autor": "Brown, Driver y Briggs (1906), H123.",
+      "url": "https://biblehub.com/bdb/123.htm",
+      "localizador": "usos y relación con rojo",
+      "acceso": "ficha lexicográfica recuperada"
+    },
+    "SeirLex": {
+      "autor": "Brown, Driver y Briggs (1906), H8165.",
+      "url": "https://biblehub.com/hebrew/8165.htm",
+      "localizador": "grafía, nombres y propuestas",
+      "acceso": "ficha lexicográfica recuperada"
+    },
+    "BosLex": {
+      "autor": "Brown, Driver y Briggs (1906), H1224.",
+      "url": "https://biblehub.com/bdb/1224.htm",
+      "localizador": "grafía y relación con nombre común",
+      "acceso": "ficha lexicográfica recuperada"
+    },
+    "DinLex": {
+      "autor": "Brown, Driver y Briggs (1906), H1838.",
+      "url": "https://biblehub.com/strongs/hebrew/1838.htm",
+      "localizador": "grafía y usos; no etimología segura",
+      "acceso": "ficha lexicográfica recuperada"
+    },
+    "Esau": {
+      "autor": "BIBLILU, Onomástico Esaú",
+      "url": "docs/apendices/onomastico/esau/index.html",
+      "localizador": "etimología narrativa",
+      "acceso": "HTML consultado directamente"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/edom",
+      "titulo": "Edom (territorio)",
+      "propuesta": "RL-03k.1a",
+      "nivel": "extenso",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "אֱדוֹם",
+      "transliteracion": "ʾĕḏôm",
+      "tipo": "territorio_region",
+      "principal": "lugares/edom",
+      "certeza_ubicacion": "región identificada; límites variables",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Territorio del sur de Transjordania asociado con Esaú y sus descendientes. Durante la Edad del Hierro se desarrolló en esta región el reino de Edom, cuya influencia llegó a extenderse hacia el Arabá, el Neguev y sectores meridionales de Judá."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis relaciona el nombre Edom con Esaú, hermano gemelo de Jacob. Cuando Jacob regresó de Padán-aram, envió mensajeros a su hermano, que se encontraba en la tierra de Seir, en la región de Edom (Gn 25:30; 32:3).",
+            "Génesis 36 recoge las genealogías de los descendientes de Esaú, los jefes de sus diferentes grupos familiares y los de los horeos que habitaban en aquella tierra. Incluye también una sucesión de ocho reyes que gobernaron Edom antes de que hubiera rey sobre los israelitas (Gn 36:1–43).",
+            "Durante el éxodo, Moisés solicitó permiso al rey de Edom para atravesar su territorio por el camino real. Ante su negativa, los israelitas buscaron otra ruta. Deuteronomio presenta a los edomitas como descendientes de Esaú y recuerda el parentesco entre ambos pueblos (Nm 20:14–21; Dt 2:4–8).",
+            "En tiempos de David, Edom quedó sometido a Israel. Durante el reinado de Joram de Judá recuperó su independencia, aunque continuaron los enfrentamientos entre ambos reinos (2 S 8:13–14; 2 R 8:20–22; 14:7).",
+            "Los libros proféticos contienen numerosos oráculos contra Edom, particularmente relacionados con su actitud hacia Judá durante la destrucción de Jerusalén. El libro de Abdías está dedicado principalmente a este tema."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El núcleo histórico de Edom se encontraba en las tierras altas situadas al sureste del mar Muerto y al este del Arabá, en la actual Jordania. Se extendía aproximadamente desde el Wadi al-Hasa, al norte, hacia las montañas meridionales próximas a Ras an-Naqb.",
+            "El territorio presenta profundas diferencias de altitud, mesetas cultivables, barrancos y formaciones rocosas de arenisca rojiza. Las zonas elevadas ofrecían mejores condiciones agrícolas, mientras que los sectores áridos favorecían el pastoreo y la explotación de recursos minerales.",
+            "La influencia edomita se extendió en diferentes períodos hacia el Arabá y las tierras situadas al oeste de este valle. Durante los últimos siglos de la Edad del Hierro alcanzó sectores del Neguev y del sur de Judá."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Una de las primeras menciones extrabíblicas de Edom aparece en el Papiro Anastasi VI, relacionado con el reinado del faraón Merneptah, a finales del siglo XIII a. C. El documento egipcio registra la autorización concedida a grupos de pastores shasu procedentes de Edom para acceder a las aguas del delta oriental del Nilo, donde podían abastecerse junto con sus rebaños.",
+            "Durante los primeros siglos de la Edad del Hierro, la explotación del cobre adquirió especial importancia en las zonas bajas del Arabá. Las excavaciones de Khirbat en-Nahas, en el distrito minero de Faynan, han documentado instalaciones metalúrgicas de gran escala y estructuras monumentales correspondientes a los siglos XI y X a. C.",
+            "Algunos investigadores han interpretado estos hallazgos como indicios de una temprana organización política edomita. Otros distinguen las comunidades metalúrgicas de Faynan del reino que posteriormente se desarrolló en las tierras altas. La relación entre ambas fases sigue siendo objeto de investigación.",
+            "Durante los siglos VIII y VII a. C., Edom aparece claramente documentado como entidad política en las inscripciones asirias. Estas mencionan gobernantes edomitas como Qos-malak, Ayarammu y Qos-gabr, que mantenían relaciones tributarias con los monarcas asirios.",
+            "En este período destacó Bosra, identificada con Busayra, donde las excavaciones han documentado fortificaciones, edificios administrativos y estructuras religiosas. Otros asentamientos importantes fueron Tawilan y Umm al-Biyara. Las inscripciones y los nombres propios edomitas reflejan asimismo la importancia de la divinidad Qos.",
+            "En el siglo VI a. C., la expansión neobabilónica afectó a la región. En Sela, cerca de Bosra, se conserva un relieve acompañado de una inscripción cuneiforme del rey Nabónido, testimonio de su presencia en territorio edomita.",
+            "Aunque algunos asentamientos continuaron ocupados durante el período persa, Edom dejó de existir como reino independiente. Al oeste del Arabá se desarrolló progresivamente Idumea, en tierras meridionales de la antigua Judá.",
+            "A finales del siglo II a. C., el gobernante asmoneo Juan Hircano incorporó Idumea a su dominio. Según Flavio Josefo, sus habitantes adoptaron las prácticas religiosas judías como condición para permanecer en el territorio.",
+            "En época de Jesús, Idumea formaba parte de Judea bajo administración romana. La familia de Herodes el Grande tenía ascendencia idumea. Entretanto, gran parte del antiguo núcleo territorial de Edom, al este del Arabá, pertenecía al ámbito del reino nabateo, cuya capital era Petra. Este reino fue anexionado por Roma en el año 106 d. C."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Parentesco y rivalidad.** La relación entre Israel y Edom se fundamenta en el parentesco entre Jacob y Esaú. Los conflictos posteriores entre ambos pueblos adquieren una especial relevancia en los textos proféticos, particularmente en Abdías."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʾĕḏôm se relaciona con ʾāḏōm, «rojo». Génesis 25:30 vincula esta denominación con el guiso rojo que Esaú pidió a Jacob.",
+            "Como topónimo, también se ha interpretado en relación con el color rojizo de las formaciones de arenisca características de la región."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 32:3",
+          "Gn 36:16",
+          "Gn 36:17",
+          "Gn 36:21",
+          "Gn 36:31",
+          "Gn 36:32"
+        ],
+        "apoyo": [
+          "Gn 25:30",
+          "Gn 32:3",
+          "Gn 36:1–43",
+          "Nm 20:14–21",
+          "Dt 2:4–8",
+          "2 S 8:13–14",
+          "2 R 8:20–22; 14:7",
+          "Abdías",
+          "Is 34",
+          "Jer 49:7–22",
+          "Ez 35"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-26-1",
+            "escena": "36",
+            "rotulo": "Edom",
+            "index": 0
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-26-1",
+            "escena": "36",
+            "rotulo": "Edom",
+            "index": 0
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/seir",
+        "lugares/bosra",
+        "lugares/dinaba",
+        "lugares/moab",
+        "lugares/neguev",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Knauf",
+        "Post",
+        "Doak",
+        "EdomSouth",
+        "PetraUN",
+        "Anastasi",
+        "Seir",
+        "Early",
+        "Faynan",
+        "Crit",
+        "BienText",
+        "BusayraHarvard",
+        "DaRiva",
+        "Nabon",
+        "Bien",
+        "Idum",
+        "Petra",
+        "EdomLex",
+        "Esau",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/edom-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Territorio del sur de Transjordania asociado con Esaú y sus descendientes. Durante la Edad del Hierro se desarrolló en esta región el reino de Edom, cuya influencia llegó a extenderse hacia el Arabá, el Neguev y sectores meridionales de Judá.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BES",
+            "Knauf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis relaciona el nombre Edom con Esaú, hermano gemelo de Jacob. Cuando Jacob regresó de Padán-aram, envió mensajeros a su hermano, que se encontraba en la tierra de Seir, en la región de Edom (Gn 25:30; 32:3).",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36 recoge las genealogías de los descendientes de Esaú, los jefes de sus diferentes grupos familiares y los de los horeos que habitaban en aquella tierra. Incluye también una sucesión de ocho reyes que gobernaron Edom antes de que hubiera rey sobre los israelitas (Gn 36:1–43).",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante el éxodo, Moisés solicitó permiso al rey de Edom para atravesar su territorio por el camino real. Ante su negativa, los israelitas buscaron otra ruta. Deuteronomio presenta a los edomitas como descendientes de Esaú y recuerda el parentesco entre ambos pueblos (Nm 20:14–21; Dt 2:4–8).",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "En tiempos de David, Edom quedó sometido a Israel. Durante el reinado de Joram de Judá recuperó su independencia, aunque continuaron los enfrentamientos entre ambos reinos (2 S 8:13–14; 2 R 8:20–22; 14:7).",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R6",
+          "seccion": "Hechos bíblicos",
+          "texto": "Los libros proféticos contienen numerosos oráculos contra Edom, particularmente relacionados con su actitud hacia Judá durante la destrucción de Jerusalén. El libro de Abdías está dedicado principalmente a este tema.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Post",
+            "Doak"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            },
+            {
+              "fuente": "Doak",
+              "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "El núcleo histórico de Edom se encontraba en las tierras altas situadas al sureste del mar Muerto y al este del Arabá, en la actual Jordania. Se extendía aproximadamente desde el Wadi al-Hasa, al norte, hacia las montañas meridionales próximas a Ras an-Naqb.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Knauf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R8",
+          "seccion": "Ubicación e identificación",
+          "texto": "El territorio presenta profundas diferencias de altitud, mesetas cultivables, barrancos y formaciones rocosas de arenisca rojiza. Las zonas elevadas ofrecían mejores condiciones agrícolas, mientras que los sectores áridos favorecían el pastoreo y la explotación de recursos minerales.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Knauf",
+            "EdomSouth",
+            "PetraUN"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EdomSouth",
+              "localizador": "Faynan, Busayra y relaciones con Judá",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "PetraUN",
+              "localizador": "descripción, arquitectura y gestión del agua",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "La influencia edomita se extendió en diferentes períodos hacia el Arabá y las tierras situadas al oeste de este valle. Durante los últimos siglos de la Edad del Hierro alcanzó sectores del Neguev y del sur de Judá.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Knauf",
+            "EdomSouth"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EdomSouth",
+              "localizador": "Faynan, Busayra y relaciones con Judá",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Una de las primeras menciones extrabíblicas de Edom aparece en el Papiro Anastasi VI, relacionado con el reinado del faraón Merneptah, a finales del siglo XIII a. C. El documento egipcio registra la autorización concedida a grupos de pastores shasu procedentes de Edom para acceder a las aguas del delta oriental del Nilo, donde podían abastecerse junto con sus rebaños.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Anastasi",
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Anastasi",
+              "localizador": "Papiro Anastasi VI, año 8 de Merneptah",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante los primeros siglos de la Edad del Hierro, la explotación del cobre adquirió especial importancia en las zonas bajas del Arabá. Las excavaciones de Khirbat en-Nahas, en el distrito minero de Faynan, han documentado instalaciones metalúrgicas de gran escala y estructuras monumentales correspondientes a los siglos XI y X a. C.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Early",
+            "Faynan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Early",
+              "localizador": "resumen: ocupación siglo XI y estructura siglo X",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Faynan",
+              "localizador": "controversia sobre el origen de Edom",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "Algunos investigadores han interpretado estos hallazgos como indicios de una temprana organización política edomita. Otros distinguen las comunidades metalúrgicas de Faynan del reino que posteriormente se desarrolló en las tierras altas. La relación entre ambas fases sigue siendo objeto de investigación.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Early",
+            "Crit",
+            "Faynan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Early",
+              "localizador": "resumen: ocupación siglo XI y estructura siglo X",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Crit",
+              "localizador": "hipótesis de continuidad Faynan–Edom y crítica",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Faynan",
+              "localizador": "controversia sobre el origen de Edom",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R13",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante los siglos VIII y VII a. C., Edom aparece claramente documentado como entidad política en las inscripciones asirias. Estas mencionan gobernantes edomitas como Qos-malak, Ayarammu y Qos-gabr, que mantenían relaciones tributarias con los monarcas asirios.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BienText",
+            "Doak"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BienText",
+              "localizador": "reyes tributarios; excavaciones",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Doak",
+              "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R14",
+          "seccion": "Historia y arqueología",
+          "texto": "En este período destacó Bosra, identificada con Busayra, donde las excavaciones han documentado fortificaciones, edificios administrativos y estructuras religiosas. Otros asentamientos importantes fueron Tawilan y Umm al-Biyara. Las inscripciones y los nombres propios edomitas reflejan asimismo la importancia de la divinidad Qos.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BusayraHarvard",
+            "BienText",
+            "Doak"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BusayraHarvard",
+              "localizador": "interpretación administrativa y religiosa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "BienText",
+              "localizador": "reyes tributarios; excavaciones",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Doak",
+              "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R15",
+          "seccion": "Historia y arqueología",
+          "texto": "En el siglo VI a. C., la expansión neobabilónica afectó a la región. En Sela, cerca de Bosra, se conserva un relieve acompañado de una inscripción cuneiforme del rey Nabónido, testimonio de su presencia en territorio edomita.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "DaRiva",
+            "Nabon"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DaRiva",
+              "localizador": "ficha bibliográfica",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Nabon",
+              "localizador": "resumen del trabajo de Da Riva: relieve e inscripción",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R16",
+          "seccion": "Historia y arqueología",
+          "texto": "Aunque algunos asentamientos continuaron ocupados durante el período persa, Edom dejó de existir como reino independiente. Al oeste del Arabá se desarrolló progresivamente Idumea, en tierras meridionales de la antigua Judá.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Bien",
+            "EdomSouth",
+            "Idum"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bien",
+              "localizador": "resumen: arqueología y continuidad persa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EdomSouth",
+              "localizador": "Faynan, Busayra y relaciones con Judá",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Idum",
+              "localizador": "anexión asmonea, Herodes, provincia romana",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R17",
+          "seccion": "Historia y arqueología",
+          "texto": "A finales del siglo II a. C., el gobernante asmoneo Juan Hircano incorporó Idumea a su dominio. Según Flavio Josefo, sus habitantes adoptaron las prácticas religiosas judías como condición para permanecer en el territorio.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Idum"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Idum",
+              "localizador": "anexión asmonea, Herodes, provincia romana",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R18",
+          "seccion": "Historia y arqueología",
+          "texto": "En época de Jesús, Idumea formaba parte de Judea bajo administración romana. La familia de Herodes el Grande tenía ascendencia idumea. Entretanto, gran parte del antiguo núcleo territorial de Edom, al este del Arabá, pertenecía al ámbito del reino nabateo, cuya capital era Petra. Este reino fue anexionado por Roma en el año 106 d. C.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "Idum",
+            "Petra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Idum",
+              "localizador": "anexión asmonea, Herodes, provincia romana",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Petra",
+              "localizador": "capital y anexión 106 d.C.",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R19",
+          "seccion": "Simbolismo",
+          "texto": "**Parentesco y rivalidad.** La relación entre Israel y Edom se fundamenta en el parentesco entre Jacob y Esaú. Los conflictos posteriores entre ambos pueblos adquieren una especial relevancia en los textos proféticos, particularmente en Abdías.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BES",
+            "Doak",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Doak",
+              "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R20",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ʾĕḏôm se relaciona con ʾāḏōm, «rojo». Génesis 25:30 vincula esta denominación con el guiso rojo que Esaú pidió a Jacob.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "BES",
+            "EdomLex",
+            "Esau"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "EdomLex",
+              "localizador": "usos y relación con rojo",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "Esau",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-R21",
+          "seccion": "Etimología",
+          "texto": "Como topónimo, también se ha interpretado en relación con el color rojizo de las formaciones de arenisca características de la región.",
+          "referencias": "Gn 25:30; Gn 32:3; Gn 36:1–43; Nm 20:14–21; Dt 2:4–8; 2 S 8:13–14; 2 R 8:20–22; 14:7; Abdías; Is 34; Jer 49:7–22; Ez 35",
+          "fuentes": [
+            "RL02",
+            "EdomLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "EdomLex",
+              "localizador": "usos y relación con rojo",
+              "acceso": "ficha lexicográfica recuperada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/edom-A1",
+          "texto": "Distinguir persona, pueblo y territorio; conservar seis menciones territoriales y mapa.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Esau"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "Esau",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-A2",
+          "texto": "Sustituir delimitación fija por núcleo histórico y expansión occidental cronológica.",
+          "fuentes": [
+            "Knauf",
+            "EdomSouth"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EdomSouth",
+              "localizador": "Faynan, Busayra y relaciones con Judá",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-A3",
+          "texto": "Incluir Papiro Anastasi VI y debate temprano de Faynan sin equiparar automáticamente comunidades y reino.",
+          "fuentes": [
+            "Anastasi",
+            "Early",
+            "Crit",
+            "Faynan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Anastasi",
+              "localizador": "Papiro Anastasi VI, año 8 de Merneptah",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Early",
+              "localizador": "resumen: ocupación siglo XI y estructura siglo X",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Crit",
+              "localizador": "hipótesis de continuidad Faynan–Edom y crítica",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Faynan",
+              "localizador": "controversia sobre el origen de Edom",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-A4",
+          "texto": "Desarrollar reino histórico, Qos, Nabónido, Idumea y época de Jesús.",
+          "fuentes": [
+            "BienText",
+            "Doak",
+            "DaRiva",
+            "Nabon",
+            "Idum",
+            "Petra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BienText",
+              "localizador": "reyes tributarios; excavaciones",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Doak",
+              "localizador": "resumen: parentesco, Qos y epigrafía asiria",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "DaRiva",
+              "localizador": "ficha bibliográfica",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Nabon",
+              "localizador": "resumen del trabajo de Da Riva: relieve e inscripción",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Idum",
+              "localizador": "anexión asmonea, Herodes, provincia romana",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Petra",
+              "localizador": "capital y anexión 106 d.C.",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/edom-A5",
+          "texto": "Conservar etimología narrativa y propuesta geológica como hipótesis.",
+          "fuentes": [
+            "BES",
+            "Esau",
+            "EdomLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Esau",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado directamente"
+            },
+            {
+              "fuente": "EdomLex",
+              "localizador": "usos y relación con rojo",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 representar núcleo y expansión cronológica diferenciados, relieve de Sela y minería de Faynan como candidatos; RL-05 comprobar Gn 36:43, fuente original Bartlett y pasajes posteriores.",
+      "palabras": 819,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 32:3",
+          "Gn 36:16",
+          "Gn 36:17",
+          "Gn 36:21",
+          "Gn 36:31",
+          "Gn 36:32"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/seir",
+      "titulo": "Seir",
+      "propuesta": "RL-03k.1b",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "שֵׂעִיר",
+      "transliteracion": "śēʿîr",
+      "tipo": "territorio_region",
+      "principal": "lugares/seir",
+      "certeza_ubicacion": "regional; extensión variable",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Región montañosa del sur de Transjordania, estrechamente relacionada con Edom. En Génesis aparece como territorio de los horeos y como lugar de residencia de Esaú y sus descendientes."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Durante su campaña militar, Quedorlaomer y sus aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6).",
+            "Al regresar Jacob de Padán-aram, envió mensajeros a Esaú, que se encontraba en la tierra de Seir. Después de reconciliarse con su hermano, Esaú regresó a Seir, mientras Jacob se dirigió a Sucot (Gn 32:3; 33:14–17).",
+            "Génesis 36 presenta la región montañosa de Seir como el territorio donde se estableció Esaú. El mismo capítulo recoge los nombres de los hijos de Seir el horeo y de los jefes de sus grupos familiares (Gn 36:8–9,20–30).",
+            "Deuteronomio recuerda que los descendientes de Esaú ocuparon el territorio anteriormente habitado por los horeos. Seir aparece también en la bendición de Moisés y en el cántico de Débora como referencia geográfica asociada a la manifestación divina (Dt 2:12,22; 33:2; Jue 5:4–5)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Seir se identifica principalmente con los relieves montañosos situados al este del Arabá, al sur del mar Muerto. La región presenta mesetas elevadas, laderas escarpadas y valles estrechos que comunican las tierras altas con el fondo del Arabá.",
+            "Los textos bíblicos emplean con frecuencia Seir y Edom para designar territorios estrechamente relacionados. Seir destaca el carácter montañoso de la región, mientras que Edom adquirió también un significado político y étnico. Algunas interpretaciones amplían el alcance de Seir hacia las montañas occidentales del Arabá y el Neguev oriental."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Una carta de Amarna del siglo XIV a. C. menciona unas tierras denominadas Šēru, que algunos investigadores relacionan con Seir. Los documentos egipcios de los siglos XIII y XII a. C. aluden a grupos shasu de Seir y de Edom, reflejando la presencia de comunidades pastoriles móviles en el sur del Levante.",
+            "Durante la Edad del Hierro, las tierras altas orientales formaron parte del ámbito del reino de Edom, mientras las regiones bajas del Arabá destacaron por sus recursos de cobre. La historia de estos asentamientos se desarrolla en las fichas de Edom y Bosra.",
+            "En época helenística y romana, Petra se convirtió en el principal centro nabateo de estas montañas. En tiempos de Jesús era una importante capital comercial, con edificios monumentales y sistemas de captación y almacenamiento de agua adaptados al relieve y a la aridez de su entorno."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre śēʿîr se ha relacionado con términos hebreos que expresan la idea de vello, pelo o aspereza. Se ha propuesto que la denominación alude a un paisaje cubierto de vegetación o a su carácter accidentado. El motivo histórico del nombre es incierto. Debe distinguirse del personaje homónimo Seir el horeo."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:6",
+          "Gn 32:3",
+          "Gn 33:14",
+          "Gn 33:16",
+          "Gn 36:8",
+          "Gn 36:9",
+          "Gn 36:30"
+        ],
+        "apoyo": [
+          "Gn 14:6",
+          "Gn 32:3",
+          "Gn 33:14–17",
+          "Gn 36:8–9,20–30",
+          "Dt 2:12,22; 33:2",
+          "Jue 5:4–5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Seir"
+          },
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Seir"
+          },
+          {
+            "mapa": "p6-26-1",
+            "escena": "36",
+            "rotulo": "Seir"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Seir",
+            "index": 4
+          },
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Seir",
+            "index": 4
+          },
+          {
+            "mapa": "p6-26-1",
+            "escena": "36",
+            "rotulo": "Seir",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/bosra",
+        "lugares/el-paran",
+        "lugares/sucot-jacob",
+        "lugares/neguev"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Seir",
+        "Post",
+        "Knauf",
+        "PetraUN",
+        "Early",
+        "Bosra",
+        "Petra",
+        "SeirLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/seir-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Región montañosa del sur de Transjordania, estrechamente relacionada con Edom. En Génesis aparece como territorio de los horeos y como lugar de residencia de Esaú y sus descendientes.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "BES",
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante su campaña militar, Quedorlaomer y sus aliados derrotaron a los horeos en los montes de Seir y los persiguieron hasta El-Parán (Gn 14:6).",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Al regresar Jacob de Padán-aram, envió mensajeros a Esaú, que se encontraba en la tierra de Seir. Después de reconciliarse con su hermano, Esaú regresó a Seir, mientras Jacob se dirigió a Sucot (Gn 32:3; 33:14–17).",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36 presenta la región montañosa de Seir como el territorio donde se estableció Esaú. El mismo capítulo recoge los nombres de los hijos de Seir el horeo y de los jefes de sus grupos familiares (Gn 36:8–9,20–30).",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "Deuteronomio recuerda que los descendientes de Esaú ocuparon el territorio anteriormente habitado por los horeos. Seir aparece también en la bendición de Moisés y en el cántico de Débora como referencia geográfica asociada a la manifestación divina (Dt 2:12,22; 33:2; Jue 5:4–5).",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Post",
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            },
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Seir se identifica principalmente con los relieves montañosos situados al este del Arabá, al sur del mar Muerto. La región presenta mesetas elevadas, laderas escarpadas y valles estrechos que comunican las tierras altas con el fondo del Arabá.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Seir",
+            "Knauf",
+            "PetraUN"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "PetraUN",
+              "localizador": "descripción, arquitectura y gestión del agua",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "Los textos bíblicos emplean con frecuencia Seir y Edom para designar territorios estrechamente relacionados. Seir destaca el carácter montañoso de la región, mientras que Edom adquirió también un significado político y étnico. Algunas interpretaciones amplían el alcance de Seir hacia las montañas occidentales del Arabá y el Neguev oriental.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Una carta de Amarna del siglo XIV a. C. menciona unas tierras denominadas Šēru, que algunos investigadores relacionan con Seir. Los documentos egipcios de los siglos XIII y XII a. C. aluden a grupos shasu de Seir y de Edom, reflejando la presencia de comunidades pastoriles móviles en el sur del Levante.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la Edad del Hierro, las tierras altas orientales formaron parte del ámbito del reino de Edom, mientras las regiones bajas del Arabá destacaron por sus recursos de cobre. La historia de estos asentamientos se desarrolla en las fichas de Edom y Bosra.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Early",
+            "Knauf",
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Early",
+              "localizador": "resumen: ocupación siglo XI y estructura siglo X",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "En época helenística y romana, Petra se convirtió en el principal centro nabateo de estas montañas. En tiempos de Jesús era una importante capital comercial, con edificios monumentales y sistemas de captación y almacenamiento de agua adaptados al relieve y a la aridez de su entorno.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "Petra",
+            "PetraUN"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Petra",
+              "localizador": "capital y anexión 106 d.C.",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "PetraUN",
+              "localizador": "descripción, arquitectura y gestión del agua",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-R11",
+          "seccion": "Etimología",
+          "texto": "El nombre śēʿîr se ha relacionado con términos hebreos que expresan la idea de vello, pelo o aspereza. Se ha propuesto que la denominación alude a un paisaje cubierto de vegetación o a su carácter accidentado. El motivo histórico del nombre es incierto. Debe distinguirse del personaje homónimo Seir el horeo.",
+          "referencias": "Gn 14:6; Gn 32:3; Gn 33:14–17; Gn 36:8–9,20–30; Dt 2:12,22; 33:2; Jue 5:4–5",
+          "fuentes": [
+            "SeirLex",
+            "Seir",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SeirLex",
+              "localizador": "grafía, nombres y propuestas",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/seir-A1",
+          "texto": "Conservar siete menciones y tres asociaciones; distinguir región y personaje.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-A2",
+          "texto": "Mantener núcleo oriental y alcance occidental discutido sin fijar fronteras.",
+          "fuentes": [
+            "Seir",
+            "Knauf"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Knauf",
+              "localizador": "introducción: extensión y geografía",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-A3",
+          "texto": "Incorporar documentación extrabíblica temprana y contexto nabateo.",
+          "fuentes": [
+            "Seir",
+            "Petra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Petra",
+              "localizador": "capital y anexión 106 d.C.",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seir-A4",
+          "texto": "Explicar etimología como hipótesis; no derivar topónimo del vello de Esaú.",
+          "fuentes": [
+            "SeirLex",
+            "Seir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SeirLex",
+              "localizador": "grafía, nombres y propuestas",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "Seir",
+              "localizador": "líneas 25–46: documentación egipcia, Amarna, localizaciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 geometría regional, distinguir hipótesis oriental/occidental; RL-05 cotejar nombres egipcios y Amarna; ruta onomástica de Seir no localizada (404 en ruta consultada).",
+      "palabras": 447,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 14:6",
+          "Gn 32:3",
+          "Gn 33:14",
+          "Gn 33:16",
+          "Gn 36:8",
+          "Gn 36:9",
+          "Gn 36:30"
+        ],
+        "html_sha": "14d2d6fbb69dfbf8398be9edfe2a6ecfe12adb1a"
+      }
+    },
+    {
+      "id_ficha": "lugares/bosra",
+      "titulo": "Bosra",
+      "propuesta": "RL-03k.1c",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "בָּצְרָה",
+      "transliteracion": "bāṣrāh",
+      "tipo": "asentamiento",
+      "principal": "lugares/bosra",
+      "certeza_ubicacion": "identificación ampliamente aceptada con Busayra",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad de Edom de la que procedía Jobab, uno de los reyes mencionados en Génesis 36. Identificada con Busayra, en la actual Jordania, fue un destacado centro administrativo y religioso del reino edomita durante la Edad del Hierro."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis señala que, después de la muerte de Bela, reinó Jobab, hijo de Zera de Bosra (Gn 36:33). La misma información se recoge en la genealogía de 1 Crónicas 1:44.",
+            "Los profetas mencionan Bosra en diversos oráculos contra Edom. Isaías la presenta como escenario del juicio divino, mientras que Jeremías y Amós aluden a la destrucción de sus construcciones y fortificaciones (Is 34:6; 63:1; Jer 49:13,22; Am 1:12)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Bosra se identifica con Busayra, situada en el sector septentrional de las tierras altas de Edom, al sur de Tafila. El yacimiento ocupa una elevación rodeada en buena parte por profundos barrancos y conectada con la meseta por el sur.",
+            "Esta población debe distinguirse de la Bosra citada en un contexto moabita en Jeremías 48:24 y de la ciudad siria de Bosra, conocida en época romana como Bostra."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Las excavaciones dirigidas por Crystal Bennett entre 1971 y 1980 descubrieron los restos de un conjunto urbano fortificado de aproximadamente 520 por 200 metros, cuyo desarrollo principal se sitúa durante los siglos VIII y VII a. C. En su sector meridional se encontraba un recinto elevado y amurallado con edificios públicos.",
+            "La arquitectura de algunos edificios y parte de la cerámica muestran influencias mesopotámicas, vinculadas al contexto de las relaciones de Edom con el Imperio asirio. Piotr Bienkowski interpreta Busayra como centro administrativo y religioso de una organización política articulada por grupos tribales.",
+            "La ocupación del conjunto se prolongó al menos hasta el siglo VI a. C. También se han recuperado cerámicas de época romana, aunque se conoce poco sobre las características de una posible población de Bosra en ese período."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre bāṣrāh se relaciona tradicionalmente con la raíz hebrea b-ṣ-r, empleada en vocablos asociados a fortificaciones y recintos protegidos. Puede interpretarse como «fortaleza» o «lugar fortificado»."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:33"
+        ],
+        "apoyo": [
+          "Gn 36:33",
+          "1 Cr 1:44",
+          "Is 34:6; 63:1",
+          "Jer 49:13,22",
+          "Am 1:12"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/seir",
+        "lugares/dinaba"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Bosra",
+        "BusayraHarvard",
+        "Post",
+        "Busayra",
+        "Bien",
+        "BosLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/bosra-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad de Edom de la que procedía Jobab, uno de los reyes mencionados en Génesis 36. Identificada con Busayra, en la actual Jordania, fue un destacado centro administrativo y religioso del reino edomita durante la Edad del Hierro.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "BES",
+            "Bosra",
+            "BusayraHarvard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "BusayraHarvard",
+              "localizador": "interpretación administrativa y religiosa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis señala que, después de la muerte de Bela, reinó Jobab, hijo de Zera de Bosra (Gn 36:33). La misma información se recoge en la genealogía de 1 Crónicas 1:44.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Los profetas mencionan Bosra en diversos oráculos contra Edom. Isaías la presenta como escenario del juicio divino, mientras que Jeremías y Amós aluden a la destrucción de sus construcciones y fortificaciones (Is 34:6; 63:1; Jer 49:13,22; Am 1:12).",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "Post",
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Bosra se identifica con Busayra, situada en el sector septentrional de las tierras altas de Edom, al sur de Tafila. El yacimiento ocupa una elevación rodeada en buena parte por profundos barrancos y conectada con la meseta por el sur.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "Bosra",
+            "Busayra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Busayra",
+              "localizador": "ficha y extracto del informe final",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Esta población debe distinguirse de la Bosra citada en un contexto moabita en Jeremías 48:24 y de la ciudad siria de Bosra, conocida en época romana como Bostra.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "Bosra",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones dirigidas por Crystal Bennett entre 1971 y 1980 descubrieron los restos de un conjunto urbano fortificado de aproximadamente 520 por 200 metros, cuyo desarrollo principal se sitúa durante los siglos VIII y VII a. C. En su sector meridional se encontraba un recinto elevado y amurallado con edificios públicos.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "Bosra",
+            "Busayra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Busayra",
+              "localizador": "ficha y extracto del informe final",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "La arquitectura de algunos edificios y parte de la cerámica muestran influencias mesopotámicas, vinculadas al contexto de las relaciones de Edom con el Imperio asirio. Piotr Bienkowski interpreta Busayra como centro administrativo y religioso de una organización política articulada por grupos tribales.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "BusayraHarvard",
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BusayraHarvard",
+              "localizador": "interpretación administrativa y religiosa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "La ocupación del conjunto se prolongó al menos hasta el siglo VI a. C. También se han recuperado cerámicas de época romana, aunque se conoce poco sobre las características de una posible población de Bosra en ese período.",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "Bosra",
+            "Bien"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Bien",
+              "localizador": "resumen: arqueología y continuidad persa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-R9",
+          "seccion": "Etimología",
+          "texto": "El nombre bāṣrāh se relaciona tradicionalmente con la raíz hebrea b-ṣ-r, empleada en vocablos asociados a fortificaciones y recintos protegidos. Puede interpretarse como «fortaleza» o «lugar fortificado».",
+          "referencias": "Gn 36:33; 1 Cr 1:44; Is 34:6; 63:1; Jer 49:13,22; Am 1:12",
+          "fuentes": [
+            "BosLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BosLex",
+              "localizador": "grafía y relación con nombre común",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/bosra-A1",
+          "texto": "Identificar con Busayra; distinguir homónimos y mantener una mención.",
+          "fuentes": [
+            "Bosra",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-A2",
+          "texto": "Desarrollar excavaciones y función administrativa y religiosa sin equiparar automáticamente ciudad histórica y residencia de Jobab.",
+          "fuentes": [
+            "Busayra",
+            "BusayraHarvard",
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Busayra",
+              "localizador": "ficha y extracto del informe final",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "BusayraHarvard",
+              "localizador": "interpretación administrativa y religiosa",
+              "acceso": "resumen o extracto recuperado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-A3",
+          "texto": "Conservar cerámica romana como único dato tardío específico recuperado; no reconstruir ciudad romana.",
+          "fuentes": [
+            "Bosra"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bosra",
+              "localizador": "líneas 13–36: emplazamiento, dimensiones, fases, cerámica romana",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/bosra-A4",
+          "texto": "Mantener etimología tradicional y sin mapa heredado; evaluar recurso RL-04.",
+          "fuentes": [
+            "BosLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BosLex",
+              "localizador": "grafía y relación con nombre común",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 evaluar mapa y planta de Busayra, verificar licencias; RL-05 cotejar informe completo y homónimos.",
+      "palabras": 332,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:33"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/dinaba",
+      "titulo": "Dinaba",
+      "propuesta": "RL-03k.1d",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "דִּנְהָבָה",
+      "transliteracion": "dinhāḇāh",
+      "tipo": "asentamiento",
+      "principal": "lugares/dinaba",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad de Edom mencionada como sede de Bela, hijo de Beor, el primero de los reyes enumerados en Génesis 36. Su emplazamiento es desconocido."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 36:32 señala que Bela reinó en Edom y que su ciudad se llamaba Dinaba. La misma información aparece en 1 Crónicas 1:43. Tras la muerte de Bela, la sucesión continúa con Jobab, procedente de Bosra."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Entre las propuestas de identificación en el sur de Jordania se encuentran Basta, entre Maán y Petra, y Khirbet Iraq el-Janubiya, al noroeste de Petra. En ambos lugares se han registrado fragmentos cerámicos de la Edad del Hierro II.",
+            "Eusebio de Cesarea relacionó Dinaba con dos localidades que se han situado en Khirbet ed-Denn y Khirbet el-Mahatta. Detlef Jericke descarta estas identificaciones por encontrarse en la región de Moab. También distingue la ciudad edomita del lugar denominado Dinabu en las fuentes neoasirias, relacionado con Damasco."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen y significado del nombre hebreo dinhāḇāh son inciertos."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:32"
+        ],
+        "apoyo": [
+          "Gn 36:31–33",
+          "1 Cr 1:43"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/bosra",
+        "lugares/seir",
+        "lugares/moab"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Dinaba",
+        "Post",
+        "DinLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/dinaba-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad de Edom mencionada como sede de Bela, hijo de Beor, el primero de los reyes enumerados en Génesis 36. Su emplazamiento es desconocido.",
+          "referencias": "Gn 36:31–33; 1 Cr 1:43",
+          "fuentes": [
+            "BES",
+            "Dinaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36:32 señala que Bela reinó en Edom y que su ciudad se llamaba Dinaba. La misma información aparece en 1 Crónicas 1:43. Tras la muerte de Bela, la sucesión continúa con Jobab, procedente de Bosra.",
+          "referencias": "Gn 36:31–33; 1 Cr 1:43",
+          "fuentes": [
+            "BES",
+            "Dinaba",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas; no cotejo individual en esta ejecución"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Entre las propuestas de identificación en el sur de Jordania se encuentran Basta, entre Maán y Petra, y Khirbet Iraq el-Janubiya, al noroeste de Petra. En ambos lugares se han registrado fragmentos cerámicos de la Edad del Hierro II.",
+          "referencias": "Gn 36:31–33; 1 Cr 1:43",
+          "fuentes": [
+            "Dinaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Eusebio de Cesarea relacionó Dinaba con dos localidades que se han situado en Khirbet ed-Denn y Khirbet el-Mahatta. Detlef Jericke descarta estas identificaciones por encontrarse en la región de Moab. También distingue la ciudad edomita del lugar denominado Dinabu en las fuentes neoasirias, relacionado con Damasco.",
+          "referencias": "Gn 36:31–33; 1 Cr 1:43",
+          "fuentes": [
+            "Dinaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-R5",
+          "seccion": "Etimología",
+          "texto": "El origen y significado del nombre hebreo dinhāḇāh son inciertos.",
+          "referencias": "Gn 36:31–33; 1 Cr 1:43",
+          "fuentes": [
+            "DinLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DinLex",
+              "localizador": "grafía y usos; no etimología segura",
+              "acceso": "ficha lexicográfica recuperada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/dinaba-A1",
+          "texto": "Conservar ciudad de Bela y una mención; no calificar como capital permanente de Edom.",
+          "fuentes": [
+            "BES",
+            "Dinaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14; 25; 32–33; 36",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-A2",
+          "texto": "Mantener Basta y Khirbet Iraq el-Janubiya como candidatos y distinguir las identificaciones rechazadas por Jericke.",
+          "fuentes": [
+            "Dinaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Dinaba",
+              "localizador": "líneas 13–41: candidatos, Eusebio y prospecciones",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/dinaba-A3",
+          "texto": "Retirar etimología de saqueo por falta de verificación de la fuente heredada; no asignar punto.",
+          "fuentes": [
+            "DinLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "DinLex",
+              "localizador": "grafía y usos; no etimología segura",
+              "acceso": "ficha lexicográfica recuperada"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 sin punto confirmado; RL-05 verificar cita heredada Gesenius antes de considerar hipótesis etimológica.",
+      "palabras": 155,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:32"
+        ],
+        "html_sha": null
+      }
+    }
+  ],
+  "control": {
+    "fichas": 4,
+    "unidades": 46,
+    "decisiones_academicas": 16,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "previo_cerrado": true,
+    "publicacion": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03K-EDOM-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "texto": "Revisar núcleo oriental, expansión occidental y Seir; no proyectar frontera máxima a Génesis."
+    },
+    {
+      "id": "RL-03K-EDOM-36-43",
+      "estado": "pendiente_RL05",
+      "texto": "Gn 36:43 contiene «jefes de Edom» con referencia territorial contextual; evaluar prioridad Tribus/territorio, sin alterar inventario."
+    },
+    {
+      "id": "RL-03K-SEIR-ONOM",
+      "estado": "pendiente_revision_onomastico",
+      "texto": "Distinguir persona Seir el horeo (Gn 36:20–21) de región. Ruta onomastico/seir/index.html devolvió 404; verificar ruta real."
+    },
+    {
+      "id": "RL-03K-DINABA-ETIM",
+      "estado": "pendiente_RL05",
+      "texto": "No se ha cotejado cita Gesenius 1857 de etimología saqueo; retirar del cuerpo público candidato."
+    }
+  ],
+  "siguiente": "RL-03k.2",
+  "siguiente_fichas": [
+    "Avit",
+    "Masreca",
+    "Pau",
+    "Rehobot junto al río"
+  ],
+  "limites": "Entradas Jericke de Seir, Bosra y Dinaba consultadas directamente; otras fuentes mediante resúmenes o extractos. No lectura íntegra de monografías ni cotejo exhaustivo de pasajes posteriores. No se verificó la ruta de Seir en Onomástico ni la atribución original a Bartlett/Gesenius. Sin cambios en HTML, BES, cartografía o publicación.",
+  "publicacion": false
+}
