@@ -1,0 +1,207 @@
+{
+  "fase": "RL-04b.1",
+  "fecha": "2026-12-15",
+  "estado": "comparacion_documental_pendiente_aprobacion",
+  "base": {
+    "path": "editorial/rl-lugares/rl04a4-protocolo-revision-individual.json",
+    "sha": "f8a4f787e2fc09e9f28d16392a207d524b4ff02f"
+  },
+  "fuentes": [
+    {
+      "id": "NE-V",
+      "producto": "Natural Earth 1:10m Physical Vectors",
+      "version": "coastline 4.1.0; land/ocean 5.1.1; rivers/lakes 5.0.0; physical labels 5.0.0",
+      "tipo": "vector",
+      "escala": "1:10 000 000; generalización, no resolución métrica",
+      "licencia": "dominio público declarado por proveedor",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+      "derechos": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "acceso": "página de productos y términos consultadas; archivos no descargados",
+      "uso": "base física vectorial general; recortar y simplificar según escala; comprobar lagos y ríos esenciales; sin fronteras modernas",
+      "decision": "recomendada"
+    },
+    {
+      "id": "NE-R",
+      "producto": "Natural Earth I with Shaded Relief",
+      "version": "3.2.0",
+      "tipo": "raster visual",
+      "resolucion": "21600×10800 grande; 16200×8100 mediana; malla nominal 60″ grande",
+      "licencia": "dominio público",
+      "url": "https://www.naturalearthdata.com/downloads/10m-natural-earth-1/natural-earth-1-with-shaded-relief/",
+      "derechos": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "acceso": "ficha y términos consultados; archivo no descargado",
+      "uso": "referencia visual y alternativa simple para mapas generales; no para detalle arqueológico",
+      "decision": "alternativa"
+    },
+    {
+      "id": "ETOPO",
+      "producto": "NOAA ETOPO 2022 Ice Surface",
+      "version": "2022; DOI 10.25921/fd45-gt74",
+      "tipo": "DEM topo-batimétrico",
+      "resolucion": "15″ (~464 m norte-sur en ecuador; este-oeste varía por latitud); opciones 30″ y 60″",
+      "licencia": "CC0-1.0 explícita",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "derechos": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem%3Aetopo_2022",
+      "acceso": "página oficial, extracto de metadatos CC0 y artículo de 2025 consultados; descarga no realizada; NOAA advierte migración",
+      "uso": "relieve regional propio por recortes GeoTIFF; conservar elevación negativa terrestre del mar Muerto; máscara de agua independiente; no batimetría por defecto",
+      "decision": "recomendada"
+    },
+    {
+      "id": "SRTM",
+      "producto": "USGS SRTM 1 Arc-Second Global",
+      "version": "producto global de 1″ distribuido desde 2014",
+      "tipo": "DEM terrestre",
+      "resolucion": "1″ (~31 m norte-sur); cobertura aproximadamente 60°N–56°S, no polos",
+      "licencia": "datos federales abiertos de USGS; política general de dominio público con posibles excepciones específicas; conservar crédito y verificar metadato de tesela",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1/",
+      "derechos": "https://www.usgs.gov/centers/eros/data-citation/",
+      "acceso": "fichas oficiales consultadas; descarga no realizada",
+      "uso": "detalle local, recortes a demanda; no mosaico global ni todo Oriente Próximo a 1″",
+      "decision": "recomendada_condicional"
+    },
+    {
+      "id": "NASADEM",
+      "producto": "NASADEM_HGT V001",
+      "version": "001; DOI 10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+      "tipo": "DEM terrestre",
+      "resolucion": "1″; cobertura derivada de SRTM",
+      "licencia": "datos abiertos NASA; verificar términos específicos y conservar cita antes de redistribución",
+      "url": "https://data.nasa.gov/dataset/nasadem-merged-dem-global-1-arc-second-v001",
+      "derechos": "https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-use-guidance",
+      "acceso": "ficha NASA y política general consultadas; descarga no realizada",
+      "uso": "alternativa de detalle mejorado; comparar con SRTM en piloto",
+      "decision": "alternativa_detalle"
+    },
+    {
+      "id": "COP",
+      "producto": "Copernicus DEM GLO-30 / GLO-90",
+      "version": "GLO-30 y GLO-90; versión de producto por fijar al descargar",
+      "tipo": "DSM terrestre",
+      "resolucion": "1″ / 3″ nominales",
+      "licencia": "licencia libre propia con condiciones de atribución; no CC0; cotejo íntegro de licencia pendiente",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "derechos": "https://documentation.v1.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM.html",
+      "acceso": "fichas oficiales consultadas; no se examinó PDF de licencia íntegro",
+      "uso": "reserva si SRTM/NASADEM no satisfacen calidad o cobertura",
+      "decision": "reserva"
+    },
+    {
+      "id": "HYDRO",
+      "producto": "HydroRIVERS",
+      "version": "v1.0 por confirmar en archivo",
+      "tipo": "vector de red fluvial derivada",
+      "resolucion": "malla de origen 15″; red modelada",
+      "licencia": "licencia HydroSHEDS específica; uso comercial permitido, redistribución y atribución por cotejar",
+      "url": "https://www.hydrosheds.org/products/hydrorivers",
+      "derechos": "https://www.hydrosheds.org/products/hydrosheds",
+      "acceso": "fichas consultadas; no licencia íntegra ni archivo",
+      "uso": "alternativa de hidrografía secundaria; no asumir cauces históricos",
+      "decision": "reserva"
+    },
+    {
+      "id": "OSM",
+      "producto": "OpenStreetMap datos vectoriales",
+      "version": "instantánea y relación exacta a fijar",
+      "tipo": "vector de detalle",
+      "resolucion": "heterogénea, dependiente del levantamiento",
+      "licencia": "ODbL 1.0, atribución y obligaciones de base derivada; no CC0",
+      "url": "https://www.openstreetmap.org/copyright/es",
+      "derechos": "https://osmfoundation.org/wiki/Licence/Attribution_Guidelines",
+      "acceso": "página oficial consultada; relación Zarqa heredada sin descarga nueva",
+      "uso": "mantener separado el Jaboc heredado y usar solo si alternativas abiertas insuficientes",
+      "decision": "uso_puntual"
+    },
+    {
+      "id": "BASEMAP",
+      "producto": "Basemap shadedrelief.jpg",
+      "version": "2.0.0 medido en entorno local; versión histórica del proyecto no fijada",
+      "tipo": "raster visual",
+      "resolucion": "10800×5400 medidos; recorte 960×690 para 24–56°E/21–44°N; salida histórica 1600×1150 reescalada",
+      "licencia": "procedencia específica del fichero histórico por verificar; no inferir licencia de datos de licencia MIT del código",
+      "url": "https://matplotlib.org/basemap/stable/api/basemap_api.html",
+      "derechos": "https://shadedrelief.com/",
+      "acceso": "archivo local del entorno inspeccionado con PIL, no verificado idéntico al usado históricamente",
+      "uso": "control comparativo, conservar mapa heredado hasta nueva aprobación",
+      "decision": "referencia_heredada"
+    }
+  ],
+  "criterios": [
+    "licencia y redistribución",
+    "resolución nativa y generalización",
+    "cobertura",
+    "separación de capas",
+    "reproducibilidad y acceso local",
+    "coste de almacenamiento",
+    "adecuación a escalas"
+  ],
+  "recomendacion": {
+    "vectores": "NE-V",
+    "relieve_regional": "ETOPO",
+    "detalle": "SRTM con NASADEM como alternativa comparativa",
+    "referencia_visual": "NE-R",
+    "hidrografia_secundaria": "OSM segregada solo si necesaria; HydroRIVERS reserva",
+    "no_seleccionar": "No descargar todo el globo ni toda la región a 1″; no usar teselas comerciales ni fondos dependientes de API en lectura."
+  },
+  "comparacion_recorte": {
+    "bbox_lonlat": [
+      24,
+      21,
+      56,
+      44
+    ],
+    "resolutions": [
+      {
+        "id": "BASEMAP",
+        "w": 960,
+        "h": 690,
+        "nota": "recorte de archivo local inspeccionado"
+      },
+      {
+        "id": "NE-R",
+        "w": 1920,
+        "h": 1380,
+        "nota": "calculado para raster grande; no descargado"
+      },
+      {
+        "id": "ETOPO",
+        "w": 7680,
+        "h": 5520,
+        "nota": "calculado a 15″; 42 393 600 celdas, ~169.6 MB float32 sin compresión"
+      },
+      {
+        "id": "SRTM",
+        "w": 115200,
+        "h": 82800,
+        "nota": "teórico a 1″ sobre rectángulo completo; ~19.1 GB int16 sin compresión, incluyendo mar y sin solapes"
+      }
+    ],
+    "nota": "Dimensiones nominales sin bordes ni ajuste de celdas. Espaciado de malla no equivale a exactitud. Píxeles de salida no equivalen a píxeles nativos."
+  },
+  "protocolo_local": {
+    "fuentes": "fuentes/cartografia/ o caché de construcción separada de docs; ubicación definitiva por aprobar; manifiesto con versión, URL, fecha, SHA256, licencia, CRS, resolución, bbox, script y parámetros",
+    "maestros": "GeoTIFF recortado y comprimido, geometrías GeoJSON EPSG:4326; fuente grande local fuera del repositorio Git ordinario si excede límites; conservar copia versionada por hash",
+    "publicacion": "solo derivados optimizados SVG/GeoJSON/WebP y créditos; sin dependencia de APIs externas en lectura",
+    "proyeccion": "EPSG:4326 para datos; mantener proyección equirectangular del atlas mientras se evalúan proyecciones regionales; no cambiar geometrías tribales aprobadas",
+    "pruebas": [
+      "mismo encuadre y simbología en 3 muestras: atlas 24–56E/21–44N, Canaán/Transjordania, delta oriental del Nilo",
+      "comparar 320/390/1440 px, ampliaciones 1×/2×/4×, alineación de hitos, etiquetas, tamaño real de archivos y rendimiento",
+      "reproducir desde fuentes locales y comprobar hashes; diferenciar representación moderna e histórica"
+    ]
+  },
+  "controles": {
+    "fuentes_documentadas": 9,
+    "dominio_publico_explicito": [
+      "NE-V",
+      "NE-R",
+      "ETOPO"
+    ],
+    "descarga_nueva": false,
+    "prueba_visual_nuevos": false,
+    "medicion_basemap_local": true,
+    "base_RL04a_cerrada": true,
+    "publicacion": false
+  },
+  "limites": "Comparación documental y estimaciones geométricas, no benchmarking visual. Intento de descarga del ZIP de ríos Natural Earth falló por DNS del entorno. No se ha descargado ningún nuevo conjunto ni calculado hash de nuevas fuentes. NOAA anuncia posibles incidencias por migración. No se ha inspeccionado íntegramente licencia Copernicus ni HydroSHEDS. El archivo Basemap local no prueba identidad con el histórico. No se han cambiado mapas, atlas, BES ni producción.",
+  "siguiente": "RL-04b.2 — adquisición local de muestras y comparación visual a escalas, tras aprobación de preselección",
+  "publicacion": false
+}
