@@ -1,0 +1,2597 @@
+{
+  "fase": "RL-03l.1",
+  "fecha": "2026-12-15",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03k2-propuestas-integrales.json",
+      "sha": "61b1fdc6e20db558d7000ac7fb8fa9e20e7cfa5c"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "a6d161c73f9b5fabc6b536e1da771510d422b8df"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/lugares/egipto/index.html",
+      "sha": "62c4183bc48ccedf468cd3006fd980c215534963"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "localizador": "Gn 41; 45–47; 50",
+      "acceso": "JSON consultados directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "registros y mapas",
+      "acceso": "JSON consultado directamente"
+    },
+    "Protocolo": {
+      "autor": "BIBLILU, RL-03A",
+      "url": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "localizador": "excepción Egipto RL-00 y registro",
+      "acceso": "JSON consultado directamente; no se localizó archivo RL-00 en ruta tentativa"
+    },
+    "EgiptoHTML": {
+      "autor": "BIBLILU, HTML heredado",
+      "url": "docs/apendices/lugares/egipto/index.html",
+      "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+      "acceso": "archivo recuperado; no modificado"
+    },
+    "Post": {
+      "autor": "Pasajes posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+      "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+    },
+    "Gosen": {
+      "autor": "Jericke, D. (2016, actualización 2023). Goschen. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=45",
+      "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+      "acceso": "entrada consultada directamente"
+    },
+    "Sept": {
+      "autor": "Van der Meer, M. N., The Natural and Geographical Context of the Septuagint: Some Preliminary Observations",
+      "url": "https://www.academia.edu/8141502/4_17_The_Natural_and_Geographical_Context_of_the_Septuagint_Some_Preliminary_Observations",
+      "localizador": "geografía histórica de Egipto y Gosén",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Retaba": {
+      "autor": "Jarmużek et al. (2024). After the fall of the Egyptian Empire: review of the Third Intermediate Period settlement at Tell el-Retaba. Antiquity 98, e11.",
+      "url": "https://doi.org/10.15184/aqy.2024.22",
+      "localizador": "introducción, arqueobotánica y estructuras",
+      "acceso": "texto HTML de los apartados pertinentes recuperado"
+    },
+    "Malleson": {
+      "autor": "Agriculture and environment in the Wadi Tumilat, Egypt, 2nd–1st millennium BC (2021).",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X21001541",
+      "localizador": "agricultura y variación hidrológica",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Clusters": {
+      "autor": "Clusters of Asiatics in the Nile Delta in the Early 2nd Millennium BCE: A View from the Wadi Tumilat.",
+      "url": "https://www.academia.edu/57863930/Clusters_of_Asiatics_in_the_Nile_Delta_in_the_Early_2nd_Millennium_BC_A_View_from_the_Wadi_Tumilat",
+      "localizador": "movilidad y materiales de Retaba y Maskhuta",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "NBI": {
+      "autor": "Nile Basin Initiative. Major Subbasins.",
+      "url": "https://nilebasin.org/en/media-center/maps/major-subbasins",
+      "localizador": "longitud de 6695 km, subcuencas",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Flood": {
+      "autor": "Floods of Egypt’s Nile in the 21st century (2024). Scientific Reports.",
+      "url": "https://www.nature.com/articles/s41598-024-77002-8",
+      "localizador": "cabeceras, confluencia, delta",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "NileOCD": {
+      "autor": "Cockle, W. E. H. (2016). Nile. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4426",
+      "localizador": "crecidas, exploraciones, Hapi y nilómetros",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Irrigation": {
+      "autor": "État et irrigation en Égypte antique (2002). Annales 57(3), 611–623.",
+      "url": "https://doi.org/10.3406/ahess.2002.280067",
+      "localizador": "riego de cuencas y régimen anual",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Roman": {
+      "autor": "Adams, C. (2017). Nile River Transport under the Romans.",
+      "url": "https://doi.org/10.1093/oso/9780198790662.003.0006",
+      "localizador": "transporte de cereal y fiscalidad en Egipto romano",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Dam": {
+      "autor": "Dams, Ditches, and Drains: Managing Egypt’s Modern Hydroscape.",
+      "url": "https://academic.oup.com/edited-volume/55995/chapter-abstract/440962042",
+      "localizador": "regulación moderna y presa de Asuán",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "LexNile": {
+      "autor": "BDB, H2975; Wilson-Wright, Out of Egypt: Lexicographic Evidence for Egyptian Influence on West Semitic and Israelite Administrative and Scribal Practice",
+      "url": "https://biblehub.com/hebrew/2975.htm; https://www.academia.edu/98752243/Out_of_Egypt_Lexicographic_Evidence_for_Egyptian_Influence_on_West_Semitic_and_Israelite_Administrative_and_Scribal_Practice",
+      "localizador": "yəʾōr y egipcio jtrw",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Neilos": {
+      "autor": "Neilos: el nom grec del riu Nil pot ser d'origen amazic?",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2786707",
+      "localizador": "incertidumbre etimológica del griego",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Helio": {
+      "autor": "Harvard, Shelby White and Leon Levy Program. Heliopolis. The Excavations of the Italian Archaeological Mission (1903–1906).",
+      "url": "https://whitelevy.fas.harvard.edu/heliopolis-excavations-italian-archaeological-mission-1903-1906",
+      "localizador": "Iunu, obelisco, localización",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "HelioExc": {
+      "autor": "A Dialogue Between Past and Current Excavations at Heliopolis: The Case Study of Schiaparelli’s Tempio del Sole and Area 232. Rivista del Museo Egizio.",
+      "url": "https://rivista.museoegizio.it/article/a-dialogue-between-past-and-current-excavations-at-heliopolis-the-case-study-of-schiaparellis-tempio-del-sole-and-area-232/",
+      "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Verner": {
+      "autor": "Verner, M. (2013). Heliopolis: The City of the Sun. Temple of the World, pp. 44–88.",
+      "url": "https://doi.org/10.5743/cairo/9789774165634.003.0002",
+      "localizador": "Atum y tradición sacerdotal",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Solar": {
+      "autor": "Hoffmeier, J. K. (2015). When the Sun Ruled Egypt.",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199792085.003.0001",
+      "localizador": "culto solar, benben y Textos de las Pirámides",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Strabo": {
+      "autor": "Estrabón, Geografía XVII, 1, 27–29, traducción H. L. Jones.",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3%2A.html",
+      "localizador": "declive y casas sacerdotales",
+      "acceso": "pasaje recuperado"
+    },
+    "OnName": {
+      "autor": "Aja Sánchez (2009). In Solis urbe, ubi fuit Mnevidis regia: ecos heliopolitanos en Plinio. Etimologías y teónimos de Iunu.",
+      "url": "https://riull.ull.es/xmlui/handle/915/21525",
+      "localizador": "resumen: etimología y culto de Mnevis en época romana",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Ramses": {
+      "autor": "Jericke, D. (2016, actualización 2020). Ramses. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=96",
+      "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+      "acceso": "entrada consultada directamente"
+    },
+    "Avaris": {
+      "autor": "Austrian Archaeological Institute. Tell el-Dabʿa / Avaris.",
+      "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa",
+      "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    },
+    "Qantir": {
+      "autor": "Università di Bologna. Qantir-Piramesse.",
+      "url": "https://cris.unibo.it/handle/11585/904670",
+      "localizador": "capital, declive y proyecto arqueológico",
+      "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/egipto",
+      "titulo": "Egipto",
+      "propuesta": "RL-03l.1a",
+      "nivel": "excepcion_preservacion",
+      "regimen": "excepcion_RL00_preservar_hasta_Exodo",
+      "estado_academico": "diferida_hasta_Exodo",
+      "estado_redaccion": "preservada_por_excepcion_RL00",
+      "tipo": "territorio_region",
+      "principal": "lugares/egipto",
+      "secciones": [
+        {
+          "titulo": "Descripción",
+          "parrafos": [
+            "Situado a lo largo del río Nilo, el Egipto antiguo floreció gracias a su rica tierra fértil y su ubicación estratégica, que le permitió desarrollarse como una potencia agrícola, comercial y militar. Su historia abarca más de 3,000 años, dividida en periodos principales: el Reino Antiguo, conocido como la \"Era de las Pirámides\"; el Reino Medio, una etapa de florecimiento cultural y estabilidad; y el Reino Nuevo, cuando Egipto alcanzó su máxima expansión territorial y poder político. Además, períodos intermedios de fragmentación y lucha interna marcaron transiciones entre estas grandes épocas."
+          ]
+        },
+        {
+          "titulo": "Reino Antiguo",
+          "parrafos": [
+            "(ca. 2686-2181 a.C). Conocido como la \"Era de las Pirámides\" debido a las impresionantes construcciones funerarias como las pirámides de Giza. Fue un periodo de centralización política y estabilidad bajo el gobierno absoluto de los faraones, quienes eran considerados dioses en la tierra. Durante esta etapa, Egipto alcanzó notables avances en arquitectura, arte y organización estatal, con una economía basada en la agricultura y el control del Nilo."
+          ]
+        },
+        {
+          "titulo": "Primer Periodo Intermedio",
+          "parrafos": [
+            "(ca. 2181-2055 a.C). Durante este tiempo, el poder central del faraón se debilitó, y Egipto se dividió en pequeños estados gobernados por nomarcas (gobernadores locales), lo que provocó conflictos internos y una descentralización política. Las sequías prolongadas y la disminución de los recursos, posiblemente causadas por cambios climáticos, agravaron las tensiones sociales y económicas."
+          ]
+        },
+        {
+          "titulo": "Reino Medio",
+          "parrafos": [
+            "(ca. 2055-1650 a.C). Bajo los faraones de las dinastías XI y XII, Egipto se reunificó con Tebas como centro de poder, logrando restaurar la autoridad central y reorganizar la administración. Este periodo se caracterizó por un florecimiento artístico y literario. Además, se llevaron a cabo proyectos de irrigación para mejorar la agricultura y consolidar la economía. Los faraones del Reino Medio también impulsaron la expansión territorial hacia Nubia y el Levante, fortaleciendo las fronteras y el comercio."
+          ]
+        },
+        {
+          "titulo": "Segundo Periodo Intermedio",
+          "parrafos": [
+            "(ca. 1650-1550 a.C). Durante este periodo, Egipto quedó dividido entre varias entidades políticas: los hicsos, un grupo extranjero de origen asiático, gobernaron el norte desde Avaris, mientras que en el sur los faraones tebanos mantuvieron el control. Los hicsos introdujeron innovaciones militares, como el caballo y el carro de guerra, que posteriormente serían adoptadas por los egipcios."
+          ]
+        },
+        {
+          "titulo": "Reino Nuevo",
+          "parrafos": [
+            "Fue la era de mayor poder y esplendor de la civilización egipcia, conocida como la \"Edad Imperial\". Comenzó con la expulsión de los hicsos por Ahmose I, quien fundó la dinastía XVIII, y marcó el inicio de un periodo de expansión territorial y consolidación interna. Durante este tiempo, Egipto se convirtió en una potencia internacional, extendiendo su influencia a Nubia y el Levante. Faraones como Hatshepsut, Tutmosis III, Amenhotep III y Ramsés II destacaron por sus logros políticos, militares y culturales, dejando un legado arquitectónico impresionante, como los templos de Karnak, Luxor y Abu Simbel."
+          ]
+        },
+        {
+          "titulo": "Periodo bíblico",
+          "parrafos": [
+            "Se cree que la estancia de Abraham en Egipto (Gen 12) ocurrió en las postrimerías del Reino Medio, un periodo caracterizado por estabilidad, prosperidad y apertura cultural. Durante esta época, el desarrollo de avanzados sistemas de irrigación en el Nilo permitió a Egipto convertirse en un importante proveedor de alimentos para los pueblos circundantes, lo que encaja con el relato de Abraham buscando refugio debido a una hambruna. Por otro lado, la experiencia de José en Egipto se suele situar en el Segundo Periodo Intermedio, coincidiendo con el gobierno de los hicsos, una dinastía de origen asiático que habría sido más receptiva a incluir a extranjeros semitas, como José, en posiciones de poder. Finalmente, la esclavitud de los israelitas y los eventos narrados en el Éxodo se asocian con el Reino Nuevo, una etapa de mayor centralización, expansión territorial y políticas más agresivas y hostiles hacia los extranjeros residentes en Egipto."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "La imagen de Egipto en el Génesis es profundamente ambivalente, oscilando entre ser un lugar de amenaza y un refugio de provisión. Por un lado, Egipto aparece como un peligro, ya sea de manera abstracta, como un símbolo de desconfianza en Dios, o de forma concreta, como en el caso del faraón tomando a Sara (Génesis 12:10-20). Por otro lado, Egipto es también un refugio, un lugar donde las familias patriarcales encuentran alivio frente a las hambrunas, como lo hacen Abraham (Génesis 12:10) y Jacob y sus hijos (Génesis 42:1-3). En este contexto, la llegada de los israelitas a Egipto está marcada por la reconciliación y la bendición, especialmente en el emotivo reencuentro de José con sus hermanos y su padre (Génesis 45:4-11). Sin embargo, a partir del Éxodo, Egipto se convierte en el símbolo de la esclavitud y el alejamiento de Dios (Éxodo 1:8-14). La opresión sufrida bajo el faraón endurece su carácter como una nación que desafía al Dios de Israel. Este antagonismo es retomado en los textos proféticos, donde Egipto es representado como una fuente de idolatría y una tentación para Israel, que a menudo buscaba refugio político y militar en sus alianzas (Isaías 30:1-3; Jeremías 2:18). Los profetas advierten que confiar en Egipto es apartarse de la dependencia total en Dios, recordando a Israel que Egipto no es un refugio duradero, sino un símbolo del poder humano que siempre lleva al fracaso espiritual. Así, Egipto en la Biblia refleja tanto las oportunidades de la provisión divina como los peligros de confiar en lo terrenal por encima de lo celestial."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Egipto se extendía a lo largo del valle del Nilo, con una longitud de aproximadamente 1,200 kilómetros desde la primera catarata hasta el delta (actual Asuán). El valle del Nilo en el Alto Egipto tenía un ancho promedio de 20 kilómetros, mientras que el delta se expandía en forma de abanico hasta cubrir aproximadamente 240 kilómetros de este a oeste. Durante el Reino Nuevo, su máximo periodo de expansión, controló Nubia hasta la cuarta catarata, y Medio Oriente hasta Canaán, Siria y Líbano."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 12:10",
+          "Gn 12:11",
+          "Gn 12:14",
+          "Gn 13:1",
+          "Gn 13:10",
+          "Gn 21:21",
+          "Gn 25:18",
+          "Gn 26:2",
+          "Gn 37:25",
+          "Gn 37:28",
+          "Gn 37:36",
+          "Gn 39:1",
+          "Gn 40:1",
+          "Gn 40:5",
+          "Gn 41:8",
+          "Gn 41:19",
+          "Gn 41:29",
+          "Gn 41:33",
+          "Gn 41:36",
+          "Gn 41:41",
+          "Gn 41:43",
+          "Gn 41:44",
+          "Gn 41:45",
+          "Gn 41:46",
+          "Gn 41:53",
+          "Gn 41:54",
+          "Gn 41:55",
+          "Gn 41:56",
+          "Gn 41:57",
+          "Gn 42:1",
+          "Gn 42:2",
+          "Gn 42:3",
+          "Gn 42:5",
+          "Gn 42:6",
+          "Gn 43:2",
+          "Gn 43:15",
+          "Gn 45:4",
+          "Gn 45:8",
+          "Gn 45:9",
+          "Gn 45:13",
+          "Gn 45:18",
+          "Gn 45:19",
+          "Gn 45:20",
+          "Gn 45:23",
+          "Gn 45:25",
+          "Gn 45:26",
+          "Gn 46:3",
+          "Gn 46:4",
+          "Gn 46:6",
+          "Gn 46:8",
+          "Gn 46:20",
+          "Gn 46:26",
+          "Gn 46:27",
+          "Gn 47:6",
+          "Gn 47:11",
+          "Gn 47:13",
+          "Gn 47:14",
+          "Gn 47:15",
+          "Gn 47:20",
+          "Gn 47:21",
+          "Gn 47:26",
+          "Gn 47:27",
+          "Gn 47:28",
+          "Gn 47:29",
+          "Gn 47:30",
+          "Gn 48:5",
+          "Gn 50:7",
+          "Gn 50:14",
+          "Gn 50:22",
+          "Gn 50:26"
+        ],
+        "apoyo": []
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Mizraim (Egipto)"
+          },
+          {
+            "mapa": "viaje-2",
+            "escena": "12",
+            "rotulo": "Egipto"
+          },
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "EGIPTO"
+          },
+          {
+            "mapa": "legado",
+            "escena": "16",
+            "rotulo": "EGIPTO"
+          },
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "EGIPTO"
+          },
+          {
+            "mapa": "p6-27-2",
+            "escena": "37",
+            "rotulo": "Egipto"
+          },
+          {
+            "mapa": "p6-30-7",
+            "escena": "41-46",
+            "rotulo": "Egipto"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Simbolismo",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Mizraim (Egipto)",
+            "index": 1
+          },
+          {
+            "mapa": "viaje-2",
+            "escena": "12",
+            "rotulo": "Egipto",
+            "index": 4
+          },
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "EGIPTO",
+            "index": 3
+          },
+          {
+            "mapa": "legado",
+            "escena": "16",
+            "rotulo": "EGIPTO",
+            "index": 7
+          },
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "EGIPTO",
+            "index": 5
+          },
+          {
+            "mapa": "p6-27-2",
+            "escena": "37",
+            "rotulo": "Egipto",
+            "index": 3
+          },
+          {
+            "mapa": "p6-30-7",
+            "escena": "41-46",
+            "rotulo": "Egipto",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "RL02",
+        "Protocolo",
+        "EgiptoHTML"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/egipto-R1",
+          "seccion": "Descripción",
+          "texto": "Situado a lo largo del río Nilo, el Egipto antiguo floreció gracias a su rica tierra fértil y su ubicación estratégica, que le permitió desarrollarse como una potencia agrícola, comercial y militar. Su historia abarca más de 3,000 años, dividida en periodos principales: el Reino Antiguo, conocido como la \"Era de las Pirámides\"; el Reino Medio, una etapa de florecimiento cultural y estabilidad; y el Reino Nuevo, cuando Egipto alcanzó su máxima expansión territorial y poder político. Además, períodos intermedios de fragmentación y lucha interna marcaron transiciones entre estas grandes épocas.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R2",
+          "seccion": "Reino Antiguo",
+          "texto": "(ca. 2686-2181 a.C). Conocido como la \"Era de las Pirámides\" debido a las impresionantes construcciones funerarias como las pirámides de Giza. Fue un periodo de centralización política y estabilidad bajo el gobierno absoluto de los faraones, quienes eran considerados dioses en la tierra. Durante esta etapa, Egipto alcanzó notables avances en arquitectura, arte y organización estatal, con una economía basada en la agricultura y el control del Nilo.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R3",
+          "seccion": "Primer Periodo Intermedio",
+          "texto": "(ca. 2181-2055 a.C). Durante este tiempo, el poder central del faraón se debilitó, y Egipto se dividió en pequeños estados gobernados por nomarcas (gobernadores locales), lo que provocó conflictos internos y una descentralización política. Las sequías prolongadas y la disminución de los recursos, posiblemente causadas por cambios climáticos, agravaron las tensiones sociales y económicas.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R4",
+          "seccion": "Reino Medio",
+          "texto": "(ca. 2055-1650 a.C). Bajo los faraones de las dinastías XI y XII, Egipto se reunificó con Tebas como centro de poder, logrando restaurar la autoridad central y reorganizar la administración. Este periodo se caracterizó por un florecimiento artístico y literario. Además, se llevaron a cabo proyectos de irrigación para mejorar la agricultura y consolidar la economía. Los faraones del Reino Medio también impulsaron la expansión territorial hacia Nubia y el Levante, fortaleciendo las fronteras y el comercio.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R5",
+          "seccion": "Segundo Periodo Intermedio",
+          "texto": "(ca. 1650-1550 a.C). Durante este periodo, Egipto quedó dividido entre varias entidades políticas: los hicsos, un grupo extranjero de origen asiático, gobernaron el norte desde Avaris, mientras que en el sur los faraones tebanos mantuvieron el control. Los hicsos introdujeron innovaciones militares, como el caballo y el carro de guerra, que posteriormente serían adoptadas por los egipcios.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R6",
+          "seccion": "Reino Nuevo",
+          "texto": "Fue la era de mayor poder y esplendor de la civilización egipcia, conocida como la \"Edad Imperial\". Comenzó con la expulsión de los hicsos por Ahmose I, quien fundó la dinastía XVIII, y marcó el inicio de un periodo de expansión territorial y consolidación interna. Durante este tiempo, Egipto se convirtió en una potencia internacional, extendiendo su influencia a Nubia y el Levante. Faraones como Hatshepsut, Tutmosis III, Amenhotep III y Ramsés II destacaron por sus logros políticos, militares y culturales, dejando un legado arquitectónico impresionante, como los templos de Karnak, Luxor y Abu Simbel.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R7",
+          "seccion": "Periodo bíblico",
+          "texto": "Se cree que la estancia de Abraham en Egipto (Gen 12) ocurrió en las postrimerías del Reino Medio, un periodo caracterizado por estabilidad, prosperidad y apertura cultural. Durante esta época, el desarrollo de avanzados sistemas de irrigación en el Nilo permitió a Egipto convertirse en un importante proveedor de alimentos para los pueblos circundantes, lo que encaja con el relato de Abraham buscando refugio debido a una hambruna. Por otro lado, la experiencia de José en Egipto se suele situar en el Segundo Periodo Intermedio, coincidiendo con el gobierno de los hicsos, una dinastía de origen asiático que habría sido más receptiva a incluir a extranjeros semitas, como José, en posiciones de poder. Finalmente, la esclavitud de los israelitas y los eventos narrados en el Éxodo se asocian con el Reino Nuevo, una etapa de mayor centralización, expansión territorial y políticas más agresivas y hostiles hacia los extranjeros residentes en Egipto.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R8",
+          "seccion": "Simbolismo",
+          "texto": "La imagen de Egipto en el Génesis es profundamente ambivalente, oscilando entre ser un lugar de amenaza y un refugio de provisión. Por un lado, Egipto aparece como un peligro, ya sea de manera abstracta, como un símbolo de desconfianza en Dios, o de forma concreta, como en el caso del faraón tomando a Sara (Génesis 12:10-20). Por otro lado, Egipto es también un refugio, un lugar donde las familias patriarcales encuentran alivio frente a las hambrunas, como lo hacen Abraham (Génesis 12:10) y Jacob y sus hijos (Génesis 42:1-3). En este contexto, la llegada de los israelitas a Egipto está marcada por la reconciliación y la bendición, especialmente en el emotivo reencuentro de José con sus hermanos y su padre (Génesis 45:4-11). Sin embargo, a partir del Éxodo, Egipto se convierte en el símbolo de la esclavitud y el alejamiento de Dios (Éxodo 1:8-14). La opresión sufrida bajo el faraón endurece su carácter como una nación que desafía al Dios de Israel. Este antagonismo es retomado en los textos proféticos, donde Egipto es representado como una fuente de idolatría y una tentación para Israel, que a menudo buscaba refugio político y militar en sus alianzas (Isaías 30:1-3; Jeremías 2:18). Los profetas advierten que confiar en Egipto es apartarse de la dependencia total en Dios, recordando a Israel que Egipto no es un refugio duradero, sino un símbolo del poder humano que siempre lleva al fracaso espiritual. Así, Egipto en la Biblia refleja tanto las oportunidades de la provisión divina como los peligros de confiar en lo terrenal por encima de lo celestial.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        },
+        {
+          "id": "lugares/egipto-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "Egipto se extendía a lo largo del valle del Nilo, con una longitud de aproximadamente 1,200 kilómetros desde la primera catarata hasta el delta (actual Asuán). El valle del Nilo en el Alto Egipto tenía un ancho promedio de 20 kilómetros, mientras que el delta se expandía en forma de abanico hasta cubrir aproximadamente 240 kilómetros de este a oeste. Durante el Reino Nuevo, su máximo periodo de expansión, controló Nubia hasta la cuarta catarata, y Medio Oriente hasta Canaán, Siria y Líbano.",
+          "referencias": "contenido heredado RL-02c, no ratificación académica",
+          "fuentes": [
+            "RL02",
+            "EgiptoHTML"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            }
+          ],
+          "decision": "preservada_por_excepcion_RL00"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/egipto-A1",
+          "texto": "Preservar íntegramente el contenido heredado; reservar revisión académica y redacción integral para Éxodo conforme a RL-00, ratificada en RL-03A.",
+          "fuentes": [
+            "Protocolo",
+            "EgiptoHTML",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Protocolo",
+              "localizador": "excepción Egipto RL-00 y registro",
+              "acceso": "JSON consultado directamente; no se localizó archivo RL-00 en ruta tentativa"
+            },
+            {
+              "fuente": "EgiptoHTML",
+              "localizador": "archivo completo, blob 62c4183bc48ccedf468cd3006fd980c215534963",
+              "acceso": "archivo recuperado; no modificado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada_por_excepcion_previa"
+        }
+      ],
+      "reservas": "No interpretar preservación como validación histórica. Para Éxodo: revisar cronología de Abraham/José/Éxodo (hipótesis no establecidas), alcance territorial, medidas del valle y formulaciones sobre irrigación, hicsos y teología. Mantener el HTML íntegro y no añadir transliteración nueva en este lote; integrar solo requisitos transversales autorizados.",
+      "html_preservado": {
+        "path": "docs/apendices/lugares/egipto/index.html",
+        "sha": "62c4183bc48ccedf468cd3006fd980c215534963"
+      },
+      "palabras": 939,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 12:10",
+          "Gn 12:11",
+          "Gn 12:14",
+          "Gn 13:1",
+          "Gn 13:10",
+          "Gn 21:21",
+          "Gn 25:18",
+          "Gn 26:2",
+          "Gn 37:25",
+          "Gn 37:28",
+          "Gn 37:36",
+          "Gn 39:1",
+          "Gn 40:1",
+          "Gn 40:5",
+          "Gn 41:8",
+          "Gn 41:19",
+          "Gn 41:29",
+          "Gn 41:33",
+          "Gn 41:36",
+          "Gn 41:41",
+          "Gn 41:43",
+          "Gn 41:44",
+          "Gn 41:45",
+          "Gn 41:46",
+          "Gn 41:53",
+          "Gn 41:54",
+          "Gn 41:55",
+          "Gn 41:56",
+          "Gn 41:57",
+          "Gn 42:1",
+          "Gn 42:2",
+          "Gn 42:3",
+          "Gn 42:5",
+          "Gn 42:6",
+          "Gn 43:2",
+          "Gn 43:15",
+          "Gn 45:4",
+          "Gn 45:8",
+          "Gn 45:9",
+          "Gn 45:13",
+          "Gn 45:18",
+          "Gn 45:19",
+          "Gn 45:20",
+          "Gn 45:23",
+          "Gn 45:25",
+          "Gn 45:26",
+          "Gn 46:3",
+          "Gn 46:4",
+          "Gn 46:6",
+          "Gn 46:8",
+          "Gn 46:20",
+          "Gn 46:26",
+          "Gn 46:27",
+          "Gn 47:6",
+          "Gn 47:11",
+          "Gn 47:13",
+          "Gn 47:14",
+          "Gn 47:15",
+          "Gn 47:20",
+          "Gn 47:21",
+          "Gn 47:26",
+          "Gn 47:27",
+          "Gn 47:28",
+          "Gn 47:29",
+          "Gn 47:30",
+          "Gn 48:5",
+          "Gn 50:7",
+          "Gn 50:14",
+          "Gn 50:22",
+          "Gn 50:26"
+        ]
+      }
+    },
+    {
+      "id_ficha": "lugares/gosen",
+      "titulo": "Gosén",
+      "propuesta": "RL-03l.1b",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "גֹּשֶׁן",
+      "transliteracion": "gōšen",
+      "tipo": "territorio_region",
+      "principal": "lugares/gosen",
+      "certeza_ubicacion": "delta oriental probable; límites desconocidos",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Región de Egipto asignada a la familia de Jacob por mediación de José. Se sitúa habitualmente en el sector oriental del delta del Nilo, donde las tierras cultivables alternaban con áreas apropiadas para el pastoreo."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "José pidió a sus hermanos que llevaran a Jacob a Egipto durante la hambruna y le anunció que viviría en Gosén cerca de él, con su familia, sus rebaños y sus posesiones (Gn 45:10). Jacob envió a Judá por delante para recibir instrucciones y José salió a su encuentro en Gosén (Gn 46:28–29).",
+            "José aconsejó a sus hermanos que explicaran al faraón su dedicación al cuidado del ganado. El faraón les permitió establecerse en Gosén y ofreció poner a los más capaces al frente de sus propios rebaños. El mismo episodio menciona la región de Ramesés como lugar de asentamiento (Gn 46:31–34; 47:1–11).",
+            "La familia adquirió propiedades y se multiplicó en aquella tierra. Cuando José y sus hermanos viajaron a Canaán para sepultar a Jacob, sus niños y ganado permanecieron en Gosén (Gn 47:27; 50:8). En el relato del éxodo, Gosén aparece como territorio donde habitaban los israelitas y que fue preservado de determinadas plagas (Ex 8:22; 9:26)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La búsqueda se concentra en el delta oriental y el Wadi Tumilat, corredor natural entre el valle del Nilo y el istmo de Suez. La traducción griega de Génesis, la Septuaginta, emplea la denominación Gesem de Arabia y, en el pasaje del encuentro de José y Jacob, relaciona Gosén con Heroonpolis, habitualmente situada en el entorno de Tell el-Maskhuta. Estas indicaciones reflejan la geografía conocida por los traductores. Los límites de la región en Génesis son inciertos.",
+            "Las referencias de Génesis a Gosén y Ramesés sitúan ambos nombres en el mismo contexto de asentamiento, sin establecer que designaran exactamente el mismo territorio. Gosén de Egipto debe distinguirse de los referentes homónimos del libro de Josué, cuya relación con el topónimo egipcio también ha sido discutida."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Los yacimientos del Wadi Tumilat, entre ellos Tell el-Retaba y Tell el-Maskhuta, conservan testimonios de ocupación de distintas épocas. El registro material de la primera mitad del segundo milenio a. C. muestra contactos y movilidad de poblaciones procedentes de Asia occidental hacia el delta egipcio.",
+            "Las excavaciones en Tell el-Retaba han documentado fortificaciones del Reino Nuevo y un asentamiento posterior del Tercer Período Intermedio. Los restos de plantas, animales, viviendas y establos permiten estudiar la combinación de agricultura cerealista y ganadería en un entorno condicionado por la disponibilidad cambiante de agua. Estos estudios proporcionan contexto para la descripción regional de Gosén."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen del nombre gōšen es incierto. Se ha propuesto relacionarlo con el nombre egipcio gsm, interpretado a partir de una inscripción ptolemaica de Saft el-Henna, aunque la lectura y la equivalencia lingüística son discutidas. Otra hipótesis lo vincula con Geschem, gobernante árabe de época persa, y con su área de influencia. La expresión griega Gesem de Arabia forma parte de este debate."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 45:10",
+          "Gn 46:28",
+          "Gn 46:29",
+          "Gn 46:34",
+          "Gn 47:1",
+          "Gn 47:4",
+          "Gn 47:6",
+          "Gn 47:27",
+          "Gn 50:8"
+        ],
+        "apoyo": [
+          "Gn 45:10",
+          "Gn 46:28–34",
+          "Gn 47:1–11,27",
+          "Gn 50:8",
+          "Ex 8:22; 9:26"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-31-10",
+            "escena": "45-4",
+            "rotulo": "Gosén",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-31-10",
+            "escena": "45-4",
+            "rotulo": "Gosén",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/egipto",
+        "lugares/rameses",
+        "lugares/nilo",
+        "lugares/on"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Gosen",
+        "Post",
+        "Sept",
+        "Clusters",
+        "Malleson",
+        "Retaba",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/gosen-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Región de Egipto asignada a la familia de Jacob por mediación de José. Se sitúa habitualmente en el sector oriental del delta del Nilo, donde las tierras cultivables alternaban con áreas apropiadas para el pastoreo.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "BES",
+            "Gosen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "José pidió a sus hermanos que llevaran a Jacob a Egipto durante la hambruna y le anunció que viviría en Gosén cerca de él, con su familia, sus rebaños y sus posesiones (Gn 45:10). Jacob envió a Judá por delante para recibir instrucciones y José salió a su encuentro en Gosén (Gn 46:28–29).",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "José aconsejó a sus hermanos que explicaran al faraón su dedicación al cuidado del ganado. El faraón les permitió establecerse en Gosén y ofreció poner a los más capaces al frente de sus propios rebaños. El mismo episodio menciona la región de Ramesés como lugar de asentamiento (Gn 46:31–34; 47:1–11).",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "La familia adquirió propiedades y se multiplicó en aquella tierra. Cuando José y sus hermanos viajaron a Canaán para sepultar a Jacob, sus niños y ganado permanecieron en Gosén (Gn 47:27; 50:8). En el relato del éxodo, Gosén aparece como territorio donde habitaban los israelitas y que fue preservado de determinadas plagas (Ex 8:22; 9:26).",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+              "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "La búsqueda se concentra en el delta oriental y el Wadi Tumilat, corredor natural entre el valle del Nilo y el istmo de Suez. La traducción griega de Génesis, la Septuaginta, emplea la denominación Gesem de Arabia y, en el pasaje del encuentro de José y Jacob, relaciona Gosén con Heroonpolis, habitualmente situada en el entorno de Tell el-Maskhuta. Estas indicaciones reflejan la geografía conocida por los traductores. Los límites de la región en Génesis son inciertos.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "Gosen",
+            "Sept"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Sept",
+              "localizador": "geografía histórica de Egipto y Gosén",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Las referencias de Génesis a Gosén y Ramesés sitúan ambos nombres en el mismo contexto de asentamiento, sin establecer que designaran exactamente el mismo territorio. Gosén de Egipto debe distinguirse de los referentes homónimos del libro de Josué, cuya relación con el topónimo egipcio también ha sido discutida.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "BES",
+            "Gosen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Los yacimientos del Wadi Tumilat, entre ellos Tell el-Retaba y Tell el-Maskhuta, conservan testimonios de ocupación de distintas épocas. El registro material de la primera mitad del segundo milenio a. C. muestra contactos y movilidad de poblaciones procedentes de Asia occidental hacia el delta egipcio.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "Clusters",
+            "Malleson"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Clusters",
+              "localizador": "movilidad y materiales de Retaba y Maskhuta",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Malleson",
+              "localizador": "agricultura y variación hidrológica",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones en Tell el-Retaba han documentado fortificaciones del Reino Nuevo y un asentamiento posterior del Tercer Período Intermedio. Los restos de plantas, animales, viviendas y establos permiten estudiar la combinación de agricultura cerealista y ganadería en un entorno condicionado por la disponibilidad cambiante de agua. Estos estudios proporcionan contexto para la descripción regional de Gosén.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "Retaba",
+            "Malleson"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Retaba",
+              "localizador": "introducción, arqueobotánica y estructuras",
+              "acceso": "texto HTML de los apartados pertinentes recuperado"
+            },
+            {
+              "fuente": "Malleson",
+              "localizador": "agricultura y variación hidrológica",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-R9",
+          "seccion": "Etimología",
+          "texto": "El origen del nombre gōšen es incierto. Se ha propuesto relacionarlo con el nombre egipcio gsm, interpretado a partir de una inscripción ptolemaica de Saft el-Henna, aunque la lectura y la equivalencia lingüística son discutidas. Otra hipótesis lo vincula con Geschem, gobernante árabe de época persa, y con su área de influencia. La expresión griega Gesem de Arabia forma parte de este debate.",
+          "referencias": "Gn 45:10; Gn 46:28–34; Gn 47:1–11,27; Gn 50:8; Ex 8:22; 9:26",
+          "fuentes": [
+            "Gosen",
+            "Sept"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Sept",
+              "localizador": "geografía histórica de Egipto y Gosén",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/gosen-A1",
+          "texto": "Conservar nueve menciones y una asociación regional; no convertir el Wadi Tumilat en límite cerrado.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Gosen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-A2",
+          "texto": "Distinguir Gosén de Ramesés y de homónimos de Josué.",
+          "fuentes": [
+            "BES",
+            "Gosen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-A3",
+          "texto": "Incluir contexto arqueológico regional sin atribuir materiales a Jacob.",
+          "fuentes": [
+            "Clusters",
+            "Retaba",
+            "Malleson"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Clusters",
+              "localizador": "movilidad y materiales de Retaba y Maskhuta",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Retaba",
+              "localizador": "introducción, arqueobotánica y estructuras",
+              "acceso": "texto HTML de los apartados pertinentes recuperado"
+            },
+            {
+              "fuente": "Malleson",
+              "localizador": "agricultura y variación hidrológica",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gosen-A4",
+          "texto": "Retirar glosa «tierra compacta y fértil» no verificada; presentar propuestas gsm y Geschem con atribución.",
+          "fuentes": [
+            "Gosen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gosen",
+              "localizador": "líneas 38–48: delta, LXX, gsm y Geschem",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 representar región de límites inciertos; RL-05 cotejar LXX y propuesta Geschem, referencias posteriores y bibliografía original.",
+      "palabras": 482,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 45:10",
+          "Gn 46:28",
+          "Gn 46:29",
+          "Gn 46:34",
+          "Gn 47:1",
+          "Gn 47:4",
+          "Gn 47:6",
+          "Gn 47:27",
+          "Gn 50:8"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/nilo",
+      "titulo": "Nilo",
+      "propuesta": "RL-03l.1c",
+      "nivel": "extenso",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "יְאֹר",
+      "transliteracion": "yəʾōr",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/nilo",
+      "certeza_ubicacion": "identificación segura; hidrografía histórica variable",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Gran río del noreste de África que atraviesa Egipto de sur a norte y desemboca en el Mediterráneo. Sus aguas, sus depósitos aluviales y su régimen histórico de crecidas hicieron posible el desarrollo de una de las principales civilizaciones de la Antigüedad. En Génesis es el escenario del sueño del faraón interpretado por José."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "El faraón soñó que estaba junto al Nilo y que siete vacas bien alimentadas salían del río, seguidas por otras siete muy delgadas que devoraron a las primeras. En un segundo sueño vio siete espigas sanas y siete espigas secas. José interpretó ambas visiones como el anuncio de siete años de abundancia seguidos de siete años de hambre (Gn 41:1–7,17–32).",
+            "José aconsejó almacenar parte de la producción durante los años de abundancia para disponer de reservas en los años de escasez. La importancia del río en la agricultura egipcia ayuda a comprender la imaginería del sueño, aunque Génesis no atribuye explícitamente el hambre a una causa hidrológica (Gn 41:33–57).",
+            "En Éxodo, el faraón ordenó arrojar al río a los niños hebreos varones. Moisés fue colocado en una cesta entre los juncos de su orilla y recogido por la hija del faraón. Más adelante, la transformación del agua en sangre inaugura las plagas de Egipto (Ex 1:22; 2:1–10; 7:14–25). Los profetas emplean también el río como imagen de los recursos y del poder egipcio (Is 19:5–10; Ez 29:3–5)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El sistema del Nilo recibe aguas de las regiones ecuatoriales de África y de las tierras altas de Etiopía. El Nilo Blanco está conectado con el sistema de los grandes lagos africanos, incluido el lago Victoria y sus tributarios; atraviesa Uganda y Sudán del Sur antes de llegar a Sudán. El Nilo Azul procede del lago Tana y recibe aportes de la meseta etíope.",
+            "Ambos grandes cursos confluyen en Jartum. Más al norte, el río recibe las aguas del Atbara y continúa por las regiones desérticas de Sudán y Egipto. Tras recorrer el valle egipcio se abre en un delta al norte de El Cairo, cuyas principales desembocaduras actuales son Roseta y Damieta. En la Antigüedad existieron otros brazos, entre ellos el Pelusíaco en el delta oriental.",
+            "La Iniciativa de la Cuenca del Nilo estima su longitud en 6.695 kilómetros, aunque las cifras varían según el punto de nacimiento y el método de medición. La cuenca comprende territorios de once países africanos.",
+            "Antes de la regulación moderna, las lluvias estivales en las tierras altas etíopes provocaban una crecida anual en Egipto. Al retirarse las aguas, quedaban suelos húmedos y depósitos de sedimentos que favorecían la siembra. Las crecidas demasiado bajas o demasiado intensas podían comprometer las cosechas.",
+            "La gran presa de Asuán, completada en el siglo XX, alteró el régimen anual del río en Egipto, permitiendo una regulación más estable del agua y reduciendo el aporte de sedimentos aguas abajo."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Desde la prehistoria, las comunidades del valle y el delta aprovecharon los recursos del río para la agricultura, la pesca y las comunicaciones. La concentración de tierras fértiles junto a su cauce favoreció el desarrollo de poblaciones y centros políticos en una región rodeada por amplios espacios desérticos.",
+            "La agricultura faraónica se adaptó al ciclo de inundación mediante cuencas de cultivo, diques y canales. La gestión del agua tuvo una importante dimensión local, además de la intervención de las autoridades. El registro del nivel de las crecidas mediante dispositivos conocidos como nilómetros facilitaba la estimación de la producción y de los ingresos fiscales.",
+            "La navegación permitía comunicar el Alto y el Bajo Egipto, transportar cereales, mercancías y materiales de construcción, y conectar los centros agrícolas con los puertos del delta. En la religión egipcia, Hapi personificaba la inundación y la fertilidad asociada a sus aguas.",
+            "En época de Jesús, Egipto llevaba varias décadas bajo dominio romano. Su producción agrícola abastecía a las poblaciones locales y contribuía al suministro de Roma. El grano recaudado como impuesto era transportado por tierra y por los canales hasta los embarcaderos fluviales, desde donde llegaba a Alejandría para continuar su viaje por el Mediterráneo."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Provisión y fragilidad.** En Génesis, la escena del faraón junto al Nilo enmarca la revelación de la abundancia y la escasez venideras, y el ascenso de José como responsable de preservar vidas. En Éxodo, el río que sustentaba la economía del país aparece también como escenario de amenaza, salvación y juicio."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El término hebreo yəʾōr es un préstamo del egipcio jtrw, que designaba un río o curso de agua y, particularmente, el Nilo. También puede emplearse para sus canales y brazos. No corresponde etimológicamente al nombre castellano Nilo, que procede del latín Nilus y del griego Neîlos. El origen último de la forma griega sigue siendo discutido."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 41:1",
+          "Gn 41:17"
+        ],
+        "apoyo": [
+          "Gn 41:1–7,17–24",
+          "Ex 1:22; 2:1–10; 7:14–25",
+          "Is 19:5–10",
+          "Ez 29:3–5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/egipto",
+        "lugares/gosen",
+        "lugares/rameses",
+        "lugares/on"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "NBI",
+        "Irrigation",
+        "Post",
+        "Flood",
+        "Ramses",
+        "NileOCD",
+        "Dam",
+        "Roman",
+        "LexNile",
+        "Neilos",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/nilo-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Gran río del noreste de África que atraviesa Egipto de sur a norte y desemboca en el Mediterráneo. Sus aguas, sus depósitos aluviales y su régimen histórico de crecidas hicieron posible el desarrollo de una de las principales civilizaciones de la Antigüedad. En Génesis es el escenario del sueño del faraón interpretado por José.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "BES",
+            "NBI",
+            "Irrigation"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "El faraón soñó que estaba junto al Nilo y que siete vacas bien alimentadas salían del río, seguidas por otras siete muy delgadas que devoraron a las primeras. En un segundo sueño vio siete espigas sanas y siete espigas secas. José interpretó ambas visiones como el anuncio de siete años de abundancia seguidos de siete años de hambre (Gn 41:1–7,17–32).",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "José aconsejó almacenar parte de la producción durante los años de abundancia para disponer de reservas en los años de escasez. La importancia del río en la agricultura egipcia ayuda a comprender la imaginería del sueño, aunque Génesis no atribuye explícitamente el hambre a una causa hidrológica (Gn 41:33–57).",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "BES",
+            "Irrigation"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Éxodo, el faraón ordenó arrojar al río a los niños hebreos varones. Moisés fue colocado en una cesta entre los juncos de su orilla y recogido por la hija del faraón. Más adelante, la transformación del agua en sangre inaugura las plagas de Egipto (Ex 1:22; 2:1–10; 7:14–25). Los profetas emplean también el río como imagen de los recursos y del poder egipcio (Is 19:5–10; Ez 29:3–5).",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+              "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "El sistema del Nilo recibe aguas de las regiones ecuatoriales de África y de las tierras altas de Etiopía. El Nilo Blanco está conectado con el sistema de los grandes lagos africanos, incluido el lago Victoria y sus tributarios; atraviesa Uganda y Sudán del Sur antes de llegar a Sudán. El Nilo Azul procede del lago Tana y recibe aportes de la meseta etíope.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "NBI",
+            "Flood"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Flood",
+              "localizador": "cabeceras, confluencia, delta",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Ambos grandes cursos confluyen en Jartum. Más al norte, el río recibe las aguas del Atbara y continúa por las regiones desérticas de Sudán y Egipto. Tras recorrer el valle egipcio se abre en un delta al norte de El Cairo, cuyas principales desembocaduras actuales son Roseta y Damieta. En la Antigüedad existieron otros brazos, entre ellos el Pelusíaco en el delta oriental.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "NBI",
+            "Flood",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Flood",
+              "localizador": "cabeceras, confluencia, delta",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "La Iniciativa de la Cuenca del Nilo estima su longitud en 6.695 kilómetros, aunque las cifras varían según el punto de nacimiento y el método de medición. La cuenca comprende territorios de once países africanos.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "NBI"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R8",
+          "seccion": "Ubicación e identificación",
+          "texto": "Antes de la regulación moderna, las lluvias estivales en las tierras altas etíopes provocaban una crecida anual en Egipto. Al retirarse las aguas, quedaban suelos húmedos y depósitos de sedimentos que favorecían la siembra. Las crecidas demasiado bajas o demasiado intensas podían comprometer las cosechas.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "NileOCD",
+            "Irrigation"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NileOCD",
+              "localizador": "crecidas, exploraciones, Hapi y nilómetros",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "La gran presa de Asuán, completada en el siglo XX, alteró el régimen anual del río en Egipto, permitiendo una regulación más estable del agua y reduciendo el aporte de sedimentos aguas abajo.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "Dam"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Dam",
+              "localizador": "regulación moderna y presa de Asuán",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Desde la prehistoria, las comunidades del valle y el delta aprovecharon los recursos del río para la agricultura, la pesca y las comunicaciones. La concentración de tierras fértiles junto a su cauce favoreció el desarrollo de poblaciones y centros políticos en una región rodeada por amplios espacios desérticos.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "Irrigation"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "La agricultura faraónica se adaptó al ciclo de inundación mediante cuencas de cultivo, diques y canales. La gestión del agua tuvo una importante dimensión local, además de la intervención de las autoridades. El registro del nivel de las crecidas mediante dispositivos conocidos como nilómetros facilitaba la estimación de la producción y de los ingresos fiscales.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "Irrigation",
+            "NileOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "NileOCD",
+              "localizador": "crecidas, exploraciones, Hapi y nilómetros",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "La navegación permitía comunicar el Alto y el Bajo Egipto, transportar cereales, mercancías y materiales de construcción, y conectar los centros agrícolas con los puertos del delta. En la religión egipcia, Hapi personificaba la inundación y la fertilidad asociada a sus aguas.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "NileOCD",
+            "Roman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NileOCD",
+              "localizador": "crecidas, exploraciones, Hapi y nilómetros",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Roman",
+              "localizador": "transporte de cereal y fiscalidad en Egipto romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R13",
+          "seccion": "Historia y arqueología",
+          "texto": "En época de Jesús, Egipto llevaba varias décadas bajo dominio romano. Su producción agrícola abastecía a las poblaciones locales y contribuía al suministro de Roma. El grano recaudado como impuesto era transportado por tierra y por los canales hasta los embarcaderos fluviales, desde donde llegaba a Alejandría para continuar su viaje por el Mediterráneo.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "Roman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Roman",
+              "localizador": "transporte de cereal y fiscalidad en Egipto romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R14",
+          "seccion": "Simbolismo",
+          "texto": "**Provisión y fragilidad.** En Génesis, la escena del faraón junto al Nilo enmarca la revelación de la abundancia y la escasez venideras, y el ascenso de José como responsable de preservar vidas. En Éxodo, el río que sustentaba la economía del país aparece también como escenario de amenaza, salvación y juicio.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+              "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-R15",
+          "seccion": "Etimología",
+          "texto": "El término hebreo yəʾōr es un préstamo del egipcio jtrw, que designaba un río o curso de agua y, particularmente, el Nilo. También puede emplearse para sus canales y brazos. No corresponde etimológicamente al nombre castellano Nilo, que procede del latín Nilus y del griego Neîlos. El origen último de la forma griega sigue siendo discutido.",
+          "referencias": "Gn 41:1–7,17–24; Ex 1:22; 2:1–10; 7:14–25; Is 19:5–10; Ez 29:3–5",
+          "fuentes": [
+            "LexNile",
+            "Neilos"
+          ],
+          "localizadores": [
+            {
+              "fuente": "LexNile",
+              "localizador": "yəʾōr y egipcio jtrw",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Neilos",
+              "localizador": "incertidumbre etimológica del griego",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/nilo-A1",
+          "texto": "Preservar dos menciones de Génesis; distinguir sueño de hipótesis de hambruna por crecida.",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-A2",
+          "texto": "Corregir nacimiento en Jartum: es confluencia, no origen del sistema; incluir Atbara, delta y longitud atribuida.",
+          "fuentes": [
+            "NBI",
+            "Flood"
+          ],
+          "localizadores": [
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Flood",
+              "localizador": "cabeceras, confluencia, delta",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-A3",
+          "texto": "Desarrollar agricultura, navegación, nilómetros y contexto romano.",
+          "fuentes": [
+            "Irrigation",
+            "NileOCD",
+            "Roman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Irrigation",
+              "localizador": "riego de cuencas y régimen anual",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "NileOCD",
+              "localizador": "crecidas, exploraciones, Hapi y nilómetros",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Roman",
+              "localizador": "transporte de cereal y fiscalidad en Egipto romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-A4",
+          "texto": "Distinguir préstamo egipcio y nombre grecolatino; retirar derivación fenicia no verificada.",
+          "fuentes": [
+            "LexNile",
+            "Neilos"
+          ],
+          "localizadores": [
+            {
+              "fuente": "LexNile",
+              "localizador": "yəʾōr y egipcio jtrw",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Neilos",
+              "localizador": "incertidumbre etimológica del griego",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/nilo-A5",
+          "texto": "Proponer recurso cartográfico hidrográfico para RL-04 sin alterar inventario.",
+          "fuentes": [
+            "RL02",
+            "NBI"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "NBI",
+              "localizador": "longitud de 6695 km, subcuencas",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 evaluar mapa de cuenca con licencia; RL-05 cotejar pasajes, datos históricos y fuente etimológica original Noonan.",
+      "palabras": 777,
+      "base_RL02": {
+        "tipo": "curso_fluvial",
+        "menciones": [
+          "Gn 41:1",
+          "Gn 41:17"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/on",
+      "titulo": "On",
+      "propuesta": "RL-03l.1d",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "אֹן",
+      "transliteracion": "ʾōn",
+      "tipo": "asentamiento",
+      "principal": "lugares/on",
+      "certeza_ubicacion": "identificación segura con Heliópolis egipcia",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad egipcia identificada con la antigua Heliópolis, uno de los grandes centros religiosos del culto solar. En Génesis aparece como lugar de actividad sacerdotal de Potifera, padre de Asenat, esposa de José."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Cuando el faraón puso a José al frente de la administración de Egipto, le dio por esposa a Asenat, hija de Potifera, sacerdote de On. Antes de comenzar la hambruna nacieron sus hijos Manasés y Efraín. La relación familiar vuelve a mencionarse en la genealogía de Génesis 46:20 (Gn 41:45,50; 46:20).",
+            "La ciudad suele relacionarse también con Bet-semes de Egipto, mencionada en Jeremías 43:13 en relación con sus monumentos religiosos, y con la forma Avén de Ezequiel 30:17."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La antigua Heliópolis se encontraba cerca del extremo meridional del delta del Nilo, en las proximidades del actual El Cairo. Sus restos se localizan principalmente en El-Matariya y Ain Shams, donde la expansión urbana moderna dificulta la excavación y conservación del yacimiento."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Desde el Reino Antiguo, Heliópolis desempeñó un papel destacado en la religión egipcia. Sus tradiciones sacerdotales estuvieron vinculadas a Ra y Atum, divinidades solares y creadoras. Los Textos de las Pirámides contienen testimonios importantes de estas concepciones, entre ellas la aparición de Atum sobre una elevación primordial. El benben constituyó uno de los símbolos sagrados del culto heliopolitano.",
+            "Durante el Reino Medio y el Reino Nuevo, diferentes faraones dotaron al recinto religioso de construcciones y monumentos. Entre los vestigios conservados destaca el obelisco de Sesostris I, de la XII dinastía, que permanece en pie en El-Matariya.",
+            "Las excavaciones italianas de comienzos del siglo XX y las investigaciones egipcio-alemanas posteriores han permitido recuperar información sobre los recintos sagrados y las áreas económicas del templo, incluida su actividad durante los períodos tardío y ptolemaico.",
+            "En época de Jesús, Heliópolis había perdido buena parte de su antigua importancia sacerdotal. Estrabón, que visitó Egipto en tiempos de Augusto, describió las antiguas residencias de los sacerdotes y la decadencia de sus escuelas. Durante el dominio romano fueron trasladados monumentos de Heliópolis a otras ciudades, entre ellas Roma."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʾōn reproduce el nombre egipcio jwnw, transcrito convencionalmente Iunu. Se ha relacionado con jwn, «pilar» o «columna». La denominación griega Hēlioúpolis significa «ciudad del Sol», en referencia a su tradición religiosa."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 41:45",
+          "Gn 41:50",
+          "Gn 46:20"
+        ],
+        "apoyo": [
+          "Gn 41:45,50",
+          "Gn 46:20",
+          "Jer 43:13",
+          "Ez 30:17"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Heliópolis",
+        "Iunu"
+      ],
+      "relaciones_candidatas": [
+        "lugares/egipto",
+        "lugares/nilo",
+        "lugares/gosen",
+        "lugares/rameses"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Helio",
+        "Verner",
+        "Sept",
+        "Post",
+        "HelioExc",
+        "Solar",
+        "Strabo",
+        "OnName",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/on-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad egipcia identificada con la antigua Heliópolis, uno de los grandes centros religiosos del culto solar. En Génesis aparece como lugar de actividad sacerdotal de Potifera, padre de Asenat, esposa de José.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "BES",
+            "Helio",
+            "Verner"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Verner",
+              "localizador": "Atum y tradición sacerdotal",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Cuando el faraón puso a José al frente de la administración de Egipto, le dio por esposa a Asenat, hija de Potifera, sacerdote de On. Antes de comenzar la hambruna nacieron sus hijos Manasés y Efraín. La relación familiar vuelve a mencionarse en la genealogía de Génesis 46:20 (Gn 41:45,50; 46:20).",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "La ciudad suele relacionarse también con Bet-semes de Egipto, mencionada en Jeremías 43:13 en relación con sus monumentos religiosos, y con la forma Avén de Ezequiel 30:17.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Sept",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Sept",
+              "localizador": "geografía histórica de Egipto y Gosén",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+              "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La antigua Heliópolis se encontraba cerca del extremo meridional del delta del Nilo, en las proximidades del actual El Cairo. Sus restos se localizan principalmente en El-Matariya y Ain Shams, donde la expansión urbana moderna dificulta la excavación y conservación del yacimiento.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Helio",
+            "HelioExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "HelioExc",
+              "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Desde el Reino Antiguo, Heliópolis desempeñó un papel destacado en la religión egipcia. Sus tradiciones sacerdotales estuvieron vinculadas a Ra y Atum, divinidades solares y creadoras. Los Textos de las Pirámides contienen testimonios importantes de estas concepciones, entre ellas la aparición de Atum sobre una elevación primordial. El benben constituyó uno de los símbolos sagrados del culto heliopolitano.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Verner",
+            "Solar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Verner",
+              "localizador": "Atum y tradición sacerdotal",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Solar",
+              "localizador": "culto solar, benben y Textos de las Pirámides",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el Reino Medio y el Reino Nuevo, diferentes faraones dotaron al recinto religioso de construcciones y monumentos. Entre los vestigios conservados destaca el obelisco de Sesostris I, de la XII dinastía, que permanece en pie en El-Matariya.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Helio",
+            "HelioExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "HelioExc",
+              "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones italianas de comienzos del siglo XX y las investigaciones egipcio-alemanas posteriores han permitido recuperar información sobre los recintos sagrados y las áreas económicas del templo, incluida su actividad durante los períodos tardío y ptolemaico.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "HelioExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HelioExc",
+              "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "En época de Jesús, Heliópolis había perdido buena parte de su antigua importancia sacerdotal. Estrabón, que visitó Egipto en tiempos de Augusto, describió las antiguas residencias de los sacerdotes y la decadencia de sus escuelas. Durante el dominio romano fueron trasladados monumentos de Heliópolis a otras ciudades, entre ellas Roma.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Strabo",
+            "HelioExc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Strabo",
+              "localizador": "declive y casas sacerdotales",
+              "acceso": "pasaje recuperado"
+            },
+            {
+              "fuente": "HelioExc",
+              "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-R9",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʾōn reproduce el nombre egipcio jwnw, transcrito convencionalmente Iunu. Se ha relacionado con jwn, «pilar» o «columna». La denominación griega Hēlioúpolis significa «ciudad del Sol», en referencia a su tradición religiosa.",
+          "referencias": "Gn 41:45,50; Gn 46:20; Jer 43:13; Ez 30:17",
+          "fuentes": [
+            "Helio",
+            "OnName"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "OnName",
+              "localizador": "resumen: etimología y culto de Mnevis en época romana",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/on-A1",
+          "texto": "Conservar título BES y tres menciones; proponer Heliópolis e Iunu como variantes de búsqueda.",
+          "fuentes": [
+            "BES",
+            "Helio"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-A2",
+          "texto": "Desarrollar culto solar, obelisco, investigaciones y época romana; no atribuir templo a Potifera.",
+          "fuentes": [
+            "Verner",
+            "Solar",
+            "HelioExc",
+            "Strabo"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Verner",
+              "localizador": "Atum y tradición sacerdotal",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Solar",
+              "localizador": "culto solar, benben y Textos de las Pirámides",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "HelioExc",
+              "localizador": "recinto, fase tardía a ptolemaica, expolio romano",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Strabo",
+              "localizador": "declive y casas sacerdotales",
+              "acceso": "pasaje recuperado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/on-A3",
+          "texto": "Mantener etimología egipcia con prudencia y distinguir nombre griego.",
+          "fuentes": [
+            "OnName",
+            "Helio"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OnName",
+              "localizador": "resumen: etimología y culto de Mnevis en época romana",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Helio",
+              "localizador": "Iunu, obelisco, localización",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 evaluar obelisco de Sesostris I y planta del recinto; RL-05 cotejar etimología jwnw en artículo íntegro y referencias proféticas.",
+      "palabras": 367,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 41:45",
+          "Gn 41:50",
+          "Gn 46:20"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/rameses",
+      "titulo": "Ramesés",
+      "propuesta": "RL-03l.1e",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "רַעְמְסֵס",
+      "transliteracion": "raʿməsēs",
+      "tipo": "territorio_region",
+      "principal": "lugares/rameses",
+      "certeza_ubicacion": "capital Pi-Ramsés identificada; extensión de región bíblica incierta",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Región del delta oriental del Nilo donde José instaló a su padre y a sus hermanos por orden del faraón. El nombre se relaciona con Pi-Ramsés, la residencia real de los faraones ramésidas de la XIX y XX dinastías."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 47:11 indica que José dio a su familia tierras en la mejor parte de Egipto, en la región de Ramesés. El mismo relato menciona Gosén como territorio de residencia de la familia de Jacob (Gn 47:1–6,27).",
+            "En Éxodo, Ramesés aparece como una de las ciudades de almacenamiento construidas por los israelitas sometidos a trabajos forzados. También figura como lugar de partida en el itinerario de salida de Egipto (Ex 1:11; 12:37; Nm 33:3,5)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La antigua Pi-Ramsés se localiza en Qantir y el entorno de Tell el-Dabʿa, en el delta oriental, junto a un antiguo brazo del Nilo. La expresión «región de Ramesés» de Génesis designa un territorio asociado a la ciudad, cuyos límites no están determinados.",
+            "Durante mucho tiempo se propuso situar Pi-Ramsés en Tanis por la presencia de numerosos monumentos de época ramésida. Las investigaciones arqueológicas demostraron que muchos habían sido transportados desde la antigua residencia del delta. Tanis constituye, por tanto, un centro posterior, no el emplazamiento original de la capital ramésida."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "En Tell el-Dabʿa se desarrolló Avaris, capital de los hicsos durante el Segundo Período Intermedio. Siglos después, el entorno de este asentamiento formó parte de la nueva residencia ramésida, cuyo centro se situó en Qantir. Se trata de fases históricas diferentes de un área ocupada durante un largo período.",
+            "Pi-Ramsés alcanzó su máximo desarrollo durante el reinado de Ramsés II, en el siglo XIII a. C., y continuó como residencia de sus sucesores. Los estudios arqueológicos documentan una extensa aglomeración con instalaciones palaciegas, religiosas, residenciales y productivas, adaptadas a la red fluvial del delta.",
+            "A finales del Reino Nuevo, el deterioro de las condiciones de navegación del brazo fluvial favoreció el abandono progresivo de la residencia. Durante la XXI dinastía se trasladaron numerosos monumentos a Tanis, donde fueron reutilizados en la construcción de un nuevo centro real.",
+            "La aparición del nombre Ramesés en el relato patriarcal ha dado lugar a la interpretación de que el narrador empleó una denominación geográfica posterior para referirse a un territorio conocido por sus lectores. Esta posibilidad no permite establecer por sí sola la fecha de la llegada de Jacob ni la identidad del faraón de José."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "La forma hebrea raʿməsēs se relaciona con el nombre egipcio Rꜥ-ms-sw, «Ra lo ha engendrado». La residencia real recibía el nombre de Pr-Rꜥ-ms-sw-mry-Jmn, «Casa de Ramsés, amado de Amón». La denominación bíblica se interpreta habitualmente en relación con ese nombre egipcio."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 47:11"
+        ],
+        "apoyo": [
+          "Gn 47:11",
+          "Ex 1:11; 12:37",
+          "Nm 33:3,5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Pi-Ramsés",
+        "Pi-Ramesse",
+        "Ramsés"
+      ],
+      "relaciones_candidatas": [
+        "lugares/egipto",
+        "lugares/gosen",
+        "lugares/nilo",
+        "lugares/on"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Ramses",
+        "Post",
+        "Avaris",
+        "Qantir",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/rameses-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Región del delta oriental del Nilo donde José instaló a su padre y a sus hermanos por orden del faraón. El nombre se relaciona con Pi-Ramsés, la residencia real de los faraones ramésidas de la XIX y XX dinastías.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "BES",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 47:11 indica que José dio a su familia tierras en la mejor parte de Egipto, en la región de Ramesés. El mismo relato menciona Gosén como territorio de residencia de la familia de Jacob (Gn 47:1–6,27).",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Éxodo, Ramesés aparece como una de las ciudades de almacenamiento construidas por los israelitas sometidos a trabajos forzados. También figura como lugar de partida en el itinerario de salida de Egipto (Ex 1:11; 12:37; Nm 33:3,5).",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Post",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo individual pendiente RL-05",
+              "acceso": "referencias conocidas; no cotejo individual de todos los pasajes"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La antigua Pi-Ramsés se localiza en Qantir y el entorno de Tell el-Dabʿa, en el delta oriental, junto a un antiguo brazo del Nilo. La expresión «región de Ramesés» de Génesis designa un territorio asociado a la ciudad, cuyos límites no están determinados.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Ramses",
+            "Avaris"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Avaris",
+              "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Durante mucho tiempo se propuso situar Pi-Ramsés en Tanis por la presencia de numerosos monumentos de época ramésida. Las investigaciones arqueológicas demostraron que muchos habían sido transportados desde la antigua residencia del delta. Tanis constituye, por tanto, un centro posterior, no el emplazamiento original de la capital ramésida.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Ramses",
+            "Avaris"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Avaris",
+              "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "En Tell el-Dabʿa se desarrolló Avaris, capital de los hicsos durante el Segundo Período Intermedio. Siglos después, el entorno de este asentamiento formó parte de la nueva residencia ramésida, cuyo centro se situó en Qantir. Se trata de fases históricas diferentes de un área ocupada durante un largo período.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Avaris"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avaris",
+              "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Pi-Ramsés alcanzó su máximo desarrollo durante el reinado de Ramsés II, en el siglo XIII a. C., y continuó como residencia de sus sucesores. Los estudios arqueológicos documentan una extensa aglomeración con instalaciones palaciegas, religiosas, residenciales y productivas, adaptadas a la red fluvial del delta.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Ramses",
+            "Qantir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "Qantir",
+              "localizador": "capital, declive y proyecto arqueológico",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "A finales del Reino Nuevo, el deterioro de las condiciones de navegación del brazo fluvial favoreció el abandono progresivo de la residencia. Durante la XXI dinastía se trasladaron numerosos monumentos a Tanis, donde fueron reutilizados en la construcción de un nuevo centro real.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Avaris",
+            "Qantir",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avaris",
+              "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Qantir",
+              "localizador": "capital, declive y proyecto arqueológico",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "La aparición del nombre Ramesés en el relato patriarcal ha dado lugar a la interpretación de que el narrador empleó una denominación geográfica posterior para referirse a un territorio conocido por sus lectores. Esta posibilidad no permite establecer por sí sola la fecha de la llegada de Jacob ni la identidad del faraón de José.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Ramses",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-R10",
+          "seccion": "Etimología",
+          "texto": "La forma hebrea raʿməsēs se relaciona con el nombre egipcio Rꜥ-ms-sw, «Ra lo ha engendrado». La residencia real recibía el nombre de Pr-Rꜥ-ms-sw-mry-Jmn, «Casa de Ramsés, amado de Amón». La denominación bíblica se interpreta habitualmente en relación con ese nombre egipcio.",
+          "referencias": "Gn 47:11; Ex 1:11; 12:37; Nm 33:3,5",
+          "fuentes": [
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/rameses-A1",
+          "texto": "Preservar una mención y tipo territorial; distinguir ciudad de región; proponer variantes Pi-Ramsés, Pi-Ramesse y Ramsés.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-A2",
+          "texto": "Desarrollar Avaris, Qantir y traslado a Tanis diferenciando etapas.",
+          "fuentes": [
+            "Avaris",
+            "Qantir",
+            "Ramses"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avaris",
+              "localizador": "Avaris y Pi-Ramesse; traslado de monumentos",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Qantir",
+              "localizador": "capital, declive y proyecto arqueológico",
+              "acceso": "resumen o extracto consultado; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rameses-A3",
+          "texto": "Presentar actualización toponímica como posibilidad, no datación patriarcal.",
+          "fuentes": [
+            "Ramses",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ramses",
+              "localizador": "líneas 38–48: región, nombre, cronología y Tanis",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 41; 45–47; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 evaluar mapas diferenciados de Qantir y región, sin límites exactos; RL-05 cotejar transcripción egipcia y cronología.",
+      "palabras": 437,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 47:11"
+        ],
+        "html_sha": null
+      }
+    }
+  ],
+  "control": {
+    "fichas": 5,
+    "redacciones_nuevas": 4,
+    "excepciones_preservadas": 1,
+    "unidades": 52,
+    "unidades_nuevas": 43,
+    "decisiones_academicas": 16,
+    "decisiones_nuevas": 15,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "egipto_preservado": true,
+    "previo_cerrado": true,
+    "publicacion": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03L-EGIPTO-EXCEPCION",
+      "estado": "preservada_hasta_Exodo",
+      "texto": "No interpretar preservación como validación histórica. Para Éxodo: revisar cronología de Abraham/José/Éxodo (hipótesis no establecidas), alcance territorial, medidas del valle y formulaciones sobre irrigación, hicsos y teología. Mantener el HTML íntegro y no añadir transliteración nueva en este lote; integrar solo requisitos transversales autorizados."
+    },
+    {
+      "id": "RL-03L-ON-VARIANTES",
+      "estado": "pendiente_aprobacion",
+      "texto": "Heliópolis e Iunu en buscador."
+    },
+    {
+      "id": "RL-03L-RAMESES-VARIANTES",
+      "estado": "pendiente_aprobacion",
+      "texto": "Pi-Ramsés, Pi-Ramesse y Ramsés en buscador."
+    },
+    {
+      "id": "RL-03L-CARTOGRAFIA",
+      "estado": "pendiente_RL04",
+      "texto": "Gosén como región aproximada, Nilo como curso, On como ciudad, Ramesés distinguir región y Qantir."
+    }
+  ],
+  "siguiente": "RL-03m.1",
+  "siguiente_fichas": [
+    "Mesa",
+    "Sefar"
+  ],
+  "limites": "Excepción Egipto confirmada en RL-03A; ruta tentativa del documento original RL-00 devolvió 404. Jericke Gosén y Ramesés consultados directamente; otras publicaciones mediante páginas institucionales, extractos y resúmenes; no lectura íntegra de monografías ni cotejo individual de todos los pasajes posteriores. Sin cambios en HTML, BES, cartografía o publicación.",
+  "publicacion": false
+}
