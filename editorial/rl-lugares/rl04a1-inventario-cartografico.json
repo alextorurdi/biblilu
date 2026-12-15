@@ -1,0 +1,6575 @@
+{
+  "fase": "RL-04a.1",
+  "estado": "inventario_documental",
+  "fecha": "2026-12-15",
+  "base": [
+    {
+      "path": "docs/assets/mapas/catalogo.json",
+      "sha": "202dfc6e6107e4e449feddb1d3aafad3e9d1dad1"
+    },
+    {
+      "path": "docs/apendices/cartografia-detalle/index.html",
+      "sha": "a36f2354d08a62683a531aa7d0722e7337c88d64"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03n4-candidato-consolidado.json",
+      "sha": "76ba99c295cef9945660c64bdb808a2b90758b88"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "docs/apendices/lugares/index.html",
+      "sha": "6329eb631be30eac07df73ef20426543c7ec39f5"
+    },
+    {
+      "path": "docs/apendices/atlas-pueblos/index.html",
+      "sha": "6835f21a6bfedc49893fd2737667eb11c0f68b3b"
+    }
+  ],
+  "mapas": [
+    {
+      "id": "ararat",
+      "asset": "mapa-ararat.svg",
+      "title": "Diluvio · Montes de Ararat (región)",
+      "scene": "6",
+      "labels": [
+        {
+          "index": 12,
+          "label": "Ararat / Urartu",
+          "entries": [
+            "lugares/montes-de-ararat"
+          ],
+          "kind": "region"
+        }
+      ],
+      "nota": "El resaltado señala un rótulo regional, no el lugar del arca.",
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/montes-de-ararat",
+          "mapa": "ararat",
+          "escena": "6",
+          "rotulo": "Ararat / Urartu",
+          "index": 12
+        }
+      ]
+    },
+    {
+      "id": "jafet",
+      "asset": "mapas/jafet.svg",
+      "title": "Dispersión · Jafet",
+      "scene": "10",
+      "labels": [
+        {
+          "index": 0,
+          "label": "Tartesos?",
+          "entries": []
+        },
+        {
+          "index": 1,
+          "label": "Tiras (tirrenos?)",
+          "entries": []
+        },
+        {
+          "index": 2,
+          "label": "Tiras (Tracia?)",
+          "entries": []
+        },
+        {
+          "index": 3,
+          "label": "Javán (griegos)",
+          "entries": []
+        },
+        {
+          "index": 4,
+          "label": "Magog (Lidia?)",
+          "entries": []
+        },
+        {
+          "index": 5,
+          "label": "Elisa (Chipre)",
+          "entries": []
+        },
+        {
+          "index": 6,
+          "label": "Rodas?",
+          "entries": []
+        },
+        {
+          "index": 7,
+          "label": "Quitim (Chipre)",
+          "entries": []
+        },
+        {
+          "index": 8,
+          "label": "Mesec",
+          "entries": []
+        },
+        {
+          "index": 9,
+          "label": "Tubal (Tabal)",
+          "entries": []
+        },
+        {
+          "index": 10,
+          "label": "Togarma",
+          "entries": []
+        },
+        {
+          "index": 11,
+          "label": "Gomer (cimerios)",
+          "entries": []
+        },
+        {
+          "index": 12,
+          "label": "Asquenaz (escitas)",
+          "entries": []
+        },
+        {
+          "index": 13,
+          "label": "Madai (medos)",
+          "entries": []
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": []
+    },
+    {
+      "id": "cam",
+      "asset": "mapas/cam.svg",
+      "title": "Dispersión · Cam",
+      "scene": "10",
+      "labels": [
+        {
+          "index": 0,
+          "label": "Put (Libia)",
+          "entries": []
+        },
+        {
+          "index": 1,
+          "label": "Mizraim (Egipto)",
+          "entries": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Cus (Kush)",
+          "entries": []
+        },
+        {
+          "index": 3,
+          "label": "Seba (Etiopía?)",
+          "entries": []
+        },
+        {
+          "index": 4,
+          "label": "Ludim (Libia?)",
+          "entries": []
+        },
+        {
+          "index": 5,
+          "label": "Naftuhim?",
+          "entries": []
+        },
+        {
+          "index": 6,
+          "label": "Patrusim",
+          "entries": []
+        },
+        {
+          "index": 7,
+          "label": "Lehabim",
+          "entries": []
+        },
+        {
+          "index": 8,
+          "label": "Dedán",
+          "entries": []
+        },
+        {
+          "index": 9,
+          "label": "Raama?",
+          "entries": []
+        },
+        {
+          "index": 10,
+          "label": "Havila?",
+          "entries": []
+        },
+        {
+          "index": 11,
+          "label": "Seba (Sabá)",
+          "entries": []
+        },
+        {
+          "index": 12,
+          "label": "Sabta (Hadramaut)",
+          "entries": []
+        },
+        {
+          "index": 13,
+          "label": "Babel",
+          "entries": [
+            "lugares/babel"
+          ]
+        },
+        {
+          "index": 14,
+          "label": "Erec",
+          "entries": [
+            "lugares/erec"
+          ]
+        },
+        {
+          "index": 15,
+          "label": "Acad?",
+          "entries": [
+            "lugares/acad"
+          ]
+        },
+        {
+          "index": 16,
+          "label": "Nínive",
+          "entries": [
+            "lugares/ninive"
+          ]
+        },
+        {
+          "index": 17,
+          "label": "Cala",
+          "entries": [
+            "lugares/cala"
+          ]
+        },
+        {
+          "index": 18,
+          "label": "Sinar",
+          "entries": [
+            "lugares/sinar"
+          ]
+        },
+        {
+          "index": 22,
+          "label": "Sidón",
+          "entries": [
+            "lugares/sidon"
+          ]
+        },
+        {
+          "index": 23,
+          "label": "Arvadeos",
+          "entries": []
+        },
+        {
+          "index": 24,
+          "label": "Zemareos?",
+          "entries": []
+        },
+        {
+          "index": 25,
+          "label": "Hamateos",
+          "entries": []
+        },
+        {
+          "index": 26,
+          "label": "Araceos?",
+          "entries": []
+        },
+        {
+          "index": 27,
+          "label": "Jebuseos",
+          "entries": []
+        },
+        {
+          "index": 28,
+          "label": "Amorreos",
+          "entries": []
+        },
+        {
+          "index": 29,
+          "label": "Heteos?",
+          "entries": []
+        },
+        {
+          "index": 30,
+          "label": "Gergeseos?",
+          "entries": []
+        },
+        {
+          "index": 31,
+          "label": "Gaza",
+          "entries": [
+            "lugares/gaza"
+          ]
+        },
+        {
+          "index": 32,
+          "label": "Gerar?",
+          "entries": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "index": 33,
+          "label": "Sodoma? · Gomorra?",
+          "entries": [
+            "lugares/gomorra",
+            "lugares/sodoma"
+          ]
+        },
+        {
+          "index": 34,
+          "label": "Adma? · Zeboim?",
+          "entries": [
+            "lugares/adma",
+            "lugares/zeboim"
+          ]
+        },
+        {
+          "index": 35,
+          "label": "Lasa?",
+          "entries": [
+            "lugares/lasa"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/acad",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Acad?"
+        },
+        {
+          "id": "lugares/adma",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?"
+        },
+        {
+          "id": "lugares/babel",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Babel"
+        },
+        {
+          "id": "lugares/cala",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Cala"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Mizraim (Egipto)"
+        },
+        {
+          "id": "lugares/erec",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Erec"
+        },
+        {
+          "id": "lugares/gaza",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gaza"
+        },
+        {
+          "id": "lugares/gerar",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gerar?"
+        },
+        {
+          "id": "lugares/gomorra",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?"
+        },
+        {
+          "id": "lugares/lasa",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Lasa?"
+        },
+        {
+          "id": "lugares/ninive",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Nínive"
+        },
+        {
+          "id": "lugares/sidon",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sidón"
+        },
+        {
+          "id": "lugares/sinar",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sinar"
+        },
+        {
+          "id": "lugares/sodoma",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?"
+        },
+        {
+          "id": "lugares/zeboim",
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?"
+        }
+      ]
+    },
+    {
+      "id": "sem",
+      "asset": "mapas/sem.svg",
+      "title": "Dispersión · Sem",
+      "scene": "10",
+      "labels": [
+        {
+          "index": 0,
+          "label": "Lud (Lidia)",
+          "entries": []
+        },
+        {
+          "index": 1,
+          "label": "Asur (Asiria)",
+          "entries": [
+            "lugares/asiria"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Elam",
+          "entries": [
+            "lugares/elam"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Caldea?",
+          "entries": []
+        },
+        {
+          "index": 4,
+          "label": "Aram",
+          "entries": []
+        },
+        {
+          "index": 5,
+          "label": "Hul?",
+          "entries": []
+        },
+        {
+          "index": 6,
+          "label": "Uz?",
+          "entries": []
+        },
+        {
+          "index": 7,
+          "label": "Geter?",
+          "entries": []
+        },
+        {
+          "index": 8,
+          "label": "Mas?",
+          "entries": []
+        },
+        {
+          "index": 9,
+          "label": "Havila?",
+          "entries": []
+        },
+        {
+          "index": 10,
+          "label": "Ofir?",
+          "entries": []
+        },
+        {
+          "index": 11,
+          "label": "Séfar?",
+          "entries": [
+            "lugares/sefar"
+          ]
+        },
+        {
+          "index": 12,
+          "label": "Seba (Sabá)",
+          "entries": []
+        },
+        {
+          "index": 13,
+          "label": "Hazar-mavet (Hadramaut)",
+          "entries": []
+        },
+        {
+          "index": 14,
+          "label": "Joctán (Arabia)",
+          "entries": []
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/asiria",
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Asur (Asiria)"
+        },
+        {
+          "id": "lugares/elam",
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Elam"
+        },
+        {
+          "id": "lugares/sefar",
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Séfar?"
+        }
+      ]
+    },
+    {
+      "id": "ur-haran",
+      "asset": "mapa-ur-haran-v05.svg",
+      "title": "De Noé a Abram · Ur y Harán",
+      "scene": "11-10",
+      "labels": [
+        {
+          "index": 6,
+          "label": "Ur",
+          "entries": [
+            "lugares/ur-de-los-caldeos"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "Harán",
+          "entries": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "index": 10,
+          "label": "Canaán",
+          "entries": [
+            "lugares/canaan"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/canaan",
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Canaán"
+        },
+        {
+          "id": "lugares/haran",
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Harán"
+        },
+        {
+          "id": "lugares/ur-de-los-caldeos",
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Ur"
+        }
+      ]
+    },
+    {
+      "id": "viaje-1",
+      "asset": "mapa-viaje-1.svg",
+      "title": "Viaje · Llegada a Canaán",
+      "scene": "12",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Harán",
+          "entries": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Siquem",
+          "entries": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Betel",
+          "entries": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Neguev",
+          "entries": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "index": 5,
+          "label": "Canaán",
+          "entries": [
+            "lugares/canaan"
+          ]
+        }
+      ],
+      "contextos": [
+        {
+          "id": "lugares/encina-de-more",
+          "label": "Encina de More",
+          "texto": "En las inmediaciones de Siquem (Gn 12:6); no se conoce la ubicación del árbol. No se resalta un punto propio."
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/bet-el",
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "id": "lugares/canaan",
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Canaán"
+        },
+        {
+          "id": "lugares/haran",
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Harán"
+        },
+        {
+          "id": "lugares/neguev",
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Neguev"
+        },
+        {
+          "id": "lugares/siquem",
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Siquem"
+        }
+      ]
+    },
+    {
+      "id": "viaje-2",
+      "asset": "mapa-viaje-2.svg",
+      "title": "Viaje · Egipto y regreso",
+      "scene": "12",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Siquem",
+          "entries": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Betel",
+          "entries": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Neguev",
+          "entries": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Egipto",
+          "entries": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/bet-el",
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Egipto"
+        },
+        {
+          "id": "lugares/neguev",
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Neguev"
+        },
+        {
+          "id": "lugares/siquem",
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Siquem"
+        }
+      ]
+    },
+    {
+      "id": "viaje-3",
+      "asset": "mapa-viaje-3.svg",
+      "title": "Viaje · Separación de Abram y Lot",
+      "scene": "12",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Betel",
+          "entries": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Sodoma (zona discutida)",
+          "entries": [
+            "lugares/sodoma"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/bet-el",
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/sodoma",
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Sodoma (zona discutida)"
+        }
+      ]
+    },
+    {
+      "id": "guerra-1",
+      "asset": "mapa-guerra-1.svg",
+      "title": "Guerra · Coalición de los reyes",
+      "scene": "14",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Elam",
+          "entries": [
+            "lugares/elam"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Sinar",
+          "entries": [
+            "lugares/sinar"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Elasar (?)",
+          "entries": [
+            "lugares/elasar"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Goim (?)",
+          "entries": [
+            "lugares/goim"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/elam",
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elam"
+        },
+        {
+          "id": "lugares/elasar",
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elasar (?)"
+        },
+        {
+          "id": "lugares/goim",
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Goim (?)"
+        },
+        {
+          "id": "lugares/sinar",
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Sinar"
+        }
+      ]
+    },
+    {
+      "id": "guerra-2",
+      "asset": "mapa-guerra-2.svg",
+      "title": "Guerra · Campaña de Quedorlaomer",
+      "scene": "14",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Astarot Karnaim (?)",
+          "entries": [
+            "lugares/astarot-carnaim"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Ham (?)",
+          "entries": [
+            "lugares/ham"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Save Quiriataim (?)",
+          "entries": [
+            "lugares/save",
+            "lugares/save-quiriataim"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Seir",
+          "entries": [
+            "lugares/seir"
+          ]
+        },
+        {
+          "index": 5,
+          "label": "El-Parán (?)",
+          "entries": [
+            "lugares/el-paran"
+          ]
+        },
+        {
+          "index": 6,
+          "label": "Cades",
+          "entries": [
+            "lugares/cades",
+            "lugares/en-mispat"
+          ]
+        },
+        {
+          "index": 7,
+          "label": "Hazezon-tamar (?)",
+          "entries": [
+            "lugares/hazezontamar"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "Sidim (aprox.)",
+          "entries": [
+            "lugares/sidim"
+          ]
+        }
+      ],
+      "nota": "El-Parán: hipótesis tradicional de Elat y alternativa de Elitzur (Arabá). El marcador histórico es orientativo.",
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/astarot-carnaim",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Astarot Karnaim (?)"
+        },
+        {
+          "id": "lugares/cades",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades"
+        },
+        {
+          "id": "lugares/el-paran",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "El-Parán (?)",
+          "index": 5
+        },
+        {
+          "id": "lugares/en-mispat",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades"
+        },
+        {
+          "id": "lugares/ham",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Ham (?)"
+        },
+        {
+          "id": "lugares/hazezontamar",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Hazezon-tamar (?)"
+        },
+        {
+          "id": "lugares/save",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        },
+        {
+          "id": "lugares/save-quiriataim",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        },
+        {
+          "id": "lugares/seir",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Seir"
+        },
+        {
+          "id": "lugares/sidim",
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Sidim (aprox.)"
+        }
+      ]
+    },
+    {
+      "id": "guerra-3",
+      "asset": "mapa-guerra-3.svg",
+      "title": "Guerra · Rescate de Lot",
+      "scene": "14",
+      "labels": [
+        {
+          "index": 1,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Dan",
+          "entries": [
+            "lugares/dan"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Hoba (?)",
+          "entries": [
+            "lugares/hoba"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Damasco",
+          "entries": [
+            "lugares/damasco"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/damasco",
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Damasco"
+        },
+        {
+          "id": "lugares/dan",
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Dan"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/hoba",
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hoba (?)"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón"
+        }
+      ]
+    },
+    {
+      "id": "promesas",
+      "asset": "mapa-promesas-v07.svg",
+      "title": "Promesas · La tierra prometida",
+      "scene": "15",
+      "labels": [
+        {
+          "index": 0,
+          "label": "MAR MEDITERRÁNEO",
+          "entries": []
+        },
+        {
+          "index": 1,
+          "label": "CANAÁN",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "SINÁI",
+          "entries": []
+        },
+        {
+          "index": 3,
+          "label": "EGIPTO",
+          "entries": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "TRANSJORDANIA",
+          "entries": []
+        },
+        {
+          "index": 5,
+          "label": "MESOPOTAMIA",
+          "entries": [
+            "lugares/mesopotamia"
+          ]
+        },
+        {
+          "index": 6,
+          "label": "Éufrates",
+          "entries": [
+            "lugares/eufrates"
+          ]
+        },
+        {
+          "index": 7,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "Mar Muerto",
+          "entries": [
+            "lugares/mar-salado"
+          ]
+        },
+        {
+          "index": 9,
+          "label": "Brazo oriental",
+          "entries": []
+        },
+        {
+          "index": 10,
+          "label": "del Nilo",
+          "entries": []
+        },
+        {
+          "index": 11,
+          "label": "Wadi el-Arish",
+          "entries": []
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/canaan",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "id": "lugares/eufrates",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Éufrates"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/mar-salado",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Mar Muerto"
+        },
+        {
+          "id": "lugares/mesopotamia",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "MESOPOTAMIA"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón"
+        }
+      ]
+    },
+    {
+      "id": "legado",
+      "asset": "legado-mapa.svg",
+      "title": "Legado · El camino de Agar",
+      "scene": "16",
+      "labels": [
+        {
+          "index": 2,
+          "label": "MarMediterráneo",
+          "entries": []
+        },
+        {
+          "index": 3,
+          "label": "CANAÁN",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "NÉGUEV",
+          "entries": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "index": 5,
+          "label": "SUR",
+          "entries": [
+            "lugares/shur"
+          ]
+        },
+        {
+          "index": 7,
+          "label": "EGIPTO",
+          "entries": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "SINAÍ",
+          "entries": []
+        },
+        {
+          "index": 9,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 11,
+          "label": "Cades*",
+          "entries": [
+            "lugares/cades",
+            "lugares/en-mispat"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/cades",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*"
+        },
+        {
+          "id": "lugares/canaan",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "id": "lugares/en-mispat",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/neguev",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "NÉGUEV"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/shur",
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "SUR"
+        }
+      ]
+    },
+    {
+      "id": "perdicion",
+      "asset": "perdicion-mapa.svg",
+      "title": "Perdición · El entorno del mar Muerto",
+      "scene": "18",
+      "labels": [
+        {
+          "index": 2,
+          "label": "CANAÁN",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Transjordania",
+          "entries": []
+        },
+        {
+          "index": 4,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 5,
+          "label": "Mamre",
+          "entries": [
+            "lugares/mamre"
+          ]
+        },
+        {
+          "index": 6,
+          "label": "Mar Muerto",
+          "entries": [
+            "lugares/mar-salado"
+          ]
+        },
+        {
+          "index": 7,
+          "label": "Jordán",
+          "entries": [
+            "lugares/jordan"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "Sodoma y Gomorra",
+          "entries": [
+            "lugares/gomorra",
+            "lugares/sodoma"
+          ]
+        },
+        {
+          "index": 11,
+          "label": "Zoar (?)",
+          "entries": [
+            "lugares/zoar",
+            "lugares/bela"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/bela",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)"
+        },
+        {
+          "id": "lugares/canaan",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "id": "lugares/gomorra",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/jordan",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Jordán"
+        },
+        {
+          "id": "lugares/mamre",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mamre"
+        },
+        {
+          "id": "lugares/mar-salado",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mar Muerto"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/sodoma",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra"
+        },
+        {
+          "id": "lugares/zoar",
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)"
+        }
+      ]
+    },
+    {
+      "id": "cumplimiento",
+      "asset": "cumplimiento-mapa.svg",
+      "title": "Cumplimiento · El sur de Canaán",
+      "scene": "20",
+      "labels": [
+        {
+          "index": 2,
+          "label": "MarMediterráneo",
+          "entries": []
+        },
+        {
+          "index": 3,
+          "label": "CANAÁN",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "NÉGUEV",
+          "entries": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "index": 5,
+          "label": "EGIPTO",
+          "entries": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "index": 6,
+          "label": "SINAÍ",
+          "entries": []
+        },
+        {
+          "index": 7,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "index": 8,
+          "label": "Macpela",
+          "entries": [
+            "lugares/cueva-de-macpela",
+            "lugares/macpela"
+          ]
+        },
+        {
+          "index": 9,
+          "label": "Gerar*",
+          "entries": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "index": 10,
+          "label": "Beerseba*",
+          "entries": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "index": 11,
+          "label": "Moria (?)",
+          "entries": [
+            "lugares/moriah"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/beerseba",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Beerseba*"
+        },
+        {
+          "id": "lugares/canaan",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "id": "lugares/cueva-de-macpela",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "id": "lugares/gerar",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Gerar*"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/macpela",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela"
+        },
+        {
+          "id": "lugares/moriah",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Moria (?)"
+        },
+        {
+          "id": "lugares/neguev",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "NÉGUEV"
+        },
+        {
+          "id": "lugares/quiriat-arba",
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón"
+        }
+      ]
+    },
+    {
+      "id": "familia",
+      "asset": "familia-mapa.svg",
+      "title": "Familia · El viaje del criado",
+      "scene": "24",
+      "labels": [
+        {
+          "index": 2,
+          "label": "Harán",
+          "entries": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Ciudad de Nacor (?)",
+          "entries": [
+            "lugares/ciudad-de-nacor"
+          ]
+        },
+        {
+          "index": 6,
+          "label": "ALTA MESOPOTAMIA",
+          "entries": [
+            "lugares/mesopotamia"
+          ]
+        },
+        {
+          "index": 7,
+          "label": "Sur de Canaán",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 9,
+          "label": "CANAÁN",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 10,
+          "label": "DESIERTO DE SIRIA",
+          "entries": []
+        },
+        {
+          "index": 11,
+          "label": "Mar Mediterráneo",
+          "entries": []
+        },
+        {
+          "index": 12,
+          "label": "Chipre",
+          "entries": []
+        },
+        {
+          "index": 13,
+          "label": "Éufrates",
+          "entries": [
+            "lugares/eufrates"
+          ]
+        },
+        {
+          "index": 14,
+          "label": "Tigris",
+          "entries": [
+            "lugares/hidekel",
+            "lugares/tigris"
+          ]
+        },
+        {
+          "index": 15,
+          "label": "Jordán",
+          "entries": [
+            "lugares/jordan"
+          ]
+        }
+      ],
+      "formato": "svg",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/canaan",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Sur de Canaán"
+        },
+        {
+          "id": "lugares/canaan",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Ciudad de Nacor (?)"
+        },
+        {
+          "id": "lugares/eufrates",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Éufrates"
+        },
+        {
+          "id": "lugares/haran",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Harán"
+        },
+        {
+          "id": "lugares/jordan",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Jordán"
+        },
+        {
+          "id": "lugares/mesopotamia",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "ALTA MESOPOTAMIA"
+        },
+        {
+          "id": "lugares/hidekel",
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Tigris"
+        }
+      ]
+    },
+    {
+      "id": "p6-17-3",
+      "kind": "raster",
+      "asset": "p6-final/17-3.webp",
+      "title": "Isaac · Gerar, valle, Rehobot y Beerseba",
+      "scene": "25-19",
+      "width": 1520,
+      "height": 1920,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Gerar",
+          "entries": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Rehobot (pozo)",
+          "entries": [
+            "lugares/rehobot-pozo"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Beerseba",
+          "entries": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Seba (pozo)",
+          "entries": [
+            "lugares/seba-pozo"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/beerseba",
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Beerseba"
+        },
+        {
+          "id": "lugares/gerar",
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Gerar"
+        },
+        {
+          "id": "lugares/rehobot-pozo",
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Rehobot (pozo)",
+          "index": 1
+        },
+        {
+          "id": "lugares/seba-pozo",
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Seba (pozo)",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "id": "p6-19-1",
+      "kind": "raster",
+      "asset": "p6-final/19-1.webp",
+      "title": "Piedra · Recorrido de Jacob, Beerseba–Betel–Harán",
+      "scene": "27-41",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Beerseba",
+          "entries": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Betel",
+          "entries": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Harán",
+          "entries": [
+            "lugares/haran"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/beerseba",
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Beerseba"
+        },
+        {
+          "id": "lugares/bet-el",
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Betel"
+        },
+        {
+          "id": "lugares/haran",
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Harán"
+        }
+      ]
+    },
+    {
+      "id": "p6-22-1",
+      "kind": "raster",
+      "asset": "p6-final/22-1.webp",
+      "title": "Salario · Ruta de Jacob, Harán–Galaad",
+      "scene": "30-25",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Harán",
+          "entries": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Galaad",
+          "entries": [
+            "lugares/galaad"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/galaad",
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Galaad",
+          "index": 1
+        },
+        {
+          "id": "lugares/haran",
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Harán"
+        }
+      ]
+    },
+    {
+      "id": "p6-23-1",
+      "kind": "raster",
+      "asset": "p6-final/23-1.webp",
+      "title": "Luchas · Mahanaim, Jaboc, Peniel y Sucot; caminos de Esaú hacia Seir y de Jacob diferenciados",
+      "scene": "32",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Mahanaim",
+          "entries": [
+            "lugares/mahanaim"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Jaboc",
+          "entries": [
+            "lugares/jaboc"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Peniel",
+          "entries": [
+            "lugares/peniel"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Sucot de Jacob",
+          "entries": [
+            "lugares/sucot-jacob"
+          ]
+        },
+        {
+          "index": 4,
+          "label": "Seir",
+          "entries": [
+            "lugares/seir"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/jaboc",
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Jaboc",
+          "index": 1
+        },
+        {
+          "id": "lugares/mahanaim",
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Mahanaim",
+          "index": 0
+        },
+        {
+          "id": "lugares/peniel",
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Peniel",
+          "index": 2
+        },
+        {
+          "id": "lugares/seir",
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Seir"
+        },
+        {
+          "id": "lugares/sucot-jacob",
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Sucot de Jacob",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "id": "p6-24-2",
+      "kind": "raster",
+      "asset": "p6-final/24-2.webp",
+      "title": "Horror · Situación de Siquem, reutilizando cartografía existente",
+      "scene": "33-18",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Siquem",
+          "entries": [
+            "lugares/siquem"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/siquem",
+          "mapa": "p6-24-2",
+          "escena": "33-18",
+          "rotulo": "Siquem"
+        }
+      ]
+    },
+    {
+      "id": "p6-25-1",
+      "kind": "raster",
+      "asset": "p6-final/25-1.webp",
+      "title": "Despedidas · Recorrido Siquem–Betel–Efrata–Hebrón",
+      "scene": "35",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Siquem",
+          "entries": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Betel",
+          "entries": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Efrata / Belén",
+          "entries": [
+            "lugares/belen"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/belen",
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Efrata / Belén",
+          "index": 2
+        },
+        {
+          "id": "lugares/bet-el",
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Betel"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/siquem",
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Siquem"
+        }
+      ]
+    },
+    {
+      "id": "p6-26-1",
+      "kind": "raster",
+      "asset": "p6-final/26-1.webp",
+      "title": "Edom · Edom y Seir",
+      "scene": "36",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Edom",
+          "entries": [
+            "lugares/edom"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Seir",
+          "entries": [
+            "lugares/seir"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/edom",
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Edom",
+          "index": 0
+        },
+        {
+          "id": "lugares/seir",
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Seir"
+        }
+      ]
+    },
+    {
+      "id": "p6-27-2",
+      "kind": "raster",
+      "asset": "p6-final/27-2.webp",
+      "title": "Venta · Hebrón–Siquem–Dotán–Egipto",
+      "scene": "37",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Hebrón",
+          "entries": [
+            "lugares/hebron"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Siquem",
+          "entries": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "index": 2,
+          "label": "Dotán",
+          "entries": [
+            "lugares/dotan"
+          ]
+        },
+        {
+          "index": 3,
+          "label": "Egipto",
+          "entries": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/dotan",
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Dotán",
+          "index": 2
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Egipto"
+        },
+        {
+          "id": "lugares/hebron",
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Hebrón"
+        },
+        {
+          "id": "lugares/siquem",
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Siquem"
+        }
+      ]
+    },
+    {
+      "id": "p6-30-7",
+      "kind": "raster",
+      "asset": "p6-final/30-7.webp",
+      "title": "Hambre · Dos viajes de los hermanos de José",
+      "scene": "41-46",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Canaán",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Egipto",
+          "entries": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/canaan",
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Canaán"
+        },
+        {
+          "id": "lugares/egipto",
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Egipto"
+        }
+      ]
+    },
+    {
+      "id": "p6-31-10",
+      "kind": "raster",
+      "asset": "p6-final/31-10.webp",
+      "title": "Reencuentro · Viaje Canaán–Gosen",
+      "scene": "45-4",
+      "width": 1520,
+      "height": 2080,
+      "labels": [
+        {
+          "index": 0,
+          "label": "Canaán",
+          "entries": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "index": 1,
+          "label": "Gosén",
+          "entries": [
+            "lugares/gosen"
+          ]
+        }
+      ],
+      "formato": "webp",
+      "asociaciones_RL03": [
+        {
+          "id": "lugares/canaan",
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Canaán"
+        },
+        {
+          "id": "lugares/gosen",
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Gosén",
+          "index": 1
+        }
+      ]
+    }
+  ],
+  "pares_catalogo": [
+    {
+      "id": "lugares/montes-de-ararat",
+      "mapa": "ararat",
+      "index": 12,
+      "rotulo": "Ararat / Urartu",
+      "kind": "region",
+      "escena": "6"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "cam",
+      "index": 1,
+      "rotulo": "Mizraim (Egipto)",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/babel",
+      "mapa": "cam",
+      "index": 13,
+      "rotulo": "Babel",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/erec",
+      "mapa": "cam",
+      "index": 14,
+      "rotulo": "Erec",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/acad",
+      "mapa": "cam",
+      "index": 15,
+      "rotulo": "Acad?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/ninive",
+      "mapa": "cam",
+      "index": 16,
+      "rotulo": "Nínive",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/cala",
+      "mapa": "cam",
+      "index": 17,
+      "rotulo": "Cala",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/sinar",
+      "mapa": "cam",
+      "index": 18,
+      "rotulo": "Sinar",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/sidon",
+      "mapa": "cam",
+      "index": 22,
+      "rotulo": "Sidón",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/gaza",
+      "mapa": "cam",
+      "index": 31,
+      "rotulo": "Gaza",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "cam",
+      "index": 32,
+      "rotulo": "Gerar?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/gomorra",
+      "mapa": "cam",
+      "index": 33,
+      "rotulo": "Sodoma? · Gomorra?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "cam",
+      "index": 33,
+      "rotulo": "Sodoma? · Gomorra?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/adma",
+      "mapa": "cam",
+      "index": 34,
+      "rotulo": "Adma? · Zeboim?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/zeboim",
+      "mapa": "cam",
+      "index": 34,
+      "rotulo": "Adma? · Zeboim?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/lasa",
+      "mapa": "cam",
+      "index": 35,
+      "rotulo": "Lasa?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/asiria",
+      "mapa": "sem",
+      "index": 1,
+      "rotulo": "Asur (Asiria)",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/elam",
+      "mapa": "sem",
+      "index": 2,
+      "rotulo": "Elam",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/sefar",
+      "mapa": "sem",
+      "index": 11,
+      "rotulo": "Séfar?",
+      "kind": null,
+      "escena": "10"
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "mapa": "ur-haran",
+      "index": 6,
+      "rotulo": "Ur",
+      "kind": null,
+      "escena": "11-10"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "ur-haran",
+      "index": 8,
+      "rotulo": "Harán",
+      "kind": null,
+      "escena": "11-10"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "ur-haran",
+      "index": 10,
+      "rotulo": "Canaán",
+      "kind": null,
+      "escena": "11-10"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "viaje-1",
+      "index": 1,
+      "rotulo": "Harán",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "viaje-1",
+      "index": 2,
+      "rotulo": "Siquem",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-1",
+      "index": 3,
+      "rotulo": "Betel",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "viaje-1",
+      "index": 4,
+      "rotulo": "Neguev",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "viaje-1",
+      "index": 5,
+      "rotulo": "Canaán",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "viaje-2",
+      "index": 1,
+      "rotulo": "Siquem",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-2",
+      "index": 2,
+      "rotulo": "Betel",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "viaje-2",
+      "index": 3,
+      "rotulo": "Neguev",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "viaje-2",
+      "index": 4,
+      "rotulo": "Egipto",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-3",
+      "index": 1,
+      "rotulo": "Betel",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "viaje-3",
+      "index": 2,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "viaje-3",
+      "index": 2,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "viaje-3",
+      "index": 3,
+      "rotulo": "Sodoma (zona discutida)",
+      "kind": null,
+      "escena": "12"
+    },
+    {
+      "id": "lugares/elam",
+      "mapa": "guerra-1",
+      "index": 1,
+      "rotulo": "Elam",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/sinar",
+      "mapa": "guerra-1",
+      "index": 2,
+      "rotulo": "Sinar",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/elasar",
+      "mapa": "guerra-1",
+      "index": 3,
+      "rotulo": "Elasar (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/goim",
+      "mapa": "guerra-1",
+      "index": 4,
+      "rotulo": "Goim (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/astarot-carnaim",
+      "mapa": "guerra-2",
+      "index": 1,
+      "rotulo": "Astarot Karnaim (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/ham",
+      "mapa": "guerra-2",
+      "index": 2,
+      "rotulo": "Ham (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/save",
+      "mapa": "guerra-2",
+      "index": 3,
+      "rotulo": "Save Quiriataim (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "mapa": "guerra-2",
+      "index": 3,
+      "rotulo": "Save Quiriataim (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "guerra-2",
+      "index": 4,
+      "rotulo": "Seir",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/el-paran",
+      "mapa": "guerra-2",
+      "index": 5,
+      "rotulo": "El-Parán (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/cades",
+      "mapa": "guerra-2",
+      "index": 6,
+      "rotulo": "Cades",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/en-mispat",
+      "mapa": "guerra-2",
+      "index": 6,
+      "rotulo": "Cades",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "mapa": "guerra-2",
+      "index": 7,
+      "rotulo": "Hazezon-tamar (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/sidim",
+      "mapa": "guerra-2",
+      "index": 8,
+      "rotulo": "Sidim (aprox.)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "guerra-3",
+      "index": 1,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "guerra-3",
+      "index": 1,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/dan",
+      "mapa": "guerra-3",
+      "index": 2,
+      "rotulo": "Dan",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/hoba",
+      "mapa": "guerra-3",
+      "index": 3,
+      "rotulo": "Hoba (?)",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/damasco",
+      "mapa": "guerra-3",
+      "index": 4,
+      "rotulo": "Damasco",
+      "kind": null,
+      "escena": "14"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "promesas",
+      "index": 1,
+      "rotulo": "CANAÁN",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "promesas",
+      "index": 3,
+      "rotulo": "EGIPTO",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "mapa": "promesas",
+      "index": 5,
+      "rotulo": "MESOPOTAMIA",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/eufrates",
+      "mapa": "promesas",
+      "index": 6,
+      "rotulo": "Éufrates",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "promesas",
+      "index": 7,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "promesas",
+      "index": 7,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/mar-salado",
+      "mapa": "promesas",
+      "index": 8,
+      "rotulo": "Mar Muerto",
+      "kind": null,
+      "escena": "15"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "legado",
+      "index": 3,
+      "rotulo": "CANAÁN",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "legado",
+      "index": 4,
+      "rotulo": "NÉGUEV",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/shur",
+      "mapa": "legado",
+      "index": 5,
+      "rotulo": "SUR",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "legado",
+      "index": 7,
+      "rotulo": "EGIPTO",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "legado",
+      "index": 9,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "legado",
+      "index": 9,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/cades",
+      "mapa": "legado",
+      "index": 11,
+      "rotulo": "Cades*",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/en-mispat",
+      "mapa": "legado",
+      "index": 11,
+      "rotulo": "Cades*",
+      "kind": null,
+      "escena": "16"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "perdicion",
+      "index": 2,
+      "rotulo": "CANAÁN",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "perdicion",
+      "index": 4,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "perdicion",
+      "index": 4,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/mamre",
+      "mapa": "perdicion",
+      "index": 5,
+      "rotulo": "Mamre",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/mar-salado",
+      "mapa": "perdicion",
+      "index": 6,
+      "rotulo": "Mar Muerto",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/jordan",
+      "mapa": "perdicion",
+      "index": 7,
+      "rotulo": "Jordán",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/gomorra",
+      "mapa": "perdicion",
+      "index": 8,
+      "rotulo": "Sodoma y Gomorra",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "perdicion",
+      "index": 8,
+      "rotulo": "Sodoma y Gomorra",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/zoar",
+      "mapa": "perdicion",
+      "index": 11,
+      "rotulo": "Zoar (?)",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/bela",
+      "mapa": "perdicion",
+      "index": 11,
+      "rotulo": "Zoar (?)",
+      "kind": null,
+      "escena": "18"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "cumplimiento",
+      "index": 3,
+      "rotulo": "CANAÁN",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "cumplimiento",
+      "index": 4,
+      "rotulo": "NÉGUEV",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "cumplimiento",
+      "index": 5,
+      "rotulo": "EGIPTO",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "cumplimiento",
+      "index": 7,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "cumplimiento",
+      "index": 7,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "mapa": "cumplimiento",
+      "index": 8,
+      "rotulo": "Macpela",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/macpela",
+      "mapa": "cumplimiento",
+      "index": 8,
+      "rotulo": "Macpela",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "cumplimiento",
+      "index": 9,
+      "rotulo": "Gerar*",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "cumplimiento",
+      "index": 10,
+      "rotulo": "Beerseba*",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/moriah",
+      "mapa": "cumplimiento",
+      "index": 11,
+      "rotulo": "Moria (?)",
+      "kind": null,
+      "escena": "20"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "familia",
+      "index": 2,
+      "rotulo": "Harán",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/ciudad-de-nacor",
+      "mapa": "familia",
+      "index": 4,
+      "rotulo": "Ciudad de Nacor (?)",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "mapa": "familia",
+      "index": 6,
+      "rotulo": "ALTA MESOPOTAMIA",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "familia",
+      "index": 7,
+      "rotulo": "Sur de Canaán",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "familia",
+      "index": 9,
+      "rotulo": "CANAÁN",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/eufrates",
+      "mapa": "familia",
+      "index": 13,
+      "rotulo": "Éufrates",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/hidekel",
+      "mapa": "familia",
+      "index": 14,
+      "rotulo": "Tigris",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/tigris",
+      "mapa": "familia",
+      "index": 14,
+      "rotulo": "Tigris",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/jordan",
+      "mapa": "familia",
+      "index": 15,
+      "rotulo": "Jordán",
+      "kind": null,
+      "escena": "24"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "p6-17-3",
+      "index": 0,
+      "rotulo": "Gerar",
+      "kind": null,
+      "escena": "25-19"
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "mapa": "p6-17-3",
+      "index": 1,
+      "rotulo": "Rehobot (pozo)",
+      "kind": null,
+      "escena": "25-19"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "p6-17-3",
+      "index": 2,
+      "rotulo": "Beerseba",
+      "kind": null,
+      "escena": "25-19"
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "mapa": "p6-17-3",
+      "index": 3,
+      "rotulo": "Seba (pozo)",
+      "kind": null,
+      "escena": "25-19"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "p6-19-1",
+      "index": 0,
+      "rotulo": "Beerseba",
+      "kind": null,
+      "escena": "27-41"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "p6-19-1",
+      "index": 1,
+      "rotulo": "Betel",
+      "kind": null,
+      "escena": "27-41"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "p6-19-1",
+      "index": 2,
+      "rotulo": "Harán",
+      "kind": null,
+      "escena": "27-41"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "p6-22-1",
+      "index": 0,
+      "rotulo": "Harán",
+      "kind": null,
+      "escena": "30-25"
+    },
+    {
+      "id": "lugares/galaad",
+      "mapa": "p6-22-1",
+      "index": 1,
+      "rotulo": "Galaad",
+      "kind": null,
+      "escena": "30-25"
+    },
+    {
+      "id": "lugares/mahanaim",
+      "mapa": "p6-23-1",
+      "index": 0,
+      "rotulo": "Mahanaim",
+      "kind": null,
+      "escena": "32"
+    },
+    {
+      "id": "lugares/jaboc",
+      "mapa": "p6-23-1",
+      "index": 1,
+      "rotulo": "Jaboc",
+      "kind": null,
+      "escena": "32"
+    },
+    {
+      "id": "lugares/peniel",
+      "mapa": "p6-23-1",
+      "index": 2,
+      "rotulo": "Peniel",
+      "kind": null,
+      "escena": "32"
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "mapa": "p6-23-1",
+      "index": 3,
+      "rotulo": "Sucot de Jacob",
+      "kind": null,
+      "escena": "32"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "p6-23-1",
+      "index": 4,
+      "rotulo": "Seir",
+      "kind": null,
+      "escena": "32"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-24-2",
+      "index": 0,
+      "rotulo": "Siquem",
+      "kind": null,
+      "escena": "33-18"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-25-1",
+      "index": 0,
+      "rotulo": "Siquem",
+      "kind": null,
+      "escena": "35"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "p6-25-1",
+      "index": 1,
+      "rotulo": "Betel",
+      "kind": null,
+      "escena": "35"
+    },
+    {
+      "id": "lugares/belen",
+      "mapa": "p6-25-1",
+      "index": 2,
+      "rotulo": "Efrata / Belén",
+      "kind": null,
+      "escena": "35"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "p6-25-1",
+      "index": 3,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "35"
+    },
+    {
+      "id": "lugares/edom",
+      "mapa": "p6-26-1",
+      "index": 0,
+      "rotulo": "Edom",
+      "kind": null,
+      "escena": "36"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "p6-26-1",
+      "index": 1,
+      "rotulo": "Seir",
+      "kind": null,
+      "escena": "36"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "p6-27-2",
+      "index": 0,
+      "rotulo": "Hebrón",
+      "kind": null,
+      "escena": "37"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-27-2",
+      "index": 1,
+      "rotulo": "Siquem",
+      "kind": null,
+      "escena": "37"
+    },
+    {
+      "id": "lugares/dotan",
+      "mapa": "p6-27-2",
+      "index": 2,
+      "rotulo": "Dotán",
+      "kind": null,
+      "escena": "37"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "p6-27-2",
+      "index": 3,
+      "rotulo": "Egipto",
+      "kind": null,
+      "escena": "37"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "p6-30-7",
+      "index": 0,
+      "rotulo": "Canaán",
+      "kind": null,
+      "escena": "41-46"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "p6-30-7",
+      "index": 1,
+      "rotulo": "Egipto",
+      "kind": null,
+      "escena": "41-46"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "p6-31-10",
+      "index": 0,
+      "rotulo": "Canaán",
+      "kind": null,
+      "escena": "45-4"
+    },
+    {
+      "id": "lugares/gosen",
+      "mapa": "p6-31-10",
+      "index": 1,
+      "rotulo": "Gosén",
+      "kind": null,
+      "escena": "45-4"
+    }
+  ],
+  "asociaciones_RL03": [
+    {
+      "id": "lugares/acad",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Acad?"
+    },
+    {
+      "id": "lugares/adma",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Adma? · Zeboim?"
+    },
+    {
+      "id": "lugares/asiria",
+      "mapa": "sem",
+      "escena": "10",
+      "rotulo": "Asur (Asiria)"
+    },
+    {
+      "id": "lugares/astarot-carnaim",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Astarot Karnaim (?)"
+    },
+    {
+      "id": "lugares/babel",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Babel"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Beerseba*"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "p6-17-3",
+      "escena": "25-19",
+      "rotulo": "Beerseba"
+    },
+    {
+      "id": "lugares/beerseba",
+      "mapa": "p6-19-1",
+      "escena": "27-41",
+      "rotulo": "Beerseba"
+    },
+    {
+      "id": "lugares/bela",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Zoar (?)"
+    },
+    {
+      "id": "lugares/belen",
+      "mapa": "p6-25-1",
+      "escena": "35",
+      "rotulo": "Efrata / Belén",
+      "index": 2
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-1",
+      "escena": "12",
+      "rotulo": "Betel"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-2",
+      "escena": "12",
+      "rotulo": "Betel"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "viaje-3",
+      "escena": "12",
+      "rotulo": "Betel"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "p6-19-1",
+      "escena": "27-41",
+      "rotulo": "Betel"
+    },
+    {
+      "id": "lugares/bet-el",
+      "mapa": "p6-25-1",
+      "escena": "35",
+      "rotulo": "Betel"
+    },
+    {
+      "id": "lugares/cades",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Cades"
+    },
+    {
+      "id": "lugares/cades",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "Cades*"
+    },
+    {
+      "id": "lugares/cala",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Cala"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "ur-haran",
+      "escena": "11-10",
+      "rotulo": "Canaán"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "viaje-1",
+      "escena": "12",
+      "rotulo": "Canaán"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "CANAÁN"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "CANAÁN"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "CANAÁN"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "CANAÁN"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Sur de Canaán"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "CANAÁN"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "p6-30-7",
+      "escena": "41-46",
+      "rotulo": "Canaán"
+    },
+    {
+      "id": "lugares/canaan",
+      "mapa": "p6-31-10",
+      "escena": "45-4",
+      "rotulo": "Canaán"
+    },
+    {
+      "id": "lugares/ciudad-de-nacor",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Ciudad de Nacor (?)"
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Macpela"
+    },
+    {
+      "id": "lugares/damasco",
+      "mapa": "guerra-3",
+      "escena": "14",
+      "rotulo": "Damasco"
+    },
+    {
+      "id": "lugares/dan",
+      "mapa": "guerra-3",
+      "escena": "14",
+      "rotulo": "Dan"
+    },
+    {
+      "id": "lugares/dotan",
+      "mapa": "p6-27-2",
+      "escena": "37",
+      "rotulo": "Dotán",
+      "index": 2
+    },
+    {
+      "id": "lugares/edom",
+      "mapa": "p6-26-1",
+      "escena": "36",
+      "rotulo": "Edom",
+      "index": 0
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Mizraim (Egipto)"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "viaje-2",
+      "escena": "12",
+      "rotulo": "Egipto"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "EGIPTO"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "EGIPTO"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "EGIPTO"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "p6-27-2",
+      "escena": "37",
+      "rotulo": "Egipto"
+    },
+    {
+      "id": "lugares/egipto",
+      "mapa": "p6-30-7",
+      "escena": "41-46",
+      "rotulo": "Egipto"
+    },
+    {
+      "id": "lugares/el-paran",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "El-Parán (?)",
+      "index": 5
+    },
+    {
+      "id": "lugares/elam",
+      "mapa": "sem",
+      "escena": "10",
+      "rotulo": "Elam"
+    },
+    {
+      "id": "lugares/elam",
+      "mapa": "guerra-1",
+      "escena": "14",
+      "rotulo": "Elam"
+    },
+    {
+      "id": "lugares/elasar",
+      "mapa": "guerra-1",
+      "escena": "14",
+      "rotulo": "Elasar (?)"
+    },
+    {
+      "id": "lugares/en-mispat",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Cades"
+    },
+    {
+      "id": "lugares/en-mispat",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "Cades*"
+    },
+    {
+      "id": "lugares/erec",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Erec"
+    },
+    {
+      "id": "lugares/eufrates",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "Éufrates"
+    },
+    {
+      "id": "lugares/eufrates",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Éufrates"
+    },
+    {
+      "id": "lugares/galaad",
+      "mapa": "p6-22-1",
+      "escena": "30-25",
+      "rotulo": "Galaad",
+      "index": 1
+    },
+    {
+      "id": "lugares/gaza",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Gaza"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Gerar?"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Gerar*"
+    },
+    {
+      "id": "lugares/gerar",
+      "mapa": "p6-17-3",
+      "escena": "25-19",
+      "rotulo": "Gerar"
+    },
+    {
+      "id": "lugares/goim",
+      "mapa": "guerra-1",
+      "escena": "14",
+      "rotulo": "Goim (?)"
+    },
+    {
+      "id": "lugares/gomorra",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Sodoma? · Gomorra?"
+    },
+    {
+      "id": "lugares/gomorra",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Sodoma y Gomorra"
+    },
+    {
+      "id": "lugares/gosen",
+      "mapa": "p6-31-10",
+      "escena": "45-4",
+      "rotulo": "Gosén",
+      "index": 1
+    },
+    {
+      "id": "lugares/ham",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Ham (?)"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "ur-haran",
+      "escena": "11-10",
+      "rotulo": "Harán"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "viaje-1",
+      "escena": "12",
+      "rotulo": "Harán"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Harán"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "p6-19-1",
+      "escena": "27-41",
+      "rotulo": "Harán"
+    },
+    {
+      "id": "lugares/haran",
+      "mapa": "p6-22-1",
+      "escena": "30-25",
+      "rotulo": "Harán"
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Hazezon-tamar (?)"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "viaje-3",
+      "escena": "12",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "guerra-3",
+      "escena": "14",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "p6-25-1",
+      "escena": "35",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hebron",
+      "mapa": "p6-27-2",
+      "escena": "37",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/hoba",
+      "mapa": "guerra-3",
+      "escena": "14",
+      "rotulo": "Hoba (?)"
+    },
+    {
+      "id": "lugares/jaboc",
+      "mapa": "p6-23-1",
+      "escena": "32",
+      "rotulo": "Jaboc",
+      "index": 1
+    },
+    {
+      "id": "lugares/jordan",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Jordán"
+    },
+    {
+      "id": "lugares/jordan",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Jordán"
+    },
+    {
+      "id": "lugares/lasa",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Lasa?"
+    },
+    {
+      "id": "lugares/macpela",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Macpela"
+    },
+    {
+      "id": "lugares/mahanaim",
+      "mapa": "p6-23-1",
+      "escena": "32",
+      "rotulo": "Mahanaim",
+      "index": 0
+    },
+    {
+      "id": "lugares/mamre",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Mamre"
+    },
+    {
+      "id": "lugares/mar-salado",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "Mar Muerto"
+    },
+    {
+      "id": "lugares/mar-salado",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Mar Muerto"
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "MESOPOTAMIA"
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "ALTA MESOPOTAMIA"
+    },
+    {
+      "id": "lugares/montes-de-ararat",
+      "mapa": "ararat",
+      "escena": "6",
+      "rotulo": "Ararat / Urartu",
+      "index": 12
+    },
+    {
+      "id": "lugares/moriah",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Moria (?)"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "viaje-1",
+      "escena": "12",
+      "rotulo": "Neguev"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "viaje-2",
+      "escena": "12",
+      "rotulo": "Neguev"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "NÉGUEV"
+    },
+    {
+      "id": "lugares/neguev",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "NÉGUEV"
+    },
+    {
+      "id": "lugares/ninive",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Nínive"
+    },
+    {
+      "id": "lugares/peniel",
+      "mapa": "p6-23-1",
+      "escena": "32",
+      "rotulo": "Peniel",
+      "index": 2
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "viaje-3",
+      "escena": "12",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "guerra-3",
+      "escena": "14",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "promesas",
+      "escena": "15",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "mapa": "cumplimiento",
+      "escena": "20",
+      "rotulo": "Hebrón"
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "mapa": "p6-17-3",
+      "escena": "25-19",
+      "rotulo": "Rehobot (pozo)",
+      "index": 1
+    },
+    {
+      "id": "lugares/save",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Save Quiriataim (?)"
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Save Quiriataim (?)"
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "mapa": "p6-17-3",
+      "escena": "25-19",
+      "rotulo": "Seba (pozo)",
+      "index": 3
+    },
+    {
+      "id": "lugares/sefar",
+      "mapa": "sem",
+      "escena": "10",
+      "rotulo": "Séfar?"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Seir"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "p6-23-1",
+      "escena": "32",
+      "rotulo": "Seir"
+    },
+    {
+      "id": "lugares/seir",
+      "mapa": "p6-26-1",
+      "escena": "36",
+      "rotulo": "Seir"
+    },
+    {
+      "id": "lugares/sidim",
+      "mapa": "guerra-2",
+      "escena": "14",
+      "rotulo": "Sidim (aprox.)"
+    },
+    {
+      "id": "lugares/sidon",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Sidón"
+    },
+    {
+      "id": "lugares/sinar",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Sinar"
+    },
+    {
+      "id": "lugares/sinar",
+      "mapa": "guerra-1",
+      "escena": "14",
+      "rotulo": "Sinar"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "viaje-1",
+      "escena": "12",
+      "rotulo": "Siquem"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "viaje-2",
+      "escena": "12",
+      "rotulo": "Siquem"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-24-2",
+      "escena": "33-18",
+      "rotulo": "Siquem"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-25-1",
+      "escena": "35",
+      "rotulo": "Siquem"
+    },
+    {
+      "id": "lugares/siquem",
+      "mapa": "p6-27-2",
+      "escena": "37",
+      "rotulo": "Siquem"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Sodoma? · Gomorra?"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "viaje-3",
+      "escena": "12",
+      "rotulo": "Sodoma (zona discutida)"
+    },
+    {
+      "id": "lugares/sodoma",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Sodoma y Gomorra"
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "mapa": "p6-23-1",
+      "escena": "32",
+      "rotulo": "Sucot de Jacob",
+      "index": 3
+    },
+    {
+      "id": "lugares/shur",
+      "mapa": "legado",
+      "escena": "16",
+      "rotulo": "SUR"
+    },
+    {
+      "id": "lugares/hidekel",
+      "mapa": "familia",
+      "escena": "24",
+      "rotulo": "Tigris"
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "mapa": "ur-haran",
+      "escena": "11-10",
+      "rotulo": "Ur"
+    },
+    {
+      "id": "lugares/zeboim",
+      "mapa": "cam",
+      "escena": "10",
+      "rotulo": "Adma? · Zeboim?"
+    },
+    {
+      "id": "lugares/zoar",
+      "mapa": "perdicion",
+      "escena": "18",
+      "rotulo": "Zoar (?)"
+    }
+  ],
+  "discrepancias": {
+    "solo_RL03": [],
+    "solo_catalogo": [
+      {
+        "id": "lugares/tigris",
+        "mapa": "familia",
+        "index": 14,
+        "rotulo": "Tigris",
+        "kind": null,
+        "escena": "24"
+      }
+    ]
+  },
+  "contextos": [
+    {
+      "mapa": "viaje-1",
+      "id": "lugares/encina-de-more",
+      "label": "Encina de More",
+      "texto": "En las inmediaciones de Siquem (Gn 12:6); no se conoce la ubicación del árbol. No se resalta un punto propio."
+    }
+  ],
+  "cartografia_detalle": {
+    "marcadores": [
+      {
+        "id": "lugares/abel-mizraim",
+        "rotulo": "Abel-mizraim (Atad)",
+        "estado": "hipotetico",
+        "posicion_svg": "translate(460.53,486.90)"
+      },
+      {
+        "id": "lugares/adulam",
+        "rotulo": "Adulam",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(440.07,493.93)"
+      },
+      {
+        "id": "lugares/alon-bacut",
+        "rotulo": "Alón-bacut",
+        "estado": "referencia_regional",
+        "posicion_svg": "translate(449.56,482.98)"
+      },
+      {
+        "id": "lugares/belen",
+        "rotulo": "Belén (Efrata)",
+        "estado": "referencia_compartida",
+        "posicion_svg": "translate(447.82,491.88)"
+      },
+      {
+        "id": "lugares/bosra",
+        "rotulo": "Bosra",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(464.20,530.47)"
+      },
+      {
+        "id": "lugares/dotan",
+        "rotulo": "Dotán",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(449.50,463.54)"
+      },
+      {
+        "id": "lugares/galaad",
+        "rotulo": "Galaad (región)",
+        "estado": "referencia_regional",
+        "posicion_svg": "translate(471.08,475.26)"
+      },
+      {
+        "id": "lugares/gosen",
+        "rotulo": "Gosén",
+        "estado": "referencia_regional",
+        "posicion_svg": "translate(318.40,538.00)"
+      },
+      {
+        "id": "lugares/mahanaim",
+        "rotulo": "Mahanaim",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(467.47,472.57)"
+      },
+      {
+        "id": "lugares/migdal-eder",
+        "rotulo": "Migdal-eder",
+        "estado": "hipotetico",
+        "posicion_svg": "translate(449.19,491.70)"
+      },
+      {
+        "id": "lugares/on",
+        "rotulo": "On",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(292.30,554.83)"
+      },
+      {
+        "id": "lugares/padan-aram",
+        "rotulo": "Padán-aram",
+        "estado": "referencia_regional",
+        "posicion_svg": "translate(601.00,285.17)"
+      },
+      {
+        "id": "lugares/peniel",
+        "rotulo": "Peniel",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(467.68,472.52)"
+      },
+      {
+        "id": "lugares/quezib",
+        "rotulo": "Quezib",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(440.14,492.39)"
+      },
+      {
+        "id": "lugares/rameses",
+        "rotulo": "Ramesés",
+        "estado": "referencia_regional",
+        "posicion_svg": "translate(313.52,527.86)"
+      },
+      {
+        "id": "lugares/rehobot-pozo",
+        "rotulo": "Rehobot (pozo)",
+        "estado": "hipotetico",
+        "posicion_svg": "translate(429.55,508.72)"
+      },
+      {
+        "id": "lugares/rehobot-del-rio",
+        "rotulo": "Rehobot junto al Río",
+        "estado": "hipotetico",
+        "posicion_svg": "translate(464.44,522.67)"
+      },
+      {
+        "id": "lugares/seba-pozo",
+        "rotulo": "Seba (pozo)",
+        "estado": "referencia_compartida",
+        "posicion_svg": "translate(433.62,510.20)"
+      },
+      {
+        "id": "lugares/sucot-jacob",
+        "rotulo": "Sucot (de Jacob)",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(464.85,472.14)"
+      },
+      {
+        "id": "lugares/timnat",
+        "rotulo": "Timnat",
+        "estado": "identificacion_propuesta",
+        "posicion_svg": "translate(441.96,492.24)"
+      },
+      {
+        "id": "lugares/edom",
+        "rotulo": "Edom (región)",
+        "estado": "Referencia regional; sin fronteras ni ubicación puntual",
+        "posicion_svg": "translate(464.00,538.00)"
+      },
+      {
+        "id": "tribus/aser",
+        "rotulo": "Aser · Galilea occidental",
+        "estado": "Jos 19:24–31",
+        "posicion_svg": "translate(447.60,441.60)"
+      },
+      {
+        "id": "tribus/benjamin",
+        "rotulo": "Montañas de Benjamín",
+        "estado": "Jos 18:11–28",
+        "posicion_svg": "translate(450.00,482.40)"
+      },
+      {
+        "id": "tribus/dan",
+        "rotulo": "Dan · asignación occidental",
+        "estado": "Jos 19:40–48; Jue 18",
+        "posicion_svg": "translate(439.20,488.00)"
+      },
+      {
+        "id": "tribus/dan",
+        "rotulo": "Dan · asentamiento posterior",
+        "estado": "Jos 19:40–48; Jue 18",
+        "posicion_svg": "translate(466.00,430.00)"
+      },
+      {
+        "id": "tribus/edomitas",
+        "rotulo": "Edomitas · Seir / Edom",
+        "estado": "Gn 36:8–9; MacDonald (2000), pp. 187–191",
+        "posicion_svg": "translate(464.00,538.00)"
+      },
+      {
+        "id": "tribus/efrain",
+        "rotulo": "Efraín · Montañas centrales",
+        "estado": "Jos 16:1–10",
+        "posicion_svg": "translate(447.60,476.00)"
+      },
+      {
+        "id": "tribus/gad",
+        "rotulo": "Gad · Galaad central",
+        "estado": "Jos 13:24–28",
+        "posicion_svg": "translate(470.80,473.60)"
+      },
+      {
+        "id": "tribus/isacar",
+        "rotulo": "Isacar · Valle de Jezreel",
+        "estado": "Jos 19:17–23",
+        "posicion_svg": "translate(452.00,456.40)"
+      },
+      {
+        "id": "tribus/ismaelitas",
+        "rotulo": "Ismaelitas · Norte de Arabia · referencia difusa",
+        "estado": "Gn 25:12–18; Gn 37:25–28; Eph‘al (1982); Hoyland (2001)",
+        "posicion_svg": "translate(568.00,560.00)"
+      },
+      {
+        "id": "tribus/israelitas",
+        "rotulo": "Israelitas · Gosén · relato de Génesis",
+        "estado": "Gn 47:27; Jos 13–19; Faust (2006)",
+        "posicion_svg": "translate(318.40,538.00)"
+      },
+      {
+        "id": "tribus/israelitas",
+        "rotulo": "Israelitas · Canaán · tradiciones posteriores",
+        "estado": "Gn 47:27; Jos 13–19; Faust (2006)",
+        "posicion_svg": "translate(454.00,474.40)"
+      },
+      {
+        "id": "tribus/juda",
+        "rotulo": "Judá · Montañas meridionales",
+        "estado": "Jos 15",
+        "posicion_svg": "translate(444.80,502.00)"
+      },
+      {
+        "id": "tribus/madianitas",
+        "rotulo": "Madianitas · Noroeste de Arabia · referencia difusa",
+        "estado": "Gn 25:2; Gn 37:28; Sawyer &amp; Clines (1983)",
+        "posicion_svg": "translate(460.00,610.00)"
+      },
+      {
+        "id": "tribus/manases",
+        "rotulo": "Manasés occidental",
+        "estado": "Jos 13:29–31; Jos 17",
+        "posicion_svg": "translate(450.40,466.00)"
+      },
+      {
+        "id": "tribus/manases",
+        "rotulo": "Manasés oriental",
+        "estado": "Jos 13:29–31; Jos 17",
+        "posicion_svg": "translate(476.00,450.00)"
+      },
+      {
+        "id": "tribus/neftali",
+        "rotulo": "Neftalí · Galilea oriental",
+        "estado": "Jos 19:32–39",
+        "posicion_svg": "translate(460.00,440.80)"
+      },
+      {
+        "id": "tribus/ruben",
+        "rotulo": "Rubén · Meseta de Medeba",
+        "estado": "Jos 13:15–23",
+        "posicion_svg": "translate(470.80,498.00)"
+      },
+      {
+        "id": "tribus/simeon",
+        "rotulo": "Simeón · Entorno de Beerseba",
+        "estado": "Jos 19:1–9",
+        "posicion_svg": "translate(431.60,512.00)"
+      },
+      {
+        "id": "tribus/zabulon",
+        "rotulo": "Zabulón · Baja Galilea",
+        "estado": "Jos 19:10–16",
+        "posicion_svg": "translate(451.60,450.80)"
+      }
+    ],
+    "filas": [
+      {
+        "id": "lugares/abel-mizraim",
+        "titulo": "Abel-mizraim (Atad)",
+        "estado": "hipotetico"
+      },
+      {
+        "id": "lugares/adulam",
+        "titulo": "Adulam",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/alon-bacut",
+        "titulo": "Alón-bacut",
+        "estado": "referencia_regional"
+      },
+      {
+        "id": "lugares/avit",
+        "titulo": "Avit",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/belen",
+        "titulo": "Belén (Efrata)",
+        "estado": "referencia_compartida"
+      },
+      {
+        "id": "lugares/bosra",
+        "titulo": "Bosra",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/dinaba",
+        "titulo": "Dinaba",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/dotan",
+        "titulo": "Dotán",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/edom",
+        "titulo": "Edom (territorio)",
+        "estado": "rotulo_regional_propuesto"
+      },
+      {
+        "id": "lugares/enaim",
+        "titulo": "Enaim",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/esec",
+        "titulo": "Esec (pozo)",
+        "estado": "sin_marcador"
+      },
+      {
+        "id": "lugares/galaad",
+        "titulo": "Galaad (región)",
+        "estado": "referencia_regional"
+      },
+      {
+        "id": "lugares/gosen",
+        "titulo": "Gosén",
+        "estado": "referencia_regional"
+      },
+      {
+        "id": "lugares/jaboc",
+        "titulo": "Jaboc",
+        "estado": "curso_fluvial_moderno_propuesto"
+      },
+      {
+        "id": "lugares/pacto-jacob-laban",
+        "titulo": "Lugar del pacto Jacob–Labán",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/mahanaim",
+        "titulo": "Mahanaim",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/masreca",
+        "titulo": "Masreca",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/migdal-eder",
+        "titulo": "Migdal-eder",
+        "estado": "hipotetico"
+      },
+      {
+        "id": "lugares/nilo",
+        "titulo": "Nilo",
+        "estado": "curso_fluvial_moderno_propuesto"
+      },
+      {
+        "id": "lugares/on",
+        "titulo": "On",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/padan-aram",
+        "titulo": "Padán-aram",
+        "estado": "referencia_regional"
+      },
+      {
+        "id": "lugares/pau",
+        "titulo": "Pau",
+        "estado": "sin_marcador_propuesto"
+      },
+      {
+        "id": "lugares/peniel",
+        "titulo": "Peniel",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/quezib",
+        "titulo": "Quezib",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/rameses",
+        "titulo": "Ramesés",
+        "estado": "referencia_regional"
+      },
+      {
+        "id": "lugares/rehobot-pozo",
+        "titulo": "Rehobot (pozo)",
+        "estado": "hipotetico"
+      },
+      {
+        "id": "lugares/rehobot-del-rio",
+        "titulo": "Rehobot junto al Río",
+        "estado": "hipotetico"
+      },
+      {
+        "id": "lugares/seba-pozo",
+        "titulo": "Seba (pozo)",
+        "estado": "referencia_compartida"
+      },
+      {
+        "id": "lugares/sitna",
+        "titulo": "Sitna (pozo)",
+        "estado": "sin_marcador"
+      },
+      {
+        "id": "lugares/sucot-jacob",
+        "titulo": "Sucot (de Jacob)",
+        "estado": "identificacion_propuesta"
+      },
+      {
+        "id": "lugares/timnat",
+        "titulo": "Timnat",
+        "estado": "identificacion_propuesta"
+      }
+    ],
+    "advertencia": "posiciones SVG, no coordenadas geográficas verificadas"
+  },
+  "fichas": [
+    {
+      "id": "lugares/abel-mizraim",
+      "titulo": "Abel-mizraim (Atad)",
+      "tipo": "paraje_hito",
+      "principal": "lugares/abel-mizraim",
+      "familia": "RL-03i",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/abel-mizraim",
+        "titulo": "Abel-mizraim (Atad)",
+        "estado": "hipotetico"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Abel-mizraim (Atad)",
+          "estado": "hipotetico",
+          "posicion_svg": "translate(460.53,486.90)"
+        }
+      ],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias."
+    },
+    {
+      "id": "lugares/acad",
+      "titulo": "Acad",
+      "tipo": "asentamiento",
+      "principal": "lugares/acad",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Acad?"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Sin punto confirmado; preservar decisión cartográfica RL-04. No identificar Nimrod con Sargón o Naram-Sin. George: extracto indexado, ficha bibliográfica completa pendiente."
+    },
+    {
+      "id": "lugares/adma",
+      "titulo": "Adma",
+      "tipo": "asentamiento",
+      "principal": "lugares/adma",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No distribuir los yacimientos del Ghor entre las cinco ciudades como equivalencias demostradas. RL-04 revisar marcador compartido Adma/Zeboim."
+    },
+    {
+      "id": "lugares/adulam",
+      "titulo": "Adulam",
+      "tipo": "asentamiento",
+      "principal": "lugares/adulam",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/adulam",
+        "titulo": "Adulam",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Adulam",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(440.07,493.93)"
+        }
+      ],
+      "reservas": "La identificación de la cueva concreta queda fuera de esta ficha. HALOT consultado solo mediante extracto indexado y cita heredada, verificación RL-05."
+    },
+    {
+      "id": "lugares/alon-bacut",
+      "titulo": "Alón-bacut",
+      "tipo": "paraje_hito",
+      "principal": "lugares/alon-bacut",
+      "familia": "RL-03f",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/alon-bacut",
+        "titulo": "Alón-bacut",
+        "estado": "referencia_regional"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Alón-bacut",
+          "estado": "referencia_regional",
+          "posicion_svg": "translate(449.56,482.98)"
+        }
+      ],
+      "reservas": "No equiparar la nodriza anónima con Débora de forma categórica. Sin mapa propio; no confundir enlace a cartografía P5 con asociación."
+    },
+    {
+      "id": "lugares/asiria",
+      "titulo": "Asiria",
+      "tipo": "territorio_region",
+      "principal": "lugares/asiria",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Asur (Asiria)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Preservar lectura BES Gn 10:11; Gn 25:18: BES omite referencia asiria del MT, registrar cotejo futuro RL-05 sin añadir mención. Gn 10:22 es antropónimo. Revisar marcador Sem como región, no punto seguro de ciudad. No trasladar origen del Estado al tercer milenio. No tratar BDB hipótesis como etimología demostrada."
+    },
+    {
+      "id": "lugares/astarot-carnaim",
+      "titulo": "Astarot Karnaim",
+      "tipo": "asentamiento",
+      "principal": "lugares/astarot-carnaim",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Astarot Karnaim (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05: verificar distinción y candidatos en literatura geográfica especializada."
+    },
+    {
+      "id": "lugares/avit",
+      "titulo": "Avit",
+      "tipo": "asentamiento",
+      "principal": "lugares/avit",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/avit",
+        "titulo": "Avit",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "Jericke no documenta arqueología en Khirbet el-Jitte; no fijar coordenadas. RL-05 cotejar Abel y Gesenius originales."
+    },
+    {
+      "id": "lugares/babel",
+      "titulo": "Babel",
+      "tipo": "asentamiento",
+      "principal": "lugares/babel",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Babel"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mantener nombre Babel (BES) y relación Torre de Babel. No atribuir fundación a Marduk ni afirmar derivación histórica desde bālal. No añadir variante de buscador sin decisión; Babilonia se menciona como equivalente histórico. Referencias posteriores no son nuevas menciones BES."
+    },
+    {
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "titulo": "Beer-lahai-roi",
+      "tipo": "pozo",
+      "principal": "lugares/pozo-del-viviente-que-me-ve",
+      "familia": "RL-03h",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No afirmar que Agar nombró personalmente la fuente ni que Ismael nació junto a ella. Evitar identificación arqueológica del pozo."
+    },
+    {
+      "id": "lugares/beerseba",
+      "titulo": "Beerseba",
+      "tipo": "asentamiento",
+      "principal": "lugares/beerseba",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Beerseba*"
+        },
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Beerseba"
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Beerseba"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No identificar pozos del tell o de la ciudad moderna con Abraham, Agar o Isaac. Candidatos RL-04: pozo, sistema hidráulico, altar de cuatro cuernos; licencia y pies pendientes."
+    },
+    {
+      "id": "lugares/bela",
+      "titulo": "Bela",
+      "tipo": "remision_identidad",
+      "principal": "lugares/zoar",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Distinguir topónimo de los antropónimos homónimos; desarrollar etimología, si procede, en Zoar."
+    },
+    {
+      "id": "lugares/belen",
+      "titulo": "Belén (Efrata)",
+      "tipo": "asentamiento",
+      "principal": "lugares/belen",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Efrata / Belén",
+          "index": 2
+        }
+      ],
+      "detalle": {
+        "id": "lugares/belen",
+        "titulo": "Belén (Efrata)",
+        "estado": "referencia_compartida"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Belén (Efrata)",
+          "estado": "referencia_compartida",
+          "posicion_svg": "translate(447.82,491.88)"
+        }
+      ],
+      "reservas": "No inferir parto o sepultura dentro de la ciudad. Mantener título y variantes aprobados. Se retira provisionalmente la hipótesis Laḫmu de texto público, sin eliminar bibliografía heredada (Fitzmyer 1981 y Heider 1999) del expediente de RL-05; no verificada en fuente primaria. No incorporar población moderna variable. No confundir Belén de Judá con homónima de Jos 19:15. Ampliación aprobada el 2026-12-15. Urbanización fortificada y función económica según interpretación de Nigro; carácter agroganadero romano temprano es inferencia, no censo ni constatación arqueológica directa. La lectura y la función fiscal de la bula se cotejarán con el artículo íntegro en RL-05."
+    },
+    {
+      "id": "lugares/bered",
+      "titulo": "Bered",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/bered",
+      "familia": "RL-03h",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No adoptar Jebel Umm el-Bared como sitio confirmado."
+    },
+    {
+      "id": "lugares/bet-el",
+      "titulo": "Betel",
+      "tipo": "asentamiento",
+      "principal": "lugares/bet-el",
+      "familia": "RL-03f",
+      "mapas": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Betel"
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Betel"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mantener inventario RL-02; en Gn 12:8 y 13:3 Betel es referencia al campamento situado entre Betel y Hai, no escenario urbano. Las referencias posteriores se cotejan definitivamente RL-05."
+    },
+    {
+      "id": "lugares/bosra",
+      "titulo": "Bosra",
+      "tipo": "asentamiento",
+      "principal": "lugares/bosra",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/bosra",
+        "titulo": "Bosra",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Bosra",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(464.20,530.47)"
+        }
+      ],
+      "reservas": "RL-04 evaluar mapa y planta de Busayra, verificar licencias; RL-05 cotejar informe completo y homónimos."
+    },
+    {
+      "id": "lugares/cades",
+      "titulo": "Cades",
+      "tipo": "remision_identidad",
+      "principal": "lugares/en-mispat",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No generalizar equivalencia a todos los lugares homónimos de libros posteriores."
+    },
+    {
+      "id": "lugares/cala",
+      "titulo": "Cala",
+      "tipo": "asentamiento",
+      "principal": "lugares/cala",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Cala"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No atribuir al nombre moderno valor probatorio de fundador. No resolver referente de gran ciudad Gn 10:12. Conservar mapa y denominación Cala."
+    },
+    {
+      "id": "lugares/calne",
+      "titulo": "Calne",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/calne",
+      "familia": "RL-03c",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar ficha e ID; no modificar texto BES ni añadir nota sin aprobación. Sin punto cartográfico. Thompson consultado mediante resumen de repertorio; grafía con conjunción se registra internamente como wekullānāh."
+    },
+    {
+      "id": "lugares/canaan",
+      "titulo": "Canaán",
+      "tipo": "territorio_region",
+      "principal": "lugares/canaan",
+      "familia": "RL-03f",
+      "mapas": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Canaán"
+        },
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Canaán"
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Sur de Canaán"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "CANAÁN"
+        },
+        {
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Canaán"
+        },
+        {
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Canaán"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Registrar incidencia de Onomástico sobre inferencia desde maldición. Ficha tribal Cananeo conserva etimología discutida; revisar atribución a Astour en RL-05 (su tesis catalogada es Occidente). No crear un contorno político único en RL-04."
+    },
+    {
+      "id": "lugares/ciudad-de-nacor",
+      "titulo": "Ciudad de Nacor",
+      "tipo": "asentamiento",
+      "principal": "lugares/ciudad-de-nacor",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Ciudad de Nacor (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar ficha independiente, no fijar Harán o Naḫur como identidad; mapa contextual y retirar punto hipotético en RL-04 si necesario. Mantener enlaces Rebeca, Betuel, Nacor, Harán y Mesopotamia. No asumir identidad de Naḫur por nombre personal."
+    },
+    {
+      "id": "lugares/cueva-de-macpela",
+      "titulo": "Cueva de Macpela",
+      "tipo": "remision_especificidad",
+      "principal": "lugares/macpela",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No duplicar historia, arqueología, simbolismo o etimología de Macpela. Las candidatas no equivalen a enlaces nuevos aprobados."
+    },
+    {
+      "id": "lugares/cus",
+      "titulo": "Cus",
+      "tipo": "territorio_region",
+      "principal": "lugares/cus",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No desarrollar la historia del reino de Kush como si perteneciera al referente de Gn 2:13. No crear mención L a partir de Gn 10:6–8."
+    },
+    {
+      "id": "lugares/damasco",
+      "titulo": "Damasco",
+      "tipo": "asentamiento",
+      "principal": "lugares/damasco",
+      "familia": "RL-03e",
+      "mapas": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Damasco"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": [
+        "Pitard y Burns 2019: resumen e índice; no lectura íntegra; Burns 2025 y Ghantous: resumen, no capítulo íntegro.",
+        "Contenson: solo p. 5 y figura visibles; no atribuir a Damasco urbano las fechas de Tell Ramad.",
+        "No se incorpora apartado de Simbolismo independiente: pasajes proféticos tratados en Hechos bíblicos.",
+        "Referencias fuera del corpus BES contrastadas en versiones externas, no son nuevas menciones de Génesis.",
+        "Cartografía, imágenes, identificadores de enlaces, APA final y control técnico quedan en RL-04–06.",
+        "Matriz por párrafo con fuentes; cotejo por proposición fina pendiente para control editorial. No CI, ni cambio en HTML, ni publicación.",
+        "RL-03e.1a aprobada en versión ampliada; restantes tres fichas pendientes. Control de fuentes por proposición fina y acceso completo no concluido: no se considera validación bibliográfica definitiva."
+      ]
+    },
+    {
+      "id": "lugares/dan",
+      "titulo": "Dan",
+      "tipo": "asentamiento",
+      "principal": "lugares/dan",
+      "familia": "RL-03e",
+      "mapas": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Dan"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia. No introducir apelativo puerta de Abraham como prueba; conservar identificación probable para Gn 14, confirmada Dan/Laís histórica. No situar el ataque exactamente en Dan. El pasaje 30:6 es antropónimo."
+    },
+    {
+      "id": "lugares/dinaba",
+      "titulo": "Dinaba",
+      "tipo": "asentamiento",
+      "principal": "lugares/dinaba",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/dinaba",
+        "titulo": "Dinaba",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-04 sin punto confirmado; RL-05 verificar cita heredada Gesenius antes de considerar hipótesis etimológica."
+    },
+    {
+      "id": "lugares/dotan",
+      "titulo": "Dotán",
+      "tipo": "asentamiento",
+      "principal": "lugares/dotan",
+      "familia": "RL-03f",
+      "mapas": [
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Dotán",
+          "index": 2
+        }
+      ],
+      "detalle": {
+        "id": "lugares/dotan",
+        "titulo": "Dotán",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Dotán",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(449.50,463.54)"
+        }
+      ],
+      "reservas": "No equiparar pozo de José a cisterna excavada. Conservar mapa proyectado y bibliografía heredada. Identificación de posibles nombres egipcios discutida; omitida por escasez de evidencia."
+    },
+    {
+      "id": "lugares/eden",
+      "titulo": "Edén",
+      "tipo": "territorio_region",
+      "principal": "lugares/eden",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Preservar lectura BES jardín en Edén al oriente. No resolver historicidad o cosmología como hecho. Gn 13:10 referencia contextual (jardín del Señor), evaluar tipo HOM en RL-05; no crear mención L. El desarrollo de hipótesis fluviales pormenorizadas corresponde al artículo Ríos del Edén."
+    },
+    {
+      "id": "lugares/edom",
+      "titulo": "Edom (territorio)",
+      "tipo": "territorio_region",
+      "principal": "lugares/edom",
+      "familia": "RL-03k",
+      "mapas": [
+        {
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Edom",
+          "index": 0
+        }
+      ],
+      "detalle": {
+        "id": "lugares/edom",
+        "titulo": "Edom (territorio)",
+        "estado": "rotulo_regional_propuesto"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Edom (región)",
+          "estado": "Referencia regional; sin fronteras ni ubicación puntual",
+          "posicion_svg": "translate(464.00,538.00)"
+        }
+      ],
+      "reservas": "RL-04 representar núcleo y expansión cronológica diferenciados, relieve de Sela y minería de Faynan como candidatos; RL-05 comprobar Gn 36:43, fuente original Bartlett y pasajes posteriores."
+    },
+    {
+      "id": "lugares/egipto",
+      "titulo": "Egipto",
+      "tipo": "territorio_region",
+      "principal": "lugares/egipto",
+      "familia": "RL-03l",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Mizraim (Egipto)"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Egipto"
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "EGIPTO"
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Egipto"
+        },
+        {
+          "mapa": "p6-30-7",
+          "escena": "41-46",
+          "rotulo": "Egipto"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No interpretar preservación como validación histórica. Para Éxodo: revisar cronología de Abraham/José/Éxodo (hipótesis no establecidas), alcance territorial, medidas del valle y formulaciones sobre irrigación, hicsos y teología. Mantener el HTML íntegro y no añadir transliteración nueva en este lote; integrar solo requisitos transversales autorizados."
+    },
+    {
+      "id": "lugares/jehova-proveera",
+      "titulo": "El Señor proveerá",
+      "tipo": "paraje_hito",
+      "principal": "lugares/jehova-proveera",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No convertir denominación local en ficha exclusiva de nombres divinos; futura coordinación con artículo de nombres de Dios. Sin geometría propia."
+    },
+    {
+      "id": "lugares/el-paran",
+      "titulo": "El-Parán",
+      "tipo": "paraje_hito",
+      "principal": "lugares/el-paran",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "El-Parán (?)",
+          "index": 5
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Cotejar referencia primaria de Elitzur y traducciones arameas en RL-05. No fijar coordenadas de Elat como identidad."
+    },
+    {
+      "id": "lugares/elam",
+      "titulo": "Elam",
+      "tipo": "territorio_region",
+      "principal": "lugares/elam",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Elam"
+        },
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elam"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Preservar ambos mapas sin frontera fija, asociación Sem contextual y no mención directa. Elam onomástico propone derivación hebrea relacionada con eternidad, no demostrada para topónimo; ficha Tribus coincide con etimología incierta y Elamtu. Registrar para futura revisión del Onomástico, sin editarlo. Quedorlaomer componentes no identidad; no deducir control permanente de todo Canaán ni fechar Gn 14 por Siwe-palar-huppak. No repetir incertidumbre en cuerpo."
+    },
+    {
+      "id": "lugares/elasar",
+      "titulo": "Elasar",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/elasar",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Elasar (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Tipo aprobado referente_o_tipo_discutido (no asumir región por tipo heredado RL02); conservar asociación cartográfica como contexto, RL-04 retirar marcador Elasar (?) si representa punto no sustentado. Mantener hipótesis anatolias/Urartu en matriz académica cerrada, no como identificación principal. Astour referencia candidata, no consultada directamente. No alterar Arioc onomástico."
+    },
+    {
+      "id": "lugares/en-mispat",
+      "titulo": "En-Mispat",
+      "tipo": "paraje_hito",
+      "principal": "lugares/en-mispat",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Cades"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Cades*"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Cades-Barnea probable continuidad geográfica, no equiparar todos los homónimos. No atribuir fortificaciones a Moisés ni a Quedorlaomer. RL-04 valorar oasis y fortificaciones como recursos contextualizados."
+    },
+    {
+      "id": "lugares/enaim",
+      "titulo": "Enaim",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/enaim",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/enaim",
+        "titulo": "Enaim",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "No fusionar con Enam ni crear coordenada. Verificar artículo de Adelman íntegro RL-05."
+    },
+    {
+      "id": "lugares/encina-de-more",
+      "titulo": "Encina de More",
+      "tipo": "paraje_hito",
+      "principal": "lugares/encina-de-more",
+      "familia": "RL-03f",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Dt 11:30 presenta variantes textuales y localización discutida; no afirmar identidad física con otros árboles. Conservar acceso cartográfico contextual RL-02."
+    },
+    {
+      "id": "lugares/enoc",
+      "titulo": "Enoc",
+      "tipo": "asentamiento",
+      "principal": "lugares/enoc",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Primera ciudad mencionada en la secuencia narrativa, no primera ciudad histórica. Mantener separación entre ciudad y antropónimos; sin marcador ni mención Gn 4:18."
+    },
+    {
+      "id": "lugares/erec",
+      "titulo": "Erec",
+      "tipo": "asentamiento",
+      "principal": "lugares/erec",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Erec"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar mapa de Erec. No incorporar cifras de población de Algaze sin cotejo exacto. No presentar origen único universal de la escritura. La asociación léxica de morada no establece una derivación."
+    },
+    {
+      "id": "lugares/esec",
+      "titulo": "Esec (pozo)",
+      "tipo": "pozo",
+      "principal": "lugares/esec",
+      "familia": "RL-03h",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/esec",
+        "titulo": "Esec (pozo)",
+        "estado": "sin_marcador"
+      },
+      "marcadores_detalle": [],
+      "reservas": "No inferir ubicación a partir del orden narrativo."
+    },
+    {
+      "id": "lugares/eufrates",
+      "titulo": "Éufrates",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/eufrates",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Éufrates"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Éufrates"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18. Conservar artículo Ríos del Edén como relación heredada; no adjudicar identificación a Pisón/Gihón. Gn 31:21 y 36:37, término río: candidatos indirectos RL-05, no añadir L/R ahora. Cauce moderno distinto de paleocauces; mantener mapas."
+    },
+    {
+      "id": "lugares/galaad",
+      "titulo": "Galaad (región)",
+      "tipo": "territorio_region",
+      "principal": "lugares/galaad",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Galaad",
+          "index": 1
+        }
+      ],
+      "detalle": {
+        "id": "lugares/galaad",
+        "titulo": "Galaad (región)",
+        "estado": "referencia_regional"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Galaad (región)",
+          "estado": "referencia_regional",
+          "posicion_svg": "translate(471.08,475.26)"
+        }
+      ],
+      "reservas": "RL-04 revisar geometría regional, no punto único; RL-05 cotejar etimología y pasajes."
+    },
+    {
+      "id": "lugares/gaza",
+      "titulo": "Gaza",
+      "tipo": "asentamiento",
+      "principal": "lugares/gaza",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gaza"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "La conservación literal de la introducción en RL-02 era estructural: se propone expresamente sustituir solo el superlativo no acreditado y explicitar el sujeto. No abordar historia contemporánea. Cotejar referencia etimológica RL-05. Ampliación romana propuesta el 2026-12-15: se han consultado directamente el catálogo RPC I, 4894, el pasaje de Josefo en traducción y los extractos editoriales de OCD y Saliou; la cronología de la destrucción asmonea se expresa de modo amplio. No deducir cifras de población ni que la moneda documente por sí sola el volumen comercial. La cronología individual de los puertos queda pendiente de cotejo en RL-05."
+    },
+    {
+      "id": "lugares/gerar",
+      "titulo": "Gerar",
+      "tipo": "asentamiento",
+      "principal": "lugares/gerar",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Gerar?"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Gerar*"
+        },
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Gerar"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No identificar Abimelec de Gn 20 y 26 como una misma persona ni como título dinástico seguro. Koch y Finkelstein consultados mediante extractos; RL-05 cotejar íntegros. RL-04 evaluar tres marcadores. Candidato gráfico: hallazgo de asno con aparejos Tel Haror, claramente contextual."
+    },
+    {
+      "id": "lugares/gihon",
+      "titulo": "Gihón",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/gihon",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No equiparar río del Edén con fuente de Jerusalén; conservar mención única y ausencia de mapa; estudio de propuestas hidrográficas para artículo Ríos del Edén."
+    },
+    {
+      "id": "lugares/goim",
+      "titulo": "Goim",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/goim",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Goim (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales. Sin Historia y arqueología autónoma ni Simbolismo. Cotejada ficha Tidal: no modificarla. Mantener el mapa heredado con reserva; proponer retirada del marcador Goim (?) en RL-04, no adscribir a Tribus."
+    },
+    {
+      "id": "lugares/gomorra",
+      "titulo": "Gomorra",
+      "tipo": "asentamiento",
+      "principal": "lugares/gomorra",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No equiparar destrucciones ni fijar fecha patriarcal mediante el sitio. Remitir hipótesis geológicas al contexto de Sidim y Sodoma. RL-04 valorar ilustración de Numayra solo con pie condicional."
+    },
+    {
+      "id": "lugares/gosen",
+      "titulo": "Gosén",
+      "tipo": "territorio_region",
+      "principal": "lugares/gosen",
+      "familia": "RL-03l",
+      "mapas": [
+        {
+          "mapa": "p6-31-10",
+          "escena": "45-4",
+          "rotulo": "Gosén",
+          "index": 1
+        }
+      ],
+      "detalle": {
+        "id": "lugares/gosen",
+        "titulo": "Gosén",
+        "estado": "referencia_regional"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Gosén",
+          "estado": "referencia_regional",
+          "posicion_svg": "translate(318.40,538.00)"
+        }
+      ],
+      "reservas": "RL-04 representar región de límites inciertos; RL-05 cotejar LXX y propuesta Geschem, referencias posteriores y bibliografía original."
+    },
+    {
+      "id": "lugares/hai",
+      "titulo": "Hai",
+      "tipo": "asentamiento",
+      "principal": "lugares/hai",
+      "familia": "RL-03f",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No usar ausencia del Bronce Reciente como datación automática de Génesis ni equiparar ciudad excavada con episodio de Josué. Evaluar mapa contextual y marcador con reserva en RL-04."
+    },
+    {
+      "id": "lugares/ham",
+      "titulo": "Ham",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/ham",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Ham (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05: verificar candidato Tell Ham en publicación arqueológica primaria; no fijar coordenadas."
+    },
+    {
+      "id": "lugares/haran",
+      "titulo": "Harán",
+      "tipo": "asentamiento",
+      "principal": "lugares/haran",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Harán"
+        },
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Harán"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Harán"
+        },
+        {
+          "mapa": "p6-19-1",
+          "escena": "27-41",
+          "rotulo": "Harán"
+        },
+        {
+          "mapa": "p6-22-1",
+          "escena": "30-25",
+          "rotulo": "Harán"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No igualar Harán con ciudad de Nacor como hecho. Conservar cinco asociaciones cartográficas; evitar repetir geografía y culto en introducción y ubicación. Cotejado Onomástico Harán; conservar diferencia de grafía y no reabrir ficha personal."
+    },
+    {
+      "id": "lugares/havila",
+      "titulo": "Havila",
+      "tipo": "territorio_region",
+      "principal": "lugares/havila",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mantener una ficha con dos contextos, no fusionar personajes ni declarar identidad territorial; productos según BES y fichas HOM; no convertir recursos en pruebas de localización."
+    },
+    {
+      "id": "lugares/hazezontamar",
+      "titulo": "Hazezon-tamar",
+      "tipo": "asentamiento",
+      "principal": "lugares/hazezontamar",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Hazezon-tamar (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias."
+    },
+    {
+      "id": "lugares/hebron",
+      "titulo": "Hebrón",
+      "tipo": "asentamiento",
+      "principal": "lugares/hebron",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Hebrón"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No trasladar la importancia del Bronce Medio o del Hierro II a todas las épocas. No atribuir una función exacta a los sellos lmlk ni identificar edificios con personajes. Candidatos gráficos RL-04: muralla, tablilla CDLI P567407, sello lmlk con nombre Hebrón; licencia y pies pendientes."
+    },
+    {
+      "id": "lugares/hoba",
+      "titulo": "Hoba",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/hoba",
+      "familia": "RL-03e",
+      "mapas": [
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hoba (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización. Sin Historia y arqueología ni Simbolismo autónomos. No identificar Helbón como hecho ni inferir función estratégica de la etimología. Retirar marcador Hoba (?) en RL-04 si se aprueba; preservar mapa contextual. No reconstruir itinerario ni localizar ataque o rescate."
+    },
+    {
+      "id": "lugares/jaboc",
+      "titulo": "Jaboc",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/jaboc",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Jaboc",
+          "index": 1
+        }
+      ],
+      "detalle": {
+        "id": "lugares/jaboc",
+        "titulo": "Jaboc",
+        "estado": "curso_fluvial_moderno_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-04 distinguir curso seguro y vado desconocido; RL-05 cotejar hidrología y léxico."
+    },
+    {
+      "id": "lugares/jordan",
+      "titulo": "Jordán",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/jordan",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Jordán"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Jordán"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04: mapa hidrológico y fotografía bautismal, verificar licencia; RL-05: fuentes específicas de cauce y cotejo de pasajes."
+    },
+    {
+      "id": "lugares/lasa",
+      "titulo": "Lasa",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/lasa",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Lasa?"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias."
+    },
+    {
+      "id": "lugares/pacto-jacob-laban",
+      "titulo": "Lugar del pacto Jacob–Labán",
+      "tipo": "paraje_hito",
+      "principal": "lugares/pacto-jacob-laban",
+      "familia": "RL-03j",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/pacto-jacob-laban",
+        "titulo": "Lugar del pacto Jacob–Labán",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-05 cotejar formas aramea y hebrea; evitar duplicar retorno de región o de Objetos."
+    },
+    {
+      "id": "lugares/macpela",
+      "titulo": "Macpela",
+      "tipo": "paraje_hito",
+      "principal": "lugares/macpela",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Macpela"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No afirmar identificación arqueológica de restos humanos ni que el nombre describa dos cámaras constatadas. Candidato gráfico RL-04: recinto tradicional; verificar licencia. No duplicar ficha de Cueva de Macpela."
+    },
+    {
+      "id": "lugares/mahanaim",
+      "titulo": "Mahanaim",
+      "tipo": "paraje_hito",
+      "principal": "lugares/mahanaim",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Mahanaim",
+          "index": 0
+        }
+      ],
+      "detalle": {
+        "id": "lugares/mahanaim",
+        "titulo": "Mahanaim",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Mahanaim",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(467.47,472.57)"
+        }
+      ],
+      "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado."
+    },
+    {
+      "id": "lugares/mamre",
+      "titulo": "Mamre",
+      "tipo": "paraje_hito",
+      "principal": "lugares/mamre",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mamre"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No afirmar que el campamento fuera santuario arbóreo ni identificar árbol conservado con árboles de Génesis. Gn 14:13 y 14:24 conservan prioridad antroponímica. RL-04 evaluar marcador heredado; no añadir coordenada autónoma."
+    },
+    {
+      "id": "lugares/mar-salado",
+      "titulo": "Mar Salado",
+      "tipo": "masa_agua",
+      "principal": "lugares/mar-salado",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Mar Muerto"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Mar Muerto"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias."
+    },
+    {
+      "id": "lugares/masreca",
+      "titulo": "Masreca",
+      "tipo": "asentamiento",
+      "principal": "lugares/masreca",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/masreca",
+        "titulo": "Masreca",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-05 cotejar Jobling 1981/1983, Abel y léxico original. RL-04 no fijar punto sin evaluación."
+    },
+    {
+      "id": "lugares/mesa",
+      "titulo": "Mesa",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/mesa",
+      "familia": "RL-03m",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04 conservar ausencia de marcador propio; revisar contexto compartido con Sefar. RL-05 cotejar fuentes antiguas y obras citadas por Jericke; no equiparar Masa (persona) con Mesa (lugar)."
+    },
+    {
+      "id": "lugares/mesopotamia",
+      "titulo": "Mesopotamia",
+      "tipo": "territorio_region",
+      "principal": "lugares/mesopotamia",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "MESOPOTAMIA"
+        },
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "ALTA MESOPOTAMIA"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar título BES y variante Aram-Naharaim, no crear ficha nueva. Distinguir mapa promesas (contexto amplio) y mapa familia (Alta Mesopotamia); revisar pertinencia de asociación directa RL-04. Dt 23:4 según numeración habitual española corresponde a 23:5 hebrea; cotejar RL-05. Sin apartado Simbolismo: no se justifica un simbolismo propio distinto de la historia familiar. Mantener variante y alcance de mapas."
+    },
+    {
+      "id": "lugares/migdal-eder",
+      "titulo": "Migdal-eder",
+      "tipo": "paraje_hito",
+      "principal": "lugares/migdal-eder",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/migdal-eder",
+        "titulo": "Migdal-eder",
+        "estado": "hipotetico"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Migdal-eder",
+          "estado": "hipotetico",
+          "posicion_svg": "translate(449.19,491.70)"
+        }
+      ],
+      "reservas": "No presentar Siyar al-Ghanam como torre de Génesis; no deducir ubicación de la profecía ni adoptar hipótesis de Jerusalén como hecho."
+    },
+    {
+      "id": "lugares/moab",
+      "titulo": "Moab",
+      "tipo": "territorio_region",
+      "principal": "lugares/moab",
+      "familia": "RL-03j",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04: candidato estela AO 5066, verificar licencia. RL-05: cotejar citas y glosa LXX; revisar homónimo en Onomástico cuando proceda."
+    },
+    {
+      "id": "lugares/montes-de-ararat",
+      "titulo": "Montes de Ararat",
+      "tipo": "relieve_valle",
+      "principal": "lugares/montes-de-ararat",
+      "familia": "RL-03b",
+      "mapas": [
+        {
+          "mapa": "ararat",
+          "escena": "6",
+          "rotulo": "Ararat / Urartu",
+          "index": 12
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No identificar cumbre ni fechar diluvio por historia de Urartu. Conservar mapa regional Ararat/Urartu; representación de tradiciones solo separada en RL-04. Stone acceso resumen; no afirmar capítulo completo."
+    },
+    {
+      "id": "lugares/moriah",
+      "titulo": "Moria",
+      "tipo": "territorio_region",
+      "principal": "lugares/moriah",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Moria (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No atribuir restos del templo o del monte del Templo al sacrificio. No presentar distancias de tres días como prueba. El marcador heredado no delimita región."
+    },
+    {
+      "id": "lugares/neguev",
+      "titulo": "Neguev",
+      "tipo": "territorio_region",
+      "principal": "lugares/neguev",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Neguev"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Neguev"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "NÉGUEV"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "NÉGUEV"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No aplicar límites nacionales modernos ni atribuir sistemas nabateos a Génesis. RL-04 evaluar representación regional; posibles gráficos de cisternas, terrazas y paisajes."
+    },
+    {
+      "id": "lugares/nilo",
+      "titulo": "Nilo",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/nilo",
+      "familia": "RL-03l",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/nilo",
+        "titulo": "Nilo",
+        "estado": "curso_fluvial_moderno_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-04 evaluar mapa de cuenca con licencia; RL-05 cotejar pasajes, datos históricos y fuente etimológica original Noonan."
+    },
+    {
+      "id": "lugares/ninive",
+      "titulo": "Nínive",
+      "tipo": "asentamiento",
+      "principal": "lugares/ninive",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Nínive"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "BES fuente solo Génesis; referencias Jonás/Nahúm son externas al corpus y requieren comprobación textual específica RL-05 (no presentarlas como cotejadas BES). Conservar mapa; no asociar la monumentalidad del siglo VII con época de Nimrod. No introducir referencia a Gilgamesh antes del control RL-05; catálogo K.3375 identificado como candidato. No recuperar altura de 45 m; mantener nota R Rehobot-ir sin implementarla ni cambiar texto BES."
+    },
+    {
+      "id": "lugares/nod",
+      "titulo": "Nod",
+      "tipo": "territorio_region",
+      "principal": "lugares/nod",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No convertir juego literario en negación o prueba de historicidad. Sin mapa ni altas."
+    },
+    {
+      "id": "lugares/on",
+      "titulo": "On",
+      "tipo": "asentamiento",
+      "principal": "lugares/on",
+      "familia": "RL-03l",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/on",
+        "titulo": "On",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "On",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(292.30,554.83)"
+        }
+      ],
+      "reservas": "RL-04 evaluar obelisco de Sesostris I y planta del recinto; RL-05 cotejar etimología jwnw en artículo íntegro y referencias proféticas."
+    },
+    {
+      "id": "lugares/padan-aram",
+      "titulo": "Padán-aram",
+      "tipo": "territorio_region",
+      "principal": "lugares/padan-aram",
+      "familia": "RL-03d",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/padan-aram",
+        "titulo": "Padán-aram",
+        "estado": "referencia_regional"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Padán-aram",
+          "estado": "referencia_regional",
+          "posicion_svg": "translate(601.00,285.17)"
+        }
+      ],
+      "reservas": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05. Sin apartado Simbolismo propio: contenido narrativo recogido en Hechos bíblicos. Página 99 y nota 266 de Younger leídas en extracción; captura fallida. No modificar la cartografía heredada ni confundir enlace a cartografía de revisión P5 con asociación de mapa. Control interno: el contexto arqueológico no identifica vestigios con la familia patriarcal; los datos genealógicos no permiten por sí solos fechar entidades políticas arameas ni delimitar un reino Padán-aram. Estas cautelas no se trasladan al texto público, conforme a instrucción expresa."
+    },
+    {
+      "id": "lugares/paran",
+      "titulo": "Parán",
+      "tipo": "territorio_region",
+      "principal": "lugares/paran",
+      "familia": "RL-03h",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "La referencia heredada a David (1 S 25:1) se conserva como apoyo pendiente de cotejo de variantes textuales, no se elimina. No establecer límites exactos ni identificar todo Sinaí con Parán."
+    },
+    {
+      "id": "lugares/pau",
+      "titulo": "Pau",
+      "tipo": "asentamiento",
+      "principal": "lugares/pau",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/pau",
+        "titulo": "Pau",
+        "estado": "sin_marcador_propuesto"
+      },
+      "marcadores_detalle": [],
+      "reservas": "RL-05 cotejar LXX y Onomasticon originales; no confundir Hadar/Hadad final con Hadad hijo de Bedad. Variante Pai solo para índice/buscador en RL-06."
+    },
+    {
+      "id": "lugares/peniel",
+      "titulo": "Peniel",
+      "tipo": "paraje_hito",
+      "principal": "lugares/peniel",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Peniel",
+          "index": 2
+        }
+      ],
+      "detalle": {
+        "id": "lugares/peniel",
+        "titulo": "Peniel",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Peniel",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(467.68,472.52)"
+        }
+      ],
+      "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado."
+    },
+    {
+      "id": "lugares/pison",
+      "titulo": "Pisón",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/pison",
+      "familia": "RL-03b",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Reservar hipótesis específicas y paleocauces al artículo Ríos del Edén; mantener geometría nula."
+    },
+    {
+      "id": "lugares/quezib",
+      "titulo": "Quezib",
+      "tipo": "asentamiento",
+      "principal": "lugares/quezib",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/quezib",
+        "titulo": "Quezib",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Quezib",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(440.14,492.39)"
+        }
+      ],
+      "reservas": "No presentar Tell el-Beida como opción descartada: la ficha previa la recoge, pero no se ha verificado aquí esa atribución precisa. Mantener como alternativa interna pendiente RL-05. Bibliografía heredada de Elitzur (2004) y Leuchter (2013) conservada para cotejo."
+    },
+    {
+      "id": "lugares/quiriat-arba",
+      "titulo": "Quiriat-arba",
+      "tipo": "remision_identidad",
+      "principal": "lugares/hebron",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "guerra-3",
+          "escena": "14",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "promesas",
+          "escena": "15",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Hebrón"
+        },
+        {
+          "mapa": "cumplimiento",
+          "escena": "20",
+          "rotulo": "Hebrón"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No crear segunda ficha histórica, ni geometría, ni sumar dos menciones ya asignadas a Hebrón."
+    },
+    {
+      "id": "lugares/rameses",
+      "titulo": "Ramesés",
+      "tipo": "territorio_region",
+      "principal": "lugares/rameses",
+      "familia": "RL-03l",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/rameses",
+        "titulo": "Ramesés",
+        "estado": "referencia_regional"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Ramesés",
+          "estado": "referencia_regional",
+          "posicion_svg": "translate(313.52,527.86)"
+        }
+      ],
+      "reservas": "RL-04 evaluar mapas diferenciados de Qantir y región, sin límites exactos; RL-05 cotejar transcripción egipcia y cronología."
+    },
+    {
+      "id": "lugares/rehobot-pozo",
+      "titulo": "Rehobot (pozo)",
+      "tipo": "pozo",
+      "principal": "lugares/rehobot-pozo",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Rehobot (pozo)",
+          "index": 1
+        }
+      ],
+      "detalle": {
+        "id": "lugares/rehobot-pozo",
+        "titulo": "Rehobot (pozo)",
+        "estado": "hipotetico"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Rehobot (pozo)",
+          "estado": "hipotetico",
+          "posicion_svg": "translate(429.55,508.72)"
+        }
+      ],
+      "reservas": "Bīr Abū Juheidim se conserva en expediente heredado, no como identificación respaldada en texto público hasta cotejo RL-05. RL-04 evaluar marcador Rehobot (pozo)."
+    },
+    {
+      "id": "lugares/rehobot-del-rio",
+      "titulo": "Rehobot junto al río",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/rehobot-del-rio",
+      "familia": "RL-03k",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/rehobot-del-rio",
+        "titulo": "Rehobot junto al Río",
+        "estado": "hipotetico"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Rehobot junto al Río",
+          "estado": "hipotetico",
+          "posicion_svg": "translate(464.44,522.67)"
+        }
+      ],
+      "reservas": "Jericke juzga débil la candidatura Ras er-Rihab y poco probable el escenario mesopotámico; no asignar igual fuerza a todas las propuestas ni coordenadas. RL-05 cotejar fuentes originales y naturaleza; RL-06 aplicar tipo solo si aprobado."
+    },
+    {
+      "id": "lugares/rehoboot",
+      "titulo": "Rehobot-ir",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/rehoboot",
+      "familia": "RL-03d",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa. Sin Historia y arqueología autónoma ni Simbolismo; paralelo neoasirio en Ubicación. Conservar nota R proyectada, no enlace L. No crear marcador ni reemplazar ID. Control interno: el paralelo rēbīt ninua no resuelve definitivamente la sintaxis del pasaje."
+    },
+    {
+      "id": "lugares/resen",
+      "titulo": "Resen",
+      "tipo": "asentamiento",
+      "principal": "lugares/resen",
+      "familia": "RL-03d",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05. Sin mapa ni Historia y arqueología autónoma ni Simbolismo. Mantener tipo asentamiento por presentación bíblica; no atribuir tamaño histórico ni proximidad al cauce del Tigris. Alternativa Nínive como antecedente de gran ciudad no incluida; reserva RL-05. Las nuevas objeciones y etimología se someten a aprobación textual, no cambian certeza. Control interno: las hipótesis hidráulicas no identifican un asentamiento concreto; la semejanza gráfica con el sustantivo hebreo no establece la etimología."
+    },
+    {
+      "id": "lugares/salem",
+      "titulo": "Salem",
+      "tipo": "asentamiento",
+      "principal": "lugares/salem",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No crear ficha Jerusalén ajena al catálogo de Génesis ni fusionar Salem con Moria. RL-05 completar metadatos de Amarna y WiBiLex; RL-04 considerar pieza epigráfica únicamente tras identificación y licencia."
+    },
+    {
+      "id": "lugares/save",
+      "titulo": "Save",
+      "tipo": "relieve_valle",
+      "principal": "lugares/save",
+      "familia": "RL-03g",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mapa guerra-2 índice 3 rotulado Save Quiriataim (?) no demuestra localización de Save; bloquear nueva atribución geométrica hasta RL-04. El artículo 2026 solo disponible mediante extracto, pendiente cotejo."
+    },
+    {
+      "id": "lugares/save-quiriataim",
+      "titulo": "Save Quiriataim",
+      "tipo": "relieve_valle",
+      "principal": "lugares/save-quiriataim",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Save Quiriataim (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04: revisar punto compartido erróneo de Save Gn 14:17; no modificar cartografía ahora. RL-05: fuentes y pasajes."
+    },
+    {
+      "id": "lugares/seba-pozo",
+      "titulo": "Seba (pozo)",
+      "tipo": "pozo",
+      "principal": "lugares/seba-pozo",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "p6-17-3",
+          "escena": "25-19",
+          "rotulo": "Seba (pozo)",
+          "index": 3
+        }
+      ],
+      "detalle": {
+        "id": "lugares/seba-pozo",
+        "titulo": "Seba (pozo)",
+        "estado": "referencia_compartida"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Seba (pozo)",
+          "estado": "referencia_compartida",
+          "posicion_svg": "translate(433.62,510.20)"
+        }
+      ],
+      "reservas": "Verificar variante Vulgata abundantia y referencia de Reyburn y Fry en RL-05; no descartarla definitivamente. RL-04 evaluar marcador Seba."
+    },
+    {
+      "id": "lugares/sefar",
+      "titulo": "Sefar",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/sefar",
+      "familia": "RL-03m",
+      "mapas": [
+        {
+          "mapa": "sem",
+          "escena": "10",
+          "rotulo": "Séfar?"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04 revisar marcador Séfar? en sem, mantener incertidumbre; evaluar recurso de Arabia meridional solo como contexto. RL-05 cotejar informe completo Yule, candidato costero y variantes antiguas. No atribuir cronología himyarita a Joctán."
+    },
+    {
+      "id": "lugares/seir",
+      "titulo": "Seir",
+      "tipo": "territorio_region",
+      "principal": "lugares/seir",
+      "familia": "RL-03k",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Seir"
+        },
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Seir"
+        },
+        {
+          "mapa": "p6-26-1",
+          "escena": "36",
+          "rotulo": "Seir"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04 geometría regional, distinguir hipótesis oriental/occidental; RL-05 cotejar nombres egipcios y Amarna; ruta onomástica de Seir no localizada (404 en ruta consultada)."
+    },
+    {
+      "id": "lugares/sidim",
+      "titulo": "Sidim",
+      "tipo": "relieve_valle",
+      "principal": "lugares/sidim",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "guerra-2",
+          "escena": "14",
+          "rotulo": "Sidim (aprox.)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04 revisar marcador aproximado y preparar representación regional sin reconstrucción no probada. Vincular futura revisión de ficha Mar Salado y Materiales/Brea sin alterar esos contenidos."
+    },
+    {
+      "id": "lugares/sidon",
+      "titulo": "Sidón",
+      "tipo": "asentamiento",
+      "principal": "lugares/sidon",
+      "familia": "RL-03e",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sidón"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico. Sin Simbolismo autónomo: evitar repetir episodios de la región. No afirmar fundación por Sidón ni fecha urbana exacta. La asociación con pesca es hipótesis lingüística. Mantener diferenciación entre cananeos y fenicios; no extrapolar actividades tardías a Génesis."
+    },
+    {
+      "id": "lugares/sinar",
+      "titulo": "Sinar",
+      "tipo": "territorio_region",
+      "principal": "lugares/sinar",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sinar"
+        },
+        {
+          "mapa": "guerra-1",
+          "escena": "14",
+          "rotulo": "Sinar"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Mantener mapa regional y ambos vínculos; RL-04 delimitar sin abarcar toda Mesopotamia. No equiparar Sinar con Sumer exclusivamente ni con Asiria. Hipótesis Clayden se presenta atribuida; artículo íntegro no accesible."
+    },
+    {
+      "id": "lugares/siquem",
+      "titulo": "Siquem",
+      "tipo": "asentamiento",
+      "principal": "lugares/siquem",
+      "familia": "RL-03f",
+      "mapas": [
+        {
+          "mapa": "viaje-1",
+          "escena": "12",
+          "rotulo": "Siquem"
+        },
+        {
+          "mapa": "viaje-2",
+          "escena": "12",
+          "rotulo": "Siquem"
+        },
+        {
+          "mapa": "p6-24-2",
+          "escena": "33-18",
+          "rotulo": "Siquem"
+        },
+        {
+          "mapa": "p6-25-1",
+          "escena": "35",
+          "rotulo": "Siquem"
+        },
+        {
+          "mapa": "p6-27-2",
+          "escena": "37",
+          "rotulo": "Siquem"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No afirmar que Nablus actual coincide espacialmente con la ciudad antigua ni adjudicar edificios concretos a episodios narrativos. No duplicar enlaces a antropónimo. No añadir mención Gn 34 sin mención literal geográfica."
+    },
+    {
+      "id": "lugares/sitna",
+      "titulo": "Sitna (pozo)",
+      "tipo": "pozo",
+      "principal": "lugares/sitna",
+      "familia": "RL-03h",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/sitna",
+        "titulo": "Sitna (pozo)",
+        "estado": "sin_marcador"
+      },
+      "marcadores_detalle": [],
+      "reservas": "Cotejar publicación primaria de Palmer y grafías en RL-05."
+    },
+    {
+      "id": "lugares/sodoma",
+      "titulo": "Sodoma",
+      "tipo": "asentamiento",
+      "principal": "lugares/sodoma",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Sodoma? · Gomorra?"
+        },
+        {
+          "mapa": "viaje-3",
+          "escena": "12",
+          "rotulo": "Sodoma (zona discutida)"
+        },
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Sodoma y Gomorra"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-05 cotejar informes y crítica de identificaciones íntegros; fuente retractada solo como historia de investigación. No usar mapas como prueba de identidad. Candidatos gráficos RL-04: Bab edh-Dhra y Tall el-Hammam con pies explícitamente hipotéticos."
+    },
+    {
+      "id": "lugares/sucot-jacob",
+      "titulo": "Sucot (de Jacob)",
+      "tipo": "paraje_hito",
+      "principal": "lugares/sucot-jacob",
+      "familia": "RL-03j",
+      "mapas": [
+        {
+          "mapa": "p6-23-1",
+          "escena": "32",
+          "rotulo": "Sucot de Jacob",
+          "index": 3
+        }
+      ],
+      "detalle": {
+        "id": "lugares/sucot-jacob",
+        "titulo": "Sucot (de Jacob)",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Sucot (de Jacob)",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(464.85,472.14)"
+        }
+      ],
+      "reservas": "RL-04 revisar candidatos y licencia de inscripción de Balaam; no validar punto Deir Alla como seguro; RL-05 cotejar Kafafi y cronologías."
+    },
+    {
+      "id": "lugares/shur",
+      "titulo": "Sur",
+      "tipo": "territorio_region",
+      "principal": "lugares/shur",
+      "familia": "RL-03h",
+      "mapas": [
+        {
+          "mapa": "legado",
+          "escena": "16",
+          "rotulo": "SUR"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "No identificar Sur con un puesto fortificado específico ni con el canal moderno. Cotejar fuente egipcia primaria en RL-05."
+    },
+    {
+      "id": "lugares/hidekel",
+      "titulo": "Tigris",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/hidekel",
+      "familia": "RL-03d",
+      "mapas": [
+        {
+          "mapa": "familia",
+          "escena": "24",
+          "rotulo": "Tigris"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis. Sin Simbolismo autónomo: no atribuir simbolismo individual al río a partir de Edén o Daniel. Conservar artículo Ríos del Edén como relación heredada de ficha Tigris. Título Tigris, subtítulo histórico Hidekel, transliteración en campo separado, ID lugares/hidekel, variante Hidekel; antigua ficha lugares/tigris se excluye del índice en RL-06 y se verificará redirección. No modificar HTML ahora."
+    },
+    {
+      "id": "lugares/timnat",
+      "titulo": "Timnat",
+      "tipo": "asentamiento",
+      "principal": "lugares/timnat",
+      "familia": "RL-03g",
+      "mapas": [],
+      "detalle": {
+        "id": "lugares/timnat",
+        "titulo": "Timnat",
+        "estado": "identificacion_propuesta"
+      },
+      "marcadores_detalle": [
+        {
+          "rotulo": "Timnat",
+          "estado": "identificacion_propuesta",
+          "posicion_svg": "translate(441.96,492.24)"
+        }
+      ],
+      "reservas": "No trasladar historia arqueológica de Tel Batash a la Timnat de Génesis como hecho; no asignar punto propio. RL-04 decidir representación contextual."
+    },
+    {
+      "id": "lugares/ur-de-los-caldeos",
+      "titulo": "Ur de los Caldeos",
+      "tipo": "asentamiento",
+      "principal": "lugares/ur-de-los-caldeos",
+      "familia": "RL-03c",
+      "mapas": [
+        {
+          "mapa": "ur-haran",
+          "escena": "11-10",
+          "rotulo": "Ur"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Conservar identificación probable y mapa del yacimiento; no introducir fecha de Abram ni fijar fecha de composición por calificativo. No afirmar que Ur fue puerto marítimo en todas las épocas. No confundir Harán personaje y ciudad."
+    },
+    {
+      "id": "lugares/zeboim",
+      "titulo": "Zeboim",
+      "tipo": "asentamiento",
+      "principal": "lugares/zeboim",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "cam",
+          "escena": "10",
+          "rotulo": "Adma? · Zeboim?"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "RL-04 revisar marcador compartido Adma/Zeboim. Homónimos posteriores no se fusionan."
+    },
+    {
+      "id": "lugares/zoar",
+      "titulo": "Zoar",
+      "tipo": "asentamiento",
+      "principal": "lugares/zoar",
+      "familia": "RL-03i",
+      "mapas": [
+        {
+          "mapa": "perdicion",
+          "escena": "18",
+          "rotulo": "Zoar (?)"
+        }
+      ],
+      "detalle": null,
+      "marcadores_detalle": [],
+      "reservas": "Cotejar directamente documentos de Babata y cronología de ocupación romana temprana RL-05. RL-04 candidatos: detalle Madaba, santuario e inscripción funeraria; verificar imagen, licencia, pie y anclaje."
+    }
+  ],
+  "publicacion": false
+}
