@@ -1,0 +1,2917 @@
+{
+  "fase": "RL-03h.1",
+  "fecha": "2026-12-15",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "fd70a4fb42acb5f2dc4aa0ff5adf3e6065479722"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+      "sha": "b138e30fca2c239d7b84c12cf6a15233473de634"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/lugares/beerseba/index.html",
+      "sha": "0bafd5398934297d39eff734a94884bb090d4276"
+    },
+    {
+      "path": "docs/apendices/lugares/gaza/index.html",
+      "sha": "c7bf13bb44725edb760b8a829f06eff645da3970"
+    },
+    {
+      "path": "docs/apendices/lugares/gerar/index.html",
+      "sha": "c7a5c56af58e9816d67de0273219cf691538caf6"
+    },
+    {
+      "path": "docs/apendices/lugares/esec/index.html",
+      "sha": "b335eb0aeb2fabf3999ab0be41f22978da7f6c61"
+    },
+    {
+      "path": "docs/apendices/lugares/rehobot-pozo/index.html",
+      "sha": "acb07819e9174ed557a95db35d13e45df9bb55ec"
+    },
+    {
+      "path": "docs/apendices/lugares/seba-pozo/index.html",
+      "sha": "1e234606f3628d54942e98426035a449b2f9b5d2"
+    },
+    {
+      "path": "docs/apendices/lugares/sitna/index.html",
+      "sha": "6f02d2bc6bd564d8c9f0b30ebcb5d215bcdb8515"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "JSON consultados directamente",
+      "localizador": "pasajes indicados"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "acceso": "JSON consultado",
+      "localizador": "registros, mapas y menciones"
+    },
+    "Plan": {
+      "autor": "BIBLILU, RL-03a",
+      "url": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "acceso": "JSON consultado",
+      "localizador": "RL-03h.1"
+    },
+    "BDB": {
+      "autor": "Brown, Driver y Briggs (1906). Hebrew and English Lexicon of the Old Testament.",
+      "url": "bibliografía heredada; https://biblehub.com/hebrew/",
+      "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05",
+      "localizador": "entradas de los topónimos hebreos"
+    },
+    "RF": {
+      "autor": "Reyburn, W. D., y Fry, E. McG. (1997). A Handbook on Genesis.",
+      "url": "bibliografía heredada de BIBLILU",
+      "acceso": "no consultado íntegramente; RL-05",
+      "localizador": "Gn 26:22,33"
+    },
+    "Post": {
+      "autor": "Referencias bíblicas posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "acceso": "referencias identificadas; cotejo exhaustivo RL-05",
+      "localizador": "pasajes indicados"
+    },
+    "UNESCO": {
+      "autor": "UNESCO. Biblical Tels – Megiddo, Hazor, Beer Sheba.",
+      "url": "https://whc.unesco.org/en/list/1108/",
+      "acceso": "extracto web consultado 2026-12-15",
+      "localizador": "planificación urbana y sistemas hidráulicos"
+    },
+    "Herzog": {
+      "autor": "Herzog, Z., y Singer-Avitz, L. (2016). Beer-Sheba III: The Early Iron IIA Enclosed Settlement and the Late Iron IIA–Iron IIB Cities.",
+      "url": "https://www.eisenbrauns.org/books/titles/978-1-57506-442-0.html",
+      "acceso": "ficha editorial consultada; volúmenes no leídos",
+      "localizador": "excavaciones, cronología y sistemas de agua"
+    },
+    "Parks": {
+      "autor": "Israel Nature and Parks Authority. Tel Beer Sheva National Park.",
+      "url": "https://en.parks.org.il/reserve-park/tel-beer-sheva-national-park/",
+      "acceso": "extracto institucional consultado",
+      "localizador": "pozo 69 m, altar de cuatro cuernos"
+    },
+    "BeerArch": {
+      "autor": "Biblical Archaeology. Beer Sheba.",
+      "url": "https://biblical-archaeology.org/en/locations/beer-sheba/",
+      "acceso": "extracto consultado",
+      "localizador": "identificación, almacenes, trazado urbano y altar reutilizado"
+    },
+    "BeerCrit": {
+      "autor": "Serial properties and heritage interpretation. Lessons from the Israeli Biblical Tels inscription (2024).",
+      "url": "https://doi.org/10.1080/13527258.2024.2320332",
+      "acceso": "extractos editoriales consultados; autor pendiente RL-05",
+      "localizador": "ocupación principalmente Hierro XI–VIII a. C.; interpretación patrimonial"
+    },
+    "BeerEconom": {
+      "autor": "Egyptian Objects from Beersheva (2016), ficha institucional.",
+      "url": "https://cris.tau.ac.il/en/publications/egyptian-objects-from-beersheva/",
+      "acceso": "extracto de ficha consultado",
+      "localizador": "centro administrativo y económico de Judá; metadatos completos pendientes"
+    },
+    "GazaOCD": {
+      "autor": "Gray, E. W., Salles, J.-F., y Healey, J. F. (2015). Gaza. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.2803",
+      "acceso": "extracto editorial consultado",
+      "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas"
+    },
+    "GazaBronze": {
+      "autor": "Bodies of evidence: The human remains from Flinders Petrie’s excavations in British Mandate Palestine (2025).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11871434/",
+      "acceso": "extracto textual consultado",
+      "localizador": "Tell es-Sakan, Tell el-Ajjul y ascenso de Gaza como centro egipcio"
+    },
+    "GazaAssyria": {
+      "autor": "ORACC, Assyrian Empire Builders. Gaza, Ashdod and the other Philistine kingdoms.",
+      "url": "https://oracc.museum.upenn.edu/saao/aebp/essentials/countries/philistia/index.html",
+      "acceso": "extracto institucional consultado",
+      "localizador": "Hanunu y estación comercial asiria, 734 a. C."
+    },
+    "GerarEl": {
+      "autor": "Toldot | Gerar. Torat Har Etzion.",
+      "url": "https://www.etzion.org.il/en/tanakh/studies-tanakh/core-studies-tanakh/toldot-gerar",
+      "acceso": "extracto consultado; autor y fecha por cotejar",
+      "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo"
+    },
+    "Koch": {
+      "autor": "Koch, I. (2016). Notes on Three South Canaanite Sites in the el-Amarna Correspondence. Tel Aviv 43, 91–98.",
+      "url": "https://www.academia.edu/26008170/Koch_I_2016_Notes_on_Three_South_Canaanite_Sites_in_the_el_Amarna_Correspondence_Tel_Aviv_43_91_98",
+      "acceso": "extracto indexado consultado",
+      "localizador": "hipótesis alternativa Tel Haror = Yurza/Arza"
+    },
+    "Fink": {
+      "autor": "Finkelstein, I. (2002). The Philistines in the Bible: A Late-Monarchic Perspective. JSOT 27(2), 131–167.",
+      "url": "https://www.academia.edu/4062272/Finkelstein_I_2002_The_Philistines_in_the_Bible_A_Late_Monarchic_Perspective_Journal_for_the_Study_of_the_Old_Testament_27_2_131_167",
+      "acceso": "extracto indexado consultado",
+      "localizador": "Gerar en Hierro I y II; hipótesis de contexto narrativo tardío"
+    },
+    "Haror": {
+      "autor": "Bar-Oz, G., Nahshoni, P., Motro, H., y Oren, E. D. (2013). Symbolic Metal Bit and Saddlebag Fastenings in a Middle Bronze Age Donkey Burial. PLoS ONE 8(3), e58648.",
+      "url": "https://doi.org/10.1371/journal.pone.0058648",
+      "acceso": "resumen y extracto del artículo consultados",
+      "localizador": "recinto sagrado, enterramiento de asno y cerámica importada"
+    },
+    "Klenck": {
+      "autor": "Klenck, J. (2002). The Canaanite Cultic Milieu: The Zooarchaeological Evidence from Tel Haror, Israel.",
+      "url": "https://www.barpublishing.com/book/the-canaanite-cultic-milieu/",
+      "acceso": "ficha editorial consultada",
+      "localizador": "fauna, ganadería y sacrificios; Bronce Medio"
+    },
+    "Heb26": {
+      "autor": "Sefaria. Genesis 26:12–22, texto hebreo y traducción.",
+      "url": "https://www.sefaria.org/Genesis.26.12-22?lang=es",
+      "acceso": "extracto textual consultado",
+      "localizador": "formas y sentido de Esec, Sitna y Rehobot"
+    },
+    "Palmer": {
+      "autor": "Palmer, E. H. (1871), propuesta de identificación recogida en Encyclopaedia Biblica (1903) y NET Bible, Sitnah.",
+      "url": "https://classic.net.bible.org/dictionary.php/dictionary.php?word=Sitnah",
+      "acceso": "extracto lexicográfico consultado; fuente primaria de Palmer no consultada",
+      "localizador": "eco toponímico Sutnet er-Ruheibeh"
+    },
+    "Hastings": {
+      "autor": "Hastings' Dictionary of the Bible. Rehoboth.",
+      "url": "https://www.studylight.org/dictionaries/eng/hdb/r/rehoboth.html",
+      "acceso": "extracto consultado",
+      "localizador": "identificación histórica con er-Ruhaibeh y homónimos"
+    },
+    "GerLex": {
+      "autor": "Strong/BDB, entrada H1642.",
+      "url": "https://biblehub.com/hebrew/1642.htm",
+      "acceso": "extracto indexado consultado",
+      "localizador": "Gerar, significado discutido"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/beerseba",
+      "titulo": "Beerseba",
+      "propuesta": "RL-03h.1a",
+      "nivel": "amplio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "בְּאֵר שֶׁבַע",
+      "transliteracion": "bəʾēr šeḇaʿ",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada ciudad bíblica; región homónima",
+      "certeza_ubicacion": "Tel Beer Sheva ampliamente aceptado para Hierro; pozos patriarcales inciertos",
+      "precision_geometrica_provisional": "ciudad; no pozo individual",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Localidad del sur de Canaán, en el límite septentrional del Neguev, vinculada en Génesis a los viajes de Abraham, Isaac y Jacob y a los acuerdos sobre el acceso al agua. En la Edad del Hierro fue un centro administrativo y defensivo del reino de Judá. Su nombre se convirtió en una referencia del extremo meridional de la tierra de Israel."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Cuando Agar e Ismael fueron despedidos por Abraham, vagaron por el desierto de Beerseba hasta que se agotó el agua que llevaban. Dios mostró a Agar un pozo del que pudo dar de beber al muchacho (Gn 21:14–19). El relato no da nombre a ese pozo.",
+            "Abraham reclamó ante Abimelec un pozo que sus siervos habían tomado por la fuerza. Ambos hicieron un pacto, y Abraham entregó siete corderas como testimonio de que había excavado el pozo. El lugar recibió el nombre Beerseba por el juramento celebrado allí. Abraham plantó un árbol y adoró al Señor, el Dios eterno. Después del episodio de Moria regresó a Beerseba (Gn 21:22–34; 22:19).",
+            "Isaac llegó a Beerseba después de las disputas por los pozos de la región de Gerar. Allí el Señor se le apareció; Isaac levantó un altar y su tienda, y sus siervos excavaron un pozo. Abimelec acudió con sus acompañantes para acordar un pacto de no agresión. El mismo día en que se despidieron, los siervos anunciaron que habían hallado agua. Isaac llamó Seba al pozo, y el texto relaciona de nuevo el nombre con Beerseba (Gn 26:23–33).",
+            "Jacob salió de Beerseba hacia Harán y, años después, volvió a pasar por ella antes de trasladarse a Egipto. Allí ofreció sacrificios y recibió la promesa de que Dios lo acompañaría en el viaje (Gn 28:10; 46:1–5). En otros libros, la expresión desde Dan hasta Beerseba designa la extensión de Israel de norte a sur (Jue 20:1; 1 S 3:20). Amós menciona Beerseba como destino religioso, y Elías pasa por la localidad antes de internarse en el desierto (Am 5:5; 8:14; 1 R 19:3–4)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La Beerseba de la Edad del Hierro se identifica habitualmente con Tell es-Seba, o Tel Beer Sheva, al este de la ciudad moderna de Beerseba. El tell se eleva cerca de la confluencia de los cauces de Hebrón y Beerseba. Su entorno, de clima semiárido, permite cultivos y pastoreo allí donde las lluvias, las aguas subterráneas y los cauces proporcionan recursos suficientes. La cuenca facilita la comunicación entre la región montañosa, la llanura costera y el interior del Neguev.",
+            "El nombre bíblico designa también un entorno más amplio, como muestra la expresión desierto de Beerseba. No es necesario situar los campamentos de Génesis dentro del tell ni identificar sus pozos con los excavados en la ciudad de la Edad del Hierro."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La ocupación urbana conocida de Tel Beer Sheva corresponde principalmente a la Edad del Hierro; no se ha documentado allí una ciudad de la Edad del Bronce. Esta diferencia cronológica es importante para interpretar los relatos patriarcales, que describen campamentos, rebaños y pozos, no las fortificaciones excavadas siglos después.",
+            "Durante la monarquía de Judá se desarrolló en el tell una población fortificada de trazado planificado. Las excavaciones revelaron viviendas, calles, una puerta monumental y edificios destinados al almacenamiento. Aunque de extensión reducida, cumplía funciones administrativas, económicas y defensivas en la frontera meridional del reino. Los depósitos y almacenes permiten comprender la organización de recursos de una población situada en una zona de transición hacia el desierto.",
+            "El abastecimiento de agua fue esencial para la población. Junto a la entrada se conserva un pozo de unos 69 metros de profundidad; dentro del recinto se construyó además un sistema de recogida y almacenamiento de agua. Ambas instalaciones ilustran las soluciones hidráulicas de la ciudad durante la Edad del Hierro. No se identifican con el pozo Seba ni con el pozo de Abraham.",
+            "También se recuperaron bloques reutilizados de un altar de cuatro cuernos, reconstruido a partir de sus piezas. El hallazgo aporta información sobre el culto de la monarquía y su reorganización, aunque se discuten la ubicación original y las circunstancias de su desmontaje. En 2005, el yacimiento fue inscrito junto a Meguidó y Hazor en la Lista del Patrimonio Mundial."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Pacto y acceso al agua.** Los relatos de Abraham e Isaac presentan Beerseba como lugar donde se formalizan acuerdos entre familias pastoriles y autoridades locales. La posesión de un pozo y el reconocimiento público de los derechos sobre él resultan fundamentales para la continuidad del asentamiento.",
+            "**Promesa y tránsito.** Beerseba es lugar de culto y de partida en los viajes de los patriarcas. El encuentro de Jacob con Dios antes de bajar a Egipto vincula la localidad con la promesa de protección y retorno."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo bəʾēr šeḇaʿ (בְּאֵר שֶׁבַע) combina bəʾēr, pozo, con un elemento que se relaciona con siete y con la raíz del juramento. Génesis 21:28–31 enlaza las siete corderas y el juramento de Abraham y Abimelec; Génesis 26:33 vuelve a explicar el nombre mediante Seba. De ahí las interpretaciones tradicionales pozo de los siete y pozo del juramento."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 21:14",
+          "Gn 21:31",
+          "Gn 21:32",
+          "Gn 21:33",
+          "Gn 22:19",
+          "Gn 26:23",
+          "Gn 26:33",
+          "Gn 28:10",
+          "Gn 46:1",
+          "Gn 46:5"
+        ],
+        "apoyo": [
+          "Gn 21:14–34",
+          "Gn 22:19",
+          "Gn 26:23–33",
+          "Gn 28:10",
+          "Gn 46:1–5",
+          "Jue 20:1",
+          "1 S 3:20",
+          "1 R 19:3–4",
+          "Am 5:5; 8:14"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "Beerseba*"
+          },
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Beerseba"
+          },
+          {
+            "mapa": "p6-19-1",
+            "escena": "27-41",
+            "rotulo": "Beerseba"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "Beerseba*",
+            "index": 10
+          },
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Beerseba",
+            "index": 2
+          },
+          {
+            "mapa": "p6-19-1",
+            "escena": "27-41",
+            "rotulo": "Beerseba",
+            "index": 0
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/seba-pozo",
+        "lugares/gerar",
+        "lugares/neguev",
+        "lugares/moriah",
+        "lugares/paran"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "BeerEconom",
+        "Post",
+        "Herzog",
+        "BeerArch",
+        "UNESCO",
+        "BeerCrit",
+        "Parks",
+        "BDB",
+        "RF",
+        "RL02",
+        "Plan"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/beerseba-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Localidad del sur de Canaán, en el límite septentrional del Neguev, vinculada en Génesis a los viajes de Abraham, Isaac y Jacob y a los acuerdos sobre el acceso al agua. En la Edad del Hierro fue un centro administrativo y defensivo del reino de Judá. Su nombre se convirtió en una referencia del extremo meridional de la tierra de Israel.",
+          "referencias": "Gn 21:14,31–33; 26:23–33; Jue 20:1",
+          "fuentes": [
+            "BES",
+            "BeerEconom",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BeerEconom",
+              "localizador": "centro administrativo y económico de Judá; metadatos completos pendientes",
+              "acceso": "extracto de ficha consultado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Cuando Agar e Ismael fueron despedidos por Abraham, vagaron por el desierto de Beerseba hasta que se agotó el agua que llevaban. Dios mostró a Agar un pozo del que pudo dar de beber al muchacho (Gn 21:14–19). El relato no da nombre a ese pozo.",
+          "referencias": "Gn 21:14–19",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Abraham reclamó ante Abimelec un pozo que sus siervos habían tomado por la fuerza. Ambos hicieron un pacto, y Abraham entregó siete corderas como testimonio de que había excavado el pozo. El lugar recibió el nombre Beerseba por el juramento celebrado allí. Abraham plantó un árbol y adoró al Señor, el Dios eterno. Después del episodio de Moria regresó a Beerseba (Gn 21:22–34; 22:19).",
+          "referencias": "Gn 21:22–34; 22:19",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Isaac llegó a Beerseba después de las disputas por los pozos de la región de Gerar. Allí el Señor se le apareció; Isaac levantó un altar y su tienda, y sus siervos excavaron un pozo. Abimelec acudió con sus acompañantes para acordar un pacto de no agresión. El mismo día en que se despidieron, los siervos anunciaron que habían hallado agua. Isaac llamó Seba al pozo, y el texto relaciona de nuevo el nombre con Beerseba (Gn 26:23–33).",
+          "referencias": "Gn 26:23–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "Jacob salió de Beerseba hacia Harán y, años después, volvió a pasar por ella antes de trasladarse a Egipto. Allí ofreció sacrificios y recibió la promesa de que Dios lo acompañaría en el viaje (Gn 28:10; 46:1–5). En otros libros, la expresión desde Dan hasta Beerseba designa la extensión de Israel de norte a sur (Jue 20:1; 1 S 3:20). Amós menciona Beerseba como destino religioso, y Elías pasa por la localidad antes de internarse en el desierto (Am 5:5; 8:14; 1 R 19:3–4).",
+          "referencias": "Gn 28:10; 46:1–5; Jue 20:1; 1 S 3:20; Am 5:5; 8:14; 1 R 19:3–4",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "La Beerseba de la Edad del Hierro se identifica habitualmente con Tell es-Seba, o Tel Beer Sheva, al este de la ciudad moderna de Beerseba. El tell se eleva cerca de la confluencia de los cauces de Hebrón y Beerseba. Su entorno, de clima semiárido, permite cultivos y pastoreo allí donde las lluvias, las aguas subterráneas y los cauces proporcionan recursos suficientes. La cuenca facilita la comunicación entre la región montañosa, la llanura costera y el interior del Neguev.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Herzog",
+            "BeerArch",
+            "UNESCO"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Herzog",
+              "localizador": "excavaciones, cronología y sistemas de agua",
+              "acceso": "ficha editorial consultada; volúmenes no leídos"
+            },
+            {
+              "fuente": "BeerArch",
+              "localizador": "identificación, almacenes, trazado urbano y altar reutilizado",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "planificación urbana y sistemas hidráulicos",
+              "acceso": "extracto web consultado 2026-12-15"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "El nombre bíblico designa también un entorno más amplio, como muestra la expresión desierto de Beerseba. No es necesario situar los campamentos de Génesis dentro del tell ni identificar sus pozos con los excavados en la ciudad de la Edad del Hierro.",
+          "referencias": "Gn 21:14; contexto arqueológico",
+          "fuentes": [
+            "BES",
+            "BeerCrit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BeerCrit",
+              "localizador": "ocupación principalmente Hierro XI–VIII a. C.; interpretación patrimonial",
+              "acceso": "extractos editoriales consultados; autor pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "La ocupación urbana conocida de Tel Beer Sheva corresponde principalmente a la Edad del Hierro; no se ha documentado allí una ciudad de la Edad del Bronce. Esta diferencia cronológica es importante para interpretar los relatos patriarcales, que describen campamentos, rebaños y pozos, no las fortificaciones excavadas siglos después.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "BeerCrit",
+            "Herzog"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BeerCrit",
+              "localizador": "ocupación principalmente Hierro XI–VIII a. C.; interpretación patrimonial",
+              "acceso": "extractos editoriales consultados; autor pendiente RL-05"
+            },
+            {
+              "fuente": "Herzog",
+              "localizador": "excavaciones, cronología y sistemas de agua",
+              "acceso": "ficha editorial consultada; volúmenes no leídos"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la monarquía de Judá se desarrolló en el tell una población fortificada de trazado planificado. Las excavaciones revelaron viviendas, calles, una puerta monumental y edificios destinados al almacenamiento. Aunque de extensión reducida, cumplía funciones administrativas, económicas y defensivas en la frontera meridional del reino. Los depósitos y almacenes permiten comprender la organización de recursos de una población situada en una zona de transición hacia el desierto.",
+          "referencias": "contexto Hierro II",
+          "fuentes": [
+            "BeerEconom",
+            "Herzog",
+            "UNESCO"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BeerEconom",
+              "localizador": "centro administrativo y económico de Judá; metadatos completos pendientes",
+              "acceso": "extracto de ficha consultado"
+            },
+            {
+              "fuente": "Herzog",
+              "localizador": "excavaciones, cronología y sistemas de agua",
+              "acceso": "ficha editorial consultada; volúmenes no leídos"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "planificación urbana y sistemas hidráulicos",
+              "acceso": "extracto web consultado 2026-12-15"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "El abastecimiento de agua fue esencial para la población. Junto a la entrada se conserva un pozo de unos 69 metros de profundidad; dentro del recinto se construyó además un sistema de recogida y almacenamiento de agua. Ambas instalaciones ilustran las soluciones hidráulicas de la ciudad durante la Edad del Hierro. No se identifican con el pozo Seba ni con el pozo de Abraham.",
+          "referencias": "contexto hidráulico",
+          "fuentes": [
+            "Parks",
+            "Herzog",
+            "BeerArch"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Parks",
+              "localizador": "pozo 69 m, altar de cuatro cuernos",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "Herzog",
+              "localizador": "excavaciones, cronología y sistemas de agua",
+              "acceso": "ficha editorial consultada; volúmenes no leídos"
+            },
+            {
+              "fuente": "BeerArch",
+              "localizador": "identificación, almacenes, trazado urbano y altar reutilizado",
+              "acceso": "extracto consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "También se recuperaron bloques reutilizados de un altar de cuatro cuernos, reconstruido a partir de sus piezas. El hallazgo aporta información sobre el culto de la monarquía y su reorganización, aunque se discuten la ubicación original y las circunstancias de su desmontaje. En 2005, el yacimiento fue inscrito junto a Meguidó y Hazor en la Lista del Patrimonio Mundial.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "BeerArch",
+            "Parks",
+            "UNESCO",
+            "BeerCrit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BeerArch",
+              "localizador": "identificación, almacenes, trazado urbano y altar reutilizado",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Parks",
+              "localizador": "pozo 69 m, altar de cuatro cuernos",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "planificación urbana y sistemas hidráulicos",
+              "acceso": "extracto web consultado 2026-12-15"
+            },
+            {
+              "fuente": "BeerCrit",
+              "localizador": "ocupación principalmente Hierro XI–VIII a. C.; interpretación patrimonial",
+              "acceso": "extractos editoriales consultados; autor pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R12",
+          "seccion": "Simbolismo",
+          "texto": "**Pacto y acceso al agua.** Los relatos de Abraham e Isaac presentan Beerseba como lugar donde se formalizan acuerdos entre familias pastoriles y autoridades locales. La posesión de un pozo y el reconocimiento público de los derechos sobre él resultan fundamentales para la continuidad del asentamiento.",
+          "referencias": "Gn 21:22–34; 26:23–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R13",
+          "seccion": "Simbolismo",
+          "texto": "**Promesa y tránsito.** Beerseba es lugar de culto y de partida en los viajes de los patriarcas. El encuentro de Jacob con Dios antes de bajar a Egipto vincula la localidad con la promesa de protección y retorno.",
+          "referencias": "Gn 46:1–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-R14",
+          "seccion": "Etimología",
+          "texto": "El hebreo bəʾēr šeḇaʿ (בְּאֵר שֶׁבַע) combina bəʾēr, pozo, con un elemento que se relaciona con siete y con la raíz del juramento. Génesis 21:28–31 enlaza las siete corderas y el juramento de Abraham y Abimelec; Génesis 26:33 vuelve a explicar el nombre mediante Seba. De ahí las interpretaciones tradicionales pozo de los siete y pozo del juramento.",
+          "referencias": "Gn 21:28–31; 26:31–33",
+          "fuentes": [
+            "BES",
+            "BDB",
+            "RF"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/beerseba-A1",
+          "texto": "Distinguir localidad, desierto homónimo y tell de la Edad del Hierro.",
+          "fuentes": [
+            "BES",
+            "BeerCrit",
+            "Herzog"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BeerCrit",
+              "localizador": "ocupación principalmente Hierro XI–VIII a. C.; interpretación patrimonial",
+              "acceso": "extractos editoriales consultados; autor pendiente RL-05"
+            },
+            {
+              "fuente": "Herzog",
+              "localizador": "excavaciones, cronología y sistemas de agua",
+              "acceso": "ficha editorial consultada; volúmenes no leídos"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-A2",
+          "texto": "Desarrollar función administrativa y económica, planificación y sistemas hidráulicos.",
+          "fuentes": [
+            "UNESCO",
+            "BeerEconom",
+            "Parks"
+          ],
+          "localizadores": [
+            {
+              "fuente": "UNESCO",
+              "localizador": "planificación urbana y sistemas hidráulicos",
+              "acceso": "extracto web consultado 2026-12-15"
+            },
+            {
+              "fuente": "BeerEconom",
+              "localizador": "centro administrativo y económico de Judá; metadatos completos pendientes",
+              "acceso": "extracto de ficha consultado"
+            },
+            {
+              "fuente": "Parks",
+              "localizador": "pozo 69 m, altar de cuatro cuernos",
+              "acceso": "extracto institucional consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-A3",
+          "texto": "Conservar diez menciones y tres asociaciones; no atribuir pozos antiguos a los patriarcas.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Plan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "RL-03h.1",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/beerseba-A4",
+          "texto": "Preservar doble juego etimológico siete/juramento; distinguir Seba.",
+          "fuentes": [
+            "BES",
+            "BDB",
+            "RF"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No identificar pozos del tell o de la ciudad moderna con Abraham, Agar o Isaac. Candidatos RL-04: pozo, sistema hidráulico, altar de cuatro cuernos; licencia y pies pendientes.",
+      "palabras": 835,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 21:14",
+          "Gn 21:31",
+          "Gn 21:32",
+          "Gn 21:33",
+          "Gn 22:19",
+          "Gn 26:23",
+          "Gn 26:33",
+          "Gn 28:10",
+          "Gn 46:1",
+          "Gn 46:5"
+        ],
+        "plan": [
+          "Gn 21:14",
+          "Gn 21:31",
+          "Gn 21:32",
+          "Gn 21:33",
+          "Gn 22:19",
+          "Gn 26:23",
+          "Gn 26:33",
+          "Gn 28:10",
+          "Gn 46:1",
+          "Gn 46:5"
+        ],
+        "html_sha": "0bafd5398934297d39eff734a94884bb090d4276"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/gaza",
+      "titulo": "Gaza",
+      "propuesta": "RL-03h.1b",
+      "nivel": "medio-amplio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "עַזָּה",
+      "transliteracion": "ʿazzāh",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada ciudad histórica",
+      "certeza_ubicacion": "Gaza actual; extensión antigua variable",
+      "precision_geometrica_provisional": "ciudad",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua ciudad del sur de la llanura costera de Canaán, fue un importante centro comercial y estratégico en la antigüedad debido a su ubicación en la costa del Mediterráneo, en la ruta que conectaba Egipto con Canaán y Mesopotamia. Génesis la menciona como referencia territorial; durante el Bronce Reciente fue un centro de la presencia egipcia y posteriormente una de las principales ciudades filisteas."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 menciona Gaza al describir el territorio de los cananeos, desde Sidón hacia Gerar. En este pasaje funciona como referencia geográfica y no como escenario de un episodio protagonizado por los patriarcas. Josué 11:22 y 13:3 incluyen Gaza en las referencias a las poblaciones de la región filistea.",
+            "Durante el período de los filisteos, Gaza fue una de sus principales ciudades-estado, conocida por su fortaleza y como lugar del famoso episodio bíblico de Sansón (Jueces 16). Los profetas mencionan Gaza entre las ciudades filisteas y denuncian, entre otras acciones, la deportación y venta de poblaciones (Am 1:6–8). En el Nuevo Testamento, Hechos 8:26 alude al camino que baja de Jerusalén a Gaza."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Gaza corresponde a la ciudad histórica de Ghazza, en la actual Franja de Gaza. Se encuentra cerca del Mediterráneo, en el corredor que comunicaba Egipto con el Levante. La ciudad antigua se situaba tierra adentro respecto de su puerto; el acceso al litoral y a las rutas terrestres favoreció el intercambio entre el valle del Nilo, Canaán y Arabia. Deben distinguirse la ciudad propiamente dicha y los yacimientos del entorno de Wadi Gaza, entre ellos Tell el-Ajjul y Tell es-Sakan."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La región de Gaza estuvo integrada desde el Bronce Antiguo en redes de comunicación con Egipto. Los yacimientos del entorno muestran un desarrollo urbano anterior a la documentación segura de la ciudad propiamente dicha. En Tell el-Ajjul, los materiales del Bronce Medio reflejan contactos marítimos con Chipre y relaciones con Egipto. Durante el Bronce Reciente, Gaza adquirió importancia como sede de la administración egipcia en el sur de Canaán. La ubicación de la población antigua bajo la ciudad posterior dificulta reconstruir su extensión en cada período.",
+            "En la Edad del Hierro, Gaza formó parte de las ciudades filisteas de la llanura meridional. Su posición le permitió participar en los intercambios entre Egipto y Arabia. Los testimonios asirios del reinado de Tiglatpileser III documentan al rey Hanunu y la incorporación de Gaza al sistema de dependencias asirias durante el siglo VIII a. C. La ciudad funcionó como estación comercial al servicio de esas redes.",
+            "Bajo los imperios babilónico y persa mantuvo una posición comercial y militar destacada. Durante el período persa, sus monedas muestran vínculos con el mundo griego y su comercio siguió orientado hacia Arabia. Tras la conquista de Alejandro Magno en 332 a. C., Gaza pasó por sucesivas etapas de dominio helenístico y romano, conservando su relevancia económica y cultural."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʿazzāh (עַזָּה) se asocia tradicionalmente con la raíz ʿ-z-z, que expresa fuerza o vigor. La interpretación fuerte o fortificada es compatible con el carácter del topónimo, aunque no determina la causa histórica de su denominación."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Jos 11:22; 13:3",
+          "Jue 16",
+          "Am 1:6–8",
+          "Hch 8:26"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Gaza"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "situar_despues_introduccion_geografica_o_mixta_provisional",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Gaza",
+            "index": 31
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "tras_introduccion_provisional"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/gerar",
+        "lugares/canaan",
+        "lugares/sidon"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "GazaOCD",
+        "GazaBronze",
+        "Post",
+        "GazaAssyria",
+        "BDB",
+        "RL02",
+        "Plan"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/gaza-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua ciudad del sur de la llanura costera de Canaán, fue un importante centro comercial y estratégico en la antigüedad debido a su ubicación en la costa del Mediterráneo, en la ruta que conectaba Egipto con Canaán y Mesopotamia. Génesis la menciona como referencia territorial; durante el Bronce Reciente fue un centro de la presencia egipcia y posteriormente una de las principales ciudades filisteas.",
+          "referencias": "Gn 10:19; contexto histórico",
+          "fuentes": [
+            "BES",
+            "GazaOCD",
+            "GazaBronze"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "GazaBronze",
+              "localizador": "Tell es-Sakan, Tell el-Ajjul y ascenso de Gaza como centro egipcio",
+              "acceso": "extracto textual consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 menciona Gaza al describir el territorio de los cananeos, desde Sidón hacia Gerar. En este pasaje funciona como referencia geográfica y no como escenario de un episodio protagonizado por los patriarcas. Josué 11:22 y 13:3 incluyen Gaza en las referencias a las poblaciones de la región filistea.",
+          "referencias": "Gn 10:19; Jos 11:22; 13:3",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante el período de los filisteos, Gaza fue una de sus principales ciudades-estado, conocida por su fortaleza y como lugar del famoso episodio bíblico de Sansón (Jueces 16). Los profetas mencionan Gaza entre las ciudades filisteas y denuncian, entre otras acciones, la deportación y venta de poblaciones (Am 1:6–8). En el Nuevo Testamento, Hechos 8:26 alude al camino que baja de Jerusalén a Gaza.",
+          "referencias": "Jue 16; Am 1:6–8; Hch 8:26",
+          "fuentes": [
+            "Post",
+            "GazaOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            },
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Gaza corresponde a la ciudad histórica de Ghazza, en la actual Franja de Gaza. Se encuentra cerca del Mediterráneo, en el corredor que comunicaba Egipto con el Levante. La ciudad antigua se situaba tierra adentro respecto de su puerto; el acceso al litoral y a las rutas terrestres favoreció el intercambio entre el valle del Nilo, Canaán y Arabia. Deben distinguirse la ciudad propiamente dicha y los yacimientos del entorno de Wadi Gaza, entre ellos Tell el-Ajjul y Tell es-Sakan.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "GazaOCD",
+            "GazaBronze"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "GazaBronze",
+              "localizador": "Tell es-Sakan, Tell el-Ajjul y ascenso de Gaza como centro egipcio",
+              "acceso": "extracto textual consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "La región de Gaza estuvo integrada desde el Bronce Antiguo en redes de comunicación con Egipto. Los yacimientos del entorno muestran un desarrollo urbano anterior a la documentación segura de la ciudad propiamente dicha. En Tell el-Ajjul, los materiales del Bronce Medio reflejan contactos marítimos con Chipre y relaciones con Egipto. Durante el Bronce Reciente, Gaza adquirió importancia como sede de la administración egipcia en el sur de Canaán. La ubicación de la población antigua bajo la ciudad posterior dificulta reconstruir su extensión en cada período.",
+          "referencias": "contexto Bronce",
+          "fuentes": [
+            "GazaBronze",
+            "GazaOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaBronze",
+              "localizador": "Tell es-Sakan, Tell el-Ajjul y ascenso de Gaza como centro egipcio",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "En la Edad del Hierro, Gaza formó parte de las ciudades filisteas de la llanura meridional. Su posición le permitió participar en los intercambios entre Egipto y Arabia. Los testimonios asirios del reinado de Tiglatpileser III documentan al rey Hanunu y la incorporación de Gaza al sistema de dependencias asirias durante el siglo VIII a. C. La ciudad funcionó como estación comercial al servicio de esas redes.",
+          "referencias": "contexto Hierro II",
+          "fuentes": [
+            "GazaAssyria",
+            "GazaOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaAssyria",
+              "localizador": "Hanunu y estación comercial asiria, 734 a. C.",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Bajo los imperios babilónico y persa mantuvo una posición comercial y militar destacada. Durante el período persa, sus monedas muestran vínculos con el mundo griego y su comercio siguió orientado hacia Arabia. Tras la conquista de Alejandro Magno en 332 a. C., Gaza pasó por sucesivas etapas de dominio helenístico y romano, conservando su relevancia económica y cultural.",
+          "referencias": "contexto posmonárquico",
+          "fuentes": [
+            "GazaOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-R8",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʿazzāh (עַזָּה) se asocia tradicionalmente con la raíz ʿ-z-z, que expresa fuerza o vigor. La interpretación fuerte o fortificada es compatible con el carácter del topónimo, aunque no determina la causa histórica de su denominación.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "BDB"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/gaza-A1",
+          "texto": "Mantener título y mención BES; preservar contenido geográfico-comercial de introducción, matizando superlativo no demostrado 'una de las más antiguas del mundo'.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "GazaOCD"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-A2",
+          "texto": "Diferenciar Gaza ciudad y yacimientos vecinos; no atribuir ajuares de Tell el-Ajjul a la ciudad de Génesis.",
+          "fuentes": [
+            "GazaBronze"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaBronze",
+              "localizador": "Tell es-Sakan, Tell el-Ajjul y ascenso de Gaza como centro egipcio",
+              "acceso": "extracto textual consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-A3",
+          "texto": "Desarrollar papel estratégico y comercial egipcio, filisteo, asirio y posterior; conservar Sansón.",
+          "fuentes": [
+            "GazaOCD",
+            "GazaAssyria",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GazaOCD",
+              "localizador": "ruta Egipto-Asia, comercio arábigo, etapas históricas",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "GazaAssyria",
+              "localizador": "Hanunu y estación comercial asiria, 734 a. C.",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gaza-A4",
+          "texto": "Conservar mapa, sin extender geometría moderna a la ciudad antigua.",
+          "fuentes": [
+            "RL02",
+            "Plan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "RL-03h.1",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "La conservación literal de la introducción en RL-02 era estructural: se propone expresamente sustituir solo el superlativo no acreditado y explicitar el sujeto. No abordar historia contemporánea. Cotejar referencia etimológica RL-05.",
+      "palabras": 505,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19"
+        ],
+        "plan": [
+          "Gn 10:19"
+        ],
+        "html_sha": "c7bf13bb44725edb760b8a829f06eff645da3970"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/gerar",
+      "titulo": "Gerar",
+      "propuesta": "RL-03h.1c",
+      "nivel": "amplio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "גְּרָר",
+      "transliteracion": "gərār",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada ciudad y territorio narrativos",
+      "certeza_ubicacion": "Tel Haror candidato importante; alternativas abiertas",
+      "precision_geometrica_provisional": "regional; punto candidato",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Localidad y territorio del sur de Canaán, entre la llanura de Gaza y el Neguev. Génesis presenta Gerar como sede de Abimelec y escenario de las estancias de Abraham e Isaac, de sus acuerdos con las autoridades locales y de conflictos por los recursos hídricos. Su ubicación exacta es discutida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 utiliza Gerar como referencia en la descripción del territorio de los cananeos. Abraham se estableció temporalmente allí después de trasladarse a la región del Neguev. Cuando dijo que Sara era su hermana, Abimelec, rey de Gerar, mandó traerla. Tras recibir una advertencia divina, devolvió a Sara y permitió a Abraham residir en su territorio (Gn 20). Más tarde, Abraham y Abimelec celebraron un pacto en Beerseba (Gn 21:22–34).",
+            "Durante una época de hambre, Isaac fue a Gerar, donde el relato presenta a Abimelec como rey de los filisteos. Allí se produjo un episodio parecido al de Abraham y Sara, esta vez relacionado con Rebeca. Isaac sembró en la región, obtuvo una cosecha abundante y prosperó con sus rebaños y ganado. Abimelec le pidió que se marchara, e Isaac trasladó su campamento al valle de Gerar (Gn 26:1–17).",
+            "Isaac reabrió los pozos de su padre y sus siervos excavaron otros. Los pastores de Gerar disputaron los dos primeros, Esec y Sitna. Isaac se desplazó y excavó Rehobot, que no fue disputado. Después subió a Beerseba, donde Abimelec fue a verlo para establecer un pacto (Gn 26:18–33). Segunda de Crónicas 14:13–14 menciona posteriormente Gerar y las poblaciones de su entorno en el relato de Asa."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Las propuestas de identificación sitúan Gerar en el sector occidental del Neguev, entre Gaza y Beerseba. Entre los candidatos destaca Tel Haror (Tell Abu Hureirah), cerca del cauce conocido como Wadi esh-Sharia o Nahal Gerar, unos veinte kilómetros al noroeste de Beerseba. También se ha propuesto Tell esh-Sharia, situado en el mismo sistema de valles, y en la historia de la investigación se consideró Tell Jemmeh.",
+            "La identificación con Tel Haror no es unánime. Aunque se ha aducido la proximidad de topónimos posteriores y la importancia del asentamiento, Ido Koch propuso identificar Tel Haror con Yurza o Arza y situó el desarrollo de Gerar en otro contexto regional. La identificación de la ciudad y la del valle deben evaluarse conjuntamente, sin dar por localizado cada pozo mencionado en Génesis."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Tel Haror, uno de los candidatos, conoció una importante ocupación durante el Bronce Medio. Las excavaciones documentaron un complejo religioso y depósitos de restos animales. Entre los hallazgos destaca el enterramiento ritual de un asno provisto de piezas metálicas relacionadas con su aparejo. Los materiales cerámicos locales e importados reflejan contactos regionales y ofrecen información sobre el transporte, la ganadería y las prácticas religiosas de una población cananea.",
+            "Las fases de la Edad del Hierro muestran cambios en la importancia del asentamiento. Israel Finkelstein ha relacionado el marco filisteo de los relatos de Gerar con el contexto del Hierro II, cuando el lugar habría adquirido mayor relevancia regional. Esta interpretación depende tanto de la identificación del sitio como de la datación de las tradiciones narrativas. La presencia de pueblos denominados filisteos en el texto no basta por sí sola para atribuir a los habitantes del Bronce Medio una identidad filistea.",
+            "El relato de Isaac describe un territorio donde coinciden agricultura, ganadería y autoridades sedentarias. Los rebaños necesitan acceso estable a fuentes de agua, mientras que el cultivo de los suelos del valle depende de la disponibilidad de agua y de las lluvias. El conflicto por los pozos y los pactos de Génesis ilustran la tensión entre los intereses de estos grupos, sin permitir reconstruir un régimen jurídico uniforme para toda la región."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Convivencia y conflicto.** La estancia de los patriarcas en Gerar muestra la necesidad de negociar con las poblaciones locales, especialmente en lo relativo a la seguridad y al agua. El desplazamiento de Isaac desde los pozos disputados hasta Rehobot y Beerseba conduce a una solución pacífica del conflicto."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo gərār (גְּרָר) se ha relacionado con la raíz g-r-r, arrastrar. También se han propuesto interpretaciones vinculadas a la topografía de la región. El significado originario del topónimo es incierto."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 20:1",
+          "Gn 20:2",
+          "Gn 26:1",
+          "Gn 26:6",
+          "Gn 26:17",
+          "Gn 26:20",
+          "Gn 26:26"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Gn 20",
+          "Gn 21:22–34",
+          "Gn 26:1–33",
+          "2 Cr 14:13–14"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Gerar?"
+          },
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "Gerar*"
+          },
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Gerar"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Gerar?",
+            "index": 32
+          },
+          {
+            "mapa": "cumplimiento",
+            "escena": "20",
+            "rotulo": "Gerar*",
+            "index": 9
+          },
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Gerar",
+            "index": 0
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/gaza",
+        "lugares/beerseba",
+        "lugares/esec",
+        "lugares/sitna",
+        "lugares/rehobot-pozo",
+        "lugares/seba-pozo",
+        "lugares/neguev"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "GerarEl",
+        "Post",
+        "Klenck",
+        "Koch",
+        "Haror",
+        "Fink",
+        "GerLex",
+        "BDB",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/gerar-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Localidad y territorio del sur de Canaán, entre la llanura de Gaza y el Neguev. Génesis presenta Gerar como sede de Abimelec y escenario de las estancias de Abraham e Isaac, de sus acuerdos con las autoridades locales y de conflictos por los recursos hídricos. Su ubicación exacta es discutida.",
+          "referencias": "Gn 10:19; 20:1–2; 26:1–26",
+          "fuentes": [
+            "BES",
+            "GerarEl"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 utiliza Gerar como referencia en la descripción del territorio de los cananeos. Abraham se estableció temporalmente allí después de trasladarse a la región del Neguev. Cuando dijo que Sara era su hermana, Abimelec, rey de Gerar, mandó traerla. Tras recibir una advertencia divina, devolvió a Sara y permitió a Abraham residir en su territorio (Gn 20). Más tarde, Abraham y Abimelec celebraron un pacto en Beerseba (Gn 21:22–34).",
+          "referencias": "Gn 10:19; 20; 21:22–34",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante una época de hambre, Isaac fue a Gerar, donde el relato presenta a Abimelec como rey de los filisteos. Allí se produjo un episodio parecido al de Abraham y Sara, esta vez relacionado con Rebeca. Isaac sembró en la región, obtuvo una cosecha abundante y prosperó con sus rebaños y ganado. Abimelec le pidió que se marchara, e Isaac trasladó su campamento al valle de Gerar (Gn 26:1–17).",
+          "referencias": "Gn 26:1–17",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Isaac reabrió los pozos de su padre y sus siervos excavaron otros. Los pastores de Gerar disputaron los dos primeros, Esec y Sitna. Isaac se desplazó y excavó Rehobot, que no fue disputado. Después subió a Beerseba, donde Abimelec fue a verlo para establecer un pacto (Gn 26:18–33). Segunda de Crónicas 14:13–14 menciona posteriormente Gerar y las poblaciones de su entorno en el relato de Asa.",
+          "referencias": "Gn 26:18–33; 2 Cr 14:13–14",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo exhaustivo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Las propuestas de identificación sitúan Gerar en el sector occidental del Neguev, entre Gaza y Beerseba. Entre los candidatos destaca Tel Haror (Tell Abu Hureirah), cerca del cauce conocido como Wadi esh-Sharia o Nahal Gerar, unos veinte kilómetros al noroeste de Beerseba. También se ha propuesto Tell esh-Sharia, situado en el mismo sistema de valles, y en la historia de la investigación se consideró Tell Jemmeh.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "GerarEl",
+            "Klenck"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            },
+            {
+              "fuente": "Klenck",
+              "localizador": "fauna, ganadería y sacrificios; Bronce Medio",
+              "acceso": "ficha editorial consultada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación con Tel Haror no es unánime. Aunque se ha aducido la proximidad de topónimos posteriores y la importancia del asentamiento, Ido Koch propuso identificar Tel Haror con Yurza o Arza y situó el desarrollo de Gerar en otro contexto regional. La identificación de la ciudad y la del valle deben evaluarse conjuntamente, sin dar por localizado cada pozo mencionado en Génesis.",
+          "referencias": "contexto geográfico y epigráfico",
+          "fuentes": [
+            "Koch",
+            "GerarEl"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Koch",
+              "localizador": "hipótesis alternativa Tel Haror = Yurza/Arza",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Tel Haror, uno de los candidatos, conoció una importante ocupación durante el Bronce Medio. Las excavaciones documentaron un complejo religioso y depósitos de restos animales. Entre los hallazgos destaca el enterramiento ritual de un asno provisto de piezas metálicas relacionadas con su aparejo. Los materiales cerámicos locales e importados reflejan contactos regionales y ofrecen información sobre el transporte, la ganadería y las prácticas religiosas de una población cananea.",
+          "referencias": "contexto arqueológico Bronce Medio",
+          "fuentes": [
+            "Haror",
+            "Klenck"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Haror",
+              "localizador": "recinto sagrado, enterramiento de asno y cerámica importada",
+              "acceso": "resumen y extracto del artículo consultados"
+            },
+            {
+              "fuente": "Klenck",
+              "localizador": "fauna, ganadería y sacrificios; Bronce Medio",
+              "acceso": "ficha editorial consultada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Las fases de la Edad del Hierro muestran cambios en la importancia del asentamiento. Israel Finkelstein ha relacionado el marco filisteo de los relatos de Gerar con el contexto del Hierro II, cuando el lugar habría adquirido mayor relevancia regional. Esta interpretación depende tanto de la identificación del sitio como de la datación de las tradiciones narrativas. La presencia de pueblos denominados filisteos en el texto no basta por sí sola para atribuir a los habitantes del Bronce Medio una identidad filistea.",
+          "referencias": "contexto histórico; hipótesis historiográfica",
+          "fuentes": [
+            "Fink",
+            "Koch",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Fink",
+              "localizador": "Gerar en Hierro I y II; hipótesis de contexto narrativo tardío",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Koch",
+              "localizador": "hipótesis alternativa Tel Haror = Yurza/Arza",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "El relato de Isaac describe un territorio donde coinciden agricultura, ganadería y autoridades sedentarias. Los rebaños necesitan acceso estable a fuentes de agua, mientras que el cultivo de los suelos del valle depende de la disponibilidad de agua y de las lluvias. El conflicto por los pozos y los pactos de Génesis ilustran la tensión entre los intereses de estos grupos, sin permitir reconstruir un régimen jurídico uniforme para toda la región.",
+          "referencias": "Gn 26:12–33",
+          "fuentes": [
+            "BES",
+            "Klenck"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Klenck",
+              "localizador": "fauna, ganadería y sacrificios; Bronce Medio",
+              "acceso": "ficha editorial consultada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R10",
+          "seccion": "Simbolismo",
+          "texto": "**Convivencia y conflicto.** La estancia de los patriarcas en Gerar muestra la necesidad de negociar con las poblaciones locales, especialmente en lo relativo a la seguridad y al agua. El desplazamiento de Isaac desde los pozos disputados hasta Rehobot y Beerseba conduce a una solución pacífica del conflicto.",
+          "referencias": "Gn 20; 21:22–34; 26:17–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-R11",
+          "seccion": "Etimología",
+          "texto": "El hebreo gərār (גְּרָר) se ha relacionado con la raíz g-r-r, arrastrar. También se han propuesto interpretaciones vinculadas a la topografía de la región. El significado originario del topónimo es incierto.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "GerLex",
+            "BDB",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GerLex",
+              "localizador": "Gerar, significado discutido",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/gerar-A1",
+          "texto": "Conservar asentamiento; distinguir ciudad, territorio y valle; calificar Tel Haror como candidato, no identificación segura.",
+          "fuentes": [
+            "BES",
+            "GerarEl",
+            "Koch"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            },
+            {
+              "fuente": "Koch",
+              "localizador": "hipótesis alternativa Tel Haror = Yurza/Arza",
+              "acceso": "extracto indexado consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-A2",
+          "texto": "Desarrollar arqueología de Tel Haror como condicional, distinguir Bronce y Hierro y evitar retroproyección étnica.",
+          "fuentes": [
+            "Haror",
+            "Klenck",
+            "Fink"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Haror",
+              "localizador": "recinto sagrado, enterramiento de asno y cerámica importada",
+              "acceso": "resumen y extracto del artículo consultados"
+            },
+            {
+              "fuente": "Klenck",
+              "localizador": "fauna, ganadería y sacrificios; Bronce Medio",
+              "acceso": "ficha editorial consultada"
+            },
+            {
+              "fuente": "Fink",
+              "localizador": "Gerar en Hierro I y II; hipótesis de contexto narrativo tardío",
+              "acceso": "extracto indexado consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-A3",
+          "texto": "Ampliar funciones económicas y recursos hídricos según Gn 26; conservar ocho menciones y tres mapas.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/gerar-A4",
+          "texto": "Conservar hipótesis etimológica sin afirmar significado originario.",
+          "fuentes": [
+            "GerLex",
+            "BDB"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GerLex",
+              "localizador": "Gerar, significado discutido",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No identificar Abimelec de Gn 20 y 26 como una misma persona ni como título dinástico seguro. Koch y Finkelstein consultados mediante extractos; RL-05 cotejar íntegros. RL-04 evaluar tres marcadores. Candidato gráfico: hallazgo de asno con aparejos Tel Haror, claramente contextual.",
+      "palabras": 685,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19",
+          "Gn 20:1",
+          "Gn 20:2",
+          "Gn 26:1",
+          "Gn 26:6",
+          "Gn 26:17",
+          "Gn 26:20",
+          "Gn 26:26"
+        ],
+        "plan": [
+          "Gn 10:19",
+          "Gn 20:1",
+          "Gn 20:2",
+          "Gn 26:1",
+          "Gn 26:6",
+          "Gn 26:17",
+          "Gn 26:20",
+          "Gn 26:26"
+        ],
+        "html_sha": "c7a5c56af58e9816d67de0273219cf691538caf6"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/esec",
+      "titulo": "Esec (pozo)",
+      "propuesta": "RL-03h.1d",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "עֵשֶׂק",
+      "transliteracion": "ʿēśeq",
+      "tipo": "pozo",
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "valle de Gerar; punto desconocido",
+      "precision_geometrica_provisional": "sin punto",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Pozo excavado por los siervos de Isaac en el valle de Gerar y disputado por los pastores de la región. Su nombre recuerda el conflicto por el acceso al agua."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Los siervos de Isaac encontraron agua que brotaba en el valle. Los pastores de Gerar reclamaron el agua como propia y discutieron con los de Isaac. Por ello Isaac dio al pozo el nombre Esec. Los conflictos continuaron en Sitna, hasta que Isaac se desplazó y excavó Rehobot sin oposición. El episodio pone de manifiesto la importancia del agua para la subsistencia de los rebaños y el establecimiento de campamentos (Gn 26:19–22)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El texto lo sitúa en el valle de Gerar, relacionado habitualmente con Wadi esh-Sharia o Nahal Gerar, en el oeste del Neguev. Su emplazamiento exacto es desconocido."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʿēśeq (עֵשֶׂק) significa contienda o disputa. El propio relato explica el nombre mediante un verbo de la misma raíz, en alusión al desacuerdo entre los pastores por el agua."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 26:20"
+        ],
+        "apoyo": [
+          "Gn 26:17–22"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Pozo de Esec"
+      ],
+      "relaciones_candidatas": [
+        "lugares/gerar",
+        "lugares/sitna",
+        "lugares/rehobot-pozo"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "GerarEl",
+        "Heb26",
+        "BDB",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/esec-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Pozo excavado por los siervos de Isaac en el valle de Gerar y disputado por los pastores de la región. Su nombre recuerda el conflicto por el acceso al agua.",
+          "referencias": "Gn 26:19–20",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/esec-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Los siervos de Isaac encontraron agua que brotaba en el valle. Los pastores de Gerar reclamaron el agua como propia y discutieron con los de Isaac. Por ello Isaac dio al pozo el nombre Esec. Los conflictos continuaron en Sitna, hasta que Isaac se desplazó y excavó Rehobot sin oposición. El episodio pone de manifiesto la importancia del agua para la subsistencia de los rebaños y el establecimiento de campamentos (Gn 26:19–22).",
+          "referencias": "Gn 26:19–22",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/esec-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "El texto lo sitúa en el valle de Gerar, relacionado habitualmente con Wadi esh-Sharia o Nahal Gerar, en el oeste del Neguev. Su emplazamiento exacto es desconocido.",
+          "referencias": "Gn 26:17–20",
+          "fuentes": [
+            "BES",
+            "GerarEl"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/esec-R4",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʿēśeq (עֵשֶׂק) significa contienda o disputa. El propio relato explica el nombre mediante un verbo de la misma raíz, en alusión al desacuerdo entre los pastores por el agua.",
+          "referencias": "Gn 26:20",
+          "fuentes": [
+            "BES",
+            "Heb26",
+            "BDB"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/esec-A1",
+          "texto": "Mantener pozo y una mención; conservar relación regional sin geometría individual.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "GerarEl"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "GerarEl",
+              "localizador": "alternativas Tel Haror, Tell esh-Sharia, Tell Jemmeh; conservación del topónimo",
+              "acceso": "extracto consultado; autor y fecha por cotejar"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/esec-A2",
+          "texto": "Distinguir pozo nuevo de los reabiertos de Abraham; mantener juego etimológico.",
+          "fuentes": [
+            "BES",
+            "Heb26",
+            "BDB"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "No inferir ubicación a partir del orden narrativo.",
+      "palabras": 160,
+      "base_RL02": {
+        "tipo": "pozo",
+        "menciones": [
+          "Gn 26:20"
+        ],
+        "plan": [
+          "Gn 26:20"
+        ],
+        "html_sha": "b335eb0aeb2fabf3999ab0be41f22978da7f6c61"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ]
+    },
+    {
+      "id_ficha": "lugares/rehobot-pozo",
+      "titulo": "Rehobot (pozo)",
+      "propuesta": "RL-03h.1e",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "רְחֹבוֹת",
+      "transliteracion": "rəḥōḇôṯ",
+      "tipo": "pozo",
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "Neguev; emplazamiento discutido",
+      "precision_geometrica_provisional": "mapa heredado sujeto a RL-04",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Pozo excavado por Isaac después de las disputas por Esec y Sitna. A diferencia de los anteriores, su acceso no fue disputado y su nombre expresa el espacio concedido para prosperar."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de las disputas en el valle de Gerar, Isaac se desplazó y excavó otro pozo. Al no surgir una nueva disputa, lo llamó Rehobot y expresó que el Señor les había dado espacio para prosperar en la tierra. Desde allí subió a Beerseba (Gn 26:22–23)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Una identificación tradicional relaciona Rehobot con las ruinas de Khirbet Ruheibeh, al sur de Beerseba, debido a la semejanza de los topónimos. Se han propuesto otros emplazamientos entre Gerar y Beerseba. La ubicación exacta del pozo es incierta. No debe confundirse con Rehoboth-Ir de Génesis 10:11 ni con Rehobot del Río de Génesis 36:37."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo rəḥōḇôṯ (רְחֹבוֹת) es una forma plural asociada a espacios amplios. Génesis 26:22 relaciona el nombre con el verbo rāḥaḇ, ensanchar, en referencia al espacio que Dios había concedido a Isaac para vivir y prosperar."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 26:22"
+        ],
+        "apoyo": [
+          "Gn 26:20–23",
+          "Gn 10:11; 36:37 (distinción)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Rehobot (pozo)",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Rehobot (pozo)",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Pozo de Rehobot"
+      ],
+      "relaciones_candidatas": [
+        "lugares/gerar",
+        "lugares/esec",
+        "lugares/sitna",
+        "lugares/beerseba"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Hastings",
+        "RL02",
+        "Heb26",
+        "BDB",
+        "RF"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/rehobot-pozo-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Pozo excavado por Isaac después de las disputas por Esec y Sitna. A diferencia de los anteriores, su acceso no fue disputado y su nombre expresa el espacio concedido para prosperar.",
+          "referencias": "Gn 26:20–22",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rehobot-pozo-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de las disputas en el valle de Gerar, Isaac se desplazó y excavó otro pozo. Al no surgir una nueva disputa, lo llamó Rehobot y expresó que el Señor les había dado espacio para prosperar en la tierra. Desde allí subió a Beerseba (Gn 26:22–23).",
+          "referencias": "Gn 26:22–23",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rehobot-pozo-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una identificación tradicional relaciona Rehobot con las ruinas de Khirbet Ruheibeh, al sur de Beerseba, debido a la semejanza de los topónimos. Se han propuesto otros emplazamientos entre Gerar y Beerseba. La ubicación exacta del pozo es incierta. No debe confundirse con Rehoboth-Ir de Génesis 10:11 ni con Rehobot del Río de Génesis 36:37.",
+          "referencias": "Gn 26:22; 10:11; 36:37",
+          "fuentes": [
+            "Hastings",
+            "RL02",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hastings",
+              "localizador": "identificación histórica con er-Ruhaibeh y homónimos",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rehobot-pozo-R4",
+          "seccion": "Etimología",
+          "texto": "El hebreo rəḥōḇôṯ (רְחֹבוֹת) es una forma plural asociada a espacios amplios. Génesis 26:22 relaciona el nombre con el verbo rāḥaḇ, ensanchar, en referencia al espacio que Dios había concedido a Isaac para vivir y prosperar.",
+          "referencias": "Gn 26:22",
+          "fuentes": [
+            "Heb26",
+            "BDB",
+            "RF",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/rehobot-pozo-A1",
+          "texto": "Mantener pozo y una mención; preservar mapa heredado sin validar punto.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rehobot-pozo-A2",
+          "texto": "Mantener Ruheibeh como tradición; reservar propuesta Bīr Abū Juheidim no verificada en esta revisión; distinguir homónimos.",
+          "fuentes": [
+            "Hastings",
+            "RL02",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hastings",
+              "localizador": "identificación histórica con er-Ruhaibeh y homónimos",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/rehobot-pozo-A3",
+          "texto": "Conservar juego de palabras de espacio/ensanchar y sentido narrativo.",
+          "fuentes": [
+            "Heb26",
+            "BDB",
+            "RF"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Bīr Abū Juheidim se conserva en expediente heredado, no como identificación respaldada en texto público hasta cotejo RL-05. RL-04 evaluar marcador Rehobot (pozo).",
+      "palabras": 167,
+      "base_RL02": {
+        "tipo": "pozo",
+        "menciones": [
+          "Gn 26:22"
+        ],
+        "plan": [
+          "Gn 26:22"
+        ],
+        "html_sha": "acb07819e9174ed557a95db35d13e45df9bb55ec"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906) Reyburn, W. D., & Fry, E. McG. (1997)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li><li><a href=\"../../../bibliografia/index.html#bib-reyburn-fry-1997-genesis\">Reyburn, W. D., &amp; Fry, E. McG. (1997)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ]
+    },
+    {
+      "id_ficha": "lugares/seba-pozo",
+      "titulo": "Seba (pozo)",
+      "propuesta": "RL-03h.1f",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "שִׁבְעָה",
+      "transliteracion": "šiḇʿāh",
+      "tipo": "pozo",
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "Beerseba; punto desconocido",
+      "precision_geometrica_provisional": "asociación contextual",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Pozo al que Isaac dio nombre en Beerseba después de celebrar un pacto con Abimelec. El relato vincula su denominación con el nombre de la localidad."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Isaac había levantado su tienda y un altar en Beerseba, donde sus siervos excavaron un pozo. Después de que Isaac y Abimelec se hicieran juramentos y se despidieran en paz, los siervos comunicaron el hallazgo de agua. Isaac llamó Seba al pozo y el narrador relacionó ese nombre con Beerseba (Gn 26:25–33)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El pozo pertenece al entorno de Beerseba. En Tel Beer Sheva y en la ciudad moderna existen pozos antiguos o tradicionales, pero el emplazamiento del pozo de Isaac es desconocido. El relato no establece que fuera el mismo pozo por el que Abraham negoció en Génesis 21."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo šiḇʿāh (שִׁבְעָה) se relaciona tradicionalmente con siete y con la raíz š-b-ʿ, jurar. El contexto inmediato es el juramento de Isaac y Abimelec. La interpretación se conecta con el juego de palabras que explica Beerseba en Génesis 21:28–31."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 26:33"
+        ],
+        "apoyo": [
+          "Gn 21:25–31",
+          "Gn 26:23–33"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Seba (pozo)",
+            "index": 3
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-17-3",
+            "escena": "25-19",
+            "rotulo": "Seba (pozo)",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Pozo de Seba"
+      ],
+      "relaciones_candidatas": [
+        "lugares/beerseba",
+        "lugares/gerar",
+        "lugares/rehobot-pozo"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Parks",
+        "RL02",
+        "BDB",
+        "RF"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/seba-pozo-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Pozo al que Isaac dio nombre en Beerseba después de celebrar un pacto con Abimelec. El relato vincula su denominación con el nombre de la localidad.",
+          "referencias": "Gn 26:31–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seba-pozo-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Isaac había levantado su tienda y un altar en Beerseba, donde sus siervos excavaron un pozo. Después de que Isaac y Abimelec se hicieran juramentos y se despidieran en paz, los siervos comunicaron el hallazgo de agua. Isaac llamó Seba al pozo y el narrador relacionó ese nombre con Beerseba (Gn 26:25–33).",
+          "referencias": "Gn 26:25–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seba-pozo-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "El pozo pertenece al entorno de Beerseba. En Tel Beer Sheva y en la ciudad moderna existen pozos antiguos o tradicionales, pero el emplazamiento del pozo de Isaac es desconocido. El relato no establece que fuera el mismo pozo por el que Abraham negoció en Génesis 21.",
+          "referencias": "Gn 21:25–31; 26:25–33",
+          "fuentes": [
+            "BES",
+            "Parks",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Parks",
+              "localizador": "pozo 69 m, altar de cuatro cuernos",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seba-pozo-R4",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo šiḇʿāh (שִׁבְעָה) se relaciona tradicionalmente con siete y con la raíz š-b-ʿ, jurar. El contexto inmediato es el juramento de Isaac y Abimelec. La interpretación se conecta con el juego de palabras que explica Beerseba en Génesis 21:28–31.",
+          "referencias": "Gn 21:28–31; 26:31–33",
+          "fuentes": [
+            "BES",
+            "BDB",
+            "RF"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/seba-pozo-A1",
+          "texto": "Conservar pozo y una mención; no fusionar con Beerseba ni con pozo de Abraham.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seba-pozo-A2",
+          "texto": "Mantener asociación heredada como contextual; no identificar con pozo arqueológico.",
+          "fuentes": [
+            "Parks",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Parks",
+              "localizador": "pozo 69 m, altar de cuatro cuernos",
+              "acceso": "extracto institucional consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/seba-pozo-A3",
+          "texto": "Conservar relación siete/juramento; reservar lectura Vulgata abundancia para cotejo directo.",
+          "fuentes": [
+            "BDB",
+            "RF",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "RF",
+              "localizador": "Gn 26:22,33",
+              "acceso": "no consultado íntegramente; RL-05"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Verificar variante Vulgata abundantia y referencia de Reyburn y Fry en RL-05; no descartarla definitivamente. RL-04 evaluar marcador Seba.",
+      "palabras": 166,
+      "base_RL02": {
+        "tipo": "pozo",
+        "menciones": [
+          "Gn 26:33"
+        ],
+        "plan": [
+          "Gn 26:33"
+        ],
+        "html_sha": "1e234606f3628d54942e98426035a449b2f9b5d2"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Reyburn, W. D., & Fry, E. McG. (1997)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-reyburn-fry-1997-genesis\">Reyburn, W. D., &amp; Fry, E. McG. (1997)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Beerseba",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/beerseba/index.html\">Beerseba</a></li></ul>"
+          ]
+        }
+      ]
+    },
+    {
+      "id_ficha": "lugares/sitna",
+      "titulo": "Sitna (pozo)",
+      "propuesta": "RL-03h.1g",
+      "nivel": "breve",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "שִׂטְנָה",
+      "transliteracion": "śiṭnāh",
+      "tipo": "pozo",
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "entorno de Gerar; punto desconocido",
+      "precision_geometrica_provisional": "sin punto",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Segundo pozo disputado durante la estancia de Isaac en el entorno de Gerar, después de Esec. Su denominación refleja la hostilidad que encontró su grupo al buscar agua."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de la disputa por Esec se excavó otro pozo, que también provocó un conflicto. Isaac lo llamó Sitna. El relato continúa con un nuevo desplazamiento y la excavación de Rehobot, cuyo uso no fue disputado (Gn 26:20–22)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La narración relaciona Sitna con los desplazamientos de Isaac en el entorno de Gerar. En el siglo XIX, Edward Henry Palmer propuso que el nombre se conservara en Sutnet er-Ruheibeh, un pequeño valle del Neguev cercano a las ruinas asociadas tradicionalmente con Rehobot. Esta propuesta toponímica no permite determinar el emplazamiento exacto del pozo."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo śiṭnāh (שִׂטְנָה) significa hostilidad u oposición y se relaciona con la raíz ś-ṭ-n, oponerse o acusar. El nombre expresa la nueva disputa surgida entre los grupos pastoriles."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 26:21"
+        ],
+        "apoyo": [
+          "Gn 26:17–22"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Pozo de Sitna"
+      ],
+      "relaciones_candidatas": [
+        "lugares/gerar",
+        "lugares/esec",
+        "lugares/rehobot-pozo"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Palmer",
+        "BDB",
+        "Heb26",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sitna-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Segundo pozo disputado durante la estancia de Isaac en el entorno de Gerar, después de Esec. Su denominación refleja la hostilidad que encontró su grupo al buscar agua.",
+          "referencias": "Gn 26:20–21",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sitna-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de la disputa por Esec se excavó otro pozo, que también provocó un conflicto. Isaac lo llamó Sitna. El relato continúa con un nuevo desplazamiento y la excavación de Rehobot, cuyo uso no fue disputado (Gn 26:20–22).",
+          "referencias": "Gn 26:20–22",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sitna-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La narración relaciona Sitna con los desplazamientos de Isaac en el entorno de Gerar. En el siglo XIX, Edward Henry Palmer propuso que el nombre se conservara en Sutnet er-Ruheibeh, un pequeño valle del Neguev cercano a las ruinas asociadas tradicionalmente con Rehobot. Esta propuesta toponímica no permite determinar el emplazamiento exacto del pozo.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Palmer",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Palmer",
+              "localizador": "eco toponímico Sutnet er-Ruheibeh",
+              "acceso": "extracto lexicográfico consultado; fuente primaria de Palmer no consultada"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sitna-R4",
+          "seccion": "Etimología",
+          "texto": "El hebreo śiṭnāh (שִׂטְנָה) significa hostilidad u oposición y se relaciona con la raíz ś-ṭ-n, oponerse o acusar. El nombre expresa la nueva disputa surgida entre los grupos pastoriles.",
+          "referencias": "Gn 26:21",
+          "fuentes": [
+            "BDB",
+            "Heb26",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/sitna-A1",
+          "texto": "Conservar pozo, una mención y ausencia de mapa.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sitna-A2",
+          "texto": "Mantener hipótesis histórica Palmer como eco toponímico, no identificación.",
+          "fuentes": [
+            "Palmer"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Palmer",
+              "localizador": "eco toponímico Sutnet er-Ruheibeh",
+              "acceso": "extracto lexicográfico consultado; fuente primaria de Palmer no consultada"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sitna-A3",
+          "texto": "Preservar etimología y secuencia Esec–Sitna–Rehobot.",
+          "fuentes": [
+            "BDB",
+            "Heb26",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB",
+              "localizador": "entradas de los topónimos hebreos",
+              "acceso": "referencia heredada; entradas pendientes de cotejo directo RL-05"
+            },
+            {
+              "fuente": "Heb26",
+              "localizador": "formas y sentido de Esec, Sitna y Rehobot",
+              "acceso": "extracto textual consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "pasajes indicados",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "Cotejar publicación primaria de Palmer y grafías en RL-05.",
+      "palabras": 149,
+      "base_RL02": {
+        "tipo": "pozo",
+        "menciones": [
+          "Gn 26:21"
+        ],
+        "plan": [
+          "Gn 26:21"
+        ],
+        "html_sha": "6f02d2bc6bd564d8c9f0b30ebcb5d215bcdb8515"
+      },
+      "bibliografia_heredada": [
+        {
+          "titulo": "Fuentes citadas",
+          "texto": "Brown, F., Driver, S. R., & Briggs, C. A. (1906)",
+          "html": [
+            "<ul><li><a href=\"../../../bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon\">Brown, F., Driver, S. R., &amp; Briggs, C. A. (1906)</a></li></ul>"
+          ],
+          "titulo_propuesto": "Bibliografía de apoyo"
+        }
+      ],
+      "relaciones_heredadas": [
+        {
+          "titulo": "Fichas relacionadas",
+          "texto": "Gerar",
+          "html": [
+            "<ul><li><a href=\"../../../apendices/lugares/gerar/index.html\">Gerar</a></li></ul>"
+          ]
+        }
+      ]
+    }
+  ],
+  "control": {
+    "fichas": 7,
+    "unidades": 49,
+    "decisiones_academicas": 23,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "descripcion_sin_encabezado": true,
+    "etimologias": true,
+    "previo_cerrado": true,
+    "relaciones_resueltas": true,
+    "publicacion": false
+  },
+  "siguiente": "RL-03h.2",
+  "siguiente_fichas": [
+    "Beer-lahai-roi",
+    "Bered",
+    "Cades",
+    "El-Parán",
+    "En-Mispat",
+    "Neguev",
+    "Parán",
+    "Sur"
+  ],
+  "limites": "Sin publicación, CI o modificación de HTML, BES y mapas. Fuentes consultadas al nivel declarado: extractos web y fichas editoriales, no lectura íntegra salvo JSON de proyecto; referencias heredadas y metadatos completos RL-05. Las propuestas alternativas de ubicación y las lecturas etimológicas reservadas no se eliminan del expediente.",
+  "publicacion": false
+}
