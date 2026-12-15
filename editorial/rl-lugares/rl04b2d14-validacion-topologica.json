@@ -1,0 +1,133 @@
+{
+  "fase": "RL-04b.2d.14",
+  "estado": "comparacion_visual_completada_validacion_topologica_pendiente_reparacion",
+  "aprobacion": {
+    "alcance": [
+      "RL-04b.2d.13a",
+      "RL-04b.2d.13b",
+      "RL-04b.2d.13c",
+      "RL-04b.2d.13d"
+    ],
+    "mensaje": "Aprobado, continúa",
+    "efecto": "V3 candidato gráfico aprobado; no publicación. Aprobaciones anteriores no se presuponen."
+  },
+  "base_commit": "645f9e23917104e2691123e2d319d772f04675ec",
+  "capas": [
+    {
+      "nombre": "land",
+      "sha": "e40741ed9ca6cff026dcd9eeccb0a908dd424d83",
+      "entidades": 8,
+      "vertices": 17135,
+      "segmentos": 16761,
+      "poligonos": 373,
+      "anillos": 374,
+      "contactos": 33
+    },
+    {
+      "nombre": "coastline",
+      "sha": "7f81592f7f422d42897dcd2beb7d762ad2362060",
+      "entidades": 114,
+      "vertices": 12690,
+      "segmentos": 12565
+    },
+    {
+      "nombre": "rivers",
+      "sha": "254d52bfd648eb8723885094d8cdfccf8a51709b",
+      "entidades": 43,
+      "vertices": 6772,
+      "segmentos": 6708
+    },
+    {
+      "nombre": "lakes",
+      "sha": "7b7d3a76086002f4a24e114d52b1356c33ca68de",
+      "entidades": 20,
+      "vertices": 2912,
+      "segmentos": 2889,
+      "poligonos": 21,
+      "anillos": 23,
+      "contactos": 0
+    }
+  ],
+  "control": {
+    "coordenadas_invalidas": 0,
+    "anillos_abiertos": 0,
+    "anillos_area_nula": 0,
+    "segmentos_nulos": 0,
+    "agujeros_fuera_segun_punto_prueba": 0,
+    "contactos_segmentos_no_adyacentes": 33,
+    "cruces_propios_detectados": 0,
+    "incidencia": "land feature index 0; contactos/solapamientos en bordes del recorte, incluido anillo interior en paralelo 44N y frontera 24E",
+    "metodo": "Examen JS sobre geometrías recuperadas por conector, índice espacial de 0,1°; prueba de orientación y colinealidad con tolerancia 1e-12; compara segmentos dentro de cada entidad poligonal, no cruces entre entidades ni linealidad simple de ríos. SHA Git informado por conector. No certificación GEOS/OGC."
+  },
+  "comparacion": {
+    "basemap_sha256": "e52e46e82d14f7d321a287c9c323603cbe0fe9c25861e191eadfcad4129a39d0",
+    "fuente": [
+      10800,
+      5400
+    ],
+    "regiones": [
+      {
+        "nombre": "oriente-proximo",
+        "bbox": [
+          24,
+          21,
+          56,
+          44
+        ],
+        "basemap": [
+          960,
+          690
+        ],
+        "v3": [
+          1600,
+          1150
+        ],
+        "v3_sha256": "1b96b68bd1abca9bb09a746362d0c2eeca6de052fcb14b64ac1bcb0dcaaab7c4"
+      },
+      {
+        "nombre": "canaan",
+        "bbox": [
+          33.8,
+          30.5,
+          36.6,
+          33.6
+        ],
+        "basemap": [
+          84,
+          93
+        ],
+        "v3": [
+          672,
+          744
+        ],
+        "v3_sha256": "0be4faf9f23e81d9bcaf03e154421a837337bb2a4c41e38be2a4dca303d3af97"
+      },
+      {
+        "nombre": "delta-nilo",
+        "bbox": [
+          30.4,
+          29.8,
+          33.3,
+          31.7
+        ],
+        "basemap": [
+          87,
+          57
+        ],
+        "v3": [
+          696,
+          456
+        ],
+        "v3_sha256": "79bc636e7d7ef763c4275cc5a50c80edf0c8306dd7cec76c8ee2f019537df054"
+      }
+    ],
+    "resultado": "V3 preferible en detalle regional, hidrografía y control editorial; Basemap solo diagnóstico. Diferencias de estilo; no prueba de precisión de elevación. Comparativa generada localmente, no incluida en Git."
+  },
+  "limites": [
+    "No se pudo descargar los bytes originales al entorno GEOS por DNS; no reparación aplicada.",
+    "No se modificaron las fuentes, fondos públicos ni texto bíblico.",
+    "No confundir mapas de orientación con reconstrucción histórica."
+  ],
+  "siguiente": "RL-04b.2d.14c: recorte topológico válido a partir del Natural Earth mundial o reparación controlada de derivado; validación GEOS, control de diferencias y regeneración V3 desde originales",
+  "publicacion": false
+}
