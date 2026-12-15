@@ -87,16 +87,16 @@
   "control": {
     "total": 106,
     "unicos": 106,
-    "revisadas": 61,
+    "revisadas": 69,
     "aprobadas": 61,
-    "pendientes_aprobacion": 0,
-    "restantes": 45,
+    "pendientes_aprobacion": 8,
+    "restantes": 37,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 61,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 8
   },
   "registro": [
     {
@@ -185,8 +185,8 @@
       "titulo": "Beer-lahai-roi",
       "tipo": "pozo",
       "principal": "lugares/pozo-del-viviente-que-me-ve",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -221,8 +221,8 @@
       "titulo": "Bered",
       "tipo": "referente_o_tipo_discutido",
       "principal": "lugares/bered",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -248,8 +248,8 @@
       "titulo": "Cades",
       "tipo": "remision_identidad",
       "principal": "lugares/en-mispat",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "remision_breve"
     },
     {
@@ -383,8 +383,8 @@
       "titulo": "El-Parán",
       "tipo": "paraje_hito",
       "principal": "lugares/el-paran",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -410,8 +410,8 @@
       "titulo": "En-Mispat",
       "tipo": "paraje_hito",
       "principal": "lugares/en-mispat",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -734,8 +734,8 @@
       "titulo": "Neguev",
       "tipo": "territorio_region",
       "principal": "lugares/neguev",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -788,8 +788,8 @@
       "titulo": "Parán",
       "tipo": "territorio_region",
       "principal": "lugares/paran",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1004,8 +1004,8 @@
       "titulo": "Sur",
       "tipo": "territorio_region",
       "principal": "lugares/shur",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1263,6 +1263,12 @@
       "estado": "candidata_grafica_RL04",
       "ficha": "lugares/gaza",
       "motivo": "Moneda RPC I 4894 aprobada como candidata; cotejar ficha, ejemplar, licencia y pie; cronología de puertos y fuentes romanas en RL-05."
+    },
+    {
+      "id": "RL-03H-REGIONES-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "ficha": "lugares/neguev; lugares/shur; lugares/en-mispat; lugares/el-paran",
+      "motivo": "Distinguir regiones bíblicas de límites modernos, oasis de tell y candidatos hipotéticos de puntos confirmados. Cades comparte navegación contextual sin geometría autónoma."
     }
   ],
   "cierre_retrospectiva": {
@@ -1275,28 +1281,28 @@
     "restantes": 74
   },
   "revision_integral_actual": {
-    "fase": "RL-03h.1",
-    "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+    "fase": "RL-03h.2",
+    "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
     "fichas": [
-      "lugares/beerseba",
-      "lugares/gaza",
-      "lugares/gerar",
-      "lugares/esec",
-      "lugares/rehobot-pozo",
-      "lugares/seba-pozo",
-      "lugares/sitna"
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/bered",
+      "lugares/cades",
+      "lugares/el-paran",
+      "lugares/en-mispat",
+      "lugares/neguev",
+      "lugares/paran",
+      "lugares/shur"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03h.2",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03i.1",
     "siguiente_fichas": [
-      "Beer-lahai-roi",
-      "Bered",
-      "Cades",
-      "El-Parán",
-      "En-Mispat",
-      "Neguev",
-      "Parán",
-      "Sur"
+      "Adma",
+      "Bela",
+      "Gomorra",
+      "Sidim",
+      "Sodoma",
+      "Zeboim",
+      "Zoar"
     ]
   }
 }
