@@ -1,0 +1,3143 @@
+{
+  "fase": "RL-03j.2",
+  "fecha": "2026-12-15",
+  "estado": "pendiente_doble_aprobacion",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+      "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "a6d161c73f9b5fabc6b536e1da771510d422b8df"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_25_50_bes.json",
+      "localizador": "Gn 31–33; 37:25",
+      "acceso": "JSON consultado directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "registros y mapas",
+      "acceso": "JSON consultado directamente"
+    },
+    "Post": {
+      "autor": "Pasajes bíblicos posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+      "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+    },
+    "Gilead": {
+      "autor": "Finkelstein, I., Koch, I. y Lipschits, O. The Biblical Gilead: Observations on Identifications, Geographic Divisions and Territorial History. Ugarit-Forschungen 43 (2011), 131–159.",
+      "url": "https://www.academia.edu/3744680/Finkelstein_I_Koch_I_and_Lipschits_O_2011_The_Gilead_Observations_on_Identifications_Geographic_Divisions_and_Territorial_History_Ugarit_Forschungen_43_131_159",
+      "localizador": "pp. 138–150 y discusión territorial",
+      "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+    },
+    "GileadLex": {
+      "autor": "Brown, Driver y Briggs (1906), H1568",
+      "url": "https://biblehub.com/bdb/1568.htm",
+      "localizador": "usos geográficos y propuesta etimológica",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "GileadEnc": {
+      "autor": "Encyclopedia of the Bible, Gilead",
+      "url": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/gilead",
+      "localizador": "bálsamo, territorio y Perea",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Ajlun": {
+      "autor": "Key Biodiversity Areas, Ajloun",
+      "url": "https://www.keybiodiversityareas.org/en/site/factsheet/8189",
+      "localizador": "descripción ecológica de montes Jerash-Ajlun",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Jabbok": {
+      "autor": "Encyclopaedia Judaica, Jabbok",
+      "url": "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0011_0_09813.html",
+      "localizador": "cabeceras y relación con Jordán",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Water": {
+      "autor": "Water Resources in Jordan: A Review of Current Challenges and Future Opportunities (2023), Water 15, 3729",
+      "url": "https://www.mdpi.com/2073-4441/15/21/3729",
+      "localizador": "Zarqa y embalse King Talal",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "JabLex": {
+      "autor": "Brown, Driver y Briggs (1906), H2999",
+      "url": "https://biblehub.com/hebrew/2999.htm",
+      "localizador": "líneas 6–20: raíz hipotética y referencias",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Wordplay": {
+      "autor": "United Bible Societies, Translation commentary on Genesis 32:24",
+      "url": "https://tips.translation.bible/es/story/translation-commentary-on-genesis-3224/",
+      "localizador": "juego sonoro Jacob, Jaboc y luchar",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Pact": {
+      "autor": "NET Bible, Genesis 31:45–52, notas de traducción",
+      "url": "https://classic.net.bible.org/passage.php?passage=gen+31%3A45-52",
+      "localizador": "nombres arameo y hebreo; Mizpa",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "PactLex": {
+      "autor": "Bible Society, Genesis 31, notas",
+      "url": "https://www.biblesociety.org.uk/explore-the-bible/read/eng/GNB/Gen/31/46",
+      "localizador": "equivalencia de nombres y vigilancia",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Residency": {
+      "autor": "Finkelstein, I. y Ornan, T. (2024). An Israelite Residency at Mahanaim in Transjordan? Tel Aviv 51(2), 217–237.",
+      "url": "https://doi.org/10.1080/03344355.2024.2385148",
+      "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+      "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+    },
+    "Hutton": {
+      "autor": "Hutton, J. M. (2006). Mahanaim, Penuel, and Transhumance Routes: Observations on Genesis 32–33 and Judges 8. JNES 65(3), 161–178.",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/508574",
+      "localizador": "rutas y discusión geográfica",
+      "acceso": "ficha editorial consultada; fuente candidata para cotejo íntegro"
+    },
+    "MahLex": {
+      "autor": "Brown, Driver y Briggs (1906), H4266",
+      "url": "https://biblehub.com/hebrew/4266.htm",
+      "localizador": "líneas 6–20: dual y referencias",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "PenLex": {
+      "autor": "Brown, Driver y Briggs (1906), H6439",
+      "url": "https://biblehub.com/hebrew/6439.htm",
+      "localizador": "líneas 6–21: variantes, sentido y referencias",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "SucLex": {
+      "autor": "Brown, Driver y Briggs (1906), H5523",
+      "url": "https://biblehub.com/hebrew/5523.htm",
+      "localizador": "líneas 6–20: plural y homónimos",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Deir": {
+      "autor": "Tell Deir Alla (Succoth) – Site of the Balaam Inscription, Biblical Archaeology",
+      "url": "https://biblical-archaeology.org/en/locations/tell-deir-alla/",
+      "localizador": "ubicación, candidatos, excavaciones y fases",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Kafafi": {
+      "autor": "Kafafi, Z. The Archaeological Context of the Tell Deir ‘Allā Tablets",
+      "url": "https://www.degruyterbrill.com/document/doi/10.24415/9789048512348-009/html",
+      "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+      "acceso": "extracto consultado"
+    },
+    "Balaam": {
+      "autor": "Hoftijzer, J. y van der Kooij, G. (eds.). The Balaam Text from Deir 'Alla Re-Evaluated (1991). Brill.",
+      "url": "https://www.degruyterbrill.com/document/isbn/9789004666351/html",
+      "localizador": "ficha editorial; descubrimiento y soporte",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Cult": {
+      "autor": "Iron Age Cultic Sites in Transjordan (2019), Religions 10(3), 145",
+      "url": "https://www.mdpi.com/2077-1444/10/3/145",
+      "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    },
+    "Inscr": {
+      "autor": "Les inscriptions de Deir 'Alla et la littérature araméenne antique (1985)",
+      "url": "https://www.persee.fr/doc/crai_0065-0536_1985_num_129_2_14268",
+      "localizador": "descubrimiento y datación aproximada",
+      "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/galaad",
+      "titulo": "Galaad (región)",
+      "propuesta": "RL-03j.2a",
+      "nivel": "extenso",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "גִּלְעָד",
+      "transliteracion": "gilʿāḏ",
+      "tipo": "territorio_region",
+      "principal": "lugares/galaad",
+      "certeza_ubicacion": "región identificada; extensión variable",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Región montañosa situada al este del Jordán, en el territorio de la actual Jordania. Sus tierras altas y valles constituyeron un espacio de comunicación entre el valle del Jordán y las mesetas de Transjordania. En Génesis es el escenario del encuentro entre Jacob y Labán y el lugar de procedencia de una caravana que viajaba hacia Egipto."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Jacob huyó de Padán-aram con su familia y sus bienes, cruzó el río Éufrates y se encaminó hacia Galaad. Labán lo persiguió durante siete días y lo alcanzó en la región montañosa, donde ambos habían instalado sus tiendas. Allí establecieron un pacto de no agresión mediante un pilar y un montón de piedras (Gn 31:21–55).",
+            "La caravana de ismaelitas que pasó cerca de los hermanos de José procedía de Galaad y se dirigía a Egipto transportando especias y perfumes (Gn 37:25). El episodio refleja el papel de la región en las comunicaciones comerciales del relato.",
+            "Durante la distribución de los territorios de Israel, Galaad quedó vinculado principalmente a Gad y a la media tribu de Manasés (Nm 32:33–40; Jos 13:24–31). El libro de Jueces presenta a Jefté como galaadita y sitúa en la región el conflicto con los amonitas (Jue 11–12).",
+            "El profeta Elías procedía de Tisbe de Galaad (1 R 17:1). Ramot de Galaad fue escenario de enfrentamientos entre Israel y Aram (1 R 22; 2 R 8:28–29). Los profetas mencionan también el bálsamo de Galaad como producto medicinal apreciado (Jer 8:22; 46:11)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El nombre Galaad tuvo distintas extensiones geográficas. En sentido amplio abarcaba una parte considerable de las tierras altas situadas entre los ríos Arnón y Yarmuk. El Jaboc atraviesa esta zona y permite distinguir un sector septentrional y otro meridional. En sentido más restringido, algunos estudios sitúan su núcleo al sur del Jaboc y al norte de la actual As-Salt, donde Khirbet Jalad conserva un nombre relacionado con el antiguo topónimo.",
+            "El relieve alterna mesetas, colinas y barrancos que descienden hacia el Jordán. En las zonas altas de Ajlun y Jerash se conservan bosques mediterráneos de robles y otras especies. El paisaje favorece la agricultura en las superficies cultivables y el pastoreo en terrenos de menor aptitud agrícola."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La región ocupó una posición de contacto entre las comunidades de las tierras altas de Transjordania y los asentamientos del valle del Jordán. Los estudios de geografía histórica distinguen diversas áreas de poblamiento durante las edades del Bronce y del Hierro, en lugar de considerar Galaad un territorio de límites invariables.",
+            "Durante la Edad del Hierro, varias localidades de la región quedaron vinculadas al reino de Israel y a los conflictos con Aram-Damasco. Los estudios sobre Mahanaim y Peniel, en el valle del Jaboc, han propuesto la existencia de instalaciones monumentales relacionadas con la presencia israelita del siglo VIII a. C. La expansión asiria modificó después la organización territorial de Transjordania.",
+            "En época helenística y romana, el antiguo territorio de Galaad quedó repartido entre diferentes jurisdicciones. Durante la vida de Jesús, parte de las tierras al este del Jordán pertenecía a Perea, gobernada por Herodes Antipas, mientras que otras zonas se relacionaban con las ciudades de la Decápolis. Estas denominaciones reflejan una división territorial distinta de la que presentan los textos del Antiguo Testamento."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen del nombre gilʿāḏ es discutido. Se ha relacionado con vocablos semíticos que expresan dureza o robustez y con la configuración montañosa del territorio. Génesis 31 establece una asociación sonora con galʿēḏ, el nombre del montón de piedras del pacto, que significa «montón del testimonio». La semejanza de ambos nombres forma parte de la explicación narrativa."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 31:21",
+          "Gn 31:23",
+          "Gn 31:25",
+          "Gn 37:25"
+        ],
+        "apoyo": [
+          "Gn 31:21–55",
+          "Gn 37:25",
+          "Nm 32:33–40",
+          "Jos 13:24–31",
+          "Jue 11–12",
+          "1 R 17:1; 22",
+          "2 R 8:28–29",
+          "Jer 8:22; 46:11"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-22-1",
+            "escena": "30-25",
+            "rotulo": "Galaad",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-22-1",
+            "escena": "30-25",
+            "rotulo": "Galaad",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/jaboc",
+        "lugares/pacto-jacob-laban",
+        "lugares/mahanaim",
+        "lugares/peniel",
+        "lugares/jordan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Gilead",
+        "Post",
+        "GileadEnc",
+        "GileadLex",
+        "Ajlun",
+        "Residency",
+        "Pact",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/galaad-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Región montañosa situada al este del Jordán, en el territorio de la actual Jordania. Sus tierras altas y valles constituyeron un espacio de comunicación entre el valle del Jordán y las mesetas de Transjordania. En Génesis es el escenario del encuentro entre Jacob y Labán y el lugar de procedencia de una caravana que viajaba hacia Egipto.",
+          "referencias": "Gn 31:21–25; 37:25",
+          "fuentes": [
+            "BES",
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Jacob huyó de Padán-aram con su familia y sus bienes, cruzó el río Éufrates y se encaminó hacia Galaad. Labán lo persiguió durante siete días y lo alcanzó en la región montañosa, donde ambos habían instalado sus tiendas. Allí establecieron un pacto de no agresión mediante un pilar y un montón de piedras (Gn 31:21–55).",
+          "referencias": "Gn 31:21–55",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "La caravana de ismaelitas que pasó cerca de los hermanos de José procedía de Galaad y se dirigía a Egipto transportando especias y perfumes (Gn 37:25). El episodio refleja el papel de la región en las comunicaciones comerciales del relato.",
+          "referencias": "Gn 37:25–28",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante la distribución de los territorios de Israel, Galaad quedó vinculado principalmente a Gad y a la media tribu de Manasés (Nm 32:33–40; Jos 13:24–31). El libro de Jueces presenta a Jefté como galaadita y sitúa en la región el conflicto con los amonitas (Jue 11–12).",
+          "referencias": "Nm 32:33–40; Jos 13:24–31; Jue 11–12",
+          "fuentes": [
+            "Post",
+            "GileadEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "El profeta Elías procedía de Tisbe de Galaad (1 R 17:1). Ramot de Galaad fue escenario de enfrentamientos entre Israel y Aram (1 R 22; 2 R 8:28–29). Los profetas mencionan también el bálsamo de Galaad como producto medicinal apreciado (Jer 8:22; 46:11).",
+          "referencias": "1 R 17:1; 22; 2 R 8:28–29; Jer 8:22; 46:11",
+          "fuentes": [
+            "Post",
+            "GileadEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "El nombre Galaad tuvo distintas extensiones geográficas. En sentido amplio abarcaba una parte considerable de las tierras altas situadas entre los ríos Arnón y Yarmuk. El Jaboc atraviesa esta zona y permite distinguir un sector septentrional y otro meridional. En sentido más restringido, algunos estudios sitúan su núcleo al sur del Jaboc y al norte de la actual As-Salt, donde Khirbet Jalad conserva un nombre relacionado con el antiguo topónimo.",
+          "referencias": "geografía histórica",
+          "fuentes": [
+            "Gilead",
+            "GileadLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "El relieve alterna mesetas, colinas y barrancos que descienden hacia el Jordán. En las zonas altas de Ajlun y Jerash se conservan bosques mediterráneos de robles y otras especies. El paisaje favorece la agricultura en las superficies cultivables y el pastoreo en terrenos de menor aptitud agrícola.",
+          "referencias": "paisaje regional",
+          "fuentes": [
+            "Ajlun"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ajlun",
+              "localizador": "descripción ecológica de montes Jerash-Ajlun",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "La región ocupó una posición de contacto entre las comunidades de las tierras altas de Transjordania y los asentamientos del valle del Jordán. Los estudios de geografía histórica distinguen diversas áreas de poblamiento durante las edades del Bronce y del Hierro, en lugar de considerar Galaad un territorio de límites invariables.",
+          "referencias": "discusión territorial",
+          "fuentes": [
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la Edad del Hierro, varias localidades de la región quedaron vinculadas al reino de Israel y a los conflictos con Aram-Damasco. Los estudios sobre Mahanaim y Peniel, en el valle del Jaboc, han propuesto la existencia de instalaciones monumentales relacionadas con la presencia israelita del siglo VIII a. C. La expansión asiria modificó después la organización territorial de Transjordania.",
+          "referencias": "Edad del Hierro II",
+          "fuentes": [
+            "Gilead",
+            "Residency"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "En época helenística y romana, el antiguo territorio de Galaad quedó repartido entre diferentes jurisdicciones. Durante la vida de Jesús, parte de las tierras al este del Jordán pertenecía a Perea, gobernada por Herodes Antipas, mientras que otras zonas se relacionaban con las ciudades de la Decápolis. Estas denominaciones reflejan una división territorial distinta de la que presentan los textos del Antiguo Testamento.",
+          "referencias": "época romana",
+          "fuentes": [
+            "GileadEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-R11",
+          "seccion": "Etimología",
+          "texto": "El origen del nombre gilʿāḏ es discutido. Se ha relacionado con vocablos semíticos que expresan dureza o robustez y con la configuración montañosa del territorio. Génesis 31 establece una asociación sonora con galʿēḏ, el nombre del montón de piedras del pacto, que significa «montón del testimonio». La semejanza de ambos nombres forma parte de la explicación narrativa.",
+          "referencias": "Gn 31:47–48; léxico",
+          "fuentes": [
+            "GileadLex",
+            "Pact"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/galaad-A1",
+          "texto": "Conservar cuatro menciones regionales y mapa; separar hito y región.",
+          "fuentes": [
+            "BES",
+            "Gilead",
+            "Post",
+            "GileadEnc",
+            "GileadLex",
+            "Ajlun",
+            "Residency",
+            "Pact",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Ajlun",
+              "localizador": "descripción ecológica de montes Jerash-Ajlun",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-A2",
+          "texto": "Distinguir extensión amplia y núcleo propuesto.",
+          "fuentes": [
+            "BES",
+            "Gilead",
+            "Post",
+            "GileadEnc",
+            "GileadLex",
+            "Ajlun",
+            "Residency",
+            "Pact",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Ajlun",
+              "localizador": "descripción ecológica de montes Jerash-Ajlun",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-A3",
+          "texto": "Incluir comercio, historia y contexto romano con límites variables.",
+          "fuentes": [
+            "BES",
+            "Gilead",
+            "Post",
+            "GileadEnc",
+            "GileadLex",
+            "Ajlun",
+            "Residency",
+            "Pact",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Ajlun",
+              "localizador": "descripción ecológica de montes Jerash-Ajlun",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/galaad-A4",
+          "texto": "Mantener etimología como hipótesis.",
+          "fuentes": [
+            "BES",
+            "Gilead",
+            "Post",
+            "GileadEnc",
+            "GileadLex",
+            "Ajlun",
+            "Residency",
+            "Pact",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "GileadEnc",
+              "localizador": "bálsamo, territorio y Perea",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Ajlun",
+              "localizador": "descripción ecológica de montes Jerash-Ajlun",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 revisar geometría regional, no punto único; RL-05 cotejar etimología y pasajes.",
+      "palabras": 589,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 31:21",
+          "Gn 31:23",
+          "Gn 31:25",
+          "Gn 37:25"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/jaboc",
+      "titulo": "Jaboc",
+      "propuesta": "RL-03j.2b",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "יַבֹּק",
+      "transliteracion": "yabbōq",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/jaboc",
+      "certeza_ubicacion": "identificación fluvial segura; vado desconocido",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Afluente oriental del Jordán identificado con el río Zarqa, en la actual Jordania. Jacob atravesó su vado con su familia y sus bienes antes de reencontrarse con Esaú."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Durante la noche, Jacob hizo cruzar el Jaboc a sus dos mujeres, sus dos siervas, sus once hijos y sus posesiones. Después de quedarse solo, luchó con un hombre hasta el amanecer, recibió el nombre de Israel y llamó Peniel al lugar del encuentro (Gn 32:22–32).",
+            "En textos posteriores, el Jaboc aparece como límite territorial del reino amorreo de Sehón y de las tierras relacionadas con Amón. Tras la conquista israelita de Transjordania, continuó siendo una referencia para delimitar los territorios orientales (Nm 21:24; Dt 2:37; 3:16; Jos 12:2). Jefté lo menciona al recordar la historia de la región (Jue 11:13,22)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El Zarqa recoge aguas de varios cauces de las tierras altas próximas a Amán y, tras describir un amplio arco, fluye hacia el oeste por un valle encajado hasta alcanzar el Jordán. Su cuenca ocupa una parte importante del centro-norte de Jordania.",
+            "El valle divide tradicionalmente los sectores norte y sur de Galaad. Sus pasos naturales permiten comunicar las tierras altas con el valle del Jordán. En las proximidades del curso inferior se sitúan los yacimientos de Tulul adh-Dhahab, propuestos para Mahanaim y Peniel. El emplazamiento exacto del vado de Jacob es desconocido."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El corredor del Jaboc conserva restos de asentamientos de diferentes épocas. Los dos montículos de Tulul adh-Dhahab dominan un tramo estrecho del valle, mientras que Tell Deir Alla se encuentra cerca de su salida hacia la llanura del Jordán. Estos lugares documentan el aprovechamiento de las comunicaciones y recursos de la región.",
+            "En época contemporánea, el embalse del rey Talal regula una parte importante de sus aguas, utilizadas especialmente para el regadío. El Zarqa es uno de los principales afluentes del Jordán inferior."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre yabbōq se ha relacionado con la raíz hebrea b-q-q, que expresa la idea de vaciar o verter. En Génesis 32 se produce además un juego sonoro entre yaʿăqōḇ (Jacob), yabbōq (Jaboc) y wayyēʾāḇēq (luchó). Esta relación literaria no implica que los tres vocablos tengan un origen común."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 32:22"
+        ],
+        "apoyo": [
+          "Gn 32:22–32",
+          "Nm 21:24",
+          "Dt 2:37; 3:16",
+          "Jos 12:2",
+          "Jue 11:13,22"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Jaboc",
+            "index": 1
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Jaboc",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/galaad",
+        "lugares/jordan",
+        "lugares/mahanaim",
+        "lugares/peniel",
+        "lugares/sucot-jacob"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Jabbok",
+        "JabLex",
+        "Post",
+        "Water",
+        "Gilead",
+        "Residency",
+        "Deir",
+        "Wordplay",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/jaboc-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Afluente oriental del Jordán identificado con el río Zarqa, en la actual Jordania. Jacob atravesó su vado con su familia y sus bienes antes de reencontrarse con Esaú.",
+          "referencias": "Gn 32:22",
+          "fuentes": [
+            "BES",
+            "Jabbok",
+            "JabLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Jabbok",
+              "localizador": "cabeceras y relación con Jordán",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante la noche, Jacob hizo cruzar el Jaboc a sus dos mujeres, sus dos siervas, sus once hijos y sus posesiones. Después de quedarse solo, luchó con un hombre hasta el amanecer, recibió el nombre de Israel y llamó Peniel al lugar del encuentro (Gn 32:22–32).",
+          "referencias": "Gn 32:22–32",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En textos posteriores, el Jaboc aparece como límite territorial del reino amorreo de Sehón y de las tierras relacionadas con Amón. Tras la conquista israelita de Transjordania, continuó siendo una referencia para delimitar los territorios orientales (Nm 21:24; Dt 2:37; 3:16; Jos 12:2). Jefté lo menciona al recordar la historia de la región (Jue 11:13,22).",
+          "referencias": "Nm 21:24; Dt 2:37; 3:16; Jos 12:2; Jue 11:13,22",
+          "fuentes": [
+            "Post",
+            "JabLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "El Zarqa recoge aguas de varios cauces de las tierras altas próximas a Amán y, tras describir un amplio arco, fluye hacia el oeste por un valle encajado hasta alcanzar el Jordán. Su cuenca ocupa una parte importante del centro-norte de Jordania.",
+          "referencias": "hidrografía",
+          "fuentes": [
+            "Jabbok",
+            "Water"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Jabbok",
+              "localizador": "cabeceras y relación con Jordán",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Water",
+              "localizador": "Zarqa y embalse King Talal",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "El valle divide tradicionalmente los sectores norte y sur de Galaad. Sus pasos naturales permiten comunicar las tierras altas con el valle del Jordán. En las proximidades del curso inferior se sitúan los yacimientos de Tulul adh-Dhahab, propuestos para Mahanaim y Peniel. El emplazamiento exacto del vado de Jacob es desconocido.",
+          "referencias": "geografía histórica",
+          "fuentes": [
+            "Gilead",
+            "Residency"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "El corredor del Jaboc conserva restos de asentamientos de diferentes épocas. Los dos montículos de Tulul adh-Dhahab dominan un tramo estrecho del valle, mientras que Tell Deir Alla se encuentra cerca de su salida hacia la llanura del Jordán. Estos lugares documentan el aprovechamiento de las comunicaciones y recursos de la región.",
+          "referencias": "yacimientos y paisaje",
+          "fuentes": [
+            "Residency",
+            "Deir"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "En época contemporánea, el embalse del rey Talal regula una parte importante de sus aguas, utilizadas especialmente para el regadío. El Zarqa es uno de los principales afluentes del Jordán inferior.",
+          "referencias": "gestión hídrica",
+          "fuentes": [
+            "Water"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Water",
+              "localizador": "Zarqa y embalse King Talal",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-R8",
+          "seccion": "Etimología",
+          "texto": "El nombre yabbōq se ha relacionado con la raíz hebrea b-q-q, que expresa la idea de vaciar o verter. En Génesis 32 se produce además un juego sonoro entre yaʿăqōḇ (Jacob), yabbōq (Jaboc) y wayyēʾāḇēq (luchó). Esta relación literaria no implica que los tres vocablos tengan un origen común.",
+          "referencias": "Gn 32:22–24; léxico",
+          "fuentes": [
+            "JabLex",
+            "Wordplay"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Wordplay",
+              "localizador": "juego sonoro Jacob, Jaboc y luchar",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/jaboc-A1",
+          "texto": "Conservar identificación Zarqa y una mención; no fijar vado.",
+          "fuentes": [
+            "BES",
+            "Jabbok",
+            "JabLex",
+            "Post",
+            "Water",
+            "Gilead",
+            "Residency",
+            "Deir",
+            "Wordplay",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Jabbok",
+              "localizador": "cabeceras y relación con Jordán",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Water",
+              "localizador": "Zarqa y embalse King Talal",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Wordplay",
+              "localizador": "juego sonoro Jacob, Jaboc y luchar",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-A2",
+          "texto": "Ampliar hidrografía y límites bíblicos.",
+          "fuentes": [
+            "BES",
+            "Jabbok",
+            "JabLex",
+            "Post",
+            "Water",
+            "Gilead",
+            "Residency",
+            "Deir",
+            "Wordplay",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Jabbok",
+              "localizador": "cabeceras y relación con Jordán",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Water",
+              "localizador": "Zarqa y embalse King Talal",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Wordplay",
+              "localizador": "juego sonoro Jacob, Jaboc y luchar",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/jaboc-A3",
+          "texto": "Corregir afirmación heredada de verbo de única aparición: distinguir juego sonoro de derivación.",
+          "fuentes": [
+            "BES",
+            "Jabbok",
+            "JabLex",
+            "Post",
+            "Water",
+            "Gilead",
+            "Residency",
+            "Deir",
+            "Wordplay",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Jabbok",
+              "localizador": "cabeceras y relación con Jordán",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "JabLex",
+              "localizador": "líneas 6–20: raíz hipotética y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Water",
+              "localizador": "Zarqa y embalse King Talal",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Wordplay",
+              "localizador": "juego sonoro Jacob, Jaboc y luchar",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 distinguir curso seguro y vado desconocido; RL-05 cotejar hidrología y léxico.",
+      "palabras": 354,
+      "base_RL02": {
+        "tipo": "curso_fluvial",
+        "menciones": [
+          "Gn 32:22"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/pacto-jacob-laban",
+      "titulo": "Lugar del pacto Jacob–Labán",
+      "propuesta": "RL-03j.2c",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "יְגַר שָׂהֲדוּתָא · גַּלְעֵד · מִצְפָּה",
+      "transliteracion": "yəḡar śāhăḏûṯāʾ · galʿēḏ · miṣpāh",
+      "tipo": "paraje_hito",
+      "principal": "lugares/pacto-jacob-laban",
+      "certeza_ubicacion": "contexto Galaad; lugar exacto desconocido",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar de la región montañosa de Galaad donde Jacob y Labán establecieron un pacto antes de separarse. Génesis conserva tres denominaciones relacionadas con el acuerdo: Jegar-sahaduta, Galaad y Mizpa."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de alcanzar a Jacob, Labán propuso un pacto. Jacob levantó una piedra como pilar y pidió a sus parientes que reunieran otras piedras formando un montón, junto al cual comieron. Labán dio al montón un nombre arameo y Jacob su equivalente hebreo (Gn 31:44–48).",
+            "Labán invocó la vigilancia de Dios sobre el trato que Jacob dispensara a sus hijas. El montón y el pilar servirían como testigos de que ninguno cruzaría aquel límite para causar daño al otro. Jacob juró, ofreció un sacrificio y compartió una comida con sus parientes. A la mañana siguiente Labán regresó a su tierra (Gn 31:49–55)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El relato sitúa el pacto en la región montañosa de Galaad, al este del Jordán. Su emplazamiento exacto es desconocido. La denominación Mizpa, empleada también para otros lugares bíblicos, no permite por sí sola identificar este paraje con una población posterior."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Testimonio y límite.** El pilar y el montón constituyen dos señales materiales del acuerdo. El compromiso de no causar daño y la invocación de Dios como testigo expresan la responsabilidad de las partes incluso cuando se encuentran separadas."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Jegar-sahaduta (arameo yəḡar śāhăḏûṯāʾ) y Galaad (hebreo galʿēḏ) significan «montón del testimonio». La forma hebrea combina gal, «montón», y ʿēḏ, «testigo». Debe distinguirse de gilʿāḏ, el nombre de la región.",
+            "Mizpa (miṣpāh) se relaciona con la raíz ṣ-p-h, «observar» o «vigilar». El relato vincula expresamente este nombre con la petición de Labán de que Dios vigilara a ambos durante su separación."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 31:47",
+          "Gn 31:48",
+          "Gn 31:49"
+        ],
+        "apoyo": [
+          "Gn 31:21–25",
+          "Gn 31:44–55"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Galaad (hito del pacto)",
+        "Galeed",
+        "Jegar-sahaduta",
+        "Mizpa"
+      ],
+      "relaciones_candidatas": [
+        "lugares/galaad",
+        "lugares/mahanaim",
+        "lugares/jaboc"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Pact",
+        "Gilead",
+        "PactLex",
+        "GileadLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/pacto-jacob-laban-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar de la región montañosa de Galaad donde Jacob y Labán establecieron un pacto antes de separarse. Génesis conserva tres denominaciones relacionadas con el acuerdo: Jegar-sahaduta, Galaad y Mizpa.",
+          "referencias": "Gn 31:44–55",
+          "fuentes": [
+            "BES",
+            "Pact"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de alcanzar a Jacob, Labán propuso un pacto. Jacob levantó una piedra como pilar y pidió a sus parientes que reunieran otras piedras formando un montón, junto al cual comieron. Labán dio al montón un nombre arameo y Jacob su equivalente hebreo (Gn 31:44–48).",
+          "referencias": "Gn 31:44–48",
+          "fuentes": [
+            "BES",
+            "Pact"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Labán invocó la vigilancia de Dios sobre el trato que Jacob dispensara a sus hijas. El montón y el pilar servirían como testigos de que ninguno cruzaría aquel límite para causar daño al otro. Jacob juró, ofreció un sacrificio y compartió una comida con sus parientes. A la mañana siguiente Labán regresó a su tierra (Gn 31:49–55).",
+          "referencias": "Gn 31:49–55",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "El relato sitúa el pacto en la región montañosa de Galaad, al este del Jordán. Su emplazamiento exacto es desconocido. La denominación Mizpa, empleada también para otros lugares bíblicos, no permite por sí sola identificar este paraje con una población posterior.",
+          "referencias": "Gn 31:21–25,49; homónimos",
+          "fuentes": [
+            "BES",
+            "Gilead",
+            "Pact"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R5",
+          "seccion": "Simbolismo",
+          "texto": "**Testimonio y límite.** El pilar y el montón constituyen dos señales materiales del acuerdo. El compromiso de no causar daño y la invocación de Dios como testigo expresan la responsabilidad de las partes incluso cuando se encuentran separadas.",
+          "referencias": "Gn 31:45–53",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R6",
+          "seccion": "Etimología",
+          "texto": "Jegar-sahaduta (arameo yəḡar śāhăḏûṯāʾ) y Galaad (hebreo galʿēḏ) significan «montón del testimonio». La forma hebrea combina gal, «montón», y ʿēḏ, «testigo». Debe distinguirse de gilʿāḏ, el nombre de la región.",
+          "referencias": "Gn 31:47–48",
+          "fuentes": [
+            "Pact",
+            "PactLex",
+            "GileadLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "PactLex",
+              "localizador": "equivalencia de nombres y vigilancia",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-R7",
+          "seccion": "Etimología",
+          "texto": "Mizpa (miṣpāh) se relaciona con la raíz ṣ-p-h, «observar» o «vigilar». El relato vincula expresamente este nombre con la petición de Labán de que Dios vigilara a ambos durante su separación.",
+          "referencias": "Gn 31:49",
+          "fuentes": [
+            "Pact",
+            "PactLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "PactLex",
+              "localizador": "equivalencia de nombres y vigilancia",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/pacto-jacob-laban-A1",
+          "texto": "Mantener ficha única con tres denominaciones y tres menciones; no duplicar región.",
+          "fuentes": [
+            "BES",
+            "Pact",
+            "Gilead",
+            "PactLex",
+            "GileadLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "PactLex",
+              "localizador": "equivalencia de nombres y vigilancia",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-A2",
+          "texto": "Distinguir objetos pilar y montón de lugar; no identificar Mizpa con homónimos.",
+          "fuentes": [
+            "BES",
+            "Pact",
+            "Gilead",
+            "PactLex",
+            "GileadLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "PactLex",
+              "localizador": "equivalencia de nombres y vigilancia",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/pacto-jacob-laban-A3",
+          "texto": "Mantener sin mapa autónomo y simbolismo contextual.",
+          "fuentes": [
+            "BES",
+            "Pact",
+            "Gilead",
+            "PactLex",
+            "GileadLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pact",
+              "localizador": "nombres arameo y hebreo; Mizpa",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "PactLex",
+              "localizador": "equivalencia de nombres y vigilancia",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "GileadLex",
+              "localizador": "usos geográficos y propuesta etimológica",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-05 cotejar formas aramea y hebrea; evitar duplicar retorno de región o de Objetos.",
+      "palabras": 271,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 31:47",
+          "Gn 31:48",
+          "Gn 31:49"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/mahanaim",
+      "titulo": "Mahanaim",
+      "propuesta": "RL-03j.2d",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "מַחֲנַיִם",
+      "transliteracion": "maḥănayim",
+      "tipo": "paraje_hito",
+      "principal": "lugares/mahanaim",
+      "certeza_ubicacion": "candidato principal occidental Tulul adh-Dhahab",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar de Transjordania al que Jacob dio nombre después de encontrarse con los ángeles de Dios durante su regreso a Canaán. En épocas posteriores, Mahanaim aparece como una población de importancia política y administrativa."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de separarse de Labán, Jacob continuó su camino y los ángeles de Dios salieron a su encuentro. Al verlos, reconoció en ellos el ejército de Dios y llamó Mahanaim al lugar (Gn 32:1–2). Poco después, ante el temor de encontrarse con Esaú, dividió a su gente y sus bienes en dos grupos (Gn 32:7–8).",
+            "Mahanaim aparece en la delimitación de los territorios de Gad y Manasés y entre las ciudades levíticas de Gad (Jos 13:26,30; 21:38). Tras la muerte de Saúl, Abner estableció allí a Is-boset como rey (2 S 2:8–9). David se refugió en Mahanaim durante la rebelión de Absalón (2 S 17:24,27). También figura en la organización administrativa atribuida a Salomón (1 R 4:14)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La identificación más desarrollada en estudios recientes sitúa Mahanaim en Tall adh-Dhahab al-Gharbi, el montículo occidental de Tulul adh-Dhahab, junto al Jaboc en Jordania. Su posición elevada y protegida dentro del valle resulta compatible con las referencias bíblicas a una población de refugio. El montículo oriental se ha relacionado con Peniel."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El yacimiento occidental conserva restos arquitectónicos y bloques de piedra con motivos incisos. El estudio de Israel Finkelstein y Tallay Ornan publicado en 2024 compara estas decoraciones con el repertorio artístico de Kuntillet Ajrud y con otras tradiciones del antiguo Oriente Próximo.",
+            "Los autores plantean que los restos pudieron pertenecer a un edificio de carácter administrativo vinculado al reino de Israel durante el siglo VIII a. C., posiblemente en tiempos de Jeroboam II. Esta interpretación aporta un contexto arqueológico a las referencias bíblicas sobre la importancia posterior de Mahanaim en Transjordania."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Presencia divina.** El encuentro con los ángeles precede a la angustia de Jacob por el reencuentro con su hermano. El nombre del lugar conserva el recuerdo de la presencia de Dios durante su viaje."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Maḥănayim presenta una terminación que se interpreta tradicionalmente como dual de maḥăneh, «campamento», de donde procede el sentido «dos campamentos». El encuentro con el ejército de Dios y la posterior división de la comitiva de Jacob evocan este significado. Algunos estudios han discutido si la terminación reflejaba originariamente un dual o una antigua forma toponímica."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 32:2"
+        ],
+        "apoyo": [
+          "Gn 32:1–8",
+          "Jos 13:26,30; 21:38",
+          "2 S 2:8–9; 17:24,27",
+          "1 R 4:14"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Mahanaim",
+            "index": 0
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Mahanaim",
+            "index": 0
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/galaad",
+        "lugares/jaboc",
+        "lugares/peniel",
+        "lugares/sucot-jacob"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "MahLex",
+        "Post",
+        "Gilead",
+        "Residency",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/mahanaim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar de Transjordania al que Jacob dio nombre después de encontrarse con los ángeles de Dios durante su regreso a Canaán. En épocas posteriores, Mahanaim aparece como una población de importancia política y administrativa.",
+          "referencias": "Gn 32:1–2; referencias posteriores",
+          "fuentes": [
+            "BES",
+            "MahLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de separarse de Labán, Jacob continuó su camino y los ángeles de Dios salieron a su encuentro. Al verlos, reconoció en ellos el ejército de Dios y llamó Mahanaim al lugar (Gn 32:1–2). Poco después, ante el temor de encontrarse con Esaú, dividió a su gente y sus bienes en dos grupos (Gn 32:7–8).",
+          "referencias": "Gn 32:1–8",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Mahanaim aparece en la delimitación de los territorios de Gad y Manasés y entre las ciudades levíticas de Gad (Jos 13:26,30; 21:38). Tras la muerte de Saúl, Abner estableció allí a Is-boset como rey (2 S 2:8–9). David se refugió en Mahanaim durante la rebelión de Absalón (2 S 17:24,27). También figura en la organización administrativa atribuida a Salomón (1 R 4:14).",
+          "referencias": "Jos 13:26,30; 21:38; 2 S 2:8–9; 17:24,27; 1 R 4:14",
+          "fuentes": [
+            "MahLex",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación más desarrollada en estudios recientes sitúa Mahanaim en Tall adh-Dhahab al-Gharbi, el montículo occidental de Tulul adh-Dhahab, junto al Jaboc en Jordania. Su posición elevada y protegida dentro del valle resulta compatible con las referencias bíblicas a una población de refugio. El montículo oriental se ha relacionado con Peniel.",
+          "referencias": "identificación propuesta",
+          "fuentes": [
+            "Gilead",
+            "Residency"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "El yacimiento occidental conserva restos arquitectónicos y bloques de piedra con motivos incisos. El estudio de Israel Finkelstein y Tallay Ornan publicado en 2024 compara estas decoraciones con el repertorio artístico de Kuntillet Ajrud y con otras tradiciones del antiguo Oriente Próximo.",
+          "referencias": "decoración arquitectónica",
+          "fuentes": [
+            "Residency"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Los autores plantean que los restos pudieron pertenecer a un edificio de carácter administrativo vinculado al reino de Israel durante el siglo VIII a. C., posiblemente en tiempos de Jeroboam II. Esta interpretación aporta un contexto arqueológico a las referencias bíblicas sobre la importancia posterior de Mahanaim en Transjordania.",
+          "referencias": "hipótesis histórica",
+          "fuentes": [
+            "Residency"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R7",
+          "seccion": "Simbolismo",
+          "texto": "**Presencia divina.** El encuentro con los ángeles precede a la angustia de Jacob por el reencuentro con su hermano. El nombre del lugar conserva el recuerdo de la presencia de Dios durante su viaje.",
+          "referencias": "Gn 32:1–8",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-R8",
+          "seccion": "Etimología",
+          "texto": "Maḥănayim presenta una terminación que se interpreta tradicionalmente como dual de maḥăneh, «campamento», de donde procede el sentido «dos campamentos». El encuentro con el ejército de Dios y la posterior división de la comitiva de Jacob evocan este significado. Algunos estudios han discutido si la terminación reflejaba originariamente un dual o una antigua forma toponímica.",
+          "referencias": "léxico y discusión",
+          "fuentes": [
+            "MahLex",
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/mahanaim-A1",
+          "texto": "Conservar mención y mapa; presentar candidato occidental.",
+          "fuentes": [
+            "BES",
+            "MahLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-A2",
+          "texto": "Desarrollar historia bíblica posterior y propuesta de 2024 sin elevar hipótesis a certeza.",
+          "fuentes": [
+            "BES",
+            "MahLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/mahanaim-A3",
+          "texto": "Mantener interpretación dual tradicional y discusión lingüística.",
+          "fuentes": [
+            "BES",
+            "MahLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "MahLex",
+              "localizador": "líneas 6–20: dual y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado.",
+      "palabras": 382,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 32:2"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/peniel",
+      "titulo": "Peniel",
+      "propuesta": "RL-03j.2e",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "פְּנִיאֵל · פְּנוּאֵל",
+      "transliteracion": "pənîʾēl · pənûʾēl",
+      "tipo": "paraje_hito",
+      "principal": "lugares/peniel",
+      "certeza_ubicacion": "candidato principal oriental; alternativas",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar cercano al Jaboc donde Jacob luchó durante la noche y recibió el nombre de Israel. Jacob lo llamó Peniel al expresar que había visto a Dios cara a cara y conservado la vida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de hacer cruzar el Jaboc a su familia, Jacob quedó solo. Un hombre luchó con él hasta el amanecer y le dislocó la cadera. Jacob pidió su bendición y recibió el nombre de Israel. Cuando salió el sol, continuó su camino cojeando (Gn 32:22–32).",
+            "En tiempos de Gedeón, los habitantes de Peniel se negaron a proporcionar alimentos a sus hombres durante la persecución de los madianitas. A su regreso, Gedeón derribó la torre de la ciudad (Jue 8:8–9,17). Tras la división del reino, Jeroboam I fortificó o reconstruyó Peniel (1 R 12:25)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Una de las principales propuestas sitúa Peniel en Tall adh-Dhahab ash-Sharqi, el montículo oriental de Tulul adh-Dhahab. Se encuentra frente al montículo occidental, relacionado con Mahanaim, al otro lado del cauce del Jaboc. También se han propuesto Tell Deir Alla y Tell el-Hammah, cerca de la salida del río hacia el valle del Jordán."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "En la cima del montículo oriental de Tulul adh-Dhahab se han reconocido indicios de una construcción monumental. Finkelstein y Ornan plantean en su estudio de 2024 que pudo tratarse de una instalación vinculada al reino de Israel durante el siglo VIII a. C. Algunos investigadores han relacionado la estructura con la torre citada en Jueces 8; su función e identificación concretas siguen siendo discutidas."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Encuentro y transformación.** Peniel conmemora la experiencia de Jacob, quien recibe una bendición y un nuevo nombre antes de encontrarse con Esaú. Su cojera y su afirmación de haber conservado la vida forman parte de la memoria narrativa de este encuentro."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Peniel significa «rostro de Dios», a partir del elemento relacionado con pānîm, «rostro», y ʾēl, «Dios». El texto hebreo presenta las variantes pənîʾēl y pənûʾēl en dos versículos consecutivos (Gn 32:30–31); BES 2026 emplea Peniel en ambos."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 32:30",
+          "Gn 32:31"
+        ],
+        "apoyo": [
+          "Gn 32:22–32",
+          "Jue 8:8–9,17",
+          "1 R 12:25"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Peniel",
+            "index": 2
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Peniel",
+            "index": 2
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Penuel"
+      ],
+      "relaciones_candidatas": [
+        "lugares/jaboc",
+        "lugares/mahanaim",
+        "lugares/sucot-jacob",
+        "lugares/galaad"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "PenLex",
+        "Post",
+        "Gilead",
+        "Residency",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/peniel-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar cercano al Jaboc donde Jacob luchó durante la noche y recibió el nombre de Israel. Jacob lo llamó Peniel al expresar que había visto a Dios cara a cara y conservado la vida.",
+          "referencias": "Gn 32:24–31",
+          "fuentes": [
+            "BES",
+            "PenLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de hacer cruzar el Jaboc a su familia, Jacob quedó solo. Un hombre luchó con él hasta el amanecer y le dislocó la cadera. Jacob pidió su bendición y recibió el nombre de Israel. Cuando salió el sol, continuó su camino cojeando (Gn 32:22–32).",
+          "referencias": "Gn 32:22–32",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En tiempos de Gedeón, los habitantes de Peniel se negaron a proporcionar alimentos a sus hombres durante la persecución de los madianitas. A su regreso, Gedeón derribó la torre de la ciudad (Jue 8:8–9,17). Tras la división del reino, Jeroboam I fortificó o reconstruyó Peniel (1 R 12:25).",
+          "referencias": "Jue 8:8–9,17; 1 R 12:25",
+          "fuentes": [
+            "Post",
+            "PenLex",
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una de las principales propuestas sitúa Peniel en Tall adh-Dhahab ash-Sharqi, el montículo oriental de Tulul adh-Dhahab. Se encuentra frente al montículo occidental, relacionado con Mahanaim, al otro lado del cauce del Jaboc. También se han propuesto Tell Deir Alla y Tell el-Hammah, cerca de la salida del río hacia el valle del Jordán.",
+          "referencias": "pp. 148–150",
+          "fuentes": [
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "En la cima del montículo oriental de Tulul adh-Dhahab se han reconocido indicios de una construcción monumental. Finkelstein y Ornan plantean en su estudio de 2024 que pudo tratarse de una instalación vinculada al reino de Israel durante el siglo VIII a. C. Algunos investigadores han relacionado la estructura con la torre citada en Jueces 8; su función e identificación concretas siguen siendo discutidas.",
+          "referencias": "estructura monumental y contexto",
+          "fuentes": [
+            "Residency",
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R6",
+          "seccion": "Simbolismo",
+          "texto": "**Encuentro y transformación.** Peniel conmemora la experiencia de Jacob, quien recibe una bendición y un nuevo nombre antes de encontrarse con Esaú. Su cojera y su afirmación de haber conservado la vida forman parte de la memoria narrativa de este encuentro.",
+          "referencias": "Gn 32:24–32",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-R7",
+          "seccion": "Etimología",
+          "texto": "Peniel significa «rostro de Dios», a partir del elemento relacionado con pānîm, «rostro», y ʾēl, «Dios». El texto hebreo presenta las variantes pənîʾēl y pənûʾēl en dos versículos consecutivos (Gn 32:30–31); BES 2026 emplea Peniel en ambos.",
+          "referencias": "Gn 32:30–31; H6439",
+          "fuentes": [
+            "BES",
+            "PenLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/peniel-A1",
+          "texto": "Conservar dos menciones y mapa; candidato oriental y alternativas.",
+          "fuentes": [
+            "BES",
+            "PenLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-A2",
+          "texto": "Distinguir restos monumentales de identificación de torre; no identificar arqueológicamente la lucha.",
+          "fuentes": [
+            "BES",
+            "PenLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/peniel-A3",
+          "texto": "Incluir Penuel como variante de búsqueda propuesta sin cambiar título BES.",
+          "fuentes": [
+            "BES",
+            "PenLex",
+            "Post",
+            "Gilead",
+            "Residency",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "PenLex",
+              "localizador": "líneas 6–21: variantes, sentido y referencias",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Residency",
+              "localizador": "relieves/incisiones, cronología y propuesta Jeroboam II",
+              "acceso": "extractos del artículo y ficha institucional consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado.",
+      "palabras": 323,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 32:30",
+          "Gn 32:31"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/sucot-jacob",
+      "titulo": "Sucot (de Jacob)",
+      "propuesta": "RL-03j.2f",
+      "nivel": "medio",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "pendiente_aprobacion",
+      "forma_original": "סֻכּוֹת",
+      "transliteracion": "sukkôṯ",
+      "tipo": "paraje_hito",
+      "principal": "lugares/sucot-jacob",
+      "certeza_ubicacion": "identificación regional probable; sitio discutido",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar de Transjordania donde Jacob se estableció después de reconciliarse con Esaú. Su nombre se relaciona con los refugios que construyó para su ganado."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Después de despedirse de Esaú, Jacob fue a Sucot, donde edificó una casa para sí y construyó refugios para sus animales. Más tarde llegó a las proximidades de Siquem, en Canaán (Gn 33:16–18).",
+            "En textos posteriores, Sucot aparece como población del territorio de Gad (Jos 13:27). Sus habitantes se negaron a dar alimentos a los hombres de Gedeón durante la persecución de los madianitas (Jue 8:4–16). La región entre Sucot y Saretán se relaciona asimismo con la fundición de los objetos de bronce destinados al templo de Salomón (1 R 7:46)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La búsqueda de Sucot se concentra en la llanura oriental del Jordán, cerca de la desembocadura del Jaboc. Tell Deir Alla es una de las identificaciones tradicionales, apoyada en interpretaciones de la geografía bíblica y de la tradición rabínica. Otra propuesta la sitúa en el cercano Tell al-Khsas. La identificación de Tell Deir Alla con Peniel también ha sido defendida por algunos investigadores."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Las excavaciones de Tell Deir Alla han documentado actividad cultual durante el Bronce Tardío y un asentamiento de la Edad del Hierro. Entre los restos de esta última época se encuentran viviendas, hornos, instalaciones de almacenamiento y objetos relacionados con la producción textil.",
+            "En 1967 se descubrieron fragmentos de una inscripción escrita sobre enlucido de pared, datada habitualmente en torno al año 800 a. C. El texto menciona a Balaam, hijo de Beor, y describe una visión de carácter religioso. Constituye un importante testimonio extrabíblico de una tradición sobre un personaje que también aparece en Números 22–24."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Sukkôṯ es el plural de sukkāh, que significa «cabaña», «choza» o «refugio». Génesis 33:17 explica el nombre mediante las construcciones de Jacob. Este topónimo debe distinguirse de Sucot de Egipto, mencionado en el itinerario del éxodo (Ex 12:37)."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 33:17"
+        ],
+        "apoyo": [
+          "Gn 33:16–18",
+          "Jos 13:27",
+          "Jue 8:4–16",
+          "1 R 7:46",
+          "Nm 22–24",
+          "Ex 12:37"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Sucot de Jacob",
+            "index": 3
+          }
+        ],
+        "tipo": "directo",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "incorporar_bloque",
+        "asociaciones_indice": [
+          {
+            "mapa": "p6-23-1",
+            "escena": "32",
+            "rotulo": "Sucot de Jacob",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Sucot de Jacob"
+      ],
+      "relaciones_candidatas": [
+        "lugares/jaboc",
+        "lugares/peniel",
+        "lugares/mahanaim",
+        "lugares/jordan",
+        "lugares/siquem"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "SucLex",
+        "Post",
+        "Deir",
+        "Kafafi",
+        "Gilead",
+        "Cult",
+        "Balaam",
+        "Inscr",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sucot-jacob-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar de Transjordania donde Jacob se estableció después de reconciliarse con Esaú. Su nombre se relaciona con los refugios que construyó para su ganado.",
+          "referencias": "Gn 33:17",
+          "fuentes": [
+            "BES",
+            "SucLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de despedirse de Esaú, Jacob fue a Sucot, donde edificó una casa para sí y construyó refugios para sus animales. Más tarde llegó a las proximidades de Siquem, en Canaán (Gn 33:16–18).",
+          "referencias": "Gn 33:16–18",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En textos posteriores, Sucot aparece como población del territorio de Gad (Jos 13:27). Sus habitantes se negaron a dar alimentos a los hombres de Gedeón durante la persecución de los madianitas (Jue 8:4–16). La región entre Sucot y Saretán se relaciona asimismo con la fundición de los objetos de bronce destinados al templo de Salomón (1 R 7:46).",
+          "referencias": "Jos 13:27; Jue 8:4–16; 1 R 7:46",
+          "fuentes": [
+            "Post",
+            "SucLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La búsqueda de Sucot se concentra en la llanura oriental del Jordán, cerca de la desembocadura del Jaboc. Tell Deir Alla es una de las identificaciones tradicionales, apoyada en interpretaciones de la geografía bíblica y de la tradición rabínica. Otra propuesta la sitúa en el cercano Tell al-Khsas. La identificación de Tell Deir Alla con Peniel también ha sido defendida por algunos investigadores.",
+          "referencias": "candidatos",
+          "fuentes": [
+            "Deir",
+            "Kafafi",
+            "Gilead"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Kafafi",
+              "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones de Tell Deir Alla han documentado actividad cultual durante el Bronce Tardío y un asentamiento de la Edad del Hierro. Entre los restos de esta última época se encuentran viviendas, hornos, instalaciones de almacenamiento y objetos relacionados con la producción textil.",
+          "referencias": "fases y economía",
+          "fuentes": [
+            "Deir",
+            "Cult"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "En 1967 se descubrieron fragmentos de una inscripción escrita sobre enlucido de pared, datada habitualmente en torno al año 800 a. C. El texto menciona a Balaam, hijo de Beor, y describe una visión de carácter religioso. Constituye un importante testimonio extrabíblico de una tradición sobre un personaje que también aparece en Números 22–24.",
+          "referencias": "inscripción y datación",
+          "fuentes": [
+            "Balaam",
+            "Inscr",
+            "Cult"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Balaam",
+              "localizador": "ficha editorial; descubrimiento y soporte",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Inscr",
+              "localizador": "descubrimiento y datación aproximada",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-R7",
+          "seccion": "Etimología",
+          "texto": "Sukkôṯ es el plural de sukkāh, que significa «cabaña», «choza» o «refugio». Génesis 33:17 explica el nombre mediante las construcciones de Jacob. Este topónimo debe distinguirse de Sucot de Egipto, mencionado en el itinerario del éxodo (Ex 12:37).",
+          "referencias": "Gn 33:17; Ex 12:37",
+          "fuentes": [
+            "BES",
+            "SucLex",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/sucot-jacob-A1",
+          "texto": "Conservar mención, mapa y título específico.",
+          "fuentes": [
+            "BES",
+            "SucLex",
+            "Post",
+            "Deir",
+            "Kafafi",
+            "Gilead",
+            "Cult",
+            "Balaam",
+            "Inscr",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Kafafi",
+              "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Balaam",
+              "localizador": "ficha editorial; descubrimiento y soporte",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Inscr",
+              "localizador": "descubrimiento y datación aproximada",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-A2",
+          "texto": "Presentar Tell Deir Alla y Tell al-Khsas; evitar incompatibilidad con Peniel.",
+          "fuentes": [
+            "BES",
+            "SucLex",
+            "Post",
+            "Deir",
+            "Kafafi",
+            "Gilead",
+            "Cult",
+            "Balaam",
+            "Inscr",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Kafafi",
+              "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Balaam",
+              "localizador": "ficha editorial; descubrimiento y soporte",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Inscr",
+              "localizador": "descubrimiento y datación aproximada",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-A3",
+          "texto": "Desarrollar arqueología de Deir Alla condicional a candidatura; distinguir Balaam de identificación del sitio.",
+          "fuentes": [
+            "BES",
+            "SucLex",
+            "Post",
+            "Deir",
+            "Kafafi",
+            "Gilead",
+            "Cult",
+            "Balaam",
+            "Inscr",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Kafafi",
+              "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Balaam",
+              "localizador": "ficha editorial; descubrimiento y soporte",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Inscr",
+              "localizador": "descubrimiento y datación aproximada",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        },
+        {
+          "id": "lugares/sucot-jacob-A4",
+          "texto": "Diferenciar Sucot de Egipto.",
+          "fuentes": [
+            "BES",
+            "SucLex",
+            "Post",
+            "Deir",
+            "Kafafi",
+            "Gilead",
+            "Cult",
+            "Balaam",
+            "Inscr",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 31–33; 37:25",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SucLex",
+              "localizador": "líneas 6–20: plural y homónimos",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo RL-05",
+              "acceso": "referencias conocidas y parcialmente contrastadas mediante entradas especializadas; no cotejo individual"
+            },
+            {
+              "fuente": "Deir",
+              "localizador": "ubicación, candidatos, excavaciones y fases",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Kafafi",
+              "localizador": "propuesta Tell al-Khsas y tradición talmúdica",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Gilead",
+              "localizador": "pp. 138–150 y discusión territorial",
+              "acceso": "extractos de texto y notas consultados; no lectura íntegra"
+            },
+            {
+              "fuente": "Cult",
+              "localizador": "§3.1 Deir Alla, viviendas, inscripción hacia 800 a.C.",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Balaam",
+              "localizador": "ficha editorial; descubrimiento y soporte",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "Inscr",
+              "localizador": "descubrimiento y datación aproximada",
+              "acceso": "extracto o entrada consultada en esta ejecución; localizador completo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "pendiente_aprobacion"
+        }
+      ],
+      "reservas": "RL-04 revisar candidatos y licencia de inscripción de Balaam; no validar punto Deir Alla como seguro; RL-05 cotejar Kafafi y cronologías.",
+      "palabras": 313,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 33:17"
+        ],
+        "html_sha": null
+      }
+    }
+  ],
+  "control": {
+    "fichas": 6,
+    "unidades": 48,
+    "decisiones_academicas": 20,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "previo_cerrado": true,
+    "publicacion": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03J2-GALAAD-MENCIONES",
+      "estado": "pendiente_RL05",
+      "texto": "Mantener cuatro menciones de región y tres de hito; cotejar las expresiones de Gn 31:47–49 y solapamientos con Objetos."
+    },
+    {
+      "id": "RL-03J2-TULUL-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "texto": "Diferenciar dos montículos hipotéticos, curso fluvial y vado desconocido; revisar mapa directo."
+    },
+    {
+      "id": "RL-03J2-SUCOT-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "texto": "Presentar Deir Alla y al-Khsas como candidatos; no representar Deir Alla simultáneamente como identificación segura de Peniel y Sucot."
+    }
+  ],
+  "siguiente": "RL-03k.1",
+  "siguiente_fichas": [
+    "Edom (territorio)",
+    "Seir",
+    "Bosra",
+    "Dinaba"
+  ],
+  "limites": "Fuentes externas consultadas principalmente como extractos y entradas; no lectura íntegra de monografías ni cotejo individual de todos los pasajes posteriores. Sin HTML, BES, cartografía o publicación modificados.",
+  "publicacion": false
+}
