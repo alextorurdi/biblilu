@@ -1,0 +1,303 @@
+{
+  "fase": "RL-04b.2",
+  "estado": "en_curso_adquisicion_vectorial_completada_relieve_pendiente",
+  "fecha": "2026-12-15",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl04b1-comparacion-fondos.json",
+      "sha": "0dbea1f07074a5bf7e567559129b3f4094e5aa31"
+    },
+    {
+      "path": "editorial/rl-lugares/rl04a4-protocolo-revision-individual.json",
+      "sha": "19e74e9acbe2a4925fb160821df70303a119a9bd"
+    }
+  ],
+  "archivos": [
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/land.geojson",
+      "sha_git": "e40741ed9ca6cff026dcd9eeccb0a908dd424d83",
+      "caracteres": 375841
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/coastline.geojson",
+      "sha_git": "7f81592f7f422d42897dcd2beb7d762ad2362060",
+      "caracteres": 297632
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+      "sha_git": "254d52bfd648eb8723885094d8cdfccf8a51709b",
+      "caracteres": 156327
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/lakes.geojson",
+      "sha_git": "7b7d3a76086002f4a24e114d52b1356c33ca68de",
+      "caracteres": 68235
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/LICENSE-Natural-Earth.md",
+      "sha_git": "9dfbc3d55a4ab1dd758c253b2ee339888f632889",
+      "caracteres": 4625
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/oriente-proximo.svg",
+      "sha_git": "58f6ecb9b26638465a239b46ecaad3a1af0eb5e3",
+      "caracteres": 562023
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/canaan.svg",
+      "sha_git": "97bc6305a351d49a99042343499cd3bc5747b176",
+      "caracteres": 212157
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/delta-nilo.svg",
+      "sha_git": "a576fa88383c6442d8e3f44d98b34a920ce10900",
+      "caracteres": 192097
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/adquirir_etopo.py",
+      "sha_git": "731befafef583e94f76957e77aa26b31029796cb",
+      "caracteres": 3294
+    }
+  ],
+  "natural_earth": {
+    "version_repositorio": "v5.1.2",
+    "escala": "1:10m",
+    "licencia": "dominio público",
+    "url_licencia": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "proveniencia": "recortes regionales de cuatro archivos GeoJSON oficiales recuperados por GitHub; no copia mundial original",
+    "controles": [
+      {
+        "path": "editorial/rl-lugares/cartografia/rl04b2/land.geojson",
+        "features": 8,
+        "vertices": 17135,
+        "coordenadas_invalidas": 0,
+        "anillos_abiertos": 0
+      },
+      {
+        "path": "editorial/rl-lugares/cartografia/rl04b2/coastline.geojson",
+        "features": 114,
+        "vertices": 12690,
+        "coordenadas_invalidas": 0,
+        "anillos_abiertos": 0
+      },
+      {
+        "path": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+        "features": 43,
+        "vertices": 6772,
+        "coordenadas_invalidas": 0,
+        "anillos_abiertos": 0
+      },
+      {
+        "path": "editorial/rl-lugares/cartografia/rl04b2/lakes.geojson",
+        "features": 20,
+        "vertices": 2912,
+        "coordenadas_invalidas": 0,
+        "anillos_abiertos": 0
+      }
+    ],
+    "limites": "No prueba topológica de intersecciones, geometrías multipoligonales, ni verificación SHA256; se conservan SHA Git de orígenes y derivados. Muestras SVG comprobadas estructuralmente, no inspeccionadas en navegador."
+  },
+  "licencias": [
+    {
+      "fuente": "Natural Earth",
+      "estado": "verificada",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "copia": "editorial/rl-lugares/cartografia/rl04b2/LICENSE-Natural-Earth.md"
+    },
+    {
+      "fuente": "ETOPO 2022",
+      "estado": "CC0-1.0 verificada documentalmente",
+      "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem%3Aetopo_2022"
+    },
+    {
+      "fuente": "SRTM 1 arc-second USGS",
+      "estado": "dominio público documentado en ficha de producto",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3AEROS5e83a3ee1af480c5"
+    },
+    {
+      "fuente": "Basemap histórico",
+      "estado": "licencia específica e identidad de versión pendientes"
+    }
+  ],
+  "basemap": {
+    "source": "shadedrelief.jpg local",
+    "source_dimensions": [
+      10800,
+      5400
+    ],
+    "source_sha256": "e52e46e82d14f7d321a287c9c323603cbe0fe9c25861e191eadfcad4129a39d0",
+    "muestras": [
+      {
+        "id": "oriente-proximo",
+        "bbox": [
+          24,
+          21,
+          56,
+          44
+        ],
+        "nativo": [
+          960,
+          690
+        ],
+        "salida": [
+          1200,
+          862
+        ],
+        "sha256": "f429a8f1b84db3d8b466697484cbe0feab9485325cc1b3c30ea8cc1ccc8fbe1b"
+      },
+      {
+        "id": "canaan",
+        "bbox": [
+          33.8,
+          30.5,
+          36.6,
+          33.6
+        ],
+        "nativo": [
+          84,
+          93
+        ],
+        "salida": [
+          1200,
+          1329
+        ],
+        "sha256": "dd88a44cebb74c4209e0a1578cb2c538a454a6e93c2a08d27a90af75e009fde5"
+      },
+      {
+        "id": "delta-nilo",
+        "bbox": [
+          30.4,
+          29.8,
+          33.3,
+          31.7
+        ],
+        "nativo": [
+          87,
+          57
+        ],
+        "salida": [
+          1200,
+          786
+        ],
+        "sha256": "9f38722fe97f7ccfa6d387f1b5779c99aec362352ee5aefdf70305626c670529"
+      }
+    ],
+    "ubicacion": "archivos de diagnóstico en entorno de ejecución, no en repositorio",
+    "nota": "Diferencia de 1 píxel vertical por redondeo regional; no comparación pixel a pixel."
+  },
+  "etopo": {
+    "estado": "bloqueado_DNS",
+    "intento": "curl NOAA N45E030: could not resolve host www.ngdc.noaa.gov",
+    "teselas": [
+      {
+        "file": "ETOPO_2022_v1_15s_N30E015_surface.tif",
+        "bbox": [
+          15,
+          15,
+          30,
+          30
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30E015_surface.tif",
+        "estado": "pendiente_descarga"
+      },
+      {
+        "file": "ETOPO_2022_v1_15s_N30E030_surface.tif",
+        "bbox": [
+          30,
+          15,
+          45,
+          30
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30E030_surface.tif",
+        "estado": "pendiente_descarga"
+      },
+      {
+        "file": "ETOPO_2022_v1_15s_N30E045_surface.tif",
+        "bbox": [
+          45,
+          15,
+          60,
+          30
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N30E045_surface.tif",
+        "estado": "pendiente_descarga"
+      },
+      {
+        "file": "ETOPO_2022_v1_15s_N45E015_surface.tif",
+        "bbox": [
+          15,
+          30,
+          30,
+          45
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45E015_surface.tif",
+        "estado": "pendiente_descarga"
+      },
+      {
+        "file": "ETOPO_2022_v1_15s_N45E030_surface.tif",
+        "bbox": [
+          30,
+          30,
+          45,
+          45
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45E030_surface.tif",
+        "estado": "pendiente_descarga"
+      },
+      {
+        "file": "ETOPO_2022_v1_15s_N45E045_surface.tif",
+        "bbox": [
+          45,
+          30,
+          60,
+          45
+        ],
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif/ETOPO_2022_v1_15s_N45E045_surface.tif",
+        "estado": "pendiente_descarga"
+      }
+    ],
+    "script": "editorial/rl-lugares/cartografia/rl04b2/adquirir_etopo.py",
+    "script_ejecutado": false,
+    "referencia_nombres": "https://essd.copernicus.org/articles/17/1835/2025/ sección 2.2, coordenada de esquina superior izquierda",
+    "descargadas": 0
+  },
+  "incidencias": [
+    {
+      "id": "RL04B2-01",
+      "estado": "pendiente",
+      "texto": "Natural Earth no contiene lago Manzala identificado en el recorte; rótulo retirado de muestra delta. Verificar hidrografía complementaria y no reconstruir paleocauces desde datos actuales."
+    },
+    {
+      "id": "RL04B2-02",
+      "estado": "pendiente",
+      "texto": "Natural Earth incluye canales y embalses modernos (Suez, Ismailiya, Nasser, Atatürk, Assad, etc.). Separarlos de representación histórica, conservar en datos maestros."
+    },
+    {
+      "id": "RL04B2-03",
+      "estado": "pendiente",
+      "texto": "Validar topología y precisión local, generar comparativas raster ETOPO y SRTM/NASADEM, medir tamaños y renderizado real a 320/390/1440 px y 1×/2×/4×."
+    },
+    {
+      "id": "RL04B2-04",
+      "estado": "pendiente",
+      "texto": "Adquirir las seis teselas ETOPO en caché local, comprobar GeoTIFF, dimensiones, CRS, resolución, cobertura y SHA256; no colocar archivos grandes en Git ordinario."
+    }
+  ],
+  "control": {
+    "preseleccion_cerrada": true,
+    "apertura_RL04b2": true,
+    "capas_adquiridas": 4,
+    "entidades": 185,
+    "coordenadas_validas": true,
+    "anillos_cerrados": true,
+    "svg_generados": 3,
+    "svg_envolvente_correcta": true,
+    "muestras_basemap": 3,
+    "teselas_etopo_descargadas": 0,
+    "dem_nuevos_descargados": 0,
+    "comparacion_visual_definitiva": false,
+    "publicacion": false
+  },
+  "siguiente": "RL-04b.2d — desbloquear adquisición de ETOPO, validar y generar relieve comparable; no cerrar RL-04b.2",
+  "publicacion": false
+}
