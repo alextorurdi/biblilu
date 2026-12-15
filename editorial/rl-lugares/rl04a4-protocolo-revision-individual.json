@@ -1,6 +1,6 @@
 {
   "fase": "RL-04",
-  "estado": "inventario_y_protocolo_pendientes_aprobacion",
+  "estado": "RL04a_cerrada_RL04b_abierta",
   "fecha": "2026-12-15",
   "base": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "RL-04a",
       "nombre": "Inventario integral",
-      "estado": "realizado_documentalmente",
+      "estado": "cerrada_definitivamente",
       "archivos": [
         "editorial/rl-lugares/rl04a1-inventario-cartografico.json",
         "editorial/rl-lugares/rl04a2-inventario-grafico-fichas.json",
@@ -47,7 +47,7 @@
     {
       "id": "RL-04b",
       "nombre": "Fondos comunes y diseño",
-      "estado": "pendiente",
+      "estado": "en_curso",
       "tareas": [
         "Inventariar proveedores/versiones y licencias; CC0/dominio público prioritarios; otras libres compatibles con obligaciones documentadas.",
         "Comparar bases vectoriales y relieve raster nativo; recorte/proyección/escala, pruebas a 320/390/1440 px y ampliaciones; evitar reescalado como mejora de detalle.",
@@ -4911,6 +4911,68 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "RL-04b.1 — comparación de fondos físicos reutilizables tras aprobación",
-  "publicacion": false
+  "siguiente": "RL-04b.1",
+  "publicacion": false,
+  "aprobaciones": [
+    {
+      "id": "RL-04a.1",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04a.2",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04a.3",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04a.4",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    }
+  ],
+  "cierre_RL04a": {
+    "estado": "cerrada_definitivamente",
+    "fecha": "2026-12-15",
+    "control": {
+      "RL03_cerrado": true,
+      "inventario_106": true,
+      "html_sha": true,
+      "mapas_26": true,
+      "png_10": true,
+      "asociaciones_126": true,
+      "atlas_44": true,
+      "lotes_completos": true,
+      "incidencias_documentadas": true,
+      "sin_publicacion": true
+    },
+    "archivos": [
+      {
+        "path": "editorial/rl-lugares/rl04a1-inventario-cartografico.json",
+        "sha": "77363c8d92b349f74ef50e382208f01ca588caa2"
+      },
+      {
+        "path": "editorial/rl-lugares/rl04a2-inventario-grafico-fichas.json",
+        "sha": "9bddf6121f8844d9d361cc209a2f78fdb4e313b2"
+      },
+      {
+        "path": "editorial/rl-lugares/rl04a3-inventario-archivos-fuentes.json",
+        "sha": "940c9f82c794552c4a40c1d86a3ec7767008e1ac"
+      }
+    ],
+    "incidencias_trasladadas": [
+      "RL04-I01",
+      "RL04-I02",
+      "RL04-I03",
+      "RL04-I04",
+      "RL04-I05",
+      "RL04-I06",
+      "RL04-I07"
+    ],
+    "publicacion": false
+  }
 }
