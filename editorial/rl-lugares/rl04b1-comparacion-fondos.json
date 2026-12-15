@@ -1,7 +1,7 @@
 {
   "fase": "RL-04b.1",
   "fecha": "2026-12-15",
-  "estado": "comparacion_documental_pendiente_aprobacion",
+  "estado": "cerrada_preseleccion_documental",
   "base": {
     "path": "editorial/rl-lugares/rl04a4-protocolo-revision-individual.json",
     "sha": "f8a4f787e2fc09e9f28d16392a207d524b4ff02f"
@@ -202,6 +202,53 @@
     "publicacion": false
   },
   "limites": "Comparación documental y estimaciones geométricas, no benchmarking visual. Intento de descarga del ZIP de ríos Natural Earth falló por DNS del entorno. No se ha descargado ningún nuevo conjunto ni calculado hash de nuevas fuentes. NOAA anuncia posibles incidencias por migración. No se ha inspeccionado íntegramente licencia Copernicus ni HydroSHEDS. El archivo Basemap local no prueba identidad con el histórico. No se han cambiado mapas, atlas, BES ni producción.",
-  "siguiente": "RL-04b.2 — adquisición local de muestras y comparación visual a escalas, tras aprobación de preselección",
-  "publicacion": false
+  "siguiente": "RL-04b.2",
+  "publicacion": false,
+  "aprobaciones": [
+    {
+      "id": "RL-04b.1a",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04b.1b",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04b.1c",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04b.1d",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04b.1e",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "RL-04b.1f",
+      "decision": "aprobada",
+      "fecha": "2026-12-15"
+    }
+  ],
+  "cierre": {
+    "fecha": "2026-12-15",
+    "estado": "cerrada_definitivamente_preseleccion_documental",
+    "control": {
+      "base": true,
+      "fuentes": true,
+      "ids": true,
+      "recomendaciones": true,
+      "limites_documentados": true,
+      "publicacion_intacta": true
+    },
+    "validacion_visual_pendiente": true,
+    "siguiente": "RL-04b.2",
+    "publicacion": false
+  }
 }
