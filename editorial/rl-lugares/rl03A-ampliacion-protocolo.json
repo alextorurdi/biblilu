@@ -87,16 +87,16 @@
   "control": {
     "total": 106,
     "unicos": 106,
-    "revisadas": 54,
+    "revisadas": 61,
     "aprobadas": 54,
-    "pendientes_aprobacion": 0,
-    "restantes": 52,
+    "pendientes_aprobacion": 7,
+    "restantes": 45,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 54,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 7
   },
   "registro": [
     {
@@ -194,8 +194,8 @@
       "titulo": "Beerseba",
       "tipo": "asentamiento",
       "principal": "lugares/beerseba",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -455,8 +455,8 @@
       "titulo": "Esec (pozo)",
       "tipo": "pozo",
       "principal": "lugares/esec",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -482,8 +482,8 @@
       "titulo": "Gaza",
       "tipo": "asentamiento",
       "principal": "lugares/gaza",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -491,8 +491,8 @@
       "titulo": "Gerar",
       "tipo": "asentamiento",
       "principal": "lugares/gerar",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -851,8 +851,8 @@
       "titulo": "Rehobot (pozo)",
       "tipo": "pozo",
       "principal": "lugares/rehobot-pozo",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -914,8 +914,8 @@
       "titulo": "Seba (pozo)",
       "tipo": "pozo",
       "principal": "lugares/seba-pozo",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -977,8 +977,8 @@
       "titulo": "Sitna (pozo)",
       "tipo": "pozo",
       "principal": "lugares/sitna",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1251,6 +1251,12 @@
       "estado": "pendiente_RL04",
       "ficha": "lugares/save",
       "motivo": "Asociación guerra-2, índice 3, rótulo Save Quiriataim (?) corresponde a referente distinto Gn 14:5. Save Gn 14:17 debe tener geometría contextual propia o ninguna; no corregir automáticamente ni modificar mapa hasta RL-04."
+    },
+    {
+      "id": "RL-03H-POZOS-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "ficha": "lugares/rehobot-pozo; lugares/seba-pozo",
+      "motivo": "Marcadores heredados de pozos no identificados; evaluar precisión contextual, sin atribuir coordenadas arqueológicas a Isaac. Evaluar asimismo Gerar y Beerseba."
     }
   ],
   "cierre_retrospectiva": {
@@ -1263,24 +1269,28 @@
     "restantes": 74
   },
   "revision_integral_actual": {
-    "fase": "RL-03g.3",
-    "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+    "fase": "RL-03h.1",
+    "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
     "fichas": [
-      "lugares/jehova-proveera",
-      "lugares/moriah",
-      "lugares/salem",
-      "lugares/save"
+      "lugares/beerseba",
+      "lugares/gaza",
+      "lugares/gerar",
+      "lugares/esec",
+      "lugares/rehobot-pozo",
+      "lugares/seba-pozo",
+      "lugares/sitna"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03h.1",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03h.2",
     "siguiente_fichas": [
-      "Beerseba",
-      "Gaza",
-      "Gerar",
-      "Esec (pozo)",
-      "Rehobot (pozo)",
-      "Seba (pozo)",
-      "Sitna (pozo)"
+      "Beer-lahai-roi",
+      "Bered",
+      "Cades",
+      "El-Parán",
+      "En-Mispat",
+      "Neguev",
+      "Parán",
+      "Sur"
     ]
   }
 }
