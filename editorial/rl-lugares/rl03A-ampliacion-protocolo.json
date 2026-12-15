@@ -1,7 +1,7 @@
 {
   "fase": "RL-03A",
   "fecha": "2026-12-13",
-  "estado": "revision_integral_consolidada_pendiente_aprobacion_RL03n",
+  "estado": "cerrada_definitivamente",
   "base": [
     {
       "path": "editorial/rl-lugares/rl03a-plan-academico.json",
@@ -100,7 +100,7 @@
     "redacciones_integrales_aprobadas": 101,
     "controles_preservacion_aprobados": 1,
     "revision_academica_diferida": 1,
-    "consolidacion_pendiente_aprobacion": true
+    "consolidacion_pendiente_aprobacion": false
   },
   "registro": [
     {
@@ -1961,7 +1961,7 @@
       "publicacion": false
     }
   },
-  "siguiente": "RL-03n: aprobación de la consolidación integral",
+  "siguiente": "RL-04",
   "retrospectiva": {
     "fase": "RL-03A-RL-03e.1",
     "archivo": "editorial/rl-lugares/rl03A-rl03e1-redacciones.json",
@@ -2160,8 +2160,8 @@
   "revision_integral_actual": {
     "fase": "RL-03n",
     "archivo": "editorial/rl-lugares/rl03n4-candidato-consolidado.json",
-    "sha": "f2285254e0639cf46259929325bc47596f1392fd",
-    "estado": "consolidado_pendiente_aprobacion",
+    "sha": "76ba99c295cef9945660c64bdb808a2b90758b88",
+    "estado": "cerrada_definitivamente",
     "fichas": 106,
     "control": {
       "fichas": 106,
@@ -2202,6 +2202,17 @@
       "tipos_retrospectivos_coherentes": true,
       "publicacion": false
     },
-    "siguiente": "RL-04 tras aprobación de RL-03n"
+    "siguiente": "RL-04"
+  },
+  "cierre_RL03": {
+    "fase": "RL-03",
+    "estado": "cerrada_definitivamente",
+    "fecha": "2026-12-15",
+    "fichas": 106,
+    "redacciones_integrales": 101,
+    "remisiones": 4,
+    "preservaciones": 1,
+    "siguiente": "RL-04",
+    "publicacion": false
   }
 }
