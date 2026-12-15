@@ -88,15 +88,15 @@
     "total": 106,
     "unicos": 106,
     "revisadas": 61,
-    "aprobadas": 54,
-    "pendientes_aprobacion": 7,
+    "aprobadas": 61,
+    "pendientes_aprobacion": 0,
     "restantes": 45,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
-    "redacciones_aprobadas": 54,
-    "redacciones_pendientes_aprobacion": 7
+    "redacciones_aprobadas": 61,
+    "redacciones_pendientes_aprobacion": 0
   },
   "registro": [
     {
@@ -194,8 +194,8 @@
       "titulo": "Beerseba",
       "tipo": "asentamiento",
       "principal": "lugares/beerseba",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -455,8 +455,8 @@
       "titulo": "Esec (pozo)",
       "tipo": "pozo",
       "principal": "lugares/esec",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -482,8 +482,8 @@
       "titulo": "Gaza",
       "tipo": "asentamiento",
       "principal": "lugares/gaza",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -491,8 +491,8 @@
       "titulo": "Gerar",
       "tipo": "asentamiento",
       "principal": "lugares/gerar",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -851,8 +851,8 @@
       "titulo": "Rehobot (pozo)",
       "tipo": "pozo",
       "principal": "lugares/rehobot-pozo",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -914,8 +914,8 @@
       "titulo": "Seba (pozo)",
       "tipo": "pozo",
       "principal": "lugares/seba-pozo",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -977,8 +977,8 @@
       "titulo": "Sitna (pozo)",
       "tipo": "pozo",
       "principal": "lugares/sitna",
-      "estado_academico": "pendiente_aprobacion",
-      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
       "regimen": "redaccion_integral"
     },
     {
@@ -1257,6 +1257,12 @@
       "estado": "pendiente_RL04",
       "ficha": "lugares/rehobot-pozo; lugares/seba-pozo",
       "motivo": "Marcadores heredados de pozos no identificados; evaluar precisión contextual, sin atribuir coordenadas arqueológicas a Isaac. Evaluar asimismo Gerar y Beerseba."
+    },
+    {
+      "id": "RL-03H-GAZ-G1",
+      "estado": "candidata_grafica_RL04",
+      "ficha": "lugares/gaza",
+      "motivo": "Moneda RPC I 4894 aprobada como candidata; cotejar ficha, ejemplar, licencia y pie; cronología de puertos y fuentes romanas en RL-05."
     }
   ],
   "cierre_retrospectiva": {
@@ -1280,7 +1286,7 @@
       "lugares/seba-pozo",
       "lugares/sitna"
     ],
-    "estado": "pendiente_doble_aprobacion",
+    "estado": "cerrada_definitivamente",
     "siguiente": "RL-03h.2",
     "siguiente_fichas": [
       "Beer-lahai-roi",
