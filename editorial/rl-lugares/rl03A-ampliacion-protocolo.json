@@ -87,16 +87,16 @@
   "control": {
     "total": 106,
     "unicos": 106,
-    "revisadas": 50,
+    "revisadas": 54,
     "aprobadas": 50,
-    "pendientes_aprobacion": 0,
-    "restantes": 56,
+    "pendientes_aprobacion": 4,
+    "restantes": 52,
     "remisiones": 4,
     "excepciones": [
       "lugares/egipto"
     ],
     "redacciones_aprobadas": 50,
-    "redacciones_pendientes_aprobacion": 0
+    "redacciones_pendientes_aprobacion": 4
   },
   "registro": [
     {
@@ -374,8 +374,8 @@
       "titulo": "El Señor proveerá",
       "tipo": "paraje_hito",
       "principal": "lugares/jehova-proveera",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -725,8 +725,8 @@
       "titulo": "Moria",
       "tipo": "territorio_region",
       "principal": "lugares/moriah",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -887,8 +887,8 @@
       "titulo": "Salem",
       "tipo": "asentamiento",
       "principal": "lugares/salem",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -896,8 +896,8 @@
       "titulo": "Save",
       "tipo": "relieve_valle",
       "principal": "lugares/save",
-      "estado_academico": "pendiente_revision",
-      "estado_redaccion": "pendiente",
+      "estado_academico": "pendiente_aprobacion",
+      "estado_redaccion": "candidato_integral_pendiente_aprobacion",
       "regimen": "redaccion_integral"
     },
     {
@@ -1245,6 +1245,12 @@
       "ficha": "lugares/cueva-de-macpela",
       "motivo": "RL-02b.4 distingue 10 candidatas propias y Gn 50:5 contextual de menciones proyectadas (0). Se recupera matriz de candidatas sin computarlas como confirmadas; resolver enlaces, solapamientos con Macpela y retornos en RL-05.",
       "fuente": "editorial/rl-lugares/rl02b4-propuestas.json"
+    },
+    {
+      "id": "RL-03G-SAVE-MAPA",
+      "estado": "pendiente_RL04",
+      "ficha": "lugares/save",
+      "motivo": "Asociación guerra-2, índice 3, rótulo Save Quiriataim (?) corresponde a referente distinto Gn 14:5. Save Gn 14:17 debe tener geometría contextual propia o ninguna; no corregir automáticamente ni modificar mapa hasta RL-04."
     }
   ],
   "cierre_retrospectiva": {
@@ -1257,22 +1263,24 @@
     "restantes": 74
   },
   "revision_integral_actual": {
-    "fase": "RL-03g.2",
-    "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+    "fase": "RL-03g.3",
+    "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
     "fichas": [
-      "lugares/cueva-de-macpela",
-      "lugares/hebron",
-      "lugares/macpela",
-      "lugares/mamre",
-      "lugares/quiriat-arba"
+      "lugares/jehova-proveera",
+      "lugares/moriah",
+      "lugares/salem",
+      "lugares/save"
     ],
-    "estado": "cerrada_definitivamente",
-    "siguiente": "RL-03g.3",
+    "estado": "pendiente_doble_aprobacion",
+    "siguiente": "RL-03h.1",
     "siguiente_fichas": [
-      "El Señor proveerá",
-      "Moria",
-      "Salem",
-      "Save"
+      "Beerseba",
+      "Gaza",
+      "Gerar",
+      "Esec (pozo)",
+      "Rehobot (pozo)",
+      "Seba (pozo)",
+      "Sitna (pozo)"
     ]
   }
 }
