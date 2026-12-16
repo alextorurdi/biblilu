@@ -56,7 +56,7 @@
       ],
       "avance": {
         "RL04b1": "cerrada_preseleccion_documental",
-        "RL04b2": "en_curso_reparacion_topologica_candidata_regenerada_pendiente_aprobacion",
+        "RL04b2": "en_curso_reparacion_topologica_aprobada_consolidacion_pendiente",
         "candidato": "editorial/rl-lugares/rl04b1-comparacion-fondos.json",
         "sha": "0dbea1f07074a5bf7e567559129b3f4094e5aa31",
         "informe_RL04b2": "editorial/rl-lugares/rl04b2-informe-adquisicion-parcial.json",
@@ -4922,7 +4922,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "RL-04b.2d.14c — aprobar reparación candidata y consolidar reproducibilidad",
+  "siguiente": "RL-04b.2d — consolidación reproducible del candidato V3 corregido y validación del visualizador integrado",
   "publicacion": false,
   "aprobaciones": [
     {
@@ -4968,6 +4968,36 @@
       "decision": "aprobada",
       "alcance": "candidato gráfico; no publicación",
       "registro": "editorial/rl-lugares/rl04b2d14-validacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.14c.1",
+      "decision": "aprobada",
+      "alcance": "Aceptar validación geométrica GEOS; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.14c.2",
+      "decision": "aprobada",
+      "alcance": "Adoptar make_valid structure; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.14c.3",
+      "decision": "aprobada",
+      "alcance": "Conservar original y derivado reparado separados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.14c.4",
+      "decision": "aprobada",
+      "alcance": "Descartar geometrías simplificadas intermedias; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.14c.5",
+      "decision": "aprobada",
+      "alcance": "Adoptar tres fondos V3 corregidos como candidato; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
     }
   ],
   "cierre_RL04a": {
