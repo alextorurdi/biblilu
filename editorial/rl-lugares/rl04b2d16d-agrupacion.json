@@ -1,0 +1,90 @@
+{
+  "fase": "RL-04b.2d.16d",
+  "estado": "agrupacion_candidata_validada_en_memoria_servidor_local_recursos_verificados_navegacion_pendiente",
+  "base": "4808267e2df9852d35bf621fff2baf9146daa2d6",
+  "commit_agrupacion": "1be8c1681934e70659f00fac5ca4d5fa9ed8fdb5",
+  "archivos": [
+    {
+      "path": "docs/apendices/cartografia-detalle/agrupacion-v3.js",
+      "blob": "9454d0bbbdcc788f56daaaeea88eda4c00d66d7b"
+    },
+    {
+      "path": "docs/apendices/cartografia-detalle/visor-v3-candidato.html",
+      "blob": "924a33936d6eff4615b3f712007df99a105c40be"
+    }
+  ],
+  "criterio": {
+    "distancia_css_px": 36,
+    "radio_simbolo_grupo_px": 14,
+    "representante": "primer anclaje del grupo, sin desplazamiento; asignación al representante más próximo dentro del radio",
+    "agrupacion_dinamica": true,
+    "coordenadas_intactas": 39,
+    "alternativa_listado": true,
+    "nota": "La agrupación no implica localización común; no modifica certezas académicas."
+  },
+  "pruebas": {
+    "escenarios": 324,
+    "comprobaciones": 2724,
+    "superadas": 2724,
+    "errores_js": 0,
+    "anchuras": [
+      320,
+      390,
+      1440
+    ],
+    "dpr": [
+      1,
+      2,
+      4
+    ],
+    "zoom": [
+      1,
+      2,
+      4
+    ],
+    "regiones": 3,
+    "configuraciones_capas": 4,
+    "metodo": "Chromium set_content, gráficos exactos data URI y módulo JS exacto incrustado; eventos DOM automatizados; capturas de tres anchuras. Batería inicial de interacciones Playwright excedió el tiempo y fue sustituida por eventos DOM; no se certifica accesibilidad integral.",
+    "http_local": {
+      "cliente": "urllib.request",
+      "recursos": 8,
+      "respuestas_200": 8,
+      "bytes_exactos": 8,
+      "tipos_mime_correctos": true,
+      "nota": "HTML, JS, seis gráficos; no navegación Chromium ni carga efectiva de fichas"
+    }
+  },
+  "ejemplos": {
+    "general_320": {
+      "grupos": 2,
+      "individuales": 1,
+      "grupo_maximo": 35
+    },
+    "canaan_320": {
+      "grupos": 8,
+      "individuales": 2,
+      "grupo_maximo": 7
+    },
+    "canaan_390": {
+      "grupos": 7,
+      "individuales": 5,
+      "grupo_maximo": 6
+    },
+    "canaan_1440": {
+      "grupos": 7,
+      "individuales": 11,
+      "grupo_maximo": 5
+    }
+  },
+  "conservacion": {
+    "diff_exclusivo_candidato_y_modulo": true,
+    "publicacion": false
+  },
+  "limites": [
+    "La navegación real en navegador sigue pendiente por política URL del entorno.",
+    "Agrupación grande en mapa general a escala móvil; se dispone de mapa regional y listado completo.",
+    "No se presuponen aprobaciones de 16a–c ni anteriores pendientes.",
+    "Custodia permanente de maestros no confirmada."
+  ],
+  "siguiente": "RL-04b.2d.16e — control final de integración, navegación en entorno servido y custodia; consolidar propuestas pendientes antes de cerrar RL-04b.2."
+}
