@@ -1,0 +1,125 @@
+{
+  "fase": "RL-04b.2d.15f",
+  "estado": "paquetes_preparados_verificados_prototipo_local_probado_transferencia_pendiente",
+  "base": "db62ea470e1908a2efeebd77a435a26e4d097ae6",
+  "custodia": {
+    "paquete": "RL-04b2-maestros.zip",
+    "bytes": 180587824,
+    "sha256": "3443e4031e5033ea340704d6ec2fe4c0a4602052ef73ce2ea88f4ab185b90008",
+    "archivos_maestros": 9,
+    "etopo": 6,
+    "alta_resolucion": 3,
+    "huellas_coincidentes": 9,
+    "integridad_zip": true,
+    "manifiesto_interno": true,
+    "limite": "Copia local descargable; no certifica custodia permanente en proyecto. Producto y datum de alta resolución pendientes de certificación documental."
+  },
+  "transferencia": {
+    "paquete": "RL-04b2-subida-GitHub.zip",
+    "bytes": 1255787,
+    "sha256": "b3e0250ae5b19849aa167957555356f992a3551450ad501163f8e15107f7633a",
+    "destino": "editorial/rl-lugares/cartografia/rl04b2/consolidado/",
+    "archivos": [
+      {
+        "archivo": "canaan-incertidumbre.png",
+        "bytes": 2246,
+        "sha256": "839e2f8f4251c4cb21698f07c9dad94c8ee710080c833c3b5d6147e852215b26"
+      },
+      {
+        "archivo": "canaan-v3.webp",
+        "bytes": 230730,
+        "sha256": "a40aa49cf8ae7239960a106a8a8c8510aefebbdda16e39d0f03b1de292130014"
+      },
+      {
+        "archivo": "delta-nilo-incertidumbre.png",
+        "bytes": 1671,
+        "sha256": "279da1c62f9b224a6436ba4889095c51d80472049103b286a0bbf03cee0b92e6"
+      },
+      {
+        "archivo": "delta-nilo-v3.webp",
+        "bytes": 84228,
+        "sha256": "54ffc5026d6ac55ef1ad102d05688395a037c963d8717f3becd2531c33326513"
+      },
+      {
+        "archivo": "oriente-proximo-incertidumbre.png",
+        "bytes": 11013,
+        "sha256": "2173177b88c59bbf4a360c0d6cb10579131142b03a278a74a33840ab6461db7b"
+      },
+      {
+        "archivo": "oriente-proximo-v3.webp",
+        "bytes": 929102,
+        "sha256": "9e9b747700b15f1e4527f26b34c6a8a25012c3010f6548e6f3190df4b55dec4a"
+      },
+      {
+        "archivo": "visor-candidato.html",
+        "bytes": 11263,
+        "sha256": "83294be0f96da0da52588dd2e6df78d282c96bb77b50acf7487672a7bc0168b7"
+      }
+    ],
+    "graficos_coincidentes_manifest": 6,
+    "integridad_zip": true,
+    "subidos": false,
+    "nota": "WebP sin pérdida como formato provisional del prototipo y candidato aprobado; AVIF no se presupone aprobado."
+  },
+  "visor": {
+    "fuente": "docs/apendices/cartografia-detalle/index.html",
+    "blob": "a36f2354d08a62683a531aa7d0722e7337c88d64",
+    "fuente_extension": "scripts/build_atlas_relief.py",
+    "blob_extension": "b22b1fc7913f60411502d6d1fda6b3909d4ec904",
+    "marcadores": 39,
+    "lugares": 20,
+    "tribus": 19,
+    "marcadores_por_region": {
+      "general": 39,
+      "canaan": 32,
+      "delta": 4
+    },
+    "marco": "x=(lon-24)*40; y=(44-lat)*40; marco equirectangular original",
+    "viewBox": {
+      "general": [
+        0,
+        0,
+        1280,
+        920
+      ],
+      "canaan": [
+        392,
+        416,
+        112,
+        124
+      ],
+      "delta": [
+        256,
+        492,
+        116,
+        76
+      ]
+    },
+    "controles": "capas independientes, zoom 1x/2x/4x, desplazamiento limitado, selección por listado y teclado; rótulos con supresión de colisiones entre rótulos",
+    "browser": "Chromium 144.0.7559.96",
+    "escenarios": 27,
+    "escenarios_ok": 27,
+    "comprobaciones": 459,
+    "comprobaciones_ok": 459,
+    "anchuras": [
+      320,
+      390,
+      1440
+    ],
+    "dpr": [
+      1,
+      2,
+      4
+    ],
+    "informe_pruebas_sha256": "1e12d7ac49b80d00bce7c45e88ec31c06eea87479ee7fb52c06e2afe942ccf36",
+    "metodo": "Prototipo local con bytes exactos de imágenes incrustados como data URI; eventos DOM automatizados; navegación HTTP local y file:// bloqueadas por política de Chromium. Capturas revisadas visualmente.",
+    "limites": [
+      "No se ejecutó el visor público ni la versión final con enlaces activos.",
+      "Los 39 anclajes se copiaron del visor de detalle sin revisión académica; no son los 44 features tribales del Atlas de Pueblos, que se mantiene intacto.",
+      "La agrupación de marcadores y los rótulos densos requieren mejora; listado alternativo disponible.",
+      "No se certifican accesibilidad integral, dispositivos físicos, carga de red ni navegación entre fichas."
+    ]
+  },
+  "siguiente": "Incorporar los siete archivos del paquete de transferencia en revision-lugares, comprobar huellas SHA256 y validar integración real; confirmar custodia permanente de maestros.",
+  "publicacion": false
+}
