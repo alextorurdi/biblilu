@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/rl04-lectura.yml'
       - 'scripts/measure_rl04d.py'
+      - 'scripts/preview_rl04d.py'
+      - 'editorial/rl-lugares/cartografia/rl04d/lectura.js'
       - 'scripts/audit_rl04_index.py'
       - 'editorial/rl-lugares/rl04c-indice-candidato.json'
   workflow_dispatch:
@@ -27,4 +29,6 @@ jobs:
       - run: python -m playwright install --with-deps chromium --only-shell
       - name: Medir rótulos, ampliar, desplazar y restaurar
         run: python scripts/measure_rl04d.py
+      - name: Probar las opciones del selector en la simulación
+        run: python scripts/preview_rl04d.py --test
       - run: git diff --exit-code
