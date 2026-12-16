@@ -1,0 +1,105 @@
+{
+  "fase": "RL-04b.2",
+  "estado": "cerrada_tecnica_y_editorialmente",
+  "fecha": "2026-12-16",
+  "metodo": {
+    "id": "RL-OPT-01",
+    "origen": "1915f72b5b1fbd92792c463e7f3eef7cf4ecb34f",
+    "archivo": "editorial/rl-opt-01.md",
+    "saldo_objetivo_al_cierre_pct": 47,
+    "saldo_medido_pct": null
+  },
+  "base": "0cf3a1e06a2ed5aa8afc065f7767f744d21a88af",
+  "decisiones_previas": 52,
+  "acta_previa": "editorial/rl-lugares/rl04b2d16e-control-final.json",
+  "custodia": {
+    "decision": "Aprobar el ZIP verificado de BIBLILU WEB como copia oficial",
+    "estado": "aprobada_por_el_usuario",
+    "fecha": "2026-12-16",
+    "ubicacion": "BIBLILU WEB/RL-04b2-maestros.zip",
+    "sistema": "Biblioteca del proyecto, fuera de Git",
+    "version": 1,
+    "bytes": 180587824,
+    "sha256": "3443e4031e5033ea340704d6ec2fe4c0a4602052ef73ce2ea88f4ab185b90008",
+    "control": "editorial/rl-lugares/cartografia/rl04b2/consolidado/control-maestros.json",
+    "resultado": "Restauración completa del archivo guardado. CRC, tamaños y SHA-256 de los nueve maestros correctos. Las seis teselas ETOPO coinciden con el manifiesto del generador.",
+    "alcance": "Copia oficial identificada por su huella. No se presupone replicación automática ni protección frente al borrado."
+  },
+  "prueba_aportada": {
+    "tipo": "captura local de resultado final",
+    "plataforma": "Windows",
+    "playwright": "1.66.0",
+    "chromium_descargado": "160.0.8195.19",
+    "script": "scripts/check_rl04_viewer.py",
+    "blob_script": "1edc03ba6c8d9f5e1ce8f235efdad06a28dca13a",
+    "comprobaciones": 408,
+    "anchos": [
+      320,
+      390,
+      1440
+    ],
+    "navegaciones": 117,
+    "commit_local": null,
+    "alcance": "La captura acredita el resultado del programa. No muestra el identificador de la revisión local."
+  },
+  "verificacion_independiente": {
+    "commit": "d4fd5b86e90336cd9106a9e2c2de7307fffef7cc",
+    "run": "https://github.com/alextorurdi/biblilu/actions/runs/49793642700",
+    "job": 153407345290,
+    "conclusion": "success",
+    "salida": [
+      "14/14 variantes verificadas por HTTP, SHA-256, bytes y MIME",
+      "{\"browser\": \"140.0.7339.16\", \"scenarios\": 54, \"zoom_checks\": 162, \"files_in_browser\": 14, \"webp_full_and_list_fallback\": true}",
+      "{\"checks_passed\": 408, \"widths\": [320, 390, 1440], \"browser_navigations\": 117}"
+    ],
+    "desglose_408": {
+      "graficos_http_y_hash": 12,
+      "destinos_distintos": 36,
+      "visor_marcadores_y_errores_por_ancho": 9,
+      "navegaciones_por_tres_controles": 351
+    },
+    "metodo": "Por cada ancho se seleccionan 39 referentes mediante el listado. Se verifica el enlace, el estado HTTP y la URL de llegada. No equivale a 117 fichas distintas.",
+    "marcadores": 39,
+    "lugares": 20,
+    "anclajes_tribales": 19,
+    "marcadores_intactos": true,
+    "fichas_intactas": 36,
+    "anchos": [
+      320,
+      390,
+      1440
+    ],
+    "dpr": [
+      1,
+      2,
+      4
+    ],
+    "ampliaciones": [
+      1,
+      2,
+      4
+    ],
+    "regiones": 3,
+    "escenarios": 54,
+    "controles_de_zoom": 162,
+    "avif_y_fallo_forzado": true,
+    "alternativa_final_sin_fondo": "lista navegable comprobada"
+  },
+  "distribucion": {
+    "manifiesto": "editorial/rl-lugares/cartografia/rl04b2/consolidado/variantes.json",
+    "visor": "docs/apendices/cartografia-detalle/visor-v3-candidato.html",
+    "sha_visor": "d9b7a7f550d8fa6014475ec8ccdbcb66d08caff6",
+    "avif_principales_reproducidos": 3,
+    "bytes_avif_principales": 187354,
+    "variantes_comprobadas": 14,
+    "regla": "Ancho efectivo del SVG con zoom y densidad de pantalla. Se carga el primer tamaño suficiente sin exceder el original. Si falla AVIF se usa WebP sin pérdida y, en última instancia, la lista.",
+    "resolucion": "Solo reducción, sin nueva información de detalle. La capa de diagnóstico permanece separada."
+  },
+  "reservas": [
+    "Tres recortes de un segundo de arco fuera de V3 hasta acreditar el producto y la referencia vertical. El CRS horizontal está comprobado.",
+    "Se conserva la reparación regional de Natural Earth. Si se regenera la fuente, se requiere un recorte válido desde el original mundial.",
+    "La navegación y el encaje de los anclajes no resuelven su validez histórica. Se traslada a RL-04c y RL-04d."
+  ],
+  "publicacion": false,
+  "siguiente": "RL-04c. Completar las doce familias y presentar juntas las decisiones nuevas."
+}

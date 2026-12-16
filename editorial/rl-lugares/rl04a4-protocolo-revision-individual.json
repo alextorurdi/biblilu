@@ -1,6 +1,6 @@
 {
   "fase": "RL-04",
-  "estado": "RL04a_cerrada_RL04b_abierta",
+  "estado": "RL04b2_cerrada_RL04c_en_curso",
   "fecha": "2026-12-15",
   "base": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "RL-04b",
       "nombre": "Fondos comunes y diseño",
-      "estado": "en_curso",
+      "estado": "fondos_y_visor_candidato_verificados",
       "tareas": [
         "Inventariar proveedores/versiones y licencias; CC0/dominio público prioritarios; otras libres compatibles con obligaciones documentadas.",
         "Comparar bases vectoriales y relieve raster nativo; recorte/proyección/escala, pruebas a 320/390/1440 px y ampliaciones; evitar reescalado como mejora de detalle.",
@@ -56,7 +56,7 @@
       ],
       "avance": {
         "RL04b1": "cerrada_preseleccion_documental",
-        "RL04b2": "decisiones_aprobadas_controles_finales_abiertos",
+        "RL04b2": "cerrada_tecnica_y_editorialmente",
         "candidato": "editorial/rl-lugares/rl04b1-comparacion-fondos.json",
         "sha": "0dbea1f07074a5bf7e567559129b3f4094e5aa31",
         "informe_RL04b2": "editorial/rl-lugares/rl04b2-informe-adquisicion-parcial.json",
@@ -75,17 +75,16 @@
         "commit_RL04b2d16d": "b6cef20284e50067cb13a13ec56f201305a58349",
         "informe_RL04b2d16e": "editorial/rl-lugares/rl04b2d16e-control-final.json",
         "commit_RL04b2d16e": "9891e64e666de608df39b5b51c3e3af83a573a4e",
-        "pendientes_cierre": [
-          "navegación efectiva en navegador",
-          "custodia permanente maestros",
-          "integración AVIF y variantes adaptativas"
-        ]
+        "pendientes_cierre": [],
+        "acta_cierre": "editorial/rl-lugares/rl04b2-cierre.json",
+        "sha_acta": "0bddc05925bf18725b99181e5dd7cb852dfc22ff",
+        "candidato_visor": "d4fd5b86e90336cd9106a9e2c2de7307fffef7cc"
       }
     },
     {
       "id": "RL-04c",
       "nombre": "Revisión individual de los 106 referentes",
-      "estado": "cotejo_preparatorio_en_paralelo_sin_cierre_RL04b2",
+      "estado": "cotejo_individual_en_curso",
       "lotes": [
         {
           "id": "RL-04c.b",
@@ -4945,7 +4944,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "RL-04b.2d.16e — completar navegación y custodia; RL-04c.b — evaluar propuestas del primer lote y control visual Ararat, en paralelo",
+  "siguiente": "RL-04c. Cotejo de referentes y propuestas por familia.",
   "publicacion": false,
   "aprobaciones": [
     {
@@ -5363,5 +5362,12 @@
       "RL04-I07"
     ],
     "publicacion": false
+  },
+  "metodo_vigente": {
+    "id": "RL-OPT-01",
+    "origen": "1915f72b5b1fbd92792c463e7f3eef7cf4ecb34f",
+    "archivo": "editorial/rl-opt-01.md",
+    "saldo_objetivo_al_cierre_pct": 47,
+    "saldo_medido_pct": null
   }
 }
