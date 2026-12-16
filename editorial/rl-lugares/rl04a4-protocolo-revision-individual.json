@@ -56,7 +56,7 @@
       ],
       "avance": {
         "RL04b1": "cerrada_preseleccion_documental",
-        "RL04b2": "en_curso_agrupacion_candidata_probada_http_recursos_verificados_navegacion_y_custodia_pendientes",
+        "RL04b2": "decisiones_aprobadas_controles_finales_abiertos",
         "candidato": "editorial/rl-lugares/rl04b1-comparacion-fondos.json",
         "sha": "0dbea1f07074a5bf7e567559129b3f4094e5aa31",
         "informe_RL04b2": "editorial/rl-lugares/rl04b2-informe-adquisicion-parcial.json",
@@ -72,13 +72,20 @@
         "informe_RL04b2d16": "editorial/rl-lugares/rl04b2d16-integracion.json",
         "commit_RL04b2d16": "00f0caf49b7b7f2697962edb9657d32887dc0148",
         "informe_RL04b2d16d": "editorial/rl-lugares/rl04b2d16d-agrupacion.json",
-        "commit_RL04b2d16d": "b6cef20284e50067cb13a13ec56f201305a58349"
+        "commit_RL04b2d16d": "b6cef20284e50067cb13a13ec56f201305a58349",
+        "informe_RL04b2d16e": "editorial/rl-lugares/rl04b2d16e-control-final.json",
+        "commit_RL04b2d16e": "9891e64e666de608df39b5b51c3e3af83a573a4e",
+        "pendientes_cierre": [
+          "navegación efectiva en navegador",
+          "custodia permanente maestros",
+          "integración AVIF y variantes adaptativas"
+        ]
       }
     },
     {
       "id": "RL-04c",
       "nombre": "Revisión individual de los 106 referentes",
-      "estado": "pendiente",
+      "estado": "cotejo_preparatorio_en_paralelo_sin_cierre_RL04b2",
       "lotes": [
         {
           "id": "RL-04c.b",
@@ -258,7 +265,14 @@
             "lugares/sefar"
           ]
         }
-      ]
+      ],
+      "avance": {
+        "lote": "RL-04c.b",
+        "informe": "editorial/rl-lugares/rl04c-b-cotejo-preparatorio.json",
+        "commit": "2fbba793ba075f0bf773848d0b3af069e5d18242",
+        "fichas_cotejadas": 8,
+        "propuestas_pendientes": 8
+      }
     },
     {
       "id": "RL-04d",
@@ -4931,7 +4945,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "RL-04b.2d.16e — control final de integración, navegación en entorno servido y custodia; consolidar propuestas pendientes antes de cerrar RL-04b.2",
+  "siguiente": "RL-04b.2d.16e — completar navegación y custodia; RL-04c.b — evaluar propuestas del primer lote y control visual Ararat, en paralelo",
   "publicacion": false,
   "aprobaciones": [
     {
@@ -5007,6 +5021,307 @@
       "decision": "aprobada",
       "alcance": "Adoptar tres fondos V3 corregidos como candidato; no publicación",
       "registro": "editorial/rl-lugares/rl04b2d14c-reparacion-topologica.json"
+    },
+    {
+      "id": "RL-04b.2d.8a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.8b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.8c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.8d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.8e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.8f",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Fuentes ETOPO/Natural Earth, excluir batimetría ordinaria, paleta suave, candidato de alta resolución y generación reproducible; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.9f",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Muestras V2 provisionales, paleta, agua vectorial y diferenciación histórica; V2 sustituida por V3 corregida; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.10f",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Dos niveles de resolución, ETOPO general, criterios de extensión, recortes de detalle, normalización vertical y adquisición bajo demanda; producto/datum de los tres recortes no certificados; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.11f",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "AVIF Q85 preferente, WebP sin pérdida, SVG interactivo, resoluciones adaptativas, fondos compartidos y almacenamiento de cuatro niveles; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.12f",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Depuración hidrográfica, matriz de 63 entidades y tres perfiles de representación; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.14a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Diagnóstico, recorte topológicamente válido, conservación de originales y derivados, descarte de Basemap para nuevos fondos, selección ETOPO/NE; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.14b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Diagnóstico, recorte topológicamente válido, conservación de originales y derivados, descarte de Basemap para nuevos fondos, selección ETOPO/NE; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.14c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Diagnóstico, recorte topológicamente válido, conservación de originales y derivados, descarte de Basemap para nuevos fondos, selección ETOPO/NE; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.14d",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Diagnóstico, recorte topológicamente válido, conservación de originales y derivados, descarte de Basemap para nuevos fondos, selección ETOPO/NE; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.14e",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Diagnóstico, recorte topológicamente válido, conservación de originales y derivados, descarte de Basemap para nuevos fondos, selección ETOPO/NE; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16a",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Destinos, arquitectura raster/SVG y pruebas funcionales condicionadas; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16b",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Destinos, arquitectura raster/SVG y pruebas funcionales condicionadas; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16c",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Destinos, arquitectura raster/SVG y pruebas funcionales condicionadas; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16d.1",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Agrupación dinámica de 36 px CSS, listado alternativo, módulo independiente, controles funcionales y HTTP con limitaciones; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16d.2",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Agrupación dinámica de 36 px CSS, listado alternativo, módulo independiente, controles funcionales y HTTP con limitaciones; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16d.3",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Agrupación dinámica de 36 px CSS, listado alternativo, módulo independiente, controles funcionales y HTTP con limitaciones; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16d.4",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Agrupación dinámica de 36 px CSS, listado alternativo, módulo independiente, controles funcionales y HTTP con limitaciones; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
+    },
+    {
+      "id": "RL-04b.2d.16d.5",
+      "decision": "aprobada",
+      "fecha": "2026-12-16",
+      "alcance": "Agrupación dinámica de 36 px CSS, listado alternativo, módulo independiente, controles funcionales y HTTP con limitaciones; no publicación",
+      "registro": "editorial/rl-lugares/rl04b2d16e-control-final.json"
     }
   ],
   "cierre_RL04a": {
