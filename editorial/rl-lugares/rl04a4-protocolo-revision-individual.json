@@ -1,6 +1,6 @@
 {
   "fase": "RL-04",
-  "estado": "RL04c_pendiente_de_aprobacion_RL04d_en_curso",
+  "estado": "RL04b2_cerrada_RL04c_y_RL04d_propuestas_pendientes",
   "fecha": "2026-12-15",
   "base": [
     {
@@ -331,13 +331,18 @@
           "lectura_actual_pct": null,
           "ultima_banda_comunicada": "51–75",
           "proximo_restablecimiento": "2026-12-23"
-        }
+        },
+        "lectura": {
+          "path": "editorial/rl-lugares/rl04c-revision.md",
+          "sha": "0e3c6338b61445093c7413131c175ba637332a96"
+        },
+        "commit_indice": "93b36034e8cc5f456ab27a171c3e7dbcfa4adfaa"
       }
     },
     {
       "id": "RL-04d",
       "nombre": "Revisión individual de los 26 mapas narrativos",
-      "estado": "cotejo_en_curso",
+      "estado": "cotejo_individual_completo_pendiente_de_aprobacion",
       "lotes": [
         {
           "id": "RL-04d.1",
@@ -379,7 +384,34 @@
       "tareas": [
         "Cotejar rótulos, índices SVG, geometría, escenas y asociación; en raster solo relación contextual hasta georreferenciación sustentada.",
         "Hitos físicos según encuadre; leyenda y legibilidad; corrección explícita de hipótesis y homónimos; comparar versión de fuente con publicada antes de elegir."
-      ]
+      ],
+      "avance": {
+        "mapas": 26,
+        "lotes": 2,
+        "escenas": 20,
+        "svg": 16,
+        "webp": 10,
+        "rotulos_base": 172,
+        "rotulos_propuestos": 174,
+        "mapas_redibujados": 0,
+        "cambios_en_publicacion": 0,
+        "informe": {
+          "path": "editorial/rl-lugares/rl04d-propuestas.json",
+          "sha": "2ff1b8435685dbad5dd73adc795b8f4017e68b90"
+        },
+        "lectura": {
+          "path": "editorial/rl-lugares/rl04d-revision.md",
+          "sha": "78693d980e270f42d728638481fd90a1bffb49cb"
+        },
+        "propuestas_por_mapa_pendientes": 26,
+        "propuesta_selector_pendiente": "RL-04d.3",
+        "prueba_selector": "https://github.com/alextorurdi/biblilu/actions/runs/49799544550",
+        "commit_selector": "c035b4f67d7e18f4784030ebb6d30eab5ea0815d",
+        "pendiente": [
+          "Resolver las propuestas por lote y la lectura interactiva.",
+          "Componer los ajustes autorizados, comprobar las licencias y repetir controles sobre la integración."
+        ]
+      }
     },
     {
       "id": "RL-04e",
@@ -5111,7 +5143,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "RL-04d. Completar la revisión por mapa y contrastar la lectura en navegador. RL-04c queda a decisión del usuario junto con las propuestas de navegación.",
+  "siguiente": "Resolver por lotes RL-04c.b a RL-04c.m, RL-04c.N1 a N6, RL-04d.1 y RL-04d.2 y el selector RL-04d.3. Continuar con la evaluación de recursos en RL-04e y conservar la reserva de publicación de RL-07.",
   "publicacion": false,
   "aprobaciones": [
     {
