@@ -1,0 +1,4272 @@
+{
+  "fase": "RL-04c",
+  "fecha": "2026-12-16",
+  "metodo": "RL-OPT-01",
+  "base": "70f63d592490057fd8d180fef5e6818e4ba60d5c",
+  "estado": "cotejo_completo_pendiente_de_aprobacion",
+  "publicacion": false,
+  "alcance": [
+    "106 comprobaciones individuales en doce familias. Se conservan las ocho propuestas previas de RL-04c.b y se añaden 98. Ninguna decisión de esta matriz se aplica a la edición publicada.",
+    "Los identificadores remiten al registro individual de RL-04a.4 para rótulos, escenas, detalle, anclajes y reservas. La identificación sintetizada expresa la lectura del cotejo cuando falta un campo en RL-03. Las menciones determinan el pasaje, sin atribución de fechas absolutas.",
+    "La geometría numérica recoge únicamente puntos heredados seleccionados para la propuesta del visor. Orden longitud y latitud, marco de visualización EPSG:4326. El documento de P4 no especifica datum. No se certifica precisión geodésica ni se transforman o copian coordenadas externas.",
+    "Las distancias de contraste se redondean al metro sobre una esfera de radio 6371 km. Miden la separación entre referencias modernas. No representan la precisión del episodio. Los catálogos externos se consultan para cotejo, sin incorporar sus bases ni sus imágenes.",
+    "La geometría nula evita generar puntos. Los referentes sin coordenadas pueden mantener un rótulo esquemático. Las seis capas físicas modernas se referencian por fuente y posición de índice desde cero o relación OSM. No reconstruyen la hidrografía antigua.",
+    "Las 31 referencias de detalle conservan la decisión P5-AP-02. Tres estados históricos del GeoJSON se contrastan con el acta y el catálogo aprobados. Los cambios futuros afectan a su presentación en RL y conservan la evidencia de P5.",
+    "Los 22 temas de recursos quedan para RL-04e, sin licencia ni anclaje nuevos. Las imágenes heredadas conservan su situación documental de RL-04a.3. No se incorporan ilustraciones externas."
+  ],
+  "alternativas_navegacion": [
+    {
+      "id": "RL-04c.N1",
+      "mapa": "familia",
+      "indice": 14,
+      "rotulo": "Tigris",
+      "operacion": "retirar",
+      "ficha": "lugares/tigris",
+      "criterio": "Aplicar la unificación de RL-01 en lugares/hidekel. Preservar el acceso histórico por el alias."
+    },
+    {
+      "id": "RL-04c.N2",
+      "mapa": "guerra-2",
+      "indice": 3,
+      "rotulo": "Save Quiriataim (?)",
+      "operacion": "retirar",
+      "ficha": "lugares/save",
+      "criterio": "El rótulo corresponde a Gn 14,5. Conservar lugares/save-quiriataim y retirar el retorno de Save de Gn 14,17."
+    },
+    {
+      "id": "RL-04c.N3",
+      "mapa": "p6-26-1",
+      "indice": 2,
+      "rotulo": "Bosra / Busayra",
+      "operacion": "añadir",
+      "ficha": "lugares/bosra",
+      "criterio": "Rótulo de la ciudad visible en el margen oriental. Ampliación del catálogo sujeta a aprobación, sin punto sobre la imagen."
+    },
+    {
+      "id": "RL-04c.N4",
+      "mapa": "p6-31-10",
+      "indice": 2,
+      "rotulo": "Beerseba",
+      "operacion": "añadir",
+      "ficha": "lugares/beerseba",
+      "criterio": "Parada rotulada de Gn 46,1–5. Ampliación del catálogo sujeta a aprobación, sin punto sobre la imagen."
+    }
+  ],
+  "retornos": {
+    "id": "RL-04c.N5",
+    "criterio": "Completar enlaces recíprocos de las láminas P6. Usar un módulo externo para Egipto sin reescribir el HTML preservado. Eliminar únicamente la vuelta indebida de Save. Conservar la relación contextual de Encina de More."
+  },
+  "familias": [
+    {
+      "id": "RL-04c.b",
+      "familia": "Geografía primordial y diluvio",
+      "fichas": 8,
+      "marco": "Geografía primordial y diluvio. Urartu es contexto posterior.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.c",
+      "familia": "Mesopotamia meridional, Sinar y Elam",
+      "fichas": 8,
+      "marco": "Tabla de pueblos, Babel, ciclo de Abraham y coalición de Gn 14, según las menciones.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.d",
+      "familia": "Alta Mesopotamia, Asiria e hidrografía mesopotámica",
+      "fichas": 12,
+      "marco": "Geografía de Gn 2 y 10 y ciclos patriarcales, según las menciones.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.e",
+      "familia": "Levante septentrional y costa fenicia",
+      "fichas": 4,
+      "marco": "Gn 10 y ciclo de Abraham. Distinguir las denominaciones posteriores.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.f",
+      "familia": "Canaán central y región montañosa",
+      "fichas": 7,
+      "marco": "Ciclos patriarcales y relatos de José, con el marco de Gn 10 cuando procede.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.g",
+      "familia": "Judá, Hebrón, Belén y Jerusalén",
+      "fichas": 15,
+      "marco": "Ciclos de Abraham, Jacob, Judá y José. Distinguir tradiciones posteriores.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.h",
+      "familia": "Neguev, Gerar, frontera egipcia y desiertos",
+      "fichas": 15,
+      "marco": "Tabla de pueblos y desplazamientos patriarcales según el pasaje.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.i",
+      "familia": "Mar Salado y ciudades de la llanura",
+      "fichas": 11,
+      "marco": "Gn 10, ciclo de Abraham y traslado de Jacob según el pasaje. Sin extrapolar la paleogeografía.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.j",
+      "familia": "Transjordania, Galaad, Moab y cuenca del Jordán",
+      "fichas": 11,
+      "marco": "Campaña de Gn 14 y ciclos patriarcales según el pasaje. Separar testimonios posteriores.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.k",
+      "familia": "Edom, Seir y ciudades de sus reyes",
+      "fichas": 8,
+      "marco": "Campaña de Gn 14, Jacob y Esaú y lista edomita de Gn 36 según el pasaje.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.l",
+      "familia": "Egipto y valle del Nilo",
+      "fichas": 5,
+      "marco": "Descensos a Egipto y ciclo de José. Sin redatar por nombres urbanos posteriores.",
+      "estado": "pendiente_de_aprobacion"
+    },
+    {
+      "id": "RL-04c.m",
+      "familia": "Arabia meridional y límites de Joctán",
+      "fichas": 2,
+      "marco": "Tabla de pueblos de Gn 10.",
+      "estado": "pendiente_de_aprobacion"
+    }
+  ],
+  "registros": [
+    {
+      "propuesta": "RL-04c.b.1",
+      "id": "lugares/cus",
+      "titulo": "Cus",
+      "tipo": "territorio_region",
+      "destino": "lugares/cus",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b1-redacciones.json",
+        "sha": "ae1e24305999441d6fbabb325bf3a64fb99b93b9",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/cus"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:13"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Distinguir Cus de Gn 2:13 de Nubia histórica y de la hipótesis casita; no atribuir un punto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.2",
+      "id": "lugares/eden",
+      "titulo": "Edén",
+      "tipo": "territorio_region",
+      "destino": "lugares/eden",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b1-redacciones.json",
+        "sha": "ae1e24305999441d6fbabb325bf3a64fb99b93b9",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/eden"
+      },
+      "certeza_identidad": "desconocida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:8",
+        "Gn 2:10",
+        "Gn 2:15",
+        "Gn 3:23",
+        "Gn 3:24",
+        "Gn 4:16"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Tigris y Éufrates reconocibles no localizan el jardín; estudio conjunto en Ríos del Edén.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.3",
+      "id": "lugares/enoc",
+      "titulo": "Enoc",
+      "tipo": "asentamiento",
+      "destino": "lugares/enoc",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b1-redacciones.json",
+        "sha": "ae1e24305999441d6fbabb325bf3a64fb99b93b9",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/enoc"
+      },
+      "certeza_identidad": "desconocida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 4:17"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Nod no localizado, ciudad sin identificación arqueológica segura.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.4",
+      "id": "lugares/gihon",
+      "titulo": "Gihón",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/gihon",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b2-redacciones.json",
+        "sha": "8cdec9c03de447e5fdef4110d0831c607bad42a1",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/gihon"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:13"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "No equiparar Nilo ni fuente de Jerusalén con el río de Gn 2:13.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.5",
+      "id": "lugares/havila",
+      "titulo": "Havila",
+      "tipo": "territorio_region",
+      "destino": "lugares/havila",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b2-redacciones.json",
+        "sha": "8cdec9c03de447e5fdef4110d0831c607bad42a1",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/havila"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:11",
+        "Gn 25:18"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Dos contextos de Gn 2 y 25 sin identidad territorial demostrada; no fusionarlos.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.6",
+      "id": "lugares/montes-de-ararat",
+      "titulo": "Montes de Ararat",
+      "tipo": "relieve_valle",
+      "destino": "lugares/montes-de-ararat",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b2-redacciones.json",
+        "sha": "8cdec9c03de447e5fdef4110d0831c607bad42a1",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/montes-de-ararat"
+      },
+      "certeza_identidad": "confirmada (Ararat como referente histórico Urartu); desconocida (monte del arca)",
+      "certeza_ubicacion": "confirmada regional (Urartu histórico); desconocida (emplazamiento del arca)",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 8:4"
+      ],
+      "representacion": "region",
+      "precision": "regional solamente",
+      "precision_RL03": "regional solamente",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "ararat"
+      ],
+      "contextos": [],
+      "decision": "conservar_contexto_regional_sin_punto",
+      "justificacion": "Urartu reconocible regionalmente; emplazamiento del arca desconocido. Conservar mapa contextual existente, verificar en fase gráfica la pertinencia de sustituirlo por fondo ETOPO, sin punto de desembarco.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.7",
+      "id": "lugares/nod",
+      "titulo": "Nod",
+      "tipo": "territorio_region",
+      "destino": "lugares/nod",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b2-redacciones.json",
+        "sha": "8cdec9c03de447e5fdef4110d0831c607bad42a1",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/nod"
+      },
+      "certeza_identidad": "desconocida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 4:16"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Al oriente de Edén es una relación narrativa, no coordenada.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.b.8",
+      "id": "lugares/pison",
+      "titulo": "Pisón",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/pison",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03b2-redacciones.json",
+        "sha": "8cdec9c03de447e5fdef4110d0831c607bad42a1",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/pison"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:11"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "ninguna",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin_representacion_cartografica_individual",
+      "justificacion": "Ganges y otras hipótesis no establecen ubicación; reservar análisis al artículo Ríos del Edén.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.1",
+      "id": "lugares/acad",
+      "titulo": "Acad",
+      "tipo": "asentamiento",
+      "destino": "lugares/acad",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c1-redacciones.json",
+        "sha": "eb5e8860b9efebdbf8404b2caabbf8f52cc32dff",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/acad"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "discutida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:10"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "regional hipotética; sin punto",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar «Acad?» como referencia de la lista de ciudades en Cam. La capital histórica tiene identidad propia, pero su emplazamiento sigue discutido.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.2",
+      "id": "lugares/babel",
+      "titulo": "Babel",
+      "tipo": "asentamiento",
+      "destino": "lugares/babel",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c1-redacciones.json",
+        "sha": "eb5e8860b9efebdbf8404b2caabbf8f52cc32dff",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/babel"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:10",
+        "Gn 11:9"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar Babilonia como referencia urbana. El rótulo de la ciudad no ubica la torre ni fecha el relato.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.3",
+      "id": "lugares/calne",
+      "titulo": "Calne",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/calne",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c1-redacciones.json",
+        "sha": "eb5e8860b9efebdbf8404b2caabbf8f52cc32dff",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/calne"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:10"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "La lectura del topónimo y sus posibles identificaciones siguen abiertas. Mantener el tratamiento sin localizador.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.4",
+      "id": "lugares/elam",
+      "titulo": "Elam",
+      "tipo": "territorio_region",
+      "destino": "lugares/elam",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c3-redacciones.json",
+        "sha": "107bef8e7ceadaffad9569d8c3e6ccfe36cb5a6a",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/elam"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional, no frontera política fija",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "sem",
+        "guerra-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Representar Susiana y su entorno montañoso sin encerrar Elam en un punto o una frontera única del tiempo de Gn 14.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.5",
+      "id": "lugares/elasar",
+      "titulo": "Elasar",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/elasar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c3-redacciones.json",
+        "sha": "107bef8e7ceadaffad9569d8c3e6ccfe36cb5a6a",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/elasar"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "ninguna como identificación principal",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar el nombre en la coalición de Gn 14. Sustituir en guerra-1 el círculo de posición por una nota sin emplazamiento, sin decidir entre Larsa y otras lecturas.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.6",
+      "id": "lugares/erec",
+      "titulo": "Erec",
+      "tipo": "asentamiento",
+      "destino": "lugares/erec",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c2-redacciones.json",
+        "sha": "c2c6427ddbc40eb32d79855b21297520dc2e89a2",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/erec"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:10"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Rotular Erec en Uruk, al-Warka. El yacimiento sirve de referencia a la ciudad, sin precisar el núcleo de una época de Nimrod.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.7",
+      "id": "lugares/sinar",
+      "titulo": "Sinar",
+      "tipo": "territorio_region",
+      "destino": "lugares/sinar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c2-redacciones.json",
+        "sha": "c2c6427ddbc40eb32d79855b21297520dc2e89a2",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sinar"
+      },
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "confirmada regional; límites indeterminados",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:10",
+        "Gn 11:2",
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam",
+        "guerra-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Indicar el sur mesopotámico en Cam y en guerra-1. Evitar que una chincheta o una frontera fija equipare Sinar con toda Mesopotamia.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.c.8",
+      "id": "lugares/ur-de-los-caldeos",
+      "titulo": "Ur de los Caldeos",
+      "tipo": "asentamiento",
+      "destino": "lugares/ur-de-los-caldeos",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03c2-redacciones.json",
+        "sha": "c2c6427ddbc40eb32d79855b21297520dc2e89a2",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/ur-de-los-caldeos"
+      },
+      "certeza_identidad": "probable (Ur bíblica = Ur meridional)",
+      "certeza_ubicacion": "probable referente bíblico; yacimiento Ur confirmado",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 11:28",
+        "Gn 11:31",
+        "Gn 15:7"
+      ],
+      "representacion": "sitio_probable",
+      "precision": "sitio candidato identificado expresamente como hipotético",
+      "precision_RL03": "yacimiento con etiqueta de identificación probable",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "ur-haran"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Distinguir el yacimiento meridional de Tell al-Muqayyar de su identificación probable con la Ur bíblica. Mantener la alternativa septentrional en la ficha y el trayecto como esquema.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente",
+      "contraste_yacimiento": {
+        "url": "https://whc.unesco.org/document/169033#page=122",
+        "fecha": "2026-12-16",
+        "alcance": "Ciudad meridional de Ur, sin determinar por esta vía la identificación bíblica."
+      }
+    },
+    {
+      "propuesta": "RL-04c.d.1",
+      "id": "lugares/asiria",
+      "titulo": "Asiria",
+      "tipo": "territorio_region",
+      "destino": "lugares/asiria",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d1-redacciones.json",
+        "sha": "2063efe9225a9a9e4e769be461a240cf4c975226",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/asiria"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada regional; fronteras variables",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:14",
+        "Gn 10:11"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "sem"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "En Sem, Asur identifica una región histórica de alcance variable. Separar el referente territorial de la ciudad y del antropónimo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.2",
+      "id": "lugares/cala",
+      "titulo": "Cala",
+      "tipo": "asentamiento",
+      "destino": "lugares/cala",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d1-redacciones.json",
+        "sha": "2063efe9225a9a9e4e769be461a240cf4c975226",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/cala"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:11",
+        "Gn 10:12"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar el yacimiento de Kalhu o Nimrud. Conservar Cala como título, sin deducir un fundador del nombre moderno.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.3",
+      "id": "lugares/ciudad-de-nacor",
+      "titulo": "Ciudad de Nacor",
+      "tipo": "asentamiento",
+      "destino": "lugares/ciudad-de-nacor",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d1-redacciones.json",
+        "sha": "2063efe9225a9a9e4e769be461a240cf4c975226",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/ciudad-de-nacor"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "regional probable; emplazamiento desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 24:10"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto principal",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "familia"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "En familia, usar el entorno del alto Balij como orientación. Evitar un punto independiente o una equiparación automática con Harán.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.4",
+      "id": "lugares/eufrates",
+      "titulo": "Éufrates",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/eufrates",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
+        "sha": "3b6e62d900efdf955e4347c381f5916f9058f53d",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/eufrates"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada como río actual; paleocauces variables",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:14",
+        "Gn 15:18"
+      ],
+      "representacion": "rio",
+      "precision": "línea de orientación moderna",
+      "precision_RL03": "lineal; escala y fecha por comprobar",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+        "indices": [
+          25,
+          28,
+          30
+        ],
+        "auxiliares": [
+          27,
+          29
+        ],
+        "criterio": "Solo usar auxiliares con el filtro del generador de V3.",
+        "atribucion": "Natural Earth, dominio público. Recorte local del fondo V3."
+      },
+      "mapas_base": [
+        "promesas",
+        "familia"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "En familia y promesas, identificar el curso contemporáneo a escala regional. Mantener los tramos auxiliares de embalses separados. No señalar el vado de Jacob.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.5",
+      "id": "lugares/goim",
+      "titulo": "Goim",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/goim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
+        "sha": "3b6e62d900efdf955e4347c381f5916f9058f53d",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/goim"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:1",
+        "Gn 14:9"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "ninguna como identificación principal",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Dejar Goim con interrogación en la relación de aliados de guerra-1. Suprimir el punto de apariencia urbana, porque cabe una lectura colectiva.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.6",
+      "id": "lugares/haran",
+      "titulo": "Harán",
+      "tipo": "asentamiento",
+      "destino": "lugares/haran",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d2-redacciones.json",
+        "sha": "f7f2a49b247953ee38b0a67857809faeabda4aa5",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/haran"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 11:31",
+        "Gn 11:32",
+        "Gn 12:4",
+        "Gn 12:5",
+        "Gn 27:43",
+        "Gn 28:10",
+        "Gn 29:4"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "ur-haran",
+        "viaje-1",
+        "familia",
+        "p6-19-1",
+        "p6-22-1"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar Harrán como referencia urbana en los cinco mapas. El destino de un itinerario esquemático no individualiza la casa de Labán.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.7",
+      "id": "lugares/mesopotamia",
+      "titulo": "Mesopotamia",
+      "tipo": "territorio_region",
+      "destino": "lugares/mesopotamia",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d2-redacciones.json",
+        "sha": "f7f2a49b247953ee38b0a67857809faeabda4aa5",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/mesopotamia"
+      },
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "confirmada regional; límites indeterminados",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 24:10"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "promesas",
+        "familia"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "En familia, priorizar Alta Mesopotamia por Aram-Naharaim de Gn 24. En promesas, explicar el alcance geográfico más amplio como contexto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.8",
+      "id": "lugares/ninive",
+      "titulo": "Nínive",
+      "tipo": "asentamiento",
+      "destino": "lugares/ninive",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d2-redacciones.json",
+        "sha": "f7f2a49b247953ee38b0a67857809faeabda4aa5",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/ninive"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:11",
+        "Gn 10:12"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Representar Nínive en el ámbito urbano de Kuyunjik y Nebi Yunus, sin confundirlo con Cala ni con la cuestión de la gran ciudad de Gn 10.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.9",
+      "id": "lugares/padan-aram",
+      "titulo": "Padán-aram",
+      "tipo": "territorio_region",
+      "destino": "lugares/padan-aram",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d3-redacciones.json",
+        "sha": "3a8f978107e6299cd42f48271bb09d80a7e20943",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/padan-aram"
+      },
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "regional probable; límites desconocidos",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 25:20",
+        "Gn 28:2",
+        "Gn 28:5",
+        "Gn 28:6",
+        "Gn 28:7",
+        "Gn 31:18",
+        "Gn 33:18",
+        "Gn 35:9",
+        "Gn 35:26",
+        "Gn 46:15",
+        "Gn 48:7"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "área regional; sin mapa nuevo",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          39.025,
+          36.87083
+        ],
+        "clase": "referencia_regional",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Convertir la referencia de la llanura de Harán en rótulo regional del alto Balij. Diferenciar su alcance del de Mesopotamia.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.10",
+      "id": "lugares/rehoboot",
+      "titulo": "Rehobot-ir",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/rehoboot",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d3-redacciones.json",
+        "sha": "3a8f978107e6299cd42f48271bb09d80a7e20943",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/rehoboot"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida como ciudad independiente",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:11"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Conservar la nota de «amplias calles» y la incertidumbre sobre una ciudad independiente. No trasladar el punto de Nínive ni los de otros Rehobot.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.11",
+      "id": "lugares/resen",
+      "titulo": "Resen",
+      "tipo": "asentamiento",
+      "destino": "lugares/resen",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d3-redacciones.json",
+        "sha": "3a8f978107e6299cd42f48271bb09d80a7e20943",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/resen"
+      },
+      "certeza_identidad": "discutida como referente histórico",
+      "certeza_ubicacion": "regional según relato; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:12"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "ninguna",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "La relación entre Nínive y Cala permite describir una posición relativa, pero no determinar una localidad ni un punto medio.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.d.12",
+      "id": "lugares/hidekel",
+      "titulo": "Tigris",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/hidekel",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
+        "sha": "3b6e62d900efdf955e4347c381f5916f9058f53d",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/hidekel"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada como río actual; paleocauces variables",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 2:14"
+      ],
+      "representacion": "rio",
+      "precision": "línea de orientación moderna",
+      "precision_RL03": "lineal; escala y fecha por comprobar",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+        "indices": [
+          5,
+          6
+        ],
+        "auxiliares": [],
+        "criterio": "Dicle y Tigris, un único curso.",
+        "atribucion": "Natural Earth, dominio público. Recorte local del fondo V3."
+      },
+      "mapas_base": [
+        "familia"
+      ],
+      "contextos": [],
+      "decision": "corregir",
+      "justificacion": "En familia, conservar el rótulo Tigris, el identificador hidekel y un único destino. Mantener Hidekel como variante. Eliminar el enlace redundante a tigris según RL-01.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.e.1",
+      "id": "lugares/damasco",
+      "titulo": "Damasco",
+      "tipo": "asentamiento",
+      "destino": "lugares/damasco",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-p1-damasco.json",
+        "sha": "ae130c551d1dd79b9fa3c17fb9d6d48fd1aa3162",
+        "estado": "redaccion_aprobada_control_editorial_con_reservas",
+        "id": "lugares/damasco"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:15",
+        "Gn 15:2"
+      ],
+      "representacion": "ciudad",
+      "precision": "referencia urbana",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-3"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Señalar la ciudad como referencia del rescate de Lot. La continuidad urbana no permite ubicar la persecución dentro de la ciudad.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.e.2",
+      "id": "lugares/dan",
+      "titulo": "Dan",
+      "tipo": "asentamiento",
+      "destino": "lugares/dan",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03e1-redacciones.json",
+        "sha": "5d8912e25bf80bfcdcd1c78a7eb884279e80facd",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/dan"
+      },
+      "certeza_identidad": "probable como referente Gn 14; confirmada Dan/Laís histórica",
+      "certeza_ubicacion": "probable referente bíblico; yacimiento confirmado",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:14"
+      ],
+      "representacion": "sitio_probable",
+      "precision": "sitio candidato identificado expresamente como hipotético",
+      "precision_RL03": "yacimiento con reserva",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-3"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Asociar Tel Dan y Laís con la identificación probable de Gn 14. Mantener separados el asentamiento, el personaje y los dos referentes tribales.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.e.3",
+      "id": "lugares/hoba",
+      "titulo": "Hoba",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/hoba",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03e1-redacciones.json",
+        "sha": "5d8912e25bf80bfcdcd1c78a7eb884279e80facd",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/hoba"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "al norte de Damasco según relato; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:15"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto principal",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-3"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "La relación segura es «al norte de Damasco». Sustituir la terminal de guerra-3 por una dirección abierta y un rótulo incierto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.e.4",
+      "id": "lugares/sidon",
+      "titulo": "Sidón",
+      "tipo": "asentamiento",
+      "destino": "lugares/sidon",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03A-rl03e1-redacciones.json",
+        "sha": "5d8912e25bf80bfcdcd1c78a7eb884279e80facd",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sidon"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 49:13"
+      ],
+      "representacion": "ciudad",
+      "precision": "referencia urbana",
+      "precision_RL03": "ciudad/yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar Sidón como ciudad costera. El rótulo de Cam remite a la ciudad, sin absorber al personaje homónimo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.1",
+      "id": "lugares/alon-bacut",
+      "titulo": "Alón-bacut",
+      "tipo": "paraje_hito",
+      "destino": "lugares/alon-bacut",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/alon-bacut"
+      },
+      "certeza_identidad": "confirmada como referente narrativo",
+      "certeza_ubicacion": "regional según relato; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 35:8"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto principal",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.238889,
+          31.925556
+        ],
+        "clase": "referencia_regional",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "La referencia de Beitin orienta hacia Betel. No localizar el árbol ni la sepultura de Débora. Aprovechar la nota de p6-25-1.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.2",
+      "id": "lugares/bet-el",
+      "titulo": "Betel",
+      "tipo": "asentamiento",
+      "destino": "lugares/bet-el",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/bet-el"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada ciudad; santuario concreto discutido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 12:8",
+        "Gn 13:3",
+        "Gn 28:19",
+        "Gn 31:13",
+        "Gn 35:1",
+        "Gn 35:3",
+        "Gn 35:6",
+        "Gn 35:7",
+        "Gn 35:8",
+        "Gn 35:15",
+        "Gn 35:16",
+        "Gn 48:3"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "ciudad/yacimiento; sin punto separado para santuario",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "viaje-1",
+        "viaje-2",
+        "viaje-3",
+        "p6-19-1",
+        "p6-25-1"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar Betel y su relación con Beitin. La posición representa la localidad, sin asignar punto propio al santuario o al sueño.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.3",
+      "id": "lugares/canaan",
+      "titulo": "Canaán",
+      "tipo": "territorio_region",
+      "destino": "lugares/canaan",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/canaan"
+      },
+      "certeza_identidad": "confirmada regional",
+      "certeza_ubicacion": "regional confirmada; límites variables según fuentes y época",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 11:31",
+        "Gn 12:5",
+        "Gn 13:12",
+        "Gn 16:3",
+        "Gn 17:8",
+        "Gn 23:2",
+        "Gn 23:19",
+        "Gn 31:18",
+        "Gn 33:18",
+        "Gn 35:6",
+        "Gn 36:2",
+        "Gn 36:5",
+        "Gn 36:6",
+        "Gn 37:1",
+        "Gn 42:5",
+        "Gn 42:7",
+        "Gn 42:13",
+        "Gn 42:29",
+        "Gn 42:32",
+        "Gn 44:8",
+        "Gn 45:17",
+        "Gn 45:25",
+        "Gn 46:6",
+        "Gn 46:12",
+        "Gn 46:31",
+        "Gn 47:1",
+        "Gn 47:4",
+        "Gn 47:13",
+        "Gn 47:14",
+        "Gn 47:15",
+        "Gn 48:3",
+        "Gn 48:7",
+        "Gn 49:30",
+        "Gn 50:5",
+        "Gn 50:11",
+        "Gn 50:13"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "área regional; sin fronteras únicas",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "ur-haran",
+        "viaje-1",
+        "promesas",
+        "legado",
+        "perdicion",
+        "cumplimiento",
+        "familia",
+        "familia",
+        "p6-30-7",
+        "p6-31-10"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Distinguir la región de su sector meridional en familia. Conservar ambos rótulos con una sola vuelta desde la ficha por mapa y mantener indeterminados los límites.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.4",
+      "id": "lugares/dotan",
+      "titulo": "Dotán",
+      "tipo": "asentamiento",
+      "destino": "lugares/dotan",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/dotan"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada Tell Dōtān; entorno narrativo regional",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 37:17"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento/valle; pozo sin punto",
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.237465,
+          32.411568
+        ]
+      },
+      "detalle_P5": {
+        "origen": "https://www.levantineceramics.org/sites/1118-tell-dothan",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.237465,
+          32.411568
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "conservar_referencia",
+        "contraste": {
+          "url": "https://www.levantineceramics.org/sites/1118-tell-dothan",
+          "fecha": "2026-12-16",
+          "referente": "Tell Dothan",
+          "distancia_aprox_m": 0
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-27-2"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar el tell en el valle de Dotán y su mapa de la venta. No identificar una cisterna concreta con la del relato.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.5",
+      "id": "lugares/encina-de-more",
+      "titulo": "Encina de More",
+      "tipo": "paraje_hito",
+      "destino": "lugares/encina-de-more",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/encina-de-more"
+      },
+      "certeza_identidad": "confirmada como referente narrativo",
+      "certeza_ubicacion": "regional cerca de Siquem; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 12:6"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto propio",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [
+        "viaje-1"
+      ],
+      "decision": "reclasificar",
+      "justificacion": "Conservar el enlace contextual de viaje-1 en las inmediaciones de Siquem, sin punto para el árbol.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.6",
+      "id": "lugares/hai",
+      "titulo": "Hai",
+      "tipo": "asentamiento",
+      "destino": "lugares/hai",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/hai"
+      },
+      "certeza_identidad": "probable como referente bíblico",
+      "certeza_ubicacion": "probable et-Tell; alternativas discutidas",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 12:8",
+        "Gn 13:3"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "yacimiento candidato; no punto principal nuevo",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Et-Tell es un candidato. Conservarlo en el texto y no añadir un punto principal a la ruta de Betel mientras haya alternativas abiertas.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.f.7",
+      "id": "lugares/siquem",
+      "titulo": "Siquem",
+      "tipo": "asentamiento",
+      "destino": "lugares/siquem",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03f1-propuestas-integrales.json",
+        "sha": "cf034505651a2c90d88834d3b8979bb47531cd06",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/siquem"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada Tell Balata; distinta de Neápolis",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 12:6",
+        "Gn 33:18",
+        "Gn 35:4",
+        "Gn 37:12",
+        "Gn 37:13",
+        "Gn 37:14"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "ciudad/yacimiento",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "viaje-1",
+        "viaje-2",
+        "p6-24-2",
+        "p6-25-1",
+        "p6-27-2"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Identificar Tell Balata y distinguir la ciudad antigua de Neápolis. La posición de la ciudad no señala el altar ni el campamento.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.1",
+      "id": "lugares/adulam",
+      "titulo": "Adulam",
+      "tipo": "asentamiento",
+      "destino": "lugares/adulam",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/adulam"
+      },
+      "certeza_identidad": "confirmada como ciudad antigua",
+      "certeza_ubicacion": "probable, identificación ampliamente aceptada",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 38:1",
+        "Gn 38:12"
+      ],
+      "representacion": "sitio_probable",
+      "precision": "sitio candidato identificado expresamente como hipotético",
+      "precision_RL03": "yacimiento candidato",
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.001667,
+          31.651667
+        ]
+      },
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.001667,
+          31.651667
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "indicar_hipotesis",
+        "contraste": {
+          "url": "https://www.odb.bibelwissenschaft.de/orte/ort.php?oid=3",
+          "fecha": "2026-12-16",
+          "referente": "Adullam",
+          "distancia_aprox_m": 211
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar como aproximación el tell de Khirbet esh-Sheikh Madhkur. Diferenciarlo de las cuevas y de otros restos del entorno.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.2",
+      "id": "lugares/belen",
+      "titulo": "Belén (Efrata)",
+      "tipo": "asentamiento",
+      "destino": "lugares/belen",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/belen"
+      },
+      "certeza_identidad": "confirmada ciudad; Efrata equivalencia explícita en Gn",
+      "certeza_ubicacion": "confirmada ciudad; alcance histórico de Efrata y sepultura discutidos",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 35:16",
+        "Gn 35:19",
+        "Gn 48:7"
+      ],
+      "representacion": "ciudad",
+      "precision": "referencia urbana",
+      "precision_RL03": "ciudad; sin punto separado para tumba",
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.195556,
+          31.703056
+        ]
+      },
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.195556,
+          31.703056
+        ],
+        "clase": "referencia_compartida",
+        "tratamiento": "conservar_referencia",
+        "contraste": {
+          "url": "https://www.odb.bibelwissenschaft.de/orte/ort.php?oid=4",
+          "fecha": "2026-12-16",
+          "referente": "Bēt Laḥm",
+          "distancia_aprox_m": 0
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-25-1"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar una referencia compartida de Belén y Efrata. Evitar un segundo punto para la sepultura de Raquel o el territorio de Efrata.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.3",
+      "id": "lugares/cueva-de-macpela",
+      "titulo": "Cueva de Macpela",
+      "tipo": "remision_especificidad",
+      "destino": "lugares/macpela",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+        "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/cueva-de-macpela"
+      },
+      "certeza_identidad": "confirmada como referente narrativo específico",
+      "certeza_ubicacion": "tradición de localización; cueva bíblica exacta incierta",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [],
+      "representacion": "remision",
+      "precision": "heredada, sin duplicar geometría",
+      "precision_RL03": "sin geometría autónoma",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cumplimiento"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar la referencia específica a la cueva mediante la ficha de Macpela y el mismo rótulo de cumplimiento, sin otra geometría.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.4",
+      "id": "lugares/jehova-proveera",
+      "titulo": "El Señor proveerá",
+      "tipo": "paraje_hito",
+      "destino": "lugares/jehova-proveera",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+        "sha": "b138e30fca2c239d7b84c12cf6a15233473de634",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/jehova-proveera"
+      },
+      "certeza_identidad": "confirmada como denominación narrativa",
+      "certeza_ubicacion": "monte no identificado individualmente",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 22:14"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto propio",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El nombre dado por Abraham se refiere a un lugar narrativo. Mantenerlo sin punto propio ni coordenadas transferidas de Jerusalén.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.5",
+      "id": "lugares/enaim",
+      "titulo": "Enaim",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/enaim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/enaim"
+      },
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "regional Sefelá/montañas de Judá; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 38:14",
+        "Gn 38:21"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto propio",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El camino hacia Timnat no fija el emplazamiento de Enaim. Evitar adoptar automáticamente una de las Timnat propuestas.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.6",
+      "id": "lugares/hebron",
+      "titulo": "Hebrón",
+      "tipo": "asentamiento",
+      "destino": "lugares/hebron",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+        "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/hebron"
+      },
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada ciudad antigua en Tell Rumeida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 13:18",
+        "Gn 23:2",
+        "Gn 23:19",
+        "Gn 35:27",
+        "Gn 37:14"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "yacimiento y ciudad; parajes separados",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "viaje-3",
+        "guerra-3",
+        "promesas",
+        "legado",
+        "perdicion",
+        "cumplimiento",
+        "p6-25-1",
+        "p6-27-2"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar Tell Rumeida para la ciudad antigua. Distinguir Macpela y Mamre y conservar las remisiones de Quiriat-arba sin duplicar la ciudad.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-02"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.7",
+      "id": "lugares/macpela",
+      "titulo": "Macpela",
+      "tipo": "paraje_hito",
+      "destino": "lugares/macpela",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+        "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/macpela"
+      },
+      "certeza_identidad": "confirmada como propiedad funeraria narrativa",
+      "certeza_ubicacion": "tradicional bajo recinto de Hebrón; emplazamiento exacto incierto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 23:9",
+        "Gn 23:17",
+        "Gn 23:19",
+        "Gn 25:9",
+        "Gn 49:30",
+        "Gn 50:13"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "recinto tradicional, no cueva demostrada",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cumplimiento"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "En cumplimiento, distinguir el recinto tradicional de la propiedad y de la cueva. El emplazamiento subterráneo no está demostrado.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-03"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.8",
+      "id": "lugares/mamre",
+      "titulo": "Mamre",
+      "tipo": "paraje_hito",
+      "destino": "lugares/mamre",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+        "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/mamre"
+      },
+      "certeza_identidad": "confirmada como paraje narrativo",
+      "certeza_ubicacion": "regional Hebrón; punto discutido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 13:18",
+        "Gn 18:1",
+        "Gn 23:17",
+        "Gn 23:19",
+        "Gn 25:9",
+        "Gn 35:27",
+        "Gn 49:30",
+        "Gn 50:13"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "contextual; marcador heredado sujeto a RL-04",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Sustituir el punto de apariencia segura de perdicion por una referencia del entorno de Hebrón. Separar la tradición de Ramat el-Khalil y el antropónimo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.9",
+      "id": "lugares/migdal-eder",
+      "titulo": "Migdal-eder",
+      "tipo": "paraje_hito",
+      "destino": "lugares/migdal-eder",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/migdal-eder"
+      },
+      "certeza_identidad": "confirmada como hito narrativo",
+      "certeza_ubicacion": "discutida; entorno de Belén por contexto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 35:21"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto propio",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.22985,
+          31.70745
+        ],
+        "clase": "hipotetico",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Dejar la torre sin punto. La tradición próxima a Beit Sahour no resuelve la ubicación del hito de Gn 35 ni su relación con Jerusalén.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.10",
+      "id": "lugares/moriah",
+      "titulo": "Moria",
+      "tipo": "territorio_region",
+      "destino": "lugares/moriah",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+        "sha": "b138e30fca2c239d7b84c12cf6a15233473de634",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/moriah"
+      },
+      "certeza_identidad": "confirmada región narrativa; monte de Crónicas distinto nivel",
+      "certeza_ubicacion": "identificación Jerusalén tradicional; delimitación incierta",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 22:2"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional/contextual",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cumplimiento"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Mantener Moria como región discutida en cumplimiento. Señalar aparte la tradición de Jerusalén y evitar individualizar la montaña.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.11",
+      "id": "lugares/quezib",
+      "titulo": "Quezib",
+      "tipo": "asentamiento",
+      "destino": "lugares/quezib",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/quezib"
+      },
+      "certeza_identidad": "probable como localidad de Judá",
+      "certeza_ubicacion": "regional probable; Khirbet ʿEn el-Kizbe candidato",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 38:5"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto principal",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.003457,
+          31.690365
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Conservar la hipótesis de Khirbet ʿEn el-Kizbe en el expediente. Usar contexto de Judá sin punto principal.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.12",
+      "id": "lugares/quiriat-arba",
+      "titulo": "Quiriat-arba",
+      "tipo": "remision_identidad",
+      "destino": "lugares/hebron",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+        "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/quiriat-arba"
+      },
+      "certeza_identidad": "confirmada identidad textual con Hebrón",
+      "certeza_ubicacion": "heredada de Hebrón",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [],
+      "representacion": "remision",
+      "precision": "heredada, sin duplicar geometría",
+      "precision_RL03": "sin geometría autónoma",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "viaje-3",
+        "guerra-3",
+        "promesas",
+        "legado",
+        "perdicion",
+        "cumplimiento"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Compartir Hebrón en los mapas heredados. No duplicar el yacimiento ni producir una segunda ficha extensa.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.13",
+      "id": "lugares/salem",
+      "titulo": "Salem",
+      "tipo": "asentamiento",
+      "destino": "lugares/salem",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+        "sha": "b138e30fca2c239d7b84c12cf6a15233473de634",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/salem"
+      },
+      "certeza_identidad": "asentamiento narrativo; identificación Jerusalén ampliamente aceptada",
+      "certeza_ubicacion": "Jerusalén probable, alternativa samaritana",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:18"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto heredado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "La propuesta de Jerusalén y la alternativa samaritana no permiten imponer una localización independiente. No fusionar con Moria.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-07"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.14",
+      "id": "lugares/save",
+      "titulo": "Save",
+      "tipo": "relieve_valle",
+      "destino": "lugares/save",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g3-propuestas-integrales.json",
+        "sha": "b138e30fca2c239d7b84c12cf6a15233473de634",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/save"
+      },
+      "certeza_identidad": "confirmada como valle narrativo",
+      "certeza_ubicacion": "Jerusalén entorno hipotético; punto incierto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:17"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin geometría fiable; incidencia marcador",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "corregir",
+      "justificacion": "Desvincular de guerra-2, índice 3. El valle del Rey de Gn 14,17 se distingue de la llanura donde fueron derrotados los emim en Gn 14,5.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.g.15",
+      "id": "lugares/timnat",
+      "titulo": "Timnat",
+      "tipo": "asentamiento",
+      "destino": "lugares/timnat",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03g1-propuestas-integrales.json",
+        "sha": "82c12ae8b88f1d7f803a2a75abfd2fa43f1b8584",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/timnat"
+      },
+      "certeza_identidad": "confirmada como referente narrativo",
+      "certeza_ubicacion": "discutida entre emplazamientos de Judá y Sefelá",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 38:12",
+        "Gn 38:13",
+        "Gn 38:14"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto principal",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.04906,
+          31.69405
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Las candidaturas de et-Tebbane, Ras et-Tawil y Tel Batash requieren mantener abierta la identificación. Evitar un punto principal cerca de Adulam.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.1",
+      "id": "lugares/pozo-del-viviente-que-me-ve",
+      "titulo": "Beer-lahai-roi",
+      "tipo": "pozo",
+      "destino": "lugares/pozo-del-viviente-que-me-ve",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/pozo-del-viviente-que-me-ve"
+      },
+      "certeza_identidad": "pozo o fuente en el relato",
+      "certeza_ubicacion": "entorno del Neguev; emplazamiento incierto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 16:14",
+        "Gn 24:62",
+        "Gn 25:11"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El pozo entre Cades y Bered solo tiene referencia relativa. La nota de legado puede orientar al lector sin identificar el pozo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.2",
+      "id": "lugares/beerseba",
+      "titulo": "Beerseba",
+      "tipo": "asentamiento",
+      "destino": "lugares/beerseba",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/beerseba"
+      },
+      "certeza_identidad": "confirmada ciudad bíblica; región homónima",
+      "certeza_ubicacion": "Tel Beer Sheva ampliamente aceptado para Hierro; pozos patriarcales inciertos",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 21:14",
+        "Gn 21:31",
+        "Gn 21:32",
+        "Gn 21:33",
+        "Gn 22:19",
+        "Gn 26:23",
+        "Gn 26:33",
+        "Gn 28:10",
+        "Gn 46:1",
+        "Gn 46:5"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": "ciudad; no pozo individual",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cumplimiento",
+        "p6-17-3",
+        "p6-19-1"
+      ],
+      "contextos": [],
+      "decision": "añadir contexto",
+      "justificacion": "Usar el tell como referencia de la ciudad histórica. Separar la ciudad, la región y los pozos. Añadir la asociación de p6-31-10 por la parada de Gn 46,1–5.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-01"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.3",
+      "id": "lugares/bered",
+      "titulo": "Bered",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/bered",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/bered"
+      },
+      "certeza_identidad": "referente geográfico de tipo indeterminado",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 16:14"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El par Cades–Bered no basta para deducir una posición. Conservar Bered sin símbolo ni línea de frontera.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.4",
+      "id": "lugares/cades",
+      "titulo": "Cades",
+      "tipo": "remision_identidad",
+      "destino": "lugares/en-mispat",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/cades"
+      },
+      "certeza_identidad": "identidad explícita en Gn 14:7",
+      "certeza_ubicacion": "heredada de En-Mispat",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [],
+      "representacion": "remision",
+      "precision": "heredada, sin duplicar geometría",
+      "precision_RL03": "sin geometría autónoma",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2",
+        "legado"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "En guerra-2 y legado, compartir el contexto de En-Mispat. Restringir la equivalencia al uso de Génesis.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.5",
+      "id": "lugares/el-paran",
+      "titulo": "El-Parán",
+      "tipo": "paraje_hito",
+      "destino": "lugares/el-paran",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/el-paran"
+      },
+      "certeza_identidad": "hito narrativo",
+      "certeza_ubicacion": "ubicación discutida",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:6"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "marcador heredado hipotético",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Mostrar la dirección hacia el extremo meridional en guerra-2. No privilegiar con un punto la tradición de Elat frente a Arabá.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.6",
+      "id": "lugares/en-mispat",
+      "titulo": "En-Mispat",
+      "tipo": "paraje_hito",
+      "destino": "lugares/en-mispat",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/en-mispat"
+      },
+      "certeza_identidad": "equivalencia En-Mispat/Cades explícita; continuidad con Cades-Barnea probable",
+      "certeza_ubicacion": "oasis Ain el-Qudeirat/Ain Qudeis; punto narrativo incierto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:7",
+        "Gn 16:14",
+        "Gn 20:1"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "oasis contextual, no campamento demostrado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2",
+        "legado"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Referir los oasis de Ain el-Qudeirat y Ain Qudeis como entorno probable de Cades-Barnea. Evitar situar allí un campamento demostrado.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-04"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.7",
+      "id": "lugares/esec",
+      "titulo": "Esec (pozo)",
+      "tipo": "pozo",
+      "destino": "lugares/esec",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/esec"
+      },
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "valle de Gerar; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 26:20"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Mantener la nota del valle de Gerar en p6-17-3 sin derivar la ubicación del pozo del orden de los episodios.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.8",
+      "id": "lugares/gaza",
+      "titulo": "Gaza",
+      "tipo": "asentamiento",
+      "destino": "lugares/gaza",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/gaza"
+      },
+      "certeza_identidad": "confirmada ciudad histórica",
+      "certeza_ubicacion": "Gaza actual; extensión antigua variable",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19"
+      ],
+      "representacion": "ciudad",
+      "precision": "referencia urbana",
+      "precision_RL03": "ciudad",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "En Cam, usar la referencia de la ciudad histórica en el corredor costero. Evitar límites administrativos contemporáneos y extensiones antiguas fijas.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.9",
+      "id": "lugares/gerar",
+      "titulo": "Gerar",
+      "tipo": "asentamiento",
+      "destino": "lugares/gerar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/gerar"
+      },
+      "certeza_identidad": "confirmada ciudad y territorio narrativos",
+      "certeza_ubicacion": "Tel Haror candidato importante; alternativas abiertas",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 20:1",
+        "Gn 20:2",
+        "Gn 26:1",
+        "Gn 26:6",
+        "Gn 26:17",
+        "Gn 26:20",
+        "Gn 26:26"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional; punto candidato",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam",
+        "cumplimiento",
+        "p6-17-3"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conciliar Cam, cumplimiento y p6-17-3. Dar prioridad al valle y distinguir la candidatura de Tel Haror de la ubicación de los pozos.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-05"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.10",
+      "id": "lugares/neguev",
+      "titulo": "Neguev",
+      "tipo": "territorio_region",
+      "destino": "lugares/neguev",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/neguev"
+      },
+      "certeza_identidad": "región bíblica",
+      "certeza_ubicacion": "sur de Canaán; extensión variable",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 12:9",
+        "Gn 13:1",
+        "Gn 13:3",
+        "Gn 20:1",
+        "Gn 24:62"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "viaje-1",
+        "viaje-2",
+        "legado",
+        "cumplimiento"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Usar el rótulo regional del sur de Canaán. Sustituir un punto de destino de los viajes por un trayecto abierto al área.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-06"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.11",
+      "id": "lugares/paran",
+      "titulo": "Parán",
+      "tipo": "territorio_region",
+      "destino": "lugares/paran",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/paran"
+      },
+      "certeza_identidad": "desierto o región",
+      "certeza_ubicacion": "Sinaí y espacios al sur de Canaán; límites inciertos",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 21:21"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "regional sin mapa heredado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Mantener la descripción regional del desierto. Sus límites son inciertos y no debe heredar el marcador de El-Parán.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.12",
+      "id": "lugares/rehobot-pozo",
+      "titulo": "Rehobot (pozo)",
+      "tipo": "pozo",
+      "destino": "lugares/rehobot-pozo",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/rehobot-pozo"
+      },
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "Neguev; emplazamiento discutido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 26:22"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "mapa heredado sujeto a RL-04",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          34.738637,
+          31.282029
+        ],
+        "clase": "hipotetico",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-17-3"
+      ],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Retirar del primer plano la localización Bīr Abū Juheidim en p6-17-3 y el visor hasta el cotejo de RL-05. Mantener la referencia regional y preservar el expediente.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.13",
+      "id": "lugares/seba-pozo",
+      "titulo": "Seba (pozo)",
+      "tipo": "pozo",
+      "destino": "lugares/seba-pozo",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/seba-pozo"
+      },
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "Beerseba; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 26:33"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "asociación contextual",
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          34.840556,
+          31.245
+        ],
+        "clase": "referencia_compartida",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-17-3"
+      ],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Compartir el entorno de Beerseba. El punto heredado es el del tell y no identifica el pozo, por lo que corresponde una nota contextual.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.14",
+      "id": "lugares/sitna",
+      "titulo": "Sitna (pozo)",
+      "tipo": "pozo",
+      "destino": "lugares/sitna",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h1-propuestas-integrales.json",
+        "sha": "99a67e326a097d5dcd44f9cbb6c80b8995b74610",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sitna"
+      },
+      "certeza_identidad": "confirmado como pozo narrativo",
+      "certeza_ubicacion": "entorno de Gerar; punto desconocido",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 26:21"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": "sin punto",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Conservar la nota de p6-17-3 sin señalar un segundo pozo deducido del valle de Gerar.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.h.15",
+      "id": "lugares/shur",
+      "titulo": "Sur",
+      "tipo": "territorio_region",
+      "destino": "lugares/shur",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+        "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/shur"
+      },
+      "certeza_identidad": "región desértica bíblica",
+      "certeza_ubicacion": "noroeste del Sinaí/frontera oriental egipcia, límites inciertos",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 16:7",
+        "Gn 20:1",
+        "Gn 25:18"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "legado"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Rotular el desierto de Sur en el noroeste del Sinaí, evitando que el nombre se interprete como indicación cardinal. Mantener orientativo el camino de Agar.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.1",
+      "id": "lugares/abel-mizraim",
+      "titulo": "Abel-mizraim (Atad)",
+      "tipo": "paraje_hito",
+      "destino": "lugares/abel-mizraim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i2-propuestas-integrales.json",
+        "sha": "b0ab638aa4b8ac3030bb9d050758c6022b1abe76",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/abel-mizraim"
+      },
+      "certeza_identidad": "Denominación narrativa de la era de Atad. Tradición posterior sin identificación segura.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 50:10",
+        "Gn 50:11"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.513333,
+          31.8275
+        ],
+        "clase": "hipotetico",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Mantener la era de Atad y el duelo como referencia relativa al Jordán. Ain Hajlah pertenece a una tradición de localización y no permite identificar la era.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.2",
+      "id": "lugares/adma",
+      "titulo": "Adma",
+      "tipo": "asentamiento",
+      "destino": "lugares/adma",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/adma"
+      },
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "desconocida; entorno mar Muerto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 14:2",
+        "Gn 14:8"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto autónomo confirmado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar el rótulo conjunto incierto con Zeboim en Cam. La asociación con las ciudades de la llanura no fija su sitio.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.3",
+      "id": "lugares/bela",
+      "titulo": "Bela",
+      "tipo": "remision_identidad",
+      "destino": "lugares/zoar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/bela"
+      },
+      "certeza_identidad": "identidad textual con Zoar",
+      "certeza_ubicacion": "heredada de Zoar",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [],
+      "representacion": "remision",
+      "precision": "heredada, sin duplicar geometría",
+      "precision_RL03": "sin geometría autónoma",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar la equivalencia explícita con Zoar en perdicion. Conservar la entrada de Bela diferenciada de los antropónimos, sin geometría duplicada.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.4",
+      "id": "lugares/gomorra",
+      "titulo": "Gomorra",
+      "tipo": "asentamiento",
+      "destino": "lugares/gomorra",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/gomorra"
+      },
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "discutida; Numeira candidata meridional",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 13:10",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 14:10",
+        "Gn 14:11",
+        "Gn 18:20",
+        "Gn 19:24",
+        "Gn 19:28"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional/hipotética",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam",
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Unificar la zona de incertidumbre de la llanura en Cam y perdicion. Mantener Numeira como candidatura meridional sin equipararla con la ciudad.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.5",
+      "id": "lugares/hazezontamar",
+      "titulo": "Hazezon-tamar",
+      "tipo": "asentamiento",
+      "destino": "lugares/hazezontamar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i2-propuestas-integrales.json",
+        "sha": "b0ab638aa4b8ac3030bb9d050758c6022b1abe76",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/hazezontamar"
+      },
+      "certeza_identidad": "Localidad del relato. Identidad con el sitio de la noticia posterior sin resolver.",
+      "certeza_ubicacion": "regional; asentamiento patriarcal incierto",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:7"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar la interrogación en guerra-2. La identificación posterior con En-gadi en 2 Cr 20,2 sirve de orientación, sin determinar la estación de Gn 14.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.6",
+      "id": "lugares/lasa",
+      "titulo": "Lasa",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/lasa",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i2-propuestas-integrales.json",
+        "sha": "b0ab638aa4b8ac3030bb9d050758c6022b1abe76",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/lasa"
+      },
+      "certeza_identidad": "Nombre limítrofe. Referente físico sin identificar.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 10:19"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar «Lasa?» en Cam como extremo textual de un límite. No prolongar una línea hasta un sitio supuesto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.7",
+      "id": "lugares/mar-salado",
+      "titulo": "Mar Salado",
+      "tipo": "masa_agua",
+      "destino": "lugares/mar-salado",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i2-propuestas-integrales.json",
+        "sha": "b0ab638aa4b8ac3030bb9d050758c6022b1abe76",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/mar-salado"
+      },
+      "certeza_identidad": "Masa de agua identificada con el mar Muerto.",
+      "certeza_ubicacion": "identificación segura",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:3"
+      ],
+      "representacion": "masa_agua",
+      "precision": "contorno de orientación moderno",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "editorial/rl-lugares/cartografia/rl04b2/lakes.geojson",
+        "indices": [
+          13
+        ],
+        "auxiliares": [],
+        "criterio": "Excluir la geometría 17 de las balsas.",
+        "atribucion": "Natural Earth, dominio público. Recorte local del fondo V3."
+      },
+      "mapas_base": [
+        "promesas",
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar el contorno moderno del mar Muerto para orientar. Distinguir las balsas industriales del sur. No trasladar la orilla actual a Sidim ni a las ciudades del relato.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.8",
+      "id": "lugares/sidim",
+      "titulo": "Sidim",
+      "tipo": "relieve_valle",
+      "destino": "lugares/sidim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sidim"
+      },
+      "certeza_identidad": "valle del relato",
+      "certeza_ubicacion": "mar Muerto; cuenca sur candidata",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 14:3",
+        "Gn 14:8",
+        "Gn 14:10"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional/hipotética",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "En guerra-2, indicar la cuenca meridional como hipótesis de valle. Evitar el trazado de una paleocosta o la localización de los pozos de asfalto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.9",
+      "id": "lugares/sodoma",
+      "titulo": "Sodoma",
+      "tipo": "asentamiento",
+      "destino": "lugares/sodoma",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sodoma"
+      },
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "discutida; candidaturas meridional y nororiental",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 13:10",
+        "Gn 13:12",
+        "Gn 13:13",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 14:10",
+        "Gn 14:11",
+        "Gn 14:12",
+        "Gn 14:17",
+        "Gn 14:21",
+        "Gn 14:22",
+        "Gn 18:16",
+        "Gn 18:20",
+        "Gn 18:22",
+        "Gn 18:26",
+        "Gn 19:1",
+        "Gn 19:4",
+        "Gn 19:24",
+        "Gn 19:28"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional; sin punto identificado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam",
+        "viaje-3",
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Sustituir el punto de viaje-3 por la advertencia regional de Cam y perdicion. Conservar abiertas la propuesta meridional de Bab edh-Dhra y la nororiental de Tall el-Hammam.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-08"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.10",
+      "id": "lugares/zeboim",
+      "titulo": "Zeboim",
+      "tipo": "asentamiento",
+      "destino": "lugares/zeboim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/zeboim"
+      },
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "desconocida; entorno mar Muerto",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 10:19",
+        "Gn 14:2",
+        "Gn 14:8"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": "sin punto autónomo confirmado",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Compartir el rótulo incierto de Adma en Cam. Evitar una segunda coordenada o el traslado de un topónimo homónimo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.i.11",
+      "id": "lugares/zoar",
+      "titulo": "Zoar",
+      "tipo": "asentamiento",
+      "destino": "lugares/zoar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+        "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/zoar"
+      },
+      "certeza_identidad": "equivalencia Bela/Zoar explícita; Zoara posterior bien documentada",
+      "certeza_ubicacion": "Ghor as-Safi para época clásica y tardía; emplazamiento patriarcal no demostrado",
+      "identidad_sintetizada_en_RL04c": false,
+      "menciones_BES": [
+        "Gn 13:10",
+        "Gn 14:2",
+        "Gn 14:8",
+        "Gn 19:22",
+        "Gn 19:23",
+        "Gn 19:30"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": "regional; marcador hipotético",
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "perdicion"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar el rótulo hipotético vinculado a Bela. Ghor as-Safi orienta sobre la Zoara de épocas posteriores, sin demostrar la situación de la ciudad del relato.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-09"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.1",
+      "id": "lugares/astarot-carnaim",
+      "titulo": "Astarot Karnaim",
+      "tipo": "asentamiento",
+      "destino": "lugares/astarot-carnaim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+        "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/astarot-carnaim"
+      },
+      "certeza_identidad": "Topónimo de la campaña. Lectura e identificación con otros nombres de Basán discutidas.",
+      "certeza_ubicacion": "regional probable; emplazamiento incierto",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:5"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Usar Basán para orientar el episodio de guerra-2. La relación con Astarot y Carnaim no establece un solo emplazamiento.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.2",
+      "id": "lugares/galaad",
+      "titulo": "Galaad (región)",
+      "tipo": "territorio_region",
+      "destino": "lugares/galaad",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/galaad"
+      },
+      "certeza_identidad": "Región montañosa, distinguida de la explicación del nombre en el pacto.",
+      "certeza_ubicacion": "región identificada; extensión variable",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 31:21",
+        "Gn 31:23",
+        "Gn 31:25",
+        "Gn 37:25"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.77702,
+          32.118511
+        ],
+        "clase": "referencia_regional",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-22-1"
+      ],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "En p6-22-1, mostrar la región montañosa de extensión variable. Khirbet Jel'ad aporta una referencia local, insuficiente para fijar el territorio o el pacto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.3",
+      "id": "lugares/ham",
+      "titulo": "Ham",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/ham",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+        "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/ham"
+      },
+      "certeza_identidad": "Nombre de la campaña. Naturaleza e identificación abiertas.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:5"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar «Ham (?)» en la campaña de guerra-2 y distinguirlo de Cam. No colocar la etapa en Tell Ham sobre la sola base del nombre.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.4",
+      "id": "lugares/jaboc",
+      "titulo": "Jaboc",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/jaboc",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/jaboc"
+      },
+      "certeza_identidad": "Hidrónimo identificado con el Zarqa. Distinto del vado.",
+      "certeza_ubicacion": "identificación fluvial segura; vado desconocido",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 32:22"
+      ],
+      "representacion": "rio",
+      "precision": "línea de orientación moderna",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "docs/apendices/cartografia-detalle/rios-modernos-propuestos.geojson",
+        "relacion_osm": 10323868,
+        "criterio": "Capa separada y opcional con atribución visible. Sin incorporar a V3 ni a las capas de dominio público.",
+        "atribucion": "© OpenStreetMap contributors · ODbL 1.0",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      "mapas_base": [
+        "p6-23-1"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Representar el curso actual del Zarqa en capa diferenciada con atribución. No derivar un vado de la proximidad de Peniel y Mahanaim.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.5",
+      "id": "lugares/jordan",
+      "titulo": "Jordán",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/jordan",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+        "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/jordan"
+      },
+      "certeza_identidad": "Río Jordán identificado.",
+      "certeza_ubicacion": "identificación segura",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 13:10",
+        "Gn 13:11",
+        "Gn 32:10",
+        "Gn 50:10",
+        "Gn 50:11"
+      ],
+      "representacion": "rio",
+      "precision": "línea de orientación moderna",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+        "indices": [
+          14
+        ],
+        "auxiliares": [],
+        "criterio": "Excluir el auxiliar 13 y los segmentos enteramente al sur de 31,34° N, como en V3.",
+        "atribucion": "Natural Earth, dominio público. Recorte local del fondo V3."
+      },
+      "mapas_base": [
+        "perdicion",
+        "familia"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Conservar la línea moderna del Jordán entre los lagos y el mar Muerto en su función orientativa. Excluir segmentos espurios al sur, sin inferir pasos de los patriarcas.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-11"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.6",
+      "id": "lugares/pacto-jacob-laban",
+      "titulo": "Lugar del pacto Jacob–Labán",
+      "tipo": "paraje_hito",
+      "destino": "lugares/pacto-jacob-laban",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/pacto-jacob-laban"
+      },
+      "certeza_identidad": "Paraje del pacto. Única referencia narrativa, sin sitio identificado.",
+      "certeza_ubicacion": "contexto Galaad; lugar exacto desconocido",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 31:47",
+        "Gn 31:48",
+        "Gn 31:49"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El entorno de Galaad proporciona contexto. El relato del pacto y sus dos denominaciones no determinan el lugar del majano.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.7",
+      "id": "lugares/mahanaim",
+      "titulo": "Mahanaim",
+      "tipo": "paraje_hito",
+      "destino": "lugares/mahanaim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/mahanaim"
+      },
+      "certeza_identidad": "Lugar del relato. Identificación arqueológica hipotética.",
+      "certeza_ubicacion": "candidato principal occidental Tulul adh-Dhahab",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 32:2"
+      ],
+      "representacion": "sitio_probable",
+      "precision": "sitio candidato identificado expresamente como hipotético",
+      "precision_RL03": null,
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.68667,
+          32.18575
+        ]
+      },
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.68667,
+          32.18575
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "indicar_hipotesis",
+        "contraste": {
+          "url": "https://www.odb.bibelwissenschaft.de/orte/",
+          "fecha": "2026-12-16",
+          "referente": "Tulūl eḏ-Ḏahab I, occidental",
+          "distancia_aprox_m": 22
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-23-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Señalar con interrogación el candidato occidental de Tulul adh-Dhahab. Evitar que la agrupación de p6-23-1 lo identifique con Peniel.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-12"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.8",
+      "id": "lugares/moab",
+      "titulo": "Moab",
+      "tipo": "territorio_region",
+      "destino": "lugares/moab",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+        "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/moab"
+      },
+      "certeza_identidad": "Territorio distinguido del pueblo y del personaje.",
+      "certeza_ubicacion": "región identificada; límites variables",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:35"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Conservar la descripción territorial al este del mar Muerto. Los límites cambiantes y la distinción de persona, pueblo y territorio desaconsejan importar un anclaje tribal.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-10"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.9",
+      "id": "lugares/peniel",
+      "titulo": "Peniel",
+      "tipo": "paraje_hito",
+      "destino": "lugares/peniel",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/peniel"
+      },
+      "certeza_identidad": "Paraje de la narración. Candidato arqueológico sin confirmar.",
+      "certeza_ubicacion": "candidato principal oriental; alternativas",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 32:30",
+        "Gn 32:31"
+      ],
+      "representacion": "sitio_probable",
+      "precision": "sitio candidato identificado expresamente como hipotético",
+      "precision_RL03": null,
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.69211,
+          32.187016
+        ]
+      },
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.69211,
+          32.187016
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "indicar_hipotesis",
+        "contraste": {
+          "url": "https://www.odb.bibelwissenschaft.de/orte/",
+          "fecha": "2026-12-16",
+          "referente": "Tulūl eḏ-Ḏahab II, oriental",
+          "distancia_aprox_m": 149
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-23-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Distinguir el candidato oriental de Tulul adh-Dhahab de Mahanaim y de otras propuestas en el valle. No localizar allí el vado, la lucha ni una torre bíblica.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-13"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.10",
+      "id": "lugares/save-quiriataim",
+      "titulo": "Save Quiriataim",
+      "tipo": "relieve_valle",
+      "destino": "lugares/save-quiriataim",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j1-propuestas-integrales.json",
+        "sha": "934e9ebc58c5fd6af82a93f22f072123e315efd8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/save-quiriataim"
+      },
+      "certeza_identidad": "Llanura del episodio de los emim, distinta del valle del Rey.",
+      "certeza_ubicacion": "regional hipotética; llanura sin delimitar",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:5"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2"
+      ],
+      "contextos": [],
+      "decision": "corregir",
+      "justificacion": "Reservar el índice 3 de guerra-2 para la llanura de Gn 14,5. Distinguirla del valle de Save de Gn 14,17 y de un emplazamiento urbano.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.j.11",
+      "id": "lugares/sucot-jacob",
+      "titulo": "Sucot (de Jacob)",
+      "tipo": "paraje_hito",
+      "destino": "lugares/sucot-jacob",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
+        "sha": "019adf4ff14f2423cd3a14ccc3cdaf8950d0a5b8",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sucot-jacob"
+      },
+      "certeza_identidad": "Localidad de Jacob, distinta de Sucot de Egipto. Sitio incierto.",
+      "certeza_ubicacion": "identificación regional probable; sitio discutido",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 33:17"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.62118,
+          32.1966
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-23-1"
+      ],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "En p6-23-1, situar el contexto del valle sin decidir entre Tell Deir Alla y Tell al-Khsas. Mantener la distinción de Sucot de Egipto.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-14"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.1",
+      "id": "lugares/avit",
+      "titulo": "Avit",
+      "tipo": "asentamiento",
+      "destino": "lugares/avit",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k2-propuestas-integrales.json",
+        "sha": "61b1fdc6e20db558d7000ac7fb8fa9e20e7cfa5c",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/avit"
+      },
+      "certeza_identidad": "Ciudad de la lista real. Identificación externa incierta.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:35"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "El dato de la ciudad real de Hadad en Gn 36 no autoriza a ubicar Avit a partir del escenario de su victoria.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.2",
+      "id": "lugares/bosra",
+      "titulo": "Bosra",
+      "tipo": "asentamiento",
+      "destino": "lugares/bosra",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k1-propuestas-integrales.json",
+        "sha": "7286cc1b82669b63ba2c24ae825092199ba1e2fa",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/bosra"
+      },
+      "certeza_identidad": "Ciudad edomita. Correspondencia con Busayra muy probable.",
+      "certeza_ubicacion": "identificación ampliamente aceptada con Busayra",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:33"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": null,
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          35.6051,
+          30.7383
+        ]
+      },
+      "detalle_P5": {
+        "origen": "https://biblical-archaeology.org/en/locations/bozrah/",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.6051,
+          30.7383
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "conservar_referencia",
+        "contraste": {
+          "url": "https://biblical-archaeology.org/en/locations/bozrah/",
+          "fecha": "2026-12-16",
+          "referente": "Busayra",
+          "distancia_aprox_m": 0
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "añadir contexto",
+      "justificacion": "Usar Busayra como referencia de Bosra de Edom. Proponer un enlace al rótulo visible de p6-26-1. Evitar confundirla con Bostra de Siria o la homónima de Moab.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-17"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.3",
+      "id": "lugares/dinaba",
+      "titulo": "Dinaba",
+      "tipo": "asentamiento",
+      "destino": "lugares/dinaba",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k1-propuestas-integrales.json",
+        "sha": "7286cc1b82669b63ba2c24ae825092199ba1e2fa",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/dinaba"
+      },
+      "certeza_identidad": "Ciudad de la lista real. Identificación externa incierta.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:32"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "La mención de la ciudad de Bela en Gn 36 no establece una ubicación. No heredar la geometría de la Bela identificada con Zoar.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.4",
+      "id": "lugares/edom",
+      "titulo": "Edom (territorio)",
+      "tipo": "territorio_region",
+      "destino": "lugares/edom",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k1-propuestas-integrales.json",
+        "sha": "7286cc1b82669b63ba2c24ae825092199ba1e2fa",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/edom"
+      },
+      "certeza_identidad": "Territorio diferenciado del pueblo y del personaje.",
+      "certeza_ubicacion": "región identificada; límites variables",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 32:3",
+        "Gn 36:16",
+        "Gn 36:17",
+        "Gn 36:21",
+        "Gn 36:31",
+        "Gn 36:32"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-26-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar un rótulo territorial diferenciado de la persona y del pueblo. Mostrar el núcleo oriental sin proyectar las fronteras de la Idumea tardía.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-15"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.5",
+      "id": "lugares/masreca",
+      "titulo": "Masreca",
+      "tipo": "asentamiento",
+      "destino": "lugares/masreca",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k2-propuestas-integrales.json",
+        "sha": "61b1fdc6e20db558d7000ac7fb8fa9e20e7cfa5c",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/masreca"
+      },
+      "certeza_identidad": "Procedencia de un rey. Identificación discutida.",
+      "certeza_ubicacion": "Jebel Mishraq candidato; no confirmado",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:36"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Mantener Jebel Mishraq como propuesta textual. No deducir de la procedencia de Samla ni su residencia ni el centro de un reino.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.6",
+      "id": "lugares/pau",
+      "titulo": "Pau",
+      "tipo": "asentamiento",
+      "destino": "lugares/pau",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k2-propuestas-integrales.json",
+        "sha": "61b1fdc6e20db558d7000ac7fb8fa9e20e7cfa5c",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/pau"
+      },
+      "certeza_identidad": "Ciudad de la lista edomita. Localización incierta.",
+      "certeza_ubicacion": "desconocida",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:39"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "Mantener la ciudad del último rey de la lista sin coordenadas. Las variantes del nombre no acreditan un lugar del mapa de Edom.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.7",
+      "id": "lugares/rehobot-del-rio",
+      "titulo": "Rehobot junto al río",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/rehobot-del-rio",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k2-propuestas-integrales.json",
+        "sha": "61b1fdc6e20db558d7000ac7fb8fa9e20e7cfa5c",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/rehobot-del-rio"
+      },
+      "certeza_identidad": "Topónimo de procedencia. Tipo y río discutidos.",
+      "certeza_ubicacion": "desconocida; asentamiento o región",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 36:37"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          35.610889,
+          30.93318
+        ],
+        "clase": "hipotetico",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Retirar el punto de Ras er-Rihab como opción única. Mantener en la ficha el Wadi Ghuwayr y la hipótesis del Éufrates, sin mapa narrativo propio ni confusión con el pozo o Rehobot-ir.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.k.8",
+      "id": "lugares/seir",
+      "titulo": "Seir",
+      "tipo": "territorio_region",
+      "destino": "lugares/seir",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03k1-propuestas-integrales.json",
+        "sha": "7286cc1b82669b63ba2c24ae825092199ba1e2fa",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/seir"
+      },
+      "certeza_identidad": "Región y relieve. Mantener la distinción con el personaje.",
+      "certeza_ubicacion": "regional; extensión variable",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 14:6",
+        "Gn 32:3",
+        "Gn 33:14",
+        "Gn 33:16",
+        "Gn 36:8",
+        "Gn 36:9",
+        "Gn 36:30"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "guerra-2",
+        "p6-23-1",
+        "p6-26-1"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar el núcleo montañoso al este de la Arabá en los tres mapas. No fijar el alcance occidental discutido ni confundir la región con el personaje.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-16"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.l.1",
+      "id": "lugares/egipto",
+      "titulo": "Egipto",
+      "tipo": "territorio_region",
+      "destino": "lugares/egipto",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+        "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/egipto"
+      },
+      "certeza_identidad": "Excepción técnica de RL-00. Se difiere la evaluación histórica a Éxodo.",
+      "certeza_ubicacion": "Control técnico, reservado para Éxodo.",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 12:10",
+        "Gn 12:11",
+        "Gn 12:14",
+        "Gn 13:1",
+        "Gn 13:10",
+        "Gn 21:21",
+        "Gn 25:18",
+        "Gn 26:2",
+        "Gn 37:25",
+        "Gn 37:28",
+        "Gn 37:36",
+        "Gn 39:1",
+        "Gn 40:1",
+        "Gn 40:5",
+        "Gn 41:8",
+        "Gn 41:19",
+        "Gn 41:29",
+        "Gn 41:33",
+        "Gn 41:36",
+        "Gn 41:41",
+        "Gn 41:43",
+        "Gn 41:44",
+        "Gn 41:45",
+        "Gn 41:46",
+        "Gn 41:53",
+        "Gn 41:54",
+        "Gn 41:55",
+        "Gn 41:56",
+        "Gn 41:57",
+        "Gn 42:1",
+        "Gn 42:2",
+        "Gn 42:3",
+        "Gn 42:5",
+        "Gn 42:6",
+        "Gn 43:2",
+        "Gn 43:15",
+        "Gn 45:4",
+        "Gn 45:8",
+        "Gn 45:9",
+        "Gn 45:13",
+        "Gn 45:18",
+        "Gn 45:19",
+        "Gn 45:20",
+        "Gn 45:23",
+        "Gn 45:25",
+        "Gn 45:26",
+        "Gn 46:3",
+        "Gn 46:4",
+        "Gn 46:6",
+        "Gn 46:8",
+        "Gn 46:20",
+        "Gn 46:26",
+        "Gn 46:27",
+        "Gn 47:6",
+        "Gn 47:11",
+        "Gn 47:13",
+        "Gn 47:14",
+        "Gn 47:15",
+        "Gn 47:20",
+        "Gn 47:21",
+        "Gn 47:26",
+        "Gn 47:27",
+        "Gn 47:28",
+        "Gn 47:29",
+        "Gn 47:30",
+        "Gn 48:5",
+        "Gn 50:7",
+        "Gn 50:14",
+        "Gn 50:22",
+        "Gn 50:26"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "cam",
+        "viaje-2",
+        "promesas",
+        "legado",
+        "cumplimiento",
+        "p6-27-2",
+        "p6-30-7"
+      ],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Control exclusivamente técnico de siete asociaciones. Preparar las dos vueltas P6 fuera del cuerpo y conservar íntegro el HTML hasta la revisión de Éxodo.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.l.2",
+      "id": "lugares/gosen",
+      "titulo": "Gosén",
+      "tipo": "territorio_region",
+      "destino": "lugares/gosen",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+        "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/gosen"
+      },
+      "certeza_identidad": "Territorio de la estancia de la familia de Jacob, con identificación regional probable.",
+      "certeza_ubicacion": "delta oriental probable; límites desconocidos",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 45:10",
+        "Gn 46:28",
+        "Gn 46:29",
+        "Gn 46:34",
+        "Gn 47:1",
+        "Gn 47:4",
+        "Gn 47:6",
+        "Gn 47:27",
+        "Gn 50:8"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          31.96,
+          30.55
+        ],
+        "clase": "referencia_regional",
+        "tratamiento": "sustituir_punto_por_contexto"
+      },
+      "capa_fisica": null,
+      "mapas_base": [
+        "p6-31-10"
+      ],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "En p6-31-10, usar una franja difusa del delta oriental en torno al Wadi Tumilat. Evitar límites cerrados o una equivalencia completa con Ramesés.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-18"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.l.3",
+      "id": "lugares/nilo",
+      "titulo": "Nilo",
+      "tipo": "curso_fluvial",
+      "destino": "lugares/nilo",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+        "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/nilo"
+      },
+      "certeza_identidad": "Río identificado en los pasajes aprobados de Génesis.",
+      "certeza_ubicacion": "identificación segura; hidrografía histórica variable",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 41:1",
+        "Gn 41:17"
+      ],
+      "representacion": "rio",
+      "precision": "línea de orientación moderna",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": {
+        "archivo": "editorial/rl-lugares/cartografia/rl04b2/rivers.geojson",
+        "indices": [
+          21,
+          8,
+          11
+        ],
+        "auxiliares": [
+          20
+        ],
+        "criterio": "El tramo 20 solo se usa como continuidad auxiliar.",
+        "atribucion": "Natural Earth, dominio público. Recorte local del fondo V3."
+      },
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Ofrecer la línea moderna del Nilo con sus dos brazos principales actuales como orientación. Evitar reconstruir el delta antiguo o resolver mediante ella la expresión «río de Egipto».",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-19"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.l.4",
+      "id": "lugares/on",
+      "titulo": "On",
+      "tipo": "asentamiento",
+      "destino": "lugares/on",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+        "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/on"
+      },
+      "certeza_identidad": "Ciudad de Heliópolis identificada.",
+      "certeza_ubicacion": "identificación segura con Heliópolis egipcia",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 41:45",
+        "Gn 41:50",
+        "Gn 46:20"
+      ],
+      "representacion": "sitio",
+      "precision": "yacimiento o referencia de la ciudad",
+      "precision_RL03": null,
+      "geometria": {
+        "type": "Point",
+        "coordinates": [
+          31.3075,
+          30.129361
+        ]
+      },
+      "detalle_P5": {
+        "origen": "editorial/p4-genesis-25-50/coordenadas.json",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          31.3075,
+          30.129361
+        ],
+        "clase": "identificacion_propuesta",
+        "tratamiento": "conservar_referencia",
+        "contraste": {
+          "url": "https://www.odb.bibelwissenschaft.de/orte/ort.php?oid=49",
+          "fecha": "2026-12-16",
+          "referente": "El-Matariya",
+          "distancia_aprox_m": 4
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "conservar",
+      "justificacion": "Usar el ámbito urbano de Heliópolis, Iunu, en El-Matariya. Evitar señalar la vivienda de un sacerdote o un templo concreto de la época de José.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-20"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.l.5",
+      "id": "lugares/rameses",
+      "titulo": "Ramesés",
+      "tipo": "territorio_region",
+      "destino": "lugares/rameses",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+        "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/rameses"
+      },
+      "certeza_identidad": "Territorio en Gn 47. Identificación de la capital insuficiente para equipararlos.",
+      "certeza_ubicacion": "capital Pi-Ramsés identificada; extensión de región bíblica incierta",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 47:11"
+      ],
+      "representacion": "region",
+      "precision": "rótulo regional de extensión abierta",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": {
+        "origen": "https://biblical-archaeology.org/en/locations/pi-ramesses/",
+        "fecha_registro": "2026-11-30",
+        "coordenadas": [
+          31.8381,
+          30.8036
+        ],
+        "clase": "referencia_regional",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "contraste": {
+          "url": "https://biblical-archaeology.org/en/locations/pi-ramesses/",
+          "fecha": "2026-12-16",
+          "referente": "Pi-Ramsés, ciudad",
+          "distancia_aprox_m": 0
+        }
+      },
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "retirar marcador no sustentado",
+      "justificacion": "Distinguir la tierra de Ramesés de Gn 47,11 del sitio urbano de Pi-Ramsés en Qantir. Conservar la referencia urbana documentada sin usarla para fijar el territorio o fechar el relato.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-21"
+      ],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.m.1",
+      "id": "lugares/mesa",
+      "titulo": "Mesa",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/mesa",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03m1-propuestas-integrales.json",
+        "sha": "316ec3e78440a2571348167b5c5b6b5885976c05",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/mesa"
+      },
+      "certeza_identidad": "Extremo geográfico en Gn 10. Tipo incierto.",
+      "certeza_ubicacion": "desconocida; localidad o región",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 10:30"
+      ],
+      "representacion": "sin_mapa",
+      "precision": "sin posición propia",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [],
+      "contextos": [],
+      "decision": "sin representación",
+      "justificacion": "La referencia limítrofe de los descendientes de Joctán no resuelve el tipo o el emplazamiento de Mesa. No trazar una ruta desde un punto supuesto.",
+      "temas_a_evaluar_RL04e": [],
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04c.m.2",
+      "id": "lugares/sefar",
+      "titulo": "Sefar",
+      "tipo": "referente_o_tipo_discutido",
+      "destino": "lugares/sefar",
+      "fuente_academica": {
+        "archivo": "editorial/rl-lugares/rl03m1-propuestas-integrales.json",
+        "sha": "316ec3e78440a2571348167b5c5b6b5885976c05",
+        "estado": "cerrada_definitivamente",
+        "id": "lugares/sefar"
+      },
+      "certeza_identidad": "Extremo de la descripción de Gn 10. Tipo y correspondencia moderna inciertos.",
+      "certeza_ubicacion": "desconocida; localidad o paisaje",
+      "identidad_sintetizada_en_RL04c": true,
+      "menciones_BES": [
+        "Gn 10:30"
+      ],
+      "representacion": "contexto",
+      "precision": "contexto sin punto autónomo",
+      "precision_RL03": null,
+      "geometria": null,
+      "detalle_P5": null,
+      "capa_fisica": null,
+      "mapas_base": [
+        "sem"
+      ],
+      "contextos": [],
+      "decision": "reclasificar",
+      "justificacion": "Conservar «Séfar?» en Sem y Sefar como título de la ficha. Mantener abiertas Ẓafār y la alternativa costera, sin identificar un punto ni fijar el límite de Joctán.",
+      "temas_a_evaluar_RL04e": [
+        "RL04-GC-22"
+      ],
+      "estado": "propuesta_pendiente"
+    }
+  ]
+}
