@@ -1,6 +1,6 @@
 {
   "fase": "RL-04b.2d.15f",
-  "estado": "paquetes_preparados_verificados_prototipo_local_probado_transferencia_pendiente",
+  "estado": "transferencia_verificada_custodia_permanente_e_integracion_pendientes",
   "base": "db62ea470e1908a2efeebd77a435a26e4d097ae6",
   "custodia": {
     "paquete": "RL-04b2-maestros.zip",
@@ -65,8 +65,16 @@
     ],
     "graficos_coincidentes_manifest": 6,
     "integridad_zip": true,
-    "subidos": false,
-    "nota": "WebP sin pérdida como formato provisional del prototipo y candidato aprobado; AVIF no se presupone aprobado."
+    "subidos": true,
+    "nota": "WebP sin pérdida como formato provisional del prototipo y candidato aprobado; AVIF no se presupone aprobado.",
+    "verificacion": {
+      "fecha": "2026-12-16",
+      "archivos_verificados": 7,
+      "coincidencias_git_blob": 7,
+      "tamanos_coincidentes": 7,
+      "commit_rama": "e55710e5048a17af2f756c6a1a4ea7dab39ef235",
+      "metodo": "Lectura de los siete archivos de la rama mediante conector GitHub, comparación de SHA de objeto Git y longitud decodificada base64 con el registro previo."
+    }
   },
   "visor": {
     "fuente": "docs/apendices/cartografia-detalle/index.html",
@@ -127,6 +135,6 @@
       "No se certifican accesibilidad integral, dispositivos físicos, carga de red ni navegación entre fichas."
     ]
   },
-  "siguiente": "Incorporar los siete archivos del paquete de transferencia en revision-lugares, comprobar huellas SHA256 y validar integración real; confirmar custodia permanente de maestros.",
+  "siguiente": "Validar integración efectiva y enlaces hacia fichas; confirmar custodia permanente de maestros.",
   "publicacion": false
 }
