@@ -54,13 +54,16 @@
     center.onclick = null;
     return;
   }
+  if (combined(label.index)) status.textContent='Brazo oriental del Nilo · Referencia de orientación.';
   function focusLabel() {
     const texts = svg.querySelectorAll('text');
     const chosen = combined(label.index) ? [texts[9],texts[10]] : [texts[label.index]];
-    const inverse = svg.getScreenCTM().inverse();
+    // La altura del texto explicativo puede variar al seleccionar un nombre.
+    // Usar la matriz local del SVG para independizar la vista del desplazamiento de la página.
+    const inverse = svg.getCTM().inverse();
     const corners = chosen.flatMap(t => {
       const b = t.getBBox();
-      const transform = inverse.multiply(t.getScreenCTM());
+      const transform = inverse.multiply(t.getCTM());
       return [b.x,b.x+b.width].flatMap(x => [b.y,b.y+b.height].map(y =>
         new DOMPoint(x,y).matrixTransform(transform)));
     });
@@ -71,7 +74,7 @@
     const scale = Math.min(rect.width/w,rect.height/h);
     if (!scale || !Number.isFinite(scale)) return;
     const font = Math.min(...chosen.map(t=>{
-      const mat=inverse.multiply(t.getScreenCTM());
+      const mat=inverse.multiply(t.getCTM());
       return parseFloat(getComputedStyle(t).fontSize)*Math.hypot(mat.c,mat.d);
     }));
     // Reservar márgenes y respetar los límites del mapa y el zoom nativo del visor.
@@ -79,8 +82,8 @@
       .88*w/Math.max(1,right-left),.88*h/Math.max(1,bottom-top)));
     const nw=w/magnification, nh=h/magnification;
     const clamp = (v,lo,hi) => Math.min(hi,Math.max(lo,v));
-    apply([clamp((left+right-nw)/2,ox,ox+w-nw),clamp((top+bottom-nh)/2,oy,oy+h-nh),nw,nh]);
-    if (combined(label.index)) status.textContent='Brazo oriental del Nilo · Referencia de orientación.';
+    const next = [clamp((left+right-nw)/2,ox,ox+w-nw),clamp((top+bottom-nh)/2,oy,oy+h-nh),nw,nh];
+    apply(next.map(value => +value.toFixed(6)));
   }
   center.onclick = focusLabel;
   focusLabel();

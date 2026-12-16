@@ -70,7 +70,7 @@ TEST = r"""async m => {
     document.getElementById('map-reset').click();
     if(view()!==initial)throw Error('reinicio '+m.id);
     center.click();
-    if(view()!==focused)throw Error('centrado '+m.id+' '+value);
+    if(view()!==focused)throw Error('centrado '+m.id+' '+value+' ['+focused+'] ['+view()+']');
     const b=svg().getBoundingClientRect();
     const indexes=m.id==='promesas' && value==='9' ? [9,10] : [Number(value)];
     for(const n of indexes) {
