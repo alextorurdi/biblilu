@@ -27,9 +27,9 @@ jobs:
           python scripts/audit_rl04c.py
           python scripts/audit_rl04d.py
           python scripts/build_rl04f.py
-      - name: Comparar otras dos tomas de cada monumento egipcio
+      - name: Comprobar la última vista del nilómetro con atribución CC BY 3.0 PL
         if: github.event_name == 'push'
-        run: python scripts/fetch_rl04e.py --only on-matson on-fotocromo nilo-escalera nilo-pozo
+        run: python scripts/fetch_rl04e.py --only nilo-escalera
       - name: Consultar todas las fuentes por petición expresa
         if: github.event_name == 'workflow_dispatch'
         run: python scripts/fetch_rl04e.py

@@ -79,7 +79,9 @@ def extract(group):
 def download(row):
     if not row.get('licencia') or row.get('tipo') not in ('image/jpeg','image/png') or not row.get('autor'):
         raise ValueError('metadatos insuficientes')
-    if not re.fullmatch(r'CC BY(-SA)? [1-4]\.[05]|CC0(?: 1.0)?|Public domain',row['licencia'],re.I):
+    by_pl = (row['licencia']=='CC BY 3.0 pl' and
+             row['licencia_url'].removesuffix('deed.en')=='https://creativecommons.org/licenses/by/3.0/pl/')
+    if not by_pl and not re.fullmatch(r'CC BY(-SA)? [1-4]\.[05]|CC0(?: 1.0)?|Public domain',row['licencia'],re.I):
         raise ValueError('licencia pendiente de revisión')
     if row['bytes'] > LIMIT or row['pixeles'][0]*row['pixeles'][1]>70000000:
         raise ValueError('dimensiones')
