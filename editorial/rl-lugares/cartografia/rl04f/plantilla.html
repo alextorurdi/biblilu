@@ -119,7 +119,7 @@ details p{font:17px/1.45 var(--serif);padding:12px 12px 12px 16px;border-left:3p
 .pin{position:absolute;border-radius:50%;border:2px solid white;background:var(--deep);box-shadow:0 0 0 2px var(--deep);width:14px;height:14px;transform:translate(-50%,-50%)}
 .pin.candidato{background:#fffaf0;color:var(--rust);font-weight:bold;text-align:center;font-size:16px;line-height:20px;box-shadow:none;width:24px;height:24px;border:2px dashed var(--rust)}
 @media(max-width:980px){.title{display:block}.pager{margin-top:16px}.layout{gap:15px}.tools{gap:9px}.legend{gap:10px 12px}.sub{display:none}}
-@media(max-width:775px){.layout{grid-template-columns:100%}.wrap{width:min(94%,650px)}main.wrap{padding-top:18px}.title{margin-bottom:12px}.pager{width:100%}.stamp{display:none}.brand{font-size:19px}.tools{padding:8px 10px}.mark{padding:3px 6px}.orient{font-size:13px}#read{padding:14px}.foot{padding-top:7px}.legend{font-size:13px;padding:10px}.tools button{padding:7px 9px}.tools .scale{width:36px}#frameHint{padding:0 10px 10px}.cap{padding:8px 13px}#noteText{font-size:18px}}
+@media(max-width:775px){.layout{grid-template-columns:100%}.wrap{width:min(94%,650px)}main.wrap{padding-top:18px}.title{margin-bottom:12px}.pager select{font-size:14px}.tools:has(#views strong){gap:10px}.pager{width:100%}.stamp{display:none}.brand{font-size:19px}.tools{padding:8px 10px}.mark{padding:3px 6px}.orient{font-size:13px}#read{padding:14px}.foot{padding-top:7px}.legend{font-size:13px;padding:10px}.tools button{padding:7px 9px}.tools .scale{width:36px}#frameHint{padding:0 10px 10px}.cap{padding:8px 13px}#noteText{font-size:18px}}
 @media(max-width:510px){#result{grid-template-columns:1fr}#find{padding:8px}header .wrap{padding:9px 0}.cross{gap:6px}.cross .over{width:100%}.tools{gap:7px}#views strong{font-size:18px}.cap button{padding:7px 10px}.pager{gap:5px}.pager select{padding-inline:7px}#views button{font-size:13px}#inside h2{font-size:29px}}
 </style>
 </head>
@@ -132,7 +132,7 @@ details p{font:17px/1.45 var(--serif);padding:12px 12px 12px 16px;border-left:3p
 <section class="board" aria-label="Mapa">
 <div class="tools"><div id="views"></div><div class="line"><button class="scale" id="minus" aria-label="Alejar">−</button><span id="meter"></span><button class="scale" id="plus" aria-label="Acercar">+</button><button id="reset">Vista completa</button></div></div>
 <div class="shelf"><div tabindex="0" id="viewport" aria-label="Mapa ampliable. Usa las flechas para desplazarte y más o menos para acercar o alejar."><div id="field"><img class="terrain" id="terrain" alt="" draggable="false"><svg id="course" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"></svg><div id="names"></div></div></div></div>
-<div class="legend"><label class="switch"><input type="checkbox" id="text" checked>Rótulos</label><label class="switch"><input type="checkbox" id="hills" checked>Relieve y aguas <span class="small">· nombres</span></label><small>Identificación incierta</small></div>
+<div class="legend"><label class="switch"><input type="checkbox" id="text" checked>Rótulos</label><label class="switch"><input type="checkbox" id="hills" checked>Referencias físicas</label><small>Identificación incierta</small></div>
 <div id="zarqa" hidden><label class="switch" id="water"><input type="checkbox" id="river">Mostrar el cauce actual del Zarqa</label><p id="osm" hidden></p></div>
 <p id="frameHint"></p>
 </section>
@@ -199,7 +199,11 @@ function labelMap(){
   const items=primary?[...view.rotulos]:[];
   const active=q=>typeof q[0]==='number'&&q[0]===selected?.n;
   items.sort((a,b)=>Number(active(b))-Number(active(a)));
-  if(physical)items.push(...view.orientacion);
+  if(physical){
+    const [first,...rest]=view.orientacion;
+    if(first)items.splice(1,0,first);
+    items.push(...rest);
+  }
   names.replaceChildren();
   const labels=items.map(([id,x,y])=>{
     const q=typeof id==='number'?findOption(id):null;
@@ -284,11 +288,12 @@ function select(q,center=false){
   }
   $('links').hidden=!$('links').childElementCount;
   draw();if(center&&anchored&&!map.lamina)panToLabel();
+  if(center&&map.lamina&&zoom>1)setZoom(1);
 }
 function scene(n,place=null){
   if(panel.open)panel.close();
   idx=n;map=maps[n];$('index').value=n;
-  $('kicker').textContent='Atlas de Génesis   ·   '+map.escena+'   ·   Mapa '+num(n+1)+' de 26';
+  $('kicker').textContent='Génesis   ·   '+map.escena+'   ·   Mapa '+num(n+1)+' / 26';
   $('title').textContent=map.tema;$('prev').disabled=n===0;$('next').disabled=n===maps.length-1;
   $('noteText').textContent=map.lectura;$('route').hidden=!map.secuencia.length;
   const split=['viaje-3','p6-23-1'].includes(map.id);
