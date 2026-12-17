@@ -1,12 +1,21 @@
-name: RL-04e · Recursos de consulta y comprobación de las decisiones
+name: RL-04 · Fichas, mapas y selección gráfica
 on:
   push:
     branches: [revision-lugares]
     paths:
       - '.github/workflows/rl04-recursos.yml'
-      - 'scripts/fetch_rl04e.py'
-      - 'editorial/rl-lugares/cartografia/rl04e/fuentes.json'
+      - 'scripts/*rl04e*.py'
+      - 'scripts/build_rl04f.py'
+      - 'editorial/rl-lugares/rl04a4-*.json'
+      - 'editorial/rl-lugares/rl04e-*'
+      - 'editorial/rl-lugares/cartografia/rl04e/**'
+      - 'editorial/rl-lugares/cartografia/rl04f/**'
   workflow_dispatch:
+    inputs:
+      consultar_fuentes:
+        description: Repetir la descarga de los originales y comprobar sus huellas
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -21,23 +30,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4
-      - name: Validar las fichas y los mapas sin repetir la navegación
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4 playwright==1.55.0
+      - name: Validar las decisiones y la base cartográfica
         run: |
           python scripts/audit_rl04c.py
           python scripts/audit_rl04d.py
           python scripts/build_rl04f.py
-      - name: Comprobar la última vista del nilómetro con atribución CC BY 3.0 PL
-        if: github.event_name == 'push'
-        run: python scripts/fetch_rl04e.py --only nilo-escalera
-      - name: Consultar todas las fuentes por petición expresa
-        if: github.event_name == 'workflow_dispatch'
-        run: python scripts/fetch_rl04e.py
-      - uses: actions/upload-artifact@v4
-        if: ${{ !cancelled() }}
-        with:
-          name: rl04e-cotejo
-          path: build/rl04e/
-          retention-days: 7
-          if-no-files-found: error
+      - name: Validar la galería local a 320, 390 y 1440 píxeles
+        run: python scripts/audit_rl04e.py --browser
+      - name: Recuperar la selección solo por petición expresa
+        if: github.event_name == 'workflow_dispatch' && inputs.consultar_fuentes
+        run: |
+          python scripts/fetch_rl04e.py --only $(python -c 'import json;print(*[r["id"] for r in json.load(open("editorial/rl-lugares/rl04e-propuestas.json"))["fuentes"] if r["uso"]=="propuesto"])')
+          python scripts/gallery_rl04e.py --zip
+          python scripts/audit_rl04e.py --zip build/rl04e/RL-04e-originales.zip
       - run: git diff --exit-code
