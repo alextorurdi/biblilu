@@ -118,8 +118,13 @@ def download(row):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--only',nargs='+',help='Limitar el lote a estos identificadores')
-    only=parser.parse_args().only
+    parser.add_argument('--hidrografia',action='store_true',help='Solo las seis vistas naturales sugeridas')
+    args=parser.parse_args()
+    only=args.only
+    verified={r['id']:r for r in json.loads((FOLDER/'hidrografia.json').read_text(encoding="utf-8"))}
     rows=json.loads((FOLDER/'fuentes.json').read_text(encoding="utf-8"))
+    if args.hidrografia:
+        rows=[dict(id=k,archivo=r['archivo']) for k,r in verified.items()]
     if not all(re.fullmatch('[a-z0-9-]+',r['id']) for r in rows) or len({r['id'] for r in rows})!=len(rows):
         raise ValueError("IDs inválidos")
     if only:
@@ -138,6 +143,12 @@ def main():
         for r in group:
             if not r.get('error'):
                 try:
+                    v=verified.get(r['id'])
+                    if v:
+                        if r['titulo']!='File:'+v['archivo'] or r['licencia']!=v['licencia']:
+                            raise ValueError('Revisar el archivo y la licencia con la ficha original')
+                        # Los créditos de dos descripciones antiguas figuran en texto libre.
+                        r['autor']=r['autor'] or v['credito']
                     download(r)
                 except Exception as error:
                     r['error']=str(error)[:150]
