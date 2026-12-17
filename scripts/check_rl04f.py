@@ -34,6 +34,7 @@ TEST_MAP=r'''() => {
       $('text').click();verify(!names.querySelector('button'),'rótulos');$('text').click();
       $('hills').click();verify(!names.querySelector('span'),'hitos');$('hills').click();
       if(view.marco==='jaboc'){
+        verify(view.grupo.every(n=>names.querySelector('button[data-index="'+n+'"]')),'pareja de hipótesis');
         verify(!$('course').children.length&&$('osm').hidden,'capa opcional');
         $('river').click();verify($('course').children.length===2&&!$('osm').hidden&&$('osm').innerText.includes('ODbL'),'atribución');
         $('river').click();
@@ -50,6 +51,7 @@ TEST_MAP=r'''() => {
         verify(b.left>=a.left-1&&b.right<=a.right+1&&b.top>=a.top-1&&b.bottom<=a.bottom+1,'fuera de vista',q.nombre);
         $('reset').click();$('center').click();verify(activeMark()&&zoom>1,'recentrado');
       }
+      if(view.grupo)verify(view.grupo.every(n=>names.querySelector('button[data-index="'+n+'"]')),'rótulos separados',q.nombre);
       if(q.n===-1)verify(!activeMark()&&$('center').hidden,'árbol sin posición');
     }
   }
@@ -122,6 +124,7 @@ def run():
                 w,h=(384,365) if width==1440 else (310,360)
                 sheet=Image.new('RGB',(w*5,h*7),'#f8f6ee')
                 pen=ImageDraw.Draw(sheet)
+                page.mouse.move(0,0)
                 frames=page.evaluate("maps.flatMap((m,n)=>m.vistas.map((v,k)=>[n,k,m.id]))")
                 for t,(n,k,label) in enumerate(frames):
                     page.evaluate('async ([n,k])=>{scene(n);layer(k);select(null);await $("terrain").decode()}',[n,k])

@@ -41,6 +41,7 @@ jobs:
       - name: Consolidar el candidato y generar el atlas autónomo
         run: |
           python scripts/consolidate_rl04f.py
+          python scripts/handoff_rl04f.py
           python scripts/atlas_rl04f.py --out build/rl04f/atlas.html
       - name: Probar el atlas sin conexión y revisar los 127 retornos
         run: python scripts/check_rl04f.py

@@ -16,7 +16,7 @@ ADAPT = {
     'Cades*':'Cades','Beerseba*':'Beerseba','Gerar*':'Gerar (?)','Gerar':'Gerar (?)',
     'SINAÍ':'Sinaí','SINÁI':'Sinaí','CANAÁN':'Canaán','MAR MEDITERRÁNEO':'Mar Mediterráneo',
     'DESIERTO DE SIRIA':'Desierto de Siria','ALTA MESOPOTAMIA':'Alta Mesopotamia',
-    'TRANSJORDANIA':'Transjordania','EGIPTO':'Egipto'
+    'MESOPOTAMIA':'Mesopotamia','TRANSJORDANIA':'Transjordania','EGIPTO':'Egipto'
 }
 UNCERTAIN = {'Ur','Dan','Mahanaim','Peniel','Sucot de Jacob'}
 
@@ -70,6 +70,10 @@ def prepare():
                 check(set(q['indices'])<=set(link['indices']), i,j)
                 pairs.add((i,j))
         for view in m['vistas']:
+            if 'grupo' in view:
+                check(view['marco']=='jaboc' and view['grupo']==[0,2]
+                      and [choices[n]['ids'] for n in view['grupo']]==[['lugares/mahanaim'],['lugares/peniel']],
+                      'montículos')
             seen=set()
             check(view['marco'] in frames,j)
             for n,x,y in view['rotulos']+view['orientacion']:

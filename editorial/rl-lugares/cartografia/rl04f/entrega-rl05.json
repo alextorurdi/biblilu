@@ -1,0 +1,2796 @@
+{
+  "estado": "entrada_para_cotejo_RL05",
+  "publicacion": false,
+  "origen": "rl03n4-candidato-consolidado.json",
+  "sha": "76ba99c295cef9945660c64bdb808a2b90758b88",
+  "control": {
+    "fichas": 106,
+    "unidades": 893,
+    "pares_ficha_versiculo": 379,
+    "versiculos": 259,
+    "entradas_de_apoyo": 489,
+    "relaciones_internas": 480,
+    "pares_reciprocos": 174,
+    "direcciones_sin_inversa": 132,
+    "transversales": 52,
+    "destinos": 38,
+    "entradas_sin_resolver": 20,
+    "candidatas_cueva": 10,
+    "incidencias_heredadas": 9
+  },
+  "alcance": "Los conteos conservan las listas de origen. Una entrada de apoyo puede agrupar varias citas. La existencia de una página no resuelve el homónimo ni implica aprobar el enlace. Las relaciones sin inversa requieren criterio editorial.",
+  "reservas": {
+    "cueva": [
+      "Gn 23:9",
+      "Gn 23:11",
+      "Gn 23:17",
+      "Gn 23:19",
+      "Gn 23:20",
+      "Gn 25:9",
+      "Gn 49:29",
+      "Gn 49:30",
+      "Gn 49:32",
+      "Gn 50:13"
+    ],
+    "contexto_cueva": [
+      "Gn 50:5"
+    ],
+    "rehobot_ir": "Gn 10:11 figura una vez como R proyectada en la nota de «amplias calles». Cotejar numeración y anclaje.",
+    "rehobot_pozo": "Comprobar la identificación geográfica de la lámina de Isaac frente a Gn 26:22. No confundir los tres Rehobot.",
+    "damasco": "Retener la anotación original fuera de la URL. La ficha de Eliezer de Damasco contiene Gn 15:2-3.",
+    "egipto": "Conservar la excepción editorial hasta Éxodo y las dos vueltas en el módulo externo."
+  },
+  "incidencias": [
+    {
+      "id": "RL-03N-REL-EXT",
+      "estado": "pendiente_RL05",
+      "texto": "Verificar destinos externos candidatos y enlaces heredados en apéndices correspondientes; no calificarlos de rotos por ausencia en catálogo de Lugares.",
+      "relaciones": [
+        {
+          "origen": "lugares/acad",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/adulam",
+          "destino": "onomastico/hira"
+        },
+        {
+          "origen": "lugares/alon-bacut",
+          "destino": "onomastico/debora-nodriza-rebeca"
+        },
+        {
+          "origen": "lugares/alon-bacut",
+          "destino": "animales/encina"
+        },
+        {
+          "origen": "lugares/asiria",
+          "destino": "onomastico/asur"
+        },
+        {
+          "origen": "lugares/asiria",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/babel",
+          "destino": "objetos/torre-de-babel"
+        },
+        {
+          "origen": "lugares/babel",
+          "destino": "materiales/ladrillo"
+        },
+        {
+          "origen": "lugares/babel",
+          "destino": "materiales/asfalto"
+        },
+        {
+          "origen": "lugares/babel",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/bet-el",
+          "destino": "objetos/altar"
+        },
+        {
+          "origen": "lugares/bet-el",
+          "destino": "objetos/escalera-de-jacob"
+        },
+        {
+          "origen": "lugares/cala",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/calne",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/canaan",
+          "destino": "onomastico/canaan"
+        },
+        {
+          "origen": "lugares/canaan",
+          "destino": "tribus/cananeo"
+        },
+        {
+          "origen": "lugares/ciudad-de-nacor",
+          "destino": "onomastico/nacor-ii"
+        },
+        {
+          "origen": "lugares/ciudad-de-nacor",
+          "destino": "onomastico/rebeca"
+        },
+        {
+          "origen": "lugares/ciudad-de-nacor",
+          "destino": "onomastico/betuel"
+        },
+        {
+          "origen": "lugares/cus",
+          "destino": "onomastico/cus"
+        },
+        {
+          "origen": "lugares/damasco",
+          "destino": "onomastico/eliezer (ID por cotejar RL-05)"
+        },
+        {
+          "origen": "lugares/dan",
+          "destino": "onomastico/dan"
+        },
+        {
+          "origen": "lugares/jehova-proveera",
+          "destino": "objetos/altar"
+        },
+        {
+          "origen": "lugares/elam",
+          "destino": "tribus/elamitas"
+        },
+        {
+          "origen": "lugares/elam",
+          "destino": "onomastico/elam"
+        },
+        {
+          "origen": "lugares/elam",
+          "destino": "onomastico/quedorlaomer"
+        },
+        {
+          "origen": "lugares/elasar",
+          "destino": "onomastico/arioc"
+        },
+        {
+          "origen": "lugares/elasar",
+          "destino": "onomastico/quedorlaomer"
+        },
+        {
+          "origen": "lugares/encina-de-more",
+          "destino": "animales/encina"
+        },
+        {
+          "origen": "lugares/encina-de-more",
+          "destino": "objetos/altar"
+        },
+        {
+          "origen": "lugares/enoc",
+          "destino": "onomastico/enoc-i"
+        },
+        {
+          "origen": "lugares/enoc",
+          "destino": "onomastico/enoc-ii"
+        },
+        {
+          "origen": "lugares/erec",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/goim",
+          "destino": "onomastico/tidal"
+        },
+        {
+          "origen": "lugares/haran",
+          "destino": "onomastico/haran"
+        },
+        {
+          "origen": "lugares/havila",
+          "destino": "materiales/oro"
+        },
+        {
+          "origen": "lugares/havila",
+          "destino": "materiales/bedelio"
+        },
+        {
+          "origen": "lugares/havila",
+          "destino": "materiales/onice"
+        },
+        {
+          "origen": "lugares/havila",
+          "destino": "onomastico/havila-i"
+        },
+        {
+          "origen": "lugares/havila",
+          "destino": "onomastico/havila-ii"
+        },
+        {
+          "origen": "lugares/macpela",
+          "destino": "onomastico/efron"
+        },
+        {
+          "origen": "lugares/mamre",
+          "destino": "animales/encina"
+        },
+        {
+          "origen": "lugares/mamre",
+          "destino": "objetos/altar"
+        },
+        {
+          "origen": "lugares/mamre",
+          "destino": "objetos/tienda"
+        },
+        {
+          "origen": "lugares/mamre",
+          "destino": "onomastico/mamre"
+        },
+        {
+          "origen": "lugares/montes-de-ararat",
+          "destino": "objetos/arca-de-noe"
+        },
+        {
+          "origen": "lugares/ninive",
+          "destino": "onomastico/nimrod"
+        },
+        {
+          "origen": "lugares/salem",
+          "destino": "onomastico/melquisedec"
+        },
+        {
+          "origen": "lugares/save",
+          "destino": "onomastico/melquisedec"
+        },
+        {
+          "origen": "lugares/sidon",
+          "destino": "onomastico/sidon"
+        },
+        {
+          "origen": "lugares/siquem",
+          "destino": "onomastico/siquem-hijo-de-hamor"
+        },
+        {
+          "origen": "lugares/siquem",
+          "destino": "animales/encina"
+        }
+      ]
+    },
+    {
+      "id": "RL-03N-FUENTES",
+      "estado": "pendiente_RL05",
+      "texto": "Resolución de claves de fuentes internas no equivale a comprobación de URLs, pasajes, licencia ni lectura íntegra. Conservar reservas de cada candidato."
+    },
+    {
+      "id": "RL-03A-ASIRIA-GN25-18",
+      "estado": "pendiente_cotejo_RL05",
+      "motivo": "MT Gn 25:18 contiene referencia a Asiria según BDB; BES omite ese segmento. No añadir mención ni cambiar BES sin aprobación."
+    },
+    {
+      "id": "RL-03F-CAN-ASTOUR",
+      "estado": "pendiente_cotejo_RL05",
+      "ficha": "tribus/cananeo",
+      "motivo": "Astour 1965 figura en bibliografía HOM; ficha catalográfica KEIBI indica propuesta Occidente. Cotejar artículo íntegro antes de atribuir hipótesis de púrpura; no modificar Tribus.",
+      "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+    },
+    {
+      "id": "RL-03G-CUEVA-MENCIONES",
+      "estado": "pendiente_cotejo_RL05",
+      "ficha": "lugares/cueva-de-macpela",
+      "motivo": "RL-02b.4 distingue 10 candidatas propias y Gn 50:5 contextual de menciones proyectadas (0). Se recupera matriz de candidatas sin computarlas como confirmadas; resolver enlaces, solapamientos con Macpela y retornos en RL-05.",
+      "fuente": "editorial/rl-lugares/rl02b4-propuestas.json"
+    },
+    {
+      "id": "RL-03I-HAMMAM-RETRACTACION",
+      "estado": "pendiente_cotejo_RL05",
+      "ficha": "lugares/sodoma",
+      "motivo": "Artículo Scientific Reports 2021 retractado 24-04-2025, DOI 10.1038/s41598-025-99265-5; comprobar bibliografía transversal y evitar citarlo como prueba positiva."
+    },
+    {
+      "id": "RL-03J2-GALAAD-MENCIONES",
+      "estado": "pendiente_RL05",
+      "texto": "Mantener cuatro menciones de región y tres de hito; cotejar las expresiones de Gn 31:47–49 y solapamientos con Objetos."
+    },
+    {
+      "id": "RL-03K-EDOM-36-43",
+      "estado": "pendiente_RL05",
+      "texto": "Gn 36:43 contiene «jefes de Edom» con referencia territorial contextual; evaluar prioridad Tribus/territorio, sin alterar inventario."
+    },
+    {
+      "id": "RL-03K-DINABA-ETIM",
+      "estado": "pendiente_RL05",
+      "texto": "No se ha cotejado cita Gesenius 1857 de etimología saqueo; retirar del cuerpo público candidato."
+    }
+  ],
+  "por_versiculo": {
+    "Gn 2:8": [
+      "lugares/eden"
+    ],
+    "Gn 2:10": [
+      "lugares/eden"
+    ],
+    "Gn 2:11": [
+      "lugares/havila",
+      "lugares/pison"
+    ],
+    "Gn 2:13": [
+      "lugares/cus",
+      "lugares/gihon"
+    ],
+    "Gn 2:14": [
+      "lugares/asiria",
+      "lugares/eufrates",
+      "lugares/hidekel"
+    ],
+    "Gn 2:15": [
+      "lugares/eden"
+    ],
+    "Gn 3:23": [
+      "lugares/eden"
+    ],
+    "Gn 3:24": [
+      "lugares/eden"
+    ],
+    "Gn 4:16": [
+      "lugares/eden",
+      "lugares/nod"
+    ],
+    "Gn 4:17": [
+      "lugares/enoc"
+    ],
+    "Gn 8:4": [
+      "lugares/montes-de-ararat"
+    ],
+    "Gn 10:10": [
+      "lugares/acad",
+      "lugares/babel",
+      "lugares/calne",
+      "lugares/erec",
+      "lugares/sinar"
+    ],
+    "Gn 10:11": [
+      "lugares/asiria",
+      "lugares/cala",
+      "lugares/ninive",
+      "lugares/rehoboot"
+    ],
+    "Gn 10:12": [
+      "lugares/cala",
+      "lugares/ninive",
+      "lugares/resen"
+    ],
+    "Gn 10:19": [
+      "lugares/adma",
+      "lugares/gaza",
+      "lugares/gerar",
+      "lugares/gomorra",
+      "lugares/lasa",
+      "lugares/sidon",
+      "lugares/sodoma",
+      "lugares/zeboim"
+    ],
+    "Gn 10:30": [
+      "lugares/mesa",
+      "lugares/sefar"
+    ],
+    "Gn 11:2": [
+      "lugares/sinar"
+    ],
+    "Gn 11:9": [
+      "lugares/babel"
+    ],
+    "Gn 11:28": [
+      "lugares/ur-de-los-caldeos"
+    ],
+    "Gn 11:31": [
+      "lugares/canaan",
+      "lugares/haran",
+      "lugares/ur-de-los-caldeos"
+    ],
+    "Gn 11:32": [
+      "lugares/haran"
+    ],
+    "Gn 12:4": [
+      "lugares/haran"
+    ],
+    "Gn 12:5": [
+      "lugares/canaan",
+      "lugares/haran"
+    ],
+    "Gn 12:6": [
+      "lugares/encina-de-more",
+      "lugares/siquem"
+    ],
+    "Gn 12:8": [
+      "lugares/bet-el",
+      "lugares/hai"
+    ],
+    "Gn 12:9": [
+      "lugares/neguev"
+    ],
+    "Gn 12:10": [
+      "lugares/egipto"
+    ],
+    "Gn 12:11": [
+      "lugares/egipto"
+    ],
+    "Gn 12:14": [
+      "lugares/egipto"
+    ],
+    "Gn 13:1": [
+      "lugares/egipto",
+      "lugares/neguev"
+    ],
+    "Gn 13:3": [
+      "lugares/bet-el",
+      "lugares/hai",
+      "lugares/neguev"
+    ],
+    "Gn 13:10": [
+      "lugares/egipto",
+      "lugares/gomorra",
+      "lugares/jordan",
+      "lugares/sodoma",
+      "lugares/zoar"
+    ],
+    "Gn 13:11": [
+      "lugares/jordan"
+    ],
+    "Gn 13:12": [
+      "lugares/canaan",
+      "lugares/sodoma"
+    ],
+    "Gn 13:13": [
+      "lugares/sodoma"
+    ],
+    "Gn 13:18": [
+      "lugares/hebron",
+      "lugares/mamre"
+    ],
+    "Gn 14:1": [
+      "lugares/elam",
+      "lugares/elasar",
+      "lugares/goim",
+      "lugares/sinar"
+    ],
+    "Gn 14:2": [
+      "lugares/adma",
+      "lugares/gomorra",
+      "lugares/sodoma",
+      "lugares/zeboim",
+      "lugares/zoar"
+    ],
+    "Gn 14:3": [
+      "lugares/mar-salado",
+      "lugares/sidim"
+    ],
+    "Gn 14:5": [
+      "lugares/astarot-carnaim",
+      "lugares/ham",
+      "lugares/save-quiriataim"
+    ],
+    "Gn 14:6": [
+      "lugares/el-paran",
+      "lugares/seir"
+    ],
+    "Gn 14:7": [
+      "lugares/en-mispat",
+      "lugares/hazezontamar"
+    ],
+    "Gn 14:8": [
+      "lugares/adma",
+      "lugares/gomorra",
+      "lugares/sidim",
+      "lugares/sodoma",
+      "lugares/zeboim",
+      "lugares/zoar"
+    ],
+    "Gn 14:9": [
+      "lugares/elam",
+      "lugares/elasar",
+      "lugares/goim",
+      "lugares/sinar"
+    ],
+    "Gn 14:10": [
+      "lugares/gomorra",
+      "lugares/sidim",
+      "lugares/sodoma"
+    ],
+    "Gn 14:11": [
+      "lugares/gomorra",
+      "lugares/sodoma"
+    ],
+    "Gn 14:12": [
+      "lugares/sodoma"
+    ],
+    "Gn 14:14": [
+      "lugares/dan"
+    ],
+    "Gn 14:15": [
+      "lugares/damasco",
+      "lugares/hoba"
+    ],
+    "Gn 14:17": [
+      "lugares/save",
+      "lugares/sodoma"
+    ],
+    "Gn 14:18": [
+      "lugares/salem"
+    ],
+    "Gn 14:21": [
+      "lugares/sodoma"
+    ],
+    "Gn 14:22": [
+      "lugares/sodoma"
+    ],
+    "Gn 15:2": [
+      "lugares/damasco"
+    ],
+    "Gn 15:7": [
+      "lugares/ur-de-los-caldeos"
+    ],
+    "Gn 15:18": [
+      "lugares/eufrates"
+    ],
+    "Gn 16:3": [
+      "lugares/canaan"
+    ],
+    "Gn 16:7": [
+      "lugares/shur"
+    ],
+    "Gn 16:14": [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/bered",
+      "lugares/en-mispat"
+    ],
+    "Gn 17:8": [
+      "lugares/canaan"
+    ],
+    "Gn 18:1": [
+      "lugares/mamre"
+    ],
+    "Gn 18:16": [
+      "lugares/sodoma"
+    ],
+    "Gn 18:20": [
+      "lugares/gomorra",
+      "lugares/sodoma"
+    ],
+    "Gn 18:22": [
+      "lugares/sodoma"
+    ],
+    "Gn 18:26": [
+      "lugares/sodoma"
+    ],
+    "Gn 19:1": [
+      "lugares/sodoma"
+    ],
+    "Gn 19:4": [
+      "lugares/sodoma"
+    ],
+    "Gn 19:22": [
+      "lugares/zoar"
+    ],
+    "Gn 19:23": [
+      "lugares/zoar"
+    ],
+    "Gn 19:24": [
+      "lugares/gomorra",
+      "lugares/sodoma"
+    ],
+    "Gn 19:28": [
+      "lugares/gomorra",
+      "lugares/sodoma"
+    ],
+    "Gn 19:30": [
+      "lugares/zoar"
+    ],
+    "Gn 20:1": [
+      "lugares/en-mispat",
+      "lugares/gerar",
+      "lugares/neguev",
+      "lugares/shur"
+    ],
+    "Gn 20:2": [
+      "lugares/gerar"
+    ],
+    "Gn 21:14": [
+      "lugares/beerseba"
+    ],
+    "Gn 21:21": [
+      "lugares/egipto",
+      "lugares/paran"
+    ],
+    "Gn 21:31": [
+      "lugares/beerseba"
+    ],
+    "Gn 21:32": [
+      "lugares/beerseba"
+    ],
+    "Gn 21:33": [
+      "lugares/beerseba"
+    ],
+    "Gn 22:2": [
+      "lugares/moriah"
+    ],
+    "Gn 22:14": [
+      "lugares/jehova-proveera"
+    ],
+    "Gn 22:19": [
+      "lugares/beerseba"
+    ],
+    "Gn 23:2": [
+      "lugares/canaan",
+      "lugares/hebron"
+    ],
+    "Gn 23:9": [
+      "lugares/macpela"
+    ],
+    "Gn 23:17": [
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    "Gn 23:19": [
+      "lugares/canaan",
+      "lugares/hebron",
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    "Gn 24:10": [
+      "lugares/ciudad-de-nacor",
+      "lugares/mesopotamia"
+    ],
+    "Gn 24:62": [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/neguev"
+    ],
+    "Gn 25:9": [
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    "Gn 25:11": [
+      "lugares/pozo-del-viviente-que-me-ve"
+    ],
+    "Gn 25:18": [
+      "lugares/egipto",
+      "lugares/havila",
+      "lugares/shur"
+    ],
+    "Gn 25:20": [
+      "lugares/padan-aram"
+    ],
+    "Gn 26:1": [
+      "lugares/gerar"
+    ],
+    "Gn 26:2": [
+      "lugares/egipto"
+    ],
+    "Gn 26:6": [
+      "lugares/gerar"
+    ],
+    "Gn 26:17": [
+      "lugares/gerar"
+    ],
+    "Gn 26:20": [
+      "lugares/esec",
+      "lugares/gerar"
+    ],
+    "Gn 26:21": [
+      "lugares/sitna"
+    ],
+    "Gn 26:22": [
+      "lugares/rehobot-pozo"
+    ],
+    "Gn 26:23": [
+      "lugares/beerseba"
+    ],
+    "Gn 26:26": [
+      "lugares/gerar"
+    ],
+    "Gn 26:33": [
+      "lugares/beerseba",
+      "lugares/seba-pozo"
+    ],
+    "Gn 27:43": [
+      "lugares/haran"
+    ],
+    "Gn 28:2": [
+      "lugares/padan-aram"
+    ],
+    "Gn 28:5": [
+      "lugares/padan-aram"
+    ],
+    "Gn 28:6": [
+      "lugares/padan-aram"
+    ],
+    "Gn 28:7": [
+      "lugares/padan-aram"
+    ],
+    "Gn 28:10": [
+      "lugares/beerseba",
+      "lugares/haran"
+    ],
+    "Gn 28:19": [
+      "lugares/bet-el"
+    ],
+    "Gn 29:4": [
+      "lugares/haran"
+    ],
+    "Gn 31:13": [
+      "lugares/bet-el"
+    ],
+    "Gn 31:18": [
+      "lugares/canaan",
+      "lugares/padan-aram"
+    ],
+    "Gn 31:21": [
+      "lugares/galaad"
+    ],
+    "Gn 31:23": [
+      "lugares/galaad"
+    ],
+    "Gn 31:25": [
+      "lugares/galaad"
+    ],
+    "Gn 31:47": [
+      "lugares/pacto-jacob-laban"
+    ],
+    "Gn 31:48": [
+      "lugares/pacto-jacob-laban"
+    ],
+    "Gn 31:49": [
+      "lugares/pacto-jacob-laban"
+    ],
+    "Gn 32:2": [
+      "lugares/mahanaim"
+    ],
+    "Gn 32:3": [
+      "lugares/edom",
+      "lugares/seir"
+    ],
+    "Gn 32:10": [
+      "lugares/jordan"
+    ],
+    "Gn 32:22": [
+      "lugares/jaboc"
+    ],
+    "Gn 32:30": [
+      "lugares/peniel"
+    ],
+    "Gn 32:31": [
+      "lugares/peniel"
+    ],
+    "Gn 33:14": [
+      "lugares/seir"
+    ],
+    "Gn 33:16": [
+      "lugares/seir"
+    ],
+    "Gn 33:17": [
+      "lugares/sucot-jacob"
+    ],
+    "Gn 33:18": [
+      "lugares/canaan",
+      "lugares/padan-aram",
+      "lugares/siquem"
+    ],
+    "Gn 35:1": [
+      "lugares/bet-el"
+    ],
+    "Gn 35:3": [
+      "lugares/bet-el"
+    ],
+    "Gn 35:4": [
+      "lugares/siquem"
+    ],
+    "Gn 35:6": [
+      "lugares/bet-el",
+      "lugares/canaan"
+    ],
+    "Gn 35:7": [
+      "lugares/bet-el"
+    ],
+    "Gn 35:8": [
+      "lugares/alon-bacut",
+      "lugares/bet-el"
+    ],
+    "Gn 35:9": [
+      "lugares/padan-aram"
+    ],
+    "Gn 35:15": [
+      "lugares/bet-el"
+    ],
+    "Gn 35:16": [
+      "lugares/belen",
+      "lugares/bet-el"
+    ],
+    "Gn 35:19": [
+      "lugares/belen"
+    ],
+    "Gn 35:21": [
+      "lugares/migdal-eder"
+    ],
+    "Gn 35:26": [
+      "lugares/padan-aram"
+    ],
+    "Gn 35:27": [
+      "lugares/hebron",
+      "lugares/mamre"
+    ],
+    "Gn 36:2": [
+      "lugares/canaan"
+    ],
+    "Gn 36:5": [
+      "lugares/canaan"
+    ],
+    "Gn 36:6": [
+      "lugares/canaan"
+    ],
+    "Gn 36:8": [
+      "lugares/seir"
+    ],
+    "Gn 36:9": [
+      "lugares/seir"
+    ],
+    "Gn 36:16": [
+      "lugares/edom"
+    ],
+    "Gn 36:17": [
+      "lugares/edom"
+    ],
+    "Gn 36:21": [
+      "lugares/edom"
+    ],
+    "Gn 36:30": [
+      "lugares/seir"
+    ],
+    "Gn 36:31": [
+      "lugares/edom"
+    ],
+    "Gn 36:32": [
+      "lugares/dinaba",
+      "lugares/edom"
+    ],
+    "Gn 36:33": [
+      "lugares/bosra"
+    ],
+    "Gn 36:35": [
+      "lugares/avit",
+      "lugares/moab"
+    ],
+    "Gn 36:36": [
+      "lugares/masreca"
+    ],
+    "Gn 36:37": [
+      "lugares/rehobot-del-rio"
+    ],
+    "Gn 36:39": [
+      "lugares/pau"
+    ],
+    "Gn 37:1": [
+      "lugares/canaan"
+    ],
+    "Gn 37:12": [
+      "lugares/siquem"
+    ],
+    "Gn 37:13": [
+      "lugares/siquem"
+    ],
+    "Gn 37:14": [
+      "lugares/hebron",
+      "lugares/siquem"
+    ],
+    "Gn 37:17": [
+      "lugares/dotan"
+    ],
+    "Gn 37:25": [
+      "lugares/egipto",
+      "lugares/galaad"
+    ],
+    "Gn 37:28": [
+      "lugares/egipto"
+    ],
+    "Gn 37:36": [
+      "lugares/egipto"
+    ],
+    "Gn 38:1": [
+      "lugares/adulam"
+    ],
+    "Gn 38:5": [
+      "lugares/quezib"
+    ],
+    "Gn 38:12": [
+      "lugares/adulam",
+      "lugares/timnat"
+    ],
+    "Gn 38:13": [
+      "lugares/timnat"
+    ],
+    "Gn 38:14": [
+      "lugares/enaim",
+      "lugares/timnat"
+    ],
+    "Gn 38:21": [
+      "lugares/enaim"
+    ],
+    "Gn 39:1": [
+      "lugares/egipto"
+    ],
+    "Gn 40:1": [
+      "lugares/egipto"
+    ],
+    "Gn 40:5": [
+      "lugares/egipto"
+    ],
+    "Gn 41:1": [
+      "lugares/nilo"
+    ],
+    "Gn 41:8": [
+      "lugares/egipto"
+    ],
+    "Gn 41:17": [
+      "lugares/nilo"
+    ],
+    "Gn 41:19": [
+      "lugares/egipto"
+    ],
+    "Gn 41:29": [
+      "lugares/egipto"
+    ],
+    "Gn 41:33": [
+      "lugares/egipto"
+    ],
+    "Gn 41:36": [
+      "lugares/egipto"
+    ],
+    "Gn 41:41": [
+      "lugares/egipto"
+    ],
+    "Gn 41:43": [
+      "lugares/egipto"
+    ],
+    "Gn 41:44": [
+      "lugares/egipto"
+    ],
+    "Gn 41:45": [
+      "lugares/egipto",
+      "lugares/on"
+    ],
+    "Gn 41:46": [
+      "lugares/egipto"
+    ],
+    "Gn 41:50": [
+      "lugares/on"
+    ],
+    "Gn 41:53": [
+      "lugares/egipto"
+    ],
+    "Gn 41:54": [
+      "lugares/egipto"
+    ],
+    "Gn 41:55": [
+      "lugares/egipto"
+    ],
+    "Gn 41:56": [
+      "lugares/egipto"
+    ],
+    "Gn 41:57": [
+      "lugares/egipto"
+    ],
+    "Gn 42:1": [
+      "lugares/egipto"
+    ],
+    "Gn 42:2": [
+      "lugares/egipto"
+    ],
+    "Gn 42:3": [
+      "lugares/egipto"
+    ],
+    "Gn 42:5": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 42:6": [
+      "lugares/egipto"
+    ],
+    "Gn 42:7": [
+      "lugares/canaan"
+    ],
+    "Gn 42:13": [
+      "lugares/canaan"
+    ],
+    "Gn 42:29": [
+      "lugares/canaan"
+    ],
+    "Gn 42:32": [
+      "lugares/canaan"
+    ],
+    "Gn 43:2": [
+      "lugares/egipto"
+    ],
+    "Gn 43:15": [
+      "lugares/egipto"
+    ],
+    "Gn 44:8": [
+      "lugares/canaan"
+    ],
+    "Gn 45:4": [
+      "lugares/egipto"
+    ],
+    "Gn 45:8": [
+      "lugares/egipto"
+    ],
+    "Gn 45:9": [
+      "lugares/egipto"
+    ],
+    "Gn 45:10": [
+      "lugares/gosen"
+    ],
+    "Gn 45:13": [
+      "lugares/egipto"
+    ],
+    "Gn 45:17": [
+      "lugares/canaan"
+    ],
+    "Gn 45:18": [
+      "lugares/egipto"
+    ],
+    "Gn 45:19": [
+      "lugares/egipto"
+    ],
+    "Gn 45:20": [
+      "lugares/egipto"
+    ],
+    "Gn 45:23": [
+      "lugares/egipto"
+    ],
+    "Gn 45:25": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 45:26": [
+      "lugares/egipto"
+    ],
+    "Gn 46:1": [
+      "lugares/beerseba"
+    ],
+    "Gn 46:3": [
+      "lugares/egipto"
+    ],
+    "Gn 46:4": [
+      "lugares/egipto"
+    ],
+    "Gn 46:5": [
+      "lugares/beerseba"
+    ],
+    "Gn 46:6": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 46:8": [
+      "lugares/egipto"
+    ],
+    "Gn 46:12": [
+      "lugares/canaan"
+    ],
+    "Gn 46:15": [
+      "lugares/padan-aram"
+    ],
+    "Gn 46:20": [
+      "lugares/egipto",
+      "lugares/on"
+    ],
+    "Gn 46:26": [
+      "lugares/egipto"
+    ],
+    "Gn 46:27": [
+      "lugares/egipto"
+    ],
+    "Gn 46:28": [
+      "lugares/gosen"
+    ],
+    "Gn 46:29": [
+      "lugares/gosen"
+    ],
+    "Gn 46:31": [
+      "lugares/canaan"
+    ],
+    "Gn 46:34": [
+      "lugares/gosen"
+    ],
+    "Gn 47:1": [
+      "lugares/canaan",
+      "lugares/gosen"
+    ],
+    "Gn 47:4": [
+      "lugares/canaan",
+      "lugares/gosen"
+    ],
+    "Gn 47:6": [
+      "lugares/egipto",
+      "lugares/gosen"
+    ],
+    "Gn 47:11": [
+      "lugares/egipto",
+      "lugares/rameses"
+    ],
+    "Gn 47:13": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 47:14": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 47:15": [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    "Gn 47:20": [
+      "lugares/egipto"
+    ],
+    "Gn 47:21": [
+      "lugares/egipto"
+    ],
+    "Gn 47:26": [
+      "lugares/egipto"
+    ],
+    "Gn 47:27": [
+      "lugares/egipto",
+      "lugares/gosen"
+    ],
+    "Gn 47:28": [
+      "lugares/egipto"
+    ],
+    "Gn 47:29": [
+      "lugares/egipto"
+    ],
+    "Gn 47:30": [
+      "lugares/egipto"
+    ],
+    "Gn 48:3": [
+      "lugares/bet-el",
+      "lugares/canaan"
+    ],
+    "Gn 48:5": [
+      "lugares/egipto"
+    ],
+    "Gn 48:7": [
+      "lugares/belen",
+      "lugares/canaan",
+      "lugares/padan-aram"
+    ],
+    "Gn 49:13": [
+      "lugares/sidon"
+    ],
+    "Gn 49:30": [
+      "lugares/canaan",
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    "Gn 50:5": [
+      "lugares/canaan"
+    ],
+    "Gn 50:7": [
+      "lugares/egipto"
+    ],
+    "Gn 50:8": [
+      "lugares/gosen"
+    ],
+    "Gn 50:10": [
+      "lugares/abel-mizraim",
+      "lugares/jordan"
+    ],
+    "Gn 50:11": [
+      "lugares/abel-mizraim",
+      "lugares/canaan",
+      "lugares/jordan"
+    ],
+    "Gn 50:13": [
+      "lugares/canaan",
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    "Gn 50:14": [
+      "lugares/egipto"
+    ],
+    "Gn 50:22": [
+      "lugares/egipto"
+    ],
+    "Gn 50:26": [
+      "lugares/egipto"
+    ]
+  },
+  "destinos_externos": [
+    {
+      "origenes": [
+        "lugares/alon-bacut",
+        "lugares/encina-de-more",
+        "lugares/mamre",
+        "lugares/siquem"
+      ],
+      "destino_fuente": "animales/encina",
+      "ruta_candidata": "animales/encina",
+      "sha_html": "cadd28f3add1328acde0bb36befc772df9946d3d"
+    },
+    {
+      "origenes": [
+        "lugares/babel"
+      ],
+      "destino_fuente": "materiales/asfalto",
+      "ruta_candidata": "materiales/asfalto",
+      "sha_html": "a1cca9c5d210f5dca6902849a7c75fcf93c61acc"
+    },
+    {
+      "origenes": [
+        "lugares/havila"
+      ],
+      "destino_fuente": "materiales/bedelio",
+      "ruta_candidata": "materiales/bedelio",
+      "sha_html": "f417081940a3ee659f532d6243f69474920b756f"
+    },
+    {
+      "origenes": [
+        "lugares/babel"
+      ],
+      "destino_fuente": "materiales/ladrillo",
+      "ruta_candidata": "materiales/ladrillo",
+      "sha_html": "68f97bfce00e0f38695d6d4a06f764c0c12e2a7c"
+    },
+    {
+      "origenes": [
+        "lugares/havila"
+      ],
+      "destino_fuente": "materiales/onice",
+      "ruta_candidata": "materiales/onice",
+      "sha_html": "b888cdfb47b0cdfa89f98e48326588166e0c995a"
+    },
+    {
+      "origenes": [
+        "lugares/havila"
+      ],
+      "destino_fuente": "materiales/oro",
+      "ruta_candidata": "materiales/oro",
+      "sha_html": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+    },
+    {
+      "origenes": [
+        "lugares/bet-el",
+        "lugares/jehova-proveera",
+        "lugares/encina-de-more",
+        "lugares/mamre"
+      ],
+      "destino_fuente": "objetos/altar",
+      "ruta_candidata": "objetos/altar",
+      "sha_html": "313d2c1462365f610de93166ad9dcd65dca81308"
+    },
+    {
+      "origenes": [
+        "lugares/montes-de-ararat"
+      ],
+      "destino_fuente": "objetos/arca-de-noe",
+      "ruta_candidata": "objetos/arca-de-noe",
+      "sha_html": "b6c014017f703003f36589b813937b81207ebd00"
+    },
+    {
+      "origenes": [
+        "lugares/bet-el"
+      ],
+      "destino_fuente": "objetos/escalera-de-jacob",
+      "ruta_candidata": "objetos/escalera-de-jacob",
+      "sha_html": "bc35be35b3df50d66ce6a024a8cac1a6e3dee519"
+    },
+    {
+      "origenes": [
+        "lugares/mamre"
+      ],
+      "destino_fuente": "objetos/tienda",
+      "ruta_candidata": "objetos/tienda",
+      "sha_html": "45dc4036793a58b947858af359dcf04aaf8cc89e"
+    },
+    {
+      "origenes": [
+        "lugares/babel"
+      ],
+      "destino_fuente": "objetos/torre-de-babel",
+      "ruta_candidata": "objetos/torre-de-babel",
+      "sha_html": "d547d8966339fcb058d5197e80c58836cdf87a7a"
+    },
+    {
+      "origenes": [
+        "lugares/elasar"
+      ],
+      "destino_fuente": "onomastico/arioc",
+      "ruta_candidata": "onomastico/arioc",
+      "sha_html": "a1588b9eb3c0f54e2d97f954ae72fb501fb2da2f"
+    },
+    {
+      "origenes": [
+        "lugares/asiria"
+      ],
+      "destino_fuente": "onomastico/asur",
+      "ruta_candidata": "onomastico/asur",
+      "sha_html": "9aedf6a0820a1f08eb7999e1a5553efa7f34f3b7"
+    },
+    {
+      "origenes": [
+        "lugares/ciudad-de-nacor"
+      ],
+      "destino_fuente": "onomastico/betuel",
+      "ruta_candidata": "onomastico/betuel",
+      "sha_html": "47ee230ff1febc2b9474cf46764de079449be9ca"
+    },
+    {
+      "origenes": [
+        "lugares/canaan"
+      ],
+      "destino_fuente": "onomastico/canaan",
+      "ruta_candidata": "onomastico/canaan",
+      "sha_html": "e0a7665cccf4489191ad09091c428c877cfb58f9"
+    },
+    {
+      "origenes": [
+        "lugares/cus"
+      ],
+      "destino_fuente": "onomastico/cus",
+      "ruta_candidata": "onomastico/cus",
+      "sha_html": "86edafcf687060c91779e491eb8f83986c65f4c5"
+    },
+    {
+      "origenes": [
+        "lugares/dan"
+      ],
+      "destino_fuente": "onomastico/dan",
+      "ruta_candidata": "onomastico/dan",
+      "sha_html": "a73049c19e2aa00a907a2012438df8bbfacf927f"
+    },
+    {
+      "origenes": [
+        "lugares/alon-bacut"
+      ],
+      "destino_fuente": "onomastico/debora-nodriza-rebeca",
+      "ruta_candidata": "onomastico/debora-nodriza-rebeca",
+      "sha_html": "3fa16d1a6e90c70d379184941bd741a942aff401"
+    },
+    {
+      "origenes": [
+        "lugares/macpela"
+      ],
+      "destino_fuente": "onomastico/efron",
+      "ruta_candidata": "onomastico/efron",
+      "sha_html": "9a12dbd8435d9fb4f00fea10f9bd5141fc593ca4"
+    },
+    {
+      "origenes": [
+        "lugares/elam"
+      ],
+      "destino_fuente": "onomastico/elam",
+      "ruta_candidata": "onomastico/elam",
+      "sha_html": "2a4c7f4a63c2deb967fbbcb1d276c815d0b9156e"
+    },
+    {
+      "origenes": [
+        "lugares/damasco"
+      ],
+      "destino_fuente": "onomastico/eliezer (ID por cotejar RL-05)",
+      "ruta_candidata": "onomastico/eliezer",
+      "sha_html": "196f69298ef7cf703f3cd59f4dc20eadcc3ac5a5"
+    },
+    {
+      "origenes": [
+        "lugares/enoc"
+      ],
+      "destino_fuente": "onomastico/enoc-i",
+      "ruta_candidata": "onomastico/enoc-i",
+      "sha_html": "9677c1bccc02c846f5ee612de3f7ccd935eccb25"
+    },
+    {
+      "origenes": [
+        "lugares/enoc"
+      ],
+      "destino_fuente": "onomastico/enoc-ii",
+      "ruta_candidata": "onomastico/enoc-ii",
+      "sha_html": "f5ee02d9350ab873093130eacb19b673ec71fa46"
+    },
+    {
+      "origenes": [
+        "lugares/haran"
+      ],
+      "destino_fuente": "onomastico/haran",
+      "ruta_candidata": "onomastico/haran",
+      "sha_html": "25bdb3f63509ff4f1fcb7b7a70ee5c69256f4072"
+    },
+    {
+      "origenes": [
+        "lugares/havila"
+      ],
+      "destino_fuente": "onomastico/havila-i",
+      "ruta_candidata": "onomastico/havila-i",
+      "sha_html": "e0f3f0425725403431bd8edc9e48a3d080fba026"
+    },
+    {
+      "origenes": [
+        "lugares/havila"
+      ],
+      "destino_fuente": "onomastico/havila-ii",
+      "ruta_candidata": "onomastico/havila-ii",
+      "sha_html": "7dfe9ebb9a905943c249728578174e0f1b7fd4df"
+    },
+    {
+      "origenes": [
+        "lugares/adulam"
+      ],
+      "destino_fuente": "onomastico/hira",
+      "ruta_candidata": "onomastico/hira",
+      "sha_html": "d02e888d960a2706239d2ee1603eeaba788d1101"
+    },
+    {
+      "origenes": [
+        "lugares/mamre"
+      ],
+      "destino_fuente": "onomastico/mamre",
+      "ruta_candidata": "onomastico/mamre",
+      "sha_html": "35807ec4a5bffe4cef6ca99f87e8263c5b6602c3"
+    },
+    {
+      "origenes": [
+        "lugares/salem",
+        "lugares/save"
+      ],
+      "destino_fuente": "onomastico/melquisedec",
+      "ruta_candidata": "onomastico/melquisedec",
+      "sha_html": "453d30b775b0dd002b6255c82a2c5355482e89ef"
+    },
+    {
+      "origenes": [
+        "lugares/ciudad-de-nacor"
+      ],
+      "destino_fuente": "onomastico/nacor-ii",
+      "ruta_candidata": "onomastico/nacor-ii",
+      "sha_html": "235417bfc1092ba8e10e0266c723361f912cc9a1"
+    },
+    {
+      "origenes": [
+        "lugares/acad",
+        "lugares/asiria",
+        "lugares/babel",
+        "lugares/cala",
+        "lugares/calne",
+        "lugares/erec",
+        "lugares/ninive"
+      ],
+      "destino_fuente": "onomastico/nimrod",
+      "ruta_candidata": "onomastico/nimrod",
+      "sha_html": "686e88ee1e9f11d15d67b8235bfaeabc8a1881f4"
+    },
+    {
+      "origenes": [
+        "lugares/elam",
+        "lugares/elasar"
+      ],
+      "destino_fuente": "onomastico/quedorlaomer",
+      "ruta_candidata": "onomastico/quedorlaomer",
+      "sha_html": "da6a10771f41c96dac8fabb957170d4fa4e5ad34"
+    },
+    {
+      "origenes": [
+        "lugares/ciudad-de-nacor"
+      ],
+      "destino_fuente": "onomastico/rebeca",
+      "ruta_candidata": "onomastico/rebeca",
+      "sha_html": "05cb66f40e5c2c35ba1e6c29e8849e4c92969b96"
+    },
+    {
+      "origenes": [
+        "lugares/sidon"
+      ],
+      "destino_fuente": "onomastico/sidon",
+      "ruta_candidata": "onomastico/sidon",
+      "sha_html": "832deb8bb57e56eb97d6d9a9b21e1320f8973a8f"
+    },
+    {
+      "origenes": [
+        "lugares/siquem"
+      ],
+      "destino_fuente": "onomastico/siquem-hijo-de-hamor",
+      "ruta_candidata": "onomastico/siquem-hijo-de-hamor",
+      "sha_html": "18a85f568b8466d2df12e4da9290d49a5838e985"
+    },
+    {
+      "origenes": [
+        "lugares/goim"
+      ],
+      "destino_fuente": "onomastico/tidal",
+      "ruta_candidata": "onomastico/tidal",
+      "sha_html": "2e91197e1a24c9c4841b35235ddf76cc568965c4"
+    },
+    {
+      "origenes": [
+        "lugares/canaan"
+      ],
+      "destino_fuente": "tribus/cananeo",
+      "ruta_candidata": "tribus/cananeo",
+      "sha_html": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+    },
+    {
+      "origenes": [
+        "lugares/elam"
+      ],
+      "destino_fuente": "tribus/elamitas",
+      "ruta_candidata": "tribus/elamitas",
+      "sha_html": "3a60f9ce7bcfce90653ddcc1ec00ed10794ff1c3"
+    }
+  ],
+  "relaciones_reciprocas": [
+    [
+      "lugares/acad",
+      "lugares/babel"
+    ],
+    [
+      "lugares/acad",
+      "lugares/calne"
+    ],
+    [
+      "lugares/acad",
+      "lugares/erec"
+    ],
+    [
+      "lugares/acad",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/adma",
+      "lugares/gomorra"
+    ],
+    [
+      "lugares/adma",
+      "lugares/sidim"
+    ],
+    [
+      "lugares/adma",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/adma",
+      "lugares/zeboim"
+    ],
+    [
+      "lugares/adma",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/adulam",
+      "lugares/enaim"
+    ],
+    [
+      "lugares/adulam",
+      "lugares/quezib"
+    ],
+    [
+      "lugares/adulam",
+      "lugares/timnat"
+    ],
+    [
+      "lugares/alon-bacut",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/babel"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/cala"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/elam"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/montes-de-ararat"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/ninive"
+    ],
+    [
+      "lugares/asiria",
+      "lugares/resen"
+    ],
+    [
+      "lugares/astarot-carnaim",
+      "lugares/ham"
+    ],
+    [
+      "lugares/astarot-carnaim",
+      "lugares/save-quiriataim"
+    ],
+    [
+      "lugares/avit",
+      "lugares/masreca"
+    ],
+    [
+      "lugares/babel",
+      "lugares/calne"
+    ],
+    [
+      "lugares/babel",
+      "lugares/erec"
+    ],
+    [
+      "lugares/babel",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/babel",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/beerseba",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/beerseba",
+      "lugares/moriah"
+    ],
+    [
+      "lugares/beerseba",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/beerseba",
+      "lugares/paran"
+    ],
+    [
+      "lugares/beerseba",
+      "lugares/seba-pozo"
+    ],
+    [
+      "lugares/bela",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/belen",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/belen",
+      "lugares/migdal-eder"
+    ],
+    [
+      "lugares/bered",
+      "lugares/en-mispat"
+    ],
+    [
+      "lugares/bered",
+      "lugares/pozo-del-viviente-que-me-ve"
+    ],
+    [
+      "lugares/bet-el",
+      "lugares/hai"
+    ],
+    [
+      "lugares/bet-el",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/bosra",
+      "lugares/dinaba"
+    ],
+    [
+      "lugares/bosra",
+      "lugares/edom"
+    ],
+    [
+      "lugares/bosra",
+      "lugares/seir"
+    ],
+    [
+      "lugares/cades",
+      "lugares/en-mispat"
+    ],
+    [
+      "lugares/cala",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/cala",
+      "lugares/ninive"
+    ],
+    [
+      "lugares/cala",
+      "lugares/resen"
+    ],
+    [
+      "lugares/calne",
+      "lugares/erec"
+    ],
+    [
+      "lugares/calne",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/gaza"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/macpela"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/sidon"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/ciudad-de-nacor",
+      "lugares/haran"
+    ],
+    [
+      "lugares/ciudad-de-nacor",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/ciudad-de-nacor",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/cueva-de-macpela",
+      "lugares/macpela"
+    ],
+    [
+      "lugares/cus",
+      "lugares/eden"
+    ],
+    [
+      "lugares/cus",
+      "lugares/gihon"
+    ],
+    [
+      "lugares/damasco",
+      "lugares/dan"
+    ],
+    [
+      "lugares/damasco",
+      "lugares/hoba"
+    ],
+    [
+      "lugares/dan",
+      "lugares/hoba"
+    ],
+    [
+      "lugares/dinaba",
+      "lugares/edom"
+    ],
+    [
+      "lugares/dotan",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/eden",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/eden",
+      "lugares/gihon"
+    ],
+    [
+      "lugares/eden",
+      "lugares/havila"
+    ],
+    [
+      "lugares/eden",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/eden",
+      "lugares/nod"
+    ],
+    [
+      "lugares/eden",
+      "lugares/pison"
+    ],
+    [
+      "lugares/edom",
+      "lugares/moab"
+    ],
+    [
+      "lugares/edom",
+      "lugares/seir"
+    ],
+    [
+      "lugares/el-paran",
+      "lugares/en-mispat"
+    ],
+    [
+      "lugares/el-paran",
+      "lugares/paran"
+    ],
+    [
+      "lugares/el-paran",
+      "lugares/seir"
+    ],
+    [
+      "lugares/elam",
+      "lugares/elasar"
+    ],
+    [
+      "lugares/elam",
+      "lugares/goim"
+    ],
+    [
+      "lugares/elasar",
+      "lugares/goim"
+    ],
+    [
+      "lugares/en-mispat",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/en-mispat",
+      "lugares/paran"
+    ],
+    [
+      "lugares/en-mispat",
+      "lugares/pozo-del-viviente-que-me-ve"
+    ],
+    [
+      "lugares/en-mispat",
+      "lugares/shur"
+    ],
+    [
+      "lugares/enaim",
+      "lugares/quezib"
+    ],
+    [
+      "lugares/enaim",
+      "lugares/timnat"
+    ],
+    [
+      "lugares/encina-de-more",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/enoc",
+      "lugares/nod"
+    ],
+    [
+      "lugares/erec",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/erec",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/erec",
+      "lugares/ur-de-los-caldeos"
+    ],
+    [
+      "lugares/esec",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/esec",
+      "lugares/rehobot-pozo"
+    ],
+    [
+      "lugares/esec",
+      "lugares/sitna"
+    ],
+    [
+      "lugares/eufrates",
+      "lugares/gihon"
+    ],
+    [
+      "lugares/eufrates",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/eufrates",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/eufrates",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/eufrates",
+      "lugares/pison"
+    ],
+    [
+      "lugares/galaad",
+      "lugares/jaboc"
+    ],
+    [
+      "lugares/galaad",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/galaad",
+      "lugares/mahanaim"
+    ],
+    [
+      "lugares/galaad",
+      "lugares/pacto-jacob-laban"
+    ],
+    [
+      "lugares/galaad",
+      "lugares/peniel"
+    ],
+    [
+      "lugares/gaza",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/gaza",
+      "lugares/sidon"
+    ],
+    [
+      "lugares/gerar",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/gerar",
+      "lugares/rehobot-pozo"
+    ],
+    [
+      "lugares/gerar",
+      "lugares/seba-pozo"
+    ],
+    [
+      "lugares/gerar",
+      "lugares/sitna"
+    ],
+    [
+      "lugares/gihon",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/gihon",
+      "lugares/pison"
+    ],
+    [
+      "lugares/gomorra",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/gomorra",
+      "lugares/sidim"
+    ],
+    [
+      "lugares/gomorra",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/gomorra",
+      "lugares/zeboim"
+    ],
+    [
+      "lugares/gomorra",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/gosen",
+      "lugares/nilo"
+    ],
+    [
+      "lugares/gosen",
+      "lugares/on"
+    ],
+    [
+      "lugares/gosen",
+      "lugares/rameses"
+    ],
+    [
+      "lugares/ham",
+      "lugares/save-quiriataim"
+    ],
+    [
+      "lugares/haran",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/haran",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/havila",
+      "lugares/pison"
+    ],
+    [
+      "lugares/hazezontamar",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/hebron",
+      "lugares/macpela"
+    ],
+    [
+      "lugares/hebron",
+      "lugares/mamre"
+    ],
+    [
+      "lugares/hebron",
+      "lugares/quiriat-arba"
+    ],
+    [
+      "lugares/hebron",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/hidekel",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/hidekel",
+      "lugares/ninive"
+    ],
+    [
+      "lugares/hidekel",
+      "lugares/pison"
+    ],
+    [
+      "lugares/jaboc",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/jaboc",
+      "lugares/mahanaim"
+    ],
+    [
+      "lugares/jaboc",
+      "lugares/peniel"
+    ],
+    [
+      "lugares/jaboc",
+      "lugares/sucot-jacob"
+    ],
+    [
+      "lugares/jehova-proveera",
+      "lugares/moriah"
+    ],
+    [
+      "lugares/jordan",
+      "lugares/moab"
+    ],
+    [
+      "lugares/macpela",
+      "lugares/mamre"
+    ],
+    [
+      "lugares/mahanaim",
+      "lugares/peniel"
+    ],
+    [
+      "lugares/mahanaim",
+      "lugares/sucot-jacob"
+    ],
+    [
+      "lugares/mamre",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/mar-salado",
+      "lugares/sidim"
+    ],
+    [
+      "lugares/mar-salado",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/mar-salado",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/masreca",
+      "lugares/rehobot-del-rio"
+    ],
+    [
+      "lugares/mesa",
+      "lugares/sefar"
+    ],
+    [
+      "lugares/mesopotamia",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/moab",
+      "lugares/save-quiriataim"
+    ],
+    [
+      "lugares/moriah",
+      "lugares/salem"
+    ],
+    [
+      "lugares/neguev",
+      "lugares/paran"
+    ],
+    [
+      "lugares/neguev",
+      "lugares/pozo-del-viviente-que-me-ve"
+    ],
+    [
+      "lugares/neguev",
+      "lugares/shur"
+    ],
+    [
+      "lugares/nilo",
+      "lugares/on"
+    ],
+    [
+      "lugares/nilo",
+      "lugares/rameses"
+    ],
+    [
+      "lugares/ninive",
+      "lugares/rehoboot"
+    ],
+    [
+      "lugares/ninive",
+      "lugares/resen"
+    ],
+    [
+      "lugares/on",
+      "lugares/rameses"
+    ],
+    [
+      "lugares/paran",
+      "lugares/shur"
+    ],
+    [
+      "lugares/peniel",
+      "lugares/sucot-jacob"
+    ],
+    [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/shur"
+    ],
+    [
+      "lugares/quezib",
+      "lugares/timnat"
+    ],
+    [
+      "lugares/rehoboot",
+      "lugares/rehobot-del-rio"
+    ],
+    [
+      "lugares/rehobot-pozo",
+      "lugares/sitna"
+    ],
+    [
+      "lugares/salem",
+      "lugares/save"
+    ],
+    [
+      "lugares/save",
+      "lugares/save-quiriataim"
+    ],
+    [
+      "lugares/save",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/sidim",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/sidim",
+      "lugares/zeboim"
+    ],
+    [
+      "lugares/sidim",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/sinar",
+      "lugares/ur-de-los-caldeos"
+    ],
+    [
+      "lugares/sodoma",
+      "lugares/zeboim"
+    ],
+    [
+      "lugares/sodoma",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/zeboim",
+      "lugares/zoar"
+    ]
+  ],
+  "relaciones_unidireccionales": [
+    [
+      "lugares/abel-mizraim",
+      "lugares/macpela"
+    ],
+    [
+      "lugares/acad",
+      "lugares/asiria"
+    ],
+    [
+      "lugares/acad",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/adma",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/adulam",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/adulam",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/alon-bacut",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/astarot-carnaim",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/avit",
+      "lugares/edom"
+    ],
+    [
+      "lugares/avit",
+      "lugares/moab"
+    ],
+    [
+      "lugares/babel",
+      "lugares/ninive"
+    ],
+    [
+      "lugares/belen",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/belen",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/belen",
+      "lugares/mamre"
+    ],
+    [
+      "lugares/bered",
+      "lugares/cades"
+    ],
+    [
+      "lugares/bered",
+      "lugares/shur"
+    ],
+    [
+      "lugares/bet-el",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/bet-el",
+      "lugares/haran"
+    ],
+    [
+      "lugares/bet-el",
+      "lugares/padan-aram"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/canaan",
+      "lugares/mamre"
+    ],
+    [
+      "lugares/ciudad-de-nacor",
+      "lugares/ur-de-los-caldeos"
+    ],
+    [
+      "lugares/cus",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/damasco",
+      "lugares/asiria"
+    ],
+    [
+      "lugares/dan",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/dan",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/dan",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/dan",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/dinaba",
+      "lugares/moab"
+    ],
+    [
+      "lugares/dinaba",
+      "lugares/seir"
+    ],
+    [
+      "lugares/dotan",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/dotan",
+      "lugares/galaad"
+    ],
+    [
+      "lugares/dotan",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/edom",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/edom",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/el-paran",
+      "lugares/cades"
+    ],
+    [
+      "lugares/elam",
+      "lugares/acad"
+    ],
+    [
+      "lugares/elam",
+      "lugares/babel"
+    ],
+    [
+      "lugares/elam",
+      "lugares/sidim"
+    ],
+    [
+      "lugares/elam",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/elasar",
+      "lugares/asiria"
+    ],
+    [
+      "lugares/elasar",
+      "lugares/erec"
+    ],
+    [
+      "lugares/elasar",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/en-mispat",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/encina-de-more",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/encina-de-more",
+      "lugares/hai"
+    ],
+    [
+      "lugares/enoc",
+      "lugares/eden"
+    ],
+    [
+      "lugares/goim",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/goim",
+      "lugares/sinar"
+    ],
+    [
+      "lugares/gosen",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/hai",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/hai",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/ham",
+      "lugares/moab"
+    ],
+    [
+      "lugares/haran",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/haran",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/havila",
+      "lugares/cus"
+    ],
+    [
+      "lugares/hazezontamar",
+      "lugares/sidim"
+    ],
+    [
+      "lugares/hebron",
+      "lugares/cueva-de-macpela"
+    ],
+    [
+      "lugares/jehova-proveera",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/jordan",
+      "lugares/abel-mizraim"
+    ],
+    [
+      "lugares/jordan",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/jordan",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/lasa",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/lasa",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/macpela",
+      "lugares/belen"
+    ],
+    [
+      "lugares/macpela",
+      "lugares/quiriat-arba"
+    ],
+    [
+      "lugares/mamre",
+      "lugares/cueva-de-macpela"
+    ],
+    [
+      "lugares/mamre",
+      "lugares/quiriat-arba"
+    ],
+    [
+      "lugares/masreca",
+      "lugares/edom"
+    ],
+    [
+      "lugares/masreca",
+      "lugares/seir"
+    ],
+    [
+      "lugares/mesa",
+      "lugares/havila"
+    ],
+    [
+      "lugares/mesopotamia",
+      "lugares/babel"
+    ],
+    [
+      "lugares/mesopotamia",
+      "lugares/erec"
+    ],
+    [
+      "lugares/migdal-eder",
+      "lugares/bet-el"
+    ],
+    [
+      "lugares/migdal-eder",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/migdal-eder",
+      "lugares/mamre"
+    ],
+    [
+      "lugares/moab",
+      "lugares/mar-salado"
+    ],
+    [
+      "lugares/moab",
+      "lugares/zoar"
+    ],
+    [
+      "lugares/montes-de-ararat",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/montes-de-ararat",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/montes-de-ararat",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/moriah",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/neguev",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/nilo",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/ninive",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/on",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/pacto-jacob-laban",
+      "lugares/jaboc"
+    ],
+    [
+      "lugares/pacto-jacob-laban",
+      "lugares/mahanaim"
+    ],
+    [
+      "lugares/pau",
+      "lugares/edom"
+    ],
+    [
+      "lugares/pau",
+      "lugares/moab"
+    ],
+    [
+      "lugares/pau",
+      "lugares/seir"
+    ],
+    [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/cades"
+    ],
+    [
+      "lugares/pozo-del-viviente-que-me-ve",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/quezib",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/rameses",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/rehoboot",
+      "lugares/asiria"
+    ],
+    [
+      "lugares/rehoboot",
+      "lugares/cala"
+    ],
+    [
+      "lugares/rehoboot",
+      "lugares/rehobot-pozo"
+    ],
+    [
+      "lugares/rehobot-del-rio",
+      "lugares/edom"
+    ],
+    [
+      "lugares/rehobot-del-rio",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/rehobot-del-rio",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/rehobot-del-rio",
+      "lugares/rehobot-pozo"
+    ],
+    [
+      "lugares/rehobot-del-rio",
+      "lugares/seir"
+    ],
+    [
+      "lugares/rehobot-pozo",
+      "lugares/beerseba"
+    ],
+    [
+      "lugares/resen",
+      "lugares/rehoboot"
+    ],
+    [
+      "lugares/salem",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/salem",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/seba-pozo",
+      "lugares/rehobot-pozo"
+    ],
+    [
+      "lugares/sefar",
+      "lugares/havila"
+    ],
+    [
+      "lugares/seir",
+      "lugares/neguev"
+    ],
+    [
+      "lugares/seir",
+      "lugares/sucot-jacob"
+    ],
+    [
+      "lugares/shur",
+      "lugares/egipto"
+    ],
+    [
+      "lugares/sidim",
+      "lugares/save"
+    ],
+    [
+      "lugares/sidon",
+      "lugares/gerar"
+    ],
+    [
+      "lugares/sidon",
+      "lugares/gomorra"
+    ],
+    [
+      "lugares/sidon",
+      "lugares/lasa"
+    ],
+    [
+      "lugares/sidon",
+      "lugares/sodoma"
+    ],
+    [
+      "lugares/sinar",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/sinar",
+      "lugares/hidekel"
+    ],
+    [
+      "lugares/sinar",
+      "lugares/mesopotamia"
+    ],
+    [
+      "lugares/sucot-jacob",
+      "lugares/jordan"
+    ],
+    [
+      "lugares/sucot-jacob",
+      "lugares/siquem"
+    ],
+    [
+      "lugares/timnat",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/timnat",
+      "lugares/hebron"
+    ],
+    [
+      "lugares/ur-de-los-caldeos",
+      "lugares/babel"
+    ],
+    [
+      "lugares/ur-de-los-caldeos",
+      "lugares/canaan"
+    ],
+    [
+      "lugares/ur-de-los-caldeos",
+      "lugares/eufrates"
+    ],
+    [
+      "lugares/ur-de-los-caldeos",
+      "lugares/haran"
+    ],
+    [
+      "lugares/zeboim",
+      "lugares/mar-salado"
+    ]
+  ],
+  "pendientes_de_identificacion": {
+    "lugares/ciudad-de-nacor": [
+      "Abraham",
+      "Isaac",
+      "Milca",
+      "Labán"
+    ],
+    "lugares/eden": [
+      "Árbol de la Vida; Árbol del Conocimiento del Bien y del Mal; Adán; Eva; Caín (IDs pendientes RL-05)"
+    ],
+    "lugares/elam": [
+      "Abram (ID a resolver RL-05)"
+    ],
+    "lugares/elasar": [
+      "Amrafel (ID a resolver RL-05)",
+      "Tidal"
+    ],
+    "lugares/enoc": [
+      "Caín (ID por cotejar RL-05)"
+    ],
+    "lugares/havila": [
+      "Sur; Ismael (IDs RL-05)"
+    ],
+    "lugares/hoba": [
+      "lugares/hamat"
+    ],
+    "lugares/montes-de-ararat": [
+      "Noé (ID RL-05)"
+    ],
+    "lugares/nod": [
+      "Caín (ID RL-05)"
+    ],
+    "lugares/sinar": [
+      "Amrafel"
+    ],
+    "lugares/ur-de-los-caldeos": [
+      "Abram",
+      "Taré",
+      "Sarai",
+      "Lot",
+      "Harán (personaje)",
+      "Caldeos (si existe ficha)"
+    ]
+  }
+}
