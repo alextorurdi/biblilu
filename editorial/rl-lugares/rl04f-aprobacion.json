@@ -1,0 +1,185 @@
+{
+  "fase": "RL-04f",
+  "fecha": "2026-12-17",
+  "estado": "cerrada_definitivamente",
+  "base": "28fe78bf4c004c56783f95588db8b56db4efd1fb",
+  "mensaje": "aprobado, continua",
+  "maestro_previo": {
+    "path": "editorial/rl-lugares/rl04a4-protocolo-revision-individual.json",
+    "sha": "03f3d75bc021edaefbf70aaa6058764620e4dd5a"
+  },
+  "aprobaciones": [
+    {
+      "id": "RL-04f.1",
+      "estado": "aprobada",
+      "alcance": "Tomar la consolidación de 106 fichas, 55 variantes, 3 redirecciones y 127 retornos como base de RL-05 y RL-06. Mantener las reservas separadas del recuento y las 36 imágenes en los anclajes aprobados."
+    },
+    {
+      "id": "RL-04f.2",
+      "estado": "aprobada",
+      "alcance": "Adoptar para la futura integración los 26 mapas y sus 35 vistas. Conservar 127 opciones con posición tipográfica y 47 solo en la lista, las etapas esquemáticas, el bloque de Mahanaim y Peniel y la capa opcional del Zarqa."
+    }
+  ],
+  "referencias": [
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/fichas.json",
+      "sha": "f59ac3551b056d9d1ae03b7d53826644fbde4d37"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/puntos.geojson",
+      "sha": "654dd07720795e147e58b27a3056232258b9ebb1"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/integracion.json",
+      "sha": "7870edd42be286c3197e1e60fb5df5295d4ac917"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/composiciones.json",
+      "sha": "558e258be19b88bff725b0d1edb56b1373828f5c"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/plantilla.html",
+      "sha": "12710e3ded514cf2518036062689716704c0c3e7"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04f/entrega-rl05.json",
+      "sha": "5f2e6ee8cc901e5637653fec0d8881734b074246"
+    },
+    {
+      "path": "scripts/consolidate_rl04f.py",
+      "sha": "5560608b5eb6476fb9ad2173f35d4369fbcfc6bd"
+    },
+    {
+      "path": "scripts/atlas_rl04f.py",
+      "sha": "a7a427d9824ae3ce180dc75b26339a936fcb9a4d"
+    },
+    {
+      "path": "scripts/handoff_rl04f.py",
+      "sha": "a329be290782cd559cf4c472238efdcefd7a97a8"
+    },
+    {
+      "path": "scripts/check_rl04f.py",
+      "sha": "231bcf46c73df15825f971cd4df09f50eb3503d9"
+    },
+    {
+      "path": "scripts/build_rl04f.py",
+      "sha": "1254e7f0f3a4ad69e32526ac05e2ca9d49d2fc7c"
+    },
+    {
+      "path": "editorial/rl-lugares/rl04f-revision.md",
+      "sha": "87e82e76432a39585ded774974b7271c8a31b636"
+    },
+    {
+      "path": ".github/workflows/rl04-recursos.yml",
+      "sha": "aece21e79f9609a3448bcf357fad6770780ef768"
+    },
+    {
+      "path": "editorial/rl-lugares/rl04e-aprobacion.json",
+      "sha": "55d4bd570df4cef7e38eb7f493b2afaec5d2112e"
+    },
+    {
+      "path": "editorial/rl-lugares/rl04cd-aprobacion.json",
+      "sha": "372f7b29f39b1e39fef82955c138f00d591c17d2"
+    },
+    {
+      "path": "editorial/rl-lugares/rl04b2-cierre.json",
+      "sha": "0bddc05925bf18725b99181e5dd7cb852dfc22ff"
+    }
+  ],
+  "control": {
+    "fichas": 106,
+    "parejas": 127,
+    "iconos": 67,
+    "detalles": 31,
+    "referencias": 4,
+    "hipotesis": 3,
+    "puntos_retirados": 13,
+    "principales": 102,
+    "remisiones": 4,
+    "redirecciones": 3,
+    "transliteraciones": 105,
+    "variantes": 55,
+    "menciones_para_cotejo": 379,
+    "versiculos": 259,
+    "imagenes": 36,
+    "fichas_ilustradas": 32,
+    "mapas": 26,
+    "vistas": 35,
+    "encuadres": 18,
+    "opciones": 174,
+    "opciones_con_posicion": 127,
+    "solo_lista": 47,
+    "escenas": 20,
+    "cambios_publicos": 0
+  },
+  "prueba_del_candidato": {
+    "commit": "221a024450bbdeb1320a5f209aa7e13a771e98a8",
+    "run": 50174281888,
+    "resultado": "success",
+    "navegador": "Chromium",
+    "red": false,
+    "anchos": {
+      "320": {
+        "views": 35,
+        "read": 174,
+        "turns": 127,
+        "points": 7,
+        "pics": 36,
+        "variants": 55,
+        "smaller": 13
+      },
+      "390": {
+        "views": 35,
+        "read": 174,
+        "turns": 127,
+        "points": 7,
+        "pics": 36,
+        "variants": 55,
+        "smaller": 8
+      },
+      "1440": {
+        "views": 35,
+        "read": 174,
+        "turns": 127,
+        "points": 7,
+        "pics": 36,
+        "variants": 55,
+        "smaller": 4
+      }
+    },
+    "sha256_html": "ac85b211ade0c968699ba8835af723114b3f10924ac3dda0fef4607d9ff03e6e",
+    "bytes_html": 18325900
+  },
+  "comprobacion_de_la_entrega": {
+    "run": 50174702323,
+    "commit": "28fe78bf4c004c56783f95588db8b56db4efd1fb",
+    "resultado": "success",
+    "reproduccion_local_identica": true
+  },
+  "alcance": "Aprobación editorial del diseño y del candidato de datos. El archivo de lectura contiene extractos. La integración corresponde a RL-06. Las fichas publicadas, las escenas, el texto BES y Tribus se mantienen intactos.",
+  "metodo": {
+    "id": "RL-OPT-01",
+    "origen": "1915f72b5b1fbd92792c463e7f3eef7cf4ecb34f",
+    "archivo": "editorial/rl-opt-01.md",
+    "saldo_objetivo_al_cierre_pct": 30,
+    "saldo_medido_pct": null,
+    "punto_control": "RL-04e/f"
+  },
+  "entrega_RL05": {
+    "fichas": 106,
+    "unidades": 893,
+    "pares_ficha_versiculo": 379,
+    "versiculos": 259,
+    "entradas_de_apoyo": 489,
+    "relaciones_internas": 480,
+    "pares_reciprocos": 174,
+    "direcciones_sin_inversa": 132,
+    "transversales": 52,
+    "destinos": 38,
+    "entradas_sin_resolver": 20,
+    "candidatas_cueva": 10,
+    "incidencias_heredadas": 9
+  },
+  "publicacion": false,
+  "siguiente": "RL-05"
+}

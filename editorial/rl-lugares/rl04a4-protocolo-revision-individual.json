@@ -1,6 +1,6 @@
 {
   "fase": "RL-04",
-  "estado": "RL04e_cerrada_RL04f_candidato_verificado",
+  "estado": "cerrada_definitivamente",
   "fecha": "2026-12-15",
   "base": [
     {
@@ -505,7 +505,7 @@
     {
       "id": "RL-04f",
       "nombre": "Consolidación, controles y entrega a RL-05/RL-06",
-      "estado": "candidato_verificado_pendiente_de_aprobacion",
+      "estado": "cerrada_definitivamente",
       "tareas": [
         "Conciliar IDs, mapas, geometrías, rótulos, variantes, redirecciones y referencias; preservar Tribus y BES.",
         "Candidato de datos y recursos, inventario de cambios permitido; pruebas de navegador y generación reproducible en RL-06."
@@ -568,11 +568,7 @@
           "path": "scripts/build_rl04f.py",
           "sha": "1254e7f0f3a4ad69e32526ac05e2ca9d49d2fc7c"
         },
-        "pendiente": [
-          "Decisión editorial sobre el candidato y sus vistas.",
-          "Punto de control de saldo RL-04e/f.",
-          "Cotejo RL-05 e integración y regresiones RL-06 sin publicar."
-        ],
+        "pendiente": [],
         "acta_grafica": {
           "path": "editorial/rl-lugares/rl04e-aprobacion.json",
           "sha": "55d4bd570df4cef7e38eb7f493b2afaec5d2112e"
@@ -641,18 +637,7 @@
           "sha256_html": "ac85b211ade0c968699ba8835af723114b3f10924ac3dda0fef4607d9ff03e6e",
           "bytes_html": 18325900
         },
-        "decisiones_pendientes": [
-          {
-            "id": "RL-04f.1",
-            "estado": "propuesta",
-            "alcance": "Tomar la consolidación de 106 fichas, 55 variantes, 3 redirecciones y 127 retornos como base de RL-05 y RL-06. Mantener las reservas separadas del recuento y las 36 imágenes en los anclajes aprobados."
-          },
-          {
-            "id": "RL-04f.2",
-            "estado": "propuesta",
-            "alcance": "Adoptar para la futura integración los 26 mapas y sus 35 vistas. Conservar 127 opciones con posición tipográfica y 47 solo en la lista, las etapas esquemáticas, el bloque de Mahanaim y Peniel y la capa opcional del Zarqa."
-          }
-        ],
+        "decisiones_pendientes": [],
         "entrega_RL05": {
           "fichas": 106,
           "unidades": 893,
@@ -667,7 +652,15 @@
           "entradas_sin_resolver": 20,
           "candidatas_cueva": 10,
           "incidencias_heredadas": 9
-        }
+        },
+        "acta": {
+          "path": "editorial/rl-lugares/rl04f-aprobacion.json",
+          "sha": "6296550bdac648c5c71e90a26ce99c388d38d9ac"
+        },
+        "decisiones_aprobadas": [
+          "RL-04f.1",
+          "RL-04f.2"
+        ]
       }
     }
   ],
@@ -7187,7 +7180,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "Decidir RL-04f.1 y RL-04f.2, registrar saldo si se conoce y continuar con el cotejo de RL-05.",
+  "siguiente": "RL-05",
   "publicacion": false,
   "aprobaciones": [
     {
@@ -7750,6 +7743,20 @@
       "revision": 2,
       "alcance": "Aprobar los pies, textos alternativos, anclajes y créditos de la revisión 2. Adoptar el ZIP verificado con los 36 originales como copia de referencia fuera de Git.",
       "registro": "editorial/rl-lugares/rl04e-aprobacion.json"
+    },
+    {
+      "id": "RL-04f.1",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "alcance": "Tomar la consolidación de 106 fichas, 55 variantes, 3 redirecciones y 127 retornos como base de RL-05 y RL-06. Mantener las reservas separadas del recuento y las 36 imágenes en los anclajes aprobados.",
+      "registro": "editorial/rl-lugares/rl04f-aprobacion.json"
+    },
+    {
+      "id": "RL-04f.2",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "alcance": "Adoptar para la futura integración los 26 mapas y sus 35 vistas. Conservar 127 opciones con posición tipográfica y 47 solo en la lista, las etapas esquemáticas, el bloque de Mahanaim y Peniel y la capa opcional del Zarqa.",
+      "registro": "editorial/rl-lugares/rl04f-aprobacion.json"
     }
   ],
   "cierre_RL04a": {
@@ -7801,5 +7808,24 @@
     "punto_control": "RL-04e/f"
   },
   "fecha_actualizacion": "2026-12-17",
-  "alcance_del_inventario": "Los campos base, control, incidencias y limites reflejan RL-04a al inventariar. Los avances posteriores y sus evidencias constan en subfases."
+  "alcance_del_inventario": "Los campos base, control, incidencias y limites reflejan RL-04a al inventariar. Los avances posteriores y sus evidencias constan en subfases.",
+  "cierre_RL04": {
+    "fecha": "2026-12-17",
+    "acta": {
+      "path": "editorial/rl-lugares/rl04f-aprobacion.json",
+      "sha": "6296550bdac648c5c71e90a26ce99c388d38d9ac"
+    },
+    "subfases": [
+      "RL-04a",
+      "RL-04b",
+      "RL-04c",
+      "RL-04d",
+      "RL-04e",
+      "RL-04f"
+    ],
+    "decisiones_registradas": 84,
+    "pendientes_editoriales_RL04": [],
+    "alcance": "Cierre editorial de cartografía e imágenes, con integración técnica diferida a RL-06.",
+    "publicacion": false
+  }
 }
