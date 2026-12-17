@@ -1,0 +1,37 @@
+name: RL-04e · Recursos de consulta y comprobación de las decisiones
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl04-recursos.yml'
+      - 'scripts/fetch_rl04e.py'
+      - 'editorial/rl-lugares/cartografia/rl04e/fuentes.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cotejar:
+    if: github.ref == 'refs/heads/revision-lugares'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 beautifulsoup4==4.13.4
+      - name: Validar las fichas y los mapas sin repetir la navegación
+        run: |
+          python scripts/audit_rl04c.py
+          python scripts/audit_rl04d.py
+      - name: Consultar fuentes y verificar los originales
+        run: python scripts/fetch_rl04e.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rl04e-cotejo
+          path: build/rl04e/
+          retention-days: 7
+          if-no-files-found: error
+      - run: git diff --exit-code
