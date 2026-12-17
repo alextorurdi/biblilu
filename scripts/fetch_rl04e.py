@@ -13,7 +13,7 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
 from bs4 import BeautifulSoup
-from PIL import Image, ImageOps
+from PIL import Image, ImageOps, JpegImagePlugin
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT/'editorial/rl-lugares/cartografia/rl04e'
@@ -87,12 +87,21 @@ def download(row):
     if len(data)!=row['bytes'] or hashlib.sha1(data).hexdigest()!=row['sha1']:
         raise ValueError('original divergente')
     with Image.open(BytesIO(data)) as original:
+        # En JPEG con índice MPF se utiliza la vista principal del original.
+        original.seek(0)
         original.load()
+        row['formato_pillow']=original.format
+        row['vistas']=getattr(original,'n_frames',1)
+        if row['tipo']=='image/jpeg':
+            if not isinstance(original,JpegImagePlugin.JpegImageFile) or original.format not in ('JPEG','MPO'):
+                raise ValueError(f'Codificación JPEG inesperada {original.format}')
+        elif original.format!='PNG':
+            raise ValueError(f'Codificación PNG inesperada {original.format}')
         corrected=ImageOps.exif_transpose(original)
         row['pixeles_codificados']=list(original.size)
         row['orientacion_exif']=int(original.getexif().get(274,1))
-        if list(corrected.size)!=row['pixeles'] or original.format!={'image/jpeg':'JPEG','image/png':'PNG'}[row['tipo']]:
-            raise ValueError(f'Tipo o tamaño divergente tras orientar {corrected.size}')
+        if list(corrected.size)!=row['pixeles']:
+            raise ValueError(f'Tamaño divergente tras orientar {corrected.size}')
         web=corrected.convert('RGB' if not corrected.has_transparency_data else 'RGBA')
         web.thumbnail((1600,1600),Image.Resampling.LANCZOS)
         webpath=OUT/'muestras'/(row['id']+'.webp')
