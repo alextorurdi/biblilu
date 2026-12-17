@@ -1,6 +1,6 @@
 {
   "fase": "RL-04",
-  "estado": "RL04e_pendiente_de_aprobacion_RL04f_preparacion_cartografica",
+  "estado": "RL04e_cerrada_RL04f_en_curso",
   "fecha": "2026-12-15",
   "base": [
     {
@@ -429,7 +429,7 @@
     {
       "id": "RL-04e",
       "nombre": "Selección individual de recursos gráficos",
-      "estado": "evaluacion_completa_pendiente_de_aprobacion",
+      "estado": "cerrada_definitivamente",
       "tareas": [
         "Evaluar todos los registros, sin cuota artificial; priorizar valor documental y didáctico, evitar decoración o duplicación.",
         "Identificar obra exacta, institución/autor, URL, licencia, resolución y atribución; no aprobar por miniatura o simple disponibilidad.",
@@ -472,25 +472,40 @@
           "bytes_webp": 12315172,
           "bytes_originales": 134037281
         },
-        "decisiones_pendientes": [
+        "decisiones_pendientes": [],
+        "fecha": "2026-12-17",
+        "custodia": {
+          "estado": "referencia_oficial_fuera_de_Git",
+          "ruta": "BIBLILU WEB/RL-04e-originales-v2.zip",
+          "bytes": 134092251,
+          "sha256": "e0138341c5710da74600485bccd43035be70a485edcd60c75b40b4e1de9088c2",
+          "sha256_indice": "71a7ace382ec39405048519d605cfeefb2f05722887dcbb1f96baa3798e16e4c",
+          "entradas": 38,
+          "originales": 36,
+          "antecedente": "La primera selección de 30 originales se conserva como antecedente. El ZIP de los maestros del relieve sigue regido por RL-04b.2."
+        },
+        "revision": 2,
+        "ampliacion": {
+          "path": "editorial/rl-lugares/cartografia/rl04e/hidrografia.json",
+          "sha": "d2eeefffbe425026a35bfc0363172d11c90d3e16"
+        },
+        "decisiones_aprobadas": [
           "RL-04e.1",
           "RL-04e.2",
           "RL-04e.3",
           "RL-04e.4"
         ],
-        "fecha": "2026-12-17",
-        "custodia": "Copia de trabajo de la revisión 2. Propuesta de adopción en RL-04e.4. Se conserva la versión previa.",
-        "revision": 2,
-        "ampliacion": {
-          "path": "editorial/rl-lugares/cartografia/rl04e/hidrografia.json",
-          "sha": "d2eeefffbe425026a35bfc0363172d11c90d3e16"
-        }
+        "acta": {
+          "path": "editorial/rl-lugares/rl04e-aprobacion.json",
+          "sha": "55d4bd570df4cef7e38eb7f493b2afaec5d2112e"
+        },
+        "temas_resueltos": 22
       }
     },
     {
       "id": "RL-04f",
       "nombre": "Consolidación, controles y entrega a RL-05/RL-06",
-      "estado": "base_cartografica_preparada_sin_integrar",
+      "estado": "consolidacion_en_curso",
       "tareas": [
         "Conciliar IDs, mapas, geometrías, rótulos, variantes, redirecciones y referencias; preservar Tribus y BES.",
         "Candidato de datos y recursos, inventario de cambios permitido; pruebas de navegador y generación reproducible en RL-06."
@@ -521,10 +536,13 @@
           "sha": "1254e7f0f3a4ad69e32526ac05e2ca9d49d2fc7c"
         },
         "pendiente": [
-          "Resolver las cuatro propuestas de RL-04e antes de consolidar el inventario gráfico.",
           "Componer los 26 mapas con fuentes acreditadas. Respetar los textos, Tribus, los contextos y la separación de capas.",
           "Entregar a RL-05 las referencias pendientes y a RL-06 los datos y las pruebas de integración."
-        ]
+        ],
+        "acta_grafica": {
+          "path": "editorial/rl-lugares/rl04e-aprobacion.json",
+          "sha": "55d4bd570df4cef7e38eb7f493b2afaec5d2112e"
+        }
       }
     }
   ],
@@ -645,7 +663,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.1",
         "representacion": "contexto",
@@ -655,7 +673,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -688,7 +712,7 @@
       "temas_graficos": [],
       "reservas": "Sin punto confirmado; preservar decisión cartográfica RL-04. No identificar Nimrod con Sargón o Naram-Sin. George: extracto indexado, ficha bibliográfica completa pendiente.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.1",
         "representacion": "contexto",
@@ -697,7 +721,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.c.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -730,7 +760,7 @@
       "temas_graficos": [],
       "reservas": "No distribuir los yacimientos del Ghor entre las cinco ciudades como equivalencias demostradas. RL-04 revisar marcador compartido Adma/Zeboim.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.2",
         "representacion": "contexto",
@@ -739,7 +769,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.2",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -794,7 +830,7 @@
       "temas_graficos": [],
       "reservas": "La identificación de la cueva concreta queda fuera de esta ficha. HALOT consultado solo mediante extracto indexado y cita heredada, verificación RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.1",
         "representacion": "sitio_probable",
@@ -810,7 +846,13 @@
         "estado": "aprobada",
         "presentacion_P5": "indicar_hipotesis"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -865,7 +907,7 @@
       "temas_graficos": [],
       "reservas": "No equiparar la nodriza anónima con Débora de forma categórica. Sin mapa propio; no confundir enlace a cartografía P5 con asociación.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.1",
         "representacion": "contexto",
@@ -875,7 +917,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -908,7 +956,7 @@
       "temas_graficos": [],
       "reservas": "Preservar lectura BES Gn 10:11; Gn 25:18: BES omite referencia asiria del MT, registrar cotejo futuro RL-05 sin añadir mención. Gn 10:22 es antropónimo. Revisar marcador Sem como región, no punto seguro de ciudad. No trasladar origen del Estado al tercer milenio. No tratar BDB hipótesis como etimología demostrada.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.1",
         "representacion": "region",
@@ -917,7 +965,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -950,7 +1004,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar distinción y candidatos en literatura geográfica especializada.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.1",
         "representacion": "contexto",
@@ -959,7 +1013,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -990,7 +1050,7 @@
       "temas_graficos": [],
       "reservas": "Jericke no documenta arqueología en Khirbet el-Jitte; no fijar coordenadas. RL-05 cotejar Abel y Gesenius originales.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.1",
         "representacion": "sin_mapa",
@@ -999,7 +1059,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.k.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1032,7 +1098,7 @@
       "temas_graficos": [],
       "reservas": "Mantener nombre Babel (BES) y relación Torre de Babel. No atribuir fundación a Marduk ni afirmar derivación histórica desde bālal. No añadir variante de buscador sin decisión; Babilonia se menciona como equivalente histórico. Referencias posteriores no son nuevas menciones BES.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.2",
         "representacion": "sitio",
@@ -1041,7 +1107,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "babel"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.c.2",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -1068,7 +1142,7 @@
       "temas_graficos": [],
       "reservas": "No afirmar que Agar nombró personalmente la fuente ni que Ismael nació junto a ella. Evitar identificación arqueológica del pozo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.1",
         "representacion": "sin_mapa",
@@ -1077,7 +1151,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1122,7 +1202,7 @@
       ],
       "reservas": "No identificar pozos del tell o de la ciudad moderna con Abraham, Agar o Isaac. Candidatos RL-04: pozo, sistema hidráulico, altar de cuatro cuernos; licencia y pies pendientes.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.2",
         "representacion": "sitio",
@@ -1131,7 +1211,15 @@
         "decision": "añadir contexto",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "beerseba"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.h.2",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -1164,7 +1252,7 @@
       "temas_graficos": [],
       "reservas": "Distinguir topónimo de los antropónimos homónimos; desarrollar etimología, si procede, en Zoar.",
       "prioridad": "verificar_remision",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.3",
         "representacion": "remision",
@@ -1173,7 +1261,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "remision",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1235,7 +1329,7 @@
       "temas_graficos": [],
       "reservas": "No inferir parto o sepultura dentro de la ciudad. Mantener título y variantes aprobados. Se retira provisionalmente la hipótesis Laḫmu de texto público, sin eliminar bibliografía heredada (Fitzmyer 1981 y Heider 1999) del expediente de RL-05; no verificada en fuente primaria. No incorporar población moderna variable. No confundir Belén de Judá con homónima de Jos 19:15. Ampliación aprobada el 2026-12-15. Urbanización fortificada y función económica según interpretación de Nigro; carácter agroganadero romano temprano es inferencia, no censo ni constatación arqueológica directa. La lectura y la función fiscal de la bula se cotejarán con el artículo íntegro en RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.2",
         "representacion": "ciudad",
@@ -1251,7 +1345,15 @@
         "estado": "aprobada",
         "presentacion_P5": "conservar_referencia"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "belen"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.g.2",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -1278,7 +1380,7 @@
       "temas_graficos": [],
       "reservas": "No adoptar Jebel Umm el-Bared como sitio confirmado.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.3",
         "representacion": "sin_mapa",
@@ -1287,7 +1389,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1340,7 +1448,7 @@
       "temas_graficos": [],
       "reservas": "Mantener inventario RL-02; en Gn 12:8 y 13:3 Betel es referencia al campamento situado entre Betel y Hai, no escenario urbano. Las referencias posteriores se cotejan definitivamente RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.2",
         "representacion": "sitio",
@@ -1349,7 +1457,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.2",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1407,7 +1521,7 @@
       ],
       "reservas": "RL-04 evaluar mapa y planta de Busayra, verificar licencias; RL-05 cotejar informe completo y homónimos.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.2",
         "representacion": "sitio",
@@ -1423,7 +1537,15 @@
         "estado": "aprobada",
         "presentacion_P5": "conservar_referencia"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "bosra"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.k.2",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -1461,7 +1583,7 @@
       "temas_graficos": [],
       "reservas": "No generalizar equivalencia a todos los lugares homónimos de libros posteriores.",
       "prioridad": "verificar_remision",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.4",
         "representacion": "remision",
@@ -1470,7 +1592,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "remision",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1503,7 +1631,7 @@
       "temas_graficos": [],
       "reservas": "No atribuir al nombre moderno valor probatorio de fundador. No resolver referente de gran ciudad Gn 10:12. Conservar mapa y denominación Cala.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.2",
         "representacion": "sitio",
@@ -1512,7 +1640,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "cala"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.d.2",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -1539,7 +1675,7 @@
       "temas_graficos": [],
       "reservas": "Conservar ficha e ID; no modificar texto BES ni añadir nota sin aprobación. Sin punto cartográfico. Thompson consultado mediante resumen de repertorio; grafía con conjunción se registra internamente como wekullānāh.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.3",
         "representacion": "sin_mapa",
@@ -1548,7 +1684,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.c.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1626,7 +1768,7 @@
       "temas_graficos": [],
       "reservas": "Registrar incidencia de Onomástico sobre inferencia desde maldición. Ficha tribal Cananeo conserva etimología discutida; revisar atribución a Astour en RL-05 (su tesis catalogada es Occidente). No crear un contorno político único en RL-04.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.3",
         "representacion": "region",
@@ -1635,7 +1777,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1668,7 +1816,7 @@
       "temas_graficos": [],
       "reservas": "Conservar ficha independiente, no fijar Harán o Naḫur como identidad; mapa contextual y retirar punto hipotético en RL-04 si necesario. Mantener enlaces Rebeca, Betuel, Nacor, Harán y Mesopotamia. No asumir identidad de Naḫur por nombre personal.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.3",
         "representacion": "contexto",
@@ -1677,7 +1825,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1710,7 +1864,7 @@
       "temas_graficos": [],
       "reservas": "No duplicar historia, arqueología, simbolismo o etimología de Macpela. Las candidatas no equivalen a enlaces nuevos aprobados.",
       "prioridad": "verificar_remision",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.3",
         "representacion": "remision",
@@ -1719,7 +1873,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "remision",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1746,7 +1906,7 @@
       "temas_graficos": [],
       "reservas": "No desarrollar la historia del reino de Kush como si perteneciera al referente de Gn 2:13. No crear mención L a partir de Gn 10:6–8.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.1",
         "representacion": "sin_mapa",
@@ -1755,7 +1915,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1796,7 +1962,7 @@
         "RL-03e.1a aprobada en versión ampliada; restantes tres fichas pendientes. Control de fuentes por proposición fina y acceso completo no concluido: no se considera validación bibliográfica definitiva."
       ],
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.e.1",
         "representacion": "ciudad",
@@ -1805,7 +1971,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "damasco"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.e.1",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -1838,7 +2012,7 @@
       "temas_graficos": [],
       "reservas": "Conservar ID, tipo y asociación guerra-3; señalar Dan/Laís como identificación habitual del referente de Gn 14, no certeza de paso histórico de Abram. No usar apelativo puerta de Abraham como evidencia. No introducir apelativo puerta de Abraham como prueba; conservar identificación probable para Gn 14, confirmada Dan/Laís histórica. No situar el ataque exactamente en Dan. El pasaje 30:6 es antropónimo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.e.2",
         "representacion": "sitio_probable",
@@ -1847,7 +2021,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "dan"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.e.2",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -1878,7 +2060,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 sin punto confirmado; RL-05 verificar cita heredada Gesenius antes de considerar hipótesis etimológica.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.3",
         "representacion": "sin_mapa",
@@ -1887,7 +2069,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.k.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1950,7 +2138,7 @@
       "temas_graficos": [],
       "reservas": "No equiparar pozo de José a cisterna excavada. Conservar mapa proyectado y bibliografía heredada. Identificación de posibles nombres egipcios discutida; omitida por escasez de evidencia.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.4",
         "representacion": "sitio",
@@ -1966,7 +2154,13 @@
         "estado": "aprobada",
         "presentacion_P5": "conservar_referencia"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -1993,7 +2187,7 @@
       "temas_graficos": [],
       "reservas": "Preservar lectura BES jardín en Edén al oriente. No resolver historicidad o cosmología como hecho. Gn 13:10 referencia contextual (jardín del Señor), evaluar tipo HOM en RL-05; no crear mención L. El desarrollo de hipótesis fluviales pormenorizadas corresponde al artículo Ríos del Edén.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.2",
         "representacion": "sin_mapa",
@@ -2002,7 +2196,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.2",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2048,7 +2248,7 @@
       ],
       "reservas": "RL-04 representar núcleo y expansión cronológica diferenciados, relieve de Sela y minería de Faynan como candidatos; RL-05 comprobar Gn 36:43, fuente original Bartlett y pasajes posteriores.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.4",
         "representacion": "region",
@@ -2057,7 +2257,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "edom"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.k.4",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -2120,7 +2328,7 @@
       "temas_graficos": [],
       "reservas": "No interpretar preservación como validación histórica. Para Éxodo: revisar cronología de Abraham/José/Éxodo (hipótesis no establecidas), alcance territorial, medidas del valle y formulaciones sobre irrigación, hicsos y teología. Mantener el HTML íntegro y no añadir transliteración nueva en este lote; integrar solo requisitos transversales autorizados.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.l.1",
         "representacion": "region",
@@ -2129,7 +2337,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "solo_control_tecnico",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.l.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2156,7 +2370,7 @@
       "temas_graficos": [],
       "reservas": "No convertir denominación local en ficha exclusiva de nombres divinos; futura coordinación con artículo de nombres de Dios. Sin geometría propia.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.4",
         "representacion": "sin_mapa",
@@ -2165,7 +2379,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2199,7 +2419,7 @@
       "temas_graficos": [],
       "reservas": "Cotejar referencia primaria de Elitzur y traducciones arameas en RL-05. No fijar coordenadas de Elat como identidad.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.5",
         "representacion": "contexto",
@@ -2208,7 +2428,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2246,7 +2472,7 @@
       "temas_graficos": [],
       "reservas": "Preservar ambos mapas sin frontera fija, asociación Sem contextual y no mención directa. Elam onomástico propone derivación hebrea relacionada con eternidad, no demostrada para topónimo; ficha Tribus coincide con etimología incierta y Elamtu. Registrar para futura revisión del Onomástico, sin editarlo. Quedorlaomer componentes no identidad; no deducir control permanente de todo Canaán ni fechar Gn 14 por Siwe-palar-huppak. No repetir incertidumbre en cuerpo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.4",
         "representacion": "region",
@@ -2255,7 +2481,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.c.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2288,7 +2520,7 @@
       "temas_graficos": [],
       "reservas": "Tipo aprobado referente_o_tipo_discutido (no asumir región por tipo heredado RL02); conservar asociación cartográfica como contexto, RL-04 retirar marcador Elasar (?) si representa punto no sustentado. Mantener hipótesis anatolias/Urartu en matriz académica cerrada, no como identificación principal. Astour referencia candidata, no consultada directamente. No alterar Arioc onomástico.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.5",
         "representacion": "contexto",
@@ -2297,7 +2529,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.c.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2337,7 +2575,7 @@
       ],
       "reservas": "Cades-Barnea probable continuidad geográfica, no equiparar todos los homónimos. No atribuir fortificaciones a Moisés ni a Quedorlaomer. RL-04 valorar oasis y fortificaciones como recursos contextualizados.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.6",
         "representacion": "contexto",
@@ -2346,7 +2584,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "en-mispat"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.h.6",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -2377,7 +2623,7 @@
       "temas_graficos": [],
       "reservas": "No fusionar con Enam ni crear coordenada. Verificar artículo de Adelman íntegro RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.5",
         "representacion": "sin_mapa",
@@ -2386,7 +2632,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2420,7 +2672,7 @@
       "temas_graficos": [],
       "reservas": "Dt 11:30 presenta variantes textuales y localización discutida; no afirmar identidad física con otros árboles. Conservar acceso cartográfico contextual RL-02.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.5",
         "representacion": "contexto",
@@ -2429,7 +2681,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2456,7 +2714,7 @@
       "temas_graficos": [],
       "reservas": "Primera ciudad mencionada en la secuencia narrativa, no primera ciudad histórica. Mantener separación entre ciudad y antropónimos; sin marcador ni mención Gn 4:18.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.3",
         "representacion": "sin_mapa",
@@ -2465,7 +2723,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2498,7 +2762,7 @@
       "temas_graficos": [],
       "reservas": "Conservar mapa de Erec. No incorporar cifras de población de Algaze sin cotejo exacto. No presentar origen único universal de la escritura. La asociación léxica de morada no establece una derivación.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.6",
         "representacion": "sitio",
@@ -2507,7 +2771,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "erec"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.c.6",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -2538,7 +2810,7 @@
       "temas_graficos": [],
       "reservas": "No inferir ubicación a partir del orden narrativo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.7",
         "representacion": "sin_mapa",
@@ -2547,7 +2819,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.7",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2585,7 +2863,7 @@
       "temas_graficos": [],
       "reservas": "Conservar mapas promesas y familia; distinguir cauce moderno esquemático de reconstrucción histórica. No inferir geografía del Edén ni fronteras políticas históricas a partir de Gn 15:18. Conservar artículo Ríos del Edén como relación heredada; no adjudicar identificación a Pisón/Gihón. Gn 31:21 y 36:37, término río: candidatos indirectos RL-05, no añadir L/R ahora. Cauce moderno distinto de paleocauces; mantener mapas.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.4",
         "representacion": "rio",
@@ -2594,7 +2872,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "eufrates"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.d.4",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -2656,7 +2942,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 revisar geometría regional, no punto único; RL-05 cotejar etimología y pasajes.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.2",
         "representacion": "region",
@@ -2666,7 +2952,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.2",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2699,7 +2991,7 @@
       "temas_graficos": [],
       "reservas": "La conservación literal de la introducción en RL-02 era estructural: se propone expresamente sustituir solo el superlativo no acreditado y explicitar el sujeto. No abordar historia contemporánea. Cotejar referencia etimológica RL-05. Ampliación romana propuesta el 2026-12-15: se han consultado directamente el catálogo RPC I, 4894, el pasaje de Josefo en traducción y los extractos editoriales de OCD y Saliou; la cronología de la destrucción asmonea se expresa de modo amplio. No deducir cifras de población ni que la moneda documente por sí sola el volumen comercial. La cronología individual de los puertos queda pendiente de cotejo en RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.8",
         "representacion": "ciudad",
@@ -2708,7 +3000,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.8",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2753,7 +3051,7 @@
       ],
       "reservas": "No identificar Abimelec de Gn 20 y 26 como una misma persona ni como título dinástico seguro. Koch y Finkelstein consultados mediante extractos; RL-05 cotejar íntegros. RL-04 evaluar tres marcadores. Candidato gráfico: hallazgo de asno con aparejos Tel Haror, claramente contextual.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.9",
         "representacion": "region",
@@ -2762,7 +3060,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "gerar"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.h.9",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -2789,7 +3095,7 @@
       "temas_graficos": [],
       "reservas": "No equiparar río del Edén con fuente de Jerusalén; conservar mención única y ausencia de mapa; estudio de propuestas hidrográficas para artículo Ríos del Edén.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.4",
         "representacion": "sin_mapa",
@@ -2798,7 +3104,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2831,7 +3143,7 @@
       "temas_graficos": [],
       "reservas": "Mantener tipología discutida e ID, menciones directas y referencia cruzada a Tidal. No adscribir a Tribus sin referente étnico establecido. RL-04 proponer retirar marcador Goim (?) y mantener mapa contextual como Elasar; sin cambios actuales. Sin Historia y arqueología autónoma ni Simbolismo. Cotejada ficha Tidal: no modificarla. Mantener el mapa heredado con reserva; proponer retirada del marcador Goim (?) en RL-04, no adscribir a Tribus.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.5",
         "representacion": "contexto",
@@ -2840,7 +3152,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2878,7 +3196,7 @@
       "temas_graficos": [],
       "reservas": "No equiparar destrucciones ni fijar fecha patriarcal mediante el sitio. Remitir hipótesis geológicas al contexto de Sidim y Sodoma. RL-04 valorar ilustración de Numayra solo con pie condicional.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.4",
         "representacion": "region",
@@ -2887,7 +3205,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -2951,7 +3275,7 @@
       ],
       "reservas": "RL-04 representar región de límites inciertos; RL-05 cotejar LXX y propuesta Geschem, referencias posteriores y bibliografía original.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.l.2",
         "representacion": "region",
@@ -2961,7 +3285,15 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "gosen"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.l.2",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -2988,7 +3320,7 @@
       "temas_graficos": [],
       "reservas": "No usar ausencia del Bronce Reciente como datación automática de Génesis ni equiparar ciudad excavada con episodio de Josué. Evaluar mapa contextual y marcador con reserva en RL-04.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.6",
         "representacion": "sin_mapa",
@@ -2997,7 +3329,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.f.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3030,7 +3368,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar candidato Tell Ham en publicación arqueológica primaria; no fijar coordenadas.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.3",
         "representacion": "contexto",
@@ -3039,7 +3377,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3092,7 +3436,7 @@
       "temas_graficos": [],
       "reservas": "No igualar Harán con ciudad de Nacor como hecho. Conservar cinco asociaciones cartográficas; evitar repetir geografía y culto en introducción y ubicación. Cotejado Onomástico Harán; conservar diferencia de grafía y no reabrir ficha personal.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.6",
         "representacion": "sitio",
@@ -3101,7 +3445,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3128,7 +3478,7 @@
       "temas_graficos": [],
       "reservas": "Mantener una ficha con dos contextos, no fusionar personajes ni declarar identidad territorial; productos según BES y fichas HOM; no convertir recursos en pruebas de localización.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.5",
         "representacion": "sin_mapa",
@@ -3137,7 +3487,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3170,7 +3526,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.5",
         "representacion": "contexto",
@@ -3179,7 +3535,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3249,7 +3611,7 @@
       ],
       "reservas": "No trasladar la importancia del Bronce Medio o del Hierro II a todas las épocas. No atribuir una función exacta a los sellos lmlk ni identificar edificios con personajes. Candidatos gráficos RL-04: muralla, tablilla CDLI P567407, sello lmlk con nombre Hebrón; licencia y pies pendientes.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.6",
         "representacion": "sitio",
@@ -3258,7 +3620,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "hebron"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.g.6",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -3291,7 +3661,7 @@
       "temas_graficos": [],
       "reservas": "Conservar título Hoba conforme BES, variante Hobá, ID y tipo discutido. No equiparar con Helbón como hecho; distinguir tradición de recepción y prueba de localización. Sin Historia y arqueología ni Simbolismo autónomos. No identificar Helbón como hecho ni inferir función estratégica de la etimología. Retirar marcador Hoba (?) en RL-04 si se aprueba; preservar mapa contextual. No reconstruir itinerario ni localizar ataque o rescate.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.e.3",
         "representacion": "contexto",
@@ -3300,7 +3670,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.e.3",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3338,7 +3714,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 distinguir curso seguro y vado desconocido; RL-05 cotejar hidrología y léxico.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.4",
         "representacion": "rio",
@@ -3347,7 +3723,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "jaboc"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.j.4",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -3387,7 +3771,7 @@
       ],
       "reservas": "RL-04: mapa hidrológico y fotografía bautismal, verificar licencia; RL-05: fuentes específicas de cauce y cotejo de pasajes.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.5",
         "representacion": "rio",
@@ -3396,7 +3780,16 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "jordan-cauce",
+          "jordan"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.j.5",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -3429,7 +3822,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.6",
         "representacion": "contexto",
@@ -3438,7 +3831,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3469,7 +3868,7 @@
       "temas_graficos": [],
       "reservas": "RL-05 cotejar formas aramea y hebrea; evitar duplicar retorno de región o de Objetos.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.6",
         "representacion": "sin_mapa",
@@ -3478,7 +3877,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3513,7 +3918,7 @@
       ],
       "reservas": "No afirmar identificación arqueológica de restos humanos ni que el nombre describa dos cámaras constatadas. Candidato gráfico RL-04: recinto tradicional; verificar licencia. No duplicar ficha de Cueva de Macpela.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.7",
         "representacion": "contexto",
@@ -3522,7 +3927,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "macpela"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.g.7",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -3586,7 +3999,7 @@
       ],
       "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.7",
         "representacion": "sitio_probable",
@@ -3602,7 +4015,15 @@
         "estado": "aprobada",
         "presentacion_P5": "indicar_hipotesis"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "mahanaim"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.j.7",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -3635,7 +4056,7 @@
       "temas_graficos": [],
       "reservas": "No afirmar que el campamento fuera santuario arbóreo ni identificar árbol conservado con árboles de Génesis. Gn 14:13 y 14:24 conservan prioridad antroponímica. RL-04 evaluar marcador heredado; no añadir coordenada autónoma.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.8",
         "representacion": "contexto",
@@ -3644,7 +4065,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.8",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3682,7 +4109,7 @@
       "temas_graficos": [],
       "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.7",
         "representacion": "masa_agua",
@@ -3691,7 +4118,16 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "mar-salado-orilla",
+          "mar-salado"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.i.7",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -3722,7 +4158,7 @@
       "temas_graficos": [],
       "reservas": "RL-05 cotejar Jobling 1981/1983, Abel y léxico original. RL-04 no fijar punto sin evaluación.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.5",
         "representacion": "sin_mapa",
@@ -3731,7 +4167,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.k.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3758,7 +4200,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 conservar ausencia de marcador propio; revisar contexto compartido con Sefar. RL-05 cotejar fuentes antiguas y obras citadas por Jericke; no equiparar Masa (persona) con Mesa (lugar).",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.m.1",
         "representacion": "sin_mapa",
@@ -3767,7 +4209,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.m.1",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3805,7 +4253,7 @@
       "temas_graficos": [],
       "reservas": "Conservar título BES y variante Aram-Naharaim, no crear ficha nueva. Distinguir mapa promesas (contexto amplio) y mapa familia (Alta Mesopotamia); revisar pertinencia de asociación directa RL-04. Dt 23:4 según numeración habitual española corresponde a 23:5 hebrea; cotejar RL-05. Sin apartado Simbolismo: no se justifica un simbolismo propio distinto de la historia familiar. Mantener variante y alcance de mapas.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.7",
         "representacion": "region",
@@ -3814,7 +4262,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.7",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3869,7 +4323,7 @@
       "temas_graficos": [],
       "reservas": "No presentar Siyar al-Ghanam como torre de Génesis; no deducir ubicación de la profecía ni adoptar hipótesis de Jerusalén como hecho.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.9",
         "representacion": "contexto",
@@ -3879,7 +4333,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.9",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3908,7 +4368,7 @@
       ],
       "reservas": "RL-04: candidato estela AO 5066, verificar licencia. RL-05: cotejar citas y glosa LXX; revisar homónimo en Onomástico cuando proceda.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.8",
         "representacion": "sin_mapa",
@@ -3917,7 +4377,15 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "moab"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.j.8",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -3951,7 +4419,7 @@
       "temas_graficos": [],
       "reservas": "No identificar cumbre ni fechar diluvio por historia de Urartu. Conservar mapa regional Ararat/Urartu; representación de tradiciones solo separada en RL-04. Stone acceso resumen; no afirmar capítulo completo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.6",
         "representacion": "region",
@@ -3960,7 +4428,13 @@
         "decision": "conservar_contexto_regional_sin_punto",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -3993,7 +4467,7 @@
       "temas_graficos": [],
       "reservas": "No atribuir restos del templo o del monte del Templo al sacrificio. No presentar distancias de tres días como prueba. El marcador heredado no delimita región.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.10",
         "representacion": "region",
@@ -4002,7 +4476,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.10",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4052,7 +4532,7 @@
       ],
       "reservas": "No aplicar límites nacionales modernos ni atribuir sistemas nabateos a Génesis. RL-04 evaluar representación regional; posibles gráficos de cisternas, terrazas y paisajes.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.10",
         "representacion": "region",
@@ -4061,7 +4541,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "neguev"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.h.10",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -4094,7 +4582,7 @@
       ],
       "reservas": "RL-04 evaluar mapa de cuenca con licencia; RL-05 cotejar pasajes, datos históricos y fuente etimológica original Noonan.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.l.3",
         "representacion": "rio",
@@ -4103,7 +4591,16 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "nilo-asuan",
+          "nilo-pozo"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.l.3",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -4136,7 +4633,7 @@
       "temas_graficos": [],
       "reservas": "BES fuente solo Génesis; referencias Jonás/Nahúm son externas al corpus y requieren comprobación textual específica RL-05 (no presentarlas como cotejadas BES). Conservar mapa; no asociar la monumentalidad del siglo VII con época de Nimrod. No introducir referencia a Gilgamesh antes del control RL-05; catálogo K.3375 identificado como candidato. No recuperar altura de 45 m; mantener nota R Rehobot-ir sin implementarla ni cambiar texto BES.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.8",
         "representacion": "sitio",
@@ -4145,7 +4642,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "ninive"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.d.8",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -4172,7 +4677,7 @@
       "temas_graficos": [],
       "reservas": "No convertir juego literario en negación o prueba de historicidad. Sin mapa ni altas.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.7",
         "representacion": "sin_mapa",
@@ -4181,7 +4686,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.7",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4238,7 +4749,7 @@
       ],
       "reservas": "RL-04 evaluar obelisco de Sesostris I y planta del recinto; RL-05 cotejar etimología jwnw en artículo íntegro y referencias proféticas.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.l.4",
         "representacion": "sitio",
@@ -4254,7 +4765,15 @@
         "estado": "aprobada",
         "presentacion_P5": "conservar_referencia"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "on-fotocromo"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.l.4",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -4309,7 +4828,7 @@
       "temas_graficos": [],
       "reservas": "Mantener enlaces internos Harán y Mesopotamia y bibliografía heredada. RL-04 valorar área regional sin fijar fronteras; no introducir punto. Younger p. 99 solo extracto indexado; verificar página/nota en RL-05. Sin apartado Simbolismo propio: contenido narrativo recogido en Hechos bíblicos. Página 99 y nota 266 de Younger leídas en extracción; captura fallida. No modificar la cartografía heredada ni confundir enlace a cartografía de revisión P5 con asociación de mapa. Control interno: el contexto arqueológico no identifica vestigios con la familia patriarcal; los datos genealógicos no permiten por sí solos fechar entidades políticas arameas ni delimitar un reino Padán-aram. Estas cautelas no se trasladan al texto público, conforme a instrucción expresa.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.9",
         "representacion": "region",
@@ -4319,7 +4838,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.9",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4346,7 +4871,7 @@
       "temas_graficos": [],
       "reservas": "La referencia heredada a David (1 S 25:1) se conserva como apoyo pendiente de cotejo de variantes textuales, no se elimina. No establecer límites exactos ni identificar todo Sinaí con Parán.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.11",
         "representacion": "sin_mapa",
@@ -4355,7 +4880,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.11",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4386,7 +4917,7 @@
       "temas_graficos": [],
       "reservas": "RL-05 cotejar LXX y Onomasticon originales; no confundir Hadar/Hadad final con Hadad hijo de Bedad. Variante Pai solo para índice/buscador en RL-06.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.6",
         "representacion": "sin_mapa",
@@ -4395,7 +4926,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.k.6",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4459,7 +4996,7 @@
       ],
       "reservas": "RL-04 diferenciar montículos hipotéticos; verificar licencia de imágenes de 2024. RL-05 cotejar artículo íntegro y Hutton; no considerar edificio identificado.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.9",
         "representacion": "sitio_probable",
@@ -4475,7 +5012,13 @@
         "estado": "aprobada",
         "presentacion_P5": "indicar_hipotesis"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.9",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4502,7 +5045,7 @@
       "temas_graficos": [],
       "reservas": "Reservar hipótesis específicas y paleocauces al artículo Ríos del Edén; mantener geometría nula.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.b.8",
         "representacion": "sin_mapa",
@@ -4511,7 +5054,13 @@
         "decision": "sin_representacion_cartografica_individual",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.b.8",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4566,7 +5115,7 @@
       "temas_graficos": [],
       "reservas": "No presentar Tell el-Beida como opción descartada: la ficha previa la recoge, pero no se ha verificado aquí esa atribución precisa. Mantener como alternativa interna pendiente RL-05. Bibliografía heredada de Elitzur (2004) y Leuchter (2013) conservada para cotejo.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.11",
         "representacion": "contexto",
@@ -4576,7 +5125,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.11",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4634,7 +5189,7 @@
       "temas_graficos": [],
       "reservas": "No crear segunda ficha histórica, ni geometría, ni sumar dos menciones ya asignadas a Hebrón.",
       "prioridad": "verificar_remision",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.12",
         "representacion": "remision",
@@ -4643,7 +5198,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "remision",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.12",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4701,7 +5262,7 @@
       ],
       "reservas": "RL-04 evaluar mapas diferenciados de Qantir y región, sin límites exactos; RL-05 cotejar transcripción egipcia y cronología.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.l.5",
         "representacion": "region",
@@ -4711,7 +5272,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.l.5",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4773,7 +5340,7 @@
       "temas_graficos": [],
       "reservas": "Bīr Abū Juheidim se conserva en expediente heredado, no como identificación respaldada en texto público hasta cotejo RL-05. RL-04 evaluar marcador Rehobot (pozo).",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.12",
         "representacion": "contexto",
@@ -4783,7 +5350,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.12",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4838,7 +5411,7 @@
       "temas_graficos": [],
       "reservas": "Jericke juzga débil la candidatura Ras er-Rihab y poco probable el escenario mesopotámico; no asignar igual fuerza a todas las propuestas ni coordenadas. RL-05 cotejar fuentes originales y naturaleza; RL-06 aplicar tipo solo si aprobado.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.7",
         "representacion": "contexto",
@@ -4848,7 +5421,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.k.7",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4875,7 +5454,7 @@
       "temas_graficos": [],
       "reservas": "Conservar decisión RL-01: nota no integrada aún; cotejar anclaje y numeración RL-05. Distinguir Rehobot Gn 26:22 y Rehobot junto al río Gn 36:37. Sin mapa. Sin Historia y arqueología autónoma ni Simbolismo; paralelo neoasirio en Ubicación. Conservar nota R proyectada, no enlace L. No crear marcador ni reemplazar ID. Control interno: el paralelo rēbīt ninua no resuelve definitivamente la sintaxis del pasaje.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.10",
         "representacion": "sin_mapa",
@@ -4884,7 +5463,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.10",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4911,7 +5496,7 @@
       "temas_graficos": [],
       "reservas": "Conservar tipología asentamiento por presentación narrativa, no como identificación arqueológica; corregir Gn 10:11 a Gn 10:12 en introducción. Sin mapa. Registrar alternativa Nínive para la gran ciudad como hipótesis si se verifica específicamente en RL-05. Sin mapa ni Historia y arqueología autónoma ni Simbolismo. Mantener tipo asentamiento por presentación bíblica; no atribuir tamaño histórico ni proximidad al cauce del Tigris. Alternativa Nínive como antecedente de gran ciudad no incluida; reserva RL-05. Las nuevas objeciones y etimología se someten a aprobación textual, no cambian certeza. Control interno: las hipótesis hidráulicas no identifican un asentamiento concreto; la semejanza gráfica con el sustantivo hebreo no establece la etimología.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.11",
         "representacion": "sin_mapa",
@@ -4920,7 +5505,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.d.11",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -4949,7 +5540,7 @@
       ],
       "reservas": "No crear ficha Jerusalén ajena al catálogo de Génesis ni fusionar Salem con Moria. RL-05 completar metadatos de Amarna y WiBiLex; RL-04 considerar pieza epigráfica únicamente tras identificación y licencia.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.13",
         "representacion": "sin_mapa",
@@ -4958,7 +5549,15 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "salem"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.g.13",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -4991,7 +5590,7 @@
       "temas_graficos": [],
       "reservas": "Mapa guerra-2 índice 3 rotulado Save Quiriataim (?) no demuestra localización de Save; bloquear nueva atribución geométrica hasta RL-04. El artículo 2026 solo disponible mediante extracto, pendiente cotejo.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.14",
         "representacion": "sin_mapa",
@@ -5000,7 +5599,13 @@
         "decision": "corregir",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.14",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5033,7 +5638,7 @@
       "temas_graficos": [],
       "reservas": "RL-04: revisar punto compartido erróneo de Save Gn 14:17; no modificar cartografía ahora. RL-05: fuentes y pasajes.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.10",
         "representacion": "contexto",
@@ -5042,7 +5647,13 @@
         "decision": "corregir",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.j.10",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5104,7 +5715,7 @@
       "temas_graficos": [],
       "reservas": "Verificar variante Vulgata abundantia y referencia de Reyburn y Fry en RL-05; no descartarla definitivamente. RL-04 evaluar marcador Seba.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.13",
         "representacion": "contexto",
@@ -5114,7 +5725,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.13",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5149,7 +5766,7 @@
       ],
       "reservas": "RL-04 revisar marcador Séfar? en sem, mantener incertidumbre; evaluar recurso de Arabia meridional solo como contexto. RL-05 cotejar informe completo Yule, candidato costero y variantes antiguas. No atribuir cronología himyarita a Joctán.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.m.2",
         "representacion": "contexto",
@@ -5158,7 +5775,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.m.2",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5203,7 +5826,7 @@
       ],
       "reservas": "RL-04 geometría regional, distinguir hipótesis oriental/occidental; RL-05 cotejar nombres egipcios y Amarna; ruta onomástica de Seir no localizada (404 en ruta consultada).",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.k.8",
         "representacion": "region",
@@ -5212,7 +5835,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "seir"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.k.8",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -5245,7 +5876,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 revisar marcador aproximado y preparar representación regional sin reconstrucción no probada. Vincular futura revisión de ficha Mar Salado y Materiales/Brea sin alterar esos contenidos.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.8",
         "representacion": "region",
@@ -5254,7 +5885,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.8",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5287,7 +5924,7 @@
       "temas_graficos": [],
       "reservas": "Conservar mapa cam y dos menciones; Gn 10:15 persona no nueva mención L. Mantener distinción entre cananeos y fenicios según contexto histórico. Sin Simbolismo autónomo: evitar repetir episodios de la región. No afirmar fundación por Sidón ni fecha urbana exacta. La asociación con pesca es hipótesis lingüística. Mantener diferenciación entre cananeos y fenicios; no extrapolar actividades tardías a Génesis.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.e.4",
         "representacion": "ciudad",
@@ -5296,7 +5933,13 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.e.4",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5334,7 +5977,7 @@
       "temas_graficos": [],
       "reservas": "Mantener mapa regional y ambos vínculos; RL-04 delimitar sin abarcar toda Mesopotamia. No equiparar Sinar con Sumer exclusivamente ni con Asiria. Hipótesis Clayden se presenta atribuida; artículo íntegro no accesible.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.7",
         "representacion": "region",
@@ -5343,7 +5986,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.c.7",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5396,7 +6045,7 @@
       "temas_graficos": [],
       "reservas": "No afirmar que Nablus actual coincide espacialmente con la ciudad antigua ni adjudicar edificios concretos a episodios narrativos. No duplicar enlaces a antropónimo. No añadir mención Gn 34 sin mención literal geográfica.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.f.7",
         "representacion": "sitio",
@@ -5405,7 +6054,15 @@
         "decision": "conservar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "siquem"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.f.7",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -5436,7 +6093,7 @@
       "temas_graficos": [],
       "reservas": "Cotejar publicación primaria de Palmer y grafías en RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.14",
         "representacion": "sin_mapa",
@@ -5445,7 +6102,13 @@
         "decision": "sin representación",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.14",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5490,7 +6153,7 @@
       ],
       "reservas": "RL-05 cotejar informes y crítica de identificaciones íntegros; fuente retractada solo como historia de investigación. No usar mapas como prueba de identidad. Candidatos gráficos RL-04: Bab edh-Dhra y Tall el-Hammam con pies explícitamente hipotéticos.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.9",
         "representacion": "region",
@@ -5499,7 +6162,16 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "sodoma-sur",
+          "sodoma-norte"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.i.9",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -5563,7 +6235,7 @@
       ],
       "reservas": "RL-04 revisar candidatos y licencia de inscripción de Balaam; no validar punto Deir Alla como seguro; RL-05 cotejar Kafafi y cronologías.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.j.11",
         "representacion": "contexto",
@@ -5573,7 +6245,15 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "sucot-jacob"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.j.11",
       "propuesta_RL04e": "RL-04e.1"
     },
@@ -5606,7 +6286,7 @@
       "temas_graficos": [],
       "reservas": "No identificar Sur con un puesto fortificado específico ni con el canal moderno. Cotejar fuente egipcia primaria en RL-05.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.h.15",
         "representacion": "region",
@@ -5615,7 +6295,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.h.15",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5648,7 +6334,7 @@
       "temas_graficos": [],
       "reservas": "Preservar decisión RL-01; no recrear segunda ficha. Mantener mapa familia; cotejar redirección y presentación de doble subtítulo en RL-06. Dan 10:4 apoyo, no mención Génesis. Sin Simbolismo autónomo: no atribuir simbolismo individual al río a partir de Edén o Daniel. Conservar artículo Ríos del Edén como relación heredada de ficha Tigris. Título Tigris, subtítulo histórico Hidekel, transliteración en campo separado, ID lugares/hidekel, variante Hidekel; antigua ficha lugares/tigris se excluye del índice en RL-06 y se verificará redirección. No modificar HTML ahora.",
       "prioridad": "alta",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.d.12",
         "representacion": "rio",
@@ -5657,7 +6343,15 @@
         "decision": "corregir",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "hidekel-cauce"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.d.12",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -5712,7 +6406,7 @@
       "temas_graficos": [],
       "reservas": "No trasladar historia arqueológica de Tel Batash a la Timnat de Génesis como hecho; no asignar punto propio. RL-04 decidir representación contextual.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.g.15",
         "representacion": "contexto",
@@ -5722,7 +6416,13 @@
         "estado": "aprobada",
         "presentacion_P5": "sustituir_punto_por_contexto"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.g.15",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5755,7 +6455,7 @@
       "temas_graficos": [],
       "reservas": "Conservar identificación probable y mapa del yacimiento; no introducir fecha de Abram ni fijar fecha de composición por calificativo. No afirmar que Ur fue puerto marítimo en todas las épocas. No confundir Harán personaje y ciudad.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.c.8",
         "representacion": "sitio_probable",
@@ -5764,7 +6464,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.2",
+        "decision": "con_imagen",
+        "recursos": [
+          "ur-de-los-caldeos"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.c.8",
       "propuesta_RL04e": "RL-04e.2"
     },
@@ -5797,7 +6505,7 @@
       "temas_graficos": [],
       "reservas": "RL-04 revisar marcador compartido Adma/Zeboim. Homónimos posteriores no se fusionan.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.10",
         "representacion": "contexto",
@@ -5806,7 +6514,13 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.3",
+        "decision": "sin_imagen_adicional",
+        "recursos": []
+      },
       "propuesta_RL04c": "RL-04c.i.10",
       "propuesta_RL04e": "RL-04e.3"
     },
@@ -5841,7 +6555,7 @@
       ],
       "reservas": "Cotejar directamente documentos de Babata y cronología de ocupación romana temprana RL-05. RL-04 candidatos: detalle Madaba, santuario e inscripción funeraria; verificar imagen, licencia, pie y anclaje.",
       "prioridad": "ordinaria",
-      "estado": "cartografia_aprobada_propuesta_grafica_pendiente",
+      "estado": "cartografia_y_seleccion_grafica_aprobadas",
       "decision_geometria": {
         "propuesta": "RL-04c.i.11",
         "representacion": "region",
@@ -5850,7 +6564,15 @@
         "decision": "reclasificar",
         "estado": "aprobada"
       },
-      "decision_grafica": null,
+      "decision_grafica": {
+        "estado": "aprobada",
+        "revision": 2,
+        "propuesta": "RL-04e.1",
+        "decision": "con_imagen",
+        "recursos": [
+          "zoar"
+        ]
+      },
       "propuesta_RL04c": "RL-04c.i.11",
       "propuesta_RL04e": "RL-04e.1"
     }
@@ -5861,7 +6583,7 @@
       "ficha": "lugares/beerseba",
       "tema": "Pozo, sistema hidráulico y altar de cuatro cuernos del tell",
       "origen": "reserva RL-03h.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5870,14 +6592,18 @@
       "recursos_propuestos": [
         "beerseba"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "beerseba"
+      ]
     },
     {
       "id": "RL04-GC-02",
       "ficha": "lugares/hebron",
       "tema": "Muralla, tablilla CDLI P567407 y sello lmlk",
       "origen": "reserva RL-03g.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5886,14 +6612,18 @@
       "recursos_propuestos": [
         "hebron"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "hebron"
+      ]
     },
     {
       "id": "RL04-GC-03",
       "ficha": "lugares/macpela",
       "tema": "Recinto tradicional de Macpela",
       "origen": "reserva RL-03g.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5902,14 +6632,18 @@
       "recursos_propuestos": [
         "macpela"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "macpela"
+      ]
     },
     {
       "id": "RL04-GC-04",
       "ficha": "lugares/en-mispat",
       "tema": "Oasis y fortificaciones de Cades-Barnea",
       "origen": "reserva RL-03h.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5918,14 +6652,18 @@
       "recursos_propuestos": [
         "en-mispat"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "en-mispat"
+      ]
     },
     {
       "id": "RL04-GC-05",
       "ficha": "lugares/gerar",
       "tema": "Hallazgo de asno con aparejos de Tel Haror",
       "origen": "reserva RL-03h.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5934,14 +6672,18 @@
       "recursos_propuestos": [
         "gerar"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "gerar"
+      ]
     },
     {
       "id": "RL04-GC-06",
       "ficha": "lugares/neguev",
       "tema": "Paisaje, cisternas y terrazas; contextualización cronológica",
       "origen": "reserva RL-03h.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5950,14 +6692,18 @@
       "recursos_propuestos": [
         "neguev"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "neguev"
+      ]
     },
     {
       "id": "RL04-GC-07",
       "ficha": "lugares/salem",
       "tema": "Pieza epigráfica pertinente, únicamente si se identifica y licencia",
       "origen": "reserva RL-03g.3",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5966,14 +6712,18 @@
       "recursos_propuestos": [
         "salem"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "salem"
+      ]
     },
     {
       "id": "RL04-GC-08",
       "ficha": "lugares/sodoma",
       "tema": "Bab edh-Dhra y Tall el-Hammam como hipótesis diferenciadas",
       "origen": "reserva RL-03i.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5983,14 +6733,19 @@
         "sodoma-sur",
         "sodoma-norte"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "sodoma-sur",
+        "sodoma-norte"
+      ]
     },
     {
       "id": "RL04-GC-09",
       "ficha": "lugares/zoar",
       "tema": "Detalle del mapa de Madaba, santuario e inscripción funeraria",
       "origen": "reserva RL-03i.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -5999,14 +6754,18 @@
       "recursos_propuestos": [
         "zoar"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "zoar"
+      ]
     },
     {
       "id": "RL04-GC-10",
       "ficha": "lugares/moab",
       "tema": "Estela de Mesa, AO 5066",
       "origen": "reserva RL-03j.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6015,14 +6774,18 @@
       "recursos_propuestos": [
         "moab"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "moab"
+      ]
     },
     {
       "id": "RL04-GC-11",
       "ficha": "lugares/jordan",
       "tema": "Mapa hidrográfico y fotografía de Al-Maghtas",
       "origen": "reserva RL-03j.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6032,14 +6795,19 @@
         "jordan-cauce",
         "jordan"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "jordan-cauce",
+        "jordan"
+      ]
     },
     {
       "id": "RL04-GC-12",
       "ficha": "lugares/mahanaim",
       "tema": "Bloques incisos y contexto de Tall adh-Dhahab occidental",
       "origen": "reserva RL-03j.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6048,28 +6816,34 @@
       "recursos_propuestos": [
         "mahanaim"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "mahanaim"
+      ]
     },
     {
       "id": "RL04-GC-13",
       "ficha": "lugares/peniel",
       "tema": "Contexto de Tall adh-Dhahab oriental; imágenes del estudio de 2024",
       "origen": "reserva RL-03j.2",
-      "estado": "propuesta_sin_recurso_propio",
+      "estado": "resuelto_sin_recurso_propio",
       "url": null,
       "licencia": null,
       "archivo": null,
       "anclaje": null,
       "propuesta": "RL-04e.3",
       "recursos_propuestos": [],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.3",
+      "recursos_aprobados": []
     },
     {
       "id": "RL04-GC-14",
       "ficha": "lugares/sucot-jacob",
       "tema": "Inscripción de Balaam de Tell Deir Alla; identificación hipotética",
       "origen": "reserva RL-03j.2",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6078,14 +6852,18 @@
       "recursos_propuestos": [
         "sucot-jacob"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "sucot-jacob"
+      ]
     },
     {
       "id": "RL04-GC-15",
       "ficha": "lugares/edom",
       "tema": "Relieve de Nabónido en Sela y minería de Faynan",
       "origen": "reserva RL-03k.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6094,14 +6872,18 @@
       "recursos_propuestos": [
         "edom"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "edom"
+      ]
     },
     {
       "id": "RL04-GC-16",
       "ficha": "lugares/seir",
       "tema": "Paisaje montañoso regional",
       "origen": "propuesta de recursos RL-03k.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6110,14 +6892,18 @@
       "recursos_propuestos": [
         "seir"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "seir"
+      ]
     },
     {
       "id": "RL04-GC-17",
       "ficha": "lugares/bosra",
       "tema": "Planta y fotografía arqueológica de Busayra",
       "origen": "reserva RL-03k.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6126,14 +6912,18 @@
       "recursos_propuestos": [
         "bosra"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "bosra"
+      ]
     },
     {
       "id": "RL04-GC-18",
       "ficha": "lugares/gosen",
       "tema": "Mapa histórico del delta oriental y Wadi Tumilat",
       "origen": "propuesta de recursos RL-03l.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6142,14 +6932,18 @@
       "recursos_propuestos": [
         "gosen"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "gosen"
+      ]
     },
     {
       "id": "RL04-GC-19",
       "ficha": "lugares/nilo",
       "tema": "Mapa de cuenca y nilómetro",
       "origen": "reserva y propuesta RL-03l.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6159,14 +6953,19 @@
         "nilo-asuan",
         "nilo-pozo"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "nilo-asuan",
+        "nilo-pozo"
+      ]
     },
     {
       "id": "RL04-GC-20",
       "ficha": "lugares/on",
       "tema": "Obelisco de Sesostris I y planta del recinto",
       "origen": "reserva RL-03l.1",
-      "estado": "propuesta_de_recurso",
+      "estado": "resuelto_con_recurso",
       "url": null,
       "licencia": null,
       "archivo": null,
@@ -6175,35 +6974,43 @@
       "recursos_propuestos": [
         "on-fotocromo"
       ],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.1",
+      "recursos_aprobados": [
+        "on-fotocromo"
+      ]
     },
     {
       "id": "RL04-GC-21",
       "ficha": "lugares/rameses",
       "tema": "Planta Qantir/Tell el-Dabʿa y antiguos brazos del delta",
       "origen": "propuesta de recursos RL-03l.1",
-      "estado": "propuesta_sin_recurso_propio",
+      "estado": "resuelto_sin_recurso_propio",
       "url": null,
       "licencia": null,
       "archivo": null,
       "anclaje": null,
       "propuesta": "RL-04e.3",
       "recursos_propuestos": [],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.3",
+      "recursos_aprobados": []
     },
     {
       "id": "RL04-GC-22",
       "ficha": "lugares/sefar",
       "tema": "Recurso regional de Arabia meridional, solo contexto",
       "origen": "reserva RL-03m.1",
-      "estado": "propuesta_sin_recurso_propio",
+      "estado": "resuelto_sin_recurso_propio",
       "url": null,
       "licencia": null,
       "archivo": null,
       "anclaje": null,
       "propuesta": "RL-04e.3",
       "recursos_propuestos": [],
-      "referencia": "rl04e-propuestas.json"
+      "referencia": "rl04e-propuestas.json",
+      "decision": "RL-04e.3",
+      "recursos_aprobados": []
     }
   ],
   "incidencias": [
@@ -6255,7 +7062,7 @@
     "publicacion": false
   },
   "limites": "Inventario documental y diseño de protocolo. No se han decodificado ni examinado visualmente las 26 imágenes, cotejado coordenadas, licencias externas, resolución nativa del relieve, ni realizado pruebas de navegador. Sin nuevos archivos gráficos ni cambios públicos. Las 22 sugerencias temáticas no son un cupo ni una selección definitiva; revisión de las 106 fichas puede ampliarlas, reducirlas o descartarlas.",
-  "siguiente": "Resolver la revisión 2 de RL-04e.1 a RL-04e.4 y continuar la consolidación RL-04f. Mantener el sitio sin cambios.",
+  "siguiente": "RL-04f. Consolidar las 106 fichas, la selección gráfica y los 26 mapas a partir de las decisiones aprobadas.",
   "publicacion": false,
   "aprobaciones": [
     {
@@ -6786,6 +7593,38 @@
       "fecha": "2026-12-16",
       "alcance": "Añadir «Leer un rótulo» con salida de 17 píxeles CSS, centrado y regreso a vista completa. Las láminas y los contextos conservan enlaces sin señal puntual. Unificar las dos líneas del brazo del Nilo solo en el selector.",
       "registro": "editorial/rl-lugares/rl04cd-aprobacion.json"
+    },
+    {
+      "id": "RL-04e.1",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "revision": 2,
+      "alcance": "Asignar 22 imágenes a 19 fichas de los temas iniciales. Se añaden las vistas del Jordán y del Nilo. Las dos hipótesis de Sodoma se presentan juntas.",
+      "registro": "editorial/rl-lugares/rl04e-aprobacion.json"
+    },
+    {
+      "id": "RL-04e.2",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "revision": 2,
+      "alcance": "Asignar 14 imágenes a 13 fichas adicionales. Se incorpora el paisaje del Mar Salado y se ilustran también Tigris, Jaboc y Éufrates.",
+      "registro": "editorial/rl-lugares/rl04e-aprobacion.json"
+    },
+    {
+      "id": "RL-04e.3",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "revision": 2,
+      "alcance": "Conservar 74 fichas sin imagen propia. Esta cifra incluye cuatro remisiones, Egipto y los tres temas de Peniel, Ramesés y Sefar.",
+      "registro": "editorial/rl-lugares/rl04e-aprobacion.json"
+    },
+    {
+      "id": "RL-04e.4",
+      "decision": "aprobada",
+      "fecha": "2026-12-17",
+      "revision": 2,
+      "alcance": "Aprobar los pies, textos alternativos, anclajes y créditos de la revisión 2. Adoptar el ZIP verificado con los 36 originales como copia de referencia fuera de Git.",
+      "registro": "editorial/rl-lugares/rl04e-aprobacion.json"
     }
   ],
   "cierre_RL04a": {
