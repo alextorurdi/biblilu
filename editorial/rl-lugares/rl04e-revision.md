@@ -1,27 +1,145 @@
 # Lugares de Génesis · Selección de imágenes
 
-**RL-04e · 17 de diciembre de 2026 · Pendiente de aprobación**
+**RL-04e · Revisión 2 · 17 de diciembre de 2026 · Pendiente de aprobación**
 
-De las 106 fichas, 29 recibirían ilustración. La única pareja corresponde a Sodoma. La comparación de sus dos emplazamientos se entiende mejor si el lector ve las dos imágenes juntas. Las otras 77 fichas conservan el tratamiento individual que se explica al final.
+La propuesta incorpora **seis paisajes** a las 30 imágenes anteriores. Las fichas del Tigris, el Jaboc y el Éufrates reciben su primera fotografía. En las del Jordán, el Mar Salado y el Nilo, las vistas naturales acompañan a las históricas o técnicas en párrafos distintos. En total, 36 imágenes ilustran 32 de las 106 fichas.
 
-Se revisaron 35 originales. La selección reúne 30 imágenes, con 5 identificadas por sus fuentes como de dominio público, 2 con CC0, 3 con CC BY y 20 con CC BY-SA. Se conserva la licencia de cada recurso. Las imágenes se pueden abrir a mayor tamaño pulsando sobre ellas.
+[Seis paisajes](#seis-paisajes) · [Temas iniciales](#temas-iniciales) · [Otras fichas](#otras-fichas) · [Alternativas examinadas](#alternativas-examinadas) · [Fichas sin imagen propia](#fichas-sin-imagen-propia) · [Archivos y controles](#archivos-y-controles)
 
 ## Decisiones para revisar
 
-| Código | Propuesta |
+| Código | Propuesta revisada |
 |---|---|
-| **RL-04e.1** | Asignar 20 imágenes a 19 de los temas previstos, incluida la pareja indivisible de Sodoma. |
-| **RL-04e.2** | Añadir una imagen a cada una de las otras diez fichas seleccionadas por su valor documental. |
-| **RL-04e.3** | Mantener 77 fichas sin imagen propia. Incluye las cuatro remisiones, Egipto y los tres temas iniciales de Peniel, Ramesés y Sefar. |
-| **RL-04e.4** | Usar los pies, textos alternativos y anclajes propuestos. Conservar los créditos y las licencias. Adoptar el ZIP verificado de los 30 originales como copia de referencia fuera de Git. |
+| **RL-04e.1** | Asignar 22 imágenes a 19 fichas de los temas iniciales. Se añaden las vistas del Jordán y del Nilo. Las dos hipótesis de Sodoma se presentan juntas. |
+| **RL-04e.2** | Asignar 14 imágenes a 13 fichas adicionales. Se incorpora el paisaje del Mar Salado y se ilustran también Tigris, Jaboc y Éufrates. |
+| **RL-04e.3** | Conservar 74 fichas sin imagen propia. Esta cifra incluye cuatro remisiones, Egipto y los tres temas de Peniel, Ramesés y Sefar. |
+| **RL-04e.4** | Aprobar los pies, textos alternativos, anclajes y créditos de la revisión 2. Adoptar el ZIP verificado con los 36 originales como copia de referencia fuera de Git. |
 
-En **Mahanaim** una sola vista muestra el valle del Jaboc y da contexto a Peniel. En **Sucot** se propone una transcripción parcial, identificada como tal. En **Salem** la carta ilustra la historia de Jerusalén y deja abierta su relación con Salem. En **Ramesés** se conserva la referencia al plano sin redistribuirlo.
+## Seis paisajes
 
-Las referencias al apartado indican dónde insertar la imagen, justo después del párrafo señalado. La posición se ha cotejado con el texto aprobado. Se mantiene la redacción de la ficha. Las fotografías de paisaje orientan al lector y las de edificios conmemorativos documentan tradiciones.
+Cada vista se propone después del párrafo indicado de «Ubicación e identificación». Las fotografías muestran un tramo concreto en la fecha de la toma. El mapa sitúa el conjunto de la cuenca. Se conservan las incertidumbres sobre los lugares de los relatos de Génesis.
 
-[Temas iniciales](#temas-iniciales) · [Diez incorporaciones](#diez-incorporaciones) · [Alternativas examinadas](#alternativas-examinadas) · [Fichas sin imagen propia](#fichas-sin-imagen-propia) · [Archivos y controles](#archivos-y-controles)
+| Ficha | Párrafo | Relación con la selección anterior |
+|---|---:|---|
+| [Jordán](#jordán) | 1 | El curso alto abre la ficha. Al-Maghtas se mantiene junto a la tradición bautismal. |
+| [Mar Salado](#mar-salado) | 1 | La orilla precede a la vista espacial de los estanques artificiales del sur, que sigue en el párrafo 5. |
+| [Nilo](#nilo) | 2 | El valle junto a Asuán complementa la explicación del nilómetro de Roda. |
+| [Tigris](#tigris) | 1 | El meandro muestra el tramo turco. Se conserva Hidekel como variante y como identificador interno. |
+| [Jaboc](#jaboc) | 1 | El valle se aprecia desde una perspectiva diferente a la de Mahanaim. Se evita identificar el vado de Jacob. |
+| [Éufrates](#éufrates) | 2 | La barca da escala al río en la llanura meridional de Irak. |
+
+Las seis copias de consulta ocupan 1 566 594 bytes en conjunto. La del Nilo se conserva a 819 × 614 px y la del Jaboc a 1034 × 1299 px. Pulsar sobre una imagen abre su copia local. Los créditos enlazan a la ficha de procedencia y a la licencia elegida.
+
+### Jordán
+
+<a href="cartografia/rl04e/muestras/jordan-cauce.webp"><img width="420" src="cartografia/rl04e/muestras/jordan-cauce.webp" alt="El río describe una curva entre una orilla de hierba y árboles que se inclinan sobre el agua."></a>
+
+**Paisaje fluvial** · Ubicación e identificación, párrafo 1
+
+El curso alto del Jordán al sur del puente de Sde Nehemia, antes de llegar al mar de Galilea. Marzo de 2012.
+
+*Distinguir el curso alto del tramo inferior. La segunda fotografía, en Historia y arqueología, presenta la tradición bautismal de Al-Maghtas.*
+
+שלמה רודד Pikiwiki Israel · [Original de 3264 × 2448 px](https://commons.wikimedia.org/wiki/File:119665_the_jordan_south_of_sde_nehemiah_PikiWiki_Israel.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1200 px.
+
+<a href="cartografia/rl04e/muestras/jordan.webp"><img width="420" src="cartografia/rl04e/muestras/jordan.webp" alt="Escalones de piedra entre restos de construcciones protegidas por cubiertas."></a>
+
+**Tradición** · Historia y arqueología, párrafo 4
+
+Restos de iglesias bizantinas en Al-Maghtas, en la orilla oriental del Jordán. La tradición cristiana relaciona este paraje con el bautismo de Jesús.
+
+*El mapa explica la red hidrográfica. La imagen añade el testimonio de un lugar de veneración posterior.*
+
+Alena Belova / Exhibo ( [exhibo.art](https://exhibo.art) ) · [Original de 5712 × 4284 px](https://commons.wikimedia.org/wiki/File:Al-Maghtas_-_Baptism_site.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1200 px.
+
+
+### Mar Salado
+
+<a href="cartografia/rl04e/muestras/mar-salado-orilla.webp"><img width="420" src="cartografia/rl04e/muestras/mar-salado-orilla.webp" alt="Una lengua de tierra oscura se curva sobre el agua azul, frente a una línea de montañas claras."></a>
+
+**Paisaje lacustre** · Ubicación e identificación, párrafo 1
+
+El mar Muerto visto desde la orilla en diciembre de 2007. Las montañas de la ribera opuesta se reflejan en la superficie del lago.
+
+*Presentar el lago a escala del paisaje. La vista orbital de 2024 permite explicar después los estanques artificiales. Las dos fotografías tienen encuadres distintos y no sirven para medir el retroceso de la orilla.*
+
+David Shankbone · [Original de 3264 × 2448 px](https://commons.wikimedia.org/wiki/File:Dead_Sea_by_David_Shankbone.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1200 px.
+
+<a href="cartografia/rl04e/muestras/mar-salado.webp"><img width="420" src="cartografia/rl04e/muestras/mar-salado.webp" alt="Franjas de agua verde y azul separadas por diques rectos entre montañas desérticas."></a>
+
+**Paisaje actual** · Ubicación e identificación, párrafo 5
+
+Estanques de evaporación en la cuenca meridional del mar Muerto, fotografiados desde la Estación Espacial Internacional el 26 de junio de 2024. Las divisiones rectilíneas son obras modernas.
+
+*Mostrar el cambio de la orilla y el uso industrial actual. Evitar que esta imagen sirva de reconstrucción para Sidim.*
+
+NASA Johnson, ISS071-E-235396 · [Original de 8256 × 5504 px](https://commons.wikimedia.org/wiki/File:Salt_evaporation_ponds_south_of_the_Dead_Sea_%28iss071e235396%29.jpg) · [Dominio público según la fuente](https://commons.wikimedia.org/wiki/File:Salt_evaporation_ponds_south_of_the_Dead_Sea_%28iss071e235396%29.jpg#Licensing) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1067 px.
+
+
+### Nilo
+
+<a href="cartografia/rl04e/muestras/nilo-asuan.webp"><img width="420" src="cartografia/rl04e/muestras/nilo-asuan.webp" alt="Islas cubiertas de árboles dividen el cauce frente a una ladera de arena y a la ciudad de Asuán."></a>
+
+**Paisaje fluvial** · Ubicación e identificación, párrafo 2
+
+El Nilo a su paso por Asuán, en el sur de Egipto. En primer plano se distingue la isla de Kitchener y, detrás, la de Elefantina.
+
+*El contraste entre las islas y la arena permite situar el valle en su entorno desértico. La copia conserva sus 819 × 614 píxeles. Limitarla al ancho del texto sin ampliarla.*
+
+Tbachner · [Original de 819 × 614 px](https://commons.wikimedia.org/wiki/File:Nile_aswan.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Tamaño nativo. Conversión a WebP, calidad 88, sin recorte. Copia de 819 × 614 px.
+
+<a href="cartografia/rl04e/muestras/nilo-pozo.webp"><img width="420" src="cartografia/rl04e/muestras/nilo-pozo.webp" alt="Escaleras que descienden alrededor de una columna hasta el agua del fondo de un pozo."></a>
+
+**Instrumento histórico** · Historia y arqueología, párrafo 2
+
+El nilómetro de la isla de Roda, en El Cairo. La altura del agua se leía en la columna central. Este ejemplo medieval ilustra una práctica mucho más antigua.
+
+*La vista muestra la escala, la columna y el nivel del agua. Para el curso y la cuenca del río se mantiene el recurso cartográfico.*
+
+David Stanley · [Original de 1024 × 768 px](https://commons.wikimedia.org/wiki/File:Nilometer_%288590204613%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Tamaño nativo. Conversión a WebP, calidad 88, sin recorte. Copia de 1024 × 768 px.
+
+
+### Tigris
+
+<a href="cartografia/rl04e/muestras/hidekel-cauce.webp"><img width="420" src="cartografia/rl04e/muestras/hidekel-cauce.webp" alt="El río rodea una elevación cubierta de hierba y forma una curva cerrada entre laderas rocosas."></a>
+
+**Paisaje fluvial** · Ubicación e identificación, párrafo 1
+
+Un meandro del Tigris en la provincia de Batman, en el sureste de Turquía, fotografiado en mayo de 2015.
+
+*La panorámica muestra la forma del cauce en el tramo turco. Se conserva el encuadre completo para que se vean los dos brazos de la curva. La ficha mantiene el título Tigris y la variante Hidekel.*
+
+Dûrzan cîrano · Magnolia677 (recorte y ajuste de luminosidad en Commons, 2016) · [Original de 4503 × 2320 px](https://commons.wikimedia.org/wiki/File:Tigris_2015.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 824 px.
+
+
+### Jaboc
+
+<a href="cartografia/rl04e/muestras/jaboc.webp"><img width="420" src="cartografia/rl04e/muestras/jaboc.webp" alt="Cauce estrecho con pequeños bancos de vegetación entre árboles y laderas cultivadas."></a>
+
+**Paisaje fluvial** · Ubicación e identificación, párrafo 1
+
+El Jaboc, hoy río Zarqa, en Jordania. La vegetación de sus riberas sigue el fondo del valle entre las laderas de Galaad. Octubre de 1993.
+
+*La toma vertical permite seguir el río por el valle. La vista de Mahanaim se dedica a los dos montículos de Tulul adh-Dhahab. Ninguna de las dos identifica el vado de Jacob.*
+
+Dr. Meierhofer · [Original de 1034 × 1299 px](https://commons.wikimedia.org/wiki/File:Jabbok.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Tamaño nativo. Conversión a WebP, calidad 88, sin recorte. Copia de 1034 × 1299 px.
+
+
+### Éufrates
+
+<a href="cartografia/rl04e/muestras/eufrates.webp"><img width="420" src="cartografia/rl04e/muestras/eufrates.webp" alt="Dos personas en una barca sobre un tramo ancho del río, entre orillas bajas y un horizonte llano."></a>
+
+**Paisaje fluvial** · Ubicación e identificación, párrafo 2
+
+Una barca de pesca en el Éufrates, en la llanura del sur de Irak. Diciembre de 2015.
+
+*El horizonte permite reconocer el relieve de la llanura meridional. La embarcación da escala al cauce y documenta un uso contemporáneo del río.*
+
+Aziz1005 · [Original de 5760 × 3840 px](https://commons.wikimedia.org/wiki/File:20151228-Euphrates_9283.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1067 px.
 
 ## Temas iniciales
+
+Estas 17 fichas completan el grupo de RL-04e.1 junto con Jordán y Nilo. Las dos fotografías de Sodoma se leen juntas con igual jerarquía. En Mahanaim se conserva la vista de los montículos junto al Jaboc. En Sucot se muestra una transcripción parcial. La carta de Salem ilustra la historia de Jerusalén y deja abierta su identificación con Salem.
 
 
 ### Beerseba
@@ -166,19 +284,6 @@ Estela de Mesa, rey de Moab, del siglo IX a. C. Los fragmentos de basalto hallad
 Tangopaso · [Original de 2112 × 2816 px](https://commons.wikimedia.org/wiki/File:Mesha_stele_%28Louvre,_AO_5066%29.jpg) · [Dominio público según la fuente](https://commons.wikimedia.org/wiki/File:Mesha_stele_%28Louvre,_AO_5066%29.jpg#Licensing) · Vista principal. Orientación EXIF aplicada. Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1200 × 1600 px. [Referencia 1](https://collections.louvre.fr/ark:/53355/cl010120339)
 
 
-### Jordán
-
-<a href="cartografia/rl04e/muestras/jordan.webp"><img width="420" src="cartografia/rl04e/muestras/jordan.webp" alt="Escalones de piedra entre restos de construcciones protegidas por cubiertas."></a>
-
-**Tradición** · Historia y arqueología, párrafo 4
-
-Restos de iglesias bizantinas en Al-Maghtas, en la orilla oriental del Jordán. La tradición cristiana relaciona este paraje con el bautismo de Jesús.
-
-*El mapa explica la red hidrográfica. La imagen añade el testimonio de un lugar de veneración posterior.*
-
-Alena Belova / Exhibo ( [exhibo.art](https://exhibo.art) ) · [Original de 5712 × 4284 px](https://commons.wikimedia.org/wiki/File:Al-Maghtas_-_Baptism_site.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1200 px.
-
-
 ### Mahanaim
 
 <a href="cartografia/rl04e/muestras/mahanaim.webp"><img width="420" src="cartografia/rl04e/muestras/mahanaim.webp" alt="Agua del Jaboc en primer plano y laderas cultivadas que se elevan sobre el valle."></a>
@@ -257,19 +362,6 @@ El delta del Nilo visto desde el espacio. La franja verde se abre hacia el Medit
 NASA · [Original de 1000 × 750 px](https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta,_Egypt.jpg) · [Dominio público según la fuente](https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta,_Egypt.jpg#Licensing) · Tamaño nativo. Conversión a WebP, calidad 88, sin recorte. Copia de 1000 × 750 px.
 
 
-### Nilo
-
-<a href="cartografia/rl04e/muestras/nilo-pozo.webp"><img width="420" src="cartografia/rl04e/muestras/nilo-pozo.webp" alt="Escaleras que descienden alrededor de una columna hasta el agua del fondo de un pozo."></a>
-
-**Instrumento histórico** · Historia y arqueología, párrafo 2
-
-El nilómetro de la isla de Roda, en El Cairo. La altura del agua se leía en la columna central. Este ejemplo medieval ilustra una práctica mucho más antigua.
-
-*La vista muestra la escala, la columna y el nivel del agua. Para el curso y la cuenca del río se mantiene el recurso cartográfico.*
-
-David Stanley · [Original de 1024 × 768 px](https://commons.wikimedia.org/wiki/File:Nilometer_%288590204613%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Tamaño nativo. Conversión a WebP, calidad 88, sin recorte. Copia de 1024 × 768 px.
-
-
 ### On
 
 <a href="cartografia/rl04e/muestras/on-fotocromo.webp"><img width="420" src="cartografia/rl04e/muestras/on-fotocromo.webp" alt="Obelisco con una columna de jeroglíficos entre árboles y personas que dan escala al monumento."></a>
@@ -282,7 +374,10 @@ El obelisco de Sesostris I en Heliópolis, hoy El-Matariya. Fotocromo histórico
 
 Photoglob Co., Library of Congress, LCCN 2017656956 · [Original de 5988 × 7592 px](https://commons.wikimedia.org/wiki/File:Heliopolis,_L%27obelisque_LCCN2017656956.jpg) · [Dominio público según la fuente](https://commons.wikimedia.org/wiki/File:Heliopolis,_L%27obelisque_LCCN2017656956.jpg#Licensing) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1262 × 1600 px. [Referencia 1](https://www.loc.gov/pictures/item/2017656956/)
 
-## Diez incorporaciones
+## Otras fichas
+
+Las nueve fichas siguientes completan el grupo de RL-04e.2 junto al Mar Salado, el Tigris, el Jaboc y el Éufrates.
+
 
 ### Babel
 
@@ -360,19 +455,6 @@ Restos de la plataforma del Templo Blanco de Uruk, la antigua Erec. La elevació
 *Presentar los restos conservados sin reconstruir el aspecto del templo.*
 
 tobeytravels · [Original de 1952 × 1158 px](https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 949 px.
-
-
-### Mar Salado
-
-<a href="cartografia/rl04e/muestras/mar-salado.webp"><img width="420" src="cartografia/rl04e/muestras/mar-salado.webp" alt="Franjas de agua verde y azul separadas por diques rectos entre montañas desérticas."></a>
-
-**Paisaje actual** · Ubicación e identificación, párrafo 5
-
-Estanques de evaporación en la cuenca meridional del mar Muerto, fotografiados desde la Estación Espacial Internacional el 26 de junio de 2024. Las divisiones rectilíneas son obras modernas.
-
-*Mostrar el cambio de la orilla y el uso industrial actual. Evitar que esta imagen sirva de reconstrucción para Sidim.*
-
-NASA Johnson, ISS071-E-235396 · [Original de 8256 × 5504 px](https://commons.wikimedia.org/wiki/File:Salt_evaporation_ponds_south_of_the_Dead_Sea_%28iss071e235396%29.jpg) · [Dominio público según la fuente](https://commons.wikimedia.org/wiki/File:Salt_evaporation_ponds_south_of_the_Dead_Sea_%28iss071e235396%29.jpg#Licensing) · Reducción proporcional. Conversión a WebP, calidad 88, sin recorte. Copia de 1600 × 1067 px.
 
 
 ### Nínive
@@ -459,7 +541,6 @@ Se cotejaron las tres vistas de On y las tres del nilómetro. El identificador d
 | Encina de More | Usar el contexto de Siquem y la nota del mapa. Evitar un árbol o santuario que aparente identificar el paraje. |
 | Enoc | Se desconoce el emplazamiento de la ciudad de Caín. Una ilustración urbana exigiría reconstruir su aspecto. |
 | Esec (pozo) | La vista regional se propone en Gerar. No hay un pozo identificado que se pueda individualizar aquí. |
-| Éufrates | El recorrido y su relación con el Tigris se leen mejor en la capa fluvial que en una sola vista de ribera. |
 | Galaad (región) | El nombre cambia de extensión según el pasaje. La orientación regional evita escoger un monte como referencia única. |
 | Gaza | Una panorámica contemporánea no explica la ciudad de época romana. Reservar la ilustración para un vestigio documentado de esa etapa. |
 | Gihón | Elegir un río actual daría por resuelta una identificación discutida entre varias tradiciones. |
@@ -471,7 +552,6 @@ Se cotejaron las tres vistas de On y las tres del nilómetro. El identificador d
 | Havila | Las referencias genealógicas y las del Edén no justifican reducir el nombre a un único paisaje de Arabia. |
 | Hazezon-tamar | Una imagen de En-gadi puede borrar la diferencia entre el oasis conocido y su identificación en Génesis. |
 | Hoba | Dejar abierto el final del recorrido al norte de Damasco. Un pueblo concreto introduciría precisión ficticia. |
-| Jaboc | Mantener la capa fluvial. La vista del río junto a los dos montículos se concentra en Mahanaim y no fija el vado. |
 | Lasa | Las fuentes termales de Calírroe ilustrarían una tradición de localización cuya correspondencia sigue en discusión. |
 | Lugar del pacto Jacob–Labán | La región de Galaad orienta el relato. Un majano moderno sugeriría que se conserva la señal del pacto. |
 | Mamre | Una vista de Rāmet al-Khalīl podría confundir la veneración posterior con el emplazamiento de las encinas. |
@@ -503,31 +583,32 @@ Se cotejaron las tres vistas de On y las tres del nilómetro. El identificador d
 | Sinar | El mapa muestra la llanura aluvial. Babel y Erec ilustran por separado dos etapas de sus ciudades. |
 | Sitna (pozo) | Los pozos se distinguen en el relato por sus nombres y circunstancias. Una toma del valle repetiría Gerar. |
 | Sur | El mapa diferencia el desierto de Sur y el camino hacia Egipto sin reconstruir el paso por una ruta moderna. |
-| Tigris | Se mantiene Tigris como título y Hidekel como variante. El trazado fluvial permite compararlo con el Éufrates sin duplicar imágenes. |
 | Timnat | La pluralidad de topónimos y propuestas aconseja no asociar la esquila de Judá a una ruina concreta. |
 | Zeboim | Las necrópolis de la región no identifican por sí solas a Zeboim. Evitar atribuirle una fotografía de otro asentamiento. |
 
 ## Archivos y controles
 
-El [expediente de las 106 fichas](rl04e-propuestas.json) conserva el autor, la obra, las fuentes, los tamaños, la versión, las huellas, la atribución, el texto alternativo y el anclaje de cada propuesta. Los nombres de las obras y los créditos se mantienen en el idioma de la fuente. Las copias WebP son locales, sin recortes añadidos y con un máximo de 1600 píxeles por lado. Cada copia conserva la licencia individual identificada junto a la imagen. Se indican los cambios realizados. El conjunto ocupa 10 748 578 bytes.
+Se han cotejado 41 originales. Las 36 imágenes propuestas incluyen 5 de dominio público según sus fuentes, 2 con CC0, 5 con CC BY y 24 con CC BY-SA. Se conserva la licencia individual de cada imagen. La edición previa del Tigris en Commons es de Magnolia677. Se mantiene la atribución solicitada por PikiWiki Israel para la vista del Jordán.
 
-Los archivos de Moab y Seir contienen varias vistas. Se muestra la principal. Las imágenes de Moab y Belén se orientaron según EXIF. Se verificaron los originales por longitud, huella SHA-1 de Commons y decodificación. Se calculó además SHA-256 de originales, copias y archivo de trabajo.
+La [selección anterior](https://github.com/alextorurdi/biblilu/blob/974baa394896681e64559e4d92613722512d8b0d/editorial/rl-lugares/rl04e-revision.md) se conserva como antecedente. El [cotejo incremental](https://github.com/alextorurdi/biblilu/actions/runs/50168486275) añade las [seis fuentes sugeridas](cartografia/rl04e/hidrografia.json). El [expediente de las 106 fichas](rl04e-propuestas.json) registra la autoría, la versión, las dimensiones y la huella de cada recurso. Cada pie se vincula al párrafo de la redacción aprobada mediante su propia huella.
 
-El ZIP de trabajo de RL-04e se guarda en BIBLILU WEB, separado de los maestros cartográficos. Contiene los 30 originales, un índice HTML de consulta local y la relación de huellas. Extraer todo antes de abrir el índice.
+Las copias de revisión ocupan 12 315 172 bytes. Se guardan en WebP, con un máximo de 1600 píxeles por lado, sin ampliación ni recortes añadidos. Los archivos de Moab y Seir contienen varias vistas. Se muestra la principal. Las imágenes de Moab y Belén se orientaron según EXIF.
 
-- Tamaño del ZIP de trabajo, 112 784 738 bytes.
-- SHA-256 del ZIP de trabajo, `1bccbae4dae2c27c0969f38941255fb913b61f44cc672cf21ebb0a016610af0d`.
+El ZIP de la revisión 2 incluye los 36 originales completos, un índice HTML de consulta local con accesos directos a los seis paisajes y una lista de huellas. Extraerlo entero antes de abrir el índice. La copia de trabajo anterior y los maestros cartográficos se conservan por separado.
 
-Para repetir los controles desde la raíz del proyecto con Python 3.12 y Pillow, ejecutar los tres primeros comandos. El cuarto genera una vista local con los WebP. La opción `--zip` del cuarto comando requiere que estén presentes los originales verificados en `build/rl04e/originales` y que la salida esté libre.
+- Tamaño del ZIP de trabajo, 134 092 251 bytes.
+- SHA-256 del ZIP de trabajo, `e0138341c5710da74600485bccd43035be70a485edcd60c75b40b4e1de9088c2`.
+
+Para repetir los controles desde la raíz del proyecto con Python 3.12 y Pillow, ejecutar los cuatro primeros comandos. El quinto genera una vista local de las copias WebP. Su opción `--zip` requiere los originales verificados en `build/rl04e/originales` y una ruta de salida libre.
 
 ```sh
 python scripts/audit_rl04c.py
 python scripts/audit_rl04d.py
 python scripts/audit_rl04e.py
-python scripts/gallery_rl04e.py
 python scripts/build_rl04f.py
+python scripts/gallery_rl04e.py
 ```
 
-[Acta de RL-04c y RL-04d](rl04cd-aprobacion.json) · [Datos del visor en preparación](cartografia/rl04f/fichas.json) · [Puntos propuestos en el visor conforme al acta](cartografia/rl04f/puntos.geojson)
+[Acta de RL-04c y RL-04d](rl04cd-aprobacion.json) · [Datos del visor en preparación](cartografia/rl04f/fichas.json) · [Puntos del visor conforme al acta](cartografia/rl04f/puntos.geojson)
 
 Las decisiones cartográficas ya están aprobadas. Quedan la aplicación del redibujo a 26 mapas y las pruebas de integración. Este expediente se mantiene separado de la web pública.

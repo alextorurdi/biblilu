@@ -2,7 +2,7 @@
   "fase": "RL-04e",
   "estado": "propuestas_pendientes_de_aprobacion",
   "fecha": "2026-12-17",
-  "base": "1404876ef10ea0d4de6db32bb8930fad89af94a2",
+  "base": "8172d5113877186d9904a016859f99940aebec16",
   "metodo": "RL-OPT-01",
   "publicacion": false,
   "control": {
@@ -10,55 +10,56 @@
     "temas_iniciales": 22,
     "temas_con_imagen": 19,
     "temas_sin_imagen": 3,
-    "ampliaciones": 10,
-    "originales_verificados": 35,
-    "fichas_ilustradas": 29,
-    "sin_imagen_propia": 77,
+    "ampliaciones": 13,
+    "originales_verificados": 41,
+    "fichas_ilustradas": 32,
+    "sin_imagen_propia": 74,
     "remisiones": 4,
     "egipto": 1,
-    "imagenes": 30,
+    "imagenes": 36,
     "archivos_en_reserva": 1,
     "alternativas_descartadas": 4,
     "licencias": {
+      "CC BY-SA 3.0": 10,
       "CC BY-SA 4.0": 12,
-      "CC BY-SA 3.0": 6,
+      "Public domain": 5,
       "CC0": 2,
       "CC BY-SA 2.0": 2,
-      "Public domain": 5,
+      "CC BY 3.0": 1,
+      "CC BY 2.5": 2,
       "CC BY 2.0": 1,
-      "CC BY 2.5": 1,
-      "CC BY 3.0": 1
+      "CC BY 4.0": 1
     },
-    "bytes_webp": 10748578,
-    "bytes_originales": 112739060
+    "bytes_webp": 12315172,
+    "bytes_originales": 134037281
   },
   "decisiones": [
     {
       "id": "RL-04e.1",
-      "alcance": "Asignar 20 imágenes a 19 de los temas previstos, incluida la pareja indivisible de Sodoma."
+      "alcance": "Asignar 22 imágenes a 19 fichas de los temas iniciales. Se añaden las vistas del Jordán y del Nilo. Las dos hipótesis de Sodoma se presentan juntas."
     },
     {
       "id": "RL-04e.2",
-      "alcance": "Añadir una imagen a cada una de las otras diez fichas seleccionadas por su valor documental."
+      "alcance": "Asignar 14 imágenes a 13 fichas adicionales. Se incorpora el paisaje del Mar Salado y se ilustran también Tigris, Jaboc y Éufrates."
     },
     {
       "id": "RL-04e.3",
-      "alcance": "Mantener 77 fichas sin imagen propia. Incluye las cuatro remisiones, Egipto y los tres temas iniciales de Peniel, Ramesés y Sefar."
+      "alcance": "Conservar 74 fichas sin imagen propia. Esta cifra incluye cuatro remisiones, Egipto y los tres temas de Peniel, Ramesés y Sefar."
     },
     {
       "id": "RL-04e.4",
-      "alcance": "Usar los pies, textos alternativos y anclajes propuestos. Conservar los créditos y las licencias. Adoptar el ZIP verificado de los 30 originales como copia de referencia fuera de Git."
+      "alcance": "Aprobar los pies, textos alternativos, anclajes y créditos de la revisión 2. Adoptar el ZIP verificado con los 36 originales como copia de referencia fuera de Git."
     }
   ],
   "archivo_originales": {
-    "nombre": "RL-04e-originales.zip",
+    "nombre": "RL-04e-originales-v2.zip",
     "ubicacion": "BIBLILU WEB",
     "estado": "copia_de_trabajo_de_la_seleccion_propuesta",
-    "entradas": 32,
-    "bytes": 112784738,
-    "sha256": "1bccbae4dae2c27c0969f38941255fb913b61f44cc672cf21ebb0a016610af0d",
-    "sha256_indice": "13f61adc857eb93db5e368c69919a95cb4387b22fb9d22963cfb06980907daed",
-    "instrucciones": "Extraer el archivo completo y abrir Indice.html. SHA256SUMS.txt contiene las huellas de los 30 originales. El archivo de fondos cartográficos de RL-04b.2 se conserva por separado."
+    "entradas": 38,
+    "bytes": 134092251,
+    "sha256": "e0138341c5710da74600485bccd43035be70a485edcd60c75b40b4e1de9088c2",
+    "sha256_indice": "71a7ace382ec39405048519d605cfeefb2f05722887dcbb1f96baa3798e16e4c",
+    "instrucciones": "Extraer el archivo completo y abrir Indice.html. Los seis accesos destacados llevan a los paisajes. SHA256SUMS.txt contiene las huellas de los 36 originales. Los maestros de RL-04b.2 se conservan por separado."
   },
   "alcance": "Propuestas independientes de la localización cartográfica. No alteran los textos, los mapas, la edición BES, las fichas públicas ni las decisiones editoriales de RL-04c/d. La decisión gráfica definitiva sigue abierta.",
   "politica": [
@@ -70,7 +71,7 @@
   ],
   "inventario": {
     "path": "editorial/rl-lugares/cartografia/rl04e/fuentes.json",
-    "sha": "b64b533ded18b6644b5a6a37c883f6e25ec1c69d"
+    "sha": "a926821213154e96d9c93d7029bc496bbe84b3a1"
   },
   "lotes": [
     {
@@ -139,6 +140,19 @@
       "zip_cotejo": "1223cba21b168d37ab124816b08bf4c6321eec637b65a74fbe205fff770364b2",
       "recuperados": [
         "nilo-escalera"
+      ],
+      "pendientes_en_ese_lote": []
+    },
+    {
+      "run": 50168486275,
+      "zip_cotejo": "56b98d1844b9766decc033ab1cbbf9a38344812a39a5a816464deac6e14c0608",
+      "recuperados": [
+        "jordan-cauce",
+        "mar-salado-orilla",
+        "nilo-asuan",
+        "hidekel-cauce",
+        "jaboc",
+        "eufrates"
       ],
       "pendientes_en_ese_lote": []
     }
@@ -1641,6 +1655,270 @@
       "cambios": "Tamaño nativo. Conversión a WebP, calidad 88, sin recorte.",
       "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
       "nota_de_credito": ""
+    },
+    {
+      "id": "jordan-cauce",
+      "archivo": "119665 the jordan south of sde nehemiah PikiWiki Israel.jpg",
+      "pagina_id": 154261103,
+      "fuente": "https://commons.wikimedia.org/wiki/File:119665_the_jordan_south_of_sde_nehemiah_PikiWiki_Israel.jpg",
+      "revision": "2024-10-25T04:25:17Z",
+      "pixeles": [
+        3264,
+        2448
+      ],
+      "bytes": 3412529,
+      "sha1": "dc5aaeec9519f701d46e5d1cd534fbe708f4ac31",
+      "sha256": "954ad28892ed0b8efed93551f3f41e132ce8660b6931c945c9cf19cd25ce1299",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY 2.5",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        3264,
+        2448
+      ],
+      "original": "jordan-cauce.jpg",
+      "copia": {
+        "nombre": "jordan-cauce.webp",
+        "bytes": 639752,
+        "pixeles": [
+          1600,
+          1200
+        ],
+        "sha256": "c0cf94b8b60c7629e676df92b96e8eb522cb60f5e388106f0745bc1bd80ba199"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/119665_the_jordan_south_of_sde_nehemiah_PikiWiki_Israel.jpg",
+      "lote": 50168486275,
+      "credito": "שלמה רודד Pikiwiki Israel",
+      "contraste": [],
+      "ficha": "lugares/jordan",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by/2.5/",
+      "cambios": "Reducción proporcional. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": "Se conserva la atribución solicitada por PikiWiki Israel."
+    },
+    {
+      "id": "mar-salado-orilla",
+      "archivo": "Dead Sea by David Shankbone.jpg",
+      "pagina_id": 3271017,
+      "fuente": "https://commons.wikimedia.org/wiki/File:Dead_Sea_by_David_Shankbone.jpg",
+      "revision": "2007-12-24T11:30:55Z",
+      "pixeles": [
+        3264,
+        2448
+      ],
+      "bytes": 7455807,
+      "sha1": "1c4eb7d3a4c6591279f9ebbb2d2ea3f8b5b6aa27",
+      "sha256": "e65c679a2a86370b738aafe95f5f65cc1f2a5e1773b96b6380313baeb48e54a4",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY-SA 3.0",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        3264,
+        2448
+      ],
+      "original": "mar-salado-orilla.jpg",
+      "copia": {
+        "nombre": "mar-salado-orilla.webp",
+        "bytes": 132956,
+        "pixeles": [
+          1600,
+          1200
+        ],
+        "sha256": "52d2b2e9b1a6bf3a2cc40ed8bed8544202ee9550e09fdf5ff0afad5289c1de91"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Dead_Sea_by_David_Shankbone.jpg",
+      "lote": 50168486275,
+      "credito": "David Shankbone",
+      "contraste": [],
+      "ficha": "lugares/mar-salado",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cambios": "Reducción proporcional. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": ""
+    },
+    {
+      "id": "nilo-asuan",
+      "archivo": "Nile aswan.jpg",
+      "pagina_id": 517429,
+      "fuente": "https://commons.wikimedia.org/wiki/File:Nile_aswan.jpg",
+      "revision": "2006-01-16T17:49:31Z",
+      "pixeles": [
+        819,
+        614
+      ],
+      "bytes": 45006,
+      "sha1": "52fd3b12173db32a4d8d6597ffcb9e7b829de6ab",
+      "sha256": "674bd196476b06e6df3fcb07ebe6656d97135ef0e501ca90e0acacdd03340eec",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY-SA 3.0",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        819,
+        614
+      ],
+      "original": "nilo-asuan.jpg",
+      "copia": {
+        "nombre": "nilo-asuan.webp",
+        "bytes": 44938,
+        "pixeles": [
+          819,
+          614
+        ],
+        "sha256": "2ec07c9374f85ec21f7742b04a6040251cbd4d247b4e98d5f9a6f87300475090"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nile_aswan.jpg",
+      "lote": 50168486275,
+      "credito": "Tbachner",
+      "contraste": [],
+      "ficha": "lugares/nilo",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cambios": "Tamaño nativo. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": "Tbachner figura como fotógrafo en la descripción. La fecha de carga no establece la fecha de toma."
+    },
+    {
+      "id": "hidekel-cauce",
+      "archivo": "Tigris 2015.jpg",
+      "pagina_id": 40412241,
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tigris_2015.jpg",
+      "revision": "2016-11-23T13:33:55Z",
+      "pixeles": [
+        4503,
+        2320
+      ],
+      "bytes": 8378440,
+      "sha1": "99b4781afa7202c94bedf6297c8222ba5262e387",
+      "sha256": "d86ed7db7bca46b4fb7b9399f98f4d49259ad623b31bdd3b2fc2a26017b0a73c",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY-SA 3.0",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        4503,
+        2320
+      ],
+      "original": "hidekel-cauce.jpg",
+      "copia": {
+        "nombre": "hidekel-cauce.webp",
+        "bytes": 315122,
+        "pixeles": [
+          1600,
+          824
+        ],
+        "sha256": "8d6b3aa411c8c221838cb1b60aa6a280ae785e6dad360ccb8ec4f900e6842b56"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tigris_2015.jpg",
+      "lote": 50168486275,
+      "credito": "Dûrzan cîrano · Magnolia677 (recorte y ajuste de luminosidad en Commons, 2016)",
+      "contraste": [],
+      "ficha": "lugares/hidekel",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cambios": "Reducción proporcional. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": "El archivo de origen es la revisión publicada el 23 de noviembre de 2016. La fotografía es de 2015."
+    },
+    {
+      "id": "jaboc",
+      "archivo": "Jabbok.jpg",
+      "pagina_id": 1547469,
+      "fuente": "https://commons.wikimedia.org/wiki/File:Jabbok.jpg",
+      "revision": "2007-01-09T23:32:36Z",
+      "pixeles": [
+        1034,
+        1299
+      ],
+      "bytes": 157554,
+      "sha1": "0ab1f9311e46ba438bfad96057910217e2d7d49d",
+      "sha256": "58833629707adc77053dc3511408808f236ae282c63f339ea0ac73d325a04bb0",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY-SA 3.0",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        1034,
+        1299
+      ],
+      "original": "jaboc.jpg",
+      "copia": {
+        "nombre": "jaboc.webp",
+        "bytes": 152910,
+        "pixeles": [
+          1034,
+          1299
+        ],
+        "sha256": "5ae7bbdee9a1412ac3bc119a59c78d7abbf9504db45611538fabd02e266c5e11"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Jabbok.jpg",
+      "lote": 50168486275,
+      "credito": "Dr. Meierhofer",
+      "contraste": [],
+      "ficha": "lugares/jaboc",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cambios": "Tamaño nativo. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": ""
+    },
+    {
+      "id": "eufrates",
+      "archivo": "20151228-Euphrates 9283.jpg",
+      "pagina_id": 48855922,
+      "fuente": "https://commons.wikimedia.org/wiki/File:20151228-Euphrates_9283.jpg",
+      "revision": "2016-05-18T02:13:06Z",
+      "pixeles": [
+        5760,
+        3840
+      ],
+      "bytes": 1848885,
+      "sha1": "4c0ca7b0d853b92e82fa537bffdcd42fc0b35a4d",
+      "sha256": "7f2b53de0e2c209e3d050335c7cca0b1eb900bb11d9c12c10d58382e64b96f2f",
+      "tipo": "image/jpeg",
+      "licencia": "CC BY 4.0",
+      "restricciones": "",
+      "vistas": 1,
+      "orientacion_exif": 1,
+      "pixeles_codificados": [
+        5760,
+        3840
+      ],
+      "original": "eufrates.jpg",
+      "copia": {
+        "nombre": "eufrates.webp",
+        "bytes": 280916,
+        "pixeles": [
+          1600,
+          1067
+        ],
+        "sha256": "0f90f74df4654e57f84c1b8e4de4230b08d1fd2a4621af2cedb4a632108d0915"
+      },
+      "formato": "JPEG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/20151228-Euphrates_9283.jpg",
+      "lote": 50168486275,
+      "credito": "Aziz1005",
+      "contraste": [],
+      "ficha": "lugares/eufrates",
+      "uso": "propuesto",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "cambios": "Reducción proporcional. Conversión a WebP, calidad 88, sin recorte.",
+      "condicion_copia": "Atribuir, enlazar la fuente y la licencia e indicar cambios. Mantener la licencia indicada en la copia.",
+      "nota_de_credito": ""
     }
   ],
   "registros": [
@@ -2456,9 +2734,9 @@
       "id": "lugares/eufrates",
       "titulo": "Éufrates",
       "destino": "lugares/eufrates",
-      "grupo": "RL-04e.3",
+      "grupo": "RL-04e.2",
       "temas": [],
-      "propuesta": "sin_imagen_adicional",
+      "propuesta": "con_imagen",
       "estado": "pendiente_de_aprobacion",
       "fuente_academica": {
         "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
@@ -2466,8 +2744,20 @@
         "estado": "cerrada_definitivamente",
         "id": "lugares/eufrates"
       },
-      "figuras": [],
-      "criterio": "El recorrido y su relación con el Tigris se leen mejor en la capa fluvial que en una sola vista de ribera."
+      "figuras": [
+        {
+          "recurso": "eufrates",
+          "clase": "Paisaje fluvial",
+          "pie": "Una barca de pesca en el Éufrates, en la llanura del sur de Irak. Diciembre de 2015.",
+          "alt": "Dos personas en una barca sobre un tramo ancho del río, entre orillas bajas y un horizonte llano.",
+          "criterio": "El horizonte permite reconocer el relieve de la llanura meridional. La embarcación da escala al cauce y documenta un uso contemporáneo del río.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 2,
+            "sha256": "12d2ff00cf5bb4439c1470cfe5108f3c24096928ca912da87a8a1430cd001dd8"
+          }
+        }
+      ]
     },
     {
       "id": "lugares/galaad",
@@ -2753,9 +3043,9 @@
       "id": "lugares/jaboc",
       "titulo": "Jaboc",
       "destino": "lugares/jaboc",
-      "grupo": "RL-04e.3",
+      "grupo": "RL-04e.2",
       "temas": [],
-      "propuesta": "sin_imagen_adicional",
+      "propuesta": "con_imagen",
       "estado": "pendiente_de_aprobacion",
       "fuente_academica": {
         "archivo": "editorial/rl-lugares/rl03j2-propuestas-integrales.json",
@@ -2763,8 +3053,20 @@
         "estado": "cerrada_definitivamente",
         "id": "lugares/jaboc"
       },
-      "figuras": [],
-      "criterio": "Mantener la capa fluvial. La vista del río junto a los dos montículos se concentra en Mahanaim y no fija el vado."
+      "figuras": [
+        {
+          "recurso": "jaboc",
+          "clase": "Paisaje fluvial",
+          "pie": "El Jaboc, hoy río Zarqa, en Jordania. La vegetación de sus riberas sigue el fondo del valle entre las laderas de Galaad. Octubre de 1993.",
+          "alt": "Cauce estrecho con pequeños bancos de vegetación entre árboles y laderas cultivadas.",
+          "criterio": "La toma vertical permite seguir el río por el valle. La vista de Mahanaim se dedica a los dos montículos de Tulul adh-Dhahab. Ninguna de las dos identifica el vado de Jacob.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 1,
+            "sha256": "366a6da2dee3b4f089b95f2b9a46b1e3df16c557e8633b7f69de3073e5a20990"
+          }
+        }
+      ]
     },
     {
       "id": "lugares/jordan",
@@ -2784,6 +3086,18 @@
       },
       "figuras": [
         {
+          "recurso": "jordan-cauce",
+          "clase": "Paisaje fluvial",
+          "pie": "El curso alto del Jordán al sur del puente de Sde Nehemia, antes de llegar al mar de Galilea. Marzo de 2012.",
+          "alt": "El río describe una curva entre una orilla de hierba y árboles que se inclinan sobre el agua.",
+          "criterio": "Distinguir el curso alto del tramo inferior. La segunda fotografía, en Historia y arqueología, presenta la tradición bautismal de Al-Maghtas.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 1,
+            "sha256": "7f77598fa43e7bb01437923dd863140690cea9947bcb4d21bcf2bb14fbe0ca6a"
+          }
+        },
+        {
           "recurso": "jordan",
           "clase": "Tradición",
           "pie": "Restos de iglesias bizantinas en Al-Maghtas, en la orilla oriental del Jordán. La tradición cristiana relaciona este paraje con el bautismo de Jesús.",
@@ -2795,7 +3109,8 @@
             "sha256": "b3be375e92e7865d0e6cbfdbb2bb47304cf0a9f9ec63c448b1812fc87c5d8712"
           }
         }
-      ]
+      ],
+      "composicion": "El paisaje de la cabecera y la tradición de Al-Maghtas se explican en apartados distintos."
     },
     {
       "id": "lugares/lasa",
@@ -2926,6 +3241,18 @@
       },
       "figuras": [
         {
+          "recurso": "mar-salado-orilla",
+          "clase": "Paisaje lacustre",
+          "pie": "El mar Muerto visto desde la orilla en diciembre de 2007. Las montañas de la ribera opuesta se reflejan en la superficie del lago.",
+          "alt": "Una lengua de tierra oscura se curva sobre el agua azul, frente a una línea de montañas claras.",
+          "criterio": "Presentar el lago a escala del paisaje. La vista orbital de 2024 permite explicar después los estanques artificiales. Las dos fotografías tienen encuadres distintos y no sirven para medir el retroceso de la orilla.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 1,
+            "sha256": "d883535f184bc98c4ffeb41379903a3557a403a8709682e6c0d1989a566eae98"
+          }
+        },
+        {
           "recurso": "mar-salado",
           "clase": "Paisaje actual",
           "pie": "Estanques de evaporación en la cuenca meridional del mar Muerto, fotografiados desde la Estación Espacial Internacional el 26 de junio de 2024. Las divisiones rectilíneas son obras modernas.",
@@ -2937,7 +3264,8 @@
             "sha256": "a9cef58c91c9e04402dcdd9be93f787fee31d54bb31a5056c50d34d8612aa3b5"
           }
         }
-      ]
+      ],
+      "composicion": "Abrir con la vista natural y reservar los estanques de evaporación para el párrafo sobre los cambios modernos."
     },
     {
       "id": "lugares/masreca",
@@ -3121,6 +3449,18 @@
       },
       "figuras": [
         {
+          "recurso": "nilo-asuan",
+          "clase": "Paisaje fluvial",
+          "pie": "El Nilo a su paso por Asuán, en el sur de Egipto. En primer plano se distingue la isla de Kitchener y, detrás, la de Elefantina.",
+          "alt": "Islas cubiertas de árboles dividen el cauce frente a una ladera de arena y a la ciudad de Asuán.",
+          "criterio": "El contraste entre las islas y la arena permite situar el valle en su entorno desértico. La copia conserva sus 819 × 614 píxeles. Limitarla al ancho del texto sin ampliarla.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 2,
+            "sha256": "9e1c787a9dcf7c80e8a4b40d4b6a9318a0b4111645b6a484e7ccbe9d2ad51b95"
+          }
+        },
+        {
           "recurso": "nilo-pozo",
           "clase": "Instrumento histórico",
           "pie": "El nilómetro de la isla de Roda, en El Cairo. La altura del agua se leía en la columna central. Este ejemplo medieval ilustra una práctica mucho más antigua.",
@@ -3132,7 +3472,8 @@
             "sha256": "37b1ebe9a6dd3bbec4ec024bbdff70fd81326f7b817fec2b4ee9569e3b587c64"
           }
         }
-      ]
+      ],
+      "composicion": "La vista del valle abre la explicación geográfica. El nilómetro de la isla de Roda conserva su lugar junto a la medición de las crecidas."
     },
     {
       "id": "lugares/ninive",
@@ -3744,9 +4085,9 @@
       "id": "lugares/hidekel",
       "titulo": "Tigris",
       "destino": "lugares/hidekel",
-      "grupo": "RL-04e.3",
+      "grupo": "RL-04e.2",
       "temas": [],
-      "propuesta": "sin_imagen_adicional",
+      "propuesta": "con_imagen",
       "estado": "pendiente_de_aprobacion",
       "fuente_academica": {
         "archivo": "editorial/rl-lugares/rl03A-rl03d4-redacciones.json",
@@ -3754,8 +4095,20 @@
         "estado": "cerrada_definitivamente",
         "id": "lugares/hidekel"
       },
-      "figuras": [],
-      "criterio": "Se mantiene Tigris como título y Hidekel como variante. El trazado fluvial permite compararlo con el Éufrates sin duplicar imágenes."
+      "figuras": [
+        {
+          "recurso": "hidekel-cauce",
+          "clase": "Paisaje fluvial",
+          "pie": "Un meandro del Tigris en la provincia de Batman, en el sureste de Turquía, fotografiado en mayo de 2015.",
+          "alt": "El río rodea una elevación cubierta de hierba y forma una curva cerrada entre laderas rocosas.",
+          "criterio": "La panorámica muestra la forma del cauce en el tramo turco. Se conserva el encuadre completo para que se vean los dos brazos de la curva. La ficha mantiene el título Tigris y la variante Hidekel.",
+          "anclaje": {
+            "apartado": "Ubicación e identificación",
+            "despues_de_parrafo": 1,
+            "sha256": "eeb02df94c3156d622793db00e99e51b1d48472caa65543ef35c8f1f27dd0c0d"
+          }
+        }
+      ]
     },
     {
       "id": "lugares/timnat",
@@ -3851,5 +4204,57 @@
         }
       ]
     }
-  ]
+  ],
+  "revision": 2,
+  "ampliacion": {
+    "fuente": {
+      "path": "editorial/rl-lugares/cartografia/rl04e/hidrografia.json",
+      "sha": "d2eeefffbe425026a35bfc0363172d11c90d3e16"
+    },
+    "anterior": {
+      "commit": "974baa394896681e64559e4d92613722512d8b0d",
+      "expediente": "b3e0a5633e6f2ef29817f36f3caaee4a349ebd64",
+      "galeria": "47e2829a8cccaa4e2bbdf4ba9039f2717fd45826",
+      "zip": "1bccbae4dae2c27c0969f38941255fb913b61f44cc672cf21ebb0a016610af0d"
+    },
+    "alcance": "Seis vistas sugeridas por el usuario. Se mantienen los 30 recursos previos y sus anclajes. La propuesta revisada sigue pendiente de aprobación.",
+    "incorporaciones": [
+      {
+        "ficha": "lugares/jordan",
+        "recurso": "jordan-cauce",
+        "funcion": "complementaria_de_la_anterior",
+        "orden_en_ficha": 1
+      },
+      {
+        "ficha": "lugares/mar-salado",
+        "recurso": "mar-salado-orilla",
+        "funcion": "complementaria_de_la_anterior",
+        "orden_en_ficha": 1
+      },
+      {
+        "ficha": "lugares/nilo",
+        "recurso": "nilo-asuan",
+        "funcion": "complementaria_de_la_anterior",
+        "orden_en_ficha": 1
+      },
+      {
+        "ficha": "lugares/hidekel",
+        "recurso": "hidekel-cauce",
+        "funcion": "primera_imagen_propia",
+        "orden_en_ficha": 1
+      },
+      {
+        "ficha": "lugares/jaboc",
+        "recurso": "jaboc",
+        "funcion": "primera_imagen_propia",
+        "orden_en_ficha": 1
+      },
+      {
+        "ficha": "lugares/eufrates",
+        "recurso": "eufrates",
+        "funcion": "primera_imagen_propia",
+        "orden_en_ficha": 1
+      }
+    ]
+  }
 }

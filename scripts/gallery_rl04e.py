@@ -1,6 +1,6 @@
 """Índice de originales de RL-04e y previsualización independiente de la web.
 
-Con --zip se necesitan los 30 originales verificados en build/rl04e/originales.
+Con --zip se necesitan los 36 originales verificados en build/rl04e/originales.
 Sin parámetros se usa solo el material de revisión en Git.
 """
 import argparse
@@ -42,11 +42,18 @@ def gallery(rows,R,preview=False):
     small{font-size:.83rem;color:#425650}b{color:#835123;font:600 .78rem/1.5 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
     p{margin:.75rem 0}.note{font-size:.93rem;border-left:3px solid #b8c5bb;padding-left:.9rem}.p{max-width:75ch}code{overflow-wrap:anywhere;font-size:.81rem}summary{cursor:pointer}details{margin:.7rem 0}footer{margin:1rem 0}
     @media(max-width:730px){article{grid-template-columns:1fr;gap:.6rem}body{padding:1rem}img{max-height:52vh}}
+    .agua{border-left:3px solid #347a75;background:#e6eeea;padding:.85rem 1rem;margin-bottom:1.3rem}.agua nav{padding:.75rem 0 0}.agua strong{color:#174641}.agua a{background:#fff;border-color:#96aea4}
+    article:target{border-top:3px solid #347a75}#inicio{padding-bottom:.5rem}nav a:focus-visible{outline:2px solid #347a75}
     </style>
-    <header id="inicio"><b>BIBLILU · Génesis · RL-04e &nbsp; / &nbsp; 17 de diciembre de 2026</b><h1>Lugares en imágenes</h1>
-    <p class="p">Las 30 imágenes propuestas acompañan a 29 fichas. Para comparar las dos ubicaciones que se han sugerido para Sodoma, mira las dos vistas consecutivas. Cada pie explica qué permite reconocer la imagen.</p>
+    <header id="inicio"><b>BIBLILU · Génesis · RL-04e · Revisión 2 &nbsp; / &nbsp; 17 de diciembre de 2026</b><h1>Lugares en imágenes</h1>
+    <p class="p">Esta propuesta incluye 36 imágenes para 32 fichas. En el Jordán, el Mar Salado y el Nilo, la primera imagen muestra el paisaje y la segunda ilustra otro aspecto del texto. Las dos vistas de Sodoma presentan hipótesis distintas.</p>
     <p class="p">Pulsa sobre una imagen para ver su archivo original. Los archivos se conservan íntegros con nombres locales. Los enlaces de fuente y licencia requieren conexión. Esta selección está en revisión.</p></header>''']
-    out.append('<nav aria-label="Fichas">'+''.join(url(x['titulo'],'#'+x['id'][8:]) for x in rows if x['figuras'])+'</nav>')
+    names={x['id'][8:]:x['titulo'] for x in rows if x['figuras']}
+    water=('jordan','mar-salado','nilo','hidekel','jaboc','eufrates')
+    out.append('<section class="agua"><strong>Seis paisajes incorporados a la propuesta</strong><nav aria-label="Paisajes">'+
+               ''.join(url(names[k],'#'+k) for k in water)+'</nav></section>')
+    out.append('<b>Índice de fichas</b><nav aria-label="Fichas">'+
+               ''.join(url(label,'#'+key) for key,label in names.items())+'</nav>')
     lines=[]
     for x in rows:
         for j,fig in enumerate(x['figuras']):
@@ -88,7 +95,7 @@ def build(archive=False):
     (page/'Indice.html').write_bytes(gallery(rows,R,True)['Indice.html'])
     if archive:
         zfile=TEMP/expected['nombre']
-        if zfile.name!='RL-04e-originales.zip' or zfile.parent!=TEMP:
+        if zfile.name!='RL-04e-originales-v2.zip' or zfile.parent!=TEMP:
             raise ValueError(zfile)
         entries=[R[f['recurso']] for x in rows for f in x['figuras']]
         for r in entries:

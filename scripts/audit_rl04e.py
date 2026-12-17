@@ -18,6 +18,17 @@ from PIL import Image, ImageOps
 from gallery_rl04e import ROOT, RL, E, build, digest, gallery
 
 
+# Orden del primer recurso y del párrafo en las seis fichas revisadas.
+PAISAJES = {
+    'jordan': ('jordan-cauce', 1, 'jordan'),
+    'mar-salado': ('mar-salado-orilla', 1, 'mar-salado'),
+    'nilo': ('nilo-asuan', 2, 'nilo-pozo'),
+    'hidekel': ('hidekel-cauce', 1, None),
+    'jaboc': ('jaboc', 1, None),
+    'eufrates': ('eufrates', 2, None),
+}
+
+
 def check(ok, *msg):
     if not ok:
         raise ValueError(msg)
@@ -49,15 +60,40 @@ def validate(archive=None):
     stats = doc['control']
     check(doc['publicacion'] is False and protocol['publicacion'] is False, 'alcance')
     check(len(rows) == 106 and rows.keys() == master.keys(), 'fichas')
-    check(len(media) == 35 and media.keys() == source.keys(), 'fuentes')
-    check(len({r['sha256'] for r in media.values()}) == 35, 'duplicados')
+    check(len(media) == stats['originales_verificados'] == 41 and media.keys() == source.keys(), 'fuentes')
+    check(len({r['sha256'] for r in media.values()}) == len(media), 'duplicados')
     check(Counter(a['grupo'] for a in rows.values()) ==
-          {'RL-04e.1':19, 'RL-04e.2':10, 'RL-04e.3':77}, 'grupos')
+          {'RL-04e.1':19, 'RL-04e.2':13, 'RL-04e.3':74}, 'grupos')
+    check(sum(bool(x['figuras']) for x in rows.values()) == stats['fichas_ilustradas'] == 32
+          and stats['sin_imagen_propia'] == 74, 'recuento por ficha')
+    check(Counter(x['grupo'] for x in rows.values() for _ in x['figuras']) ==
+          {'RL-04e.1':22,'RL-04e.2':14}, 'recuento por imagen')
     check(set(unique(doc['decisiones'])) == {f'RL-04e.{j}' for j in range(1,5)}, 'decisiones')
     advancement = protocol['subfases'][4]['avance']
     check(advancement['control'] == stats, 'resumen')
-    for f in [doc['inventario'], advancement['propuestas'], advancement['lectura']]:
+    check(doc['revision'] == advancement['revision'] == 2 and
+          doc['ampliacion']['fuente'] == advancement['ampliacion'], 'revisión')
+    for f in [doc['inventario'], advancement['propuestas'], advancement['lectura'], advancement['ampliacion']]:
         check(git(ROOT/f['path']) == f['sha'], 'hash', f['path'])
+    water = unique(read(E/'hidrografia.json'))
+    check([k[0] for k in PAISAJES.values()] == list(water) ==
+          [a['recurso'] for a in doc['ampliacion']['incorporaciones']], 'lote de paisajes')
+    for slug,(key,number,second) in PAISAJES.items():
+        i = 'lugares/'+slug
+        h, item = water[key], media[key]
+        check(h['ficha'] == item['ficha'] == i and h['archivo'] == item['archivo']
+              and h['fuente'] == item['fuente'] and h['licencia'] == item['licencia']
+              and h['credito'] in item['credito'], key, 'procedencia del paisaje')
+        figures = rows[i]['figuras']
+        check([f['recurso'] for f in figures] == ([key,second] if second else [key]), i, 'orden')
+        ref = figures[0]['anclaje']
+        check(ref['apartado']=='Ubicación e identificación' and ref['despues_de_parrafo']==number,
+              i, 'posición del paisaje')
+        if second:
+            check(rows[i]['composicion'] and ref != figures[1]['anclaje'],i,'anclajes distintos')
+    check(media['nilo-asuan']['copia']['pixeles']==[819,614] and
+          media['jaboc']['copia']['pixeles']==[1034,1299] and
+          media['jaboc']['sha256']!=media['mahanaim']['sha256'], 'escala e independencia')
     topics = unique(protocol['candidatos_graficos'])
     check(len(topics) == 22 and {t['ficha'] for t in topics.values()} ==
           {i for i, x in rows.items() if x['temas']}, 'temas')
@@ -66,7 +102,7 @@ def validate(archive=None):
     runs = {e['run']:e['recuperados'] for e in doc['lotes']}
     check(Counter(k for ids in runs.values() for k in ids) == Counter(media.keys()), 'lotes')
     check(Counter(r['uso'] for r in media.values()) ==
-          {'propuesto':30,'descartado':4,'reserva':1}, 'selección')
+          {'propuesto':36,'descartado':4,'reserva':1}, 'selección')
     for sid, r in media.items():
         check(re.fullmatch(r'[a-z0-9-]+',sid) and r['archivo'] == source[sid]['archivo'] and
               r['ficha'] in rows and sid in runs[r['lote']], sid)
@@ -121,7 +157,7 @@ def validate(archive=None):
         if i=='lugares/sodoma':
             check([z['recurso'] for z in figs]==['sodoma-sur','sodoma-norte'] and
                   figs[0]['anclaje']==figs[1]['anclaje'] and row['composicion'],i)
-        else:
+        elif i[8:] not in PAISAJES:
             check(len(figs)==1,i)
         for f in figs:
             sid = f['recurso']
@@ -135,7 +171,7 @@ def validate(archive=None):
                   report.count('src="cartografia/rl04e/muestras/'+sid+'.webp"')==1,i,'galería')
             linked.append(sid)
     picked = {k:r for k,r in media.items() if r['uso']=='propuesto'}
-    check(len(linked)==30 and set(linked)==set(picked) and media['rameses']['uso']=='reserva','asignación')
+    check(len(linked)==stats['imagenes']==36 and set(linked)==set(picked) and media['rameses']['uso']=='reserva','asignación')
     check({p.name for p in (E/'muestras').iterdir()}=={k+'.webp' for k in linked},'copias huérfanas')
     check(Counter(picked[s]['licencia'] for s in linked) == stats['licencias'] and
           sum(r['copia']['bytes'] for r in picked.values()) == stats['bytes_webp'] and
@@ -146,7 +182,7 @@ def validate(archive=None):
     if archive:
         check(archive.stat().st_size==saved['bytes'] and digest(archive.read_bytes())==saved['sha256'],'ZIP')
         with ZipFile(archive) as z:
-            check(len(z.namelist()) == saved['entradas'] == 32 and not z.testzip(),'CRC')
+            check(len(z.namelist()) == saved['entradas'] == 38 and not z.testzip(),'CRC')
             for k, data in refs.items():
                 check(z.read(k)==data,k)
             for s,r in picked.items():
@@ -155,8 +191,8 @@ def validate(archive=None):
                 check(len(raw)==r['bytes'] and digest(raw)==r['sha256'] and hashlib.sha1(raw).hexdigest()==r['sha1'],path)
                 with z.open(path) as f, Image.open(f) as im:
                     check(r['pixeles']==list(ImageOps.exif_transpose(im).size),path)
-        print('ZIP completo, 30 originales, índice, CRC, SHA-1 y SHA-256 conformes')
-    print('RL-04e · 106 fichas, 22 temas, 35 fuentes, 30 anclajes en 29 fichas y 77 decisiones sin imagen propia')
+        print('ZIP completo, 36 originales, índice, CRC, SHA-1 y SHA-256 conformes')
+    print('RL-04e · 106 fichas, 22 temas, 41 fuentes, 36 anclajes en 32 fichas y 74 decisiones sin imagen propia')
 
 
 def browser():
@@ -170,7 +206,8 @@ def browser():
         page.on('pageerror',lambda e: errors.append(str(e)))
         page.on('requestfailed',lambda r: errors.append(r.url))
         page.goto(path.as_uri())
-        check(page.locator('article').count()==30 and page.locator('nav a').count()==29,'índice')
+        check(page.locator('article').count()==36 and page.locator('nav[aria-label="Fichas"] a').count()==32
+              and page.locator('.agua a').count()==6,'índice')
         check(page.evaluate('Array.from(document.querySelectorAll("nav a")).every(a=>document.querySelector(a.hash))'),'destinos')
         page.evaluate('''async () => {
             await Promise.all([...document.images].map(img => {
@@ -183,6 +220,18 @@ def browser():
             page.locator('details').evaluate_all("ds=>ds.forEach(d=>d.open=true)")
             check(page.evaluate('document.documentElement.scrollWidth') <= width,'desborde',width)
             page.locator('details').evaluate_all("ds=>ds.forEach(d=>d.open=false)")
+            for slug,(key,number,second) in PAISAJES.items():
+                page.locator(f'.agua a[href="#{slug}"]').click()
+                target = page.locator('article#'+slug)
+                check(page.url.endswith('#'+slug) and
+                      target.locator('img').get_attribute('src')=='muestras/'+key+'.webp'
+                      and target.locator('img').evaluate('(img)=>img.width<=img.naturalWidth'),
+                      width,slug,'acceso al paisaje')
+                if second:
+                    check(page.locator(f'article#{slug} + article img').get_attribute('src')==
+                          'muestras/'+second+'.webp', width,slug,'segunda imagen')
+                target.locator('a[href="#inicio"]').click()
+                check(page.url.endswith('#inicio'),width,slug,'vuelta')
             page.locator('nav a[href="#sodoma"]').click()
             check(page.url.endswith('#sodoma') and page.evaluate('''() => {
                 const views=[...document.querySelectorAll('article[id^="sodoma"] img')]
@@ -191,7 +240,7 @@ def browser():
             }'''),width,'imágenes')
             page.locator('#sodoma a[href="#inicio"]').click()
             check(page.url.endswith('#inicio') and not errors,width,errors)
-            print(width,'px · 30 imágenes, 29 destinos, pareja y vuelta al índice')
+            print(width,'px · 36 imágenes, 32 fichas, 6 paisajes, pareja de Sodoma y vuelta al índice')
         br.close()
 
 
