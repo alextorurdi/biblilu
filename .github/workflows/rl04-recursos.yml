@@ -27,9 +27,9 @@ jobs:
           python scripts/audit_rl04c.py
           python scripts/audit_rl04d.py
           python scripts/build_rl04f.py
-      - name: Revisar el lote con orientación EXIF
+      - name: Comparar otras dos tomas de cada monumento egipcio
         if: github.event_name == 'push'
-        run: python scripts/fetch_rl04e.py --only moab seir belen
+        run: python scripts/fetch_rl04e.py --only on-matson on-fotocromo nilo-escalera nilo-pozo
       - name: Consultar todas las fuentes por petición expresa
         if: github.event_name == 'workflow_dispatch'
         run: python scripts/fetch_rl04e.py
