@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/rl04-recursos.yml'
       - 'scripts/*rl04e*.py'
-      - 'scripts/build_rl04f.py'
+      - 'scripts/*rl04f*.py'
       - 'editorial/rl-lugares/rl04a4-*.json'
       - 'editorial/rl-lugares/rl04e-*'
       - 'editorial/rl-lugares/cartografia/rl04e/**'
@@ -38,6 +38,19 @@ jobs:
           python scripts/build_rl04f.py
       - name: Validar la galería local a 320, 390 y 1440 píxeles
         run: python scripts/audit_rl04e.py --browser
+      - name: Consolidar el candidato y generar el atlas autónomo
+        run: |
+          python scripts/consolidate_rl04f.py
+          python scripts/atlas_rl04f.py --out build/rl04f/atlas.html
+      - name: Probar el atlas sin conexión y revisar los 127 retornos
+        run: python scripts/check_rl04f.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RL-04f-lectura
+          path: build/rl04f/*.jpg
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Recuperar la selección solo por petición expresa
         if: github.event_name == 'workflow_dispatch' && inputs.consultar_fuentes
         run: |
