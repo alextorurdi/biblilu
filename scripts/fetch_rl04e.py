@@ -2,6 +2,7 @@
 
 Uso editorial. Guarda la descarga en build/rl04e, fuera del árbol publicado.
 """
+import argparse
 import hashlib
 from io import BytesIO
 import json
@@ -87,9 +88,11 @@ def download(row):
         raise ValueError('original divergente')
     with Image.open(BytesIO(data)) as original:
         original.load()
-        if list(original.size)!=row['pixeles'] or original.format not in ('JPEG','PNG'):
-            raise ValueError('tipo o tamaño')
         corrected=ImageOps.exif_transpose(original)
+        row['pixeles_codificados']=list(original.size)
+        row['orientacion_exif']=int(original.getexif().get(274,1))
+        if list(corrected.size)!=row['pixeles'] or original.format!={'image/jpeg':'JPEG','image/png':'PNG'}[row['tipo']]:
+            raise ValueError(f'Tipo o tamaño divergente tras orientar {corrected.size}')
         web=corrected.convert('RGB' if not corrected.has_transparency_data else 'RGBA')
         web.thumbnail((1600,1600),Image.Resampling.LANCZOS)
         webpath=OUT/'muestras'/(row['id']+'.webp')
@@ -102,9 +105,16 @@ def download(row):
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--only',nargs='+',help='Limitar el lote a estos identificadores')
+    only=parser.parse_args().only
     rows=json.loads((FOLDER/'fuentes.json').read_text(encoding="utf-8"))
     if not all(re.fullmatch('[a-z0-9-]+',r['id']) for r in rows) or len({r['id'] for r in rows})!=len(rows):
         raise ValueError("IDs inválidos")
+    if only:
+        rows=[r for r in rows if r['id'] in only]
+        if len(only)!=len(rows):
+            raise ValueError('IDs desconocidos o repetidos')
     for sub in ['muestras','originales']:
         (OUT/sub).mkdir(parents=True,exist_ok=True)
     for start in range(0,len(rows),5):
@@ -123,6 +133,8 @@ def main():
             print('RL04E '+json.dumps(r,ensure_ascii=False),flush=True)
     (OUT/'fuentes-cotejadas.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print("Cotejadas",len(rows),"Descargadas",sum('sha256' in r for r in rows))
+    if any('error' in r for r in rows):
+        raise SystemExit('Quedan recursos por comprobar')
 
 
 if __name__=='__main__':

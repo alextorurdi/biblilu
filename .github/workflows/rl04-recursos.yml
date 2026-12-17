@@ -26,9 +26,15 @@ jobs:
         run: |
           python scripts/audit_rl04c.py
           python scripts/audit_rl04d.py
-      - name: Consultar fuentes y verificar los originales
+          python scripts/build_rl04f.py
+      - name: Revisar el lote con orientación EXIF
+        if: github.event_name == 'push'
+        run: python scripts/fetch_rl04e.py --only moab seir belen
+      - name: Consultar todas las fuentes por petición expresa
+        if: github.event_name == 'workflow_dispatch'
         run: python scripts/fetch_rl04e.py
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           name: rl04e-cotejo
           path: build/rl04e/
