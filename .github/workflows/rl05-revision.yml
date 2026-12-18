@@ -1,0 +1,33 @@
+name: RL-05 · Menciones, referencias y navegación
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl05-revision.yml'
+      - 'scripts/audit_rl05.py'
+      - 'scripts/rl05_evidencia.py'
+      - 'editorial/rl-lugares/rl05/**'
+      - 'editorial/rl-lugares/rl05-revision.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cotejo:
+    if: github.ref == 'refs/heads/revision-lugares'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml==5.4.0
+      - name: Obtener la obra y la tabla de numeración fijadas por versión
+        run: |
+          curl -fsSL --retry 2 --max-time 40 https://raw.githubusercontent.com/openscriptures/morphhb/6a5db284c715c18b239422e57bb89684e6a19f00/wlc/Gen.xml -o "$RUNNER_TEMP/Gen.xml"
+          curl -fsSL --retry 2 --max-time 40 https://raw.githubusercontent.com/openbibleinfo/Bible-Passage-Reference-Parser/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js -o "$RUNNER_TEMP/en.js"
+      - name: Comprobar las huellas de las fuentes y reproducir las seis matrices
+        run: python scripts/audit_rl05.py --oshb "$RUNNER_TEMP/Gen.xml" --bcv "$RUNNER_TEMP/en.js"
+      - run: git diff --exit-code
