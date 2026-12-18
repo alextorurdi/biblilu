@@ -14,6 +14,19 @@ La propuesta contaría **387 parejas de ficha y versículo en 262 versículos**.
 | Fuentes | 25 expedientes, 893 unidades, 1.669 localizadores y 819 asignaciones bibliográficas |
 | Citas de apoyo | 237 de Génesis, 250 de otros libros y 2 de recepción extrabíblica |
 
+### Decisiones que se someten a aprobación
+
+| Propuesta | Decisión |
+|---|---|
+| RL-05.1 | Aplicar la nueva clasificación de menciones, incluidos los dos accesos contextuales de Egipto |
+| RL-05.2 | Dar prioridad al enlace de la cueva en cinco expresiones compartidas y mantener las dos series de retornos |
+| RL-05.3 | Adoptar las posiciones de los enlaces, la inserción de la nota 70 y la renumeración proyectada |
+| RL-05.4 | Aplicar el tratamiento de relaciones, reservas, homónimos y enlaces de artículos |
+| RL-05.5 | Ajustar Galaad y los nombres de Rehobot, conservar el pozo sin punto y precisar los localizadores bibliográficos |
+| RL-05.6 | Ajustar En-mispat, Jaboc y Gaza, completar las citas de apoyo y separar las variantes textuales |
+
+La aprobación permite consolidar estas decisiones en el candidato. El cierre bibliográfico y la publicación siguen siendo pasos posteriores.
+
 ## RL-05.1 · Menciones y homónimos
 
 Aplicar la [matriz de menciones](rl05/menciones.json). Cada registro incluye la referencia, la clase, la razón, las diferencias con la base y, cuando existe, el identificador de palabra hebrea. Una pareja cuenta una vez aunque se repita un término. Las referencias académicas y los intervalos desglosados se conservan aparte. La clasificación propuesta distingue los siguientes casos.
@@ -87,9 +100,9 @@ De las 82 asignaciones sin uso directo en las matrices, 76 corresponden a expedi
 
 ## RL-05.6 · Citas del cuerpo y comprobación de pasajes
 
-**Ampliación del 18 de diciembre.** Los controles de las cinco propuestas anteriores se conservan sobre la base de RL-04. Esta ampliación propone dos correcciones de contenido y completa el control de referencias. La suma de los cambios de redacción de RL-05.5 y RL-05.6 es de cuatro, todos pendientes. La cifra de 387 menciones permanece igual.
+**Ampliación del 18 de diciembre.** Los controles de las cinco propuestas anteriores se conservan sobre la base de RL-04. Esta ampliación propone tres correcciones de contenido y completa el control de referencias. La suma de los cambios de redacción de RL-05.5 y RL-05.6 es de cinco, todos pendientes. La cifra de 387 menciones permanece igual.
 
-### Dos correcciones para lectura
+### Tres correcciones para lectura
 
 **En-mispat, unidad 3.** Sustituir la frase que presenta Cades como origen del regreso. [Nm 13:3](https://biblehub.com/interlinear/numbers/13-3.htm) sitúa el envío en Parán y [Nm 13:26](https://biblehub.com/interlinear/numbers/13-26.htm) sitúa el regreso en Cades. La ficha de Parán ya mantiene este sentido.
 
@@ -98,6 +111,10 @@ De las 82 asignaciones sin uso directo en las matrices, 76 corresponden a expedi
 **Jaboc, unidad 3.** La cita agrupaba [la reclamación del rey amonita](https://biblehub.com/interlinear/judges/11-13.htm) y [la respuesta de Jefté](https://biblehub.com/interlinear/judges/11-22.htm) bajo un único hablante. Proponemos distinguir ambas voces.
 
 > El rey de los amonitas mencionó el Jaboc al reclamar el territorio, y Jefté volvió a citarlo en su respuesta (Jue 11:13–22).
+
+**Gaza, unidad 3.** [Am 1:6](https://biblehub.com/interlinear/amos/1-6.htm) habla de deportación y entrega a Edom. [Algunas traducciones](https://classic.net.bible.org/verse.php?book=Amo&chapter=1&verse=6) interpretan la entrega como venta. Para describir lo que afirma el pasaje proponemos la siguiente redacción. Se mantiene el desarrollo sobre Gaza en la época romana.
+
+> Amós denuncia que Gaza deportó a comunidades enteras para entregarlas a Edom (Am 1:6–8).
 
 ### Diferencias entre el cuerpo y los apoyos
 
@@ -118,12 +135,12 @@ Las tres ampliaciones en Génesis incorporan 41 parejas de apoyo. Para los dos c
 
 El [control reproducible de pasajes](rl05/cotejo-apoyos.json) recupera 249 entradas en una [transcripción de Reina-Valera 1909](https://github.com/iglesianazaret/biblia-reina-valera-1909-base-datos-sql/tree/d1fa3028898867483501e04a55b226fa76987bbe). Abarcan 1.620 versículos distintos de 40 libros. El programa solo lee los datos como texto y guarda las huellas de los pasajes. Para la entrada restante, la toma de Hebrón en 1 Mac 5:65, se consultaron la [Conferencia Episcopal Española](https://www.conferenciaepiscopal.es/biblia/1-macabeos/) y la [USCCB](https://bible.usccb.org/bible/1maccabees/5). Estas ediciones se utilizan exclusivamente para contraste externo a Génesis.
 
-De las 67 unidades que remitían a la página general de Bible Gateway, se priorizaron las 29 en las que todas las fuentes tenían indicios de acceso limitado en RL-03. El [cotejo individual](rl05/apoyos-prioritarios.tsv) documenta 115 comprobaciones en 105 versículos distintos. Las otras 38 quedan identificadas en el archivo de control. Las huellas del texto, por sí solas, no certifican las interpretaciones históricas o simbólicas.
+De las 67 unidades que remitían a la página general de Bible Gateway, se priorizaron las 29 en las que todas las fuentes tenían indicios de acceso limitado en RL-03. El [cotejo individual](rl05/apoyos-prioritarios.tsv) documenta 115 comprobaciones en 105 versículos distintos. El [segundo lote](rl05/apoyos-complementarios.tsv) recoge las otras 38. Entre ambos hay 224 comprobaciones en 189 versículos distintos, con BES como fuente exclusiva para los tres de Génesis. El cotejo cubre la función de la cita en las 67 unidades. Las huellas del texto, por sí solas, no certifican las interpretaciones históricas o simbólicas.
 
-En Jn 1:28, la [nota textual de NET](https://classic.net.bible.org/passage.php?passage=Joh+1%3A28) justifica conservar Betania frente a la variante Betábara. En [2 S 2:8](https://biblehub.com/interlinear/2_samuel/2-8.htm) se conserva Mahanaim y en [Dt 3:17](https://biblehub.com/interlinear/deuteronomy/3-17.htm) se distingue la denominación del Arabá. Para [1 R 17:1](https://classic.net.bible.org/verse.php/bible.php?book=1Ki&chapter=17) se documenta la lectura que relaciona a Elías con Tisbe. La cronología de Antipas se contrastó con el [Oxford Classical Dictionary](https://academic.oup.com/edited-volume/61673/chapter-abstract/548933893). Queda pendiente el apoyo histórico específico del transporte de mercancías por los vados en Jordán, unidad 13.
+En Jn 1:28, la [nota textual de NET](https://classic.net.bible.org/passage.php?passage=Joh+1%3A28) justifica conservar Betania frente a la variante Betábara. En [2 S 2:8](https://biblehub.com/interlinear/2_samuel/2-8.htm) se conserva Mahanaim y en [Dt 3:17](https://biblehub.com/interlinear/deuteronomy/3-17.htm) se distingue la denominación del Arabá. Para [1 R 17:1](https://classic.net.bible.org/verse.php/bible.php?book=1Ki&chapter=17) se documenta la lectura que relaciona a Elías con Tisbe. La cronología de Antipas se contrastó con el [Oxford Classical Dictionary](https://academic.oup.com/edited-volume/61673/chapter-abstract/548933893). En la unidad 13 del Jordán, Jue 3:28 y 12:5–6 documentan el uso estratégico de los vados. Para el comercio, incorporar a Meindert Dijkstra y Karel Vriezen, [*The Assyrian Province of Gilead and the “Myth of the Empty Land”*](https://api.pageplace.de/preview/DT0400.9780567655370_A23695882/preview-9780567655370_A23695882.pdf#page=42), en el análisis de las rutas comerciales por el Wadi ez-Zarqa y los vados próximos a Tall es-Sa’idiyeh y ed-Damiyeh. La relación concreta de cada mercado con el recorrido admite discusión.
 
 ## Reproducción del control
 
 El [flujo de revisión](../../.github/workflows/rl05-revision.yml) fija las tres entradas externas y verifica sus huellas antes de procesarlas. Los lemas y los identificadores proceden de [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/6a5db284c715c18b239422e57bb89684e6a19f00), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La selección de lemas, el cruce editorial y la equivalencia de 33 referencias de Gn 31–32 son propios del proyecto. El control de límites usa la tabla numérica predeterminada de [Bible Passage Reference Parser](https://github.com/openbibleinfo/Bible-Passage-Reference-Parser/blob/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js), sin ejecutar el programa externo.
 
-El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. El [control de apoyos](../../scripts/check_rl05_apoyos.py) comprueba por separado la séptima salida y los localizadores del lote prioritario. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado del 31 % es histórico. La fase sigue abierta.
+El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. El [control de apoyos](../../scripts/check_rl05_apoyos.py) comprueba por separado la séptima salida y los localizadores de ambos lotes. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado del 31 % es histórico. La fase sigue abierta.

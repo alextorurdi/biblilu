@@ -1,5 +1,5 @@
 {
-  "alcance": "Ningún texto de contraste sustituye a BES. Una huella verifica la recuperación del pasaje. El cotejo semántico prioritario consta en el TSV.",
+  "alcance": "Ningún texto de contraste sustituye a BES. Una huella verifica la recuperación del pasaje. El cotejo semántico de las unidades con URL genérica consta en los dos archivos TSV.",
   "ampliar_apoyos_de_Genesis": {
     "nilo": [
       "Gn 41:25",
@@ -39,13 +39,14 @@
     "padan-aram": ["Gn 24:10"],
     "rameses": ["Gn 47:1","Gn 47:2","Gn 47:3","Gn 47:4","Gn 47:5","Gn 47:6","Gn 47:27"]
   },
-  "apoyo_externo_adicional_de_control": [["lugares/en-mispat","Nm 13:3"],["lugares/jordan","Mt 3:1"],["lugares/jordan","Mt 3:2"],["lugares/jordan","Mt 3:6"],["lugares/moab","Dt 1:5"],["lugares/moab","Dt 29:1"]],
+  "apoyo_externo_adicional_de_control": [["lugares/bosra","Jer 48:24"],["lugares/en-mispat","Nm 13:3"],["lugares/jordan","Mt 3:1"],["lugares/jordan","Mt 3:2"],["lugares/jordan","Mt 3:6"],["lugares/moab","Dt 1:5"],["lugares/moab","Dt 29:1"]],
   "blob": "aa18dd14c402ed87e3854a354eb2eed364e423f6",
-  "control": {"extremos_con_nombre_de_libro": 754,"localizadores_de_control": 115,"pasajes_de_control_distintos": 105,"priorizadas": 29,"registros_fuera_de_Genesis": 250,"unidades_con_discrepancia": 7,"unidades_con_url_generica": 67,"versiculos_distintos_RV1909": 1620},
+  "control": {"complementarias": 38,"extremos_con_nombre_de_libro": 754,"localizadores_de_control": 224,"pasajes_de_control_distintos": 189,"priorizadas": 29,"registros_fuera_de_Genesis": 250,"unidades_con_discrepancia": 7,"unidades_con_url_generica": 67,"versiculos_distintos_RV1909": 1620},
   "estado": "propuesta_sin_integrar",
   "extremos_no_cubiertos": {"bosra-R5": ["Jer 48:24"],"egipto-R8": ["Gn 12:20","Gn 45:11","Is 30:1","Is 30:3","Jer 2:18","Éx 1:14","Éx 1:8"],"gihon-R5": ["Job 40:23"],"nilo-R2": ["Gn 41:32"],"nilo-R3": ["Gn 41:33","Gn 41:57"],"padan-aram-R6": ["Gn 24:10"],"rameses-R2": ["Gn 47:1","Gn 47:27","Gn 47:6"]},
   "fuente": "https://github.com/iglesianazaret/biblia-reina-valera-1909-base-datos-sql/blob/d1fa3028898867483501e04a55b226fa76987bbe/data.sql",
   "propuestas_de_redaccion": [
+    {"antes": "Los profetas mencionan Gaza entre las ciudades filisteas y denuncian, entre otras acciones, la deportación y venta de poblaciones (Am 1:6–8).","despues": "Amós denuncia que Gaza deportó a comunidades enteras para entregarlas a Edom (Am 1:6–8).","id": "lugares/gaza-R3"},
     {"antes": "Desde Cades los exploradores regresan al campamento con noticias de Canaán (Nm 13:26).","despues": "Los exploradores regresaron a Cades, en el desierto de Parán, y allí informaron a Moisés, a Aarón y a la comunidad sobre la tierra de Canaán (Nm 13:3,26).","id": "lugares/en-mispat-R3"},
     {"antes": "Jefté lo menciona al recordar la historia de la región (Jue 11:13,22).","despues": "El rey de los amonitas mencionó el Jaboc al reclamar el territorio, y Jefté volvió a citarlo en su respuesta (Jue 11:13–22).","id": "lugares/jaboc-R3"}
   ],
@@ -301,7 +302,7 @@
     {"cantidad": 1,"cita": "Is 15:5","ficha": "lugares/zoar","sha256": "9f47a9a917dd2809509964e8cb9264cbc4646a4fe3c972beab36d758c37d2a29","testigo": "RV 1909"},
     {"cantidad": 1,"cita": "Jer 48:34","ficha": "lugares/zoar","sha256": "f20427402b6c6b86111f2b4f72ae652ace77d36d9787fe3c12ca5d6ee37907c0","testigo": "RV 1909"}
   ],
-  "unidades_con_url_generica_fuera_de_la_seleccion": [
+  "unidades_del_segundo_lote": [
     "adma-R1",
     "adma-R3",
     "beerseba-R1",

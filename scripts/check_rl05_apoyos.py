@@ -126,6 +126,10 @@ def audit(path):
     with (DIR/'apoyos-prioritarios.tsv').open(encoding='utf-8') as f:
         choices=list(csv.DictReader(f,delimiter='\t'))
     check(len(choices)==len(priority) and {x['unidad'] for x in choices}==priority,'expedientes')
+    with (DIR/'apoyos-complementarios.tsv').open(encoding='utf-8') as f:
+        extra=list(csv.DictReader(f,delimiter='\t'))
+    check(len(extra)==38 and {x['unidad'] for x in extra}==candidates-priority,'complemento')
+    choices+=extra
     pending=set()
     counts=Counter()
     for row in choices:
@@ -134,11 +138,19 @@ def audit(path):
         check(row['observacion'] and row['criterio'],uid)
         for label in row['pasajes_de_control'].split('|'):
             b,c,v=parse_point(label)
-            check(data.get((b,c,v)),label)
+            if b==1:
+                check(verse(c,v) in bes,label)
+            else:
+                check(data.get((b,c,v)),label)
             counts[label]+=1
             if not any((code,c,v) in covered[i] for code,book in INDEX.items() if b==book):
                 pending.add((i,label))
+    check(pending=={('lugares/bosra','Jer 48:24'),('lugares/en-mispat','Nm 13:3'),
+          ('lugares/jordan','Mt 3:1'),('lugares/jordan','Mt 3:2'),('lugares/jordan','Mt 3:6'),
+          ('lugares/moab','Dt 1:5'),('lugares/moab','Dt 29:1')},pending)
     suggestions=[
+        ('gaza-R3','Los profetas mencionan Gaza entre las ciudades filisteas y denuncian, entre otras acciones, la deportación y venta de poblaciones (Am 1:6–8).',
+         'Amós denuncia que Gaza deportó a comunidades enteras para entregarlas a Edom (Am 1:6–8).'),
         ('en-mispat-R3','Desde Cades los exploradores regresan al campamento con noticias de Canaán (Nm 13:26).',
          'Los exploradores regresaron a Cades, en el desierto de Parán, y allí informaron a Moisés, a Aarón y a la comunidad sobre la tierra de Canaán (Nm 13:3,26).'),
         ('jaboc-R3','Jefté lo menciona al recordar la historia de la región (Jue 11:13,22).',
@@ -151,14 +163,14 @@ def audit(path):
     additions={k:[p for p in expand(v,bes) if ('Gen',*map(int,p[3:].split(':'))) not in covered['lugares/'+k]]
                for k,v in supplements.items()}
     return dict(estado='propuesta_sin_integrar',fuente=SOURCE,blob=FINGERPRINT,
-        alcance='Ningún texto de contraste sustituye a BES. Una huella verifica la recuperación del pasaje. El cotejo semántico prioritario consta en el TSV.',
+        alcance='Ningún texto de contraste sustituye a BES. Una huella verifica la recuperación del pasaje. El cotejo semántico de las unidades con URL genérica consta en los dos archivos TSV.',
         control=dict(registros_fuera_de_Genesis=len(non_gen),versiculos_distintos_RV1909=len(passages),
                      extremos_con_nombre_de_libro=total,unidades_con_discrepancia=len(gaps),
-                     unidades_con_url_generica=len(candidates),priorizadas=len(priority),
+                     unidades_con_url_generica=len(candidates),priorizadas=len(priority),complementarias=len(extra),
                      localizadores_de_control=sum(counts.values()),pasajes_de_control_distintos=len(counts)),
         referencias=non_gen,extremos_no_cubiertos={k:sorted(v) for k,v in gaps.items()},
         ampliar_apoyos_de_Genesis=additions,apoyo_externo_adicional_de_control=sorted(pending),
-        propuestas_de_redaccion=changes,unidades_con_url_generica_fuera_de_la_seleccion=sorted(candidates-priority))
+        propuestas_de_redaccion=changes,unidades_del_segundo_lote=sorted(candidates-priority))
 
 
 if __name__=='__main__':
