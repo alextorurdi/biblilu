@@ -85,8 +85,45 @@ Las [referencias de apoyo](rl05/referencias.json) se han desglosado en 2.012 par
 
 De las 82 asignaciones sin uso directo en las matrices, 76 corresponden a expedientes de método o preparación. Separar como bibliografía auxiliar las otras seis, en Bela, Cueva de Macpela, Quezib y Quiriat-arba. No presentar HALOT para Adulam ni Reyburn y Fry para los pozos como consultas íntegras. La aprobación de estas propuestas no certifica el resto de la bibliografía ni autoriza la publicación.
 
+## RL-05.6 · Citas del cuerpo y comprobación de pasajes
+
+**Ampliación del 18 de diciembre.** Los controles de las cinco propuestas anteriores se conservan sobre la base de RL-04. Esta ampliación propone dos correcciones de contenido y completa el control de referencias. La suma de los cambios de redacción de RL-05.5 y RL-05.6 es de cuatro, todos pendientes. La cifra de 387 menciones permanece igual.
+
+### Dos correcciones para lectura
+
+**En-mispat, unidad 3.** Sustituir la frase que presenta Cades como origen del regreso. [Nm 13:3](https://biblehub.com/interlinear/numbers/13-3.htm) sitúa el envío en Parán y [Nm 13:26](https://biblehub.com/interlinear/numbers/13-26.htm) sitúa el regreso en Cades. La ficha de Parán ya mantiene este sentido.
+
+> Los exploradores regresaron a Cades, en el desierto de Parán, y allí informaron a Moisés, a Aarón y a la comunidad sobre la tierra de Canaán (Nm 13:3,26).
+
+**Jaboc, unidad 3.** La cita agrupaba [la reclamación del rey amonita](https://biblehub.com/interlinear/judges/11-13.htm) y [la respuesta de Jefté](https://biblehub.com/interlinear/judges/11-22.htm) bajo un único hablante. Proponemos distinguir ambas voces.
+
+> El rey de los amonitas mencionó el Jaboc al reclamar el territorio, y Jefté volvió a citarlo en su respuesta (Jue 11:13–22).
+
+### Diferencias entre el cuerpo y los apoyos
+
+Se cotejaron 754 extremos de citas que indican expresamente libro, capítulo y versículo. La comprobación incluye el comienzo y el final de cada intervalo reconocido. No detecta todas las alusiones o referencias elípticas. Los siete párrafos señalados corresponden a seis fichas. Se propone completar cinco y conservar sin cambios la excepción de Egipto.
+
+| Ficha | Acción de apoyo propuesta | Motivo |
+|---|---|---|
+| Nilo | Ampliar a Gn 41:1–7,17–57 | Incluye interpretación, previsión y administración. No añade menciones del río |
+| Padán-aram | Añadir Gn 24:10 | Comparación con Aram-Naharaim, sin equiparación territorial |
+| Ramesés | Ampliar a Gn 47:1–6,11,27 | Contexto de Gosén y asentamiento de la familia |
+| Bosra | Añadir [Jer 48:24](https://biblehub.com/interlinear/jeremiah/48-24.htm) | Distingue la referencia moabita de la población edomita |
+| Gihón | Añadir [Job 40:23](https://biblehub.com/interlinear/job/40-23.htm) | Ejemplo de la [raíz verbal](https://biblehub.com/hebrew/1518.htm). El río del versículo es el Jordán |
+| Egipto | Documentar las diferencias de la unidad 8 para Éxodo | Mantener la excepción de RL-00 |
+
+Las tres ampliaciones en Génesis incorporan 41 parejas de apoyo. Para los dos cambios de lectura, ajustar los localizadores de En-mispat a Nm 13:3,26 y del Jaboc a Jue 11:13–22. En Jordán, ampliar el apoyo a Mt 3:1–17 para incluir la predicación de Juan. En Moab, complementar Dt 34 con [Dt 1:5](https://biblehub.com/interlinear/deuteronomy/1-5.htm) y [29:1](https://biblehub.com/interlinear/deuteronomy/29-1.htm) para el marco de los discursos y del pacto.
+
+### Alcance de las comprobaciones
+
+El [control reproducible de pasajes](rl05/cotejo-apoyos.json) recupera 249 entradas en una [transcripción de Reina-Valera 1909](https://github.com/iglesianazaret/biblia-reina-valera-1909-base-datos-sql/tree/d1fa3028898867483501e04a55b226fa76987bbe). Abarcan 1.620 versículos distintos de 40 libros. El programa solo lee los datos como texto y guarda las huellas de los pasajes. Para la entrada restante, la toma de Hebrón en 1 Mac 5:65, se consultaron la [Conferencia Episcopal Española](https://www.conferenciaepiscopal.es/biblia/1-macabeos/) y la [USCCB](https://bible.usccb.org/bible/1maccabees/5). Estas ediciones se utilizan exclusivamente para contraste externo a Génesis.
+
+De las 67 unidades que remitían a la página general de Bible Gateway, se priorizaron las 29 en las que todas las fuentes tenían indicios de acceso limitado en RL-03. El [cotejo individual](rl05/apoyos-prioritarios.tsv) documenta 115 comprobaciones en 105 versículos distintos. Las otras 38 quedan identificadas en el archivo de control. Las huellas del texto, por sí solas, no certifican las interpretaciones históricas o simbólicas.
+
+En Jn 1:28, la [nota textual de NET](https://classic.net.bible.org/passage.php?passage=Joh+1%3A28) justifica conservar Betania frente a la variante Betábara. En [2 S 2:8](https://biblehub.com/interlinear/2_samuel/2-8.htm) se conserva Mahanaim y en [Dt 3:17](https://biblehub.com/interlinear/deuteronomy/3-17.htm) se distingue la denominación del Arabá. Para [1 R 17:1](https://classic.net.bible.org/verse.php/bible.php?book=1Ki&chapter=17) se documenta la lectura que relaciona a Elías con Tisbe. La cronología de Antipas se contrastó con el [Oxford Classical Dictionary](https://academic.oup.com/edited-volume/61673/chapter-abstract/548933893). Queda pendiente el apoyo histórico específico del transporte de mercancías por los vados en Jordán, unidad 13.
+
 ## Reproducción del control
 
-El [flujo de revisión](../../.github/workflows/rl05-revision.yml) fija las dos entradas externas y verifica sus huellas antes de procesarlas. Los lemas y los identificadores proceden de [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/6a5db284c715c18b239422e57bb89684e6a19f00), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La selección de lemas, el cruce editorial y la equivalencia de 33 referencias de Gn 31–32 son propios del proyecto. El control de límites usa la tabla numérica predeterminada de [Bible Passage Reference Parser](https://github.com/openbibleinfo/Bible-Passage-Reference-Parser/blob/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js), sin ejecutar el programa externo.
+El [flujo de revisión](../../.github/workflows/rl05-revision.yml) fija las tres entradas externas y verifica sus huellas antes de procesarlas. Los lemas y los identificadores proceden de [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/6a5db284c715c18b239422e57bb89684e6a19f00), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La selección de lemas, el cruce editorial y la equivalencia de 33 referencias de Gn 31–32 son propios del proyecto. El control de límites usa la tabla numérica predeterminada de [Bible Passage Reference Parser](https://github.com/openbibleinfo/Bible-Passage-Reference-Parser/blob/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js), sin ejecutar el programa externo.
 
-El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado del 31 % es histórico. La fase sigue abierta.
+El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. El [control de apoyos](../../scripts/check_rl05_apoyos.py) comprueba por separado la séptima salida y los localizadores del lote prioritario. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado del 31 % es histórico. La fase sigue abierta.

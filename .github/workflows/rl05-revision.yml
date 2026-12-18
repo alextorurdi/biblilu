@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/rl05-revision.yml'
       - 'scripts/audit_rl05.py'
+      - 'scripts/check_rl05_apoyos.py'
       - 'scripts/rl05_evidencia.py'
       - 'editorial/rl-lugares/rl05/**'
       - 'editorial/rl-lugares/rl05-revision.md'
@@ -30,4 +31,8 @@ jobs:
           curl -fsSL --retry 2 --max-time 40 https://raw.githubusercontent.com/openbibleinfo/Bible-Passage-Reference-Parser/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js -o "$RUNNER_TEMP/en.js"
       - name: Comprobar las huellas de las fuentes y reproducir las seis matrices
         run: python scripts/audit_rl05.py --oshb "$RUNNER_TEMP/Gen.xml" --bcv "$RUNNER_TEMP/en.js"
+      - name: Verificar los apoyos posteriores a Génesis con un testigo independiente
+        run: |
+          curl -fsSL --retry 2 --max-time 40 https://raw.githubusercontent.com/iglesianazaret/biblia-reina-valera-1909-base-datos-sql/d1fa3028898867483501e04a55b226fa76987bbe/data.sql -o "$RUNNER_TEMP/rv1909.txt"
+          python scripts/check_rl05_apoyos.py --rv "$RUNNER_TEMP/rv1909.txt"
       - run: git diff --exit-code
