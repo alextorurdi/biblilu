@@ -1,5 +1,9 @@
 # RL-05 · Lugares de Génesis
 
+**20 de diciembre de 2026 · Aprobación editorial registrada.** El usuario aprobó RL-05.1–6 y las propuestas A y B de Acad. El [candidato aprobado](rl05/candidato-aprobado.json) reúne las 106 entradas, sus 387 menciones, las siete redacciones y la nota 70. Para la navegación, las relaciones y los apoyos rigen las matrices referenciadas en el candidato. Los estados de propuesta originales se conservan para reproducir los controles históricos. [Seguimiento bibliográfico](rl05/bibliografia.md). RL-05 sigue abierto, sin autorización de publicación.
+
+## Expediente sometido a aprobación el 18 de diciembre
+
 **18 de diciembre de 2026 · Propuestas para revisión editorial.** La base es el [cierre de RL-04](rl04f-aprobacion.json) de la rama `revision-lugares`, revisión `8ab90fbc59b0c0caf712e65ab47f7cd2f8fb8528`. Las fichas públicas, las escenas, los datos y el texto bíblico se mantienen intactos.
 
 La propuesta contaría **387 parejas de ficha y versículo en 262 versículos**. El índice anterior y la entrega cartográfica tienen 379 parejas cada uno, con cuatro diferencias de identidad. La incorporación de diez menciones de la cueva y la clasificación contextual de dos referencias a Egipto explican el aumento neto de ocho. Los resultados incluyen la nota aprobada de Rehobot-ir, todavía pendiente de integración.
@@ -143,4 +147,4 @@ En Jn 1:28, la [nota textual de NET](https://classic.net.bible.org/passage.php?p
 
 El [flujo de revisión](../../.github/workflows/rl05-revision.yml) fija las tres entradas externas y verifica sus huellas antes de procesarlas. Los lemas y los identificadores proceden de [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/6a5db284c715c18b239422e57bb89684e6a19f00), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La selección de lemas, el cruce editorial y la equivalencia de 33 referencias de Gn 31–32 son propios del proyecto. El control de límites usa la tabla numérica predeterminada de [Bible Passage Reference Parser](https://github.com/openbibleinfo/Bible-Passage-Reference-Parser/blob/38cc83b455948923177f6f3acdf4b8f87412215b/esm/lang/en.js), sin ejecutar el programa externo.
 
-El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. El [control de apoyos](../../scripts/check_rl05_apoyos.py) comprueba por separado la séptima salida y los localizadores de ambos lotes. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado del 31 % es histórico. La fase sigue abierta.
+El [programa](../../scripts/audit_rl05.py) compara las seis salidas con los archivos guardados. El [control de apoyos](../../scripts/check_rl05_apoyos.py) comprueba por separado la séptima salida y los localizadores de ambos lotes. La opción de generación escribe exclusivamente en `build/rl05`. [RL-OPT-01](../rl-opt-01.md) fija el próximo control orientativo en el 24 % al cierre de RL-05. El último saldo comunicado fue del 15 % el 18 de diciembre y no constituye una lectura actual. La fase sigue abierta.

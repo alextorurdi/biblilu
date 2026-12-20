@@ -2,7 +2,11 @@
 
 20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Se mantienen pendientes RL-05.1–6. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
 
-## Inventario
+## Actualización del 20 de diciembre
+
+Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las siete redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales. Total revisado en los dos lotes, 47 de 537. Quedan 490, de las cuales 224 tienen dependencia exclusiva y 266 mixta. El inventario refleja ambos lotes.
+
+## Inventario al cierre del lote 01
 
 El [índice de 537 unidades](reservas.tsv) remite a los 25 expedientes mediante el campo expediente, relativo a editorial/rl-lugares/. Para reproducirlo, recorrer fuentes de [referencias.json](referencias.json) por ficha y luego matriz_trazabilidad en orden de origen. Conservar cada unidad cuyo identificador figure en indicios_de_acceso_limitado_RL03 para alguna de sus claves. Clasificar como exclusiva si todas figuran y mixta en otro caso. Cruzar el identificador sin el prefijo lugares/ con la primera columna de ambos TSV de apoyos. La columna final identifica el lote leído, sin implicar aprobación.
 
@@ -33,4 +37,4 @@ Se consultaron el [resumen de Foster, 2019](https://onlinelibrary.wiley.com/doi/
 - **R8.** Conservar. [H390](https://biblehub.com/hebrew/390.htm) documenta la grafía hebrea. George documenta Akkade y Agade. Foster declara desconocido el significado del nombre.
 - **R9.** George, p. 35, respalda la derivación del adjetivo. La [clasificación II.1.2, p. 60](https://www.repository.cam.ac.uk/bitstream/1810/196512/46/01ND_Intro_7-84.pdf#page=54) distingue las variedades asiria y babilónica dentro del semítico oriental. Añadirla como apoyo para esa clasificación. El Metropolitan y George documentan el uso escrito del acadio.
 
-Las dos propuestas se reservan para decisión editorial. No se modifican las redacciones aprobadas, la matriz de origen, los mapas ni las escenas.
+Las dos propuestas se aprobaron tras este cotejo. No se modifican las redacciones aprobadas, la matriz de origen, los mapas ni las escenas.
