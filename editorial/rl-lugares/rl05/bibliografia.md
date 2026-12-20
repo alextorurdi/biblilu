@@ -1,10 +1,12 @@
 # RL-05 · Control bibliográfico de Lugares
 
-20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Se mantienen pendientes RL-05.1–6. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
+20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. RL-05.1–6 y las dos precisiones de Acad están aprobadas. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
 
 ## Actualización del 20 de diciembre
 
-Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las siete redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales. Total revisado en los dos lotes, 47 de 537. Quedan 490, de las cuales 224 tienen dependencia exclusiva y 266 mixta. El inventario refleja ambos lotes.
+Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las siete redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
+
+El [lote 03](bibliografia-03.md) añade 30 unidades y deja tres precisiones pendientes de decisión. Se han cotejado 77 de 537. Quedan 460, con 196 de dependencia exclusiva y 264 mixta. Entre las exclusivas, 174 carecen de cotejo previo de pasajes. El inventario identifica los tres lotes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 
