@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 06. Se cotejan 23 unidades de [RL-03k.1](../rl03k1-propuestas-integrales.json) y seis de [RL-03k.2](../rl03k2-propuestas-integrales.json). Catorce dependen exclusivamente de fuentes señaladas y quince tienen respaldo mixto. Edom R6 y R19 reutilizan el [control de pasajes](apoyos-complementarios.tsv). Dinaba no aporta unidades al filtro de este lote. Se mantiene la reserva bibliográfica de RL-05.5 sobre Gesenius.
 
-El cotejo toma como base [BES 2026](../../../data/genesis_25_50_bes.json) y contrasta la sucesión de los reyes con [1 Cr 1:43–51](https://mechon-mamre.org/e/et/et25a01.htm). Los dictámenes se limitan a los pasajes, resúmenes y extractos recuperados. No se certifica una lectura íntegra de las obras. Las [tres propuestas](rl05-9-propuestas.json) quedan separadas del candidato aprobado.
+El cotejo toma como base [BES 2026](../../../data/genesis_25_50_bes.json) y contrasta la sucesión de los reyes con [1 Cr 1:43–51](https://mechon-mamre.org/e/et/et25a01.htm). Los dictámenes se limitan a los pasajes, resúmenes y extractos recuperados. No se certifica una lectura íntegra de las obras. Las [tres propuestas](rl05-9-propuestas.json) se aprobaron el 20 de diciembre de 2026 y se integraron en el [candidato](candidato-aprobado.json).
 
 ## Edom (territorio)
 
@@ -68,7 +68,7 @@ El cotejo toma como base [BES 2026](../../../data/genesis_25_50_bes.json) y cont
 | R3 | Gn 36:37–38 y 1 Cr 1:48–49 indican la procedencia de Saúl y su sucesión. Ninguno establece una sede real en esa población. |
 | R9 | [H7344](https://biblehub.com/strongs/hebrew/7344.htm) distingue el pozo y las ciudades. Gn 26:22 para Isaac, Gn 36:37 para Saúl y [nota 70 aprobada](candidato-aprobado.json) para «amplias calles» en Gn 10:11. No insertar el topónimo en el cuerpo de BES. |
 
-## Redacciones para aprobación
+## Redacciones aprobadas
 
 **RL-05.9a · lugares/edom-R11**
 
