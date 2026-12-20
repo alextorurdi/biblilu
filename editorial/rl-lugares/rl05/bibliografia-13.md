@@ -1,6 +1,6 @@
 # RL-05 · Harán, Mesopotamia y Nínive
 
-20 de diciembre de 2026 · Lote 13. Se cotejaron las 20 unidades pendientes del [expediente RL-03A-RL-03d.2](../rl03A-rl03d2-redacciones.json), ocho exclusivas y doce mixtas, todas sin cotejo previo de pasajes en el índice. Las [tres propuestas](rl05-13-propuestas.json) quedan fuera del candidato hasta su aprobación.
+20 de diciembre de 2026 · Lote 13. Se cotejaron las 20 unidades pendientes del [expediente RL-03A-RL-03d.2](../rl03A-rl03d2-redacciones.json), ocho exclusivas y doce mixtas, todas sin cotejo previo de pasajes en el índice. Las [tres propuestas](rl05-13-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json).
 
 Se consultaron los textos de BES 2026 de [Gn 1–24](../../../data/genesis_1_24_bes.json) y [Gn 25–50](../../../data/genesis_25_50_bes.json). El cotejo incluye textos, fichas y extractos accesibles. Se indica cuándo la evidencia procede de una fuente complementaria.
 

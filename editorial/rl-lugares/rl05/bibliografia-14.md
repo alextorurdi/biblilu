@@ -1,6 +1,6 @@
 # RL-05 · Padán-aram y Resen
 
-20 de diciembre de 2026 · Lote 14. Las siete unidades pendientes del [expediente RL-03A-RL-03d.3](../rl03A-rl03d3-redacciones.json) comprenden una exclusiva y seis mixtas. Ninguna tenía cotejo previo de pasajes en el índice. Se mantienen las siete redacciones. La [propuesta bibliográfica](rl05-14-propuestas.json) queda pendiente de aprobación.
+20 de diciembre de 2026 · Lote 14. Las siete unidades pendientes del [expediente RL-03A-RL-03d.3](../rl03A-rl03d3-redacciones.json) comprenden una exclusiva y seis mixtas. Ninguna tenía cotejo previo de pasajes en el índice. Se mantienen las siete redacciones. La [propuesta bibliográfica](rl05-14-propuestas.json) fue aprobada el 20 de diciembre de 2026 e integrada en el [candidato](candidato-aprobado.json).
 
 Se cotejaron [Gn 24:10](../../../data/genesis_1_24_bes.json) y [Gn 25:20, 28:2–5 y 48:7](../../../data/genesis_25_50_bes.json) en BES 2026. Los enlaces identifican textos y extractos consultados. Para la comparación geográfica y la traducción griega se utilizaron Younger y la Septuaginta sin presuponer acceso íntegro al artículo de Jericke.
 
@@ -23,6 +23,6 @@ Se cotejaron [Gn 24:10](../../../data/genesis_1_24_bes.json) y [Gn 25:20, 28:2�
 
 ## RL-05.14a · Padán-aram, bibliografía de apoyo
 
-La ficha de Cambridge fecha la edición original en 1988 y la publicación electrónica el 7 de agosto de 2014. Se propone completar la referencia y utilizar el DOI permanente. El texto de R7 y su asignación a la clave Akkermans se conservan.
+La ficha de Cambridge fecha la edición original en 1988 y la publicación electrónica el 7 de agosto de 2014. Se completó la referencia y se adoptó el DOI permanente. El texto de R7 y su asignación a la clave Akkermans se conservan.
 
 > Akkermans, P. M. M. G. (1988, publicación en línea en 2014). An Updated Chronology for the Northern Ubaid and Late Chalcolithic Periods in Syria: New Evidence from Tell Hammam Et-Turkman. Iraq, 50, 109–145. [https://doi.org/10.2307/4200288](https://doi.org/10.2307/4200288)
