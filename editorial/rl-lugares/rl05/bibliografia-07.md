@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 07. Se cotejan las 29 unidades con reservas de [RL-03l.1](../rl03l1-propuestas-integrales.json). Dieciséis dependen exclusivamente de fuentes señaladas y trece combinan fuentes con y sin indicios de acceso limitado. On R3 ya tenía un control de pasajes que se amplía aquí sin contarlo dos veces. La ficha general de Egipto no aporta unidades al filtro.
 
-Se ha contrastado [BES 2026](../../../data/genesis_25_50_bes.json) con las referencias indicadas en cada fila. El alcance se limita a los textos, extractos y resúmenes recuperados. La única [propuesta de redacción](rl05-10-propuestas.json) se mantiene fuera del candidato aprobado.
+Se ha contrastado [BES 2026](../../../data/genesis_25_50_bes.json) con las referencias indicadas en cada fila. El alcance se limita a los textos, extractos y resúmenes recuperados. La única [propuesta de redacción](rl05-10-propuestas.json) fue aprobada el 20 de diciembre e integrada en el [candidato](candidato-aprobado.json).
 
 ## Gosén
 

@@ -1,12 +1,12 @@
 # RL-05 · Control bibliográfico de Lugares
 
-20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Aprobadas RL-05.1–6, las dos precisiones de Acad, RL-05.7a–c, RL-05.8a y RL-05.9a–c. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
+20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Aprobadas RL-05.1–6, las dos precisiones de Acad, RL-05.7a–c, RL-05.8a, RL-05.9a–c y RL-05.10a. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
 
 ## Actualización del 20 de diciembre
 
-Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las catorce redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
+Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las quince redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
 
-El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. RL-05.10a, relativa al final de la residencia real de Pi-Ramsés, queda pendiente de decisión.
+El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. Se integró RL-05.10a en Ramesés R8. El [lote 08](bibliografia-08.md) añade 18 cotejos sin nuevas propuestas.
 
 | Lote | Exclusivas | Mixtas | Total |
 |---|---:|---:|---:|
@@ -17,10 +17,11 @@ El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL
 | 05 | 28 | 10 | 38 |
 | 06 | 14 | 15 | 29 |
 | 07 | 16 | 13 | 29 |
-| Revisadas | 138 | 80 | 218 |
-| Pendientes | 107 | 212 | 319 |
+| 08 | 4 | 14 | 18 |
+| Revisadas | 142 | 94 | 236 |
+| Pendientes | 103 | 198 | 301 |
 
-De las 107 exclusivas pendientes, 103 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
+De las 103 exclusivas pendientes, 99 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 
