@@ -1,6 +1,6 @@
 # RL-05 · Damasco, Dan, Hoba y Sidón
 
-20 de diciembre de 2026 · Lote 15. Se revisan ocho unidades de [Damasco](../rl03A-p1-damasco.json) y dieciséis de [Dan, Hoba y Sidón](../rl03A-rl03e1-redacciones.json). Seis son exclusivas y dieciocho mixtas. Ninguna tenía cotejo previo de pasajes en el índice. Las [tres propuestas bibliográficas](rl05-15-propuestas.json) quedan pendientes de aprobación. Se conservan las 24 redacciones.
+20 de diciembre de 2026 · Lote 15. Se revisan ocho unidades de [Damasco](../rl03A-p1-damasco.json) y dieciséis de [Dan, Hoba y Sidón](../rl03A-rl03e1-redacciones.json). Seis son exclusivas y dieciocho mixtas. Ninguna tenía cotejo previo de pasajes en el índice. Las [tres propuestas bibliográficas](rl05-15-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json). Se conservan las 24 redacciones.
 
 Se consultó BES 2026 en [Gn 10 y 14](../../../data/genesis_1_24_bes.json) y [Gn 30 y 49](../../../data/genesis_25_50_bes.json). Los enlaces identifican textos, extractos y fichas consultados. Las comprobaciones complementarias de Damasco P16–17 no implican acceso íntegro al capítulo de Burns.
 
@@ -48,7 +48,7 @@ Se consultó BES 2026 en [Gn 10 y 14](../../../data/genesis_1_24_bes.json) y [Gn
 | R11 | [Oxford](https://academic.oup.com/edited-volume/61673/chapter-abstract/550498334?login=false) distingue las fases helenística y romana. [Hch 27:3](https://classic.biblegateway.com/passage/?search=Acts+27%3A3) documenta el uso del puerto en el relato de Pablo. |
 | R12 | [Jericke](https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=110) recoge las variantes hebreas, fenicias y acadias. La [entrada H6721](https://biblehub.com/strongs/hebrew/6721.htm) aporta la interpretación pesquera tradicional. |
 
-## Referencias pendientes de aprobación
+## Referencias aprobadas
 
 Cada ajuste se aplica una sola vez a la clave compartida por las unidades de la ficha. Se conservan los enlaces originales y los textos.
 
