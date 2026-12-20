@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 04. Se cotejan 45 unidades de [RL-03j.1](../rl03j1-propuestas-integrales.json), 31 de dependencia exclusiva y 14 mixta. Se reutilizan 16 controles de pasajes de los lotes [prioritario](apoyos-prioritarios.tsv) y [complementario](apoyos-complementarios.tsv). Cada unidad cuenta una sola vez. Las referencias externas se limitan a los pasajes consultados, incluidos extractos y fichas de catálogo.
 
-La única modificación propuesta es RL-05.8a. Se mantiene fuera del [candidato](candidato-aprobado.json) hasta su aprobación.
+RL-05.8a se aprobó el 20 de diciembre de 2026 y quedó integrada en el [candidato](candidato-aprobado.json).
 
 ## Astarot Karnaim
 
@@ -76,6 +76,6 @@ La única modificación propuesta es RL-05.8a. Se mantiene fuera del [candidato]
 
 ## RL-05.8a · Moab, Historia y arqueología
 
-La fórmula anterior se refería a una influencia general desde mediados del siglo VIII a. C. El tributo tiene respaldo documental más concreto. La propuesta evita asignar un año exacto al inicio del vasallaje. Se conserva el resto del párrafo.
+La fórmula anterior se refería a una influencia general desde mediados del siglo VIII a. C. El tributo tiene respaldo documental más concreto. La redacción aprobada evita asignar un año exacto al inicio del vasallaje. Se conserva el resto del párrafo.
 
 > En el último tercio del siglo VIII a. C., Moab pagó tributo a Asiria. Su economía agrícola, pastoril y textil se integró en redes comerciales y tributarias más amplias. El conocimiento de las últimas etapas del reino es más limitado y su desaparición como entidad política independiente no puede fecharse con precisión.
