@@ -6,7 +6,7 @@
 
 Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las once redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
 
-El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. No hay propuestas de redacción pendientes.
+El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y deja RL-05.9a–c pendientes de decisión.
 
 | Lote | Exclusivas | Mixtas | Total |
 |---|---:|---:|---:|
@@ -15,10 +15,11 @@ El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL
 | 03 | 28 | 2 | 30 |
 | 04 | 31 | 14 | 45 |
 | 05 | 28 | 10 | 38 |
-| Revisadas | 108 | 52 | 160 |
-| Pendientes | 137 | 240 | 377 |
+| 06 | 14 | 15 | 29 |
+| Revisadas | 122 | 67 | 189 |
+| Pendientes | 123 | 225 | 348 |
 
-De las 137 exclusivas pendientes, 133 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
+De las 123 exclusivas pendientes, 119 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 
