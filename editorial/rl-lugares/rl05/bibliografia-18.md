@@ -1,6 +1,6 @@
 # RL-05 · Hebrón, Macpela y Mamre
 
-20 de diciembre de 2026 · Lote 18. El [expediente RL-03g.2](../rl03g2-propuestas-integrales.json) aporta 14 unidades, dos exclusivas y doce mixtas. Hebrón R4, R5 y R14 ya tenían cotejo bíblico. Se conserva ese control. Las [cuatro propuestas](rl05-18-propuestas.json) quedan pendientes de aprobación.
+20 de diciembre de 2026 · Lote 18. El [expediente RL-03g.2](../rl03g2-propuestas-integrales.json) aporta 14 unidades, dos exclusivas y doce mixtas. Hebrón R4, R5 y R14 ya tenían cotejo bíblico. Se conserva ese control. Las [cuatro propuestas](rl05-18-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json).
 
 Se consultó BES 2026 en [Gn 13–14, 18 y 23](../../../data/genesis_1_24_bes.json) y [Gn 25, 35 y 49–50](../../../data/genesis_25_50_bes.json). Los enlaces identifican textos, extractos y catálogos consultados. Las fichas bibliográficas permiten verificar la publicación sin suponer acceso íntegro a cada obra.
 
@@ -37,7 +37,7 @@ Se consultó BES 2026 en [Gn 13–14, 18 y 23](../../../data/genesis_1_24_bes.js
 
 El [informe preliminar de 2016](https://hadashot.iaa.org.il/Report_Detail_Eng.aspx?id=24926&mag_id=124) confirma las firmas de Emanuel Eisenberg y David Ben-Shlomo. El informe definitivo, citado en Hebrón R8, se comprueba como referencia complementaria sin sumar otra unidad. Las marcas de acceso del expediente histórico se conservan.
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.18a · Hebrón, informe definitivo
 

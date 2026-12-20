@@ -2,7 +2,7 @@
   "fecha": "2026-12-20",
   "estado": "aprobado para consolidación editorial",
   "publicacion": false,
-  "base": "89b229aa0f83fb95913f87e467ecc169aa5f4469",
+  "base": "da41ae0a6221699ceb6641ebaa703d2170f5d502",
   "decisiones": [
     "RL-05.1",
     "RL-05.2",
@@ -44,9 +44,13 @@
     "RL-05.17d",
     "RL-05.17e",
     "RL-05.17f",
-    "RL-05.17g"
+    "RL-05.17g",
+    "RL-05.18a",
+    "RL-05.18b",
+    "RL-05.18c",
+    "RL-05.18d"
   ],
-  "alcance": "Se mantienen las decisiones anteriores, incluidas las dos de Acad. Se integran RL-05.17a–f en la bibliografía y RL-05.17g en Belén R17. Nigro y Nigro2018Urban mantienen sus localizadores y comparten una referencia visible por DOI en Belén. Los estados de las matrices originales son históricos. Este candidato tiene precedencia para RL-06. La revisión bibliográfica continúa.",
+  "alcance": "Se mantienen las decisiones anteriores, incluidas las dos de Acad. Se integran RL-05.18a–b en la bibliografía de Hebrón, RL-05.18c en Macpela R7 y RL-05.18d en Mamre R9, con sus apoyos adicionales. Los estados de las matrices originales son históricos. Este candidato tiene precedencia para RL-06. La revisión bibliográfica continúa.",
   "matrices": [
     "menciones.json",
     "navegacion.json",
@@ -363,6 +367,28 @@
       "seccion": "Historia y arqueología",
       "original": "Durante la monarquía de Judá, Belén adquirió también funciones estratégicas y administrativas. Segunda de Crónicas 11:5–12 la incluye entre las localidades fortificadas por Roboam. Una bula de arcilla de los siglos VIII–VII a. C., hallada en Jerusalén y provista de una inscripción hebrea que menciona Belén, testimonia su participación en el sistema tributario de la administración real de Judá (Reich, 2012).",
       "candidato": "Durante la monarquía de Judá, Belén tuvo importancia estratégica. Segunda de Crónicas 11:5–12 la incluye entre las localidades fortificadas por Roboam. En Jerusalén se halló una bula de arcilla junto a fragmentos de cerámica de los siglos VIII–VII a. C. Su inscripción hebrea menciona Belén. Según la interpretación de Reich (2012), la bula habría acompañado un envío de tributos en especie desde Belén al tesoro real de Judá."
+    },
+    "lugares/macpela-R7": {
+      "expediente": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+      "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+      "seccion": "Historia y arqueología",
+      "original": "Durante la época bizantina se construyó una iglesia en el interior del recinto. El conjunto experimentó posteriores transformaciones bajo dominio islámico y durante la época de las cruzadas. Los monumentos funerarios visibles en la actualidad son cenotafios, es decir, estructuras conmemorativas, y no deben confundirse con las cámaras sepulcrales situadas bajo el edificio. El recinto forma parte del casco antiguo de Hebrón inscrito por la UNESCO en 2017.",
+      "candidato": "Es probable que en época bizantina se construyera una iglesia en el interior del recinto. El conjunto experimentó posteriores transformaciones bajo dominio islámico y durante la época de las cruzadas. Los monumentos funerarios visibles en la actualidad son cenotafios, es decir, estructuras conmemorativas que señalan el lugar donde la tradición sitúa las sepulturas. El recinto forma parte del casco antiguo de Hebrón inscrito por la UNESCO en 2017.",
+      "apoyo_adicional": {
+        "autor": "Expediente de candidatura de Hebrón, historia del recinto.",
+        "url": "https://whc.unesco.org/document/159613#page=52"
+      }
+    },
+    "lugares/mamre-R9": {
+      "expediente": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+      "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+      "seccion": "Etimología",
+      "original": "El hebreo mamrēʾ (מַמְרֵא) se utiliza tanto para el lugar como para el amorreo mencionado en Génesis 14. Se ha relacionado con la raíz m-r-ʾ, asociada al engorde o la vigorosidad, de donde procede la interpretación de lugar fértil. Su origen exacto es incierto. La expresión encinas de Mamre emplea el término hebreo ʾēlôn en plural, que puede referirse a grandes árboles como encinas o terebintos.",
+      "candidato": "El hebreo mamrēʾ (מַמְרֵא) se utiliza tanto para el lugar como para el amorreo mencionado en Génesis 14. Strong relaciona el nombre con la idea de vigor, aunque su significado original es incierto. La expresión encinas de Mamre emplea el término hebreo ʾēlôn en plural, que puede referirse a grandes árboles como encinas o terebintos.",
+      "apoyo_adicional": {
+        "autor": "Strong, J. Entrada H4471, Mamre.",
+        "url": "https://www.biblehub.com/strongs/hebrew/4471.htm"
+      }
     }
   },
   "menciones": {
@@ -963,7 +989,7 @@
       "Gn 19:30"
     ]
   },
-  "base_anterior": "da1a41cd24e176c09c39f5af787c2bbea14b0f0a",
+  "base_anterior": "89b229aa0f83fb95913f87e467ecc169aa5f4469",
   "bibliografia": {
     "lugares/padan-aram-R7": {
       "codigo": "RL-05.14a",
@@ -1369,6 +1395,51 @@
         "localizador": "conclusión: distribución de necrópolis, urbanización, comercio y trashumancia; hipótesis de ciudad fortificada",
         "clave_canonica": "Nigro",
         "presentacion": "Una referencia visible por DOI en Belén. Conservar ambas claves y sus localizadores en la matriz."
+      }
+    },
+    "lugares/hebron-R8": {
+      "codigo": "RL-05.18a",
+      "expediente": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+      "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+      "campo": "fuentes.Report",
+      "clave": "Report",
+      "unidades": [
+        "lugares/hebron-R8"
+      ],
+      "original": {
+        "autor": "Eisenberg, E. y Ben-Shlomo, D. (eds.). The Tel Ḥevron 2014 excavations: final report.",
+        "url": "https://www.nli.org.il/en/books/NNL_ALEPH990041099300205171/NLI",
+        "acceso": "ficha catalográfica; no lectura íntegra",
+        "localizador": "datos editoriales pendientes RL-05"
+      },
+      "candidato": {
+        "autor": "Eisenberg, E., y Ben-Shlomo, D. (eds.). (2017). The Tel Hevron 2014 excavations: Final report. Ariel University Institute of Archaeology Monograph Series, 1. Ariel University Press.",
+        "url": "https://www.nli.org.il/en/books/NNL_ALEPH990041099300205171/NLI",
+        "acceso": "ficha catalográfica; no lectura íntegra",
+        "localizador": "ISBN 9789657632178, 474 páginas. Ficha editorial de Ariel University."
+      }
+    },
+    "lugares/hebron-R9": {
+      "codigo": "RL-05.18b",
+      "expediente": "editorial/rl-lugares/rl03g2-propuestas-integrales.json",
+      "sha": "5dabd4cff18e63c99e0078bbc5abbdb4dd35bb60",
+      "campo": "fuentes.Tablet",
+      "clave": "Tablet",
+      "unidades": [
+        "lugares/hebron-R9",
+        "lugares/hebron-A3"
+      ],
+      "original": {
+        "autor": "Anbar, M. y Na'aman, N. (1986–1987). An Account Tablet of Sheep from Ancient Hebron. Tel Aviv 13–14, 3–12.",
+        "url": "https://doi.org/10.1179/tav.1986.1986.1.3",
+        "acceso": "metadatos y extracto indexado",
+        "localizador": "tablilla relativa a ganado"
+      },
+      "candidato": {
+        "autor": "Anbar, M., y Na’aman, N. (1986). An Account Tablet of Sheep from Ancient Hebron. Tel Aviv, 13(1), 3–12.",
+        "url": "https://doi.org/10.1179/tav.1986.1986.1.3",
+        "acceso": "metadatos y extracto indexado",
+        "localizador": "tablilla relativa a ganado"
       }
     }
   }
