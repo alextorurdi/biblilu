@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 10. Se revisan las 17 unidades pendientes de [RL-03A-RL-03c.1](../rl03A-rl03c1-redacciones.json) y las 18 de [RL-03A-RL-03c.2](../rl03A-rl03c2-redacciones.json). El lote incluye 16 exclusivas y 19 mixtas, todas sin cotejo previo de pasajes en el índice.
 
-Se consultó [BES 2026](../../../data/genesis_1_24_bes.json) para Gn 10–11 y 15:7. Los enlaces identifican textos, extractos, fichas de objetos y resúmenes utilizados. El cotejo no implica acceso íntegro a todas las obras. La única [propuesta](rl05-11-propuestas.json) queda fuera del candidato aprobado.
+Se consultó [BES 2026](../../../data/genesis_1_24_bes.json) para Gn 10–11 y 15:7. Los enlaces identifican textos, extractos, fichas de objetos y resúmenes utilizados. El cotejo no implica acceso íntegro a todas las obras. La única [propuesta](rl05-11-propuestas.json) fue aprobada el 20 de diciembre e integrada en el [candidato](candidato-aprobado.json).
 
 ## Babel
 
