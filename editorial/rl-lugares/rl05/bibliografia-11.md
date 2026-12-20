@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 11. Se revisan las 14 unidades pendientes de [RL-03A-RL-03c.3](../rl03A-rl03c3-redacciones.json), siete exclusivas y siete mixtas. Ninguna tenía cotejo previo de pasajes en el índice.
 
-Se consultó [BES 2026](../../../data/genesis_1_24_bes.json) para Gn 10:22 y 14:1,9. Los enlaces identifican los textos, extractos y resúmenes utilizados. Las [dos propuestas](rl05-12-propuestas.json) quedan fuera del candidato aprobado.
+Se consultó [BES 2026](../../../data/genesis_1_24_bes.json) para Gn 10:22 y 14:1,9. Los enlaces identifican los textos, extractos y resúmenes utilizados. Las [dos propuestas](rl05-12-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json).
 
 ## Elam
 
