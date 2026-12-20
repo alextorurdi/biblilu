@@ -1,6 +1,6 @@
 # RL-05 · Adulam, Belén, Enaim, Migdal-eder, Quezib y Timnat
 
-20 de diciembre de 2026 · Lote 17. El [expediente RL-03g.1](../rl03g1-propuestas-integrales.json) aporta 25 unidades del índice, 11 exclusivas y 14 mixtas. Ninguna tenía control previo de pasajes en el índice. Las [siete propuestas](rl05-17-propuestas.json) quedan pendientes de aprobación.
+20 de diciembre de 2026 · Lote 17. El [expediente RL-03g.1](../rl03g1-propuestas-integrales.json) aporta 25 unidades del índice, 11 exclusivas y 14 mixtas. Ninguna tenía control previo de pasajes en el índice. Las [siete propuestas](rl05-17-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json).
 
 Se cotejó [BES 2026, Gn 35–38 y 48](../../../data/genesis_25_50_bes.json). Los enlaces identifican textos, resúmenes, índices y extractos consultados. Las referencias complementarias del mismo expediente no aumentan el número de unidades del lote. Se conserva la numeración original de los párrafos.
 
@@ -63,7 +63,7 @@ Se cotejó [BES 2026, Gn 35–38 y 48](../../../data/genesis_25_50_bes.json). Lo
 
 El [catálogo de Eisenbrauns](https://www.eisenbrauns.org/books/titles/978-1-57506-071-2.html) confirma el título, el autor y el año de Elitzur2004. Se cotejaron las referencias de BelHistBible en NIV, incluidas [1 S 16:11](https://www.biblegateway.com/passage/?search=1+Samuel+16%3A11&version=NIV), [2 Cr 11:5–12](https://www.biblegateway.com/passage/?search=2+Chronicles+11%3A5-12&version=NIV) y [Esd 2:21](https://classic.biblegateway.com/passage/?search=Ezra+2%3A21&version=NIV). Esta última enumera 123 personas de Belén y no se emplea como evidencia de tributación. Los estados de acceso de RL-03 son históricos.
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.17a · HALOT
 

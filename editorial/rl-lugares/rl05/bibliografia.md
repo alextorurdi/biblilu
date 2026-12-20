@@ -1,12 +1,12 @@
 # RL-05 · Control bibliográfico de Lugares
 
-20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Aprobadas RL-05.1–6, las dos precisiones de Acad, RL-05.7a–c, RL-05.8a, RL-05.9a–c, RL-05.10a, RL-05.11a, RL-05.12a–b, RL-05.13a–c, RL-05.14a, RL-05.15a–c y RL-05.16a–h. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
+20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Aprobadas RL-05.1–6, las dos precisiones de Acad, RL-05.7a–c, RL-05.8a, RL-05.9a–c, RL-05.10a, RL-05.11a, RL-05.12a–b, RL-05.13a–c, RL-05.14a, RL-05.15a–c, RL-05.16a–h y RL-05.17a–g. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
 
 ## Actualización del 20 de diciembre
 
-Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las veintidós redacciones resultantes, junto con once correcciones bibliográficas. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
+Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las veintitrés redacciones resultantes, junto con diecisiete ajustes bibliográficos. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
 
-El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. Se integró RL-05.10a en Ramesés R8. El [lote 08](bibliografia-08.md) añade 18 cotejos sin nuevas propuestas. El [lote 09](bibliografia-09.md) incorpora 40 cotejos de nueve fichas sin cambios de redacción. El [lote 10](bibliografia-10.md) añade 35 cotejos. Se integró RL-05.11a en Calne R3. El [lote 11](bibliografia-11.md) añade 14 cotejos. Se integraron RL-05.12a en Elam R10 y RL-05.12b en Elasar R4. El [lote 12](bibliografia-12.md) añade 22 cotejos de Asiria, Cala y Ciudad de Nacor sin cambios de redacción. El [lote 13](bibliografia-13.md) añade 20 cotejos. Se integraron RL-05.13a en Harán R7 y RL-05.13b–c en Nínive R9 y R13. El [lote 14](bibliografia-14.md) añade siete cotejos. Se integró RL-05.14a en la bibliografía de Padán-aram R7. El [lote 15](bibliografia-15.md) añade 24 cotejos. Se integraron RL-05.15a en Dan y RL-05.15b–c en Sidón. El [lote 16](bibliografia-16.md) añade 23 cotejos. Se integraron las siete referencias de RL-05.16a–g y la cronología de Hai R6 de RL-05.16h. El [lote 17](bibliografia-17.md) añade 25 cotejos. RL-05.17a–g quedan pendientes de decisión.
+El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. Se integró RL-05.10a en Ramesés R8. El [lote 08](bibliografia-08.md) añade 18 cotejos sin nuevas propuestas. El [lote 09](bibliografia-09.md) incorpora 40 cotejos de nueve fichas sin cambios de redacción. El [lote 10](bibliografia-10.md) añade 35 cotejos. Se integró RL-05.11a en Calne R3. El [lote 11](bibliografia-11.md) añade 14 cotejos. Se integraron RL-05.12a en Elam R10 y RL-05.12b en Elasar R4. El [lote 12](bibliografia-12.md) añade 22 cotejos de Asiria, Cala y Ciudad de Nacor sin cambios de redacción. El [lote 13](bibliografia-13.md) añade 20 cotejos. Se integraron RL-05.13a en Harán R7 y RL-05.13b–c en Nínive R9 y R13. El [lote 14](bibliografia-14.md) añade siete cotejos. Se integró RL-05.14a en la bibliografía de Padán-aram R7. El [lote 15](bibliografia-15.md) añade 24 cotejos. Se integraron RL-05.15a en Dan y RL-05.15b–c en Sidón. El [lote 16](bibliografia-16.md) añade 23 cotejos. Se integraron las siete referencias de RL-05.16a–g y la cronología de Hai R6 de RL-05.16h. El [lote 17](bibliografia-17.md) añade 25 cotejos. Se integraron RL-05.17a–f en la bibliografía y RL-05.17g en Belén R17. El [lote 18](bibliografia-18.md) añade 14 cotejos. RL-05.18a–d quedan pendientes de decisión.
 
 | Lote | Exclusivas | Mixtas | Total |
 |---|---:|---:|---:|
@@ -27,10 +27,11 @@ El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL
 | 15 | 6 | 18 | 24 |
 | 16 | 1 | 22 | 23 |
 | 17 | 11 | 14 | 25 |
-| Revisadas | 212 | 234 | 446 |
-| Pendientes | 33 | 58 | 91 |
+| 18 | 2 | 12 | 14 |
+| Revisadas | 214 | 246 | 460 |
+| Pendientes | 31 | 46 | 77 |
 
-De las 33 exclusivas pendientes, 29 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
+De las 31 exclusivas pendientes, 28 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 
