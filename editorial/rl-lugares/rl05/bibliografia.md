@@ -6,7 +6,7 @@
 
 Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las quince redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
 
-El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. Se integró RL-05.10a en Ramesés R8. El [lote 08](bibliografia-08.md) añade 18 cotejos sin nuevas propuestas.
+El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. La redacción aprobada de RL-05.8a se integró en Moab R11. El [lote 05](bibliografia-05.md) añade 38 unidades de Galaad y el valle del Jaboc. El 20 de diciembre el usuario dio su conformidad al lote 05, que no requería cambios de redacción. El [lote 06](bibliografia-06.md) añade 29 unidades y se integraron las tres correcciones aprobadas de Edom y Bosra. El [lote 07](bibliografia-07.md) incorpora 29 cotejos. Se integró RL-05.10a en Ramesés R8. El [lote 08](bibliografia-08.md) añade 18 cotejos sin nuevas propuestas. El [lote 09](bibliografia-09.md) incorpora 40 cotejos de nueve fichas sin cambios de redacción.
 
 | Lote | Exclusivas | Mixtas | Total |
 |---|---:|---:|---:|
@@ -18,10 +18,11 @@ El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL
 | 06 | 14 | 15 | 29 |
 | 07 | 16 | 13 | 29 |
 | 08 | 4 | 14 | 18 |
-| Revisadas | 142 | 94 | 236 |
-| Pendientes | 103 | 198 | 301 |
+| 09 | 8 | 32 | 40 |
+| Revisadas | 150 | 126 | 276 |
+| Pendientes | 95 | 166 | 261 |
 
-De las 103 exclusivas pendientes, 99 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
+De las 95 exclusivas pendientes, 91 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 
