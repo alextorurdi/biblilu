@@ -1,0 +1,36 @@
+# RL-05 · Control bibliográfico de Lugares
+
+20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Se mantienen pendientes RL-05.1–6. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
+
+## Inventario
+
+El [índice de 537 unidades](reservas.tsv) remite a los 25 expedientes mediante el campo expediente, relativo a editorial/rl-lugares/. Para reproducirlo, recorrer fuentes de [referencias.json](referencias.json) por ficha y luego matriz_trazabilidad en orden de origen. Conservar cada unidad cuyo identificador figure en indicios_de_acceso_limitado_RL03 para alguna de sus claves. Clasificar como exclusiva si todas figuran y mixta en otro caso. Cruzar el identificador sin el prefijo lugares/ con la primera columna de ambos TSV de apoyos. La columna final identifica el lote leído, sin implicar aprobación.
+
+| Dependencia | Total | Con cotejo previo de pasajes | Lote 01 | Por revisar tras el lote |
+|---|---:|---:|---:|---:|
+| Exclusiva | 245 | 29 | 6 | 239 |
+| Mixta | 292 | 24 | 5 | 287 |
+| Total | 537 | 53 | 11 | 526 |
+
+El cotejo de pasajes es independiente de la revisión bibliográfica. De las 67 unidades cotejadas en RL-05.6, 14 quedan fuera del filtro. Las 53 restantes conservan su control bíblico. Priorizar las 210 exclusivas todavía sin cotejo de pasajes ni revisión en este lote. Una clave sin alerta tampoco garantiza respaldo suficiente.
+
+## Lote 01 · Abel-mizraim
+
+- **R3.** Mantener la identificación como tradición antigua y la incertidumbre del emplazamiento. La [nota 11 del Onomasticon, 8,17](https://tertullian.org/fathers/eusebius_onomasticon_03_notes.htm) advierte de una laguna en el manuscrito griego vaticano. La reconstrucción depende de Jerónimo y Procopio. [Goren Ha-atad, párrafos finales y pie del mapa](https://www.etzion.org.il/en/tanakh/studies-tanakh/core-studies-tanakh/vayechi-goren-ha-atad) documenta la asociación con Bet-hogla junto a Jericó. El [expediente de Al-Maghtas, fuentes epigráficas](https://whc.unesco.org/document/169168#page=63) respalda la datación del mosaico en el siglo VI. Emplear estas referencias para la inscripción y fecha en lugar de depender de la entrada de Academia.edu.
+- **R4.** Conservar. El estudio anterior compara recorridos alternativos a partir de Gn 50:10–11. La ubicación representada en el mosaico no determina el itinerario del cortejo.
+- **R5.** Conservar el juego narrativo. Distinguir el [nombre H67](https://biblehub.com/hebrew/67.htm) del [sustantivo de duelo en Gn 50:11](https://biblehub.com/lexicon/genesis/50-11.htm). [H4714](https://biblehub.com/hebrew/4714.htm) identifica Egipto. Evitar convertir la asociación narrativa en una etimología segura.
+- **R6.** Conservar el sentido genérico de arbusto espinoso según [H329](https://biblehub.com/hebrew/329.htm), sin identificar especie. Registrar las entradas de Bible Hub por sección y evitar atribuir el comentario del portal a BDB.
+
+## Lote 01 · Acad
+
+Se consultaron el [resumen de Foster, 2019](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah01005), el [ensayo del Metropolitan Museum](https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c) y el pasaje indexado de [Andrew George, «Babylonian and Assyrian», p. 35](https://www.bisi.ac.uk/wp-content/uploads/languages_of_iraq.pdf#page=45), en N. Postgate (ed.), [Languages of Iraq: Ancient and Modern, 2007](https://www.bisi.ac.uk/publication/languages-of-iraq-ancient-and-modern/). Se limita el dictamen a los pasajes recuperados.
+
+- **R1.** Conservar. Foster y George respaldan la capitalidad y las variantes. Mantener BES para Gn 10:10.
+- **R3.** Conservar la hipótesis regional. George respalda la incertidumbre. [Harvard HIST 1039](https://hist1039-18.omeka.fas.harvard.edu/items/show/192) reproduce la conclusión de Wall-Romana, p. 238. Registrar cita indirecta hasta consultar esa página. La [ficha de Minnesota](https://experts.umn.edu/en/publications/an-areal-location-of-agade/) permite verificar los datos editoriales.
+- **R4.** Foster respalda la extensión regional y George usa Akkade para la capital. El resumen de Foster también emplea Akkad para la ciudad. Falta base para generalizar la frecuencia del reparto de grafías. Propuesta A para el párrafo completo «El nombre de Acad se extendió a la parte septentrional de Babilonia, mientras que Sumer designaba principalmente las tierras del sur. Para la ciudad también se emplean las formas Akkad, Akkade y Agade». [ORACC, entrada Sumer](https://oracc2.museum.upenn.edu/saao/aebp/peoplegodsplaces/) confirma el alcance meridional de Sumer.
+- **R5.** Conservar la cronología aproximada del Metropolitan y la atestación dinástica temprana de Foster. Distinguir la expansión iniciada por Sargón del apogeo bajo Naram-Sin.
+- **R7.** El Metropolitan sitúa las dificultades sucesorias al final del reinado y describe la posterior reducción territorial. Foster documenta la ocupación durante el segundo milenio. Propuesta B para la primera frase «A finales del reinado de Šar-kali-šarrī parece haber surgido una disputa por el trono». Conservar las dos frases siguientes.
+- **R8.** Conservar. [H390](https://biblehub.com/hebrew/390.htm) documenta la grafía hebrea. George documenta Akkade y Agade. Foster declara desconocido el significado del nombre.
+- **R9.** George, p. 35, respalda la derivación del adjetivo. La [clasificación II.1.2, p. 60](https://www.repository.cam.ac.uk/bitstream/1810/196512/46/01ND_Intro_7-84.pdf#page=54) distingue las variedades asiria y babilónica dentro del semítico oriental. Añadirla como apoyo para esa clasificación. El Metropolitan y George documentan el uso escrito del acadio.
+
+Las dos propuestas se reservan para decisión editorial. No se modifican las redacciones aprobadas, la matriz de origen, los mapas ni las escenas.
