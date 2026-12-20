@@ -1,6 +1,6 @@
 # RL-05 · Jehová-proveerá, Salem y Save
 
-20 de diciembre de 2026 · Lote 19. Se cotejaron 16 unidades del [expediente RL-03g.3](../rl03g3-propuestas-integrales.json), siete exclusivas y nueve mixtas. Ninguna tenía control previo de pasajes en el índice. Las [siete propuestas](rl05-19-propuestas.json) quedan pendientes de aprobación.
+20 de diciembre de 2026 · Lote 19. Se cotejaron 16 unidades del [expediente RL-03g.3](../rl03g3-propuestas-integrales.json), siete exclusivas y nueve mixtas. Ninguna tenía control previo de pasajes en el índice. Las [siete propuestas](rl05-19-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json).
 
 Se consultó [BES 2026, Gn 14 y 22](../../../data/genesis_1_24_bes.json). Los enlaces identifican textos, extractos y metadatos consultados. La referencia de Moriah se comprobó como control adicional del mismo expediente y no aumenta el cómputo. Las propuestas geográficas no modifican puntos del mapa.
 
@@ -35,7 +35,7 @@ Se consultó [BES 2026, Gn 14 y 22](../../../data/genesis_1_24_bes.json). Los en
 | R4 | Gn 14:5 y 14:17 presentan dos episodios distintos. El [estudio toponímico](https://www.tandfonline.com/doi/full/10.1080/03344355.2026.2709469) trata el primer nombre como un compuesto. No se fusionan los referentes. |
 | R5 | [H7740](https://biblehub.com/strongs/hebrew/7740.htm) recoge la relación con una superficie llana. [Na’aman](https://www.tandfonline.com/doi/full/10.1080/03344355.2026.2709469) examina el alcance geográfico del término valle. La etimología no determina la ubicación. |
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.19a · Kalimi
 
