@@ -1,12 +1,23 @@
 # RL-05 · Control bibliográfico de Lugares
 
-20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. RL-05.1–6 y las dos precisiones de Acad están aprobadas. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
+20 de diciembre de 2026 · Base `b909459` de `revision-lugares`. Documento de trabajo. Aprobadas RL-05.1–6, las dos precisiones de Acad y RL-05.7a–c. El último saldo comunicado fue del 15 % el 18 de diciembre, sin lectura actual.
 
 ## Actualización del 20 de diciembre
 
-Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las siete redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
+Aprobadas las dos precisiones de Acad y RL-05.1–6. El [candidato](candidato-aprobado.json) conserva las versiones iniciales y las diez redacciones resultantes. El [lote 02](bibliografia-02.md) cubre 36 unidades adicionales.
 
-El [lote 03](bibliografia-03.md) añade 30 unidades y deja tres precisiones pendientes de decisión. Se han cotejado 77 de 537. Quedan 460, con 196 de dependencia exclusiva y 264 mixta. Entre las exclusivas, 174 carecen de cotejo previo de pasajes. El inventario identifica los tres lotes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
+El [lote 03](bibliografia-03.md) añadió 30 unidades. Tras la aprobación de RL-05.7a–c se integraron los tres párrafos de Hazezon-tamar y mar Salado. El [lote 04](bibliografia-04.md) añade 45 unidades. RL-05.8a queda pendiente de decisión para Moab.
+
+| Lote | Exclusivas | Mixtas | Total |
+|---|---:|---:|---:|
+| 01 | 6 | 5 | 11 |
+| 02 | 15 | 21 | 36 |
+| 03 | 28 | 2 | 30 |
+| 04 | 31 | 14 | 45 |
+| Revisadas | 80 | 42 | 122 |
+| Pendientes | 165 | 250 | 415 |
+
+De las 165 exclusivas pendientes, 155 carecen de cotejo previo de pasajes. La revisión de una unidad no implica aprobación de cambios ni acceso íntegro a cada obra.
 
 ## Inventario al cierre del lote 01
 

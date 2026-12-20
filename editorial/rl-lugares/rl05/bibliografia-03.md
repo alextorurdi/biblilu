@@ -2,7 +2,7 @@
 
 20 de diciembre de 2026 · Lote 03. Se revisan las 30 unidades señaladas de [RL-03i.2](../rl03i2-propuestas-integrales.json). De ellas, 28 tienen dependencia exclusiva y dos mixta. Ocho contaban con [cotejo prioritario](apoyos-prioritarios.tsv) o [complementario](apoyos-complementarios.tsv) de pasajes. Esas comprobaciones se reutilizan sin duplicar el recuento.
 
-Los enlaces identifican el respaldo consultado para cada afirmación, incluidos resúmenes o extractos cuando el texto completo no estaba disponible. Las [tres propuestas](rl05-7-propuestas.json) quedan fuera del candidato aprobado hasta decisión editorial.
+Los enlaces identifican el respaldo consultado para cada afirmación, incluidos resúmenes o extractos cuando el texto completo no estaba disponible. Las [tres propuestas](rl05-7-propuestas.json) se aprobaron el 20 de diciembre de 2026 y se incorporaron al [candidato](candidato-aprobado.json).
 
 ## Hazezon-tamar
 
@@ -49,7 +49,7 @@ Los enlaces identifican el respaldo consultado para cada afirmación, incluidos 
 | R16 | Ez 47:1–12, especialmente vv. 8–12. La renovación es una lectura simbólica. El pasaje distingue los pantanos salados. |
 | R17 | [Gn 14:3, H3220 y H4417](https://biblehub.com/lexicon/genesis/14-3.htm) para el sentido literal. La [ESA](https://www.esa.int/nb/articles/about-us/directorates/earth-observation-programmes/the-middle-east) documenta el contraste entre ausencia de peces y presencia microbiana. Evitar entender el nombre como ausencia total de vida. |
 
-## Redacciones para aprobación
+## Redacciones aprobadas
 
 **RL-05.7a · lugares/hazezontamar-R7**
 
