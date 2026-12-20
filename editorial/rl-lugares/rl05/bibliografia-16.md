@@ -1,6 +1,6 @@
 # RL-05 · Alón-bacut, Bet-el, Canaán, Dotán, Hai y Siquem
 
-20 de diciembre de 2026 · Lote 16. Se cotejaron 23 unidades del [expediente RL-03f.1](../rl03f1-propuestas-integrales.json), una exclusiva y 22 mixtas. Ninguna tenía control previo de pasajes en el índice. Las [ocho propuestas](rl05-16-propuestas.json) quedan pendientes de aprobación. Las siete primeras afectan a fuentes compartidas y la última a la cronología de Hai.
+20 de diciembre de 2026 · Lote 16. Se cotejaron 23 unidades del [expediente RL-03f.1](../rl03f1-propuestas-integrales.json), una exclusiva y 22 mixtas. Ninguna tenía control previo de pasajes en el índice. Las [ocho propuestas](rl05-16-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas en el [candidato](candidato-aprobado.json). Las siete primeras afectan a fuentes compartidas y la última a la cronología de Hai.
 
 Se consultó BES 2026 en [Gn 10, 12 y 15](../../../data/genesis_1_24_bes.json) y [Gn 33, 35 y 37](../../../data/genesis_25_50_bes.json). Los enlaces remiten a pasajes, fichas, resúmenes o extractos consultados. El cotejo de una referencia no implica lectura íntegra de la obra.
 
@@ -57,7 +57,7 @@ Se consultó BES 2026 en [Gn 10, 12 y 15](../../../data/genesis_1_24_bes.json) y
 | R10 | La [secuencia de Siquem](https://biblical-archaeology.org/en/locations/shechem/) documenta las fases del Hierro. La [referencia a Neápolis](https://www.levantineceramics.org/sites/2657-shechem-nablus) distingue la ciudad posterior. |
 | R12 | [BDB H7927](https://biblehub.com/bdb/7927.htm) recoge la imagen del hombro aplicada al monte. Gn 33:19 y 34:2 permiten distinguir el nombre del hijo de Hamor del nombre de la ciudad. |
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.16a · UNESCOT
 
@@ -103,6 +103,6 @@ La [presentación del portal](https://biblical-archaeology.org/en/about/) mencio
 
 ### RL-05.16h · Hai R6
 
-La fecha inicial de la aldea corresponde a finales del siglo XIII a. C. La redacción actual comienza en el XII. Se propone indicar la cronología aproximada del asentamiento y conservar el resto del párrafo.
+La fecha inicial de la aldea corresponde a finales del siglo XIII a. C. La redacción anterior comenzaba en el XII. Se acordó indicar la cronología aproximada del asentamiento y conservar el resto del párrafo.
 
 > Hacia 1220 a. C., a comienzos de la Edad del Hierro, se estableció en el yacimiento una aldea mucho menor, sin murallas. Permaneció habitada hasta mediados del siglo XI a. C. La ausencia de una ciudad del Bronce Reciente en et-Tell constituye una de las principales razones del debate sobre su identificación con Hai en el libro de Josué. Khirbet el-Maqatir ha proporcionado restos atribuidos a distintos períodos del Bronce y el Hierro; su interpretación como la ciudad bíblica es discutida.
