@@ -85,5 +85,5 @@ for (const {expediente, sha} of Object.values(leer(base + 'referencias.json').fu
   leer(expediente)
   if (cache.get(expediente).sha !== sha) throw Error('Revisar contenido o finales de línea de ' + expediente)
 }
-const salida = integrar(leer)
-console.log(JSON.stringify(process.argv.includes('--completo') ? salida : salida.control, null, 2))
+export const salida = integrar(leer)
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) console.log(JSON.stringify(process.argv.includes('--completo') ? salida : salida.control, null, 2))

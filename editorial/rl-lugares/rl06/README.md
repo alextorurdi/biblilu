@@ -10,6 +10,14 @@ Las 387 menciones E/R coinciden por ficha y versículo con los retornos computab
 
 Desde la raíz, ejecutar `node editorial/rl-lugares/rl06/integrar.mjs`. Con `--completo` se emite el modelo intermedio por la salida estándar. El programa solo lee los archivos de trabajo. Los controles de identidad se refieren a los expedientes RL-03 fijados por RL-05.
 
-## Siguiente integración
+## RL-06b · Catálogo, índice, ventanas y páginas
 
-Aplicar al catálogo y a los modelos de presentación las reglas de encabezados, simbología, transliteración y remisiones. Integrar los apoyos bíblicos, las relaciones, las notas, las escenas y el atlas desde sus matrices. El modelo intermedio no sustituye al catálogo ni a las páginas públicas.
+21 de diciembre de 2026 · Candidato de revisión. Desde la raíz, `node editorial/rl-lugares/rl06/generar.mjs` compara la salida con la rama sin escribir. Con `--escribir` actualiza las páginas existentes. El generador utiliza la plantilla de cada página, las matrices de RL-05, la estructura de RL-02c y las anclas de las 34 escenas.
+
+- 106 fichas, 106 ventanas y 106 filas. Tigris conserva la ruta hidekel y la ruta tigris redirige a ella. Los cuatro subtítulos históricos acompañan a la transliteración. Egipto conserva su cuerpo anterior.
+- 101 fichas con fuentes web de consulta. Las cuatro remisiones remiten a sus fichas principales. Los expedientes internos quedan en la documentación editorial.
+- 664 enlaces bíblicos comprobados en las páginas, con 303 destinos distintos. Las referencias de contexto de Egipto no cuentan como menciones.
+- Se conserva el acceso a la cartografía existente. La lámina p6-17-3 se enlaza como contexto del pozo de Rehobot.
+- Las relaciones Mesa y Sefar con Havila están en reserva por la distinción entre persona y región. Hamat carece de ficha. Se conserva el texto sin generar un enlace ficticio.
+
+Quedan para la integración posterior las entradas en escenas, la nota de Rehobot-ir y la coordinación con el atlas RL-04. Quedan pendientes las pruebas de navegador y regresión antes de publicar.
