@@ -1,6 +1,6 @@
-# RL-07 · Prepublicación de Lugares
+# RL-07 · Publicación definitiva de Lugares
 
-21 de diciembre de 2026 · RL-07a–c completadas. Publicación pendiente de autorización expresa. No se ha actualizado main.
+21 de diciembre de 2026 · RL-07d completada. Lugares y el Atlas de Génesis publicados. RL cerrada definitivamente.
 
 ## Candidato comprobado
 
@@ -27,9 +27,18 @@ Las 106 entradas de Lugares tienen título, descripción y configuración de ven
 
 El cotejo independiente contra main conserva sin cambios los 493 registros de los demás apéndices tanto en el catálogo fuente como en el maestro, y sus 492 entradas modales. La diferencia preexistente corresponde a tribus/amorreo. Se respeta la excepción aprobada.
 
-## RL-07d · Procedimiento tras autorización
+## RL-07d · Cierre definitivo
 
-1. Confirmar autorización expresa y comprobar que la base de main no ha cambiado. Conservar su identificador como referencia de reversión. Si ha cambiado, repetir la comparación antes de publicar.
-2. Partir del árbol de main. Aplicar solo los objetos de docs y data enumerados en paquete.json. Mantener aparte de docs las herramientas, la documentación y los expedientes editoriales de RL necesarios para reproducir el candidato. Conservar el protocolo RL-OPT-01. Evitar la fusión íntegra de revision-lugares, que contiene las pruebas del visor.
-3. Verificar el árbol preparado antes de actualizar la referencia. Ejecutar `node scripts/build_registry.mjs --check` y `python scripts/build.py --check` con historial que incluya la base pública. El control inicializa un índice temporal, regenera las escenas, fichas y registro, y coteja los objetos. No escribe el sitio público.
-4. Actualizar main únicamente tras autorización, sin forzar su referencia. Esperar la ejecución de Pages y cotejar el sitio desplegado, incluidos redirección, nota 70, atlas, créditos, archivos gráficos y retornos. Registrar el cierre solo después de comprobar el resultado público.
+[Autorización expresa](autorizacion.json) · [Entrega en main](https://github.com/alextorurdi/biblilu/commit/0d45d5b2fd501f576c92fb7b0b39a9eb141b45d8) · [Lugares](https://alextorurdi.github.io/biblilu/apendices/lugares/) · [Atlas](https://alextorurdi.github.io/biblilu/apendices/mapas/)
+
+Se preparó la entrega desde la base pública, con los 184 objetos del inventario y sin los 20 archivos de prueba. Se mantuvo RL-OPT-01. La versión técnica y la revisión que incorpora el acta tienen identificadores distintos. Sus árboles docs y data son idénticos.
+
+| Control | Resultado |
+|---|---|
+| [Reconstrucción y navegador antes de publicar](https://github.com/alextorurdi/biblilu/actions/runs/50751105570) | 184 archivos reproducidos y 8.838 referencias locales sin incidencias |
+| [Despliegue de Pages](https://github.com/alextorurdi/biblilu/actions/runs/50751277473) | Completado |
+| [Cotejo público y navegación](https://github.com/alextorurdi/biblilu/actions/runs/50751279083) | 1.042 archivos idénticos por SHA-256, incluidos los 182 de la entrega web. Pruebas a 390 y 1440 px |
+| [Validación de la edición consolidada](https://github.com/alextorurdi/biblilu/actions/runs/50796759007) | Correcta |
+| [Regresión HOM, RUM y RL](https://github.com/alextorurdi/biblilu/actions/runs/50796758825) | Superada |
+
+Se verificaron la redirección de Tigris, la fotografía y los créditos, el retorno a Gn 2:14, la búsqueda de Hidekel en el atlas y el enlace de la nota 70 de Gn 10:11 a Rehobot-ir. El control de HOM se adaptó al inventario autorizado de Lugares y a la renumeración de Ládano. Estas correcciones del verificador no modificaron docs ni data.
