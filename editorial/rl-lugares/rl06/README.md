@@ -20,4 +20,14 @@ Desde la raíz, ejecutar `node editorial/rl-lugares/rl06/integrar.mjs`. Con `--c
 - Se conserva el acceso a la cartografía existente. La lámina p6-17-3 se enlaza como contexto del pozo de Rehobot.
 - Las relaciones Mesa y Sefar con Havila están en reserva por la distinción entre persona y región. Hamat carece de ficha. Se conserva el texto sin generar un enlace ficticio.
 
-Quedan para la integración posterior las entradas en escenas, la nota de Rehobot-ir y la coordinación con el atlas RL-04. Quedan pendientes las pruebas de navegador y regresión antes de publicar.
+## RL-06c · Escenas, notas y atlas
+
+21 de diciembre de 2026 · Base de revisión 7954558. Sin publicación.
+
+Se aplicaron los 19 ajustes de navegación y la nota 70 de Gn 10:11. Las 34 escenas se contrastaron con la matriz de navegación. Hay 404 enlaces de Lugares en el texto y uno en nota. Las 264 notas anteriores conservan el contenido y se renumeraron 195. Las 266 llamadas de las 265 notas tienen retorno, incluidas las dos de Gn 37:5,8.
+
+El atlas de RL-04f ocupa la ruta de Mapas. Contiene 26 mapas, 35 vistas, 174 opciones, 127 asociaciones y siete referencias puntuales. Los fondos y las 36 imágenes están en docs/assets/atlas-genesis y reutilizan los objetos Git aprobados. Se corrigieron los vínculos de Save, Bosra, Beerseba y Egipto. En Edom se mantiene el anclaje en R11 con el texto de RL-05. Las 32 fichas ilustradas incluyen atribución, fuente, licencia y cambios. La búsqueda incorpora las variantes de On, Pau, Peniel y Ramesés.
+
+Ejecutar `node editorial/rl-lugares/rl06/escenas.mjs` y `node editorial/rl-lugares/rl06/generar.mjs` desde la raíz para comprobar la rama. El modo `--escribir` de escenas admite como origen las escenas de RL-06b. El generador de fichas requiere los recursos gráficos ya copiados a la ruta del atlas.
+
+Pendientes para el control integral de RL-06 las pruebas en navegador, la compatibilidad con los procesos de construcción del sitio y la revisión de las relaciones reservadas. La autorización de publicación corresponde a RL-07.

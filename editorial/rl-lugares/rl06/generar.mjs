@@ -2,7 +2,68 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { salida } from './integrar.mjs'
 
+function atlas(leer,fichas) {
+ const base='editorial/rl-lugares/cartografia/',dir=base+'rl04f/'
+ const json=k=>JSON.parse(leer(k))
+ const data=json(dir+'integracion.json'), {mapas,marcos}=json(dir+'composiciones.json')
+ const registros=json(dir+'fichas.json').registros, puntos=json(dir+'puntos.geojson').features
+ const catalogo=json(base+'rl04c/catalogo-candidato.json')
+ const bases=json(base+'rl04b2/consolidado/manifest.json').regions
+ const zarqa=json('docs/apendices/cartografia-detalle/rios-modernos-propuestos.geojson').features.find(f=>f.properties.id==='lugares/jaboc')
+ const atribucion=registros.find(r=>r.id==='lugares/jaboc').capa_actual
+ const lugares={}, fotos=data.recursos, alias=data.redirecciones
+ const nombres={'MarMediterráneo':'Mar Mediterráneo','NÉGUEV':'Neguev','SUR':'Desierto de Sur','Sodoma (zona discutida)':'Sodoma (?)','Sodoma y Gomorra':'Sodoma y Gomorra (?)','Brazo oriental':'Brazo oriental del Nilo','Wadi el-Arish':'Uadi el-Arish','Cades*':'Cades','Beerseba*':'Beerseba','Gerar*':'Gerar (?)','Gerar':'Gerar (?)','SINAÍ':'Sinaí','SINÁI':'Sinaí','CANAÁN':'Canaán','MAR MEDITERRÁNEO':'Mar Mediterráneo','DESIERTO DE SIRIA':'Desierto de Siria','ALTA MESOPOTAMIA':'Alta Mesopotamia','MESOPOTAMIA':'Mesopotamia','TRANSJORDANIA':'Transjordania','EGIPTO':'Egipto'}
+ for(const m of mapas){
+   const src=catalogo.find(x=>x.id===m.id)
+   m.escena='Gn '+src.scene.replaceAll('-',',')
+   m.lamina=src.kind==='raster'
+   m.opciones=[]
+   for(const q of src.labels){
+     if(m.id==='promesas'&&q.index===10){m.opciones.find(o=>o.n===9).indices.push(10);continue}
+     const nombre=nombres[q.label]||q.label+(['Ur','Dan','Mahanaim','Peniel','Sucot de Jacob'].includes(q.label)?' (?)':'')
+     m.opciones.push({n:q.index,nombre,ids:q.entries,indices:[q.index]})
+   }
+   for(const q of src.contextos||[])m.opciones.push({n:-1,nombre:q.label,ids:[q.id],indices:[],nota:q.texto.replace('; no','. No')})
+ }
+ for(const [k,b] of Object.entries(bases)) b.img='../../assets/atlas-genesis/'+k+'-v3.webp'
+ for(const f of Object.values(fotos)) f.img='../../assets/atlas-genesis/'+f.copia.nombre
+ const pares=new Set()
+ for(const m of mapas) for(const q of m.opciones) for(const id of q.ids)pares.add(id+'|'+m.id)
+ if(pares.size!==127||mapas.flatMap(m=>m.vistas).length!==35||mapas.flatMap(m=>m.opciones).length!==174)throw Error('Cobertura del atlas')
+ for(const r of data.registros){
+   const f=fichas[r.id]
+   lugares[r.id]=r
+   r.descripcion=f.secciones[0].parrafos[0].texto.replace(/\[\[[^|]+\|([^\]]+)\]\]/g,'$1').replaceAll('**','')
+   r.mapas=registros.find(x=>x.id===r.id).mapas
+   for(const m of r.mapas)if(!pares.delete(r.id+'|'+m.mapa))throw Error(r.id)
+   delete r.menciones_base_RL05
+   r.menciones=f.menciones
+   const pt=puntos.find(p=>p.id===r.id)
+   if(pt){
+     const fondo=r.id==='lugares/on'?'delta-nilo':'canaan'
+     const [a,b,c,d]=bases[fondo].bbox,[x,y]=pt.geometry.coordinates
+     r.detalle={fondo,x:(x-a)/(c-a)*100,y:(d-y)/(d-b)*100,...pt.properties}
+   }
+   for(const fig of r.figuras){
+     const p=f.secciones.find(s=>s.titulo===fig.anclaje.apartado).parrafos[fig.anclaje.despues_de_parrafo-1]
+     fig.unidad=p.id
+     fig.parrafo=p.texto
+   }
+ }
+ if(pares.size)throw Error('Pares incompletos')
+ const db={mapas,marcos,bases,lugares,fotos,alias,zarqa,atribucion}
+ const html=leer(dir+'plantilla.html').replace(' | Revisión','')
+ .replace('<span class="brand">BIBLILU</span>','<a class="brand" style="color:inherit" href="../../index.html">BIBLILU</a>')
+ .replace('<span class="stamp">Edición en revisión</span>','<a class="stamp" href="../lugares/index.html">Lugares</a>')
+ .replace("scene(n<0?0:n,i);","scene(n<0?0:n,db.alias[i]||i);")
+ .replace("if(i!==r.principal)$('primary')","const full=document.createElement('a');full.href='../'+r.id+'/index.html';full.textContent='Abrir ficha completa ↗';$('primary').append(full);if(i!==r.principal)$('primary')")
+ .replace(/<details><summary>Ubicación en la ficha.*?<\/details>/,"")
+ .replace('@@DATOS@@',()=>JSON.stringify(db).replaceAll('<','\\u003c'))
+ return {html,lugares,fotos,catalogo}
+}
+
 function generar(leer, fichas) {
+  const atlasData=atlas(leer,fichas)
   const salida = {}
   const json = ruta => JSON.parse(leer(ruta))
   const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -11,7 +72,8 @@ function generar(leer, fichas) {
   const rel = json('editorial/rl-lugares/rl05/relaciones.json')
   const mod = json('docs/assets/entries.json')
   const datos = json('data/entries.json').filter(x=>x.id!=='lugares/tigris')
-  const mapas = json('docs/assets/mapas/catalogo.json')
+  const mapas = atlasData.catalogo
+  salida['docs/apendices/mapas/index.html']=atlasData.html
   for(const mapa of mapas) for(const l of mapa.labels) if(l.entries?.includes('lugares/tigris'))
     l.entries = [...new Set(l.entries.map(x=>x==='lugares/tigris'?'lugares/hidekel':x))]
   const dir = 'docs/apendices/lugares/'
@@ -38,19 +100,20 @@ function generar(leer, fichas) {
     const id=z.id, r=fichas[id], nombre=r.titulo, egipto=id==='lugares/egipto'
     const path='docs/apendices/'+id+'/index.html', html=leer(path)
     const sub=[z.subtitulo_historico,r.transliteracion].filter(Boolean).join(' · ')
-    const busqueda=[z.indice.data_search,nombre,sub,r.forma_original,...z.variantes].filter(Boolean).join(' ')
+    const ficha=atlasData.lugares[id], variantes=[...new Set([...z.variantes,...ficha.variantes])]
+    const busqueda=[z.indice.data_search,nombre,sub,r.forma_original,...variantes,...ficha.busqueda].filter(Boolean).join(' ')
     const secundario=sub?'<span class="place-secondary">'+esc(sub)+'</span>':''
-    filas.push('<a class="entry-row lugares" data-search="'+esc(busqueda)+'" href="'+esc(z.indice.ruta)+'"><strong>'+esc(nombre)+secundario+'</strong>'+(z.indice.icono_mapa?icono:'<span>↗</span>')+'</a>')
+    filas.push('<a class="entry-row lugares" data-search="'+esc(busqueda)+'" href="'+esc(z.indice.ruta)+'"><strong>'+esc(nombre)+secundario+'</strong>'+(ficha.icono?icono:'<span>↗</span>')+'</a>')
     const secciones=r.secciones.map(s=>({heading:['Introducción','Descripción inicial'].includes(s.titulo)?'':s.titulo==='Simbolismo'&&!egipto?'Simbología':s.titulo,paragraphs:s.parrafos.map(p=>p.texto)}))
     const body=secciones.map(s=>[s.heading,...s.paragraphs.map(limpio)].filter(Boolean).join('\n')).join('\n\n')
     const entry=datos.find(d=>d.id===id)
     const modelo={subtitle:sub,paragraphs:secciones[0].paragraphs.map(limpio)}
     if(r.nivel==='remision_breve') modelo.referral={canonical:r.principal,name:fichas[r.principal].titulo}
-    if(!egipto) Object.assign(entry,{name:nombre,title:nombre,text:nombre+'. '+body,body,transliteration:r.transliteracion,variants:z.variantes})
+    if(!egipto) Object.assign(entry,{name:nombre,title:nombre,text:nombre+'. '+body,body,transliteration:r.transliteracion,variants:variantes})
     entry.mentions=r.menciones
     mod[id]={title:nombre,category:'Lugares',body:egipto?mod[id].body:body,mentions:r.menciones,place_modal:modelo}
     let mapa=''
-    const asociados=[...new Set(z.mapas.asociaciones.map(a=>a.mapa))]
+    const asociados=[...new Set(ficha.mapas.map(a=>a.mapa))]
     if(asociados.length) mapa='<div class="map-links"><strong>En los mapas</strong>'+asociados.map(k=>{
       const m=mapas.find(x=>x.id===k)
       const contexto=id==='lugares/rehobot-pozo'&&k==='p6-17-3'
@@ -60,7 +123,14 @@ function generar(leer, fichas) {
     let contenido=''
     for(const s of secciones) {
       if(s.heading) contenido+='<h2>'+esc(s.heading)+'</h2>'
-      contenido+=s.paragraphs.map(p=>'<p>'+formato(p)+'</p>').join('')
+      contenido+=s.paragraphs.map((p,i)=>{
+        const figs=ficha.figuras.filter(f=>f.anclaje.apartado===s.heading&&f.anclaje.despues_de_parrafo===i+1)
+        return '<p>'+formato(p)+'</p>'+figs.map(f=>{
+          const b=atlasData.fotos[f.recurso], [w,h]=b.copia.pixeles
+          const credit=esc(b.credito).replace('https://exhibo.art','<a href="https://exhibo.art">https://exhibo.art</a>').replace('www.mikepeel.net','<a href="https://www.mikepeel.net/">www.mikepeel.net</a>')
+          return '<figure class="place-photo" data-photo="'+esc(f.recurso)+'"><img loading="lazy" decoding="async" src="../'+b.img+'" width="'+w+'" height="'+h+'" alt="'+esc(f.alt)+'"><figcaption>'+esc(f.pie)+'<details><summary>Créditos y licencia</summary>'+credit+' · <a href="'+esc(b.fuente)+'">'+esc(b.archivo)+'</a> · <a href="'+esc(b.licencia_url)+'">'+esc(b.licencia==='Public domain'?'Dominio público según la fuente':b.licencia)+'</a><br>'+esc(b.cambios)+' '+esc(b.condicion_copia)+' '+esc(b.nota_de_credito||'')+'</details></figcaption></figure>'
+        }).join('')
+      }).join('')
       if(s.heading==='Ubicación e identificación'){contenido+=mapa;mapa=''}
     }
     contenido+=mapa
@@ -93,7 +163,7 @@ function generar(leer, fichas) {
     if(destinos.size) contenido+='<h2>Fichas relacionadas</h2><ul>'+[...destinos.values()].map(l=>'<li>'+l+'</li>').join('')+'</ul>'
     const retorno=refs('Menciones bíblicas',r.menciones)+refs('Referencias de contexto',r.contextuales)
     let pagina=html.replace(/<title>.*?<\/title>/s,'<title>'+esc(nombre)+' · BIBLILU</title>').replace(/<details class="p6-backlinks">.*?<\/details>/gs,'')
-    if(egipto) pagina=pagina.replace(/<div class="backlinks">.*?<\/article>/s,retorno+'</article>')
+    if(egipto) pagina=pagina.replace(/<div class="map-links">.*?<\/div>/s,contenido.match(/<div class="map-links">.*?<\/div>/s)[0]).replace(/<div class="backlinks">.*?<\/article>/s,retorno+'</article>')
     else pagina=pagina.replace(/<h1.*?<\/article>/s,'<h1>'+esc(nombre)+secundario+'</h1><div class="entry-body lugares">'+contenido+'</div>'+retorno+'</article>')
     if(id==='lugares/hidekel'&&!pagina.includes('articulos/rios-del-eden/')) pagina=pagina.replace('</main>','<section class="section related-articles"><h2>Artículos relacionados</h2><ul><li><a href="../../../articulos/rios-del-eden/index.html">Ríos del Edén</a></li></ul></section></main>')
     salida[path]=pagina
@@ -113,6 +183,7 @@ function generar(leer, fichas) {
   } else salida[js]=app
   const estilos=leer(css)
   salida[css]=estilos.includes('.place-secondary')?estilos:estilos+'\n.place-secondary{display:block;color:var(--muted);font:italic 400 .62em/1.45 Georgia,serif;overflow-wrap:anywhere;margin-top:.18em}\n.entry-row.lugares .place-secondary{display:inline-block;margin:0 0 0 .45em;font-size:.86em}\n.entry-row.lugares strong,.entry-body.lugares,.place-sources a{overflow-wrap:anywhere}\n.place-sources{margin:1.75rem 0;border-block:1px solid var(--line);padding:.9rem 0;font-size:.92em}\n.place-sources summary{cursor:pointer;font-weight:600}\n.place-sources li+li{margin-top:.6em}\n'
+  if(!salida[css].includes('.place-photo')) salida[css]+='\n.place-photo{margin:2em auto;max-width:48rem}.place-photo img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}.place-photo figcaption{font-size:.9em;line-height:1.55;margin-top:.65em}.place-photo details{font-size:.88em;color:var(--muted);overflow-wrap:anywhere;margin-top:.4em}.place-photo summary{cursor:pointer}\n'
   return salida
 }
 
