@@ -1,0 +1,948 @@
+{
+  "fase": "RL-03A-RL-03c.3",
+  "fecha": "2026-12-14",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "28402754021d504d6d2c88966be226cb4ebeed13"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-rl03c1-redacciones.json",
+      "sha": "eb5e8860b9efebdbf8404b2caabbf8f52cc32dff"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-rl03c2-redacciones.json",
+      "sha": "c2c6427ddbc40eb32d79855b21297520dc2e89a2"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03c1-propuestas.json",
+      "sha": "a3e66f09704af2432c85ba5bbf2e03975c273250"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03c2-propuestas.json",
+      "sha": "e0a0883bbefba48f2d20969898a0f1c3c10fe8d6"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "docs/apendices/onomastico/elam/index.html",
+      "sha": "2a4c7f4a63c2deb967fbbcb1d276c815d0b9156e"
+    },
+    {
+      "path": "docs/apendices/tribus/elamitas/index.html",
+      "sha": "3a60f9ce7bcfce90653ddcc1ec00ed10794ff1c3"
+    },
+    {
+      "path": "docs/apendices/onomastico/arioc/index.html",
+      "sha": "a1588b9eb3c0f54e2d97f954ae72fb501fb2da2f"
+    },
+    {
+      "path": "docs/apendices/onomastico/quedorlaomer/index.html",
+      "sha": "da6a10771f41c96dac8fabb957170d4fa4e5ad34"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Introducción",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
+      "reservas": "mantener en matriz interna y metadatos"
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU. BES 2026.",
+      "url": "data/genesis_1_24_bes.json",
+      "acceso": "texto cotejado directamente en repositorio",
+      "localizador": "pasajes indicados"
+    },
+    "Vallat": {
+      "autor": "Vallat, F. (1998; actualización 2016). Elam i. The history of Elam. Encyclopaedia Iranica, 8(3), 301–313.",
+      "url": "https://www.iranicaonline.org/articles/elam-i/",
+      "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores",
+      "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores"
+    },
+    "Carter": {
+      "autor": "Carter, E. (1998; actualización 2016). Elam ii. The archaeology of Elam. Encyclopaedia Iranica, 8(3), 313–325.",
+      "url": "https://www.iranicaonline.org/articles/elam-ii/",
+      "acceso": "HTML consultado, líneas 38–47",
+      "localizador": "The archeological record; The setting"
+    },
+    "PottsOxford": {
+      "autor": "Potts, D. T. (2012). The Elamites. En The Oxford handbook of Iranian history (pp. 37–56). Oxford University Press.",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199732159.013.0003",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract; caída de Ur III y relaciones mesopotámicas"
+    },
+    "PottsMiddle": {
+      "autor": "Potts, D. T. (2015). The kingdom of Susa and Anshan. En The archaeology of Elam (2nd ed., pp. 176–248). Cambridge University Press.",
+      "url": "https://doi.org/10.1017/CBO9781316148501.009",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Summary, períodos medioelamitas y Susa"
+    },
+    "PottsPersia": {
+      "autor": "Potts, D. T. (2015). Elam in the Achaemenid empire. En The archaeology of Elam (2nd ed.). Cambridge University Press.",
+      "url": "https://www.cambridge.org/core/books/abs/archaeology-of-elam/elam-in-the-achaemenid-empire/97F08CF8ED5F955AEFAE0D0E79E52BCC",
+      "acceso": "extracto editorial indexado",
+      "localizador": "Summary"
+    },
+    "UNESCO": {
+      "autor": "UNESCO World Heritage Centre. (s. f.). Tchogha Zanbil.",
+      "url": "https://whc.unesco.org/en/list/113",
+      "acceso": "extracto institucional indexado",
+      "localizador": "Outstanding Universal Value; complejo religioso"
+    },
+    "Louvre": {
+      "autor": "Musée du Louvre. (s. f.). The Code of Hammurabi.",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "acceso": "extracto institucional indexado",
+      "localizador": "hallazgo de Susa y traslado de la estela"
+    },
+    "Bartelmus": {
+      "autor": "Bartelmus, A. (2023). Elam in the Iron Age. En The Oxford history of the ancient Near East (vol. 4, pp. 588–673). Oxford University Press.",
+      "url": "https://doi.org/10.1093/oso/9780190687632.003.0042",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract, relaciones neoelamitas con Asiria y Persia"
+    },
+    "Granerod": {
+      "autor": "Granerød, G. (2021). Abram the One from Beyond-the-River, and King Chedorlaomer of Elam (Genesis 14): Persia and the Formation of Judaean Ethnic Identity in a Late Patriarchal Narrative. Religions, 12(8), 632.",
+      "url": "https://www.mdpi.com/2077-1444/12/8/632",
+      "acceso": "extracto indexado; DOI no abrió; no se leyó artículo completo",
+      "localizador": "pasaje sobre componentes kutir/kudur y lagomar"
+    },
+    "NameIranica": {
+      "autor": "Encyclopaedia Iranica. (1998; actualización 2013). Elam.",
+      "url": "https://www.iranicaonline.org/articles/elam-index/",
+      "acceso": "HTML consultado, línea 32",
+      "localizador": "entrada introductoria, Ha(l)tamti, Elamtu, NIM"
+    },
+    "Alvarez": {
+      "autor": "Álvarez-Mon, J. (2012). Elam: Iran's first empire. En A companion to the archaeology of the ancient Near East (D. T. Potts, ed.). Wiley-Blackwell.",
+      "url": "https://www.academia.edu/3876654/Alvarez_Mon_2012_Elam_Irans_First_Empire_in_A_Companion_to_the_Archaeology_of_the_Ancient_Near_East_by_Blackwell_Series_Companions_to_the_Ancient_World_Oxford_D_T_Potts_ed_",
+      "acceso": "extracto indexado, no capítulo íntegro",
+      "localizador": "etimología; elûm y Ha(l)tamti"
+    },
+    "BDB": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). A Hebrew and English lexicon of the Old Testament. Clarendon Press.",
+      "url": "https://biblehub.com/bdb/5867.htm",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "עֵילָם; correspondencia con Elamtu"
+    },
+    "OnomElam": {
+      "autor": "BIBLILU. Elam (Onomástico).",
+      "url": "docs/apendices/onomastico/elam/index.html",
+      "acceso": "HTML consultado directamente",
+      "localizador": "Etimología",
+      "sha": "2a4c7f4a63c2deb967fbbcb1d276c815d0b9156e"
+    },
+    "TribuElam": {
+      "autor": "BIBLILU. Elamitas (Tribus).",
+      "url": "docs/apendices/tribus/elamitas/index.html",
+      "acceso": "HTML consultado directamente",
+      "localizador": "Etimología",
+      "sha": "3a60f9ce7bcfce90653ddcc1ec00ed10794ff1c3"
+    },
+    "OtherBible": {
+      "autor": "Bible Gateway. (s. f.). Pasajes sobre Elam.",
+      "url": "https://www.biblegateway.com/passage/?search=Jeremiah+49%3A34%2CDaniel+8%3A2%2CJeremiah+25%3A25%2CGenesis+14%3A1%2CGenesis+10%3A22%2CIsaiah+21%3A2%2CActs+2%3A9&version=NASB%3BNIV%3BESV%3BKJV",
+      "acceso": "extractos indexados; apertura agrupada alternativa fallida",
+      "localizador": "Is 21:2; Jer 49:34; Dn 8:2; Hch 2:9"
+    },
+    "JerEll": {
+      "autor": "Jericke, D. (2016; actualización 2021 según registro previo). Ellasar. Ortsangaben im Buch Genesis.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=30",
+      "acceso": "HTML consultado, líneas 18–41",
+      "localizador": "Namensformen; Beschreibung; Larsa, Asur y Telasar"
+    },
+    "EllEnc": {
+      "autor": "Encyclopedia of the Bible. (s. f.). Ellasar. Bible Gateway.",
+      "url": "https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Ellasar",
+      "acceso": "extracto indexado; apertura directa de edición classic falló",
+      "localizador": "Warad-Sin; Ilānṣurā y dificultad fonética"
+    },
+    "Larsa": {
+      "autor": "Ministère de la Culture (France). (s. f.). Larsa.",
+      "url": "https://archeologie.culture.gouv.fr/en/a-propos/larsa",
+      "acceso": "extracto institucional indexado",
+      "localizador": "Tell es-Senkereh"
+    },
+    "Astour": {
+      "autor": "Astour, M. C. (1992). The North Mesopotamian Kingdom of Ilānṣurā. En Mari in retrospect.",
+      "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040482/Details",
+      "acceso": "referencia heredada RL-03c.2; no reconfirmada ni leída; candidata RL-05",
+      "localizador": "ficha bibliográfica"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/elam",
+      "titulo": "Elam",
+      "propuesta": "RL-03A-RL-03c.3a",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "עֵילָם",
+      "transliteracion": "ʿēlām",
+      "tipo": "territorio_region",
+      "tipo_RL02": "territorio_region",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada a escala regional; límites variables e indeterminados para Gn 14",
+      "precision_geometrica_provisional": "regional, no frontera política fija",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Región histórica situada al este de Babilonia, en el suroeste del actual Irán. En ella se desarrolló la civilización elamita, que mantuvo estrechos contactos con Mesopotamia durante varios milenios. En Génesis 14:1,9 aparece como el reino de Quedorlaomer."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Quedorlaomer, rey de Elam, figura en Génesis 14 como el principal gobernante de una coalición que incluía a Amrafel de Sinar, Arioc de Elasar y Tidal de Goim. Según el relato, los cinco reyes del valle de Sidim estuvieron sometidos a Quedorlaomer durante doce años y se rebelaron en el decimotercero. Al año siguiente, los cuatro reyes emprendieron una expedición contra ellos y otras poblaciones de la región.",
+            "Tras la derrota de los reyes del valle de Sidim, los vencedores se apoderaron de los bienes de Sodoma y Gomorra y llevaron consigo a Lot. Abram salió en su persecución, los derrotó y recuperó a su pariente y los bienes capturados (Gn 14:10–17).",
+            "Elam reaparece en los libros proféticos. Isaías 21:2 lo menciona en un oráculo relacionado con Babilonia, y Jeremías 49:34 introduce una profecía dirigida contra Elam. Daniel 8:2 sitúa al profeta, en el marco de una visión, en Susa, en la provincia de Elam. En Hechos 2:9, los elamitas figuran entre los pueblos representados en Jerusalén durante Pentecostés."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Elam comprendía principalmente las tierras bajas de Susiana, en la actual provincia iraní de Juzestán, y sectores montañosos de los Zagros y de Fars. Entre sus principales centros se encontraban Susa, en la llanura de Susiana, y Anshan, identificado con Tall-e Malyan, en Fars. Su extensión política varió considerablemente a lo largo del tiempo."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El nombre Elam aparece en documentos mesopotámicos desde el tercer milenio a. C. Durante aquella época se sucedieron distintos centros de poder y se alternaron etapas de autonomía y de influencia mesopotámica. Hacia el final de la tercera dinastía de Ur, las fuerzas elamitas contribuyeron a la caída de este reino, en torno a 2004 a. C. según la cronología media.",
+            "En el siglo XVIII a. C., durante el período de los gobernantes conocidos por el título de sukkalmah, Elam llegó a ejercer una influencia destacada en Mesopotamia. Las cartas halladas en Mari muestran la posición diplomática de Siwe-palar-huppak: gobernantes como Hammurabi de Babilonia y Zimri-Lim de Mari reconocieron temporalmente su superioridad. Una alianza encabezada por Hammurabi puso fin a aquella situación.",
+            "Este contexto ilustra la capacidad de los gobernantes elamitas para intervenir en los asuntos de otros reinos. El nombre de Quedorlaomer contiene elementos con paralelos en la onomástica elamita, como Kutir o Kudur y Lagamar, pero la identificación histórica del monarca de Génesis 14 sigue siendo incierta (Granerød, 2021).",
+            "Durante el período medioelamita, aproximadamente entre 1500 y 1100 a. C., varios soberanos emplearon títulos que reunían los nombres de Anshan y Susa. Uno de ellos, Untash-Napirisha, fundó un nuevo centro religioso en el actual Chogha Zanbil, cuyo conjunto monumental incluía un gran zigurat y santuarios dedicados a distintas divinidades. Sus ruinas constituyen uno de los testimonios arquitectónicos más importantes de Elam.",
+            "En el siglo XII a. C., las campañas de los soberanos elamitas en Babilonia llevaron a Susa importantes monumentos mesopotámicos. Entre ellos se encontraba la estela del Código de Hammurabi, hallada durante las excavaciones francesas en 1902 y conservada actualmente en el Museo del Louvre. Su presencia en Susa refleja las relaciones políticas y culturales entre ambos territorios.",
+            "Durante el primer milenio a. C., los elamitas intervinieron en los conflictos entre Babilonia y Asiria. A mediados del siglo VII a. C., el rey asirio Asurbanipal saqueó Susa. La tradición cultural elamita perduró en la región y se integró posteriormente en el mundo persa aqueménida. El uso del elamita en las inscripciones y los archivos administrativos de la época persa constituye un ejemplo de esta continuidad."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʿēlām (עֵילָם) se corresponde con el nombre acadio Elamtu. Los escribas sumerios utilizaban para designar el territorio el signo NIM, asociado a la idea de elevación, mientras que los propios elamitas emplearon formas como Ha(l)tamti o Hatamti (Brown et al., 1906; Encyclopaedia Iranica).",
+            "Se ha propuesto relacionar el nombre acadio con la idea de tierras altas o considerarlo una adaptación de la denominación elamita, interpretada por algunos investigadores como «tierra del señor». Su significado originario es discutido. En hebreo, el mismo nombre aparece como antropónimo de un hijo de Sem (Gn 10:22)."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:1",
+          "Gn 14:9"
+        ],
+        "apoyo": [
+          "Gn 10:22",
+          "Gn 14:1–17",
+          "Is 21:2",
+          "Jer 49:34",
+          "Dn 8:2",
+          "Hch 2:9"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Elam"
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elam"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "situar_despues_introduccion_geografica_o_mixta_provisional",
+        "asociaciones_indice": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Elam",
+            "index": 2
+          },
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elam",
+            "index": 1
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "tras_introduccion_provisional"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/sinar",
+        "lugares/elasar",
+        "lugares/goim",
+        "lugares/babel",
+        "lugares/acad",
+        "lugares/asiria",
+        "lugares/sidim",
+        "tribus/elamitas",
+        "onomastico/elam",
+        "onomastico/quedorlaomer"
+      ],
+      "relaciones_no_resueltas": [
+        "Abram (ID a resolver RL-05)"
+      ],
+      "bibliografia": [
+        "BES",
+        "Vallat",
+        "Carter",
+        "OtherBible",
+        "PottsOxford",
+        "Granerod",
+        "PottsMiddle",
+        "UNESCO",
+        "Louvre",
+        "Bartelmus",
+        "PottsPersia",
+        "BDB",
+        "NameIranica",
+        "Alvarez"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/elam-R1",
+          "seccion": "Introducción",
+          "texto": "Región histórica situada al este de Babilonia, en el suroeste del actual Irán. En ella se desarrolló la civilización elamita, que mantuvo estrechos contactos con Mesopotamia durante varios milenios. En Génesis 14:1,9 aparece como el reino de Quedorlaomer.",
+          "referencias": "Gn 14:1,9",
+          "fuentes": [
+            "BES",
+            "Vallat",
+            "Carter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,9",
+              "acceso": "texto cotejado directamente en repositorio"
+            },
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            },
+            {
+              "fuente": "Carter",
+              "localizador": "The archeological record; The setting",
+              "acceso": "HTML consultado, líneas 38–47"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Quedorlaomer, rey de Elam, figura en Génesis 14 como el principal gobernante de una coalición que incluía a Amrafel de Sinar, Arioc de Elasar y Tidal de Goim. Según el relato, los cinco reyes del valle de Sidim estuvieron sometidos a Quedorlaomer durante doce años y se rebelaron en el decimotercero. Al año siguiente, los cuatro reyes emprendieron una expedición contra ellos y otras poblaciones de la región.",
+          "referencias": "Gn 14:1–9",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1–9",
+              "acceso": "texto cotejado directamente en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Tras la derrota de los reyes del valle de Sidim, los vencedores se apoderaron de los bienes de Sodoma y Gomorra y llevaron consigo a Lot. Abram salió en su persecución, los derrotó y recuperó a su pariente y los bienes capturados (Gn 14:10–17).",
+          "referencias": "Gn 14:10–17",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:10–17",
+              "acceso": "texto cotejado directamente en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Elam reaparece en los libros proféticos. Isaías 21:2 lo menciona en un oráculo relacionado con Babilonia, y Jeremías 49:34 introduce una profecía dirigida contra Elam. Daniel 8:2 sitúa al profeta, en el marco de una visión, en Susa, en la provincia de Elam. En Hechos 2:9, los elamitas figuran entre los pueblos representados en Jerusalén durante Pentecostés.",
+          "referencias": "Is 21:2; Jer 49:34; Dn 8:2; Hch 2:9",
+          "fuentes": [
+            "OtherBible"
+          ],
+          "localizadores": [
+            {
+              "fuente": "OtherBible",
+              "localizador": "Is 21:2; Jer 49:34; Dn 8:2; Hch 2:9",
+              "acceso": "extractos indexados; apertura agrupada alternativa fallida"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Elam comprendía principalmente las tierras bajas de Susiana, en la actual provincia iraní de Juzestán, y sectores montañosos de los Zagros y de Fars. Entre sus principales centros se encontraban Susa, en la llanura de Susiana, y Anshan, identificado con Tall-e Malyan, en Fars. Su extensión política varió considerablemente a lo largo del tiempo.",
+          "referencias": "Gn 14:1,9 (contexto regional)",
+          "fuentes": [
+            "Vallat",
+            "Carter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            },
+            {
+              "fuente": "Carter",
+              "localizador": "The archeological record; The setting",
+              "acceso": "HTML consultado, líneas 38–47"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "El nombre Elam aparece en documentos mesopotámicos desde el tercer milenio a. C. Durante aquella época se sucedieron distintos centros de poder y se alternaron etapas de autonomía y de influencia mesopotámica. Hacia el final de la tercera dinastía de Ur, las fuerzas elamitas contribuyeron a la caída de este reino, en torno a 2004 a. C. según la cronología media.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Vallat",
+            "PottsOxford"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            },
+            {
+              "fuente": "PottsOxford",
+              "localizador": "Abstract; caída de Ur III y relaciones mesopotámicas",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "En el siglo XVIII a. C., durante el período de los gobernantes conocidos por el título de sukkalmah, Elam llegó a ejercer una influencia destacada en Mesopotamia. Las cartas halladas en Mari muestran la posición diplomática de Siwe-palar-huppak: gobernantes como Hammurabi de Babilonia y Zimri-Lim de Mari reconocieron temporalmente su superioridad. Una alianza encabezada por Hammurabi puso fin a aquella situación.",
+          "referencias": "archivos de Mari, siglo XVIII a. C.",
+          "fuentes": [
+            "Vallat"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Este contexto ilustra la capacidad de los gobernantes elamitas para intervenir en los asuntos de otros reinos. El nombre de Quedorlaomer contiene elementos con paralelos en la onomástica elamita, como Kutir o Kudur y Lagamar, pero la identificación histórica del monarca de Génesis 14 sigue siendo incierta (Granerød, 2021).",
+          "referencias": "Gn 14:1,9 (contexto histórico y onomástico)",
+          "fuentes": [
+            "Vallat",
+            "Granerod"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            },
+            {
+              "fuente": "Granerod",
+              "localizador": "pasaje sobre componentes kutir/kudur y lagomar",
+              "acceso": "extracto indexado; DOI no abrió; no se leyó artículo completo"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el período medioelamita, aproximadamente entre 1500 y 1100 a. C., varios soberanos emplearon títulos que reunían los nombres de Anshan y Susa. Uno de ellos, Untash-Napirisha, fundó un nuevo centro religioso en el actual Chogha Zanbil, cuyo conjunto monumental incluía un gran zigurat y santuarios dedicados a distintas divinidades. Sus ruinas constituyen uno de los testimonios arquitectónicos más importantes de Elam.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "PottsMiddle",
+            "UNESCO"
+          ],
+          "localizadores": [
+            {
+              "fuente": "PottsMiddle",
+              "localizador": "Summary, períodos medioelamitas y Susa",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "Outstanding Universal Value; complejo religioso",
+              "acceso": "extracto institucional indexado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "En el siglo XII a. C., las campañas de los soberanos elamitas en Babilonia llevaron a Susa importantes monumentos mesopotámicos. Entre ellos se encontraba la estela del Código de Hammurabi, hallada durante las excavaciones francesas en 1902 y conservada actualmente en el Museo del Louvre. Su presencia en Susa refleja las relaciones políticas y culturales entre ambos territorios.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "PottsMiddle",
+            "Louvre"
+          ],
+          "localizadores": [
+            {
+              "fuente": "PottsMiddle",
+              "localizador": "Summary, períodos medioelamitas y Susa",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "hallazgo de Susa y traslado de la estela",
+              "acceso": "extracto institucional indexado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el primer milenio a. C., los elamitas intervinieron en los conflictos entre Babilonia y Asiria. A mediados del siglo VII a. C., el rey asirio Asurbanipal saqueó Susa. La tradición cultural elamita perduró en la región y se integró posteriormente en el mundo persa aqueménida. El uso del elamita en las inscripciones y los archivos administrativos de la época persa constituye un ejemplo de esta continuidad.",
+          "referencias": "contexto histórico posterior",
+          "fuentes": [
+            "Vallat",
+            "Bartelmus",
+            "PottsPersia"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Vallat",
+              "localizador": "límites; Simaški; sukkalmah; Siwe-palar-huppak; dinastías posteriores",
+              "acceso": "HTML consultado en este turno; líneas 38–44, 71–91 y extractos indexados posteriores"
+            },
+            {
+              "fuente": "Bartelmus",
+              "localizador": "Abstract, relaciones neoelamitas con Asiria y Persia",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "PottsPersia",
+              "localizador": "Summary",
+              "acceso": "extracto editorial indexado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R12",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʿēlām (עֵילָם) se corresponde con el nombre acadio Elamtu. Los escribas sumerios utilizaban para designar el territorio el signo NIM, asociado a la idea de elevación, mientras que los propios elamitas emplearon formas como Ha(l)tamti o Hatamti (Brown et al., 1906; Encyclopaedia Iranica).",
+          "referencias": "Gn 14:1,9",
+          "fuentes": [
+            "BDB",
+            "NameIranica"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDB",
+              "localizador": "עֵילָם; correspondencia con Elamtu",
+              "acceso": "extracto lexicográfico indexado"
+            },
+            {
+              "fuente": "NameIranica",
+              "localizador": "entrada introductoria, Ha(l)tamti, Elamtu, NIM",
+              "acceso": "HTML consultado, línea 32"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elam-R13",
+          "seccion": "Etimología",
+          "texto": "Se ha propuesto relacionar el nombre acadio con la idea de tierras altas o considerarlo una adaptación de la denominación elamita, interpretada por algunos investigadores como «tierra del señor». Su significado originario es discutido. En hebreo, el mismo nombre aparece como antropónimo de un hijo de Sem (Gn 10:22).",
+          "referencias": "Gn 10:22; 14:1",
+          "fuentes": [
+            "Alvarez",
+            "NameIranica",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Alvarez",
+              "localizador": "etimología; elûm y Ha(l)tamti",
+              "acceso": "extracto indexado, no capítulo íntegro"
+            },
+            {
+              "fuente": "NameIranica",
+              "localizador": "entrada introductoria, Ha(l)tamti, Elamtu, NIM",
+              "acceso": "HTML consultado, línea 32"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:22; 14:1",
+              "acceso": "texto cotejado directamente en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Preservar ambos mapas sin frontera fija, asociación Sem contextual y no mención directa. Elam onomástico propone derivación hebrea relacionada con eternidad, no demostrada para topónimo; ficha Tribus coincide con etimología incierta y Elamtu. Registrar para futura revisión del Onomástico, sin editarlo. Quedorlaomer componentes no identidad; no deducir control permanente de todo Canaán ni fechar Gn 14 por Siwe-palar-huppak. No repetir incertidumbre en cuerpo.",
+      "palabras": 713,
+      "cotejo_ononomastico": {
+        "fuentes": [
+          "OnomElam",
+          "TribuElam"
+        ],
+        "resultado": "Discrepancia con Onomástico, coherencia con Tribus; registrar para revisión posterior, no modificar fichas aprobadas."
+      },
+      "fecha_aprobacion": "2026-12-14"
+    },
+    {
+      "id_ficha": "lugares/elasar",
+      "titulo": "Elasar",
+      "propuesta": "RL-03A-RL-03c.3b",
+      "nivel": "intermedio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "אֶלָּסָר",
+      "transliteracion": "ʾellāsār",
+      "tipo": "referente_o_tipo_discutido",
+      "tipo_RL02": "territorio_region",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "desconocida",
+      "precision_geometrica_provisional": "ninguna como identificación principal",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Entidad política gobernada por Arioc, uno de los cuatro reyes que participaron junto a Quedorlaomer en la expedición narrada en Génesis 14. Su ubicación es incierta."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 14:1,9 menciona a Arioc como rey de Elasar junto a los reyes de Sinar, Elam y Goim. Los cuatro se enfrentaron a los cinco reyes del valle de Sidim y, tras vencerlos, capturaron a Lot. Abram los persiguió y recuperó a su pariente y los bienes que habían tomado."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Una de las identificaciones tradicionales es Larsa, importante ciudad de la Mesopotamia meridional, situada en el actual yacimiento iraquí de Tell es-Senkereh, al sureste de Uruk. La asociación se apoyó en una comparación de los nombres de Elasar y Larsa y en la antigua lectura Eri-Aku de un nombre real de Larsa, que posteriormente se corrigió a Warad-Sin. Las diferencias entre los topónimos también dificultan esta propuesta.",
+            "Otra hipótesis sitúa Elasar en el norte de Mesopotamia, identificándolo con Ilānṣurā, un centro conocido por las fuentes relacionadas con Mari, situado en la región comprendida entre Carquemis y Harán. La propuesta se basa principalmente en la semejanza de los nombres. También se ha sugerido Asur, en el actual Qalʿat Šerqat, a partir de una de las grafías cuneiformes utilizadas para designar esa ciudad (Jericke)."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʾellāsār (אֶלָּסָר) aparece también en la Septuaginta bajo la forma Ellasar. Su significado originario es desconocido. Las propuestas de identificación con Larsa, Ilānṣurā y Asur implican distintas comparaciones lingüísticas. No debe confundirse con Telasar, mencionado en 2 Reyes 19:12 e Isaías 37:12, cuyo nombre tiene una forma hebrea diferente."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:1",
+          "Gn 14:9"
+        ],
+        "apoyo": [
+          "Gn 14:1–17",
+          "2 R 19:12",
+          "Is 37:12"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elasar (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-1",
+            "escena": "14",
+            "rotulo": "Elasar (?)",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/elam",
+        "lugares/sinar",
+        "lugares/goim",
+        "lugares/erec",
+        "lugares/asiria",
+        "onomastico/arioc",
+        "onomastico/quedorlaomer"
+      ],
+      "relaciones_no_resueltas": [
+        "Amrafel (ID a resolver RL-05)",
+        "Tidal"
+      ],
+      "bibliografia": [
+        "BES",
+        "JerEll",
+        "EllEnc",
+        "Larsa"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/elasar-R1",
+          "seccion": "Introducción",
+          "texto": "Entidad política gobernada por Arioc, uno de los cuatro reyes que participaron junto a Quedorlaomer en la expedición narrada en Génesis 14. Su ubicación es incierta.",
+          "referencias": "Gn 14:1,9",
+          "fuentes": [
+            "BES",
+            "JerEll"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1,9",
+              "acceso": "texto cotejado directamente en repositorio"
+            },
+            {
+              "fuente": "JerEll",
+              "localizador": "Namensformen; Beschreibung; Larsa, Asur y Telasar",
+              "acceso": "HTML consultado, líneas 18–41"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elasar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 14:1,9 menciona a Arioc como rey de Elasar junto a los reyes de Sinar, Elam y Goim. Los cuatro se enfrentaron a los cinco reyes del valle de Sidim y, tras vencerlos, capturaron a Lot. Abram los persiguió y recuperó a su pariente y los bienes que habían tomado.",
+          "referencias": "Gn 14:1–17",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 14:1–17",
+              "acceso": "texto cotejado directamente en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elasar-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una de las identificaciones tradicionales es Larsa, importante ciudad de la Mesopotamia meridional, situada en el actual yacimiento iraquí de Tell es-Senkereh, al sureste de Uruk. La asociación se apoyó en una comparación de los nombres de Elasar y Larsa y en la antigua lectura Eri-Aku de un nombre real de Larsa, que posteriormente se corrigió a Warad-Sin. Las diferencias entre los topónimos también dificultan esta propuesta.",
+          "referencias": "Gn 14:1,9 (hipótesis)",
+          "fuentes": [
+            "JerEll",
+            "EllEnc",
+            "Larsa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Namensformen; Beschreibung; Larsa, Asur y Telasar",
+              "acceso": "HTML consultado, líneas 18–41"
+            },
+            {
+              "fuente": "EllEnc",
+              "localizador": "Warad-Sin; Ilānṣurā y dificultad fonética",
+              "acceso": "extracto indexado; apertura directa de edición classic falló"
+            },
+            {
+              "fuente": "Larsa",
+              "localizador": "Tell es-Senkereh",
+              "acceso": "extracto institucional indexado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elasar-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otra hipótesis sitúa Elasar en el norte de Mesopotamia, identificándolo con Ilānṣurā, un centro conocido por las fuentes relacionadas con Mari, situado en la región comprendida entre Carquemis y Harán. La propuesta se basa principalmente en la semejanza de los nombres. También se ha sugerido Asur, en el actual Qalʿat Šerqat, a partir de una de las grafías cuneiformes utilizadas para designar esa ciudad (Jericke).",
+          "referencias": "Gn 14:1,9 (hipótesis)",
+          "fuentes": [
+            "EllEnc",
+            "JerEll"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EllEnc",
+              "localizador": "Warad-Sin; Ilānṣurā y dificultad fonética",
+              "acceso": "extracto indexado; apertura directa de edición classic falló"
+            },
+            {
+              "fuente": "JerEll",
+              "localizador": "Namensformen; Beschreibung; Larsa, Asur y Telasar",
+              "acceso": "HTML consultado, líneas 18–41"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/elasar-R5",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ʾellāsār (אֶלָּסָר) aparece también en la Septuaginta bajo la forma Ellasar. Su significado originario es desconocido. Las propuestas de identificación con Larsa, Ilānṣurā y Asur implican distintas comparaciones lingüísticas. No debe confundirse con Telasar, mencionado en 2 Reyes 19:12 e Isaías 37:12, cuyo nombre tiene una forma hebrea diferente.",
+          "referencias": "Gn 14:1,9; 2 R 19:12; Is 37:12",
+          "fuentes": [
+            "JerEll",
+            "EllEnc"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerEll",
+              "localizador": "Namensformen; Beschreibung; Larsa, Asur y Telasar",
+              "acceso": "HTML consultado, líneas 18–41"
+            },
+            {
+              "fuente": "EllEnc",
+              "localizador": "Warad-Sin; Ilānṣurā y dificultad fonética",
+              "acceso": "extracto indexado; apertura directa de edición classic falló"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Tipo aprobado referente_o_tipo_discutido (no asumir región por tipo heredado RL02); conservar asociación cartográfica como contexto, RL-04 retirar marcador Elasar (?) si representa punto no sustentado. Mantener hipótesis anatolias/Urartu en matriz académica cerrada, no como identificación principal. Astour referencia candidata, no consultada directamente. No alterar Arioc onomástico.",
+      "palabras": 260,
+      "bibliografia_candidata": [
+        "Astour"
+      ],
+      "fecha_aprobacion": "2026-12-14"
+    }
+  ],
+  "control": {
+    "fichas": 2,
+    "ids_unicos": 2,
+    "unidades": 18,
+    "ids_unidades_unicos": 18,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "academicas_preservadas": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "etimologias": true,
+    "previos_cerrados": true,
+    "cobertura_familia": true,
+    "publicacion": false
+  },
+  "siguiente": "RL-03A-RL-03d.1",
+  "siguiente_fichas": [
+    "Asiria",
+    "Cala",
+    "Ciudad de Nacor"
+  ],
+  "limites": "Matriz por párrafo, no validación por proposición fina. Potts y Bartelmus resúmenes; Álvarez-Mon y Granerød extractos indexados; Astour referencia heredada no reconfirmada; pasajes externos indexados. No CI ni publicación. División de RL03d.1 en tres primeras fichas propuesta por extensión; no altera plan académico.",
+  "publicacion": false,
+  "control_final": {
+    "fichas": 2,
+    "unidades": 18,
+    "ids_unicos": 18,
+    "matriz_sincronizada": true,
+    "fuentes_resueltas": true,
+    "orden_correcto": true,
+    "etimologias": true,
+    "academicas_preservadas": true,
+    "tipos_correctos": true,
+    "menciones_intactas": true,
+    "mapas_intactos": true,
+    "previos_cerrados": true,
+    "familia_fichas": 8,
+    "familia_unicas": 8,
+    "familia_cobertura": true,
+    "familia_unidades": 77,
+    "familia_palabras": 3993,
+    "publicacion": false,
+    "alcance": "control editorial documental; cotejo bibliográfico fino RL-05",
+    "fecha": "2026-12-14"
+  },
+  "cierre": {
+    "fecha": "2026-12-14",
+    "siguiente": "RL-03A-RL-03d.1",
+    "publicacion": false
+  },
+  "cierre_familia": {
+    "fase": "RL-03A-RL-03c",
+    "estado": "cerrada_definitivamente",
+    "sublotes": [
+      "RL-03A-RL-03c.1",
+      "RL-03A-RL-03c.2",
+      "RL-03A-RL-03c.3"
+    ],
+    "fecha": "2026-12-14",
+    "fichas": 8,
+    "unidades": 77,
+    "palabras": 3993,
+    "reservas": "RL-04 cartografía; RL-05 bibliografía, menciones y relaciones; RL-06 integración; incidencia onomástica Elam pendiente."
+  }
+}

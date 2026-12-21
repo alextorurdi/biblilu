@@ -1,0 +1,1380 @@
+{
+  "fase": "RL-03k.2",
+  "fecha": "2026-12-15",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03k1-propuestas-integrales.json",
+      "sha": "7286cc1b82669b63ba2c24ae825092199ba1e2fa"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_25_50_bes.json",
+      "localizador": "Gn 36:31–39",
+      "acceso": "JSON consultado directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "cuatro registros, inventarios y mapas",
+      "acceso": "JSON consultado directamente"
+    },
+    "Cr": {
+      "autor": "Mechon-Mamre, Hebrew Bible in English",
+      "url": "https://mechon-mamre.org/e/et/et25a01.htm",
+      "localizador": "1 Cr 1:46–50",
+      "acceso": "extracto de los versículos consultado directamente"
+    },
+    "CrHeb": {
+      "autor": "Sefaria, I Chronicles 1",
+      "url": "https://www.sefaria.org/I_Chronicles.1?lang=bi",
+      "localizador": "1 Cr 1:46–50, especialmente Pai",
+      "acceso": "texto hebreo y traducción recuperados en extracto"
+    },
+    "Avit": {
+      "autor": "Jericke, D. (2015; actualización 2021). Awit. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=12",
+      "localizador": "descripción, líneas 38–40; bibliografía 45–50",
+      "acceso": "entrada consultada directamente"
+    },
+    "Masreca": {
+      "autor": "Jericke, D. (2016; actualización 2024). Masreka. Ortsangaben der Bibel.",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=76",
+      "localizador": "descripción, candidatos, prospecciones de Hisma y bibliografía",
+      "acceso": "texto de la entrada recuperado"
+    },
+    "Pau": {
+      "autor": "Jericke, D. (2016; actualización 2019). Pagu. Ortsangaben der Bibel.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=91",
+      "localizador": "descripción, LXX, Eusebio y Wadi Fāʿī",
+      "acceso": "texto de la entrada recuperado"
+    },
+    "Peor": {
+      "autor": "Jericke, D. (2014). Peor. WiBiLex.",
+      "url": "https://www.die-bibel.de/stichwort/30724",
+      "localizador": "§1–2.1: nombre y monte en Moab",
+      "acceso": "extracto consultado"
+    },
+    "Rehobot": {
+      "autor": "Jericke, D. (2016; actualización 2021). Rehobot am Strom. Ortsangaben der Bibel.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=98",
+      "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+      "acceso": "entrada consultada directamente"
+    },
+    "Pozo": {
+      "autor": "Jericke, D. Rehobot. Ortsangaben der Bibel.",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=97",
+      "localizador": "Gn 26:22, pozo y significado",
+      "acceso": "extracto consultado"
+    },
+    "AvLex": {
+      "autor": "Strong y Brown–Driver–Briggs, entrada H5762",
+      "url": "https://biblehub.com/hebrew/5762.htm",
+      "localizador": "grafía, usos y propuesta de derivación",
+      "acceso": "entrada lexicográfica consultada directamente"
+    },
+    "MasLex": {
+      "autor": "Strong y Brown–Driver–Briggs, entrada H4957",
+      "url": "https://biblehub.com/hebrew/4957.htm",
+      "localizador": "grafía, usos y propuesta de derivación",
+      "acceso": "entrada lexicográfica consultada directamente"
+    },
+    "PauLex": {
+      "autor": "Strong y Brown–Driver–Briggs, entrada H6464",
+      "url": "https://biblehub.com/hebrew/6464.htm",
+      "localizador": "grafía, usos y propuesta de derivación",
+      "acceso": "entrada lexicográfica consultada directamente"
+    },
+    "RehLex": {
+      "autor": "Strong y Brown–Driver–Briggs, entrada H7344",
+      "url": "https://biblehub.com/hebrew/7344.htm",
+      "localizador": "grafía, usos y propuesta de derivación",
+      "acceso": "entrada lexicográfica consultada directamente"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/avit",
+      "titulo": "Avit",
+      "propuesta": "RL-03k.2a",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "עֲוִית",
+      "transliteracion": "ʿăwîṯ",
+      "tipo": "asentamiento",
+      "principal": "lugares/avit",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad relacionada con Hadad, hijo de Bedad, uno de los reyes de Edom mencionados en Génesis. Su emplazamiento es desconocido."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 36:35 señala que Hadad sucedió a Husam y derrotó a los madianitas en territorio de Moab. Su ciudad se llamaba Avit. Después de su muerte reinó Samla de Masreca.",
+            "Esta información aparece también en la relación de reyes de Edom de 1 Crónicas 1:46."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Se ha propuesto identificar Avit con las colinas de el-Ġuwēte, en el extremo oriental de Moab, atendiendo a la semejanza de los nombres y a la victoria de Hadad sobre Madián en aquella región.",
+            "Otra hipótesis, formulada por Félix-Marie Abel, sitúa Avit en Khirbet el-Jitte, aproximadamente doce kilómetros al oeste de Maán, en el sur de Jordania."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʿăwîṯ se ha relacionado tradicionalmente con la raíz ʿ-w-h, que expresa la idea de torcer o deformar, de donde procede su posible interpretación como «ruinas». Su etimología histórica es incierta."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:35"
+        ],
+        "apoyo": [
+          "Gn 36:34–36",
+          "1 Cr 1:46"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/moab",
+        "lugares/masreca"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Avit",
+        "Cr",
+        "AvLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/avit-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad relacionada con Hadad, hijo de Bedad, uno de los reyes de Edom mencionados en Génesis. Su emplazamiento es desconocido.",
+          "referencias": "Gn 36:35",
+          "fuentes": [
+            "BES",
+            "Avit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Avit",
+              "localizador": "descripción, líneas 38–40; bibliografía 45–50",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36:35 señala que Hadad sucedió a Husam y derrotó a los madianitas en territorio de Moab. Su ciudad se llamaba Avit. Después de su muerte reinó Samla de Masreca.",
+          "referencias": "Gn 36:34–36",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Esta información aparece también en la relación de reyes de Edom de 1 Crónicas 1:46.",
+          "referencias": "1 Cr 1:46",
+          "fuentes": [
+            "Cr"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Se ha propuesto identificar Avit con las colinas de el-Ġuwēte, en el extremo oriental de Moab, atendiendo a la semejanza de los nombres y a la victoria de Hadad sobre Madián en aquella región.",
+          "referencias": "propuesta moabita",
+          "fuentes": [
+            "Avit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avit",
+              "localizador": "descripción, líneas 38–40; bibliografía 45–50",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otra hipótesis, formulada por Félix-Marie Abel, sitúa Avit en Khirbet el-Jitte, aproximadamente doce kilómetros al oeste de Maán, en el sur de Jordania.",
+          "referencias": "Abel 1938, p. 257, citado por Jericke",
+          "fuentes": [
+            "Avit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avit",
+              "localizador": "descripción, líneas 38–40; bibliografía 45–50",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ʿăwîṯ se ha relacionado tradicionalmente con la raíz ʿ-w-h, que expresa la idea de torcer o deformar, de donde procede su posible interpretación como «ruinas». Su etimología histórica es incierta.",
+          "referencias": "H5762; Strong y NAS",
+          "fuentes": [
+            "AvLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AvLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/avit-A1",
+          "texto": "Conservar una mención y ausencia de mapa autónomo.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "cuatro registros, inventarios y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-A2",
+          "texto": "Incluir Khirbet el-Jitte y propuesta moabita sin deducir origen de Hadad de su victoria en Moab.",
+          "fuentes": [
+            "Avit"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Avit",
+              "localizador": "descripción, líneas 38–40; bibliografía 45–50",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/avit-A3",
+          "texto": "Mantener «ruinas» como hipótesis tradicional, no significado establecido.",
+          "fuentes": [
+            "AvLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AvLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Jericke no documenta arqueología en Khirbet el-Jitte; no fijar coordenadas. RL-05 cotejar Abel y Gesenius originales.",
+      "palabras": 155,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:35"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/masreca",
+      "titulo": "Masreca",
+      "propuesta": "RL-03k.2b",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "מַשְׂרֵקָה",
+      "transliteracion": "maśrēqāh",
+      "tipo": "asentamiento",
+      "principal": "lugares/masreca",
+      "certeza_ubicacion": "Jebel Mishraq candidato; no confirmado",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Localidad de procedencia de Samla, uno de los reyes de Edom enumerados en Génesis."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Tras la muerte de Hadad, Samla de Masreca reinó en Edom. A su muerte le sucedió Saúl de Rehobot junto al río (Gn 36:36–37). La misma sucesión se recoge en 1 Crónicas 1:47–48."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Eusebio de Cesarea situó Masreca en la región de Gebalene, denominación empleada en la Antigüedad tardía para una parte del territorio montañoso de Edom.",
+            "Una de las principales propuestas identifica Masreca con el entorno de Jebel Mishraq, una colina aislada situada aproximadamente treinta y seis kilómetros al suroeste de Maán, en el extremo occidental de la meseta de Hisma.",
+            "Las prospecciones arqueológicas han documentado presencia humana durante la Edad del Hierro en esta región, especialmente en el cercano Tell el-Kharaza. La identificación concreta de Masreca continúa siendo incierta."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre maśrēqāh se ha relacionado con el sustantivo hebreo śōrēq, que designa una vid de calidad selecta. De esta relación procede la interpretación tradicional del topónimo como «viñedo»."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:36"
+        ],
+        "apoyo": [
+          "Gn 36:36–37",
+          "1 Cr 1:47–48"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/avit",
+        "lugares/rehobot-del-rio",
+        "lugares/seir"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Cr",
+        "Masreca",
+        "MasLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/masreca-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Localidad de procedencia de Samla, uno de los reyes de Edom enumerados en Génesis.",
+          "referencias": "Gn 36:36",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Tras la muerte de Hadad, Samla de Masreca reinó en Edom. A su muerte le sucedió Saúl de Rehobot junto al río (Gn 36:36–37). La misma sucesión se recoge en 1 Crónicas 1:47–48.",
+          "referencias": "Gn 36:36–37; 1 Cr 1:47–48",
+          "fuentes": [
+            "BES",
+            "Cr"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Eusebio de Cesarea situó Masreca en la región de Gebalene, denominación empleada en la Antigüedad tardía para una parte del territorio montañoso de Edom.",
+          "referencias": "Onomasticon, referido por Jericke",
+          "fuentes": [
+            "Masreca"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Masreca",
+              "localizador": "descripción, candidatos, prospecciones de Hisma y bibliografía",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una de las principales propuestas identifica Masreca con el entorno de Jebel Mishraq, una colina aislada situada aproximadamente treinta y seis kilómetros al suroeste de Maán, en el extremo occidental de la meseta de Hisma.",
+          "referencias": "candidato y relieve",
+          "fuentes": [
+            "Masreca"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Masreca",
+              "localizador": "descripción, candidatos, prospecciones de Hisma y bibliografía",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Las prospecciones arqueológicas han documentado presencia humana durante la Edad del Hierro en esta región, especialmente en el cercano Tell el-Kharaza. La identificación concreta de Masreca continúa siendo incierta.",
+          "referencias": "prospecciones de Jobling y Tell el-Kharaza",
+          "fuentes": [
+            "Masreca"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Masreca",
+              "localizador": "descripción, candidatos, prospecciones de Hisma y bibliografía",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre maśrēqāh se ha relacionado con el sustantivo hebreo śōrēq, que designa una vid de calidad selecta. De esta relación procede la interpretación tradicional del topónimo como «viñedo».",
+          "referencias": "H4957; Strong",
+          "fuentes": [
+            "MasLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MasLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/masreca-A1",
+          "texto": "Conservar una mención y ausencia de mapa.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "cuatro registros, inventarios y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-A2",
+          "texto": "Mantener Jebel Mishraq como candidato; diferenciar evidencia arqueológica regional y lugar identificado.",
+          "fuentes": [
+            "Masreca"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Masreca",
+              "localizador": "descripción, candidatos, prospecciones de Hisma y bibliografía",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/masreca-A3",
+          "texto": "Incluir interpretación de viñedo con carácter tradicional.",
+          "fuentes": [
+            "MasLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MasLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05 cotejar Jobling 1981/1983, Abel y léxico original. RL-04 no fijar punto sin evaluación.",
+      "palabras": 164,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:36"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/pau",
+      "titulo": "Pau",
+      "propuesta": "RL-03k.2c",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "פָּעוּ · פָּעִי",
+      "transliteracion": "pāʿû · pāʿî",
+      "tipo": "asentamiento",
+      "principal": "lugares/pau",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad relacionada con Hadar, el último de los ocho reyes de Edom enumerados en Génesis 36. Su ubicación es desconocida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 36:39 señala que Hadar sucedió a Baal-hanán y que su ciudad se llamaba Pau. El relato menciona asimismo a su esposa Mehetabel, hija de Matred.",
+            "El pasaje paralelo de 1 Crónicas 1:50 presenta las variantes Hadad para el nombre del rey y Pai para el de la ciudad."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La Septuaginta relaciona Pau con Peor, la montaña de Moab mencionada en el relato de Balaam. Eusebio de Cesarea, por su parte, sitúa el lugar en Gebalene, dentro del ámbito territorial de Edom.",
+            "También se ha propuesto una localización en el Wadi Fa'i, al suroeste del mar Muerto, atendiendo a la semejanza de los nombres. Las condiciones ambientales de este valle dificultan su identificación con un asentamiento permanente."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre pāʿû se ha relacionado con la raíz hebrea p-ʿ-h, empleada para expresar la acción de gemir o emitir un grito. El sentido original del topónimo es incierto."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:39"
+        ],
+        "apoyo": [
+          "Gn 36:39",
+          "1 Cr 1:50",
+          "Nm 23:28 (contexto de propuesta antigua)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Pai"
+      ],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/seir",
+        "lugares/moab"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Pau",
+        "Cr",
+        "CrHeb",
+        "Peor",
+        "PauLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/pau-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad relacionada con Hadar, el último de los ocho reyes de Edom enumerados en Génesis 36. Su ubicación es desconocida.",
+          "referencias": "Gn 36:31–39",
+          "fuentes": [
+            "BES",
+            "Pau"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Pau",
+              "localizador": "descripción, LXX, Eusebio y Wadi Fāʿī",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36:39 señala que Hadar sucedió a Baal-hanán y que su ciudad se llamaba Pau. El relato menciona asimismo a su esposa Mehetabel, hija de Matred.",
+          "referencias": "Gn 36:39",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "El pasaje paralelo de 1 Crónicas 1:50 presenta las variantes Hadad para el nombre del rey y Pai para el de la ciudad.",
+          "referencias": "1 Cr 1:50",
+          "fuentes": [
+            "Cr",
+            "CrHeb"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            },
+            {
+              "fuente": "CrHeb",
+              "localizador": "1 Cr 1:46–50, especialmente Pai",
+              "acceso": "texto hebreo y traducción recuperados en extracto"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La Septuaginta relaciona Pau con Peor, la montaña de Moab mencionada en el relato de Balaam. Eusebio de Cesarea, por su parte, sitúa el lugar en Gebalene, dentro del ámbito territorial de Edom.",
+          "referencias": "LXX; Nm 23:28; Onomasticon",
+          "fuentes": [
+            "Pau",
+            "Peor"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Pau",
+              "localizador": "descripción, LXX, Eusebio y Wadi Fāʿī",
+              "acceso": "texto de la entrada recuperado"
+            },
+            {
+              "fuente": "Peor",
+              "localizador": "§1–2.1: nombre y monte en Moab",
+              "acceso": "extracto consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "También se ha propuesto una localización en el Wadi Fa'i, al suroeste del mar Muerto, atendiendo a la semejanza de los nombres. Las condiciones ambientales de este valle dificultan su identificación con un asentamiento permanente.",
+          "referencias": "propuesta Musil 1908 y crítica de Jericke",
+          "fuentes": [
+            "Pau"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Pau",
+              "localizador": "descripción, LXX, Eusebio y Wadi Fāʿī",
+              "acceso": "texto de la entrada recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre pāʿû se ha relacionado con la raíz hebrea p-ʿ-h, empleada para expresar la acción de gemir o emitir un grito. El sentido original del topónimo es incierto.",
+          "referencias": "H6464",
+          "fuentes": [
+            "PauLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "PauLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/pau-A1",
+          "texto": "Conservar título BES y mención propia; añadir variante Pai de 1 Cr 1:50.",
+          "fuentes": [
+            "BES",
+            "Cr",
+            "CrHeb"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            },
+            {
+              "fuente": "CrHeb",
+              "localizador": "1 Cr 1:46–50, especialmente Pai",
+              "acceso": "texto hebreo y traducción recuperados en extracto"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-A2",
+          "texto": "Distinguir identificación LXX con Peor, Eusebio y propuesta Wadi Fa'i; no fijar localización.",
+          "fuentes": [
+            "Pau",
+            "Peor"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Pau",
+              "localizador": "descripción, LXX, Eusebio y Wadi Fāʿī",
+              "acceso": "texto de la entrada recuperado"
+            },
+            {
+              "fuente": "Peor",
+              "localizador": "§1–2.1: nombre y monte en Moab",
+              "acceso": "extracto consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/pau-A3",
+          "texto": "Mantener hipótesis léxica, no significado histórico seguro.",
+          "fuentes": [
+            "PauLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "PauLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05 cotejar LXX y Onomasticon originales; no confundir Hadar/Hadad final con Hadad hijo de Bedad. Variante Pai solo para índice/buscador en RL-06.",
+      "palabras": 166,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:39"
+        ],
+        "html_sha": null
+      },
+      "estado_variantes": "aprobadas_integracion_RL06"
+    },
+    {
+      "id_ficha": "lugares/rehobot-del-rio",
+      "titulo": "Rehobot junto al río",
+      "propuesta": "RL-03k.2d",
+      "nivel": "breve ampliado",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "רְחֹבוֹת הַנָּהָר",
+      "transliteracion": "rəḥōḇôṯ hannāhār",
+      "tipo": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "principal": "lugares/rehobot-del-rio",
+      "certeza_ubicacion": "desconocida; asentamiento o región",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar de procedencia de Saúl, uno de los reyes de Edom enumerados en Génesis. Su denominación hace referencia a un río cuya identidad es discutida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 36:37 señala que, después de la muerte de Samla de Masreca, reinó Saúl de Rehobot, junto al río. A su muerte le sucedió Baal-hanán, hijo de Acbor (Gn 36:38).",
+            "La misma información aparece en 1 Crónicas 1:48–49. Ambos textos indican la procedencia de Saúl, pero no especifican que ejerciera su reinado desde aquella localidad."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La expresión hebrea hannāhār, «el río», designa frecuentemente el Éufrates en los textos bíblicos. Por ello, una de las interpretaciones tradicionales sitúa Rehobot en el norte de Siria o de Mesopotamia, fuera del territorio histórico de Edom.",
+            "Otras propuestas buscan el lugar en el sur de Jordania. Entre ellas se encuentran Ras er-Rihab, al sur del Wadi al-Hasa, y la cuenca del Wadi Ghuwayr, próxima al distrito minero de Faynan. Esta última interpretación considera que el nombre podría designar una región y no necesariamente una población.",
+            "Eusebio de Cesarea situó Rehobot en Gebalene y la describió como una ciudad con una fortificación. Se ha relacionado esta tradición con la localidad tardorromana de Robatha, posiblemente situada en er-Rashadiya.",
+            "También se ha planteado una identificación en el Neguev, atendiendo a la expansión occidental de Edom y a la existencia de topónimos semejantes en aquella región. Su emplazamiento exacto continúa siendo desconocido."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Rəḥōḇôṯ es el plural de rəḥôḇ, sustantivo que designa un espacio abierto o una plaza. La expresión completa puede interpretarse como «espacios abiertos junto al río».",
+            "Debe distinguirse del pozo Rehobot, nombrado por Isaac en Génesis 26:22, y de Rehobot-ir, mencionado en el contexto de Asiria."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:37"
+        ],
+        "apoyo": [
+          "Gn 36:37–38",
+          "1 Cr 1:48–49",
+          "Gn 26:22 (homónimo)",
+          "Gn 10:11 (homónimo)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Rehobot junto al Río",
+        "Rehobot, junto al río"
+      ],
+      "relaciones_candidatas": [
+        "lugares/edom",
+        "lugares/seir",
+        "lugares/masreca",
+        "lugares/neguev",
+        "lugares/eufrates",
+        "lugares/rehobot-pozo",
+        "lugares/rehoboot"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Rehobot",
+        "Cr",
+        "RehLex",
+        "Pozo",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/rehobot-del-rio-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar de procedencia de Saúl, uno de los reyes de Edom enumerados en Génesis. Su denominación hace referencia a un río cuya identidad es discutida.",
+          "referencias": "Gn 36:37",
+          "fuentes": [
+            "BES",
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 36:37 señala que, después de la muerte de Samla de Masreca, reinó Saúl de Rehobot, junto al río. A su muerte le sucedió Baal-hanán, hijo de Acbor (Gn 36:38).",
+          "referencias": "Gn 36:37–38",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "La misma información aparece en 1 Crónicas 1:48–49. Ambos textos indican la procedencia de Saúl, pero no especifican que ejerciera su reinado desde aquella localidad.",
+          "referencias": "1 Cr 1:48–49",
+          "fuentes": [
+            "Cr",
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            },
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La expresión hebrea hannāhār, «el río», designa frecuentemente el Éufrates en los textos bíblicos. Por ello, una de las interpretaciones tradicionales sitúa Rehobot en el norte de Siria o de Mesopotamia, fuera del territorio histórico de Edom.",
+          "referencias": "líneas 38–42",
+          "fuentes": [
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otras propuestas buscan el lugar en el sur de Jordania. Entre ellas se encuentran Ras er-Rihab, al sur del Wadi al-Hasa, y la cuenca del Wadi Ghuwayr, próxima al distrito minero de Faynan. Esta última interpretación considera que el nombre podría designar una región y no necesariamente una población.",
+          "referencias": "líneas 42–43; Knauf 1987",
+          "fuentes": [
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Eusebio de Cesarea situó Rehobot en Gebalene y la describió como una ciudad con una fortificación. Se ha relacionado esta tradición con la localidad tardorromana de Robatha, posiblemente situada en er-Rashadiya.",
+          "referencias": "línea 44; Jericke y Schmitt 1993",
+          "fuentes": [
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "También se ha planteado una identificación en el Neguev, atendiendo a la expansión occidental de Edom y a la existencia de topónimos semejantes en aquella región. Su emplazamiento exacto continúa siendo desconocido.",
+          "referencias": "líneas 46–47",
+          "fuentes": [
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R8",
+          "seccion": "Etimología",
+          "texto": "Rəḥōḇôṯ es el plural de rəḥôḇ, sustantivo que designa un espacio abierto o una plaza. La expresión completa puede interpretarse como «espacios abiertos junto al río».",
+          "referencias": "H7344 y forma hebrea",
+          "fuentes": [
+            "RehLex",
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RehLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            },
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-R9",
+          "seccion": "Etimología",
+          "texto": "Debe distinguirse del pozo Rehobot, nombrado por Isaac en Génesis 26:22, y de Rehobot-ir, mencionado en el contexto de Asiria.",
+          "referencias": "Gn 26:22; Gn 10:11 según léxico",
+          "fuentes": [
+            "BES",
+            "RehLex",
+            "Pozo"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RehLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            },
+            {
+              "fuente": "Pozo",
+              "localizador": "Gn 26:22, pozo y significado",
+              "acceso": "extracto consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/rehobot-del-rio-A1",
+          "texto": "Conservar una mención, ausencia de mapa y título; distinguir origen y sede de reinado.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Cr",
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 36:31–39",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "cuatro registros, inventarios y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Cr",
+              "localizador": "1 Cr 1:46–50",
+              "acceso": "extracto de los versículos consultado directamente"
+            },
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-A2",
+          "texto": "Presentar Éufrates, Ras er-Rihab, Wadi Ghuwayr, tradición Robatha y posibilidad occidental; no dar preferencia a Ras er-Rihab.",
+          "fuentes": [
+            "Rehobot"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-A3",
+          "texto": "Proponer tipo referente_o_tipo_discutido en lugar de asentamiento, sin cambiar catálogo antes de aprobación; una región es posible.",
+          "fuentes": [
+            "Rehobot",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rehobot",
+              "localizador": "líneas 38–47: procedencia, Éufrates, candidatos, naturaleza del referente",
+              "acceso": "entrada consultada directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "cuatro registros, inventarios y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/rehobot-del-rio-A4",
+          "texto": "Mantener tres referentes independientes y etimología léxica; no transferir menciones del pozo ni nota de Rehobot-ir.",
+          "fuentes": [
+            "RehLex",
+            "Pozo",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RehLex",
+              "localizador": "grafía, usos y propuesta de derivación",
+              "acceso": "entrada lexicográfica consultada directamente"
+            },
+            {
+              "fuente": "Pozo",
+              "localizador": "Gn 26:22, pozo y significado",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "cuatro registros, inventarios y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Jericke juzga débil la candidatura Ras er-Rihab y poco probable el escenario mesopotámico; no asignar igual fuerza a todas las propuestas ni coordenadas. RL-05 cotejar fuentes originales y naturaleza; RL-06 aplicar tipo solo si aprobado.",
+      "palabras": 275,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 36:37"
+        ],
+        "html_sha": null
+      },
+      "tipo_anterior": "asentamiento",
+      "estado_tipo_propuesto": "aprobado_integracion_RL06"
+    }
+  ],
+  "control": {
+    "fichas": 4,
+    "unidades": 27,
+    "decisiones_academicas": 13,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "previo_cerrado": true,
+    "publicacion": false,
+    "matriz": true,
+    "fuentes": true,
+    "unicos": true,
+    "menciones": true,
+    "mapas": true,
+    "relaciones": true,
+    "previo": true,
+    "academicas_aprobadas": 4,
+    "redacciones_aprobadas": 4,
+    "pendientes": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03K2-PAI",
+      "estado": "aprobada_integracion_RL06",
+      "texto": "Añadir Pai como variante de Pau; preservar título BES."
+    },
+    {
+      "id": "RL-03K2-REH-TIPO",
+      "estado": "aprobada_integracion_RL06",
+      "texto": "Proponer referente_o_tipo_discutido; preservar ID, título, mención y tipo heredado hasta autorización."
+    },
+    {
+      "id": "RL-03K2-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "texto": "Cuatro localidades sin mapa heredado ni localización confirmada; no introducir marcadores de certeza."
+    }
+  ],
+  "siguiente": "RL-03l.1",
+  "siguiente_fichas": [
+    "Egipto",
+    "Gosén",
+    "Nilo",
+    "On",
+    "Ramesés"
+  ],
+  "limites": "Entradas de Jericke y léxicos contrastadas; bibliografía secundaria recuperada en extractos, fuentes antiguas y obras citadas por Jericke no leídas íntegramente. Gn 36 cotejado en BES y referencias de 1 Cr en fuente externa. Sin cambios en HTML, BES, cartografía o publicación.",
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-15",
+    "fichas": 4,
+    "decisiones_academicas": 13,
+    "unidades": 27,
+    "menciones": 4,
+    "mapas": 0,
+    "siguiente": "RL-03l.1",
+    "publicacion": false
+  },
+  "cierre_familia": {
+    "fase": "RL-03k",
+    "estado": "cerrada_definitivamente",
+    "fecha": "2026-12-15",
+    "fichas": 8,
+    "decisiones_academicas": 29,
+    "unidades": 73,
+    "menciones": 19,
+    "mapas": 4,
+    "publicacion": false
+  }
+}

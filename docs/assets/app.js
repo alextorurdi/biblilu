@@ -10,7 +10,7 @@
     const request=++requestSerial;
     try{
       entriesPromise ||= fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
-      const entry=(await entriesPromise)[link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
+      const entry=(await entriesPromise)[link.dataset.entry==='lugares/tigris'?'lugares/hidekel':link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
       const tribe=entry.tribe_modal, material=entry.material_modal, object=entry.object_modal, living=entry.living_modal, instrument=link.dataset.entry.startsWith('instrumentos/')?entry.instrument_modal:null;
       modalOrigin=link;
       const content=document.querySelector('#dialog-content');content.replaceChildren();
@@ -21,10 +21,12 @@
       if(object?.transliteration){const sub=document.createElement('span');sub.className='object-title-secondary';sub.textContent=object.transliteration;title.append(sub);}
       if(living?.transliteration||living?.qualifier){const sub=document.createElement('span');sub.className='living-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';if(living.transliteration)sub.style.fontStyle='italic';sub.textContent=living.transliteration||'('+living.qualifier+')';title.append(sub);}
       if(instrument?.transliteration){const sub=document.createElement('span');sub.className='instrument-title-secondary';sub.textContent=instrument.transliteration;title.append(sub);}
-      const paragraphs=instrument?instrument.paragraphs:living?living.paragraphs:object?object.paragraphs:material?material.paragraphs:[entry.body];
+      const place=entry.place_modal;
+      if(place?.subtitle){const sub=document.createElement('span');sub.className='place-secondary';sub.textContent=place.subtitle;title.append(sub);}
+      const paragraphs=place?place.paragraphs:instrument?instrument.paragraphs:living?living.paragraphs:object?object.paragraphs:material?material.paragraphs:[entry.body];
       const texts=paragraphs.map(body=>{const p=document.createElement('p');p.className='dialog-text';p.textContent=body;return p;});
       const full=document.createElement('a');full.href=instrument?base+'apendices/'+instrument.canonical+'/index.html':living?base+'apendices/'+living.canonical+'/index.html':object?base+'apendices/'+object.canonical+'/index.html':material?base+'apendices/'+material.canonical+'/index.html':tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
-      const referralLinks=[];if(living?.referral){const p=document.createElement('p');p.className='dialog-text';const a=document.createElement('a');a.href=base+'apendices/'+living.referral.canonical+'/index.html';a.textContent='Ver '+living.referral.name+' ↗';p.append(a);referralLinks.push(p);}
+      const referralLinks=[];const referral=place?.referral||living?.referral;if(referral){const p=document.createElement('p');p.className='dialog-text';const a=document.createElement('a');a.href=base+'apendices/'+referral.canonical+'/index.html';a.textContent='Ver '+referral.name+' ↗';p.append(a);referralLinks.push(p);}
       content.append(cat,title,...texts,...referralLinks,full);if(!dialog.open)dialog.showModal();dialog.scrollTop=0;dialog.querySelector('.close')?.focus();
       const relatedTribes={"lugares/ur-de-los-caldeos":"tribus/caldeos","onomastico/elam":"tribus/elamitas","lugares/elam":"tribus/elamitas","onomastico/sidon":"tribus/sidonios","lugares/sidon":"tribus/sidonios","onomastico/efrain":"tribus/efrain","onomastico/manases":"tribus/manases","onomastico/ruben":"tribus/ruben","onomastico/simeon":"tribus/simeon","onomastico/levi":"tribus/levitas","onomastico/jacob":"tribus/israelitas"};
       const related=relatedTribes[link.dataset.entry];
@@ -37,10 +39,10 @@
       if(link.dataset.entry.startsWith('lugares/')){
         fetch(base+'assets/mapas/catalogo.json').then(r=>{if(!r.ok)throw Error('mapas');return r.json()}).then(maps=>{
           if(!title.isConnected||!dialog.open)return;
-          const matches=maps.filter(m=>m.labels.some(l=>l.entries.includes(link.dataset.entry)));
+          const placeId=link.dataset.entry==='lugares/tigris'?'lugares/hidekel':link.dataset.entry;const matches=maps.filter(m=>m.labels.some(l=>l.entries.includes(placeId))||(placeId==='lugares/encina-de-more'&&m.id==='viaje-1'));
           const group=document.createElement('div');group.className='map-links';
           const heading=document.createElement('strong');heading.textContent='En los mapas';group.append(heading);
-          for(const m of matches){const a=document.createElement('a');a.href=base+'apendices/mapas/index.html#mapa='+m.id+'&lugar='+encodeURIComponent(link.dataset.entry);a.textContent=m.title+' ↗';group.append(a)}
+          for(const m of matches){const context=placeId==='lugares/encina-de-more'||(placeId==='lugares/rehobot-pozo'&&m.id==='p6-17-3');const a=document.createElement('a');a.href=base+'apendices/mapas/index.html#mapa='+m.id+(context?'&contexto=':'&lugar=')+encodeURIComponent(placeId);a.textContent=m.title+(context?' (contexto)':'')+' ↗';group.append(a)}
           if(!matches.length)group.append('Este lugar todavía no está señalado en los mapas disponibles.');
           content.append(group);
         }).catch(()=>{});

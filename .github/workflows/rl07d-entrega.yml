@@ -1,0 +1,40 @@
+name: RL-07d · Verificar entrega de Lugares
+on:
+  push:
+    branches: [entrega-lugares-rl07d, main]
+    paths: ['editorial/rl-lugares/rl07/autorizacion.json', '.github/workflows/rl07d-entrega.yml', 'scripts/verificar_rl07.py', 'editorial/rl-lugares/rl07/publico.cjs']
+permissions:
+  contents: read
+  pages: read
+jobs:
+  control:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Confirmar Pages y reconstrucción exacta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq .source | jq -e '.branch=="main" and .path=="/docs"'
+          node scripts/build_registry.mjs --check
+          python scripts/build.py --check
+          git diff --exit-code
+      - name: Instalar Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/rl" --no-audit --no-fund playwright@1.55.1
+          "$RUNNER_TEMP/rl/node_modules/.bin/playwright" install chromium --only-shell
+      - name: Control de la copia preparada
+        if: github.ref != 'refs/heads/main'
+        run: NODE_PATH="$RUNNER_TEMP/rl/node_modules" node editorial/rl-lugares/rl06/navegador.cjs
+      - name: Comprobar archivos publicados y navegación real
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python scripts/verificar_rl07.py
+          NODE_PATH="$RUNNER_TEMP/rl/node_modules" node editorial/rl-lugares/rl07/publico.cjs

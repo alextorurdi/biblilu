@@ -1,0 +1,67 @@
+{
+  "fase": "RL-04b.2d.14c",
+  "estado": "reparacion_topologica_candidata_y_regeneracion_local_completadas",
+  "fuentes_git": {
+    "land": "e40741ed9ca6cff026dcd9eeccb0a908dd424d83",
+    "coastline": "7f81592f7f422d42897dcd2beb7d762ad2362060",
+    "rivers": "254d52bfd648eb8723885094d8cdfccf8a51709b",
+    "lakes": "7b7d3a76086002f4a24e114d52b1356c33ca68de"
+  },
+  "verificacion": "Los cuatro archivos adjuntos coinciden byte a byte con los blobs Git mediante SHA-1 de objeto Git.",
+  "motor": {
+    "shapely": "2.1.2",
+    "geos": "3.13.1"
+  },
+  "original": {
+    "entidades": 185,
+    "validas": 184,
+    "incidencia": "land feature index 0: Self-intersection[39.155714 44]",
+    "no_simples": [
+      "rivers[6] Tigris",
+      "rivers[25] Euphrates"
+    ],
+    "nota": "Lineas validas; conectividad no certificada."
+  },
+  "reparacion": {
+    "metodo": "make_valid(method='structure', keep_collapsed=False)",
+    "entidad": 0,
+    "area_original_grados_cuadrados": 560.1421042799398,
+    "area_structure": 560.1421042799433,
+    "area_linework": 591.37744922608,
+    "partes_originales": 7,
+    "partes_reparadas": 13,
+    "entidades_validas": 185,
+    "union_terrestre_valida": true,
+    "solapamientos_area_positiva_detectados": 0,
+    "sha256_derivado": "93ad0cb23996e1d66a8a159d1c08a7d697c633eccb931a656e72e326e50d5ae6"
+  },
+  "regeneracion": [
+    {
+      "region": "oriente-proximo",
+      "pixels": 1840000,
+      "pixels_modificados": 20560,
+      "ssim": 0.9721825723954681
+    },
+    {
+      "region": "canaan",
+      "pixels": 499968,
+      "pixels_modificados": 985,
+      "ssim": 0.9939518047225052
+    },
+    {
+      "region": "delta-nilo",
+      "pixels": 317376,
+      "pixels_modificados": 2279,
+      "ssim": 0.9745812292037357
+    }
+  ],
+  "limites": [
+    "Area angular diagnostica, no geodesica; original invalido.",
+    "No se cotejo con capa mundial Natural Earth anterior al recorte.",
+    "No se certifica conectividad fluvial ni geografia antigua.",
+    "Derivados y generador adaptado disponibles en paquete local de conversacion; no se han incorporado a Git.",
+    "Aprobaciones editoriales pendientes no se presuponen."
+  ],
+  "publicacion": false,
+  "siguiente": "Aprobacion del candidato de reparacion y consolidacion reproducible; control del visualizador integrado."
+}

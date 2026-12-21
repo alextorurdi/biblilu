@@ -1,0 +1,3795 @@
+{
+  "fase": "RL-04d",
+  "fecha": "2026-12-16",
+  "estado": "cotejo_individual_completo_pendiente_de_aprobacion",
+  "publicacion": false,
+  "fuentes": [
+    {
+      "path": "editorial/rl-lugares/rl04a3-inventario-archivos-fuentes.json",
+      "sha": "940c9f82c794552c4a40c1d86a3ec7767008e1ac"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04c/control.json",
+      "sha": "7c394ff25ed29806222728f3a50b7b888f729ed4"
+    },
+    {
+      "path": "editorial/rl-lugares/cartografia/rl04c/catalogo-candidato.json",
+      "sha": "41492d17f22171d57d5eee34a34dc2c34c7448f1"
+    },
+    {
+      "path": "docs/assets/mapas/catalogo.json",
+      "sha": "202dfc6e6107e4e449feddb1d3aafad3e9d1dad1"
+    },
+    {
+      "path": "docs/assets/mapas/visor.js",
+      "sha": "99a30cf961a890fa12ba02028b7bef7a10d6a1b0"
+    }
+  ],
+  "prueba_base": {
+    "commit": "93b36034e8cc5f456ab27a171c3e7dbcfa4adfaa",
+    "run": "https://github.com/alextorurdi/biblilu/actions/runs/49798558975",
+    "job": 153424382774,
+    "chromium": "140.0.7339.16",
+    "resultado": "success",
+    "alto_px": 920,
+    "dpr": 1,
+    "casos": 78,
+    "control": {
+      "320": {
+        "vistas": 26,
+        "rotulos_svg": 143,
+        "menos_de_12_px": 142,
+        "minimo_px": 2.32,
+        "maximo_px": 13.4,
+        "minimo_a_ocho_aumentos": 18.59,
+        "cajas_intersectadas_pares": 12,
+        "mapas_con_interseccion": 7,
+        "fuera_del_visor": 0,
+        "desborde_de_pagina": 0
+      },
+      "390": {
+        "vistas": 26,
+        "rotulos_svg": 143,
+        "menos_de_12_px": 141,
+        "minimo_px": 2.88,
+        "maximo_px": 16.63,
+        "minimo_a_ocho_aumentos": 23.07,
+        "cajas_intersectadas_pares": 12,
+        "mapas_con_interseccion": 7,
+        "fuera_del_visor": 0,
+        "desborde_de_pagina": 0
+      },
+      "1440": {
+        "vistas": 26,
+        "rotulos_svg": 143,
+        "menos_de_12_px": 43,
+        "minimo_px": 9.08,
+        "maximo_px": 26.79,
+        "minimo_a_ocho_aumentos": 72.61,
+        "cajas_intersectadas_pares": 11,
+        "mapas_con_interseccion": 7,
+        "fuera_del_visor": 0,
+        "desborde_de_pagina": 0
+      }
+    }
+  },
+  "criterios": [
+    "Revisión gráfica del encuadre y los hitos de cada mapa. Los artefactos publicados son la referencia de lectura. Los cambios se proponen en un catálogo separado.",
+    "Las medidas iniciales usan la escala vertical de la transformación de pantalla en Chromium y el tamaño calculado de cada texto SVG. El umbral de 12 píxeles CSS es un indicador interno para priorizar la lectura, sin pretensión normativa.",
+    "Las intersecciones de rectángulos de texto señalan candidatos a revisión, sin demostrar una colisión de las letras. Pueden incluir dos líneas de un mismo nombre. La etiqueta de la lista no sustituye el redibujo.",
+    "Las diez imágenes WebP se decodificaron y compararon con los PNG por tamaño, huellas y raíz del error cuadrático medio por canal RGB. El mayor valor por imagen se informa sobre 255. No se estimó el tamaño tipográfico de las imágenes.",
+    "El ensayo de la presentación de origen comprueba ampliación hasta ocho aumentos, desplazamiento por teclado y restauración en los tres tamaños. En las imágenes raster la ampliación puede superar el muestreo nativo.",
+    "Estos cotejos no convierten los mapas esquemáticos en geometrías ni acreditan derechos adicionales sobre fondos anteriores. Ningún SVG o PNG se sustituye. Los mapas futuros separarán la base física, la orientación y la interpretación."
+  ],
+  "registros": [
+    {
+      "propuesta": "RL-04d.1.1",
+      "id": "ararat",
+      "titulo": "Diluvio · Montes de Ararat (región)",
+      "escena": "6",
+      "archivo": {
+        "path": "docs/assets/mapa-ararat.svg",
+        "sha": "cb612018291042d87ab76a0b82334e099e022bdb",
+        "bytes": 5561
+      },
+      "sha_escena": "4ea94f2d66dc1ef120ba79a1ab92a0f7e29529fa",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "sin_copia_en_assets"
+      },
+      "base_propuesta": "Conservar el SVG de la edición como fuente recuperada y rastrear su procedencia antes de reproducir el fondo.",
+      "observacion": "Conservar Urartu como región. Los lagos esquemáticos se confunden con signos puntuales.",
+      "ajuste_propuesto": "Reemplazar esos signos por contornos del fondo físico y relieve. Mantener el Cáucaso solo en el encuadre pertinente. Ningún marcador para el arca.",
+      "rotulos_base": 1,
+      "rotulos_candidatos": 1,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 12,
+          "rotulo": "Ararat / Urartu",
+          "destinos": [
+            "lugares/montes-de-ararat"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            6.51,
+            6.51
+          ],
+          "menos_12": 1,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 1,
+          "zoom": 8,
+          "min_ampliado": 52.07
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            8.08,
+            8.08
+          ],
+          "menos_12": 1,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 1,
+          "zoom": 8,
+          "min_ampliado": 64.62
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            19.64,
+            19.64
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 1,
+          "zoom": 8,
+          "min_ampliado": 157.09
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.2",
+      "id": "jafet",
+      "titulo": "Dispersión · Jafet",
+      "escena": "10",
+      "archivo": {
+        "path": "docs/assets/mapas/jafet.svg",
+        "sha": "77ac02a2117988bef036ba10ad1fb991cb7ea9e6",
+        "bytes": 22762
+      },
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "f2b14cacb476840245a062b27a92b78ca92d4808",
+        "solo_en_fuente": [
+          "Askenaz (escitas)"
+        ],
+        "solo_en_publicado": [
+          "Asquenaz (escitas)"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "La escala amplia y la densidad de nombres en el Egeo dificultan la lectura. No hay asociación directa de Lugares.",
+      "ajuste_propuesto": "Mantener costas y relieve general. Separar rótulos al ampliar y evitar la sobrecarga de una red fluvial local. Conservar Tribus.",
+      "rotulos_base": 14,
+      "rotulos_candidatos": 14,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Tartesos?",
+          "destinos": []
+        },
+        {
+          "indice": 1,
+          "rotulo": "Tiras (tirrenos?)",
+          "destinos": []
+        },
+        {
+          "indice": 2,
+          "rotulo": "Tiras (Tracia?)",
+          "destinos": []
+        },
+        {
+          "indice": 3,
+          "rotulo": "Javán (griegos)",
+          "destinos": []
+        },
+        {
+          "indice": 4,
+          "rotulo": "Magog (Lidia?)",
+          "destinos": []
+        },
+        {
+          "indice": 5,
+          "rotulo": "Elisa (Chipre)",
+          "destinos": []
+        },
+        {
+          "indice": 6,
+          "rotulo": "Rodas?",
+          "destinos": []
+        },
+        {
+          "indice": 7,
+          "rotulo": "Quitim (Chipre)",
+          "destinos": []
+        },
+        {
+          "indice": 8,
+          "rotulo": "Mesec",
+          "destinos": []
+        },
+        {
+          "indice": 9,
+          "rotulo": "Tubal (Tabal)",
+          "destinos": []
+        },
+        {
+          "indice": 10,
+          "rotulo": "Togarma",
+          "destinos": []
+        },
+        {
+          "indice": 11,
+          "rotulo": "Gomer (cimerios)",
+          "destinos": []
+        },
+        {
+          "indice": 12,
+          "rotulo": "Asquenaz (escitas)",
+          "destinos": []
+        },
+        {
+          "indice": 13,
+          "rotulo": "Madai (medos)",
+          "destinos": []
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            3.27,
+            3.27
+          ],
+          "menos_12": 14,
+          "solapes": [
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 14,
+          "zoom": 8,
+          "min_ampliado": 26.18
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.06,
+            4.06
+          ],
+          "menos_12": 14,
+          "solapes": [
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 14,
+          "zoom": 8,
+          "min_ampliado": 32.48
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            14.52,
+            14.52
+          ],
+          "menos_12": 0,
+          "solapes": [
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 14,
+          "zoom": 8,
+          "min_ampliado": 116.12
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            5,
+            6
+          ],
+          "nombres": [
+            "Elisa (Chipre)",
+            "Rodas?"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        },
+        {
+          "indices": [
+            5,
+            7
+          ],
+          "nombres": [
+            "Elisa (Chipre)",
+            "Quitim (Chipre)"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.3",
+      "id": "cam",
+      "titulo": "Dispersión · Cam",
+      "escena": "10",
+      "archivo": {
+        "path": "docs/assets/mapas/cam.svg",
+        "sha": "84ff5932b5c4cce270f900436dee2486ab7fd790",
+        "bytes": 44658
+      },
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "75715a3df5751d162710251abad7bca349590463",
+        "solo_en_fuente": [
+          "Fut (Libia)"
+        ],
+        "solo_en_publicado": [
+          "Put (Libia)"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "El recuadro de Canaán reúne Sidón, Gaza y las ciudades de la llanura. El contexto mesopotámico necesita orientación.",
+      "ajuste_propuesto": "Separar en el detalle Galilea, Jordán y mar Muerto. Dar continuidad al Tigris y el Éufrates en la vista amplia y al Nilo en el sector egipcio. Mantener interrogaciones y nombres dobles.",
+      "rotulos_base": 33,
+      "rotulos_candidatos": 33,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Put (Libia)",
+          "destinos": []
+        },
+        {
+          "indice": 1,
+          "rotulo": "Mizraim (Egipto)",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Cus (Kush)",
+          "destinos": []
+        },
+        {
+          "indice": 3,
+          "rotulo": "Seba (Etiopía?)",
+          "destinos": []
+        },
+        {
+          "indice": 4,
+          "rotulo": "Ludim (Libia?)",
+          "destinos": []
+        },
+        {
+          "indice": 5,
+          "rotulo": "Naftuhim?",
+          "destinos": []
+        },
+        {
+          "indice": 6,
+          "rotulo": "Patrusim",
+          "destinos": []
+        },
+        {
+          "indice": 7,
+          "rotulo": "Lehabim",
+          "destinos": []
+        },
+        {
+          "indice": 8,
+          "rotulo": "Dedán",
+          "destinos": []
+        },
+        {
+          "indice": 9,
+          "rotulo": "Raama?",
+          "destinos": []
+        },
+        {
+          "indice": 10,
+          "rotulo": "Havila?",
+          "destinos": []
+        },
+        {
+          "indice": 11,
+          "rotulo": "Seba (Sabá)",
+          "destinos": []
+        },
+        {
+          "indice": 12,
+          "rotulo": "Sabta (Hadramaut)",
+          "destinos": []
+        },
+        {
+          "indice": 13,
+          "rotulo": "Babel",
+          "destinos": [
+            "lugares/babel"
+          ]
+        },
+        {
+          "indice": 14,
+          "rotulo": "Erec",
+          "destinos": [
+            "lugares/erec"
+          ]
+        },
+        {
+          "indice": 15,
+          "rotulo": "Acad?",
+          "destinos": [
+            "lugares/acad"
+          ]
+        },
+        {
+          "indice": 16,
+          "rotulo": "Nínive",
+          "destinos": [
+            "lugares/ninive"
+          ]
+        },
+        {
+          "indice": 17,
+          "rotulo": "Cala",
+          "destinos": [
+            "lugares/cala"
+          ]
+        },
+        {
+          "indice": 18,
+          "rotulo": "Sinar",
+          "destinos": [
+            "lugares/sinar"
+          ]
+        },
+        {
+          "indice": 22,
+          "rotulo": "Sidón",
+          "destinos": [
+            "lugares/sidon"
+          ]
+        },
+        {
+          "indice": 23,
+          "rotulo": "Arvadeos",
+          "destinos": []
+        },
+        {
+          "indice": 24,
+          "rotulo": "Zemareos?",
+          "destinos": []
+        },
+        {
+          "indice": 25,
+          "rotulo": "Hamateos",
+          "destinos": []
+        },
+        {
+          "indice": 26,
+          "rotulo": "Araceos?",
+          "destinos": []
+        },
+        {
+          "indice": 27,
+          "rotulo": "Jebuseos",
+          "destinos": []
+        },
+        {
+          "indice": 28,
+          "rotulo": "Amorreos",
+          "destinos": []
+        },
+        {
+          "indice": 29,
+          "rotulo": "Heteos?",
+          "destinos": []
+        },
+        {
+          "indice": 30,
+          "rotulo": "Gergeseos?",
+          "destinos": []
+        },
+        {
+          "indice": 31,
+          "rotulo": "Gaza",
+          "destinos": [
+            "lugares/gaza"
+          ]
+        },
+        {
+          "indice": 32,
+          "rotulo": "Gerar?",
+          "destinos": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "indice": 33,
+          "rotulo": "Sodoma? · Gomorra?",
+          "destinos": [
+            "lugares/gomorra",
+            "lugares/sodoma"
+          ]
+        },
+        {
+          "indice": 34,
+          "rotulo": "Adma? · Zeboim?",
+          "destinos": [
+            "lugares/adma",
+            "lugares/zeboim"
+          ]
+        },
+        {
+          "indice": 35,
+          "rotulo": "Lasa?",
+          "destinos": [
+            "lugares/lasa"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            2.32,
+            2.32
+          ],
+          "menos_12": 33,
+          "solapes": [
+            [
+              13,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              27,
+              29
+            ],
+            [
+              32,
+              33
+            ],
+            [
+              33,
+              35
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 33,
+          "zoom": 8,
+          "min_ampliado": 18.59
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            2.88,
+            2.88
+          ],
+          "menos_12": 33,
+          "solapes": [
+            [
+              13,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              27,
+              29
+            ],
+            [
+              32,
+              33
+            ],
+            [
+              33,
+              35
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 33,
+          "zoom": 8,
+          "min_ampliado": 23.07
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            10.31,
+            10.31
+          ],
+          "menos_12": 33,
+          "solapes": [
+            [
+              13,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              27,
+              29
+            ],
+            [
+              32,
+              33
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 33,
+          "zoom": 8,
+          "min_ampliado": 82.47
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            13,
+            15
+          ],
+          "nombres": [
+            "Babel",
+            "Acad?"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        },
+        {
+          "indices": [
+            16,
+            17
+          ],
+          "nombres": [
+            "Nínive",
+            "Cala"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        },
+        {
+          "indices": [
+            27,
+            29
+          ],
+          "nombres": [
+            "Jebuseos",
+            "Heteos?"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        },
+        {
+          "indices": [
+            32,
+            33
+          ],
+          "nombres": [
+            "Gerar?",
+            "Sodoma? · Gomorra?"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        },
+        {
+          "indices": [
+            33,
+            35
+          ],
+          "nombres": [
+            "Sodoma? · Gomorra?",
+            "Lasa?"
+          ],
+          "anchos": [
+            320,
+            390
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.4",
+      "id": "sem",
+      "titulo": "Dispersión · Sem",
+      "escena": "10",
+      "archivo": {
+        "path": "docs/assets/mapas/sem.svg",
+        "sha": "29d16c7454254c00d60ef21c6be906f11f2c67d9",
+        "bytes": 21646
+      },
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "29d16c7454254c00d60ef21c6be906f11f2c67d9",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "Asur se lee como territorio y «Séfar?» conserva la hipótesis. No transferir la Havila de Sem a Gn 2.",
+      "ajuste_propuesto": "Incluir Tigris y Éufrates, sin punto en Arabia ni fronteras del territorio de Asiria. Respetar «Séfar?» y el título de ficha Sefar.",
+      "rotulos_base": 15,
+      "rotulos_candidatos": 15,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Lud (Lidia)",
+          "destinos": []
+        },
+        {
+          "indice": 1,
+          "rotulo": "Asur (Asiria)",
+          "destinos": [
+            "lugares/asiria"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Elam",
+          "destinos": [
+            "lugares/elam"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Caldea?",
+          "destinos": []
+        },
+        {
+          "indice": 4,
+          "rotulo": "Aram",
+          "destinos": []
+        },
+        {
+          "indice": 5,
+          "rotulo": "Hul?",
+          "destinos": []
+        },
+        {
+          "indice": 6,
+          "rotulo": "Uz?",
+          "destinos": []
+        },
+        {
+          "indice": 7,
+          "rotulo": "Geter?",
+          "destinos": []
+        },
+        {
+          "indice": 8,
+          "rotulo": "Mas?",
+          "destinos": []
+        },
+        {
+          "indice": 9,
+          "rotulo": "Havila?",
+          "destinos": []
+        },
+        {
+          "indice": 10,
+          "rotulo": "Ofir?",
+          "destinos": []
+        },
+        {
+          "indice": 11,
+          "rotulo": "Séfar?",
+          "destinos": [
+            "lugares/sefar"
+          ]
+        },
+        {
+          "indice": 12,
+          "rotulo": "Seba (Sabá)",
+          "destinos": []
+        },
+        {
+          "indice": 13,
+          "rotulo": "Hazar-mavet (Hadramaut)",
+          "destinos": []
+        },
+        {
+          "indice": 14,
+          "rotulo": "Joctán (Arabia)",
+          "destinos": []
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            3.27,
+            3.27
+          ],
+          "menos_12": 15,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 15,
+          "zoom": 8,
+          "min_ampliado": 26.18
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.06,
+            4.06
+          ],
+          "menos_12": 15,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 15,
+          "zoom": 8,
+          "min_ampliado": 32.48
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            14.07,
+            14.07
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 15,
+          "zoom": 8,
+          "min_ampliado": 112.56
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.5",
+      "id": "ur-haran",
+      "titulo": "De Noé a Abram · Ur y Harán",
+      "escena": "11-10",
+      "archivo": {
+        "path": "docs/assets/mapa-ur-haran-v05.svg",
+        "sha": "605adc6cbd1f7f87a6c111459fed93fdbdc19bc1",
+        "bytes": 6929
+      },
+      "sha_escena": "45d048ad1b7071ff4e70cbff2e4963864f6d2068",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "605adc6cbd1f7f87a6c111459fed93fdbdc19bc1",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "Los colores nacionales y la ruta pueden leerse como límites e itinerario históricos.",
+      "ajuste_propuesto": "Reemplazar fronteras modernas por el sistema Tigris–Éufrates. Distinguir yacimiento de Ur, identificación probable y alternativa septentrional. Rotular la ruta como esquema.",
+      "rotulos_base": 3,
+      "rotulos_candidatos": 3,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 6,
+          "rotulo": "Ur",
+          "destinos": [
+            "lugares/ur-de-los-caldeos"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "Harán",
+          "destinos": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "indice": 10,
+          "rotulo": "Canaán",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.05,
+            5.35
+          ],
+          "menos_12": 3,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 40.42
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            6.27,
+            6.64
+          ],
+          "menos_12": 3,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 50.16
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            19,
+            20.12
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 152.01
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.6",
+      "id": "viaje-1",
+      "titulo": "Viaje · Llegada a Canaán",
+      "escena": "12",
+      "archivo": {
+        "path": "docs/assets/mapa-viaje-1.svg",
+        "sha": "146b173c889a30357d44943790b1e3e81832cd3f",
+        "bytes": 6166
+      },
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "f47bb1bd9f64754a12fed4034fbd29bd857458ff",
+        "solo_en_fuente": [
+          "Bet-el"
+        ],
+        "solo_en_publicado": [
+          "Betel",
+          "Encina de More (Gn 12:6): en las inmediaciones de Siquem; ubicación del árbol desconocida."
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "La ampliación publicada añade la nota de Encina de More. Cerca de Siquem se acumulan rótulos.",
+      "ajuste_propuesto": "Conservar la nota y el enlace contextual. Ordenar Betel y Siquem sobre el relieve central con Mediterráneo, Galilea, Jordán y mar Muerto según escala.",
+      "rotulos_base": 5,
+      "rotulos_candidatos": 5,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Harán",
+          "destinos": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Siquem",
+          "destinos": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Betel",
+          "destinos": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Neguev",
+          "destinos": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "indice": 5,
+          "rotulo": "Canaán",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        }
+      ],
+      "contextos": [
+        {
+          "id": "lugares/encina-de-more",
+          "label": "Encina de More",
+          "texto": "En las inmediaciones de Siquem (Gn 12:6); no se conoce la ubicación del árbol. No se resalta un punto propio."
+        }
+      ],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 5,
+          "solapes": [
+            [
+              3,
+              5
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 5,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 5,
+          "solapes": [
+            [
+              3,
+              5
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 5,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            14.38,
+            14.38
+          ],
+          "menos_12": 0,
+          "solapes": [
+            [
+              3,
+              5
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 5,
+          "zoom": 8,
+          "min_ampliado": 115
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            3,
+            5
+          ],
+          "nombres": [
+            "Betel",
+            "Canaán"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.7",
+      "id": "viaje-2",
+      "titulo": "Viaje · Egipto y regreso",
+      "escena": "12",
+      "archivo": {
+        "path": "docs/assets/mapa-viaje-2.svg",
+        "sha": "fe9d9df7eedd5f00fac8e21fa49ec13501e65800",
+        "bytes": 4072
+      },
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "c769c2d7f6a61ae1e917b703703bf9f4478c1e27",
+        "solo_en_fuente": [
+          "Bet-el"
+        ],
+        "solo_en_publicado": [
+          "Betel"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "El recorrido entre Canaán y Egipto se apoya en fronteras contemporáneas. Néguev designa una región.",
+      "ajuste_propuesto": "Orientar con costa, valle y delta del Nilo, Jordán y mar Muerto. Evitar el punto único de entrada en Egipto y la apariencia de trazado reconstruido.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Siquem",
+          "destinos": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Betel",
+          "destinos": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Neguev",
+          "destinos": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Egipto",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            15.2,
+            15.2
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 121.63
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.8",
+      "id": "viaje-3",
+      "titulo": "Viaje · Separación de Abram y Lot",
+      "escena": "12",
+      "archivo": {
+        "path": "docs/assets/mapa-viaje-3.svg",
+        "sha": "2b8ab46deef79423d3063cdb7557ec79885a3309",
+        "bytes": 3375
+      },
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "cb59af321186d1faaa93a718deb86c663311cb6e",
+        "solo_en_fuente": [
+          "Bet-el"
+        ],
+        "solo_en_publicado": [
+          "Betel"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "El círculo de Sodoma puede pesar más que la indicación de duda.",
+      "ajuste_propuesto": "Figurar la llanura con área abierta y rótulo discutido. Hacer visible la relación Jordán–mar Muerto y el relieve hacia Hebrón, sin fijar una ciudad.",
+      "rotulos_base": 3,
+      "rotulos_candidatos": 3,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Betel",
+          "destinos": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Sodoma (zona discutida)",
+          "destinos": [
+            "lugares/sodoma"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 3,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 3,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            15.2,
+            15.2
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 3,
+          "zoom": 8,
+          "min_ampliado": 121.63
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.9",
+      "id": "guerra-1",
+      "titulo": "Guerra · Coalición de los reyes",
+      "escena": "14",
+      "archivo": {
+        "path": "docs/assets/mapa-guerra-1.svg",
+        "sha": "74589063ee7da49399176363fe8c7c776e6b981f",
+        "bytes": 6186
+      },
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "74589063ee7da49399176363fe8c7c776e6b981f",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "Los signos de Elasar y Goim dan aspecto de localidad a referentes discutidos.",
+      "ajuste_propuesto": "Separar los dos nombres en una lista de la coalición. Rotular Elam y Sinar por áreas con Tigris y Éufrates como referencia.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Elam",
+          "destinos": [
+            "lugares/elam"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Sinar",
+          "destinos": [
+            "lugares/sinar"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Elasar (?)",
+          "destinos": [
+            "lugares/elasar"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Goim (?)",
+          "destinos": [
+            "lugares/goim"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            15.2,
+            15.2
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 121.63
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.10",
+      "id": "guerra-2",
+      "titulo": "Guerra · Campaña de Quedorlaomer",
+      "escena": "14",
+      "archivo": {
+        "path": "docs/assets/mapa-guerra-2.svg",
+        "sha": "724923ba7ec2a0ab2d132865ddb64535025a7b6a",
+        "bytes": 6013
+      },
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "221485b959f63de15900b0713df90236d9b76b93",
+        "solo_en_fuente": [
+          "Astarot-carnaim (?)",
+          "Save-quiriataim (?)",
+          "Parán",
+          "Hazezontamar (?)"
+        ],
+        "solo_en_publicado": [
+          "Astarot Karnaim (?)",
+          "Save Quiriataim (?)",
+          "El-Parán (?)",
+          "Hazezon-tamar (?)",
+          "El-Parán: identificación tradicional con Elat, en el extremo norte del golfo de Áqaba;",
+          "Elitzur propone la llanura del Arabá entre el mar Muerto y el mar Rojo.",
+          "El marcador y la ruta conservados son orientativos, no fijan ninguna de las dos hipótesis."
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "El índice 3 corresponde a la llanura de Gn 14,5. El añadido publicado de El-Parán conserva dos hipótesis.",
+      "ajuste_propuesto": "Conservar Save Quiriataim como destino único. Mantener la nota de El-Parán, abrir la ruta hacia la Arabá y orientar con mar Muerto, Jordán y relieve de Seir.",
+      "rotulos_base": 8,
+      "rotulos_candidatos": 8,
+      "cambios_asociacion": [
+        "RL-04c.N2"
+      ],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Astarot Karnaim (?)",
+          "destinos": [
+            "lugares/astarot-carnaim"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Ham (?)",
+          "destinos": [
+            "lugares/ham"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Save Quiriataim (?)",
+          "destinos": [
+            "lugares/save-quiriataim"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Seir",
+          "destinos": [
+            "lugares/seir"
+          ]
+        },
+        {
+          "indice": 5,
+          "rotulo": "El-Parán (?)",
+          "destinos": [
+            "lugares/el-paran"
+          ]
+        },
+        {
+          "indice": 6,
+          "rotulo": "Cades",
+          "destinos": [
+            "lugares/cades",
+            "lugares/en-mispat"
+          ]
+        },
+        {
+          "indice": 7,
+          "rotulo": "Hazezon-tamar (?)",
+          "destinos": [
+            "lugares/hazezontamar"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "Sidim (aprox.)",
+          "destinos": [
+            "lugares/sidim"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 8,
+          "solapes": [
+            [
+              3,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 8,
+          "solapes": [
+            [
+              3,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            13.55,
+            13.55
+          ],
+          "menos_12": 0,
+          "solapes": [
+            [
+              3,
+              7
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 108.4
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            3,
+            7
+          ],
+          "nombres": [
+            "Save Quiriataim (?)",
+            "Hazezon-tamar (?)"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.11",
+      "id": "guerra-3",
+      "titulo": "Guerra · Rescate de Lot",
+      "escena": "14",
+      "archivo": {
+        "path": "docs/assets/mapa-guerra-3.svg",
+        "sha": "3204ed8ce7e3ef6bec9785e8fe7a9d9190ba22ef",
+        "bytes": 4322
+      },
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "54de5c949b571d671d9bed401c7549edec5950bc",
+        "solo_en_fuente": [
+          "Hobá (?)"
+        ],
+        "solo_en_publicado": [
+          "Hoba (?)"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "El extremo Hoba queda al norte de Damasco, con sitio desconocido. Dan necesita distinguirse del personaje y la tribu.",
+      "ajuste_propuesto": "Conservar Hoba con interrogación y final de ruta abierto. Usar Galilea, Jordán y relieve del norte dentro del recorte. Diferenciar la candidatura de Tel Dan.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 1,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Dan",
+          "destinos": [
+            "lugares/dan"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Hoba (?)",
+          "destinos": [
+            "lugares/hoba"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Damasco",
+          "destinos": [
+            "lugares/damasco"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.26,
+            4.26
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 34.08
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.29,
+            5.29
+          ],
+          "menos_12": 4,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 42.3
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            15.2,
+            15.2
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 4,
+          "zoom": 8,
+          "min_ampliado": 121.63
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.12",
+      "id": "promesas",
+      "titulo": "Promesas · La tierra prometida",
+      "escena": "15",
+      "archivo": {
+        "path": "docs/assets/mapa-promesas-v07.svg",
+        "sha": "8ece94555d4ca8f2f3ac06d9ffcf4e3b60814b35",
+        "bytes": 11740
+      },
+      "sha_escena": "591d039f8e003a8152eac7b5296206af22513f24",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "8ece94555d4ca8f2f3ac06d9ffcf4e3b60814b35",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "El «río de Egipto» admite alternativas. El fondo no debe resolverlas por su trazo.",
+      "ajuste_propuesto": "Representar Nilo y delta, Tigris y Éufrates en la escala amplia. Distinguir la hipótesis del uadi el-Arish del curso actual. Conservar la orientación de Canaán.",
+      "rotulos_base": 12,
+      "rotulos_candidatos": 12,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "MAR MEDITERRÁNEO",
+          "destinos": []
+        },
+        {
+          "indice": 1,
+          "rotulo": "CANAÁN",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "SINÁI",
+          "destinos": []
+        },
+        {
+          "indice": 3,
+          "rotulo": "EGIPTO",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "TRANSJORDANIA",
+          "destinos": []
+        },
+        {
+          "indice": 5,
+          "rotulo": "MESOPOTAMIA",
+          "destinos": [
+            "lugares/mesopotamia"
+          ]
+        },
+        {
+          "indice": 6,
+          "rotulo": "Éufrates",
+          "destinos": [
+            "lugares/eufrates"
+          ]
+        },
+        {
+          "indice": 7,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "Mar Muerto",
+          "destinos": [
+            "lugares/mar-salado"
+          ]
+        },
+        {
+          "indice": 9,
+          "rotulo": "Brazo oriental",
+          "destinos": []
+        },
+        {
+          "indice": 10,
+          "rotulo": "del Nilo",
+          "destinos": []
+        },
+        {
+          "indice": 11,
+          "rotulo": "Wadi el-Arish",
+          "destinos": []
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            3.65,
+            6.26
+          ],
+          "menos_12": 12,
+          "solapes": [
+            [
+              9,
+              10
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 12,
+          "zoom": 8,
+          "min_ampliado": 29.21
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            4.53,
+            7.77
+          ],
+          "menos_12": 12,
+          "solapes": [
+            [
+              9,
+              10
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 12,
+          "zoom": 8,
+          "min_ampliado": 36.25
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            12.88,
+            22.08
+          ],
+          "menos_12": 0,
+          "solapes": [
+            [
+              9,
+              10
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 12,
+          "zoom": 8,
+          "min_ampliado": 103.04
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            9,
+            10
+          ],
+          "nombres": [
+            "Brazo oriental",
+            "del Nilo"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "dos líneas intencionadas del mismo nombre"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.13",
+      "id": "legado",
+      "titulo": "Legado · El camino de Agar",
+      "escena": "16",
+      "archivo": {
+        "path": "docs/assets/legado-mapa.svg",
+        "sha": "57bc6ce57813edecc35ec9d3e68eb00920a9a0dd",
+        "bytes": 10040
+      },
+      "sha_escena": "dcf206eb5f7f429c2ea1a59d426327e61663c89f",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "10dffe6d963b2723de22704db214f35a8640de53",
+        "solo_en_fuente": [
+          "Génesis 16 · El desierto de Shur",
+          "SHUR"
+        ],
+        "solo_en_publicado": [
+          "Génesis 16 · El desierto de Sur",
+          "SUR"
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "La versión pública usa Sur. La ruta de Agar es orientativa y el pozo no tiene emplazamiento cierto.",
+      "ajuste_propuesto": "Rotular «desierto de Sur» sin confundirlo con el punto cardinal. Usar costa del Sinaí y delta si entra en cuadro, señalando el trayecto esquemático.",
+      "rotulos_base": 8,
+      "rotulos_candidatos": 8,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 2,
+          "rotulo": "MarMediterráneo",
+          "destinos": []
+        },
+        {
+          "indice": 3,
+          "rotulo": "CANAÁN",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "NÉGUEV",
+          "destinos": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "indice": 5,
+          "rotulo": "SUR",
+          "destinos": [
+            "lugares/shur"
+          ]
+        },
+        {
+          "indice": 7,
+          "rotulo": "EGIPTO",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "SINAÍ",
+          "destinos": []
+        },
+        {
+          "indice": 9,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 11,
+          "rotulo": "Cades*",
+          "destinos": [
+            "lugares/cades",
+            "lugares/en-mispat"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            7.17,
+            13.4
+          ],
+          "menos_12": 7,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 57.36
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            8.9,
+            16.63
+          ],
+          "menos_12": 6,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 71.18
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            14.33,
+            26.79
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 114.62
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.14",
+      "id": "perdicion",
+      "titulo": "Perdición · El entorno del mar Muerto",
+      "escena": "18",
+      "archivo": {
+        "path": "docs/assets/perdicion-mapa.svg",
+        "sha": "ee2a92f2b3a16c02d4e3ba8e2728efb26047e529",
+        "bytes": 5065
+      },
+      "sha_escena": "6a9f303c1caf3e247ade691ee26444f7b94b0180",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "ee2a92f2b3a16c02d4e3ba8e2728efb26047e529",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "El Jordán y el mar Muerto ya orientan. Las ciudades se presentan en grupo y Zoar como hipótesis.",
+      "ajuste_propuesto": "Conservar el grupo y la identificación incierta. Presentar Mamre en el entorno de Hebrón. Evitar extrapolar la orilla actual a la época del relato.",
+      "rotulos_base": 8,
+      "rotulos_candidatos": 8,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 2,
+          "rotulo": "CANAÁN",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Transjordania",
+          "destinos": []
+        },
+        {
+          "indice": 4,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 5,
+          "rotulo": "Mamre",
+          "destinos": [
+            "lugares/mamre"
+          ]
+        },
+        {
+          "indice": 6,
+          "rotulo": "Mar Muerto",
+          "destinos": [
+            "lugares/mar-salado"
+          ]
+        },
+        {
+          "indice": 7,
+          "rotulo": "Jordán",
+          "destinos": [
+            "lugares/jordan"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "Sodoma y Gomorra",
+          "destinos": [
+            "lugares/gomorra",
+            "lugares/sodoma"
+          ]
+        },
+        {
+          "indice": 11,
+          "rotulo": "Zoar (?)",
+          "destinos": [
+            "lugares/zoar",
+            "lugares/bela"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            6.39,
+            9
+          ],
+          "menos_12": 8,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 51.13
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            7.93,
+            11.17
+          ],
+          "menos_12": 8,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 63.44
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            12.18,
+            17.16
+          ],
+          "menos_12": 0,
+          "solapes": [],
+          "fuera": [],
+          "rotulos": 8,
+          "zoom": 8,
+          "min_ampliado": 97.45
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.15",
+      "id": "cumplimiento",
+      "titulo": "Cumplimiento · El sur de Canaán",
+      "escena": "20",
+      "archivo": {
+        "path": "docs/assets/cumplimiento-mapa.svg",
+        "sha": "f2c18a7b55c3e4e780d4bdff7f6db48ddff123f9",
+        "bytes": 9728
+      },
+      "sha_escena": "7f5f006d768fc826d1d4f280da65559a910c87fe",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "diferente",
+        "sha_fuente": "83d11b268f2f54450448a7de7a5f27e1e481d524",
+        "solo_en_fuente": [
+          "Moriah (?)",
+          "Moriah es una identificación geográfica debatida."
+        ],
+        "solo_en_publicado": [
+          "Moria (?)",
+          "Moria es una identificación geográfica debatida."
+        ]
+      },
+      "base_propuesta": "Partir del SVG utilizado en la edición y conservar las variantes documentadas de la fuente.",
+      "observacion": "Moria queda marcada como debatida. Gerar y Beerseba requieren distinguir valle, ciudad y pozos.",
+      "ajuste_propuesto": "Mantener las notas y el contexto de la cueva junto a Hebrón. Reforzar las tierras altas y el mar Muerto. Evitar posición exacta del monte o de un pozo patriarcal.",
+      "rotulos_base": 10,
+      "rotulos_candidatos": 10,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 2,
+          "rotulo": "MarMediterráneo",
+          "destinos": []
+        },
+        {
+          "indice": 3,
+          "rotulo": "CANAÁN",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "NÉGUEV",
+          "destinos": [
+            "lugares/neguev"
+          ]
+        },
+        {
+          "indice": 5,
+          "rotulo": "EGIPTO",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        },
+        {
+          "indice": 6,
+          "rotulo": "SINAÍ",
+          "destinos": []
+        },
+        {
+          "indice": 7,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron",
+            "lugares/quiriat-arba"
+          ]
+        },
+        {
+          "indice": 8,
+          "rotulo": "Macpela",
+          "destinos": [
+            "lugares/cueva-de-macpela",
+            "lugares/macpela"
+          ]
+        },
+        {
+          "indice": 9,
+          "rotulo": "Gerar*",
+          "destinos": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "indice": 10,
+          "rotulo": "Beerseba*",
+          "destinos": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "indice": 11,
+          "rotulo": "Moria (?)",
+          "destinos": [
+            "lugares/moriah"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.61,
+            9.66
+          ],
+          "menos_12": 10,
+          "solapes": [
+            [
+              3,
+              11
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 10,
+          "zoom": 8,
+          "min_ampliado": 44.89
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            6.96,
+            11.99
+          ],
+          "menos_12": 10,
+          "solapes": [
+            [
+              3,
+              11
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 10,
+          "zoom": 8,
+          "min_ampliado": 55.71
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            11.21,
+            19.31
+          ],
+          "menos_12": 2,
+          "solapes": [
+            [
+              3,
+              11
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 10,
+          "zoom": 8,
+          "min_ampliado": 89.7
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            3,
+            11
+          ],
+          "nombres": [
+            "CANAÁN",
+            "Moria (?)"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.1.16",
+      "id": "familia",
+      "titulo": "Familia · El viaje del criado",
+      "escena": "24",
+      "archivo": {
+        "path": "docs/assets/familia-mapa.svg",
+        "sha": "56334cdb8b82c480ed67351ff471012215b64d4d",
+        "bytes": 14985
+      },
+      "sha_escena": "02019913530ce54e4d35ffea0e4fff23c2062fa0",
+      "formato": "svg",
+      "comparacion": {
+        "fuente": "idéntica",
+        "sha_fuente": "56334cdb8b82c480ed67351ff471012215b64d4d",
+        "solo_en_fuente": [],
+        "solo_en_publicado": []
+      },
+      "base_propuesta": "Fuente y copia coinciden. Conservar el SVG de referencia.",
+      "observacion": "Hay dos rótulos legítimos de Canaán y una entrada duplicada para Tigris. La ciudad de Nacor sigue incierta.",
+      "ajuste_propuesto": "Conservar ambos rótulos con una sola vuelta. Mantener el sistema fluvial y el destino único de Tigris. Usar la región del alto Balij para la ciudad de Nacor.",
+      "rotulos_base": 11,
+      "rotulos_candidatos": 11,
+      "cambios_asociacion": [
+        "RL-04c.N1"
+      ],
+      "asociaciones_candidatas": [
+        {
+          "indice": 2,
+          "rotulo": "Harán",
+          "destinos": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Ciudad de Nacor (?)",
+          "destinos": [
+            "lugares/ciudad-de-nacor"
+          ]
+        },
+        {
+          "indice": 6,
+          "rotulo": "ALTA MESOPOTAMIA",
+          "destinos": [
+            "lugares/mesopotamia"
+          ]
+        },
+        {
+          "indice": 7,
+          "rotulo": "Sur de Canaán",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 9,
+          "rotulo": "CANAÁN",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 10,
+          "rotulo": "DESIERTO DE SIRIA",
+          "destinos": []
+        },
+        {
+          "indice": 11,
+          "rotulo": "Mar Mediterráneo",
+          "destinos": []
+        },
+        {
+          "indice": 12,
+          "rotulo": "Chipre",
+          "destinos": []
+        },
+        {
+          "indice": 13,
+          "rotulo": "Éufrates",
+          "destinos": [
+            "lugares/eufrates"
+          ]
+        },
+        {
+          "indice": 14,
+          "rotulo": "Tigris",
+          "destinos": [
+            "lugares/hidekel"
+          ]
+        },
+        {
+          "indice": 15,
+          "rotulo": "Jordán",
+          "destinos": [
+            "lugares/jordan"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            5.11,
+            7.52
+          ],
+          "menos_12": 11,
+          "solapes": [
+            [
+              11,
+              12
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 11,
+          "zoom": 8,
+          "min_ampliado": 40.9
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "px": [
+            6.34,
+            9.33
+          ],
+          "menos_12": 11,
+          "solapes": [
+            [
+              11,
+              12
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 11,
+          "zoom": 8,
+          "min_ampliado": 50.75
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "px": [
+            9.08,
+            13.35
+          ],
+          "menos_12": 8,
+          "solapes": [
+            [
+              11,
+              12
+            ]
+          ],
+          "fuera": [],
+          "rotulos": 11,
+          "zoom": 8,
+          "min_ampliado": 72.61
+        }
+      },
+      "intersecciones": [
+        {
+          "indices": [
+            11,
+            12
+          ],
+          "nombres": [
+            "Mar Mediterráneo",
+            "Chipre"
+          ],
+          "anchos": [
+            320,
+            390,
+            1440
+          ],
+          "lectura": "comprobar composición en el redibujo"
+        }
+      ],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.1",
+      "id": "p6-17-3",
+      "titulo": "Isaac · Gerar, valle, Rehobot y Beerseba",
+      "escena": "25-19",
+      "archivo": {
+        "path": "docs/assets/p6-final/17-3.webp",
+        "sha": "deb3a9d50a6abc05c6d70488dac5bd1c47df27a7",
+        "bytes": 113118
+      },
+      "sha_escena": "80cf07e8213dffe2fedfea6560221b63a099aded",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "5a2e44b380f750d11704b49007e1f2bd4df30c7c",
+        "pixeles": [
+          1520,
+          1920
+        ],
+        "max_rms_rgb": 1.451,
+        "origen": {
+          "lote": 1,
+          "pagina": 6,
+          "pdf": "BIBLILU_P6_Lote_01_Revision_visual_2026-12-03.pdf",
+          "xref": 12,
+          "ancho": 1520,
+          "alto": 1920,
+          "sha256_png": "00d1234c26164e242e1602f3b46610671eaa83f2dee912de5e39d6ae67cd8fb7",
+          "tema": "Gerar, valle, Rehobot y Beerseba",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "La lámina distingue Gerar y Beerseba. Rehobot aparece vinculado a una identificación concreta que exige revisión.",
+      "ajuste_propuesto": "Conservar la lámina como testimonio. Remitir Rehobot a RL-05 y mantener en el valle la incertidumbre de los pozos. Escala local con relieve y cauces, sin forzar grandes hitos.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Gerar",
+          "destinos": [
+            "lugares/gerar"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Rehobot (pozo)",
+          "destinos": [
+            "lugares/rehobot-pozo"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Beerseba",
+          "destinos": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Seba (pozo)",
+          "destinos": [
+            "lugares/seba-pozo"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.31,
+          "zoom": 8,
+          "escala_ampliada": 2.49
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.2",
+      "id": "p6-19-1",
+      "titulo": "Piedra · Recorrido de Jacob, Beerseba–Betel–Harán",
+      "escena": "27-41",
+      "archivo": {
+        "path": "docs/assets/p6-final/19-1.webp",
+        "sha": "83a233f841d8578995351ff54f699da4fdc45f2a",
+        "bytes": 133570
+      },
+      "sha_escena": "e41c8900e2cd8cce6f6890936f89188ae253d3c4",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "17f6fd685f63b4f9e98b8167b660264556239015",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.43,
+        "origen": {
+          "lote": 2,
+          "pagina": 10,
+          "pdf": "BIBLILU_P6_Lote_02_Revision_visual_2026-12-03.pdf",
+          "xref": 19,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "d864fe0983bbf3d5d72bb374dd3234682a052816a57dbd57af08c870b1c639b3",
+          "tema": "Recorrido de Jacob, Beerseba–Betel–Harán",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "La ruta Beerseba–Betel–Harán une ciudades, sin identificar un pozo o santuario.",
+      "ajuste_propuesto": "Orientar Canaán por el sistema del Jordán y la llegada por el Éufrates. Mantener el movimiento esquemático y el trayecto abierto entre estaciones.",
+      "rotulos_base": 3,
+      "rotulos_candidatos": 3,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Beerseba",
+          "destinos": [
+            "lugares/beerseba"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Betel",
+          "destinos": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Harán",
+          "destinos": [
+            "lugares/haran"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.3",
+      "id": "p6-22-1",
+      "titulo": "Salario · Ruta de Jacob, Harán–Galaad",
+      "escena": "30-25",
+      "archivo": {
+        "path": "docs/assets/p6-final/22-1.webp",
+        "sha": "a844580e30ea2e2df373e0943b9b2c3dd131b1e1",
+        "bytes": 135816
+      },
+      "sha_escena": "768492004e498cd907d13b33466a126e3dc2f118",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "48339df8c4b42e9ccf5a2b756628c4d89dfb84c0",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.445,
+        "origen": {
+          "lote": 2,
+          "pagina": 11,
+          "pdf": "BIBLILU_P6_Lote_02_Revision_visual_2026-12-03.pdf",
+          "xref": 21,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "bdc24ed0cccc1726a96836048634124758e13ea4d862d72bd61d02d2ff89c465",
+          "tema": "Ruta de Jacob, Harán–Galaad",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Harán y Galaad acotan el desplazamiento. Un punto intermedio no identificaría el majano.",
+      "ajuste_propuesto": "Mostrar el descenso del alto Balij hacia Galaad con relieve y Jordán cuando entren en cuadro. Evitar el lugar preciso del pacto.",
+      "rotulos_base": 2,
+      "rotulos_candidatos": 2,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Harán",
+          "destinos": [
+            "lugares/haran"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Galaad",
+          "destinos": [
+            "lugares/galaad"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.4",
+      "id": "p6-23-1",
+      "titulo": "Luchas · Mahanaim, Jaboc, Peniel y Sucot; caminos de Esaú hacia Seir y de Jacob diferenciados",
+      "escena": "32",
+      "archivo": {
+        "path": "docs/assets/p6-final/23-1.webp",
+        "sha": "13b0534617bf26248e622e6d52a6ccc859bc7403",
+        "bytes": 131098
+      },
+      "sha_escena": "1eebfa2d343075141e1b3415a1f361e2e53ada6f",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "230f126e36641461c1dd8819dff11dd84e5b7ceb",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.733,
+        "origen": {
+          "lote": 2,
+          "pagina": 12,
+          "pdf": "BIBLILU_P6_Lote_02_Revision_visual_2026-12-03.pdf",
+          "xref": 23,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "45cf34f4672cab736d3f7ce9bef7a1a1b9bdad47118676948fd4fa1a92213521",
+          "tema": "Mahanaim, Jaboc, Peniel y Sucot; caminos de Esaú hacia Seir y de Jacob diferenciados",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Mahanaim y Peniel están muy próximos. Sucot es discutida. El recuadro de Seir tiene otra escala.",
+      "ajuste_propuesto": "Diferenciar los dos montículos hipotéticos por nombre y posición relativa. Conservar Jaboc y Jordán, sin vado. Mantener la atribución OSM si se reutiliza el Zarqa. Diferenciar el recuadro.",
+      "rotulos_base": 5,
+      "rotulos_candidatos": 5,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Mahanaim",
+          "destinos": [
+            "lugares/mahanaim"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Jaboc",
+          "destinos": [
+            "lugares/jaboc"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Peniel",
+          "destinos": [
+            "lugares/peniel"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Sucot de Jacob",
+          "destinos": [
+            "lugares/sucot-jacob"
+          ]
+        },
+        {
+          "indice": 4,
+          "rotulo": "Seir",
+          "destinos": [
+            "lugares/seir"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.5",
+      "id": "p6-24-2",
+      "titulo": "Horror · Situación de Siquem, reutilizando cartografía existente",
+      "escena": "33-18",
+      "archivo": {
+        "path": "docs/assets/p6-final/24-2.webp",
+        "sha": "cd1a3b3cbb711f1f22db613f912229b75de265fa",
+        "bytes": 95794
+      },
+      "sha_escena": "e2c15b2efa3e2891ebbbe771b3ef23ef260d3d76",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "e15180255359a4a432db0f9af503418bba32823b",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.281,
+        "origen": {
+          "lote": 3,
+          "pagina": 5,
+          "pdf": "BIBLILU_P6_Lote_03_Revision_visual_2026-12-03.pdf",
+          "xref": 9,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "ada093bc043bdbd9a7267cb6271646fa12178f2fe3a3e7f630d30babed0d07ce",
+          "tema": "Situación de Siquem, reutilizando cartografía existente",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "El tema central es Siquem. Betel y Hebrón sirven de orientación.",
+      "ajuste_propuesto": "Conservar la asociación de Siquem, sin convertir todas las guías en destinos. Priorizar el relieve central y el Jordán en el borde, según el encuadre.",
+      "rotulos_base": 1,
+      "rotulos_candidatos": 1,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Siquem",
+          "destinos": [
+            "lugares/siquem"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.6",
+      "id": "p6-25-1",
+      "titulo": "Despedidas · Recorrido Siquem–Betel–Efrata–Hebrón",
+      "escena": "35",
+      "archivo": {
+        "path": "docs/assets/p6-final/25-1.webp",
+        "sha": "1636e461e61282f7b69fb836871532c0373d4a05",
+        "bytes": 105184
+      },
+      "sha_escena": "e5821c07072117968c7dd1efc5ee7b329fc17e89",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "41679083a6e4611c36b4aae696cfa4c36a728377",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.36,
+        "origen": {
+          "lote": 3,
+          "pagina": 6,
+          "pdf": "BIBLILU_P6_Lote_03_Revision_visual_2026-12-03.pdf",
+          "xref": 11,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "ef394825a86f987f55bef77bc6d3dc9c47f271d8791da741230e579f27657e4d",
+          "tema": "Recorrido Siquem–Betel–Efrata–Hebrón",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Belén orienta la llegada. El mapa no demuestra la ubicación de la sepultura, del árbol ni de Migdal-eder.",
+      "ajuste_propuesto": "Conservar el eje Siquem–Betel–Belén–Hebrón como esquema y distinguir el valle del Jordán de la montaña. Mantener los hitos narrativos sin coordenada.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Siquem",
+          "destinos": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Betel",
+          "destinos": [
+            "lugares/bet-el"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Efrata / Belén",
+          "destinos": [
+            "lugares/belen"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.7",
+      "id": "p6-26-1",
+      "titulo": "Edom · Edom y Seir",
+      "escena": "36",
+      "archivo": {
+        "path": "docs/assets/p6-final/26-1.webp",
+        "sha": "d270f369d0bce55322c6eea98b6131be7e94b29a",
+        "bytes": 93152
+      },
+      "sha_escena": "c4b536d14ea22d42ebf59332ae52f26806c6b569",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "2eb22c906f5c031d6f18909a6a15369afc26b389",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.308,
+        "origen": {
+          "lote": 3,
+          "pagina": 7,
+          "pdf": "BIBLILU_P6_Lote_03_Revision_visual_2026-12-03.pdf",
+          "xref": 13,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "17e68f2cf0219690f1a79ec564c8d6a3a746dd2e7acfc7c4870c291aede252b7",
+          "tema": "Edom y Seir",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "El nombre «Bosra / Busayra» es visible en el margen derecho, sin entrada de catálogo.",
+      "ajuste_propuesto": "Proponer la vuelta de Bosra. Mantener separados Edom y Seir y usar la Arabá, el mar Muerto y el relieve. Evitar límites estatales proyectados al pasado.",
+      "rotulos_base": 2,
+      "rotulos_candidatos": 3,
+      "cambios_asociacion": [
+        "RL-04c.N3"
+      ],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Edom",
+          "destinos": [
+            "lugares/edom"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Seir",
+          "destinos": [
+            "lugares/seir"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Bosra / Busayra",
+          "destinos": [
+            "lugares/bosra"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.8",
+      "id": "p6-27-2",
+      "titulo": "Venta · Hebrón–Siquem–Dotán–Egipto",
+      "escena": "37",
+      "archivo": {
+        "path": "docs/assets/p6-final/27-2.webp",
+        "sha": "212d0b43b27f4982662d75c03e46ce28ae009b6a",
+        "bytes": 125560
+      },
+      "sha_escena": "aa37854cc5b9b87564399cb9b2c32c075c1f6bff",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "199cdc8d2252f03a1ac49b9735cc087633dc9695",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.547,
+        "origen": {
+          "lote": 4,
+          "pagina": 8,
+          "pdf": "BIBLILU_P6_Lote_04_Revision_visual_2026-12-03.pdf",
+          "xref": 15,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "802f4fbd5e12d947b0b4ec153af4f1a9265bfe40a6a184eedf6ddd7604cae692",
+          "tema": "Hebrón–Siquem–Dotán–Egipto",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Dotán orienta el relato de José. La dirección hacia Egipto se prolonga fuera del encuadre.",
+      "ajuste_propuesto": "Diferenciar el tell de la cisterna. Conservar el relieve del valle y la flecha de destino. No ampliar el lienzo hasta el delta para mostrar el Nilo.",
+      "rotulos_base": 4,
+      "rotulos_candidatos": 4,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Hebrón",
+          "destinos": [
+            "lugares/hebron"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Siquem",
+          "destinos": [
+            "lugares/siquem"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Dotán",
+          "destinos": [
+            "lugares/dotan"
+          ]
+        },
+        {
+          "indice": 3,
+          "rotulo": "Egipto",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.9",
+      "id": "p6-30-7",
+      "titulo": "Hambre · Dos viajes de los hermanos de José",
+      "escena": "41-46",
+      "archivo": {
+        "path": "docs/assets/p6-final/30-7.webp",
+        "sha": "fcc65da0821e735eaa1d8a4dadaf79a34865e49f",
+        "bytes": 142156
+      },
+      "sha_escena": "f3cf4f984a7f240f40bd8ce86ccffefda7b9733e",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "25dfe99f3be9c66ad3a07fef874d2abd5a093781",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.657,
+        "origen": {
+          "lote": 5,
+          "pagina": 13,
+          "pdf": "BIBLILU_P6_Lote_05_Revision_visual_2026-12-04.pdf",
+          "xref": 24,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "b285934b607028433c0cb8e5b571d5d520de3a90581e7fb6f9c685f75caee24e",
+          "tema": "Dos viajes de los hermanos de José",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Las flechas de ida y vuelta representan desplazamientos entre Canaán y Egipto.",
+      "ajuste_propuesto": "Reforzar el litoral y el delta del Nilo. Mantener el recorrido como orientación y enlazar desde el módulo externo de Egipto.",
+      "rotulos_base": 2,
+      "rotulos_candidatos": 2,
+      "cambios_asociacion": [],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Canaán",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Egipto",
+          "destinos": [
+            "lugares/egipto"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    },
+    {
+      "propuesta": "RL-04d.2.10",
+      "id": "p6-31-10",
+      "titulo": "Reencuentro · Viaje Canaán–Gosen",
+      "escena": "45-4",
+      "archivo": {
+        "path": "docs/assets/p6-final/31-10.webp",
+        "sha": "8c09d0ffbd1ebe4cb3b41d93bf1555c34d4606b7",
+        "bytes": 145050
+      },
+      "sha_escena": "c8ff67f71f7ff999978621814eda67c9021268b4",
+      "formato": "webp",
+      "comparacion": {
+        "sha_png": "ab24fb467240ab2f364fdab22b1b026fc0d7b73a",
+        "pixeles": [
+          1520,
+          2080
+        ],
+        "max_rms_rgb": 1.515,
+        "origen": {
+          "lote": 5,
+          "pagina": 14,
+          "pdf": "BIBLILU_P6_Lote_05_Revision_visual_2026-12-04.pdf",
+          "xref": 26,
+          "ancho": 1520,
+          "alto": 2080,
+          "sha256_png": "8bd6a69caada2101a35489672120d774d90567cbeefcb33fa29b8ec80246f859",
+          "tema": "Viaje Canaán–Gosen",
+          "tipo": "mapa",
+          "procedencia": "imagen incrustada en PDF aprobado (no captura, no archivo maestro independiente)"
+        }
+      },
+      "base_propuesta": "Conservar el PNG extraído del PDF como referencia y el WebP para consulta. Relación contextual sin coordenadas de la imagen.",
+      "observacion": "Beerseba es una parada expresa de Gn 46 y está rotulada. Gosén representa una región.",
+      "ajuste_propuesto": "Añadir la vuelta de Beerseba. Orientar por el delta oriental y el Wadi Tumilat, sin límites cerrados de Gosén ni proyección de los dos brazos modernos al pasado.",
+      "rotulos_base": 2,
+      "rotulos_candidatos": 3,
+      "cambios_asociacion": [
+        "RL-04c.N4"
+      ],
+      "asociaciones_candidatas": [
+        {
+          "indice": 0,
+          "rotulo": "Canaán",
+          "destinos": [
+            "lugares/canaan"
+          ]
+        },
+        {
+          "indice": 1,
+          "rotulo": "Gosén",
+          "destinos": [
+            "lugares/gosen"
+          ]
+        },
+        {
+          "indice": 2,
+          "rotulo": "Beerseba",
+          "destinos": [
+            "lugares/beerseba"
+          ]
+        }
+      ],
+      "contextos": [],
+      "mediciones_base": {
+        "320": {
+          "canvas": [
+            255.63,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.17,
+          "zoom": 8,
+          "escala_ampliada": 1.35
+        },
+        "390": {
+          "canvas": [
+            317.22,
+            506
+          ],
+          "desborde": 0,
+          "escala_px": 0.21,
+          "zoom": 8,
+          "escala_ampliada": 1.67
+        },
+        "1440": {
+          "canvas": [
+            1134,
+            598
+          ],
+          "desborde": 0,
+          "escala_px": 0.29,
+          "zoom": 8,
+          "escala_ampliada": 2.3
+        }
+      },
+      "intersecciones": [],
+      "derechos": "pendiente de cotejo de procedencia y derechos; conservar aprobación editorial sin equipararla a licencia externa",
+      "estado": "propuesta_pendiente"
+    }
+  ],
+  "prototipo": {
+    "commit": "c035b4f67d7e18f4784030ebb6d30eab5ea0815d",
+    "run": "https://github.com/alextorurdi/biblilu/actions/runs/49799544550",
+    "job": 153427802642,
+    "conclusion": "success",
+    "resultados": [
+      {
+        "ancho": 320,
+        "chromium": "140.0.7339.16",
+        "minimo_svg": 17,
+        "svg": 142,
+        "ilustrados": 31,
+        "contextos": 1,
+        "rotulos": 143,
+        "pequenos": 0
+      },
+      {
+        "ancho": 390,
+        "chromium": "140.0.7339.16",
+        "minimo_svg": 17,
+        "svg": 142,
+        "ilustrados": 31,
+        "contextos": 1,
+        "rotulos": 143,
+        "pequenos": 0
+      },
+      {
+        "ancho": 1440,
+        "chromium": "140.0.7339.16",
+        "minimo_svg": 17,
+        "svg": 142,
+        "ilustrados": 31,
+        "contextos": 1,
+        "rotulos": 143,
+        "pequenos": 0
+      }
+    ],
+    "selecciones": 522,
+    "correccion": {
+      "run": "https://github.com/alextorurdi/biblilu/actions/runs/49799171317",
+      "incidencia": "Cambio de encuadre del índice 9 de Promesas al volver a centrar a 390 px.",
+      "resolucion": "Componer la leyenda antes de medir. Usar la matriz local y estabilizar el redondeo del encuadre. Se mantiene la comprobación de igualdad exacta."
+    }
+  },
+  "decision_lectura": {
+    "id": "RL-04d.3",
+    "estado": "propuesta_pendiente",
+    "texto": "Añadir «Leer un rótulo» con salida de 17 píxeles CSS, centrado y regreso a vista completa. Las láminas y los contextos conservan enlaces sin señal puntual. Unificar las dos líneas del brazo del Nilo solo en el selector.",
+    "alcance": "Prueba aislada del selector en las versiones existentes. No sustituir las imágenes ni integrar el prototipo en producción.",
+    "archivos": [
+      {
+        "path": "scripts/measure_rl04d.py",
+        "sha": "91545cfb8852ac75f3ae73c3bd1a892fcad7be83"
+      },
+      {
+        "path": "scripts/preview_rl04d.py",
+        "sha": "f4965b5a5d17cacf636cb9f8b9172e6c7e187fb6"
+      },
+      {
+        "path": "editorial/rl-lugares/cartografia/rl04d/lectura.js",
+        "sha": "8e89ecc00ef0a4d4acaef4f8e6875074cfe6bbbc"
+      }
+    ]
+  }
+}

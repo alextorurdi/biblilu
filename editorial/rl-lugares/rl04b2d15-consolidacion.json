@@ -1,0 +1,90 @@
+{
+  "fase": "RL-04b.2d.15",
+  "estado": "consolidacion_reproducible_parcial_binarios_pendientes",
+  "aprobacion_previa": "1569454bd3c7b116a720febe40f245375f10a589",
+  "recursos_git": {
+    "derivado": {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/land-reparado.geojson",
+      "blob": "40df9ee6d0eb8f758120aae6e134948c92e3c113",
+      "commit": "a80d934e7950163077f2140f81ce5a141199d1d4"
+    },
+    "generador": {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/consolidado/generar.py",
+      "blob": "70829c37eca2c0f4fa5aa29c646ea7a18b439a99",
+      "commit": "3ee70ecfbb4058163ec6fbde5e178a24adc1e6c1"
+    },
+    "manifiesto": {
+      "path": "editorial/rl-lugares/cartografia/rl04b2/consolidado/manifest.json",
+      "blob": "93660000cc5ff11969041e62e2df2ba617d40938",
+      "commit": "580ffe90b5fe516ad4e66b5f86703141565ca108"
+    },
+    "dependencias": "1f3df0286e611bff2490a30b48ce2561ddc2ed61",
+    "documentacion": "c5ebfbb57e6b2ec0ec578dd51beec5e737d48306"
+  },
+  "control_local": {
+    "generador_y_manifiesto_identicos_a_git": true,
+    "etopo_sha256_correctos": 6,
+    "geojson_git_correctos": 4,
+    "entidades_validas": 185,
+    "derivado_reparado_sha256_identico": true,
+    "graficos_sha256_identicos": 12,
+    "graficos_totales": 12,
+    "python": "3.13.5",
+    "geos": "3.13.1",
+    "gdal": "3.12.1",
+    "proj": "9.7.1",
+    "libwebp": "1.6.0",
+    "libavif": "1.4.2",
+    "zlib": "1.3.1"
+  },
+  "optimizacion_adicional": {
+    "estado": "candidata_no_aprobada",
+    "avif": "Q85 4:4:4 speed 6",
+    "resultados": [
+      {
+        "region": "oriente-proximo",
+        "png_bytes": 1309841,
+        "webp_bytes": 929102,
+        "webp_exact": true,
+        "avif_bytes": 141736,
+        "avif_ssim": 0.9894199424365402,
+        "avif_sha256": "6a2ac8529ade02ef56ee053c874416ea65cd763c7d41c9746f4888170c792ec7"
+      },
+      {
+        "region": "canaan",
+        "png_bytes": 353450,
+        "webp_bytes": 230730,
+        "webp_exact": true,
+        "avif_bytes": 36752,
+        "avif_ssim": 0.9884040689066905,
+        "avif_sha256": "44a0d4599f049ac3f84c488bc35de73b34a36f8d7a5290810b2921cd9b554198"
+      },
+      {
+        "region": "delta-nilo",
+        "png_bytes": 120752,
+        "webp_bytes": 84228,
+        "webp_exact": true,
+        "avif_bytes": 8866,
+        "avif_ssim": 0.994691202257184,
+        "avif_sha256": "dbee2c7e6b7c59ad80687540a50f8e6e035e0ff97793ec9b20695f6614fdb0f7"
+      }
+    ]
+  },
+  "paquete_local": {
+    "nombre": "RL-04b2-consolidacion.zip",
+    "bytes": 5451031,
+    "archivos": 26,
+    "zip_integridad": true,
+    "incluye_originales_vectoriales": true,
+    "incluye_geotiff": false
+  },
+  "limites": [
+    "Los binarios graficos no han sido transferidos a Git; DNS local bloqueado, conector no accede directamente a archivos del contenedor.",
+    "La reproducibilidad se prueba en un entorno, no en CI ni multiplataforma; dependencias directas fijadas.",
+    "AVIF adicional no integrado en generador estricto ni aprobado como formato general.",
+    "Maestros ETOPO y recortes alta resolucion sin almacenamiento permanente de proyecto certificado.",
+    "Conectividad fluvial y visualizador integrado pendientes; no reconstruccion historica."
+  ],
+  "siguiente": "RL-04b.2d.15 — resolver transferencia de binarios y custodia de maestros; preparar validacion del visualizador integrado",
+  "publicacion": false
+}

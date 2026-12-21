@@ -1,0 +1,883 @@
+{
+  "fase": "RL-03m.1",
+  "fecha": "2026-12-15",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03l1-propuestas-integrales.json",
+      "sha": "08d7aac101a758e36a94a1e031fdddb8f058aeab"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "a6d161c73f9b5fabc6b536e1da771510d422b8df"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json",
+      "localizador": "Gn 10:25–31",
+      "acceso": "JSON consultado directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "Mesa, Sefar: registros, menciones y mapas",
+      "acceso": "JSON consultado directamente"
+    },
+    "Mesa": {
+      "autor": "Jericke, D. (2017; actualización 27-08-2024). Mescha. Ortsangaben der Bibel.",
+      "url": "https://odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=77",
+      "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+      "acceso": "entrada HTML consultada directamente"
+    },
+    "Sefar": {
+      "autor": "Jericke, D. (2015; actualización 22-10-2019). Sefar. Ortsangaben der Bibel.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=106",
+      "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+      "acceso": "entrada HTML consultada directamente"
+    },
+    "Oriente": {
+      "autor": "Jericke, D. (2015; actualización 04-08-2023). Ostgebirge. Ortsangaben der Bibel.",
+      "url": "https://odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=89",
+      "localizador": "líneas 34–39: sintaxis de Gn 10:30",
+      "acceso": "entrada HTML consultada directamente"
+    },
+    "MesaLex": {
+      "autor": "Brown, Driver y Briggs (1906). מֵשָׁא, H4852.",
+      "url": "https://www.blueletterbible.org/lexicon/h4852/nasb95/wlc/0-1/",
+      "localizador": "entrada BDB, topónimo único y propuestas; Strong indica origen extranjero",
+      "acceso": "extracto lexicográfico recuperado"
+    },
+    "SefLex": {
+      "autor": "Brown, Driver y Briggs (1906). סְפָר, H5611.",
+      "url": "https://www.blueletterbible.org/lexicon/h5611/kjv/wlc/0-1",
+      "localizador": "entrada BDB; forma con he direccional",
+      "acceso": "extracto lexicográfico recuperado"
+    },
+    "ISBE": {
+      "autor": "International Standard Bible Encyclopedia (1915). Sephar.",
+      "url": "https://bible-history.com/isbe/s/sephar/",
+      "localizador": "dos candidatos de Arabia meridional, uno al este de Hadramaut",
+      "acceso": "extracto consultado"
+    },
+    "Tobi": {
+      "autor": "Tobi, Y. Y. (2017). Ḥimyar, kingdom of. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.8132",
+      "localizador": "resumen: comienzos de Ḥimyar y capital Ẓafār",
+      "acceso": "resumen editorial consultado"
+    },
+    "Yule": {
+      "autor": "Yule, P. (ed.) (2013). Late Antique Arabia: Ẓafār, Capital of Ḥimyar. Rehabilitation of a ‘Decadent’ Society.",
+      "url": "https://www.harrassowitz-verlag.de/Late_Antique_Arabia_-_Zafar_Capital_of_Himyar%3A_Rehabilitation_of_a_%27Decadent%27_Society/title_294.ahtml",
+      "localizador": "informe de excavaciones 1998–2010; descripción editorial",
+      "acceso": "ficha editorial consultada; no lectura íntegra"
+    },
+    "Heidelberg": {
+      "autor": "Universität Heidelberg (2014). Publication Documents Excavations of Ancient Ruins of Zafar.",
+      "url": "https://www.uni-heidelberg.de/presse/news2014/pm20140123_ruinenstadt_zafar_en.html",
+      "localizador": "resultados de la misión arqueológica e informe",
+      "acceso": "resumen institucional consultado"
+    },
+    "Yule2013": {
+      "autor": "Yule, P. (2013). A Late Antique Christian king from Ẓafār, southern Arabia. Antiquity.",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/late-antique-christian-king-from-zafar-southern-arabia/1CE7AEAEB7E0D4209B2F0159E5CCDE0B",
+      "localizador": "resumen: relieve y contexto tardoantiguo",
+      "acceso": "resumen consultado"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/mesa",
+      "titulo": "Mesa",
+      "propuesta": "RL-03m.1a",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "מֵשָׁא",
+      "transliteracion": "mēšāʾ",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/mesa",
+      "certeza_ubicacion": "desconocida; localidad o región",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Referente geográfico que marca uno de los extremos del territorio habitado por los descendientes de Joctán, según la tabla de las naciones de Génesis. Su ubicación es desconocida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:26–30 enumera a los trece hijos de Joctán y describe la extensión de su territorio desde Mesa hasta Sefar, en las montañas del oriente. Es la única aparición de Mesa con este significado geográfico en la Biblia."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Los nombres asociados a la genealogía de Joctán orientan la búsqueda principalmente hacia Arabia y sus áreas de contacto con África oriental. Se ha relacionado Mesa con Muza, puerto de la Antigüedad situado probablemente en las proximidades de la actual Moca (al-Mukha), en Yemen, cerca del extremo meridional del mar Rojo.",
+            "También se ha propuesto una localización en el noroeste de Arabia, atendiendo a la semejanza con el nombre de Masa, descendiente de Ismael. Otra identificación tradicional busca Mesa en Mesene, en la región del bajo Tigris próxima al golfo Pérsico.",
+            "Estas propuestas no permiten determinar si Mesa designaba una población o una región más extensa. La delimitación del territorio de Joctán depende asimismo de la identificación de Sefar."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo mēšāʾ es de origen y significado inciertos. Las semejanzas con otros nombres de Arabia y Mesopotamia han servido para formular hipótesis de localización, pero no establecen su etimología."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:30"
+        ],
+        "apoyo": [
+          "Gn 10:25–31, especialmente 10:30"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "estado_html": null,
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/sefar",
+        "lugares/havila"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Mesa",
+        "MesaLex",
+        "Oriente",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/mesa-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Referente geográfico que marca uno de los extremos del territorio habitado por los descendientes de Joctán, según la tabla de las naciones de Génesis. Su ubicación es desconocida.",
+          "referencias": "Gn 10:30",
+          "fuentes": [
+            "BES",
+            "Mesa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:26–30 enumera a los trece hijos de Joctán y describe la extensión de su territorio desde Mesa hasta Sefar, en las montañas del oriente. Es la única aparición de Mesa con este significado geográfico en la Biblia.",
+          "referencias": "Gn 10:26–30",
+          "fuentes": [
+            "BES",
+            "Mesa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Los nombres asociados a la genealogía de Joctán orientan la búsqueda principalmente hacia Arabia y sus áreas de contacto con África oriental. Se ha relacionado Mesa con Muza, puerto de la Antigüedad situado probablemente en las proximidades de la actual Moca (al-Mukha), en Yemen, cerca del extremo meridional del mar Rojo.",
+          "referencias": "líneas 37–38",
+          "fuentes": [
+            "Mesa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "También se ha propuesto una localización en el noroeste de Arabia, atendiendo a la semejanza con el nombre de Masa, descendiente de Ismael. Otra identificación tradicional busca Mesa en Mesene, en la región del bajo Tigris próxima al golfo Pérsico.",
+          "referencias": "líneas 39–41",
+          "fuentes": [
+            "Mesa",
+            "MesaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "MesaLex",
+              "localizador": "entrada BDB, topónimo único y propuestas; Strong indica origen extranjero",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Estas propuestas no permiten determinar si Mesa designaba una población o una región más extensa. La delimitación del territorio de Joctán depende asimismo de la identificación de Sefar.",
+          "referencias": "línea 41 y sintaxis de Gn 10:30",
+          "fuentes": [
+            "Mesa",
+            "Oriente"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "Oriente",
+              "localizador": "líneas 34–39: sintaxis de Gn 10:30",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo mēšāʾ es de origen y significado inciertos. Las semejanzas con otros nombres de Arabia y Mesopotamia han servido para formular hipótesis de localización, pero no establecen su etimología.",
+          "referencias": "H4852; forma LXX",
+          "fuentes": [
+            "MesaLex",
+            "Mesa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MesaLex",
+              "localizador": "entrada BDB, topónimo único y propuestas; Strong indica origen extranjero",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/mesa-A1",
+          "texto": "Conservar título, tipo discutido y mención de Gn 10:30; no fijar mapa autónomo.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Mesa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "Mesa, Sefar: registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-A2",
+          "texto": "Distinguir Muza antigua de Moca moderna; presentar Mesene y noroeste de Arabia como hipótesis.",
+          "fuentes": [
+            "Mesa",
+            "MesaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Mesa",
+              "localizador": "líneas 13–42, propuestas y valoración; referencia a Jericke 2013",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "MesaLex",
+              "localizador": "entrada BDB, topónimo único y propuestas; Strong indica origen extranjero",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mesa-A3",
+          "texto": "No deducir etimología de homónimos ni establecer límites territoriales precisos.",
+          "fuentes": [
+            "MesaLex",
+            "Oriente"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MesaLex",
+              "localizador": "entrada BDB, topónimo único y propuestas; Strong indica origen extranjero",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Oriente",
+              "localizador": "líneas 34–39: sintaxis de Gn 10:30",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04 conservar ausencia de marcador propio; revisar contexto compartido con Sefar. RL-05 cotejar fuentes antiguas y obras citadas por Jericke; no equiparar Masa (persona) con Mesa (lugar).",
+      "palabras": 216,
+      "base_RL02": {
+        "tipo": "referente_o_tipo_discutido",
+        "menciones": [
+          "Gn 10:30"
+        ],
+        "html_sha": "ec9c5da77d28f8d0ad406226868f13b0125a3343"
+      }
+    },
+    {
+      "id_ficha": "lugares/sefar",
+      "titulo": "Sefar",
+      "propuesta": "RL-03m.1b",
+      "nivel": "breve ampliado",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "סְפָר",
+      "transliteracion": "səp̄ār",
+      "tipo": "referente_o_tipo_discutido",
+      "tipo_propuesto": "referente_o_tipo_discutido",
+      "principal": "lugares/sefar",
+      "certeza_ubicacion": "desconocida; localidad o paisaje",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Referente geográfico que señala el extremo oriental de la extensión territorial de los descendientes de Joctán en Génesis. Su identificación exacta es desconocida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:30 sitúa Sefar en el contexto de la distribución geográfica de los descendientes de Sem y de la genealogía de Joctán. La expresión «en las montañas del oriente» acompaña al topónimo, que no vuelve a aparecer en la Biblia."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La búsqueda de Sefar se ha dirigido tradicionalmente hacia el sur de la península arábiga. Uno de los candidatos es la antigua Ẓafār, en las tierras altas del actual Yemen, conocida como capital del reino de Himyar. También se ha sugerido otra localidad de nombre semejante en la costa meridional de Arabia, al este de Hadramaut.",
+            "El texto hebreo permite entender las montañas del oriente como descripción de Sefar o como una referencia geográfica diferenciada. Por tanto, no es posible establecer si el nombre designaba una población, un paisaje o una región montañosa. Las interpretaciones dependen también de la localización propuesta para Mesa."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El reino de Himyar surgió a finales del siglo II a. C. y tuvo en Ẓafār uno de sus principales centros políticos. En torno a la época de Jesús, la región formaba parte del entramado de reinos de Arabia meridional. La ciudad alcanzó especial importancia en siglos posteriores, durante la expansión de Himyar.",
+            "Las excavaciones dirigidas por la Universidad de Heidelberg entre 1998 y 2010 han documentado construcciones, cerámica y escultura de época himyarita. Detlef Jericke considera poco probable identificar la ciudad con el Sefar bíblico, debido a su cronología histórica conocida y a las dificultades para situar Mesa."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El significado original de səp̄ār es incierto. En Génesis 10:30 aparece con la terminación hebrea direccional -āh, que expresa movimiento hacia un lugar. No debe confundirse con Sefarad, mencionado en Abdías 20, cuya relación lingüística con Sefar no está establecida."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:30"
+        ],
+        "apoyo": [
+          "Gn 10:25–31, especialmente 10:30"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Séfar?"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Séfar?",
+            "index": 11
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/mesa",
+        "lugares/havila"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Sefar",
+        "ISBE",
+        "Oriente",
+        "Tobi",
+        "Yule2013",
+        "Heidelberg",
+        "Yule",
+        "SefLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sefar-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Referente geográfico que señala el extremo oriental de la extensión territorial de los descendientes de Joctán en Génesis. Su identificación exacta es desconocida.",
+          "referencias": "Gn 10:30",
+          "fuentes": [
+            "BES",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:30 sitúa Sefar en el contexto de la distribución geográfica de los descendientes de Sem y de la genealogía de Joctán. La expresión «en las montañas del oriente» acompaña al topónimo, que no vuelve a aparecer en la Biblia.",
+          "referencias": "Gn 10:25–31",
+          "fuentes": [
+            "BES",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La búsqueda de Sefar se ha dirigido tradicionalmente hacia el sur de la península arábiga. Uno de los candidatos es la antigua Ẓafār, en las tierras altas del actual Yemen, conocida como capital del reino de Himyar. También se ha sugerido otra localidad de nombre semejante en la costa meridional de Arabia, al este de Hadramaut.",
+          "referencias": "líneas 37–39; ISBE Sephar",
+          "fuentes": [
+            "Sefar",
+            "ISBE"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "ISBE",
+              "localizador": "dos candidatos de Arabia meridional, uno al este de Hadramaut",
+              "acceso": "extracto consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "El texto hebreo permite entender las montañas del oriente como descripción de Sefar o como una referencia geográfica diferenciada. Por tanto, no es posible establecer si el nombre designaba una población, un paisaje o una región montañosa. Las interpretaciones dependen también de la localización propuesta para Mesa.",
+          "referencias": "líneas 37–42; Ostgebirge 34–39",
+          "fuentes": [
+            "Sefar",
+            "Oriente"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "Oriente",
+              "localizador": "líneas 34–39: sintaxis de Gn 10:30",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "El reino de Himyar surgió a finales del siglo II a. C. y tuvo en Ẓafār uno de sus principales centros políticos. En torno a la época de Jesús, la región formaba parte del entramado de reinos de Arabia meridional. La ciudad alcanzó especial importancia en siglos posteriores, durante la expansión de Himyar.",
+          "referencias": "resúmenes",
+          "fuentes": [
+            "Tobi",
+            "Yule2013"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Tobi",
+              "localizador": "resumen: comienzos de Ḥimyar y capital Ẓafār",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "Yule2013",
+              "localizador": "resumen: relieve y contexto tardoantiguo",
+              "acceso": "resumen consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones dirigidas por la Universidad de Heidelberg entre 1998 y 2010 han documentado construcciones, cerámica y escultura de época himyarita. Detlef Jericke considera poco probable identificar la ciudad con el Sefar bíblico, debido a su cronología histórica conocida y a las dificultades para situar Mesa.",
+          "referencias": "fichas institucionales y línea 39–40",
+          "fuentes": [
+            "Heidelberg",
+            "Yule",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Heidelberg",
+              "localizador": "resultados de la misión arqueológica e informe",
+              "acceso": "resumen institucional consultado"
+            },
+            {
+              "fuente": "Yule",
+              "localizador": "informe de excavaciones 1998–2010; descripción editorial",
+              "acceso": "ficha editorial consultada; no lectura íntegra"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-R7",
+          "seccion": "Etimología",
+          "texto": "El significado original de səp̄ār es incierto. En Génesis 10:30 aparece con la terminación hebrea direccional -āh, que expresa movimiento hacia un lugar. No debe confundirse con Sefarad, mencionado en Abdías 20, cuya relación lingüística con Sefar no está establecida.",
+          "referencias": "BDB H5611 y Jericke 41–42",
+          "fuentes": [
+            "SefLex",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SefLex",
+              "localizador": "entrada BDB; forma con he direccional",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/sefar-A1",
+          "texto": "Conservar título, mención y marcador hipotético Séfar?; no consolidar coordenada como identificación.",
+          "fuentes": [
+            "BES",
+            "RL02",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:25–31",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "Mesa, Sefar: registros, menciones y mapas",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-A2",
+          "texto": "Proponer cambio de relieve_valle a referente_o_tipo_discutido; no aplicar catálogo hasta aprobación e integración.",
+          "fuentes": [
+            "Sefar",
+            "Oriente"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "Oriente",
+              "localizador": "líneas 34–39: sintaxis de Gn 10:30",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-A3",
+          "texto": "Mantener Ẓafār y candidato costero como propuestas; distinguir contexto himyarita posterior de identificación bíblica.",
+          "fuentes": [
+            "Sefar",
+            "ISBE",
+            "Tobi",
+            "Yule"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            },
+            {
+              "fuente": "ISBE",
+              "localizador": "dos candidatos de Arabia meridional, uno al este de Hadramaut",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Tobi",
+              "localizador": "resumen: comienzos de Ḥimyar y capital Ẓafār",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "Yule",
+              "localizador": "informe de excavaciones 1998–2010; descripción editorial",
+              "acceso": "ficha editorial consultada; no lectura íntegra"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sefar-A4",
+          "texto": "Incluir etimología incierta y distinguir Sefarad; transliterar forma base sin he direccional.",
+          "fuentes": [
+            "SefLex",
+            "Sefar"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SefLex",
+              "localizador": "entrada BDB; forma con he direccional",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Sefar",
+              "localizador": "líneas 13–42, 46–51; cronología de Ẓafār y relación con Sefarad",
+              "acceso": "entrada HTML consultada directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04 revisar marcador Séfar? en sem, mantener incertidumbre; evaluar recurso de Arabia meridional solo como contexto. RL-05 cotejar informe completo Yule, candidato costero y variantes antiguas. No atribuir cronología himyarita a Joctán.",
+      "palabras": 305,
+      "base_RL02": {
+        "tipo": "relieve_valle",
+        "menciones": [
+          "Gn 10:30"
+        ],
+        "html_sha": "17b082f9e89dc64427bd4f76a9b13fcdcf259ffb"
+      },
+      "tipo_anterior": "relieve_valle",
+      "estado_tipo_propuesto": "aprobado_integracion_RL06"
+    }
+  ],
+  "control": {
+    "fichas": 2,
+    "unidades": 13,
+    "decisiones_academicas": 7,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "previo_cerrado": true,
+    "publicacion": false,
+    "matriz": true,
+    "fuentes": true,
+    "unicos": true,
+    "menciones": true,
+    "mapas": true,
+    "relaciones": true,
+    "previo": true,
+    "academicas_aprobadas": 2,
+    "redacciones_aprobadas": 2,
+    "pendientes": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03M-SEFAR-TIPO",
+      "estado": "aprobada_integracion_RL06",
+      "texto": "Reclasificar Sefar a referente_o_tipo_discutido sin cambiar título, ID, mención ni mapa."
+    },
+    {
+      "id": "RL-03M-GEOMETRIA",
+      "estado": "pendiente_RL04",
+      "texto": "No delimitar territorio Joctán ni certificar punto; revisar rótulo Séfar? y ausencia de marcador Mesa."
+    }
+  ],
+  "siguiente": "RL-03n",
+  "siguiente_descripcion": "RL-03n: consolidación y controles integrales",
+  "limites": "Entradas Jericke consultadas completas en el dominio odb; el alias odg inicialmente devolvió error. BDB consultado por extractos, informe Yule no leído íntegramente; candidato costero sustentado en repertorio antiguo, no corroborado con arqueología específica. Sin cambios en HTML, BES, cartografía o publicación.",
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-15",
+    "fichas": 2,
+    "decisiones_academicas": 7,
+    "unidades": 13,
+    "menciones": 2,
+    "mapas": 1,
+    "siguiente": "RL-03n",
+    "publicacion": false
+  },
+  "cierre_familia": {
+    "fase": "RL-03m",
+    "estado": "cerrada_definitivamente",
+    "fecha": "2026-12-15",
+    "fichas": 2,
+    "decisiones_academicas": 7,
+    "unidades": 13,
+    "menciones": 2,
+    "mapas": 1,
+    "siguiente": "RL-03n",
+    "publicacion": false
+  }
+}

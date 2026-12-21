@@ -1,0 +1,3205 @@
+{
+  "fase": "RL-03i.1",
+  "fecha": "2026-12-15",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "73e31c6ea23250263c753fca8f2acf3256730411"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03h2-propuestas-integrales.json",
+      "sha": "b5b8e195a0a6d5de9944394cfbb4e27bdab07328"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02b4-propuestas.json",
+      "sha": "e0cfe4ffd13ca855eb0f9422a97cb95a585cd3a8"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "docs/apendices/lugares/adma/index.html",
+      "sha": "5cf8bb3f4ee3f9644cd6c7a374b611f8194d1a4a"
+    },
+    {
+      "path": "docs/apendices/lugares/bela/index.html",
+      "sha": "f75d8e47a971804ab6fb65c6ca260ea4dfdaff5f"
+    },
+    {
+      "path": "docs/apendices/lugares/gomorra/index.html",
+      "sha": "367d3be3a747fab6b8f53dc34e7ed9bb5741eac7"
+    },
+    {
+      "path": "docs/apendices/lugares/sidim/index.html",
+      "sha": "563b06d16a30d76d3e28a1304e792a2e940d1555"
+    },
+    {
+      "path": "docs/apendices/lugares/sodoma/index.html",
+      "sha": "db1f3630e0f118e00c06bd849972d7fd3106bdfb"
+    },
+    {
+      "path": "docs/apendices/lugares/zeboim/index.html",
+      "sha": "1af48fec3a320421a4b5fddfaf2ba5d21dbc178c"
+    },
+    {
+      "path": "docs/apendices/lugares/zoar/index.html",
+      "sha": "1912dd4bb2ca752626532789ec4bd4770ef7d537"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "Gn 10,13,14,18,19"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "acceso": "JSON consultado",
+      "localizador": "registros, mapas y menciones"
+    },
+    "Plan": {
+      "autor": "BIBLILU, RL-03a",
+      "url": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "acceso": "JSON consultado",
+      "localizador": "RL-03i.1"
+    },
+    "Rem": {
+      "autor": "BIBLILU, RL-02b.4",
+      "url": "editorial/rl-lugares/rl02b4-propuestas.json",
+      "acceso": "JSON consultado",
+      "localizador": "remisión de Bela"
+    },
+    "Rast": {
+      "autor": "Rast, W. E., y Schaub, R. T. (2003). Bâb edh-Dhrâ’: Excavations at the Town Site (1975–1981).",
+      "url": "https://doi.org/10.1515/9781575065496",
+      "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra",
+      "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor"
+    },
+    "Numeira": {
+      "autor": "Chesson, M. S., Schaub, R. T., y Rast, W. E. (2020). Numayra: Excavations at the Early Bronze Age Townsite in Jordan, 1977–1983.",
+      "url": "https://www.jstor.org/stable/10.5325/jj.29357378",
+      "acceso": "ficha editorial y extractos recuperados; no lectura íntegra",
+      "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento"
+    },
+    "NumeiraPub": {
+      "autor": "Chesson, Schaub y Rast (2020). Numayra. Ficha del editor.",
+      "url": "https://www.eisenbrauns.org/books/titles/978-1-57506-983-8.html",
+      "acceso": "ficha recuperada",
+      "localizador": "estructura del informe, prácticas agrícolas"
+    },
+    "Creighton": {
+      "autor": "Creighton University. Bab adh-Dhra‘ / Numeira, descripciones arqueológicas.",
+      "url": "https://moses.creighton.edu/vr/BabadhDhra/txt/intro.html",
+      "acceso": "extracto recuperado",
+      "localizador": "ciudad de 5 ha, cementerio y destrucciones; identificación hipotética"
+    },
+    "NumeiraCreighton": {
+      "autor": "Creighton University. Numeira.",
+      "url": "https://moses.creighton.edu/vr/Numeira/txt/intro.html",
+      "acceso": "extracto recuperado",
+      "localizador": "asentamiento amurallado del Bronce Antiguo"
+    },
+    "Chesson": {
+      "autor": "Chesson y Schaub (2007), estudio de prácticas funerarias del Bronce Antiguo en el sudeste del mar Muerto.",
+      "url": "https://www.academia.edu/849728/An_archaeology_of_funerary_rituals_2007_",
+      "acceso": "extracto recuperado; datos bibliográficos completos pendientes RL-05",
+      "localizador": "necrópolis Feifa y Khanazir"
+    },
+    "Hammam": {
+      "autor": "The Tall al-Hammam Excavations, Volume 1: An Introduction to Tall al-Hammam.",
+      "url": "https://www.jstor.org/stable/10.5325/j.ctv1bxh21r",
+      "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05",
+      "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C."
+    },
+    "North": {
+      "autor": "Locating Sodom: A Critique of the Northern Proposal. Associates for Biblical Research.",
+      "url": "https://biblearchaeology.org/research-articles/locating-sodom-a-critique-of-the-northern-proposal/",
+      "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente",
+      "localizador": "Collins y propuesta nororiental; objeciones"
+    },
+    "Retraction": {
+      "autor": "Bunch, T. E., et al. (2025). Retraction Note: A Tunguska sized airburst destroyed Tall el-Hammam a Middle Bronze Age city in the Jordan Valley near the Dead Sea. Scientific Reports.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12022329/",
+      "acceso": "texto de retractación recuperado; URL editorial de Nature inaccesible por herramienta",
+      "localizador": "24 abril 2025; errores metodológicos, mineralógicos, geoquímicos y comparación con Tunguska; DOI 10.1038/s41598-025-99265-5"
+    },
+    "Critic": {
+      "autor": "Pseudoscience About the Tall el-Hammam Site. SAPIENS.",
+      "url": "https://www.sapiens.org/archaeology/tall-el-hammam/",
+      "acceso": "extracto recuperado; artículo de opinión científica",
+      "localizador": "crítica de identificación y metodología; actualización 2025"
+    },
+    "Neev": {
+      "autor": "Neev, D., y Emery, K. O. (1995). The Destruction of Sodom, Gomorrah, and Jericho: Geological, Climatological, and Archaeological Background.",
+      "url": "https://academic.oup.com/book/40670/chapter-abstract/348357955",
+      "acceso": "resumen de capítulo recuperado; hipótesis de terremoto no cotejada íntegramente",
+      "localizador": "contexto ambiental de Bab edh-Dhra y Numeira"
+    },
+    "Lake": {
+      "autor": "Bookman (Ken-Tor), R., et al. (2004). Late Holocene lake levels of the Dead Sea. GSA Bulletin 116, 555–571.",
+      "url": "https://pubs.geoscienceworld.org/georef/record/6/2646168/Late-Holocene-lake-levels-of-the-Dead-Sea",
+      "acceso": "ficha y resumen recuperados",
+      "localizador": "inundación de cuenca sur poco profunda por crecidas del lago"
+    },
+    "LakeNew": {
+      "autor": "Holocene humid periods of the Levant – evidence from Dead Sea lake-levels (2023).",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379123003608",
+      "acceso": "resumen recuperado; metadatos completos pendientes RL-05",
+      "localizador": "reconstrucción holocena, variaciones de nivel"
+    },
+    "Asphalt": {
+      "autor": "Nissenbaum, A. (2004). …and the vale of Siddim was full of slime [= bitumen, asphalt?] pits (Genesis, 14:10).",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1873988104800257",
+      "acceso": "resumen editorial recuperado",
+      "localizador": "ausencia de evidencia física suficiente de pozos de betún; lodos negros como alternativa"
+    },
+    "Bitumen": {
+      "autor": "Nissenbaum, A. (1978). Dead Sea asphalts; historical aspects.",
+      "url": "https://pubs.geoscienceworld.org/georef/record/6/889717/Dead-Sea-asphalts-historical-aspects",
+      "acceso": "ficha y resumen recuperados",
+      "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos"
+    },
+    "Zoara": {
+      "autor": "Politis, K. D. (2021). Ancient Landscapes of Zoara I: Surveys and Excavations at the Ghor as-Safi in Jordan, 1997–2018.",
+      "url": "https://www.routledge.com/Ancient-Landscapes-of-Zoara-I-Surveys-and-Excavations-at-the-Ghor-as-Safi-in-Jordan-1997-2018/Politis/p/book/9780367622817",
+      "acceso": "ficha editorial recuperada",
+      "localizador": "identificación regional y arqueología"
+    },
+    "Safi": {
+      "autor": "Politis, K. D., et al. Ancient Landscapes of the Ghor es-Safi: Surveys and Excavations 1997–2009.",
+      "url": "https://www.academia.edu/64886753/Ancient_Landscapes_of_the_Ghor_es_Sa_fi_Surveys_and_Excavations_1997_2009",
+      "acceso": "extracto recuperado; datos editoriales pendientes",
+      "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot"
+    },
+    "Epi": {
+      "autor": "Kokkinos, N., y Politis, K. D. (2022). Two Greek Funerary Inscriptions from Zoara/Ghor As-Safi in Jordan (Early Byzantine Zoora). Jordan Journal for History and Archaeology 16(1).",
+      "url": "https://www.academia.edu/86307136/Two_Greek_Funerary_Inscriptions_from_Zoara_Ghor_As_Safi_in_Jordan_Early_Byzantine_Zoora_",
+      "acceso": "extracto recuperado",
+      "localizador": "necrópolis, inscripciones y mapa de Madaba"
+    },
+    "Nab": {
+      "autor": "Petrantoni, G. (2016). An Epigraphic Note on the Nabataean Text of a Bilingual (Greek-Nabataean) Inscription from Ġūr al-Ṣāfī. Anabasis 7.",
+      "url": "https://www.academia.edu/180074334/An_Epigraphic_Note_on_the_Nabataean_Text_of_a_Bilingual_Greek_Nabataean_Inscription_from_%C4%A0%C5%ABr_al_%E1%B9%A2%C4%81f%C4%AB",
+      "acceso": "extracto recuperado",
+      "localizador": "inscripción, Madaba y presencia romana"
+    },
+    "Post": {
+      "autor": "Pasajes bíblicos posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05",
+      "localizador": "pasajes indicados"
+    },
+    "AdLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H126",
+      "url": "https://biblehub.com/hebrew/126.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "BelaLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H1106",
+      "url": "https://biblehub.com/hebrew/1106.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "GomLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H6017",
+      "url": "https://biblehub.com/hebrew/6017.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "SidLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H7708",
+      "url": "https://biblehub.com/hebrew/7708.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "SodLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H5467",
+      "url": "https://biblehub.com/hebrew/5467.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "ZebLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H6636",
+      "url": "https://biblehub.com/hebrew/6636.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    },
+    "ZoLex": {
+      "autor": "Brown, Driver y Briggs (1906) y concordancias léxicas, entrada H6820",
+      "url": "https://biblehub.com/hebrew/6820.htm",
+      "acceso": "extracto lexicográfico recuperado",
+      "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/adma",
+      "titulo": "Adma",
+      "propuesta": "RL-03i.1a",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "אַדְמָה",
+      "transliteracion": "ʾaḏmāh",
+      "tipo": "asentamiento",
+      "principal": "lugares/adma",
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "desconocida; entorno mar Muerto",
+      "precision_geometrica_provisional": "sin punto autónomo confirmado",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad cananea que formaba parte de la coalición de cinco reyes enfrentada a Quedorlaomer en el valle de Sidim. Los textos posteriores la recuerdan junto con Sodoma, Gomorra y Zeboim como ejemplo de destrucción. Su emplazamiento es desconocido."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 incluye Adma entre las referencias del territorio cananeo. Su rey Sinab y los demás reyes locales estuvieron sometidos a Quedorlaomer durante doce años; se rebelaron en el decimotercero y combatieron en el valle de Sidim en el decimocuarto. La coalición fue derrotada; Abram recuperó después a Lot y los bienes capturados (Gn 14:1–16).",
+            "Génesis 19 describe la destrucción de Sodoma, Gomorra y la llanura sin nombrar individualmente Adma. Deuteronomio 29:23 la incluye expresamente entre las ciudades destruidas, y Oseas 11:8 la evoca junto con Zeboim en un pasaje sobre la compasión divina."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La relación con las demás ciudades de la llanura orienta la búsqueda hacia el entorno del mar Muerto. Los estudios arqueológicos de su margen sudoriental han documentado asentamientos y necrópolis de la Edad del Bronce Antiguo, incluidos Feifa y Khanazir. No se dispone de una identificación epigráfica de Adma, ni la presencia de una necrópolis demuestra que corresponda a esa ciudad."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ʾaḏmāh (אַדְמָה) se ha relacionado con ʾăḏāmāh, tierra o suelo. La relación lingüística es posible, pero se desconoce el motivo histórico de la denominación."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Gn 14:1–16",
+          "Gn 19:24–29",
+          "Dt 29:23",
+          "Os 11:8"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Adma? · Zeboim?"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Adma? · Zeboim?",
+            "index": 34
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/sidim",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "lugares/zeboim",
+        "lugares/zoar",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Post",
+        "Rast",
+        "Chesson",
+        "AdLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/adma-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad cananea que formaba parte de la coalición de cinco reyes enfrentada a Quedorlaomer en el valle de Sidim. Los textos posteriores la recuerdan junto con Sodoma, Gomorra y Zeboim como ejemplo de destrucción. Su emplazamiento es desconocido.",
+          "referencias": "Gn 10:19; 14:2–8; Dt 29:23",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 incluye Adma entre las referencias del territorio cananeo. Su rey Sinab y los demás reyes locales estuvieron sometidos a Quedorlaomer durante doce años; se rebelaron en el decimotercero y combatieron en el valle de Sidim en el decimocuarto. La coalición fue derrotada; Abram recuperó después a Lot y los bienes capturados (Gn 14:1–16).",
+          "referencias": "Gn 10:19; 14:1–16",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 19 describe la destrucción de Sodoma, Gomorra y la llanura sin nombrar individualmente Adma. Deuteronomio 29:23 la incluye expresamente entre las ciudades destruidas, y Oseas 11:8 la evoca junto con Zeboim en un pasaje sobre la compasión divina.",
+          "referencias": "Gn 19:24–29; Dt 29:23; Os 11:8",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La relación con las demás ciudades de la llanura orienta la búsqueda hacia el entorno del mar Muerto. Los estudios arqueológicos de su margen sudoriental han documentado asentamientos y necrópolis de la Edad del Bronce Antiguo, incluidos Feifa y Khanazir. No se dispone de una identificación epigráfica de Adma, ni la presencia de una necrópolis demuestra que corresponda a esa ciudad.",
+          "referencias": "contexto geográfico y arqueológico",
+          "fuentes": [
+            "Rast",
+            "Chesson"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Chesson",
+              "localizador": "necrópolis Feifa y Khanazir",
+              "acceso": "extracto recuperado; datos bibliográficos completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-R5",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ʾaḏmāh (אַדְמָה) se ha relacionado con ʾăḏāmāh, tierra o suelo. La relación lingüística es posible, pero se desconoce el motivo histórico de la denominación.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AdLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/adma-A1",
+          "texto": "Mantener asentamiento y tres menciones; distinguir Gn 19 de Dt 29:23 y Os 11:8.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-A2",
+          "texto": "Conservar incertidumbre; no identificar Feifa ni Khanazir individualmente con Adma.",
+          "fuentes": [
+            "Rast",
+            "Chesson"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Chesson",
+              "localizador": "necrópolis Feifa y Khanazir",
+              "acceso": "extracto recuperado; datos bibliográficos completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/adma-A3",
+          "texto": "Preservar asociación heredada compartida, sin validar coordenadas; etimología hipotética.",
+          "fuentes": [
+            "RL02",
+            "AdLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "AdLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "No distribuir los yacimientos del Ghor entre las cinco ciudades como equivalencias demostradas. RL-04 revisar marcador compartido Adma/Zeboim.",
+      "palabras": 220,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "plan": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "html_sha": "5cf8bb3f4ee3f9644cd6c7a374b611f8194d1a4a"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/bela",
+      "titulo": "Bela",
+      "propuesta": "RL-03i.1b",
+      "nivel": "remision_breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "בֶּלַע",
+      "transliteracion": "belaʿ",
+      "tipo": "remision_identidad",
+      "principal": "lugares/zoar",
+      "plantilla": "remision_breve_identidad",
+      "cuerpo_propuesto": "Otro nombre de Zoar (Gn 14:2, 8). Véase [[lugares/zoar|Zoar]].",
+      "etimologia_en_principal": true,
+      "certeza_identidad": "identidad textual con Zoar",
+      "certeza_ubicacion": "heredada de Zoar",
+      "precision_geometrica_provisional": "sin geometría autónoma",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Otro nombre de Zoar (Gn 14:2, 8). Véase [[lugares/zoar|Zoar]]."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [],
+        "apoyo": [
+          "Gn 14:2",
+          "Gn 14:8"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Zoar (?)"
+          }
+        ],
+        "links_heredados": [
+          {
+            "href": "../../../apendices/mapas/index.html#mapa=perdicion&amp;lugar=lugares/bela",
+            "texto": "Perdición · El entorno del mar Muerto ↗"
+          }
+        ],
+        "accion": "conservar navegación contextual después de remisión breve; no atribuir geometría autónoma; cotejo RL-04",
+        "nota": null,
+        "asociaciones_indice": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Zoar (?)",
+            "index": 11
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_remision_breve"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/zoar"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Rem",
+        "Plan",
+        "BelaLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/bela-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Otro nombre de Zoar (Gn 14:2, 8). Véase [[lugares/zoar|Zoar]].",
+          "referencias": "Gn 14:2,8",
+          "fuentes": [
+            "BES",
+            "Rem"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rem",
+              "localizador": "remisión de Bela",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/bela-A1",
+          "texto": "Mantener cuerpo breve y remisión por identidad.",
+          "fuentes": [
+            "BES",
+            "Rem"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rem",
+              "localizador": "remisión de Bela",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/bela-A2",
+          "texto": "No computar menciones propias; las dos expresiones se asignan a Zoar.",
+          "fuentes": [
+            "Rem",
+            "Plan"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rem",
+              "localizador": "remisión de Bela",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "Plan",
+              "localizador": "RL-03i.1",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/bela-A3",
+          "texto": "Incorporar transliteración; preservar navegación contextual sin punto autónomo.",
+          "fuentes": [
+            "BelaLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BelaLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Distinguir topónimo de los antropónimos homónimos; desarrollar etimología, si procede, en Zoar.",
+      "palabras": 9,
+      "base_RL02": {
+        "tipo": "remision_identidad",
+        "menciones": [],
+        "plan": [],
+        "html_sha": "f75d8e47a971804ab6fb65c6ca260ea4dfdaff5f"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/gomorra",
+      "titulo": "Gomorra",
+      "propuesta": "RL-03i.1c",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "עֲמֹרָה",
+      "transliteracion": "ʿămōrāh",
+      "tipo": "asentamiento",
+      "principal": "lugares/gomorra",
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "discutida; Numeira candidata meridional",
+      "precision_geometrica_provisional": "regional/hipotética",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad cananea de la llanura vinculada estrechamente a Sodoma en Génesis. Su rey Birsa participó en la rebelión contra Quedorlaomer, y el relato presenta a Gomorra como una de las ciudades destruidas por el Señor. Su identificación arqueológica permanece discutida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 menciona Gomorra al delimitar el territorio cananeo. Antes de su destrucción, la llanura del Jordán se describe como una región bien regada, circunstancia que motivó la elección de Lot (Gn 13:10). Birsa, rey de Gomorra, se unió a la coalición que se rebeló contra Quedorlaomer en el año trece de su sometimiento. En el siguiente año sus fuerzas fueron derrotadas en Sidim; los vencedores se llevaron bienes y alimentos de Sodoma y Gomorra (Gn 14:1–16).",
+            "En Génesis 18:20 el Señor anuncia la gravedad del pecado de Sodoma y Gomorra. El relato de Génesis 19:24–29 describe su destrucción y la humareda que Abraham observó desde el lugar donde había hablado con el Señor. Lot encontró refugio en Zoar."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Una de las propuestas meridionales identifica Gomorra con Numayra (Numeira), un yacimiento de la margen sudoriental del mar Muerto, al sur de Bab edh-Dhra. Su asociación con este último se basa en la proximidad de ambos asentamientos y su historia de ocupación y destrucción durante la Edad del Bronce Antiguo.",
+            "La hipótesis septentrional, que sitúa Sodoma en el valle inferior del Jordán, orienta también la búsqueda de Gomorra hacia el entorno nororiental del mar Muerto. Su emplazamiento concreto sigue siendo incierto."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Las excavaciones de Numayra documentaron un asentamiento amurallado de dimensiones reducidas, viviendas y estructuras para el almacenamiento y preparación de alimentos. Los restos vegetales aportan información sobre la producción y el consumo de cultivos. El informe final de Meredith Chesson, R. Thomas Schaub y Walter Rast sitúa la ocupación estudiada en el tercer milenio a. C., dentro del Bronce Antiguo.",
+            "Los indicios de incendio y abandono no prueban que se trate de la destrucción descrita en Génesis. Las cronologías de Numayra y Bab edh-Dhra deben evaluarse por separado: compartir una región y un período arqueológico amplio no implica que ambas ciudades fueran destruidas simultáneamente. La hipótesis de una identificación con Gomorra requiere evidencias adicionales."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Juicio y advertencia.** Gomorra aparece junto con Sodoma como imagen de juicio en textos posteriores, entre ellos Isaías 1:9–10 y Mateo 10:15. El relato sirve como advertencia sobre la gravedad de la injusticia y el rechazo de la voluntad divina."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen del nombre hebreo ʿămōrāh (עֲמֹרָה) es incierto. Algunas concordancias lo relacionan con una raíz interpretada como montón o acumulación, pero esta asociación no permite establecer su significado original. Gomorra es la forma castellana transmitida a través de la tradición griega y latina."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 18:20",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 14:1–16",
+          "Gn 18:20",
+          "Gn 19:20–29",
+          "Dt 29:23",
+          "Is 1:9–10",
+          "Mt 10:15"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sodoma? · Gomorra?"
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Sodoma y Gomorra"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sodoma? · Gomorra?",
+            "index": 33
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Sodoma y Gomorra",
+            "index": 8
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/sodoma",
+        "lugares/sidim",
+        "lugares/adma",
+        "lugares/zeboim",
+        "lugares/zoar",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Rast",
+        "Numeira",
+        "NumeiraCreighton",
+        "NumeiraPub",
+        "Creighton",
+        "Post",
+        "GomLex",
+        "RL02",
+        "North"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/gomorra-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad cananea de la llanura vinculada estrechamente a Sodoma en Génesis. Su rey Birsa participó en la rebelión contra Quedorlaomer, y el relato presenta a Gomorra como una de las ciudades destruidas por el Señor. Su identificación arqueológica permanece discutida.",
+          "referencias": "Gn 10:19; 14:2; 19:24",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 menciona Gomorra al delimitar el territorio cananeo. Antes de su destrucción, la llanura del Jordán se describe como una región bien regada, circunstancia que motivó la elección de Lot (Gn 13:10). Birsa, rey de Gomorra, se unió a la coalición que se rebeló contra Quedorlaomer en el año trece de su sometimiento. En el siguiente año sus fuerzas fueron derrotadas en Sidim; los vencedores se llevaron bienes y alimentos de Sodoma y Gomorra (Gn 14:1–16).",
+          "referencias": "Gn 10:19; 13:10; 14:1–16",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Génesis 18:20 el Señor anuncia la gravedad del pecado de Sodoma y Gomorra. El relato de Génesis 19:24–29 describe su destrucción y la humareda que Abraham observó desde el lugar donde había hablado con el Señor. Lot encontró refugio en Zoar.",
+          "referencias": "Gn 18:20; 19:20–29",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Una de las propuestas meridionales identifica Gomorra con Numayra (Numeira), un yacimiento de la margen sudoriental del mar Muerto, al sur de Bab edh-Dhra. Su asociación con este último se basa en la proximidad de ambos asentamientos y su historia de ocupación y destrucción durante la Edad del Bronce Antiguo.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Rast",
+            "Numeira",
+            "NumeiraCreighton"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "NumeiraCreighton",
+              "localizador": "asentamiento amurallado del Bronce Antiguo",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "La hipótesis septentrional, que sitúa Sodoma en el valle inferior del Jordán, orienta también la búsqueda de Gomorra hacia el entorno nororiental del mar Muerto. Su emplazamiento concreto sigue siendo incierto.",
+          "referencias": "Gn 13:10–12; 14:3; hipótesis geográfica regional",
+          "fuentes": [
+            "BES",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Las excavaciones de Numayra documentaron un asentamiento amurallado de dimensiones reducidas, viviendas y estructuras para el almacenamiento y preparación de alimentos. Los restos vegetales aportan información sobre la producción y el consumo de cultivos. El informe final de Meredith Chesson, R. Thomas Schaub y Walter Rast sitúa la ocupación estudiada en el tercer milenio a. C., dentro del Bronce Antiguo.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Numeira",
+            "NumeiraPub",
+            "NumeiraCreighton"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "NumeiraPub",
+              "localizador": "estructura del informe, prácticas agrícolas",
+              "acceso": "ficha recuperada"
+            },
+            {
+              "fuente": "NumeiraCreighton",
+              "localizador": "asentamiento amurallado del Bronce Antiguo",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "Los indicios de incendio y abandono no prueban que se trate de la destrucción descrita en Génesis. Las cronologías de Numayra y Bab edh-Dhra deben evaluarse por separado: compartir una región y un período arqueológico amplio no implica que ambas ciudades fueran destruidas simultáneamente. La hipótesis de una identificación con Gomorra requiere evidencias adicionales.",
+          "referencias": "contexto cronológico",
+          "fuentes": [
+            "Rast",
+            "Numeira",
+            "Creighton"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Creighton",
+              "localizador": "ciudad de 5 ha, cementerio y destrucciones; identificación hipotética",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R7",
+          "seccion": "Simbolismo",
+          "texto": "**Juicio y advertencia.** Gomorra aparece junto con Sodoma como imagen de juicio en textos posteriores, entre ellos Isaías 1:9–10 y Mateo 10:15. El relato sirve como advertencia sobre la gravedad de la injusticia y el rechazo de la voluntad divina.",
+          "referencias": "Gn 18:20; Is 1:9–10; Mt 10:15",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-R8",
+          "seccion": "Etimología",
+          "texto": "El origen del nombre hebreo ʿămōrāh (עֲמֹרָה) es incierto. Algunas concordancias lo relacionan con una raíz interpretada como montón o acumulación, pero esta asociación no permite establecer su significado original. Gomorra es la forma castellana transmitida a través de la tradición griega y latina.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "GomLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GomLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/gomorra-A1",
+          "texto": "Mantener nueve menciones y dos mapas; desarrollar historia bíblica.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-A2",
+          "texto": "Presentar Numayra como candidatura, no equivalencia; distinguir fechas de los dos yacimientos.",
+          "fuentes": [
+            "Numeira",
+            "Rast"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-A3",
+          "texto": "Ampliar contexto económico y arqueológico sin inferir causa del incendio.",
+          "fuentes": [
+            "Numeira",
+            "NumeiraPub"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "NumeiraPub",
+              "localizador": "estructura del informe, prácticas agrícolas",
+              "acceso": "ficha recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-A4",
+          "texto": "Incorporar etimología incierta y simbolismo bíblico posterior.",
+          "fuentes": [
+            "GomLex",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "GomLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/gomorra-A5",
+          "texto": "Incluir alternativa septentrional regional sin asignar emplazamiento concreto.",
+          "fuentes": [
+            "BES",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "No equiparar destrucciones ni fijar fecha patriarcal mediante el sitio. Remitir hipótesis geológicas al contexto de Sidim y Sodoma. RL-04 valorar ilustración de Numayra solo con pie condicional.",
+      "palabras": 438,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 18:20",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "plan": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 18:20",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "html_sha": "367d3be3a747fab6b8f53dc34e7ed9bb5741eac7"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/sidim",
+      "titulo": "Sidim",
+      "propuesta": "RL-03i.1d",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "שִׂדִּים",
+      "transliteracion": "śiddîm",
+      "tipo": "relieve_valle",
+      "principal": "lugares/sidim",
+      "certeza_identidad": "valle del relato",
+      "certeza_ubicacion": "mar Muerto; cuenca sur candidata",
+      "precision_geometrica_provisional": "regional/hipotética",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Valle en el que Génesis sitúa la batalla entre los cinco reyes de la llanura y la coalición encabezada por Quedorlaomer. El texto lo relaciona con el Mar Salado, actualmente conocido como mar Muerto, y lo describe como un lugar con numerosos pozos de asfalto."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, reunieron sus fuerzas en el valle después de rebelarse contra Quedorlaomer. Fueron derrotados; Génesis 14:10 relata que los reyes de Sodoma y Gomorra huyeron y cayeron en los pozos, mientras otros escaparon a las montañas. La aparición posterior del rey de Sodoma en el valle de Save muestra que el texto no exige interpretar aquella caída como su muerte (Gn 14:17)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La aclaración de Génesis 14:3, que relaciona Sidim con el Mar Salado, ha motivado su identificación con la cuenca meridional del mar Muerto, al sur o cerca de la península de Lisán. El nivel del lago ha variado notablemente a lo largo del Holoceno. Cuando desciende por debajo del umbral que separa ambas cuencas, parte del fondo meridional queda expuesto; las crecidas pueden inundar de nuevo esa superficie.",
+            "La hipótesis septentrional sobre las ciudades de la llanura plantea también la posibilidad de relacionar Sidim con el entorno del valle inferior del Jordán. No obstante, la identificación bíblica del valle con el Mar Salado constituye uno de los principales argumentos a favor de su ubicación meridional."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La región del mar Muerto posee depósitos naturales de betún, un material que circuló en el mundo antiguo. Arie Nissenbaum documentó bloques de asfalto, vetas y filtraciones. En un estudio de 2004 señaló, sin embargo, que la evidencia física de pozos de betún como los que suele imaginarse a partir de Génesis es muy escasa; los lodos negros de las orillas, cuyo aspecto puede recordar al asfalto, constituyen otra posibilidad para interpretar la descripción del paisaje. No se han identificado los pozos concretos de Sidim.",
+            "La actividad sísmica regional, las variaciones del nivel del lago y la presencia de hidrocarburos han suscitado hipótesis sobre catástrofes antiguas. Ninguna de esas características demuestra por sí sola el mecanismo de destrucción de las ciudades de Génesis ni la identidad del valle."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo śiddîm (שִׂדִּים) se ha interpretado como una referencia a campos o superficies llanas. La derivación exacta es discutida. Génesis emplea siempre el nombre dentro de la expresión valle de Sidim."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:3",
+          "Gn 14:8",
+          "Gn 14:10"
+        ],
+        "apoyo": [
+          "Gn 14:1–17",
+          "Gn 19:24–29 (contexto)"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Sidim (aprox.)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Sidim (aprox.)",
+            "index": 8
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/mar-salado",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "lugares/adma",
+        "lugares/zeboim",
+        "lugares/zoar",
+        "lugares/save"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Lake",
+        "LakeNew",
+        "Asphalt",
+        "Bitumen",
+        "Neev",
+        "SidLex",
+        "RL02",
+        "North"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sidim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Valle en el que Génesis sitúa la batalla entre los cinco reyes de la llanura y la coalición encabezada por Quedorlaomer. El texto lo relaciona con el Mar Salado, actualmente conocido como mar Muerto, y lo describe como un lugar con numerosos pozos de asfalto.",
+          "referencias": "Gn 14:3,8–10",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Los reyes de Sodoma, Gomorra, Adma, Zeboim y Bela, que es Zoar, reunieron sus fuerzas en el valle después de rebelarse contra Quedorlaomer. Fueron derrotados; Génesis 14:10 relata que los reyes de Sodoma y Gomorra huyeron y cayeron en los pozos, mientras otros escaparon a las montañas. La aparición posterior del rey de Sodoma en el valle de Save muestra que el texto no exige interpretar aquella caída como su muerte (Gn 14:17).",
+          "referencias": "Gn 14:1–17",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La aclaración de Génesis 14:3, que relaciona Sidim con el Mar Salado, ha motivado su identificación con la cuenca meridional del mar Muerto, al sur o cerca de la península de Lisán. El nivel del lago ha variado notablemente a lo largo del Holoceno. Cuando desciende por debajo del umbral que separa ambas cuencas, parte del fondo meridional queda expuesto; las crecidas pueden inundar de nuevo esa superficie.",
+          "referencias": "Gn 14:3; contexto paleohidrológico",
+          "fuentes": [
+            "BES",
+            "Lake",
+            "LakeNew"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "La hipótesis septentrional sobre las ciudades de la llanura plantea también la posibilidad de relacionar Sidim con el entorno del valle inferior del Jordán. No obstante, la identificación bíblica del valle con el Mar Salado constituye uno de los principales argumentos a favor de su ubicación meridional.",
+          "referencias": "Gn 13:10–12; 14:3; hipótesis geográfica regional",
+          "fuentes": [
+            "BES",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R4",
+          "seccion": "Historia y arqueología",
+          "texto": "La región del mar Muerto posee depósitos naturales de betún, un material que circuló en el mundo antiguo. Arie Nissenbaum documentó bloques de asfalto, vetas y filtraciones. En un estudio de 2004 señaló, sin embargo, que la evidencia física de pozos de betún como los que suele imaginarse a partir de Génesis es muy escasa; los lodos negros de las orillas, cuyo aspecto puede recordar al asfalto, constituyen otra posibilidad para interpretar la descripción del paisaje. No se han identificado los pozos concretos de Sidim.",
+          "referencias": "Gn 14:10; contexto geológico",
+          "fuentes": [
+            "Asphalt",
+            "Bitumen",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Asphalt",
+              "localizador": "ausencia de evidencia física suficiente de pozos de betún; lodos negros como alternativa",
+              "acceso": "resumen editorial recuperado"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "La actividad sísmica regional, las variaciones del nivel del lago y la presencia de hidrocarburos han suscitado hipótesis sobre catástrofes antiguas. Ninguna de esas características demuestra por sí sola el mecanismo de destrucción de las ciudades de Génesis ni la identidad del valle.",
+          "referencias": "contexto geológico",
+          "fuentes": [
+            "Lake",
+            "Bitumen",
+            "Neev"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Neev",
+              "localizador": "contexto ambiental de Bab edh-Dhra y Numeira",
+              "acceso": "resumen de capítulo recuperado; hipótesis de terremoto no cotejada íntegramente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-R6",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo śiddîm (שִׂדִּים) se ha interpretado como una referencia a campos o superficies llanas. La derivación exacta es discutida. Génesis emplea siempre el nombre dentro de la expresión valle de Sidim.",
+          "referencias": "Gn 14:3,8,10",
+          "fuentes": [
+            "SidLex",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SidLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/sidim-A1",
+          "texto": "Conservar tres menciones y valle; no afirmar que las cinco ciudades estaban físicamente dentro del valle.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-A2",
+          "texto": "Distinguir hipótesis cuenca sur de reconstrucción paleohidrológica; no fijar fecha de inundación.",
+          "fuentes": [
+            "Lake",
+            "LakeNew"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-A3",
+          "texto": "Distinguir betún documentado, lodos negros y pozos narrativos.",
+          "fuentes": [
+            "Asphalt",
+            "Bitumen"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Asphalt",
+              "localizador": "ausencia de evidencia física suficiente de pozos de betún; lodos negros como alternativa",
+              "acceso": "resumen editorial recuperado"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-A4",
+          "texto": "No inferir muerte del rey de Sodoma ni mecanismo de destrucción; etimología hipotética.",
+          "fuentes": [
+            "BES",
+            "SidLex",
+            "Neev"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "SidLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Neev",
+              "localizador": "contexto ambiental de Bab edh-Dhra y Numeira",
+              "acceso": "resumen de capítulo recuperado; hipótesis de terremoto no cotejada íntegramente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sidim-A5",
+          "texto": "Incluir alternativa septentrional regional sin asignar emplazamiento concreto.",
+          "fuentes": [
+            "BES",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04 revisar marcador aproximado y preparar representación regional sin reconstrucción no probada. Vincular futura revisión de ficha Mar Salado y Materiales/Brea sin alterar esos contenidos.",
+      "palabras": 394,
+      "base_RL02": {
+        "tipo": "relieve_valle",
+        "menciones": [
+          "Gn 14:3",
+          "Gn 14:8",
+          "Gn 14:10"
+        ],
+        "plan": [
+          "Gn 14:3",
+          "Gn 14:8",
+          "Gn 14:10"
+        ],
+        "html_sha": "563b06d16a30d76d3e28a1304e792a2e940d1555"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/sodoma",
+      "titulo": "Sodoma",
+      "propuesta": "RL-03i.1e",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "סְדֹם",
+      "transliteracion": "səḏōm",
+      "tipo": "asentamiento",
+      "principal": "lugares/sodoma",
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "discutida; candidaturas meridional y nororiental",
+      "precision_geometrica_provisional": "regional; sin punto identificado",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad cananea de la llanura del Jordán, vinculada en Génesis a la residencia de Lot y a la coalición de reyes enfrentada a Quedorlaomer. Su destrucción, junto con Gomorra, ocupa un lugar central en los relatos de Abraham y Lot y en la memoria bíblica posterior. Se han propuesto distintos yacimientos del entorno del mar Muerto, sin una identificación arqueológica concluyente."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 incluye Sodoma entre las referencias del territorio cananeo. Lot escogió la llanura del Jordán por la abundancia de agua y fue instalando sus tiendas cerca de Sodoma. El narrador introduce desde ese momento una valoración negativa de la conducta de sus habitantes (Gn 13:10–13).",
+            "Bera, rey de Sodoma, y los reyes de Gomorra, Adma, Zeboim y Bela se rebelaron contra Quedorlaomer después de doce años de sometimiento. La coalición fue derrotada en el valle de Sidim. Los vencedores tomaron bienes, alimentos y a Lot, que vivía en Sodoma. Abram recuperó a su pariente y las posesiones capturadas; en el encuentro posterior con el rey de Sodoma rechazó quedarse con sus bienes (Gn 14:1–24).",
+            "Después de la visita a Abraham junto a las encinas de Mamre, el Señor anunció la gravedad del pecado de Sodoma y Gomorra. Abraham intercedió por la ciudad y preguntó si el justo perecería junto al culpable. La conversación concluyó con la promesa de perdonar el lugar si se encontraban diez justos (Gn 18:16–33).",
+            "Dos ángeles llegaron a Sodoma y fueron recibidos por Lot. Los hombres de la ciudad rodearon su casa y exigieron que entregara a los visitantes para abusar de ellos. Los ángeles protegieron a Lot y lo instaron a abandonar la ciudad con su familia. Lot obtuvo permiso para refugiarse en Zoar. El relato atribuye al Señor la destrucción de Sodoma, Gomorra y la llanura; la esposa de Lot miró atrás y se convirtió en una columna de sal. Abraham observó después el humo que ascendía de la región (Gn 19:1–29)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La descripción de la llanura del Jordán, la relación con Sidim y el refugio de Lot en Zoar han dado lugar a dos grandes líneas de identificación. La meridional busca Sodoma en la zona del sudeste del mar Muerto y suele relacionarla con Bab edh-Dhra; la nororiental, defendida entre otros por Steven Collins, propone Tall el-Hammam, en el valle inferior del Jordán al noreste del lago. Las distintas lecturas de los pasajes geográficos y las cronologías propuestas explican parte de la controversia.",
+            "La continuidad posterior del nombre de Sodoma en la región del mar Muerto y las tradiciones sobre la llanura aportan contexto, pero no permiten por sí mismas identificar un tell. Ninguna de las dos candidaturas dispone de una inscripción que establezca de manera concluyente el nombre bíblico. La localización de Sodoma debe permanecer abierta."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "Bab edh-Dhra fue un asentamiento de la Edad del Bronce Antiguo situado en la llanura sudoriental del mar Muerto. Las excavaciones de Walter Rast y R. Thomas Schaub documentaron una población de unas cinco hectáreas, fortificaciones y un extenso cementerio cercano. Los materiales y estructuras permiten estudiar el desarrollo de comunidades agrícolas, sus prácticas funerarias y su organización urbana durante el tercer milenio a. C. La ocupación se prolongó durante distintas fases; la historia del lugar no se reduce a un único episodio de destrucción.",
+            "Los investigadores han relacionado Bab edh-Dhra con otros asentamientos de la llanura sudoriental, entre ellos Numayra. Los restos agrícolas y de almacenamiento de estos lugares permiten reconocer una economía vinculada a los suelos cultivables, el agua y las relaciones regionales. La comparación de sus secuencias no demuestra que sus destrucciones fueran simultáneas ni que se correspondan con el relato de Génesis.",
+            "Tall el-Hammam presenta una secuencia arqueológica distinta. Su informe de excavación sitúa la destrucción final de la ciudad del Bronce Medio aproximadamente entre 1750 y 1650 a. C., según la cronología de su cerámica. La propuesta de identificarlo con Sodoma depende de interpretaciones geográficas, textuales y cronológicas que siguen siendo objeto de discusión.",
+            "En 2021 un artículo de Scientific Reports atribuyó la destrucción de Tall el-Hammam a una explosión atmosférica de origen cósmico. El 24 de abril de 2025 la revista retractó el artículo debido a problemas en la metodología e interpretación de los datos mineralógicos y geoquímicos y a comparaciones físicas no suficientemente fundamentadas con Tunguska. El estudio retractado no puede utilizarse como prueba de una explosión cósmica ni de la destrucción bíblica de Sodoma. Esta retractación no resuelve por sí sola la discusión geográfica sobre el yacimiento.",
+            "La región del mar Muerto se encuentra en un entorno tectónicamente activo y contiene depósitos naturales de sal y betún. Estos rasgos, junto con las huellas arqueológicas de incendios, han suscitado interpretaciones naturalistas de la destrucción de las ciudades."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Justicia, misericordia y juicio.** La intercesión de Abraham plantea la distinción entre el justo y el culpable. El rescate de Lot se vincula en Génesis 19:29 con el recuerdo de Abraham por parte de Dios.",
+            "**Injusticia y violencia.** Génesis describe una tentativa de agresión sexual colectiva contra los visitantes y amenazas contra Lot. Ezequiel 16:49–50 añade soberbia, abundancia y desatención del pobre y del necesitado. Estos pasajes permiten comprender las distintas dimensiones de la conducta censurada en la tradición bíblica, sin reducirlas a un solo aspecto.",
+            "**Advertencia.** Jesús emplea Sodoma como término de comparación en sus enseñanzas sobre la respuesta a su mensaje y la llegada del juicio (Mt 10:14–15; 11:23–24; Lc 17:28–32). Judas 7 y 2 Pedro 2:6–8 retoman asimismo la memoria de la ciudad."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen de səḏōm (סְדֹם) es incierto. Las formas griega y latina de la tradición bíblica explican la forma castellana Sodoma. No existe una etimología demostrada que permita deducir del propio nombre la conducta de sus habitantes o el mecanismo de su destrucción."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 13:12",
+          "Gn 13:13",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 14:12",
+          "Gn 14:17",
+          "Gn 14:21",
+          "Gn 14:22",
+          "Gn 18:16",
+          "Gn 18:20",
+          "Gn 18:22",
+          "Gn 18:26",
+          "Gn 19:1",
+          "Gn 19:4",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Gn 13:10–13",
+          "Gn 14:1–24",
+          "Gn 18:16–33",
+          "Gn 19:1–29",
+          "Ez 16:49–50",
+          "Mt 10:14–15; 11:23–24",
+          "Lc 17:28–32",
+          "Jud 7",
+          "2 P 2:6–8"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sodoma? · Gomorra?"
+          },
+          {
+            "mapa": "viaje-3",
+            "escena": "12",
+            "rotulo": "Sodoma (zona discutida)"
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Sodoma y Gomorra"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Sodoma? · Gomorra?",
+            "index": 33
+          },
+          {
+            "mapa": "viaje-3",
+            "escena": "12",
+            "rotulo": "Sodoma (zona discutida)",
+            "index": 3
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Sodoma y Gomorra",
+            "index": 8
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/gomorra",
+        "lugares/sidim",
+        "lugares/adma",
+        "lugares/zeboim",
+        "lugares/zoar",
+        "lugares/mar-salado",
+        "lugares/mamre",
+        "lugares/save"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Rast",
+        "Hammam",
+        "North",
+        "Critic",
+        "Creighton",
+        "Numeira",
+        "Retraction",
+        "Bitumen",
+        "Lake",
+        "Neev",
+        "Post",
+        "SodLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/sodoma-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad cananea de la llanura del Jordán, vinculada en Génesis a la residencia de Lot y a la coalición de reyes enfrentada a Quedorlaomer. Su destrucción, junto con Gomorra, ocupa un lugar central en los relatos de Abraham y Lot y en la memoria bíblica posterior. Se han propuesto distintos yacimientos del entorno del mar Muerto, sin una identificación arqueológica concluyente.",
+          "referencias": "Gn 10:19; 13:10–13; 14; 18–19",
+          "fuentes": [
+            "BES",
+            "Rast",
+            "Hammam"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Hammam",
+              "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C.",
+              "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 incluye Sodoma entre las referencias del territorio cananeo. Lot escogió la llanura del Jordán por la abundancia de agua y fue instalando sus tiendas cerca de Sodoma. El narrador introduce desde ese momento una valoración negativa de la conducta de sus habitantes (Gn 13:10–13).",
+          "referencias": "Gn 10:19; 13:10–13",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Bera, rey de Sodoma, y los reyes de Gomorra, Adma, Zeboim y Bela se rebelaron contra Quedorlaomer después de doce años de sometimiento. La coalición fue derrotada en el valle de Sidim. Los vencedores tomaron bienes, alimentos y a Lot, que vivía en Sodoma. Abram recuperó a su pariente y las posesiones capturadas; en el encuentro posterior con el rey de Sodoma rechazó quedarse con sus bienes (Gn 14:1–24).",
+          "referencias": "Gn 14:1–24",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Después de la visita a Abraham junto a las encinas de Mamre, el Señor anunció la gravedad del pecado de Sodoma y Gomorra. Abraham intercedió por la ciudad y preguntó si el justo perecería junto al culpable. La conversación concluyó con la promesa de perdonar el lugar si se encontraban diez justos (Gn 18:16–33).",
+          "referencias": "Gn 18:16–33",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "Dos ángeles llegaron a Sodoma y fueron recibidos por Lot. Los hombres de la ciudad rodearon su casa y exigieron que entregara a los visitantes para abusar de ellos. Los ángeles protegieron a Lot y lo instaron a abandonar la ciudad con su familia. Lot obtuvo permiso para refugiarse en Zoar. El relato atribuye al Señor la destrucción de Sodoma, Gomorra y la llanura; la esposa de Lot miró atrás y se convirtió en una columna de sal. Abraham observó después el humo que ascendía de la región (Gn 19:1–29).",
+          "referencias": "Gn 19:1–29",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "La descripción de la llanura del Jordán, la relación con Sidim y el refugio de Lot en Zoar han dado lugar a dos grandes líneas de identificación. La meridional busca Sodoma en la zona del sudeste del mar Muerto y suele relacionarla con Bab edh-Dhra; la nororiental, defendida entre otros por Steven Collins, propone Tall el-Hammam, en el valle inferior del Jordán al noreste del lago. Las distintas lecturas de los pasajes geográficos y las cronologías propuestas explican parte de la controversia.",
+          "referencias": "Gn 13:10–12; 14:3; 19:20–23; contexto geográfico",
+          "fuentes": [
+            "BES",
+            "Rast",
+            "North",
+            "Hammam"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            },
+            {
+              "fuente": "Hammam",
+              "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C.",
+              "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "La continuidad posterior del nombre de Sodoma en la región del mar Muerto y las tradiciones sobre la llanura aportan contexto, pero no permiten por sí mismas identificar un tell. Ninguna de las dos candidaturas dispone de una inscripción que establezca de manera concluyente el nombre bíblico. La localización de Sodoma debe permanecer abierta.",
+          "referencias": "contexto de identificación",
+          "fuentes": [
+            "North",
+            "Critic"
+          ],
+          "localizadores": [
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            },
+            {
+              "fuente": "Critic",
+              "localizador": "crítica de identificación y metodología; actualización 2025",
+              "acceso": "extracto recuperado; artículo de opinión científica"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Bab edh-Dhra fue un asentamiento de la Edad del Bronce Antiguo situado en la llanura sudoriental del mar Muerto. Las excavaciones de Walter Rast y R. Thomas Schaub documentaron una población de unas cinco hectáreas, fortificaciones y un extenso cementerio cercano. Los materiales y estructuras permiten estudiar el desarrollo de comunidades agrícolas, sus prácticas funerarias y su organización urbana durante el tercer milenio a. C. La ocupación se prolongó durante distintas fases; la historia del lugar no se reduce a un único episodio de destrucción.",
+          "referencias": "contexto arqueológico meridional",
+          "fuentes": [
+            "Rast",
+            "Creighton"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Creighton",
+              "localizador": "ciudad de 5 ha, cementerio y destrucciones; identificación hipotética",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Los investigadores han relacionado Bab edh-Dhra con otros asentamientos de la llanura sudoriental, entre ellos Numayra. Los restos agrícolas y de almacenamiento de estos lugares permiten reconocer una economía vinculada a los suelos cultivables, el agua y las relaciones regionales. La comparación de sus secuencias no demuestra que sus destrucciones fueran simultáneas ni que se correspondan con el relato de Génesis.",
+          "referencias": "contexto económico y cronológico",
+          "fuentes": [
+            "Rast",
+            "Numeira"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Tall el-Hammam presenta una secuencia arqueológica distinta. Su informe de excavación sitúa la destrucción final de la ciudad del Bronce Medio aproximadamente entre 1750 y 1650 a. C., según la cronología de su cerámica. La propuesta de identificarlo con Sodoma depende de interpretaciones geográficas, textuales y cronológicas que siguen siendo objeto de discusión.",
+          "referencias": "contexto arqueológico nororiental",
+          "fuentes": [
+            "Hammam",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hammam",
+              "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C.",
+              "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "En 2021 un artículo de Scientific Reports atribuyó la destrucción de Tall el-Hammam a una explosión atmosférica de origen cósmico. El 24 de abril de 2025 la revista retractó el artículo debido a problemas en la metodología e interpretación de los datos mineralógicos y geoquímicos y a comparaciones físicas no suficientemente fundamentadas con Tunguska. El estudio retractado no puede utilizarse como prueba de una explosión cósmica ni de la destrucción bíblica de Sodoma. Esta retractación no resuelve por sí sola la discusión geográfica sobre el yacimiento.",
+          "referencias": "contexto de investigación y retractación",
+          "fuentes": [
+            "Retraction",
+            "Critic"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Retraction",
+              "localizador": "24 abril 2025; errores metodológicos, mineralógicos, geoquímicos y comparación con Tunguska; DOI 10.1038/s41598-025-99265-5",
+              "acceso": "texto de retractación recuperado; URL editorial de Nature inaccesible por herramienta"
+            },
+            {
+              "fuente": "Critic",
+              "localizador": "crítica de identificación y metodología; actualización 2025",
+              "acceso": "extracto recuperado; artículo de opinión científica"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "La región del mar Muerto se encuentra en un entorno tectónicamente activo y contiene depósitos naturales de sal y betún. Estos rasgos, junto con las huellas arqueológicas de incendios, han suscitado interpretaciones naturalistas de la destrucción de las ciudades.",
+          "referencias": "Gn 19:24–29; contexto geológico",
+          "fuentes": [
+            "BES",
+            "Bitumen",
+            "Lake",
+            "Neev"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Neev",
+              "localizador": "contexto ambiental de Bab edh-Dhra y Numeira",
+              "acceso": "resumen de capítulo recuperado; hipótesis de terremoto no cotejada íntegramente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R13",
+          "seccion": "Simbolismo",
+          "texto": "**Justicia, misericordia y juicio.** La intercesión de Abraham plantea la distinción entre el justo y el culpable. El rescate de Lot se vincula en Génesis 19:29 con el recuerdo de Abraham por parte de Dios.",
+          "referencias": "Gn 18:23–33; 19:29",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R14",
+          "seccion": "Simbolismo",
+          "texto": "**Injusticia y violencia.** Génesis describe una tentativa de agresión sexual colectiva contra los visitantes y amenazas contra Lot. Ezequiel 16:49–50 añade soberbia, abundancia y desatención del pobre y del necesitado. Estos pasajes permiten comprender las distintas dimensiones de la conducta censurada en la tradición bíblica, sin reducirlas a un solo aspecto.",
+          "referencias": "Gn 19:4–11; Ez 16:49–50",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R15",
+          "seccion": "Simbolismo",
+          "texto": "**Advertencia.** Jesús emplea Sodoma como término de comparación en sus enseñanzas sobre la respuesta a su mensaje y la llegada del juicio (Mt 10:14–15; 11:23–24; Lc 17:28–32). Judas 7 y 2 Pedro 2:6–8 retoman asimismo la memoria de la ciudad.",
+          "referencias": "Mt 10:14–15; 11:23–24; Lc 17:28–32; Jud 7; 2 P 2:6–8",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-R16",
+          "seccion": "Etimología",
+          "texto": "El origen de səḏōm (סְדֹם) es incierto. Las formas griega y latina de la tradición bíblica explican la forma castellana Sodoma. No existe una etimología demostrada que permita deducir del propio nombre la conducta de sus habitantes o el mecanismo de su destrucción.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "SodLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SodLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/sodoma-A1",
+          "texto": "Conservar 20 menciones y tres asociaciones; ampliar historia bíblica completa.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-A2",
+          "texto": "Exponer las dos candidaturas principales sin declarar identidad ni imponer cronología patriarcal.",
+          "fuentes": [
+            "Rast",
+            "Hammam",
+            "North"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Hammam",
+              "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C.",
+              "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05"
+            },
+            {
+              "fuente": "North",
+              "localizador": "Collins y propuesta nororiental; objeciones",
+              "acceso": "extracto recuperado; perspectiva confesional, útil para documentar controversia, no autoridad arqueológica independiente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-A3",
+          "texto": "Desarrollar urbanismo, economía y secuencias de ocupación sin sincronización supuesta.",
+          "fuentes": [
+            "Rast",
+            "Numeira",
+            "Hammam"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Hammam",
+              "localizador": "cronología cerámica de destrucción final Bronce Medio 1750–1650 a. C.",
+              "acceso": "extracto del informe recuperado; autoría y datos editoriales completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-A4",
+          "texto": "Registrar expresamente retractación del artículo de 2021 el 24-04-2025; no citarlo como respaldo positivo.",
+          "fuentes": [
+            "Retraction",
+            "Critic"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Retraction",
+              "localizador": "24 abril 2025; errores metodológicos, mineralógicos, geoquímicos y comparación con Tunguska; DOI 10.1038/s41598-025-99265-5",
+              "acceso": "texto de retractación recuperado; URL editorial de Nature inaccesible por herramienta"
+            },
+            {
+              "fuente": "Critic",
+              "localizador": "crítica de identificación y metodología; actualización 2025",
+              "acceso": "extracto recuperado; artículo de opinión científica"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/sodoma-A5",
+          "texto": "Distinguir geología, hipótesis naturalistas y explicación narrativa; ampliar simbolismo y etimología incierta.",
+          "fuentes": [
+            "BES",
+            "Bitumen",
+            "Lake",
+            "Neev",
+            "Post",
+            "SodLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Neev",
+              "localizador": "contexto ambiental de Bab edh-Dhra y Numeira",
+              "acceso": "resumen de capítulo recuperado; hipótesis de terremoto no cotejada íntegramente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "SodLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05 cotejar informes y crítica de identificaciones íntegros; fuente retractada solo como historia de investigación. No usar mapas como prueba de identidad. Candidatos gráficos RL-04: Bab edh-Dhra y Tall el-Hammam con pies explícitamente hipotéticos.",
+      "palabras": 949,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 13:12",
+          "Gn 13:13",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 14:12",
+          "Gn 14:17",
+          "Gn 14:21",
+          "Gn 14:22",
+          "Gn 18:16",
+          "Gn 18:20",
+          "Gn 18:22",
+          "Gn 18:26",
+          "Gn 19:1",
+          "Gn 19:4",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "plan": [
+          "Gn 10:19",
+          "Gn 13:10",
+          "Gn 13:12",
+          "Gn 13:13",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 14:10",
+          "Gn 14:11",
+          "Gn 14:12",
+          "Gn 14:17",
+          "Gn 14:21",
+          "Gn 14:22",
+          "Gn 18:16",
+          "Gn 18:20",
+          "Gn 18:22",
+          "Gn 18:26",
+          "Gn 19:1",
+          "Gn 19:4",
+          "Gn 19:24",
+          "Gn 19:28"
+        ],
+        "html_sha": "db1f3630e0f118e00c06bd849972d7fd3106bdfb"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/zeboim",
+      "titulo": "Zeboim",
+      "propuesta": "RL-03i.1f",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "צְבֹיִם",
+      "transliteracion": "ṣəḇōyim",
+      "tipo": "asentamiento",
+      "principal": "lugares/zeboim",
+      "certeza_identidad": "asentamiento narrativo",
+      "certeza_ubicacion": "desconocida; entorno mar Muerto",
+      "precision_geometrica_provisional": "sin punto autónomo confirmado",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Ciudad cananea que formaba parte de la coalición de cinco reyes enfrentada a Quedorlaomer. Los libros posteriores de la Biblia recuerdan su destrucción junto con la de Adma, Sodoma y Gomorra. Su localización es desconocida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 menciona Zeboim entre las referencias territoriales de los cananeos. Su rey Semeber participó en la rebelión contra Quedorlaomer en el decimotercer año de sometimiento y en la batalla de Sidim al año siguiente (Gn 14:1–10). Deuteronomio 29:23 nombra expresamente Zeboim entre las ciudades destruidas, mientras que Oseas 11:8 evoca su destino junto al de Adma para expresar la compasión de Dios hacia Israel."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La asociación con las ciudades de la llanura permite situarla de modo general en el entorno del mar Muerto. Los cementerios y asentamientos del Bronce Antiguo excavados en la margen sudoriental ofrecen un contexto arqueológico regional, pero ninguno ha podido identificarse de forma segura con Zeboim. No debe confundirse con los lugares homónimos de otros libros bíblicos."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ṣəḇōyim (צְבֹיִם), transmitido con diversas grafías en el texto hebreo, se ha relacionado tradicionalmente con el plural del término que designa la gacela. No se conoce con certeza la razón de esa denominación."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "apoyo": [
+          "Gn 10:19",
+          "Gn 14:1–10",
+          "Gn 19:24–29",
+          "Dt 29:23",
+          "Os 11:8"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Adma? · Zeboim?"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Adma? · Zeboim?",
+            "index": 34
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [
+        "Zeboím"
+      ],
+      "relaciones_candidatas": [
+        "lugares/adma",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "lugares/sidim",
+        "lugares/zoar",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Post",
+        "Rast",
+        "Chesson",
+        "ZebLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/zeboim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Ciudad cananea que formaba parte de la coalición de cinco reyes enfrentada a Quedorlaomer. Los libros posteriores de la Biblia recuerdan su destrucción junto con la de Adma, Sodoma y Gomorra. Su localización es desconocida.",
+          "referencias": "Gn 10:19; 14:2,8; Dt 29:23",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zeboim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 menciona Zeboim entre las referencias territoriales de los cananeos. Su rey Semeber participó en la rebelión contra Quedorlaomer en el decimotercer año de sometimiento y en la batalla de Sidim al año siguiente (Gn 14:1–10). Deuteronomio 29:23 nombra expresamente Zeboim entre las ciudades destruidas, mientras que Oseas 11:8 evoca su destino junto al de Adma para expresar la compasión de Dios hacia Israel.",
+          "referencias": "Gn 10:19; 14:1–10; Dt 29:23; Os 11:8",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zeboim-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La asociación con las ciudades de la llanura permite situarla de modo general en el entorno del mar Muerto. Los cementerios y asentamientos del Bronce Antiguo excavados en la margen sudoriental ofrecen un contexto arqueológico regional, pero ninguno ha podido identificarse de forma segura con Zeboim. No debe confundirse con los lugares homónimos de otros libros bíblicos.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Rast",
+            "Chesson",
+            "ZebLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Chesson",
+              "localizador": "necrópolis Feifa y Khanazir",
+              "acceso": "extracto recuperado; datos bibliográficos completos pendientes RL-05"
+            },
+            {
+              "fuente": "ZebLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zeboim-R4",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ṣəḇōyim (צְבֹיִם), transmitido con diversas grafías en el texto hebreo, se ha relacionado tradicionalmente con el plural del término que designa la gacela. No se conoce con certeza la razón de esa denominación.",
+          "referencias": "contexto lingüístico",
+          "fuentes": [
+            "ZebLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "ZebLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/zeboim-A1",
+          "texto": "Conservar título Zeboim BES, variante Zeboím y tres menciones.",
+          "fuentes": [
+            "BES",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zeboim-A2",
+          "texto": "Distinguir destrucción explícita en Dt 29:23 del relato colectivo de Gn 19.",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zeboim-A3",
+          "texto": "No asignar yacimiento individual ni mapa propio; mantener etimología como propuesta.",
+          "fuentes": [
+            "Rast",
+            "Chesson",
+            "ZebLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Chesson",
+              "localizador": "necrópolis Feifa y Khanazir",
+              "acceso": "extracto recuperado; datos bibliográficos completos pendientes RL-05"
+            },
+            {
+              "fuente": "ZebLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04 revisar marcador compartido Adma/Zeboim. Homónimos posteriores no se fusionan.",
+      "palabras": 193,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "plan": [
+          "Gn 10:19",
+          "Gn 14:2",
+          "Gn 14:8"
+        ],
+        "html_sha": "1af48fec3a320421a4b5fddfaf2ba5d21dbc178c"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    },
+    {
+      "id_ficha": "lugares/zoar",
+      "titulo": "Zoar",
+      "propuesta": "RL-03i.1g",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "צֹעַר",
+      "transliteracion": "ṣōʿar",
+      "formas_adicionales": [
+        {
+          "titulo": "Bela",
+          "original": "בֶּלַע",
+          "transliteracion": "belaʿ"
+        }
+      ],
+      "tipo": "asentamiento",
+      "principal": "lugares/zoar",
+      "certeza_identidad": "equivalencia Bela/Zoar explícita; Zoara posterior bien documentada",
+      "certeza_ubicacion": "Ghor as-Safi para época clásica y tardía; emplazamiento patriarcal no demostrado",
+      "precision_geometrica_provisional": "regional; marcador hipotético",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Antigua ciudad de la región del mar Muerto, llamada también Bela en Génesis. Formaba parte de las cinco ciudades enfrentadas a Quedorlaomer y fue el refugio de Lot cuando Sodoma y Gomorra fueron destruidas. La Zoara romana y bizantina está documentada en el entorno de Ghor as-Safi, en la actual Jordania."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 13:10 describe la llanura del Jordán como una región bien regada en dirección a Zoar. Génesis 14:2,8 identifica expresamente Bela con Zoar y menciona a su rey, sin indicar su nombre, entre los integrantes de la coalición que se rebeló contra Quedorlaomer.",
+            "Lot pidió refugiarse en una pequeña ciudad cercana en lugar de huir a las montañas. Su petición fue concedida y llegó a Zoar antes de la destrucción de Sodoma y Gomorra. Más tarde salió por miedo a quedarse allí y se instaló en una cueva con sus hijas (Gn 19:20–30). Deuteronomio 34:3 menciona Zoar en la descripción de la tierra contemplada por Moisés; Isaías 15:5 y Jeremías 48:34 la incluyen en los oráculos sobre Moab."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La identificación tradicional sitúa Zoar al sureste del mar Muerto, en la llanura de Ghor as-Safi, cerca de la desembocadura del Wadi al-Hasa. Los manantiales, cauces y suelos de este sector favorecen la agricultura de regadío. Las fuentes y los hallazgos de época romana y bizantina respaldan la identificación regional con Zoara; no está demostrado que la población patriarcal ocupara exactamente el mismo emplazamiento."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La región presenta restos de distintas épocas. Durante los períodos nabateo y romano, Zoara fue un centro agrícola del sur del mar Muerto. Los documentos del archivo de Babata, fechados principalmente entre finales del siglo I y comienzos del II d. C., dan a conocer el distrito y las actividades vinculadas a la propiedad de tierras. Esta documentación posterior permite comprender su economía regional en torno a la época romana temprana, sin reconstruir con precisión el tamaño o la organización de Zoar durante la vida de Jesús.",
+            "En época bizantina, Zoara fue sede episcopal y una población agrícola. Las numerosas inscripciones funerarias griegas recuperadas en Ghor as-Safi proporcionan información sobre sus habitantes y su vida religiosa. El mapa de mosaico de Madaba, del siglo VI, representa Zoara entre palmeras, junto al santuario de Lot. Las excavaciones del santuario de Deir Ain Abata documentan una tradición cristiana de veneración, no la identificación arqueológica de la cueva donde habitó Lot.",
+            "En épocas islámicas medievales, el entorno de Ghor as-Safi continuó destacando por su agricultura y se convirtió en un centro de producción y comercio de azúcar. Esta trayectoria ilustra el potencial económico de los oasis del sur del mar Muerto a lo largo del tiempo."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Refugio y misericordia.** La conservación de Zoar responde en el relato a la petición de Lot. Su pequeño tamaño, invocado como argumento para hallar refugio, queda vinculado al nombre de la ciudad."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo ṣōʿar (צֹעַר) se relaciona con la idea de pequeñez; Génesis 19:20–22 establece un juego de palabras explícito entre el nombre y la pequeña ciudad que Lot pide alcanzar. Bela (בֶּלַע, belaʿ) es su otra denominación en Génesis 14, cuyo significado originario como topónimo no se conoce con certeza."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 19:22",
+          "Gn 19:23",
+          "Gn 19:30"
+        ],
+        "apoyo": [
+          "Gn 13:10",
+          "Gn 14:2,8",
+          "Gn 19:18–30",
+          "Dt 34:3",
+          "Is 15:5",
+          "Jer 48:34"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Zoar (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Zoar (?)",
+            "index": 11
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Bela"
+      ],
+      "relaciones_candidatas": [
+        "lugares/bela",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "lugares/adma",
+        "lugares/zeboim",
+        "lugares/sidim",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Zoara",
+        "Post",
+        "Safi",
+        "Epi",
+        "Nab",
+        "ZoLex",
+        "BelaLex",
+        "Rem",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/zoar-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Antigua ciudad de la región del mar Muerto, llamada también Bela en Génesis. Formaba parte de las cinco ciudades enfrentadas a Quedorlaomer y fue el refugio de Lot cuando Sodoma y Gomorra fueron destruidas. La Zoara romana y bizantina está documentada en el entorno de Ghor as-Safi, en la actual Jordania.",
+          "referencias": "Gn 14:2,8; 19:20–30",
+          "fuentes": [
+            "BES",
+            "Zoara"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 13:10 describe la llanura del Jordán como una región bien regada en dirección a Zoar. Génesis 14:2,8 identifica expresamente Bela con Zoar y menciona a su rey, sin indicar su nombre, entre los integrantes de la coalición que se rebeló contra Quedorlaomer.",
+          "referencias": "Gn 13:10; 14:2–8",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Lot pidió refugiarse en una pequeña ciudad cercana en lugar de huir a las montañas. Su petición fue concedida y llegó a Zoar antes de la destrucción de Sodoma y Gomorra. Más tarde salió por miedo a quedarse allí y se instaló en una cueva con sus hijas (Gn 19:20–30). Deuteronomio 34:3 menciona Zoar en la descripción de la tierra contemplada por Moisés; Isaías 15:5 y Jeremías 48:34 la incluyen en los oráculos sobre Moab.",
+          "referencias": "Gn 19:20–30; Dt 34:3; Is 15:5; Jer 48:34",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "pasajes indicados",
+              "acceso": "referencias identificadas; cotejo directo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación tradicional sitúa Zoar al sureste del mar Muerto, en la llanura de Ghor as-Safi, cerca de la desembocadura del Wadi al-Hasa. Los manantiales, cauces y suelos de este sector favorecen la agricultura de regadío. Las fuentes y los hallazgos de época romana y bizantina respaldan la identificación regional con Zoara; no está demostrado que la población patriarcal ocupara exactamente el mismo emplazamiento.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Zoara",
+            "Safi",
+            "Epi"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            },
+            {
+              "fuente": "Safi",
+              "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot",
+              "acceso": "extracto recuperado; datos editoriales pendientes"
+            },
+            {
+              "fuente": "Epi",
+              "localizador": "necrópolis, inscripciones y mapa de Madaba",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "La región presenta restos de distintas épocas. Durante los períodos nabateo y romano, Zoara fue un centro agrícola del sur del mar Muerto. Los documentos del archivo de Babata, fechados principalmente entre finales del siglo I y comienzos del II d. C., dan a conocer el distrito y las actividades vinculadas a la propiedad de tierras. Esta documentación posterior permite comprender su economía regional en torno a la época romana temprana, sin reconstruir con precisión el tamaño o la organización de Zoar durante la vida de Jesús.",
+          "referencias": "contexto romano; archivo de Babata",
+          "fuentes": [
+            "Safi",
+            "Nab",
+            "Zoara"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Safi",
+              "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot",
+              "acceso": "extracto recuperado; datos editoriales pendientes"
+            },
+            {
+              "fuente": "Nab",
+              "localizador": "inscripción, Madaba y presencia romana",
+              "acceso": "extracto recuperado"
+            },
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "En época bizantina, Zoara fue sede episcopal y una población agrícola. Las numerosas inscripciones funerarias griegas recuperadas en Ghor as-Safi proporcionan información sobre sus habitantes y su vida religiosa. El mapa de mosaico de Madaba, del siglo VI, representa Zoara entre palmeras, junto al santuario de Lot. Las excavaciones del santuario de Deir Ain Abata documentan una tradición cristiana de veneración, no la identificación arqueológica de la cueva donde habitó Lot.",
+          "referencias": "contexto bizantino",
+          "fuentes": [
+            "Safi",
+            "Epi",
+            "Nab"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Safi",
+              "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot",
+              "acceso": "extracto recuperado; datos editoriales pendientes"
+            },
+            {
+              "fuente": "Epi",
+              "localizador": "necrópolis, inscripciones y mapa de Madaba",
+              "acceso": "extracto recuperado"
+            },
+            {
+              "fuente": "Nab",
+              "localizador": "inscripción, Madaba y presencia romana",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "En épocas islámicas medievales, el entorno de Ghor as-Safi continuó destacando por su agricultura y se convirtió en un centro de producción y comercio de azúcar. Esta trayectoria ilustra el potencial económico de los oasis del sur del mar Muerto a lo largo del tiempo.",
+          "referencias": "contexto medieval",
+          "fuentes": [
+            "Safi",
+            "Zoara"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Safi",
+              "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot",
+              "acceso": "extracto recuperado; datos editoriales pendientes"
+            },
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R8",
+          "seccion": "Simbolismo",
+          "texto": "**Refugio y misericordia.** La conservación de Zoar responde en el relato a la petición de Lot. Su pequeño tamaño, invocado como argumento para hallar refugio, queda vinculado al nombre de la ciudad.",
+          "referencias": "Gn 19:18–23",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-R9",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo ṣōʿar (צֹעַר) se relaciona con la idea de pequeñez; Génesis 19:20–22 establece un juego de palabras explícito entre el nombre y la pequeña ciudad que Lot pide alcanzar. Bela (בֶּלַע, belaʿ) es su otra denominación en Génesis 14, cuyo significado originario como topónimo no se conoce con certeza.",
+          "referencias": "Gn 14:2,8; 19:20–22",
+          "fuentes": [
+            "BES",
+            "ZoLex",
+            "BelaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "ZoLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "BelaLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/zoar-A1",
+          "texto": "Mantener Zoar principal y Bela remisión; incorporar dos formas hebreas.",
+          "fuentes": [
+            "BES",
+            "Rem",
+            "ZoLex",
+            "BelaLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Rem",
+              "localizador": "remisión de Bela",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "ZoLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "BelaLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-A2",
+          "texto": "Conservar seis menciones y asociación cartográfica; separar Zoara histórica de emplazamiento patriarcal.",
+          "fuentes": [
+            "RL02",
+            "Zoara"
+          ],
+          "localizadores": [
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            },
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-A3",
+          "texto": "Ampliar economía e historia romana, bizantina y medieval, incluyendo archivo de Babata, epigrafía y mapa de Madaba.",
+          "fuentes": [
+            "Safi",
+            "Epi",
+            "Nab",
+            "Zoara"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Safi",
+              "localizador": "archivo de Babata, ciudad, agricultura, Madaba y santuario de Lot",
+              "acceso": "extracto recuperado; datos editoriales pendientes"
+            },
+            {
+              "fuente": "Epi",
+              "localizador": "necrópolis, inscripciones y mapa de Madaba",
+              "acceso": "extracto recuperado"
+            },
+            {
+              "fuente": "Nab",
+              "localizador": "inscripción, Madaba y presencia romana",
+              "acceso": "extracto recuperado"
+            },
+            {
+              "fuente": "Zoara",
+              "localizador": "identificación regional y arqueología",
+              "acceso": "ficha editorial recuperada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/zoar-A4",
+          "texto": "Mantener simbolismo y etimología narrativa; distinguir santuario de Lot de cueva bíblica.",
+          "fuentes": [
+            "BES",
+            "ZoLex",
+            "Epi"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "ZoLex",
+              "localizador": "grafía y alternativas de interpretación; no certificar etimología histórica",
+              "acceso": "extracto lexicográfico recuperado"
+            },
+            {
+              "fuente": "Epi",
+              "localizador": "necrópolis, inscripciones y mapa de Madaba",
+              "acceso": "extracto recuperado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Cotejar directamente documentos de Babata y cronología de ocupación romana temprana RL-05. RL-04 candidatos: detalle Madaba, santuario e inscripción funeraria; verificar imagen, licencia, pie y anclaje.",
+      "palabras": 519,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 19:22",
+          "Gn 19:23",
+          "Gn 19:30"
+        ],
+        "plan": [
+          "Gn 13:10",
+          "Gn 14:2",
+          "Gn 14:8",
+          "Gn 19:22",
+          "Gn 19:23",
+          "Gn 19:30"
+        ],
+        "html_sha": "1912dd4bb2ca752626532789ec4bd4770ef7d537"
+      },
+      "bibliografia_heredada": [],
+      "relaciones_heredadas": []
+    }
+  ],
+  "control": {
+    "fichas": 7,
+    "unidades": 51,
+    "decisiones_academicas": 28,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "descripcion_sin_encabezado": true,
+    "etimologias": true,
+    "bela_sin_duplicar": true,
+    "retractacion": true,
+    "previo_cerrado": true,
+    "relaciones_resueltas": true,
+    "publicacion": false,
+    "academicas_aprobadas": 7,
+    "redacciones_aprobadas": 7
+  },
+  "siguiente": "RL-03i.2",
+  "siguiente_fichas": [
+    "Abel-mizraim (Atad)",
+    "Hazezon-tamar",
+    "Lasa",
+    "Mar Salado"
+  ],
+  "limites": "Sin publicación, CI o modificación de HTML, BES y mapas. Fuentes externas recuperadas como extractos, fichas editoriales o texto de retractación; no lectura íntegra de monografías ni cotejo exhaustivo de pasajes posteriores. RL-05 completa metadatos y localizadores. No dar por resueltas identificaciones, sincronías o causas de destrucción. No utilizar artículo retractado como respaldo positivo.",
+  "publicacion": false,
+  "revision_editorial_2026_12_15": {
+    "supresiones": [
+      "La geología ayuda a reconstruir el entorno físico, no a establecer automáticamente la historicidad o cronología de un episodio particular.",
+      "La existencia de tales fenómenos no permite determinar qué ocurrió en el episodio bíblico ni demostrar una causa concreta. El relato atribuye la destrucción al juicio divino; la investigación arqueológica y geológica examina indicios materiales de naturaleza distinta."
+    ],
+    "estado": "autorizadas_por_usuario",
+    "hipotesis_norte": "aprobada e incorporada en Gomorra y Sidim; sin candidato concreto adicional"
+  },
+  "cierre": {
+    "fecha": "2026-12-15",
+    "fichas": 7,
+    "decisiones_academicas": 28,
+    "unidades": 51,
+    "menciones": 44,
+    "mapas": 10,
+    "siguiente": "RL-03i.2",
+    "publicacion": false
+  }
+}

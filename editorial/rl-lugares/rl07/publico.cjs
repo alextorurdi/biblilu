@@ -1,0 +1,37 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch()
+ try{
+  for(const width of [390,1440]){
+   const page=await b.newPage({viewport:{width,height:900}})
+   const errors=[]
+   page.on('pageerror',e=>errors.push(String(e)))
+   const go=p=>page.goto('https://alextorurdi.github.io/biblilu/'+p+'/index.html',{waitUntil:'domcontentloaded'})
+   await go('apendices/lugares/tigris')
+   await page.waitForURL('**/lugares/hidekel/index.html')
+   assert.equal(await page.locator('h1').evaluate(e=>e.firstChild.textContent.trim()),'Tigris')
+   await page.locator('.place-photo img').first().scrollIntoViewIfNeeded()
+   await page.locator('.place-photo img').first().evaluate(i=>i.decode())
+   await page.locator('.place-photo summary').first().click()
+   assert(await page.locator('.place-photo details a').count()>=2)
+   const back=page.locator('.backlinks a').first()
+   assert((await back.getAttribute('href')).includes('#gn-2-14'))
+   await back.click()
+   await page.waitForSelector('#gn-2-14')
+   await go('apendices/mapas')
+   await page.locator('#terrain').evaluate(i=>i.decode())
+   await page.click('#find')
+   await page.fill('#query','Hidekel')
+   await page.click('[data-place="lugares/hidekel"]')
+   await page.click('#primary a')
+   await page.waitForURL('**/lugares/hidekel/index.html')
+   await go('genesis/10')
+   await page.click('#fnref-70')
+   await page.click('#note-dialog a[data-entry="lugares/rehoboot"]')
+   await page.waitForSelector('#entry-dialog[open]')
+   assert.deepEqual(errors,[])
+   console.log('RL-07d navegador público OK',width)
+   await page.close()
+  }
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

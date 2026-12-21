@@ -1,0 +1,2960 @@
+{
+  "fase": "RL-03j.1",
+  "fecha": "2026-12-15",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03i2-propuestas-integrales.json",
+      "sha": "b0ab638aa4b8ac3030bb9d050758c6022b1abe76"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03a-plan-academico.json",
+      "sha": "a0f24a13a53890462b623617f0a5da96183faa80"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "a6d161c73f9b5fabc6b536e1da771510d422b8df"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/onomastico/moab/index.html",
+      "sha": "72f34a65e283561ecec405ae6f7b52f84705a088"
+    },
+    {
+      "path": "docs/apendices/onomastico/cam/index.html",
+      "sha": "23d04c05ecc992523e598b4f45144baf87b4a34d"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "localizador": "Gn 13–14; 19; 32; 36; 50",
+      "acceso": "JSON consultados directamente"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "localizador": "registros y mapas",
+      "acceso": "JSON consultado directamente"
+    },
+    "Post": {
+      "autor": "Pasajes posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+      "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+    },
+    "Ast": {
+      "autor": "OpenBible.info, Ashteroth-karnaim",
+      "url": "https://www.openbible.info/geo/ancient/afe4be0",
+      "localizador": "candidatos y referencias bibliográficas",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "AstJE": {
+      "autor": "Jewish Encyclopedia, Ashtaroth",
+      "url": "https://www.jewishencyclopedia.com/articles/2003",
+      "localizador": "propuestas históricas de localización",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "AstISBE": {
+      "autor": "International Standard Bible Encyclopedia, Ashtaroth; Ashteroth-Karnaim",
+      "url": "https://www.biblehub.com/encyclopedia/a/ashteroth-karnaim.htm",
+      "localizador": "Tell Ashtara y alternativas",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "AstBDB": {
+      "autor": "Brown, Driver y Briggs (1906), Ashtaroth",
+      "url": "https://www.sefaria.org/BDB%2C_%D7%A2%D6%B7%D7%A9%D6%B0%D7%81%D7%AA%D6%B8%D6%BC%D7%A8%D7%95%D6%B9%D7%AA?lang=bi",
+      "localizador": "entrada y etimología alternativa",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "AstLex": {
+      "autor": "Strong H6255",
+      "url": "https://www.blueletterbible.org/lexicon/h6255/kjv/wlc/ss1/0-1",
+      "localizador": "grafía y dual",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Ham": {
+      "autor": "NET Bible, Ham, diccionario",
+      "url": "https://classic.net.bible.org/dictionary.php/xml/lexicon.php?word=Ham",
+      "localizador": "situación transjordana probable",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "HamCandidate": {
+      "autor": "Kontextbibel, Ham",
+      "url": "https://www.kontextbibel.com/en/place/ham/",
+      "localizador": "Tell Ham, candidato; fuente secundaria",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "HamLex": {
+      "autor": "Strong H1990",
+      "url": "https://biblehub.com/hebrew/1990.htm",
+      "localizador": "grafía הָם",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Cam": {
+      "autor": "BIBLILU, Onomástico Cam",
+      "url": "docs/apendices/onomastico/cam/index.html",
+      "localizador": "etimología incierta",
+      "acceso": "HTML consultado"
+    },
+    "MoOn": {
+      "autor": "BIBLILU, Onomástico Moab",
+      "url": "docs/apendices/onomastico/moab/index.html",
+      "localizador": "etimología narrativa",
+      "acceso": "HTML consultado"
+    },
+    "MoGeo": {
+      "autor": "Encyclopedia of the Bible, Moab, Moabites",
+      "url": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Moab-Moabites",
+      "localizador": "Arnon, Zered, glosa LXX",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Porter": {
+      "autor": "Porter, B. (2019; rev. 2023), Archaeology and Material Culture of Moab and the Moabites",
+      "url": "https://doi.org/10.1093/obo/9780195393361-0265",
+      "localizador": "síntesis de desarrollo político y económico",
+      "acceso": "introducción accesible consultada"
+    },
+    "Against": {
+      "autor": "Against Moab: Interrogating the Archaeology of Iron Age Jordan",
+      "url": "https://www.cambridge.org/core/elements/against-moab/A918A2780D0A62694EB75C4C152D1D6C",
+      "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Louvre": {
+      "autor": "Musée du Louvre, Stèle de Mesha, AO 5066",
+      "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010120339",
+      "localizador": "ficha de colección",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Mesha": {
+      "autor": "Yarmouk University, Mesha Inscription",
+      "url": "https://archaeology.yu.edu.jo/index.php/more-en/mesha-inscription",
+      "localizador": "hallazgo, lengua, texto y Kemosh",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "MoLex": {
+      "autor": "Brown, Driver y Briggs (1906), Moab H4124",
+      "url": "https://biblehub.com/bdb/4124.htm",
+      "localizador": "usos personales, étnicos, territoriales",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Qir": {
+      "autor": "Jericke, D. (2016; actualización 2024), Kirjatajim, Ortsangaben der Bibel",
+      "url": "https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=63",
+      "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+      "acceso": "texto de entrada consultado"
+    },
+    "SaveLex": {
+      "autor": "Strong H7741",
+      "url": "https://biblehub.com/hebrew/7741.htm",
+      "localizador": "componentes y etimología",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "JordanHydro": {
+      "autor": "UN-ESCWA/BGR (2013), Inventory of Shared Water Resources in Western Asia, cap. 6",
+      "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/chapter-06-jordan-river-basin-web.pdf",
+      "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+      "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+    },
+    "JordanWater": {
+      "autor": "The Limits of Depoliticized Water–Energy Diplomacy (2025)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/wwp2.70053",
+      "localizador": "contexto hidrológico y reducción de caudal",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Jericho": {
+      "autor": "UNESCO, Ancient Jericho/Tell es-Sultan",
+      "url": "https://whc.unesco.org/en/list/1687",
+      "localizador": "descripción y manantial",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "Antipas": {
+      "autor": "Van Henten, J. W., Herod (2) Antipas, Oxford Classical Dictionary",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.3060",
+      "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+      "acceso": "extracto consultado"
+    },
+    "Baptism": {
+      "autor": "UNESCO, Baptism Site Bethany Beyond the Jordan (Al-Maghtas)",
+      "url": "https://whc.unesco.org/en/list/1446",
+      "localizador": "tradición y restos romanos y bizantinos",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    },
+    "JordanLex": {
+      "autor": "Brown, Driver y Briggs (1906), Yarden H3383",
+      "url": "https://saintebible.com/bdb/3383.htm",
+      "localizador": "etimología propuesta y cinco menciones",
+      "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/astarot-carnaim",
+      "titulo": "Astarot Karnaim",
+      "propuesta": "RL-03j.1a",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "עַשְׁתְּרֹת קַרְנַיִם",
+      "transliteracion": "ʿaštərōṯ qarnayim",
+      "tipo": "asentamiento",
+      "principal": "lugares/astarot-carnaim",
+      "certeza_ubicacion": "regional probable; emplazamiento incierto",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Asentamiento de Transjordania donde los refaítas fueron derrotados por Quedorlaomer y sus aliados durante la campaña militar narrada en Génesis 14."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 14:5 menciona Astarot Karnaim como el primero de los lugares donde los cuatro reyes aliados derrotaron a los pueblos de Transjordania, antes de enfrentarse a los zuzim en Ham y a los emim en Save Quiriataim.",
+            "Otros pasajes bíblicos mencionan Astarot como una de las residencias de Og, rey de Basán, y posteriormente como una ciudad levítica situada en el territorio de la media tribu de Manasés (Dt 1:4; Jos 12:4; 13:31; 1 Cr 6:71)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Astarot Karnaim se sitúa generalmente en la región histórica de Basán, al este del mar de Galilea, en el entorno de la actual llanura siria del Haurán.",
+            "Tell Ashtara es uno de los principales candidatos para identificar la antigua Astarot. También se han propuesto Tell el-Ashari, Al-Shaykh Saad y Muzeirib en las discusiones sobre Astarot y Karnaim.",
+            "Se desconoce si Astarot Karnaim, Astarot y Karnaim eran diferentes denominaciones de una misma población o correspondían a localidades próximas."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El primer componente del nombre se relaciona con Astarté, divinidad venerada en diversas regiones del antiguo Oriente Próximo. Qarnayim es la forma dual del sustantivo hebreo qeren, «cuerno».",
+            "El nombre puede interpretarse como «Astarot de los dos cuernos», posiblemente relacionado con la representación de la divinidad o con algún elemento del paisaje, como una elevación de dos cumbres."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:5"
+        ],
+        "apoyo": [
+          "Gn 14:5",
+          "Dt 1:4",
+          "Jos 12:4; 13:31",
+          "1 Cr 6:71"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Astarot Karnaim (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Etimología",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Astarot Karnaim (?)",
+            "index": 1
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Astarot-carnaim"
+      ],
+      "relaciones_candidatas": [
+        "lugares/ham",
+        "lugares/save-quiriataim",
+        "lugares/jordan"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Post",
+        "AstISBE",
+        "Ast",
+        "AstBDB",
+        "AstJE",
+        "AstLex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/astarot-carnaim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Asentamiento de Transjordania donde los refaítas fueron derrotados por Quedorlaomer y sus aliados durante la campaña militar narrada en Génesis 14.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 14:5 menciona Astarot Karnaim como el primero de los lugares donde los cuatro reyes aliados derrotaron a los pueblos de Transjordania, antes de enfrentarse a los zuzim en Ham y a los emim en Save Quiriataim.",
+          "referencias": "Gn 14:1–5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Otros pasajes bíblicos mencionan Astarot como una de las residencias de Og, rey de Basán, y posteriormente como una ciudad levítica situada en el territorio de la media tribu de Manasés (Dt 1:4; Jos 12:4; 13:31; 1 Cr 6:71).",
+          "referencias": "Dt 1:4; Jos 12:4; 13:31; 1 Cr 6:71",
+          "fuentes": [
+            "Post",
+            "AstISBE"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Astarot Karnaim se sitúa generalmente en la región histórica de Basán, al este del mar de Galilea, en el entorno de la actual llanura siria del Haurán.",
+          "referencias": "geografía histórica",
+          "fuentes": [
+            "Ast",
+            "AstBDB"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ast",
+              "localizador": "candidatos y referencias bibliográficas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Tell Ashtara es uno de los principales candidatos para identificar la antigua Astarot. También se han propuesto Tell el-Ashari, Al-Shaykh Saad y Muzeirib en las discusiones sobre Astarot y Karnaim.",
+          "referencias": "identificaciones",
+          "fuentes": [
+            "Ast",
+            "AstJE",
+            "AstISBE"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ast",
+              "localizador": "candidatos y referencias bibliográficas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstJE",
+              "localizador": "propuestas históricas de localización",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Se desconoce si Astarot Karnaim, Astarot y Karnaim eran diferentes denominaciones de una misma población o correspondían a localidades próximas.",
+          "referencias": "identidad",
+          "fuentes": [
+            "AstJE",
+            "AstISBE"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AstJE",
+              "localizador": "propuestas históricas de localización",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R7",
+          "seccion": "Etimología",
+          "texto": "El primer componente del nombre se relaciona con Astarté, divinidad venerada en diversas regiones del antiguo Oriente Próximo. Qarnayim es la forma dual del sustantivo hebreo qeren, «cuerno».",
+          "referencias": "léxico",
+          "fuentes": [
+            "AstBDB",
+            "AstLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstLex",
+              "localizador": "grafía y dual",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-R8",
+          "seccion": "Etimología",
+          "texto": "El nombre puede interpretarse como «Astarot de los dos cuernos», posiblemente relacionado con la representación de la divinidad o con algún elemento del paisaje, como una elevación de dos cumbres.",
+          "referencias": "hipótesis etimológicas",
+          "fuentes": [
+            "AstBDB",
+            "AstLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstLex",
+              "localizador": "grafía y dual",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/astarot-carnaim-A1",
+          "texto": "Mantener candidatos regionales sin equiparar topónimos.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "AstISBE",
+            "Ast",
+            "AstBDB",
+            "AstJE",
+            "AstLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Ast",
+              "localizador": "candidatos y referencias bibliográficas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstJE",
+              "localizador": "propuestas históricas de localización",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstLex",
+              "localizador": "grafía y dual",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-A2",
+          "texto": "Preservar mención y mapa; no asignar historia de Astarot automáticamente.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "AstISBE",
+            "Ast",
+            "AstBDB",
+            "AstJE",
+            "AstLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Ast",
+              "localizador": "candidatos y referencias bibliográficas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstJE",
+              "localizador": "propuestas históricas de localización",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstLex",
+              "localizador": "grafía y dual",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/astarot-carnaim-A3",
+          "texto": "Etimología como hipótesis.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "AstISBE",
+            "Ast",
+            "AstBDB",
+            "AstJE",
+            "AstLex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "AstISBE",
+              "localizador": "Tell Ashtara y alternativas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Ast",
+              "localizador": "candidatos y referencias bibliográficas",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstBDB",
+              "localizador": "entrada y etimología alternativa",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstJE",
+              "localizador": "propuestas históricas de localización",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "AstLex",
+              "localizador": "grafía y dual",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar distinción y candidatos en literatura geográfica especializada.",
+      "palabras": 232,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 14:5"
+        ],
+        "html_sha": "a057cfd01e46cb50520e50b8e21fc6d818c3b25f"
+      }
+    },
+    {
+      "id_ficha": "lugares/ham",
+      "titulo": "Ham",
+      "propuesta": "RL-03j.1b",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "הָם",
+      "transliteracion": "hām",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/ham",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar de Transjordania donde los zuzim fueron derrotados por Quedorlaomer y sus aliados. Su emplazamiento exacto es desconocido."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 14:5 sitúa la derrota de los zuzim en Ham después del enfrentamiento con los refaítas en Astarot Karnaim y antes de la derrota de los emim en Save Quiriataim.",
+            "Es la única aparición de este topónimo en la Biblia."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La secuencia geográfica de la campaña de Génesis 14 orienta su búsqueda hacia Transjordania, posiblemente entre las regiones de Basán y Moab.",
+            "Entre las identificaciones propuestas se encuentra Tell Ham, en el norte de la actual Jordania."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen del nombre hebreo hām es desconocido. No debe confundirse con Cam, hijo de Noé, cuyo nombre presenta una consonante inicial diferente en hebreo: ḥām (חָם)."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:5"
+        ],
+        "apoyo": [
+          "Gn 14:5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Ham (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Ham (?)",
+            "index": 2
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/astarot-carnaim",
+        "lugares/save-quiriataim",
+        "lugares/moab"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Ham",
+        "HamLex",
+        "HamCandidate",
+        "Cam",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/ham-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar de Transjordania donde los zuzim fueron derrotados por Quedorlaomer y sus aliados. Su emplazamiento exacto es desconocido.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "BES",
+            "Ham"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Ham",
+              "localizador": "situación transjordana probable",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 14:5 sitúa la derrota de los zuzim en Ham después del enfrentamiento con los refaítas en Astarot Karnaim y antes de la derrota de los emim en Save Quiriataim.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Es la única aparición de este topónimo en la Biblia.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "Ham",
+            "HamLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Ham",
+              "localizador": "situación transjordana probable",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "HamLex",
+              "localizador": "grafía הָם",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La secuencia geográfica de la campaña de Génesis 14 orienta su búsqueda hacia Transjordania, posiblemente entre las regiones de Basán y Moab.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "BES",
+            "Ham"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Ham",
+              "localizador": "situación transjordana probable",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "Entre las identificaciones propuestas se encuentra Tell Ham, en el norte de la actual Jordania.",
+          "referencias": "candidato",
+          "fuentes": [
+            "HamCandidate"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HamCandidate",
+              "localizador": "Tell Ham, candidato; fuente secundaria",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-R6",
+          "seccion": "Etimología",
+          "texto": "El origen del nombre hebreo hām es desconocido. No debe confundirse con Cam, hijo de Noé, cuyo nombre presenta una consonante inicial diferente en hebreo: ḥām (חָם).",
+          "referencias": "distinción gráfica",
+          "fuentes": [
+            "HamLex",
+            "Cam"
+          ],
+          "localizadores": [
+            {
+              "fuente": "HamLex",
+              "localizador": "grafía הָם",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Cam",
+              "localizador": "etimología incierta",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/ham-A1",
+          "texto": "Conservar incertidumbre y mapa hipotético; Tell Ham candidato secundario.",
+          "fuentes": [
+            "BES",
+            "Ham",
+            "HamLex",
+            "HamCandidate",
+            "Cam",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Ham",
+              "localizador": "situación transjordana probable",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "HamLex",
+              "localizador": "grafía הָם",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "HamCandidate",
+              "localizador": "Tell Ham, candidato; fuente secundaria",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Cam",
+              "localizador": "etimología incierta",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ham-A2",
+          "texto": "Distinguir de Cam y eliminar etimología calor.",
+          "fuentes": [
+            "BES",
+            "Ham",
+            "HamLex",
+            "HamCandidate",
+            "Cam",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Ham",
+              "localizador": "situación transjordana probable",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "HamLex",
+              "localizador": "grafía הָם",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "HamCandidate",
+              "localizador": "Tell Ham, candidato; fuente secundaria",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Cam",
+              "localizador": "etimología incierta",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar candidato Tell Ham en publicación arqueológica primaria; no fijar coordenadas.",
+      "palabras": 122,
+      "base_RL02": {
+        "tipo": "referente_o_tipo_discutido",
+        "menciones": [
+          "Gn 14:5"
+        ],
+        "html_sha": "794647c122b1ff4a0f1028ab890f878688a239da"
+      }
+    },
+    {
+      "id_ficha": "lugares/moab",
+      "titulo": "Moab",
+      "propuesta": "RL-03j.1c",
+      "nivel": "extenso",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "מוֹאָב",
+      "transliteracion": "mōʾāḇ",
+      "tipo": "territorio_region",
+      "principal": "lugares/moab",
+      "certeza_ubicacion": "región identificada; límites variables",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Región de Transjordania situada al este del mar Muerto, en la actual Jordania. Fue el territorio de los moabitas, pueblo que Génesis presenta como descendiente de Moab, hijo de Lot. Durante la Edad del Hierro se desarrolló allí un reino que mantuvo relaciones y conflictos con Israel y Judá."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis distingue a Moab, hijo de Lot y de su hija mayor, del territorio habitado por sus descendientes (Gn 19:30–37). La mención geográfica de Génesis 36:35 aparece en la lista de reyes de Edom: Hadad, hijo de Bedad, derrotó a Madián en el territorio de Moab.",
+            "Durante la marcha de Israel hacia Canaán, los israelitas acamparon en las llanuras de Moab, frente a Jericó. Balac, rey de Moab, recurrió a Balaam para que maldijera a Israel. En esta región se sitúan también los acontecimientos de Baal-peor y los últimos discursos de Moisés, quien contempló la tierra prometida desde el monte Nebo antes de morir (Nm 22–25; Dt 34).",
+            "El libro de Jueces relata el sometimiento de Israel al rey Eglón de Moab y su liberación mediante Aod (Jue 3:12–30). Rut era moabita y, tras acompañar a Noemí a Belén, se casó con Booz y llegó a ser bisabuela del rey David (Rt 1–4).",
+            "David sometió a Moab (2 S 8:2). Posteriormente, Mesa, rey de Moab, se rebeló contra Israel; el conflicto se narra en 2 Reyes 3. Los profetas Isaías y Jeremías dedican oráculos a las ciudades y al pueblo moabita (Is 15–16; Jer 48)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El núcleo tradicional de Moab ocupaba la meseta situada entre los barrancos del Arnón (actual Wadi al-Mujib) y del Zered (Wadi al-Hasa), al este del mar Muerto. En distintos períodos su dominio se extendió también al norte del Arnón, hacia las llanuras de Madaba y Dibón.",
+            "La meseta presenta extensas superficies cultivables, pastos y profundos barrancos que descienden hacia la depresión del mar Muerto. Su transición hacia las tierras áridas del este favoreció la combinación de agricultura y ganadería. Las fronteras del reino variaron según los períodos históricos."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "A finales del segundo milenio a. C., durante la primera fase de la Edad del Hierro, existían pequeñas comunidades agrícolas y pastoriles en la región. Las investigaciones sitúan el desarrollo de una organización política más integrada en torno a los siglos X y IX a. C. Los asentamientos, sus viviendas y sus instalaciones productivas permiten reconstruir formas de vida más allá de las fuentes regias.",
+            "El testimonio epigráfico más destacado del reino es la estela de Mesa, una inscripción real del siglo IX a. C. hallada en 1868 en Dhiban, la antigua Dibón. Fue grabada en lengua moabita sobre basalto; sus fragmentos reconstruidos se conservan en el Museo del Louvre. Mesa relata su lucha contra el dominio de Israel, atribuye sus victorias a Quemos y conmemora obras de construcción en diversas ciudades.",
+            "La inscripción menciona a Omri, rey de Israel, y localidades como Quiriataim. Constituye una fuente local de especial valor para el estudio de las relaciones entre ambos reinos y complementa, desde la perspectiva del monarca moabita, el relato de 2 Reyes 3.",
+            "Desde mediados del siglo VIII a. C. Moab entró en la esfera de influencia asiria. Su economía agrícola, pastoril y textil se integró en redes comerciales y tributarias más amplias. El conocimiento de las últimas etapas del reino es más limitado y su desaparición como entidad política independiente no puede fecharse con precisión.",
+            "En los siglos posteriores se documenta una importante presencia nabatea en el territorio, con cerámicas características y templos en lugares como Dhiban y Khirbat al-Dharih. En época de Jesús, el antiguo nombre de Moab designaba una región histórica, no el reino independiente de la Edad del Hierro; parte de su antiguo territorio estaba integrada en el ámbito nabateo.",
+            "En el año 106 d. C., Roma anexionó el reino nabateo y organizó la provincia de Arabia. El nombre de Moab perduró en denominaciones como Rabbathmoba y Karakmoba, documentadas por Ptolomeo, y en las descripciones geográficas cristianas de la Antigüedad tardía."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Acogida y pertenencia.** Rut, mujer moabita, manifiesta su fidelidad a Noemí y al Dios de Israel. Su incorporación a la familia de David y su presencia en la genealogía de Jesús (Mt 1:5) muestran la importancia de su historia en el conjunto del relato bíblico."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre mōʾāḇ se asocia tradicionalmente con la expresión «de su padre», en relación con el nacimiento de Moab. La antigua traducción griega de Génesis 19:37 explicita esta interpretación. La etimología histórica del topónimo permanece incierta."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 36:35"
+        ],
+        "apoyo": [
+          "Gn 19:30–37",
+          "Gn 36:35",
+          "Nm 22–25",
+          "Dt 34",
+          "Jue 3:12–30",
+          "Rt 1–4",
+          "2 S 8:2",
+          "2 R 3",
+          "Is 15–16",
+          "Jer 48",
+          "Mt 1:5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "estado_html": null,
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/zoar",
+        "lugares/mar-salado",
+        "lugares/save-quiriataim",
+        "lugares/jordan",
+        "lugares/edom"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "MoGeo",
+        "Porter",
+        "Post",
+        "Mesha",
+        "Against",
+        "Louvre",
+        "Qir",
+        "MoLex",
+        "MoOn",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/moab-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Región de Transjordania situada al este del mar Muerto, en la actual Jordania. Fue el territorio de los moabitas, pueblo que Génesis presenta como descendiente de Moab, hijo de Lot. Durante la Edad del Hierro se desarrolló allí un reino que mantuvo relaciones y conflictos con Israel y Judá.",
+          "referencias": "Gn 19:37; 36:35",
+          "fuentes": [
+            "BES",
+            "MoGeo",
+            "Porter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis distingue a Moab, hijo de Lot y de su hija mayor, del territorio habitado por sus descendientes (Gn 19:30–37). La mención geográfica de Génesis 36:35 aparece en la lista de reyes de Edom: Hadad, hijo de Bedad, derrotó a Madián en el territorio de Moab.",
+          "referencias": "Gn 19:30–37; 36:35",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante la marcha de Israel hacia Canaán, los israelitas acamparon en las llanuras de Moab, frente a Jericó. Balac, rey de Moab, recurrió a Balaam para que maldijera a Israel. En esta región se sitúan también los acontecimientos de Baal-peor y los últimos discursos de Moisés, quien contempló la tierra prometida desde el monte Nebo antes de morir (Nm 22–25; Dt 34).",
+          "referencias": "Nm 22–25; Dt 34",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "El libro de Jueces relata el sometimiento de Israel al rey Eglón de Moab y su liberación mediante Aod (Jue 3:12–30). Rut era moabita y, tras acompañar a Noemí a Belén, se casó con Booz y llegó a ser bisabuela del rey David (Rt 1–4).",
+          "referencias": "Jue 3:12–30; Rt 1–4",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "David sometió a Moab (2 S 8:2). Posteriormente, Mesa, rey de Moab, se rebeló contra Israel; el conflicto se narra en 2 Reyes 3. Los profetas Isaías y Jeremías dedican oráculos a las ciudades y al pueblo moabita (Is 15–16; Jer 48).",
+          "referencias": "2 S 8:2; 2 R 3; Is 15–16; Jer 48",
+          "fuentes": [
+            "Post",
+            "Mesha"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "El núcleo tradicional de Moab ocupaba la meseta situada entre los barrancos del Arnón (actual Wadi al-Mujib) y del Zered (Wadi al-Hasa), al este del mar Muerto. En distintos períodos su dominio se extendió también al norte del Arnón, hacia las llanuras de Madaba y Dibón.",
+          "referencias": "geografía regional",
+          "fuentes": [
+            "MoGeo",
+            "Against"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "La meseta presenta extensas superficies cultivables, pastos y profundos barrancos que descienden hacia la depresión del mar Muerto. Su transición hacia las tierras áridas del este favoreció la combinación de agricultura y ganadería. Las fronteras del reino variaron según los períodos históricos.",
+          "referencias": "paisaje y economía",
+          "fuentes": [
+            "MoGeo",
+            "Porter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "A finales del segundo milenio a. C., durante la primera fase de la Edad del Hierro, existían pequeñas comunidades agrícolas y pastoriles en la región. Las investigaciones sitúan el desarrollo de una organización política más integrada en torno a los siglos X y IX a. C. Los asentamientos, sus viviendas y sus instalaciones productivas permiten reconstruir formas de vida más allá de las fuentes regias.",
+          "referencias": "Edad del Hierro I–II",
+          "fuentes": [
+            "Porter"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "El testimonio epigráfico más destacado del reino es la estela de Mesa, una inscripción real del siglo IX a. C. hallada en 1868 en Dhiban, la antigua Dibón. Fue grabada en lengua moabita sobre basalto; sus fragmentos reconstruidos se conservan en el Museo del Louvre. Mesa relata su lucha contra el dominio de Israel, atribuye sus victorias a Quemos y conmemora obras de construcción en diversas ciudades.",
+          "referencias": "estela de Mesa",
+          "fuentes": [
+            "Louvre",
+            "Mesha"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Louvre",
+              "localizador": "ficha de colección",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "La inscripción menciona a Omri, rey de Israel, y localidades como Quiriataim. Constituye una fuente local de especial valor para el estudio de las relaciones entre ambos reinos y complementa, desde la perspectiva del monarca moabita, el relato de 2 Reyes 3.",
+          "referencias": "estela; 2 R 3",
+          "fuentes": [
+            "Mesha",
+            "Qir",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Desde mediados del siglo VIII a. C. Moab entró en la esfera de influencia asiria. Su economía agrícola, pastoril y textil se integró en redes comerciales y tributarias más amplias. El conocimiento de las últimas etapas del reino es más limitado y su desaparición como entidad política independiente no puede fecharse con precisión.",
+          "referencias": "Edad del Hierro III y final",
+          "fuentes": [
+            "Porter",
+            "Against"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "En los siglos posteriores se documenta una importante presencia nabatea en el territorio, con cerámicas características y templos en lugares como Dhiban y Khirbat al-Dharih. En época de Jesús, el antiguo nombre de Moab designaba una región histórica, no el reino independiente de la Edad del Hierro; parte de su antiguo territorio estaba integrada en el ámbito nabateo.",
+          "referencias": "período helenístico y nabateo",
+          "fuentes": [
+            "Against"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R13",
+          "seccion": "Historia y arqueología",
+          "texto": "En el año 106 d. C., Roma anexionó el reino nabateo y organizó la provincia de Arabia. El nombre de Moab perduró en denominaciones como Rabbathmoba y Karakmoba, documentadas por Ptolomeo, y en las descripciones geográficas cristianas de la Antigüedad tardía.",
+          "referencias": "provincia romana y toponimia",
+          "fuentes": [
+            "Against"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R14",
+          "seccion": "Simbolismo",
+          "texto": "**Acogida y pertenencia.** Rut, mujer moabita, manifiesta su fidelidad a Noemí y al Dios de Israel. Su incorporación a la familia de David y su presencia en la genealogía de Jesús (Mt 1:5) muestran la importancia de su historia en el conjunto del relato bíblico.",
+          "referencias": "Rt 1–4; Mt 1:5",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-R15",
+          "seccion": "Etimología",
+          "texto": "El nombre mōʾāḇ se asocia tradicionalmente con la expresión «de su padre», en relación con el nacimiento de Moab. La antigua traducción griega de Génesis 19:37 explicita esta interpretación. La etimología histórica del topónimo permanece incierta.",
+          "referencias": "Gn 19:37; LXX",
+          "fuentes": [
+            "MoGeo",
+            "MoLex",
+            "MoOn"
+          ],
+          "localizadores": [
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoLex",
+              "localizador": "usos personales, étnicos, territoriales",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoOn",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/moab-A1",
+          "texto": "Distinguir persona, pueblo y territorio; preservar única mención geográfica.",
+          "fuentes": [
+            "BES",
+            "MoGeo",
+            "Porter",
+            "Post",
+            "Mesha",
+            "Against",
+            "Louvre",
+            "Qir",
+            "MoLex",
+            "MoOn",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "ficha de colección",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "MoLex",
+              "localizador": "usos personales, étnicos, territoriales",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoOn",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-A2",
+          "texto": "Desarrollar geografía y límites cambiantes.",
+          "fuentes": [
+            "BES",
+            "MoGeo",
+            "Porter",
+            "Post",
+            "Mesha",
+            "Against",
+            "Louvre",
+            "Qir",
+            "MoLex",
+            "MoOn",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "ficha de colección",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "MoLex",
+              "localizador": "usos personales, étnicos, territoriales",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoOn",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-A3",
+          "texto": "Incorporar estela de Mesa y contexto de Edad del Hierro y romano.",
+          "fuentes": [
+            "BES",
+            "MoGeo",
+            "Porter",
+            "Post",
+            "Mesha",
+            "Against",
+            "Louvre",
+            "Qir",
+            "MoLex",
+            "MoOn",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "ficha de colección",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "MoLex",
+              "localizador": "usos personales, étnicos, territoriales",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoOn",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/moab-A4",
+          "texto": "Mantener etimología narrativa como interpretación y registrar cotejo Onomástico.",
+          "fuentes": [
+            "BES",
+            "MoGeo",
+            "Porter",
+            "Post",
+            "Mesha",
+            "Against",
+            "Louvre",
+            "Qir",
+            "MoLex",
+            "MoOn",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "MoGeo",
+              "localizador": "Arnon, Zered, glosa LXX",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Porter",
+              "localizador": "síntesis de desarrollo político y económico",
+              "acceso": "introducción accesible consultada"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Against",
+              "localizador": "Dhiban, cronología, período nabateo, anexión romana y continuidad toponímica",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Louvre",
+              "localizador": "ficha de colección",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "MoLex",
+              "localizador": "usos personales, étnicos, territoriales",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "MoOn",
+              "localizador": "etimología narrativa",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04: candidato estela AO 5066, verificar licencia. RL-05: cotejar citas y glosa LXX; revisar homónimo en Onomástico cuando proceda.",
+      "palabras": 739,
+      "base_RL02": {
+        "tipo": "territorio_region",
+        "menciones": [
+          "Gn 36:35"
+        ],
+        "html_sha": "62a6fb1c291f759a52709228108cfaf906da5d93"
+      }
+    },
+    {
+      "id_ficha": "lugares/save-quiriataim",
+      "titulo": "Save Quiriataim",
+      "propuesta": "RL-03j.1d",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "שָׁוֵה קִרְיָתַיִם",
+      "transliteracion": "šāwēh qiryāṯayim",
+      "tipo": "relieve_valle",
+      "principal": "lugares/save-quiriataim",
+      "certeza_ubicacion": "regional hipotética; llanura sin delimitar",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Llanura de Transjordania relacionada con Quiriataim, donde los emim fueron derrotados por Quedorlaomer y sus aliados durante la campaña de Génesis 14."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 14:5 menciona Save Quiriataim después de Astarot Karnaim y Ham. La campaña continuó hacia la región montañosa de Seir. Deuteronomio 2:10–11 recuerda a los emim como antiguos habitantes del territorio moabita.",
+            "La ciudad de Quiriataim aparece posteriormente entre las poblaciones asignadas a Rubén y entre las ciudades de Moab mencionadas por los profetas (Nm 32:37; Jos 13:19; Jer 48:1,23; Ez 25:9)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La llanura se busca en las tierras altas situadas al este del mar Muerto, en el entorno de la antigua Quiriataim. Para esta ciudad se ha propuesto Khirbet el-Qureye, al oeste de Madaba, y, en la bibliografía anterior, el-Qureyat, al oeste de Dibón. La extensión concreta de la llanura es incierta."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La estela de Mesa, del siglo IX a. C., menciona Quiriataim entre las poblaciones que el rey moabita afirma haber reconstruido. Eusebio de Cesarea describe la localidad de su época como una aldea cristiana situada al oeste de Madaba. Estos testimonios se refieren a la población que da nombre a la llanura."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "Šāwēh designa un terreno llano y qiryāṯayim se relaciona con la forma dual de un sustantivo que significa ciudad. La expresión puede entenderse como «llanura de Quiriataim»; el nombre de la ciudad se interpreta tradicionalmente como «dos ciudades»."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:5"
+        ],
+        "apoyo": [
+          "Gn 14:5–6",
+          "Dt 2:10–11",
+          "Nm 32:37",
+          "Jos 13:19",
+          "Jer 48:1,23",
+          "Ez 25:9"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Save Quiriataim (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Etimología",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Save Quiriataim (?)",
+            "index": 3
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Save-quiriataim"
+      ],
+      "relaciones_candidatas": [
+        "lugares/moab",
+        "lugares/ham",
+        "lugares/astarot-carnaim",
+        "lugares/save"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "SaveLex",
+        "Post",
+        "Qir",
+        "Mesha",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/save-quiriataim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Llanura de Transjordania relacionada con Quiriataim, donde los emim fueron derrotados por Quedorlaomer y sus aliados durante la campaña de Génesis 14.",
+          "referencias": "Gn 14:5",
+          "fuentes": [
+            "BES",
+            "SaveLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 14:5 menciona Save Quiriataim después de Astarot Karnaim y Ham. La campaña continuó hacia la región montañosa de Seir. Deuteronomio 2:10–11 recuerda a los emim como antiguos habitantes del territorio moabita.",
+          "referencias": "Gn 14:5–6; Dt 2:10–11",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "La ciudad de Quiriataim aparece posteriormente entre las poblaciones asignadas a Rubén y entre las ciudades de Moab mencionadas por los profetas (Nm 32:37; Jos 13:19; Jer 48:1,23; Ez 25:9).",
+          "referencias": "Nm 32:37; Jos 13:19; Jer 48:1,23; Ez 25:9",
+          "fuentes": [
+            "Qir",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La llanura se busca en las tierras altas situadas al este del mar Muerto, en el entorno de la antigua Quiriataim. Para esta ciudad se ha propuesto Khirbet el-Qureye, al oeste de Madaba, y, en la bibliografía anterior, el-Qureyat, al oeste de Dibón. La extensión concreta de la llanura es incierta.",
+          "referencias": "identificaciones regionales",
+          "fuentes": [
+            "Qir",
+            "SaveLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "La estela de Mesa, del siglo IX a. C., menciona Quiriataim entre las poblaciones que el rey moabita afirma haber reconstruido. Eusebio de Cesarea describe la localidad de su época como una aldea cristiana situada al oeste de Madaba. Estos testimonios se refieren a la población que da nombre a la llanura.",
+          "referencias": "estela, línea 10; Onomasticon",
+          "fuentes": [
+            "Qir",
+            "Mesha"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-R6",
+          "seccion": "Etimología",
+          "texto": "Šāwēh designa un terreno llano y qiryāṯayim se relaciona con la forma dual de un sustantivo que significa ciudad. La expresión puede entenderse como «llanura de Quiriataim»; el nombre de la ciudad se interpreta tradicionalmente como «dos ciudades».",
+          "referencias": "léxico",
+          "fuentes": [
+            "SaveLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/save-quiriataim-A1",
+          "texto": "Clasificar como llanura y no ciudad.",
+          "fuentes": [
+            "BES",
+            "SaveLex",
+            "Post",
+            "Qir",
+            "Mesha",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-A2",
+          "texto": "Distinguir Khirbet el-Qureye y el-Qureyat; no certificar punto.",
+          "fuentes": [
+            "BES",
+            "SaveLex",
+            "Post",
+            "Qir",
+            "Mesha",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/save-quiriataim-A3",
+          "texto": "Diferenciar Save de Gn 14:17; revisar asociación compartida RL-04.",
+          "fuentes": [
+            "BES",
+            "SaveLex",
+            "Post",
+            "Qir",
+            "Mesha",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "SaveLex",
+              "localizador": "componentes y etimología",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "Qir",
+              "localizador": "líneas 13–42; Qureye, Qureyat, estela de Mesa, Eusebio",
+              "acceso": "texto de entrada consultado"
+            },
+            {
+              "fuente": "Mesha",
+              "localizador": "hallazgo, lengua, texto y Kemosh",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04: revisar punto compartido erróneo de Save Gn 14:17; no modificar cartografía ahora. RL-05: fuentes y pasajes.",
+      "palabras": 225,
+      "base_RL02": {
+        "tipo": "relieve_valle",
+        "menciones": [
+          "Gn 14:5"
+        ],
+        "html_sha": "5da6b0017291e7c6024c94f67236342d4f7be379"
+      }
+    },
+    {
+      "id_ficha": "lugares/jordan",
+      "titulo": "Jordán",
+      "propuesta": "RL-03j.1e",
+      "nivel": "extenso",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "יַרְדֵּן",
+      "transliteracion": "yardēn",
+      "tipo": "curso_fluvial",
+      "principal": "lugares/jordan",
+      "certeza_ubicacion": "identificación segura",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Río que atraviesa de norte a sur la depresión del Jordán, pasa por el mar de Galilea y desemboca en el Mar Salado. Es uno de los principales referentes geográficos de la Biblia, tanto por su importancia para los pueblos de la región como por los acontecimientos que tuvieron lugar en sus aguas y sus orillas."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "En Génesis, Lot contempló la llanura del Jordán y observó la abundancia de agua de sus tierras antes de escogerla como lugar de residencia (Gn 13:10–11). La descripción contrasta la fertilidad de aquella región con su situación posterior a la destrucción de Sodoma y Gomorra.",
+            "Al regresar de Padán-aram, Jacob recordó ante Dios que había cruzado el Jordán llevando solamente su bastón y que ahora había llegado a formar dos grupos (Gn 32:10). La referencia al río expresa el contraste entre las circunstancias de su partida y la prosperidad alcanzada durante su estancia con Labán.",
+            "Durante el traslado del cuerpo de Jacob desde Egipto, José y su comitiva hicieron duelo en Atad, al otro lado del Jordán. Los habitantes cananeos llamaron al lugar Abel-mizraim (Gn 50:10–11).",
+            "El Jordán adquiere especial protagonismo en el relato de la entrada de Israel en Canaán. Bajo el liderazgo de Josué, el pueblo atravesó el río frente a Jericó y levantó un memorial de doce piedras para recordar el acontecimiento (Jos 3–4). El río sirvió además como referencia territorial para las tribus asentadas a ambos lados.",
+            "Elías y Eliseo cruzaron el Jordán antes de la partida de Elías; posteriormente, Eliseo regresó atravesando sus aguas. También fue en este río donde Naamán se lavó siete veces siguiendo las indicaciones del profeta y quedó limpio de su enfermedad (2 R 2:6–14; 5:1–14).",
+            "En el Nuevo Testamento, Juan el Bautista predicó y bautizó en la región del Jordán. Jesús acudió a él para ser bautizado; los Evangelios sinópticos narran el descenso del Espíritu Santo y la voz del Padre (Mt 3:13–17; Mr 1:9–11; Lc 3:21–22). El Evangelio de Juan sitúa parte de la actividad del Bautista en Betania, al otro lado del Jordán (Jn 1:28)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El sistema fluvial nace en el entorno del monte Hermón y reúne las aguas de tres principales ríos de cabecera: Hasbani, Dan y Banias. Estos confluyen antes de atravesar el valle de Hula y alcanzar el mar de Galilea, también llamado lago de Tiberíades.",
+            "Al sur del lago comienza el Jordán inferior, que recibe por el este las aguas del Yarmuk y del Zarqa, identificado con el Jaboc bíblico. El río continúa por el fondo de la depresión hasta alcanzar el mar Muerto. El inventario hidrológico de ESCWA y BGR de 2013 calcula 223 km desde la confluencia de las cabeceras hasta su desembocadura; otras cifras dependen del criterio de medición.",
+            "Su curso inferior presenta un marcado descenso altitudinal y atraviesa un valle con terrazas, llanuras aluviales y sectores de vegetación ribereña. El río forma parte de una cuenca cerrada, cuyas aguas terminan en el mar Muerto sin salida fluvial al océano.",
+            "La cuenca hidrográfica comprende territorios de Líbano, Siria, Israel, Jordania y Palestina. En las últimas décadas, la captación y desviación de aguas para abastecimiento y regadío han reducido sustancialmente el caudal del Jordán inferior y contribuido al descenso del nivel del mar Muerto. La calidad del agua también se ha deteriorado en algunos tramos."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El valle del Jordán conserva testimonios de algunas de las primeras comunidades sedentarias del Próximo Oriente. En Tell es-Sultan, la antigua Jericó, se han documentado vestigios de actividad humana desde aproximadamente 10500 a. C. El manantial de Ain es-Sultan favoreció la permanencia de comunidades y el desarrollo de la agricultura en el oasis.",
+            "En las narraciones de la Edad del Hierro, el río aparece como límite territorial y como vía de paso entre las regiones montañosas de ambas márgenes. Sus vados permitían la circulación de personas y mercancías, y podían adquirir valor estratégico en los enfrentamientos entre comunidades (Jue 3:28; 12:5–6).",
+            "Durante la época de Jesús, el Jordán separaba en parte las regiones de Judea y Perea. Herodes Antipas gobernó Galilea y Perea desde el año 4 a. C. hasta el 39 d. C., bajo la autoridad romana. La distribución territorial de la época ayuda a comprender las referencias evangélicas a los desplazamientos a ambos lados del río.",
+            "Al-Maghtas, en la margen oriental del Jordán, conserva vestigios de época romana y bizantina vinculados a la tradición cristiana del bautismo de Jesús. Entre los restos se encuentran iglesias, capillas, instalaciones bautismales y espacios monásticos. El conjunto fue inscrito en la Lista del Patrimonio Mundial de la UNESCO en 2015."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Paso y cumplimiento.** El cruce del Jordán bajo Josué marca la entrada de Israel en la tierra prometida y el final de una etapa de peregrinación. Las piedras conmemorativas transmiten a las generaciones posteriores la memoria de la intervención divina (Jos 3–4).",
+            "**Purificación y bautismo.** La curación de Naamán y la actividad de Juan el Bautista vinculan las aguas del Jordán con la obediencia, la purificación y el arrepentimiento. En el bautismo de Jesús, la manifestación del Padre y del Espíritu otorga al lugar una especial relevancia en la tradición cristiana (2 R 5:1–14; Mt 3:13–17)."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo yardēn se ha relacionado tradicionalmente con la raíz y-r-d, que expresa la acción de descender, en consonancia con el pronunciado desnivel de su curso. Se trata de una propuesta etimológica, no de un significado histórico establecido con certeza."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 13:10",
+          "Gn 13:11",
+          "Gn 32:10",
+          "Gn 50:10",
+          "Gn 50:11"
+        ],
+        "apoyo": [
+          "Gn 13:10–11",
+          "Gn 32:10",
+          "Gn 50:10–11",
+          "Jos 3–4; 13; 22",
+          "Jue 3:28; 12:5–6",
+          "2 R 2:6–14; 5:1–14",
+          "Mt 3:13–17; 19:1",
+          "Mr 1:9–11",
+          "Lc 3:21–22",
+          "Jn 1:28; 10:40"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Jordán"
+          },
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Jordán"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Jordán",
+            "index": 7
+          },
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Jordán",
+            "index": 15
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/mar-salado",
+        "lugares/jaboc",
+        "lugares/abel-mizraim",
+        "lugares/sodoma",
+        "lugares/moab",
+        "lugares/galaad"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "JordanHydro",
+        "Post",
+        "JordanWater",
+        "Jericho",
+        "JordanLex",
+        "Antipas",
+        "Baptism",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/jordan-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Río que atraviesa de norte a sur la depresión del Jordán, pasa por el mar de Galilea y desemboca en el Mar Salado. Es uno de los principales referentes geográficos de la Biblia, tanto por su importancia para los pueblos de la región como por los acontecimientos que tuvieron lugar en sus aguas y sus orillas.",
+          "referencias": "Gn 13:10–11; 32:10; 50:10–11",
+          "fuentes": [
+            "BES",
+            "JordanHydro",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "En Génesis, Lot contempló la llanura del Jordán y observó la abundancia de agua de sus tierras antes de escogerla como lugar de residencia (Gn 13:10–11). La descripción contrasta la fertilidad de aquella región con su situación posterior a la destrucción de Sodoma y Gomorra.",
+          "referencias": "Gn 13:10–11",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Al regresar de Padán-aram, Jacob recordó ante Dios que había cruzado el Jordán llevando solamente su bastón y que ahora había llegado a formar dos grupos (Gn 32:10). La referencia al río expresa el contraste entre las circunstancias de su partida y la prosperidad alcanzada durante su estancia con Labán.",
+          "referencias": "Gn 32:10",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante el traslado del cuerpo de Jacob desde Egipto, José y su comitiva hicieron duelo en Atad, al otro lado del Jordán. Los habitantes cananeos llamaron al lugar Abel-mizraim (Gn 50:10–11).",
+          "referencias": "Gn 50:10–11",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R5",
+          "seccion": "Hechos bíblicos",
+          "texto": "El Jordán adquiere especial protagonismo en el relato de la entrada de Israel en Canaán. Bajo el liderazgo de Josué, el pueblo atravesó el río frente a Jericó y levantó un memorial de doce piedras para recordar el acontecimiento (Jos 3–4). El río sirvió además como referencia territorial para las tribus asentadas a ambos lados.",
+          "referencias": "Jos 3–4; 13; 22",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R6",
+          "seccion": "Hechos bíblicos",
+          "texto": "Elías y Eliseo cruzaron el Jordán antes de la partida de Elías; posteriormente, Eliseo regresó atravesando sus aguas. También fue en este río donde Naamán se lavó siete veces siguiendo las indicaciones del profeta y quedó limpio de su enfermedad (2 R 2:6–14; 5:1–14).",
+          "referencias": "2 R 2:6–14; 5:1–14",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R7",
+          "seccion": "Hechos bíblicos",
+          "texto": "En el Nuevo Testamento, Juan el Bautista predicó y bautizó en la región del Jordán. Jesús acudió a él para ser bautizado; los Evangelios sinópticos narran el descenso del Espíritu Santo y la voz del Padre (Mt 3:13–17; Mr 1:9–11; Lc 3:21–22). El Evangelio de Juan sitúa parte de la actividad del Bautista en Betania, al otro lado del Jordán (Jn 1:28).",
+          "referencias": "Mt 3:13–17; Mr 1:9–11; Lc 3:21–22; Jn 1:28",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R8",
+          "seccion": "Ubicación e identificación",
+          "texto": "El sistema fluvial nace en el entorno del monte Hermón y reúne las aguas de tres principales ríos de cabecera: Hasbani, Dan y Banias. Estos confluyen antes de atravesar el valle de Hula y alcanzar el mar de Galilea, también llamado lago de Tiberíades.",
+          "referencias": "p. 177",
+          "fuentes": [
+            "JordanHydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "Al sur del lago comienza el Jordán inferior, que recibe por el este las aguas del Yarmuk y del Zarqa, identificado con el Jaboc bíblico. El río continúa por el fondo de la depresión hasta alcanzar el mar Muerto. El inventario hidrológico de ESCWA y BGR de 2013 calcula 223 km desde la confluencia de las cabeceras hasta su desembocadura; otras cifras dependen del criterio de medición.",
+          "referencias": "p. 177, figura 1",
+          "fuentes": [
+            "JordanHydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R10",
+          "seccion": "Ubicación e identificación",
+          "texto": "Su curso inferior presenta un marcado descenso altitudinal y atraviesa un valle con terrazas, llanuras aluviales y sectores de vegetación ribereña. El río forma parte de una cuenca cerrada, cuyas aguas terminan en el mar Muerto sin salida fluvial al océano.",
+          "referencias": "geografía, cap. 6",
+          "fuentes": [
+            "JordanHydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R11",
+          "seccion": "Ubicación e identificación",
+          "texto": "La cuenca hidrográfica comprende territorios de Líbano, Siria, Israel, Jordania y Palestina. En las últimas décadas, la captación y desviación de aguas para abastecimiento y regadío han reducido sustancialmente el caudal del Jordán inferior y contribuido al descenso del nivel del mar Muerto. La calidad del agua también se ha deteriorado en algunos tramos.",
+          "referencias": "resumen y contexto hidrológico",
+          "fuentes": [
+            "JordanHydro",
+            "JordanWater"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "JordanWater",
+              "localizador": "contexto hidrológico y reducción de caudal",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "El valle del Jordán conserva testimonios de algunas de las primeras comunidades sedentarias del Próximo Oriente. En Tell es-Sultan, la antigua Jericó, se han documentado vestigios de actividad humana desde aproximadamente 10500 a. C. El manantial de Ain es-Sultan favoreció la permanencia de comunidades y el desarrollo de la agricultura en el oasis.",
+          "referencias": "descripción UNESCO",
+          "fuentes": [
+            "Jericho"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Jericho",
+              "localizador": "descripción y manantial",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R13",
+          "seccion": "Historia y arqueología",
+          "texto": "En las narraciones de la Edad del Hierro, el río aparece como límite territorial y como vía de paso entre las regiones montañosas de ambas márgenes. Sus vados permitían la circulación de personas y mercancías, y podían adquirir valor estratégico en los enfrentamientos entre comunidades (Jue 3:28; 12:5–6).",
+          "referencias": "Jue 3:28; 12:5–6",
+          "fuentes": [
+            "Post",
+            "JordanLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R14",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la época de Jesús, el Jordán separaba en parte las regiones de Judea y Perea. Herodes Antipas gobernó Galilea y Perea desde el año 4 a. C. hasta el 39 d. C., bajo la autoridad romana. La distribución territorial de la época ayuda a comprender las referencias evangélicas a los desplazamientos a ambos lados del río.",
+          "referencias": "contexto romano; Mt 19:1; Jn 10:40",
+          "fuentes": [
+            "Antipas",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Antipas",
+              "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R15",
+          "seccion": "Historia y arqueología",
+          "texto": "Al-Maghtas, en la margen oriental del Jordán, conserva vestigios de época romana y bizantina vinculados a la tradición cristiana del bautismo de Jesús. Entre los restos se encuentran iglesias, capillas, instalaciones bautismales y espacios monásticos. El conjunto fue inscrito en la Lista del Patrimonio Mundial de la UNESCO en 2015.",
+          "referencias": "descripción UNESCO; inscripción",
+          "fuentes": [
+            "Baptism"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Baptism",
+              "localizador": "tradición y restos romanos y bizantinos",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R16",
+          "seccion": "Simbolismo",
+          "texto": "**Paso y cumplimiento.** El cruce del Jordán bajo Josué marca la entrada de Israel en la tierra prometida y el final de una etapa de peregrinación. Las piedras conmemorativas transmiten a las generaciones posteriores la memoria de la intervención divina (Jos 3–4).",
+          "referencias": "Jos 3–4",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R17",
+          "seccion": "Simbolismo",
+          "texto": "**Purificación y bautismo.** La curación de Naamán y la actividad de Juan el Bautista vinculan las aguas del Jordán con la obediencia, la purificación y el arrepentimiento. En el bautismo de Jesús, la manifestación del Padre y del Espíritu otorga al lugar una especial relevancia en la tradición cristiana (2 R 5:1–14; Mt 3:13–17).",
+          "referencias": "2 R 5; Mt 3",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-R18",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo yardēn se ha relacionado tradicionalmente con la raíz y-r-d, que expresa la acción de descender, en consonancia con el pronunciado desnivel de su curso. Se trata de una propuesta etimológica, no de un significado histórico establecido con certeza.",
+          "referencias": "BDB H3383",
+          "fuentes": [
+            "JordanLex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/jordan-A1",
+          "texto": "Preservar cinco menciones y dos mapas; desarrollar todo Génesis.",
+          "fuentes": [
+            "BES",
+            "JordanHydro",
+            "Post",
+            "JordanWater",
+            "Jericho",
+            "JordanLex",
+            "Antipas",
+            "Baptism",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "JordanWater",
+              "localizador": "contexto hidrológico y reducción de caudal",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Jericho",
+              "localizador": "descripción y manantial",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Antipas",
+              "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Baptism",
+              "localizador": "tradición y restos romanos y bizantinos",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-A2",
+          "texto": "Precisar sistema de cabeceras, longitud según metodología, afluentes y cuenca.",
+          "fuentes": [
+            "BES",
+            "JordanHydro",
+            "Post",
+            "JordanWater",
+            "Jericho",
+            "JordanLex",
+            "Antipas",
+            "Baptism",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "JordanWater",
+              "localizador": "contexto hidrológico y reducción de caudal",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Jericho",
+              "localizador": "descripción y manantial",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Antipas",
+              "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Baptism",
+              "localizador": "tradición y restos romanos y bizantinos",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-A3",
+          "texto": "Desarrollar arqueología, Perea y tradición bautismal sin fijar punto exacto del acontecimiento.",
+          "fuentes": [
+            "BES",
+            "JordanHydro",
+            "Post",
+            "JordanWater",
+            "Jericho",
+            "JordanLex",
+            "Antipas",
+            "Baptism",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "JordanWater",
+              "localizador": "contexto hidrológico y reducción de caudal",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Jericho",
+              "localizador": "descripción y manantial",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Antipas",
+              "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Baptism",
+              "localizador": "tradición y restos romanos y bizantinos",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/jordan-A4",
+          "texto": "Mantener etimología hipotética y simbolismo antes de etimología.",
+          "fuentes": [
+            "BES",
+            "JordanHydro",
+            "Post",
+            "JordanWater",
+            "Jericho",
+            "JordanLex",
+            "Antipas",
+            "Baptism",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 13–14; 19; 32; 36; 50",
+              "acceso": "JSON consultados directamente"
+            },
+            {
+              "fuente": "JordanHydro",
+              "localizador": "pp. 169–177, especialmente p. 177; caudal, red y longitud",
+              "acceso": "texto del resumen y p. 177 cotejados con imagen de página"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo exhaustivo en RL-05",
+              "acceso": "referencias conocidas; no cotejadas individualmente en esta ejecución"
+            },
+            {
+              "fuente": "JordanWater",
+              "localizador": "contexto hidrológico y reducción de caudal",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Jericho",
+              "localizador": "descripción y manantial",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "JordanLex",
+              "localizador": "etimología propuesta y cinco menciones",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "Antipas",
+              "localizador": "tetrarquía Galilea y Perea 4 a.C.–39 d.C.",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "Baptism",
+              "localizador": "tradición y restos romanos y bizantinos",
+              "acceso": "extracto consultado; completar localizador bibliográfico en RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros y mapas",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-04: mapa hidrológico y fotografía bautismal, verificar licencia; RL-05: fuentes específicas de cauce y cotejo de pasajes.",
+      "palabras": 894,
+      "base_RL02": {
+        "tipo": "curso_fluvial",
+        "menciones": [
+          "Gn 13:10",
+          "Gn 13:11",
+          "Gn 32:10",
+          "Gn 50:10",
+          "Gn 50:11"
+        ],
+        "html_sha": "8243c3e3007527d9c2ec87c4f318e2f00f2a6941"
+      }
+    }
+  ],
+  "control": {
+    "fichas": 5,
+    "unidades": 53,
+    "decisiones_academicas": 16,
+    "matriz_sincronizada": true,
+    "ids_unicos": true,
+    "fuentes_resueltas": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "mapas_intactos": true,
+    "relaciones_resueltas": true,
+    "previo_cerrado": true,
+    "publicacion": false,
+    "matriz": true,
+    "fuentes": true,
+    "unicos": true,
+    "menciones": true,
+    "mapas": true,
+    "relaciones": true,
+    "academicas_aprobadas": 5,
+    "redacciones_aprobadas": 5,
+    "pendientes": false
+  },
+  "incidencias": [
+    {
+      "id": "RL-03J-SAVE-MAPA",
+      "estado": "pendiente_RL04",
+      "texto": "Save Gn 14:17 comparte marcador de Save Quiriataim Gn 14:5; conservar inventario y resolver en RL-04."
+    },
+    {
+      "id": "RL-03J-ONOM-MOAB",
+      "estado": "pendiente_revision_onomastico",
+      "texto": "Mantener propuesta «de su padre» como interpretación narrativa, no etimología cierta; Onomástico no modificado."
+    }
+  ],
+  "siguiente": "RL-03j.2",
+  "siguiente_fichas": [
+    "Galaad (región)",
+    "Jaboc",
+    "Lugar del pacto Jacob–Labán",
+    "Mahanaim",
+    "Peniel",
+    "Sucot (de Jacob)"
+  ],
+  "limites": "Fuentes externas consultadas en extractos y fichas, salvo entrada Jericke y página 177 ESCWA-BGR; no lectura íntegra de monografías ni cotejo individual de pasajes posteriores. Sin HTML, BES, cartografía o publicación modificados.",
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-15",
+    "fichas": 5,
+    "decisiones_academicas": 16,
+    "unidades": 53,
+    "menciones": 9,
+    "mapas": 5,
+    "siguiente": "RL-03j.2",
+    "publicacion": false
+  }
+}

@@ -1,0 +1,2188 @@
+{
+  "fase": "RL-03i.2",
+  "fecha": "2026-12-15",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03i1-propuestas-integrales.json",
+      "sha": "fc63a735e267fb7d7b1615d6ed34c83b57f74591"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Descripción inicial",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "Una formulación breve y natural por cuestión, p. ej., «su ubicación es incierta»; evitar coletillas de ausencia de prueba, corroboración, atribución o identificación tras hipótesis ya calificadas. Mantener únicamente distinciones sustantivas necesarias.",
+      "reservas": "Las justificaciones técnicas y limitaciones de evidencia permanecen en la matriz interna y los metadatos; no reiterarlas en el texto público."
+    },
+    "descripcion_inicial": {
+      "etiqueta_interna": "Descripción inicial",
+      "mostrar_encabezado": false,
+      "formato": "párrafo(s) inicial(es), sin epígrafe ni h2; primer encabezado visible: primer apartado temático pertinente",
+      "compatibilidad": "Las secciones Introducción de candidatos históricos cerrados se renderizarán como descripción inicial sin encabezado en RL-06, sin modificar sus textos ni reabrir aprobaciones."
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU, BES 2026",
+      "url": "data/genesis_1_24_bes.json",
+      "acceso": "JSON consultado directamente",
+      "localizador": "Gn 10,13,14,18,19"
+    },
+    "RL02": {
+      "autor": "BIBLILU, RL-02c",
+      "url": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "acceso": "JSON consultado",
+      "localizador": "registros, mapas y menciones"
+    },
+    "Lake": {
+      "autor": "Bookman (Ken-Tor), R., et al. (2004). Late Holocene lake levels of the Dead Sea. GSA Bulletin 116, 555–571.",
+      "url": "https://pubs.geoscienceworld.org/georef/record/6/2646168/Late-Holocene-lake-levels-of-the-Dead-Sea",
+      "acceso": "ficha y resumen recuperados",
+      "localizador": "inundación de cuenca sur poco profunda por crecidas del lago"
+    },
+    "LakeNew": {
+      "autor": "Holocene humid periods of the Levant – evidence from Dead Sea lake-levels (2023).",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379123003608",
+      "acceso": "resumen recuperado; metadatos completos pendientes RL-05",
+      "localizador": "reconstrucción holocena, variaciones de nivel"
+    },
+    "Bitumen": {
+      "autor": "Nissenbaum, A. (1978). Dead Sea asphalts; historical aspects.",
+      "url": "https://pubs.geoscienceworld.org/georef/record/6/889717/Dead-Sea-asphalts-historical-aspects",
+      "acceso": "ficha y resumen recuperados",
+      "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos"
+    },
+    "Rast": {
+      "autor": "Rast, W. E., y Schaub, R. T. (2003). Bâb edh-Dhrâ’: Excavations at the Town Site (1975–1981).",
+      "url": "https://doi.org/10.1515/9781575065496",
+      "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra",
+      "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor"
+    },
+    "Numeira": {
+      "autor": "Chesson, M. S., Schaub, R. T., y Rast, W. E. (2020). Numayra: Excavations at the Early Bronze Age Townsite in Jordan, 1977–1983.",
+      "url": "https://www.jstor.org/stable/10.5325/jj.29357378",
+      "acceso": "ficha editorial y extractos recuperados; no lectura íntegra",
+      "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento"
+    },
+    "Atad": {
+      "autor": "Eusebio, Onomasticon, notas de la edición inglesa",
+      "url": "https://www.ccel.org/ccel/pearse/morefathers/files/eusebius_onomasticon_03_notes.htm",
+      "localizador": "Atad / Bethagla",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Madaba": {
+      "autor": "Atad; Avot, Khirbet, entrada enciclopédica",
+      "url": "https://www.academia.edu/185082/_Atad_Avot_Khirbet_",
+      "localizador": "Onomasticon 8 y mosaico de Madaba",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "EnGedi": {
+      "autor": "Israel Antiquities Authority, En Gedi (2006)",
+      "url": "https://hadashot.iaa.org.il/report_detail_eng.aspx?id=348&mag_id=111",
+      "localizador": "edificio herodiano y termas",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Oasis": {
+      "autor": "The En-Gedi Spring Site and the Judahite Expansion into the Judaean Desert in the Late Iron Age (2023)",
+      "url": "https://doi.org/10.1080/03344355.2023.2190273",
+      "localizador": "manantial y Edad del Hierro",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Temple": {
+      "autor": "Ussishkin, D. (2014), The Chalcolithic Temple in Ein Gedi",
+      "url": "https://doi.org/10.5615/neareastarch.77.1.0015",
+      "localizador": "santuario calcolítico",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Hecht": {
+      "autor": "Hecht Museum, Ein Gedi — A Very Large Village of Jews",
+      "url": "https://mushecht2.haifa.ac.il/index.php?Itemid=178&catid=214%3Apast-archeology-exhibitions&id=417%3Aein-gedi-a-very-large-village-of-jews&lang=en&option=com_content&view=article",
+      "localizador": "agricultura, irrigación, bálsamo, fases",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Syn": {
+      "autor": "En Gedi, Biblical Site: History & Archaeology",
+      "url": "https://biblical-archaeology.org/en/locations/ein-gedi/",
+      "localizador": "sinagoga e inscripción",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Lasa": {
+      "autor": "Ortsangaben im Buch Genesis, Lasha",
+      "url": "https://www.odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=71",
+      "localizador": "tradición Calírroe/ez-Zara",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Cambridge": {
+      "autor": "Cambridge Bible for Schools and Colleges, Genesis 10:19",
+      "url": "https://biblehub.com/commentaries/cambridge/genesis/10.htm",
+      "localizador": "Calírroe y propuesta de Kittel",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Geo": {
+      "autor": "Coleman y ten Brink (2016), Geology and hydrocarbon potential of the Dead Sea Rift Basins",
+      "url": "https://doi.org/10.5724/gcs.15.34.0521",
+      "localizador": "tectónica y subsidencia",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Hydro": {
+      "autor": "A Vision on a UNESCO Global Geopark at the Southeastern Dead Sea in Jordan (2022)",
+      "url": "https://www.mdpi.com/2073-445X/11/4/549",
+      "localizador": "salinidad, hidrología y relieve",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Balance": {
+      "autor": "Water, salt, and energy balances of the Dead Sea (2005)",
+      "url": "https://doi.org/10.1029/2005WR004084",
+      "localizador": "balance hídrico",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Karst": {
+      "autor": "Sinkholes and uvalas in evaporite karst (2019)",
+      "url": "https://se.copernicus.org/articles/10/1451/2019/",
+      "localizador": "cuencas y estanques industriales",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Josephus": {
+      "autor": "Flavio Josefo, Guerra judía IV",
+      "url": "https://penelope.uchicago.edu/josephus/war-4.html",
+      "localizador": "descripción del lago Asphaltitis",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Paleo": {
+      "autor": "Holocene climate variability and cultural evolution in the Near East from the Dead Sea sedimentary record",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0033589406000925",
+      "localizador": "cuencas y paleohidrología",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Lex": {
+      "autor": "Brown, Driver y Briggs, léxico hebreo (consulta pendiente de entradas individuales)",
+      "url": "https://biblehub.com/hebrew/",
+      "localizador": "formas y etimologías",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    },
+    "Post": {
+      "autor": "Pasajes bíblicos posteriores a Génesis",
+      "url": "https://www.biblegateway.com/",
+      "localizador": "referencias propuestas; cotejo directo pendiente",
+      "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/abel-mizraim",
+      "titulo": "Abel-mizraim (Atad)",
+      "propuesta": "RL-03i.2a",
+      "nivel": "medio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "אֵבֶל מִצְרַיִם / אָטָד",
+      "transliteracion": "ʾēḇel miṣrayim / ʾāṭāḏ",
+      "tipo": "paraje_hito",
+      "principal": "lugares/abel-mizraim",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar donde José, sus hermanos y la comitiva procedente de Egipto hicieron duelo por Jacob durante el traslado de su cuerpo a Canaán."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Tras la muerte de Jacob en Egipto, José obtuvo permiso del faraón para trasladar el cuerpo de su padre a Canaán. En la era de Atad, la comitiva celebró siete días de duelo. Los habitantes cananeos, al observar las lamentaciones de los egipcios, dieron al lugar el nombre de Abel-mizraim. Posteriormente, los hijos de Jacob lo sepultaron en la cueva de Macpela (Gn 50:7–13)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Su emplazamiento exacto es desconocido. Eusebio de Cesarea situó la era de Atad en Bet-hogla, cerca de Jericó y del río Jordán. Esta identificación aparece también en el mapa de mosaico de Madaba, del siglo VI.",
+            "La expresión bíblica «al otro lado del Jordán» ha suscitado distintas interpretaciones sobre el itinerario seguido por la comitiva funeraria."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El relato relaciona Abel-mizraim con el duelo de los egipcios, mediante un juego de palabras con el sustantivo hebreo que designa el luto. Mizraim es la denominación hebrea de Egipto.",
+            "Atad se relaciona con un término hebreo empleado para designar un arbusto espinoso."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 50:10",
+          "Gn 50:11"
+        ],
+        "apoyo": [
+          "Gn 50:7–13"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [],
+        "tipo": "ninguno",
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "sin_bloque",
+        "asociaciones_indice": [],
+        "icono_indice": false
+      },
+      "variantes": [
+        "Atad"
+      ],
+      "relaciones_candidatas": [
+        "lugares/macpela"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Atad",
+        "Madaba",
+        "Lex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/abel-mizraim-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar donde José, sus hermanos y la comitiva procedente de Egipto hicieron duelo por Jacob durante el traslado de su cuerpo a Canaán.",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Tras la muerte de Jacob en Egipto, José obtuvo permiso del faraón para trasladar el cuerpo de su padre a Canaán. En la era de Atad, la comitiva celebró siete días de duelo. Los habitantes cananeos, al observar las lamentaciones de los egipcios, dieron al lugar el nombre de Abel-mizraim. Posteriormente, los hijos de Jacob lo sepultaron en la cueva de Macpela (Gn 50:7–13).",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Su emplazamiento exacto es desconocido. Eusebio de Cesarea situó la era de Atad en Bet-hogla, cerca de Jericó y del río Jordán. Esta identificación aparece también en el mapa de mosaico de Madaba, del siglo VI.",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "Atad",
+            "Madaba"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Atad",
+              "localizador": "Atad / Bethagla",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Madaba",
+              "localizador": "Onomasticon 8 y mosaico de Madaba",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "La expresión bíblica «al otro lado del Jordán» ha suscitado distintas interpretaciones sobre el itinerario seguido por la comitiva funeraria.",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "BES",
+            "Atad"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Atad",
+              "localizador": "Atad / Bethagla",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-R5",
+          "seccion": "Etimología",
+          "texto": "El relato relaciona Abel-mizraim con el duelo de los egipcios, mediante un juego de palabras con el sustantivo hebreo que designa el luto. Mizraim es la denominación hebrea de Egipto.",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "BES",
+            "Lex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-R6",
+          "seccion": "Etimología",
+          "texto": "Atad se relaciona con un término hebreo empleado para designar un arbusto espinoso.",
+          "referencias": "Gn 50:7–13",
+          "fuentes": [
+            "Lex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/abel-mizraim-A1",
+          "texto": "Mantener ambas denominaciones y dos menciones; no asignar punto preciso.",
+          "fuentes": [
+            "BES",
+            "Atad",
+            "Madaba",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Atad",
+              "localizador": "Atad / Bethagla",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Madaba",
+              "localizador": "Onomasticon 8 y mosaico de Madaba",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/abel-mizraim-A2",
+          "texto": "Distinguir tradición tardía de identificación patriarcal; verificar léxico en RL-05.",
+          "fuentes": [
+            "BES",
+            "Atad",
+            "Madaba",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Atad",
+              "localizador": "Atad / Bethagla",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Madaba",
+              "localizador": "Onomasticon 8 y mosaico de Madaba",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
+      "palabras": 186,
+      "base_RL02": {
+        "tipo": "paraje_hito",
+        "menciones": [
+          "Gn 50:10",
+          "Gn 50:11"
+        ],
+        "html_sha": null
+      }
+    },
+    {
+      "id_ficha": "lugares/hazezontamar",
+      "titulo": "Hazezon-tamar",
+      "propuesta": "RL-03i.2b",
+      "nivel": "extenso",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "חַצְצֹן תָּמָר",
+      "transliteracion": "ḥaṣṣōn tāmār",
+      "tipo": "asentamiento",
+      "principal": "lugares/hazezontamar",
+      "certeza_ubicacion": "regional; asentamiento patriarcal incierto",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Asentamiento relacionado con los amorreos durante la campaña de Quedorlaomer y sus aliados. La Biblia lo identifica posteriormente con En-gadi, un importante oasis de la margen occidental del mar Muerto."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Durante su campaña militar, Quedorlaomer y los reyes aliados derrotaron a los amorreos que habitaban en Hazezon-tamar (Gn 14:7).",
+            "En tiempos del rey Josafat, una coalición enemiga llegó a Hazezon-tamar, identificada expresamente con En-gadi en 2 Crónicas 20:2.",
+            "En-gadi fue también uno de los lugares donde David buscó refugio mientras huía de Saúl (1 S 23:29–24:1). El Cantar de los Cantares evoca sus viñedos y plantas aromáticas (Cnt 1:14)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "En-gadi se encuentra en la margen occidental del mar Muerto, al pie de las escarpadas montañas del desierto de Judea. Sus manantiales permiten el desarrollo de una vegetación abundante en contraste con la aridez del entorno.",
+            "La identificación regional de Hazezon-tamar con En-gadi se fundamenta en 2 Crónicas 20:2. El emplazamiento concreto del asentamiento mencionado en Génesis es incierto."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "En una terraza elevada del oasis se conservan los restos de un santuario del período Calcolítico, correspondiente al cuarto milenio a. C. Su arquitectura y emplazamiento constituyen un importante testimonio de las prácticas religiosas de las comunidades prehistóricas de la región.",
+            "Durante la Edad del Hierro se desarrollaron asentamientos vinculados al aprovechamiento de los recursos del oasis. Las investigaciones arqueológicas en el entorno del manantial y en Tel Goren permiten estudiar la expansión territorial de Judá hacia el desierto durante los últimos siglos de la monarquía.",
+            "En época persa y helenística continuó la ocupación del oasis. Sus condiciones ambientales favorecieron el cultivo de palmeras y plantas aromáticas, así como el desarrollo de sistemas de irrigación.",
+            "Durante la época romana temprana, contemporánea de Jesús, En-gadi formaba parte de la red de asentamientos agrícolas de la región del mar Muerto. Las excavaciones han documentado construcciones de época herodiana y unas termas romanas. El oasis destacó por sus productos agrícolas y por el cultivo del bálsamo, utilizado en la elaboración de perfumes.",
+            "En época romana tardía y bizantina prosperó una comunidad judía cuyos restos incluyen viviendas, instalaciones agrícolas y una sinagoga decorada con mosaicos. Una inscripción aramea advierte contra la revelación de un secreto de la comunidad, relacionado posiblemente con sus actividades productivas."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El segundo componente del nombre, tāmār, significa palmera. El significado del primer componente es discutido. En-gadi significa «manantial del cabrito»."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:7"
+        ],
+        "apoyo": [
+          "Gn 14:7",
+          "2 Cr 20:2",
+          "1 S 23:29–24:1",
+          "Cnt 1:14"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Hazezon-tamar (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Etimología",
+          "siguiente": null
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "reubicar",
+        "asociaciones_indice": [
+          {
+            "mapa": "guerra-2",
+            "escena": "14",
+            "rotulo": "Hazezon-tamar (?)",
+            "index": 7
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Hazezontamar"
+      ],
+      "relaciones_candidatas": [
+        "lugares/mar-salado",
+        "lugares/sidim"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Post",
+        "Oasis",
+        "Hecht",
+        "Temple",
+        "EnGedi",
+        "Syn",
+        "Lex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/hazezontamar-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Asentamiento relacionado con los amorreos durante la campaña de Quedorlaomer y sus aliados. La Biblia lo identifica posteriormente con En-gadi, un importante oasis de la margen occidental del mar Muerto.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "BES",
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Durante su campaña militar, Quedorlaomer y los reyes aliados derrotaron a los amorreos que habitaban en Hazezon-tamar (Gn 14:7).",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En tiempos del rey Josafat, una coalición enemiga llegó a Hazezon-tamar, identificada expresamente con En-gadi en 2 Crónicas 20:2.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "En-gadi fue también uno de los lugares donde David buscó refugio mientras huía de Saúl (1 S 23:29–24:1). El Cantar de los Cantares evoca sus viñedos y plantas aromáticas (Cnt 1:14).",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "En-gadi se encuentra en la margen occidental del mar Muerto, al pie de las escarpadas montañas del desierto de Judea. Sus manantiales permiten el desarrollo de una vegetación abundante en contraste con la aridez del entorno.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Oasis",
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Oasis",
+              "localizador": "manantial y Edad del Hierro",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "La identificación regional de Hazezon-tamar con En-gadi se fundamenta en 2 Crónicas 20:2. El emplazamiento concreto del asentamiento mencionado en Génesis es incierto.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "En una terraza elevada del oasis se conservan los restos de un santuario del período Calcolítico, correspondiente al cuarto milenio a. C. Su arquitectura y emplazamiento constituyen un importante testimonio de las prácticas religiosas de las comunidades prehistóricas de la región.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Temple"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la Edad del Hierro se desarrollaron asentamientos vinculados al aprovechamiento de los recursos del oasis. Las investigaciones arqueológicas en el entorno del manantial y en Tel Goren permiten estudiar la expansión territorial de Judá hacia el desierto durante los últimos siglos de la monarquía.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Oasis",
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Oasis",
+              "localizador": "manantial y Edad del Hierro",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "En época persa y helenística continuó la ocupación del oasis. Sus condiciones ambientales favorecieron el cultivo de palmeras y plantas aromáticas, así como el desarrollo de sistemas de irrigación.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la época romana temprana, contemporánea de Jesús, En-gadi formaba parte de la red de asentamientos agrícolas de la región del mar Muerto. Las excavaciones han documentado construcciones de época herodiana y unas termas romanas. El oasis destacó por sus productos agrícolas y por el cultivo del bálsamo, utilizado en la elaboración de perfumes.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "EnGedi",
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "EnGedi",
+              "localizador": "edificio herodiano y termas",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "En época romana tardía y bizantina prosperó una comunidad judía cuyos restos incluyen viviendas, instalaciones agrícolas y una sinagoga decorada con mosaicos. Una inscripción aramea advierte contra la revelación de un secreto de la comunidad, relacionado posiblemente con sus actividades productivas.",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Syn",
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Syn",
+              "localizador": "sinagoga e inscripción",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-R12",
+          "seccion": "Etimología",
+          "texto": "El segundo componente del nombre, tāmār, significa palmera. El significado del primer componente es discutido. En-gadi significa «manantial del cabrito».",
+          "referencias": "Gn 14:7; 2 Cr 20:2; 1 S 23:29–24:1; Cnt 1:14",
+          "fuentes": [
+            "Lex"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/hazezontamar-A1",
+          "texto": "Mantener identificación regional y mapa heredado.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Oasis",
+            "Hecht",
+            "Temple",
+            "EnGedi",
+            "Syn",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Oasis",
+              "localizador": "manantial y Edad del Hierro",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EnGedi",
+              "localizador": "edificio herodiano y termas",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Syn",
+              "localizador": "sinagoga e inscripción",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-A2",
+          "texto": "Ampliar historia hasta época bizantina y distinguir fases de ocupación.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Oasis",
+            "Hecht",
+            "Temple",
+            "EnGedi",
+            "Syn",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Oasis",
+              "localizador": "manantial y Edad del Hierro",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EnGedi",
+              "localizador": "edificio herodiano y termas",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Syn",
+              "localizador": "sinagoga e inscripción",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/hazezontamar-A3",
+          "texto": "Mantener etimología cauta.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Oasis",
+            "Hecht",
+            "Temple",
+            "EnGedi",
+            "Syn",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Oasis",
+              "localizador": "manantial y Edad del Hierro",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "EnGedi",
+              "localizador": "edificio herodiano y termas",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Syn",
+              "localizador": "sinagoga e inscripción",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
+      "palabras": 388,
+      "base_RL02": {
+        "tipo": "asentamiento",
+        "menciones": [
+          "Gn 14:7"
+        ],
+        "html_sha": "f5985d33d6e8c2218374c6a29ab96743c753860b"
+      }
+    },
+    {
+      "id_ficha": "lugares/lasa",
+      "titulo": "Lasa",
+      "propuesta": "RL-03i.2c",
+      "nivel": "breve",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "לָשַׁע",
+      "transliteracion": "lāšaʿ",
+      "tipo": "referente_o_tipo_discutido",
+      "principal": "lugares/lasa",
+      "certeza_ubicacion": "desconocida",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lugar mencionado en la descripción de los límites del territorio de los cananeos en Génesis. Su ubicación es desconocida."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:19 menciona Lasa después de Sodoma, Gomorra, Adma y Zeboim, como referencia geográfica del territorio habitado por los descendientes de Canaán. Es su única aparición en la Biblia."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "La tradición judía y cristiana antigua identificó Lasa con Calírroe, un lugar conocido por sus fuentes termales en la margen oriental del mar Muerto, en el entorno de la actual localidad jordana de ez-Zara.",
+            "Otra propuesta la identifica con Zoar, debido a la asociación de ambas localidades con las ciudades de la llanura en Génesis."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El origen y significado del nombre hebreo lāšaʿ son inciertos."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:19"
+        ],
+        "apoyo": [
+          "Gn 10:19"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Lasa?"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación e identificación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Lasa?",
+            "index": 35
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/zoar",
+        "lugares/mar-salado"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Lasa",
+        "Cambridge",
+        "Lex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/lasa-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lugar mencionado en la descripción de los límites del territorio de los cananeos en Génesis. Su ubicación es desconocida.",
+          "referencias": "Gn 10:19",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/lasa-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:19 menciona Lasa después de Sodoma, Gomorra, Adma y Zeboim, como referencia geográfica del territorio habitado por los descendientes de Canaán. Es su única aparición en la Biblia.",
+          "referencias": "Gn 10:19",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/lasa-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "La tradición judía y cristiana antigua identificó Lasa con Calírroe, un lugar conocido por sus fuentes termales en la margen oriental del mar Muerto, en el entorno de la actual localidad jordana de ez-Zara.",
+          "referencias": "Gn 10:19",
+          "fuentes": [
+            "Lasa",
+            "Cambridge"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lasa",
+              "localizador": "tradición Calírroe/ez-Zara",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Cambridge",
+              "localizador": "Calírroe y propuesta de Kittel",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/lasa-R4",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otra propuesta la identifica con Zoar, debido a la asociación de ambas localidades con las ciudades de la llanura en Génesis.",
+          "referencias": "Gn 10:19",
+          "fuentes": [
+            "Cambridge"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Cambridge",
+              "localizador": "Calírroe y propuesta de Kittel",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/lasa-R5",
+          "seccion": "Etimología",
+          "texto": "El origen y significado del nombre hebreo lāšaʿ son inciertos.",
+          "referencias": "Gn 10:19",
+          "fuentes": [
+            "Lex",
+            "Lasa"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lasa",
+              "localizador": "tradición Calírroe/ez-Zara",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/lasa-A1",
+          "texto": "Mantener dos hipótesis sin fijar emplazamiento.",
+          "fuentes": [
+            "BES",
+            "Lasa",
+            "Cambridge",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Lasa",
+              "localizador": "tradición Calírroe/ez-Zara",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Cambridge",
+              "localizador": "Calírroe y propuesta de Kittel",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/lasa-A2",
+          "texto": "Retirar etimología manantial; conservar mapa hipotético.",
+          "fuentes": [
+            "BES",
+            "Lasa",
+            "Cambridge",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Lasa",
+              "localizador": "tradición Calírroe/ez-Zara",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Cambridge",
+              "localizador": "Calírroe y propuesta de Kittel",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
+      "palabras": 113,
+      "base_RL02": {
+        "tipo": "referente_o_tipo_discutido",
+        "menciones": [
+          "Gn 10:19"
+        ],
+        "html_sha": "9bed7c671f673afd17c374680b153d7949faa7e4"
+      }
+    },
+    {
+      "id_ficha": "lugares/mar-salado",
+      "titulo": "Mar Salado",
+      "propuesta": "RL-03i.2d",
+      "nivel": "extenso",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "יַם הַמֶּלַח",
+      "transliteracion": "yam hammelaḥ",
+      "tipo": "masa_agua",
+      "principal": "lugares/mar-salado",
+      "certeza_ubicacion": "identificación segura",
+      "secciones": [
+        {
+          "titulo": "Descripción inicial",
+          "mostrar_encabezado": false,
+          "parrafos": [
+            "Lago de elevada salinidad situado en la depresión del Jordán, conocido actualmente como mar Muerto. Constituye una importante referencia geográfica en los relatos bíblicos y en la delimitación del territorio de Israel."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 14:3 identifica el valle de Sidim, escenario de la batalla entre los reyes mesopotámicos y los de las ciudades de la llanura, con el Mar Salado.",
+            "Posteriormente, aparece como referencia para establecer los límites meridional y oriental de la tierra prometida y de los territorios tribales de Israel (Nm 34:3,12; Jos 15:2–5; 18:19).",
+            "Otros textos bíblicos lo denominan mar del Arabá o mar oriental (Dt 3:17; Ez 47:18; Zac 14:8)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El mar Muerto se encuentra entre Jordania, Israel y Cisjordania. Sus orillas constituyen la zona de menor altitud de las tierras emergidas del planeta.",
+            "Recibe agua principalmente del río Jordán, así como de torrentes y manantiales procedentes de las montañas circundantes. Al carecer de una salida fluvial hacia el océano, pierde agua fundamentalmente por evaporación, lo que favorece la concentración de sales minerales.",
+            "Su elevada salinidad, aproximadamente diez veces superior a la del agua oceánica, impide el desarrollo de peces y de la mayoría de los organismos acuáticos, aunque existen microorganismos adaptados a estas condiciones.",
+            "La península de Lisán divide la depresión lacustre en dos cuencas: una septentrional, profunda, y otra meridional, mucho menos profunda. La extensión de las aguas sobre esta última ha variado considerablemente a lo largo de la historia.",
+            "Durante las últimas décadas, la reducción de los aportes fluviales y el aprovechamiento industrial de sus aguas han contribuido al descenso del nivel del lago. Actualmente, gran parte de la cuenca meridional está ocupada por estanques artificiales de evaporación."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La depresión del mar Muerto se encuentra sobre un sistema de fallas tectónicas asociado al desplazamiento relativo de las placas Arábiga y Africana. La subsidencia de la cuenca ha permitido la acumulación de grandes espesores de sedimentos a lo largo de millones de años.",
+            "Durante el Pleistoceno existieron en esta depresión lagos de mayor extensión, entre ellos el lago Lisán. El estudio de sus depósitos y de los sedimentos posteriores permite reconstruir las variaciones climáticas e hidrológicas de la región.",
+            "Los manantiales y oasis de sus márgenes favorecieron el establecimiento de comunidades agrícolas desde épocas prehistóricas. Entre los asentamientos arqueológicos más relevantes se encuentran En-gadi, Bab edh-Dhra y Numayra.",
+            "La región también posee depósitos naturales de sal y betún. Este último fue aprovechado en la Antigüedad y constituyó un recurso comercial. Su presencia explica la denominación grecorromana del lago como Asphaltitis.",
+            "Durante el período helenístico y romano, el entorno del mar Muerto adquirió importancia económica, militar y religiosa. En la época de Jesús destacaban los oasis agrícolas, los asentamientos de la región de Qumrán y las fortalezas de Masada y Maqueronte, vinculadas a la dinastía herodiana.",
+            "Flavio Josefo, historiador judío del siglo I d. C., describió el lago, sus características naturales y los recursos de la región. Los manuscritos del mar Muerto, descubiertos principalmente en las cuevas próximas a Qumrán, constituyen uno de los testimonios más importantes del judaísmo del período del Segundo Templo."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "**Restauración y vida.** En la visión de Ezequiel, las aguas procedentes del templo llegan al mar oriental y transforman sus aguas, permitiendo una abundante vida acuática. La imagen expresa la renovación y la fertilidad asociadas a la presencia divina (Ez 47:1–12)."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "La expresión hebrea yam hammelaḥ significa literalmente «mar de la sal», en referencia a la elevada concentración de sales de sus aguas. La denominación posterior «mar Muerto» alude a la escasez de vida acuática visible."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 14:3"
+        ],
+        "apoyo": [
+          "Gn 14:3",
+          "Nm 34:3,12",
+          "Jos 15:2–5",
+          "Jos 18:19",
+          "Dt 3:17",
+          "Ez 47:1–18",
+          "Zac 14:8"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "Mar Muerto"
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Mar Muerto"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "promesas",
+            "escena": "15",
+            "rotulo": "Mar Muerto",
+            "index": 8
+          },
+          {
+            "mapa": "perdicion",
+            "escena": "18",
+            "rotulo": "Mar Muerto",
+            "index": 6
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [
+        "Mar Muerto"
+      ],
+      "relaciones_candidatas": [
+        "lugares/sidim",
+        "lugares/sodoma",
+        "lugares/gomorra",
+        "lugares/zoar",
+        "lugares/hazezontamar"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Post",
+        "Hydro",
+        "Balance",
+        "Paleo",
+        "Lake",
+        "Karst",
+        "Geo",
+        "LakeNew",
+        "Temple",
+        "Rast",
+        "Numeira",
+        "Bitumen",
+        "Josephus",
+        "Hecht",
+        "Lex",
+        "RL02"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/mar-salado-R1",
+          "seccion": "Descripción inicial",
+          "texto": "Lago de elevada salinidad situado en la depresión del Jordán, conocido actualmente como mar Muerto. Constituye una importante referencia geográfica en los relatos bíblicos y en la delimitación del territorio de Israel.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Hydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 14:3 identifica el valle de Sidim, escenario de la batalla entre los reyes mesopotámicos y los de las ciudades de la llanura, con el Mar Salado.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "Posteriormente, aparece como referencia para establecer los límites meridional y oriental de la tierra prometida y de los territorios tribales de Israel (Nm 34:3,12; Jos 15:2–5; 18:19).",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Otros textos bíblicos lo denominan mar del Arabá o mar oriental (Dt 3:17; Ez 47:18; Zac 14:8).",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "El mar Muerto se encuentra entre Jordania, Israel y Cisjordania. Sus orillas constituyen la zona de menor altitud de las tierras emergidas del planeta.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Hydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Recibe agua principalmente del río Jordán, así como de torrentes y manantiales procedentes de las montañas circundantes. Al carecer de una salida fluvial hacia el océano, pierde agua fundamentalmente por evaporación, lo que favorece la concentración de sales minerales.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Hydro",
+            "Balance"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Balance",
+              "localizador": "balance hídrico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R7",
+          "seccion": "Ubicación e identificación",
+          "texto": "Su elevada salinidad, aproximadamente diez veces superior a la del agua oceánica, impide el desarrollo de peces y de la mayoría de los organismos acuáticos, aunque existen microorganismos adaptados a estas condiciones.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Hydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R8",
+          "seccion": "Ubicación e identificación",
+          "texto": "La península de Lisán divide la depresión lacustre en dos cuencas: una septentrional, profunda, y otra meridional, mucho menos profunda. La extensión de las aguas sobre esta última ha variado considerablemente a lo largo de la historia.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Paleo",
+            "Lake"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Paleo",
+              "localizador": "cuencas y paleohidrología",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R9",
+          "seccion": "Ubicación e identificación",
+          "texto": "Durante las últimas décadas, la reducción de los aportes fluviales y el aprovechamiento industrial de sus aguas han contribuido al descenso del nivel del lago. Actualmente, gran parte de la cuenca meridional está ocupada por estanques artificiales de evaporación.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Balance",
+            "Karst"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Balance",
+              "localizador": "balance hídrico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Karst",
+              "localizador": "cuencas y estanques industriales",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "La depresión del mar Muerto se encuentra sobre un sistema de fallas tectónicas asociado al desplazamiento relativo de las placas Arábiga y Africana. La subsidencia de la cuenca ha permitido la acumulación de grandes espesores de sedimentos a lo largo de millones de años.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Geo"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Geo",
+              "localizador": "tectónica y subsidencia",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el Pleistoceno existieron en esta depresión lagos de mayor extensión, entre ellos el lago Lisán. El estudio de sus depósitos y de los sedimentos posteriores permite reconstruir las variaciones climáticas e hidrológicas de la región.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Paleo",
+            "LakeNew"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Paleo",
+              "localizador": "cuencas y paleohidrología",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "Los manantiales y oasis de sus márgenes favorecieron el establecimiento de comunidades agrícolas desde épocas prehistóricas. Entre los asentamientos arqueológicos más relevantes se encuentran En-gadi, Bab edh-Dhra y Numayra.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Temple",
+            "Rast",
+            "Numeira"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R13",
+          "seccion": "Historia y arqueología",
+          "texto": "La región también posee depósitos naturales de sal y betún. Este último fue aprovechado en la Antigüedad y constituyó un recurso comercial. Su presencia explica la denominación grecorromana del lago como Asphaltitis.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Bitumen",
+            "Josephus"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R14",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante el período helenístico y romano, el entorno del mar Muerto adquirió importancia económica, militar y religiosa. En la época de Jesús destacaban los oasis agrícolas, los asentamientos de la región de Qumrán y las fortalezas de Masada y Maqueronte, vinculadas a la dinastía herodiana.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Josephus",
+            "Hecht"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R15",
+          "seccion": "Historia y arqueología",
+          "texto": "Flavio Josefo, historiador judío del siglo I d. C., describió el lago, sus características naturales y los recursos de la región. Los manuscritos del mar Muerto, descubiertos principalmente en las cuevas próximas a Qumrán, constituyen uno de los testimonios más importantes del judaísmo del período del Segundo Templo.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Josephus"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R16",
+          "seccion": "Simbolismo",
+          "texto": "**Restauración y vida.** En la visión de Ezequiel, las aguas procedentes del templo llegan al mar oriental y transforman sus aguas, permitiendo una abundante vida acuática. La imagen expresa la renovación y la fertilidad asociadas a la presencia divina (Ez 47:1–12).",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Post"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-R17",
+          "seccion": "Etimología",
+          "texto": "La expresión hebrea yam hammelaḥ significa literalmente «mar de la sal», en referencia a la elevada concentración de sales de sus aguas. La denominación posterior «mar Muerto» alude a la escasez de vida acuática visible.",
+          "referencias": "Gn 14:3; Nm 34:3,12; Jos 15:2–5; Jos 18:19; Dt 3:17; Ez 47:1–18; Zac 14:8",
+          "fuentes": [
+            "Lex",
+            "Hydro"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "matriz_academica": [
+        {
+          "id": "lugares/mar-salado-A1",
+          "texto": "Mantener título BES y variante Mar Muerto; dos mapas y una mención.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Hydro",
+            "Balance",
+            "Paleo",
+            "Lake",
+            "Karst",
+            "Geo",
+            "LakeNew",
+            "Temple",
+            "Rast",
+            "Numeira",
+            "Bitumen",
+            "Josephus",
+            "Hecht",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Balance",
+              "localizador": "balance hídrico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Paleo",
+              "localizador": "cuencas y paleohidrología",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Karst",
+              "localizador": "cuencas y estanques industriales",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Geo",
+              "localizador": "tectónica y subsidencia",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-A2",
+          "texto": "Distinguir cuencas, paleohidrología y situación contemporánea.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Hydro",
+            "Balance",
+            "Paleo",
+            "Lake",
+            "Karst",
+            "Geo",
+            "LakeNew",
+            "Temple",
+            "Rast",
+            "Numeira",
+            "Bitumen",
+            "Josephus",
+            "Hecht",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Balance",
+              "localizador": "balance hídrico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Paleo",
+              "localizador": "cuencas y paleohidrología",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Karst",
+              "localizador": "cuencas y estanques industriales",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Geo",
+              "localizador": "tectónica y subsidencia",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/mar-salado-A3",
+          "texto": "Ampliar contexto romano y simbolismo sin duplicar historia de destrucción.",
+          "fuentes": [
+            "BES",
+            "Post",
+            "Hydro",
+            "Balance",
+            "Paleo",
+            "Lake",
+            "Karst",
+            "Geo",
+            "LakeNew",
+            "Temple",
+            "Rast",
+            "Numeira",
+            "Bitumen",
+            "Josephus",
+            "Hecht",
+            "Lex",
+            "RL02"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10,13,14,18,19",
+              "acceso": "JSON consultado directamente"
+            },
+            {
+              "fuente": "Post",
+              "localizador": "referencias propuestas; cotejo directo pendiente",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hydro",
+              "localizador": "salinidad, hidrología y relieve",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Balance",
+              "localizador": "balance hídrico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Paleo",
+              "localizador": "cuencas y paleohidrología",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lake",
+              "localizador": "inundación de cuenca sur poco profunda por crecidas del lago",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Karst",
+              "localizador": "cuencas y estanques industriales",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Geo",
+              "localizador": "tectónica y subsidencia",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "LakeNew",
+              "localizador": "reconstrucción holocena, variaciones de nivel",
+              "acceso": "resumen recuperado; metadatos completos pendientes RL-05"
+            },
+            {
+              "fuente": "Temple",
+              "localizador": "santuario calcolítico",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Rast",
+              "localizador": "prefacio; cap. 1; cap. 10; ocupación, cementerios y asentamientos del Ghor",
+              "acceso": "ficha editorial, extractos de prefacio y capítulos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Numeira",
+              "localizador": "ocupación 2850–2550 a. C. según extracto; restos vegetales y almacenamiento",
+              "acceso": "ficha editorial y extractos recuperados; no lectura íntegra"
+            },
+            {
+              "fuente": "Bitumen",
+              "localizador": "bloques flotantes, vetas y filtraciones; asociación posible con sismos",
+              "acceso": "ficha y resumen recuperados"
+            },
+            {
+              "fuente": "Josephus",
+              "localizador": "descripción del lago Asphaltitis",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Hecht",
+              "localizador": "agricultura, irrigación, bálsamo, fases",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "Lex",
+              "localizador": "formas y etimologías",
+              "acceso": "extracto o ficha recuperada; cotejo exhaustivo pendiente RL-05"
+            },
+            {
+              "fuente": "RL02",
+              "localizador": "registros, mapas y menciones",
+              "acceso": "JSON consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "RL-05: verificar léxico, pasajes posteriores y localizadores exactos; RL-04: verificar recursos y licencias.",
+      "palabras": 584,
+      "base_RL02": {
+        "tipo": "masa_agua",
+        "menciones": [
+          "Gn 14:3"
+        ],
+        "html_sha": "7c2349bf9ad6dac76bcbf54c2316b30e396d8d35"
+      }
+    }
+  ],
+  "control": {
+    "fichas": 4,
+    "unidades": 40,
+    "decisiones_academicas": 10,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "mapas_intactos": true,
+    "fuentes_resueltas": true,
+    "publicacion": false,
+    "matriz": true,
+    "fuentes": true,
+    "unicos": true,
+    "menciones": true,
+    "mapas": true,
+    "relaciones": true,
+    "academicas_aprobadas": 4,
+    "redacciones_aprobadas": 4,
+    "pendientes": false
+  },
+  "limites": "Propuestas editoriales; no modificación de HTML/BES ni publicación. Fuentes consultadas como extractos; comprobar léxico, Qumrán y otros extremos con fuentes específicas y completar localizadores en RL-05.",
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-15",
+    "fichas": 4,
+    "decisiones_academicas": 10,
+    "unidades": 40,
+    "menciones": 5,
+    "mapas": 4,
+    "publicacion": false
+  }
+}

@@ -1,0 +1,1449 @@
+{
+  "fase": "RL-04c",
+  "estado": "simulacion_sin_publicar",
+  "control": {
+    "fichas": 106,
+    "familias": 12,
+    "mapas": 26,
+    "escenas": 20,
+    "formatos": {
+      "svg": 16,
+      "webp": 10
+    },
+    "rotulos_svg": 143,
+    "webp_y_png": 10,
+    "representaciones": {
+      "sin_mapa": 27,
+      "region": 21,
+      "contexto": 27,
+      "sitio": 12,
+      "sitio_probable": 5,
+      "rio": 5,
+      "ciudad": 4,
+      "remision": 4,
+      "masa_agua": 1
+    },
+    "tratamientos_P5": {
+      "sustituir_punto_por_contexto": 13,
+      "conservar_referencia": 4,
+      "indicar_hipotesis": 3
+    },
+    "asociaciones_por_rotulo_base": 127,
+    "asociaciones_por_rotulo_candidatas": 127,
+    "contextos": 1,
+    "retornos_existentes_en_106": 99,
+    "retornos_ausentes": 27,
+    "fichas_con_ausencias": 19,
+    "operaciones": {
+      "conservar": 98,
+      "añadir": 29,
+      "retirar": 1
+    },
+    "parejas_candidatas": 127,
+    "fichas_con_mapa_candidato": 68
+  },
+  "detalle": {
+    "variantes_P4": {
+      "lugares/belen": 2
+    },
+    "filas_P5": 31,
+    "puntos_P4": 17,
+    "puntos_adicionales_P5": 3,
+    "estados_desfasados": [
+      "lugares/bosra",
+      "lugares/dotan",
+      "lugares/rameses"
+    ],
+    "tribus_atlas": 44,
+    "anclajes_tribales": 19,
+    "capas_fisicas": [
+      "lugares/eufrates",
+      "lugares/hidekel",
+      "lugares/jaboc",
+      "lugares/jordan",
+      "lugares/mar-salado",
+      "lugares/nilo"
+    ],
+    "puntos": [
+      {
+        "id": "lugares/padan-aram",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.0032
+      },
+      {
+        "id": "lugares/alon-bacut",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.00444
+      },
+      {
+        "id": "lugares/dotan",
+        "tratamiento": "conservar_referencia",
+        "error_maximo_svg": 0.00272
+      },
+      {
+        "id": "lugares/adulam",
+        "tratamiento": "indicar_hipotesis",
+        "error_maximo_svg": 0.00332
+      },
+      {
+        "id": "lugares/belen",
+        "tratamiento": "conservar_referencia",
+        "error_maximo_svg": 0.00224
+      },
+      {
+        "id": "lugares/migdal-eder",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.004
+      },
+      {
+        "id": "lugares/quezib",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.0046
+      },
+      {
+        "id": "lugares/timnat",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.0024
+      },
+      {
+        "id": "lugares/rehobot-pozo",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.00452
+      },
+      {
+        "id": "lugares/seba-pozo",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.00224
+      },
+      {
+        "id": "lugares/abel-mizraim",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.00332
+      },
+      {
+        "id": "lugares/galaad",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.0008
+      },
+      {
+        "id": "lugares/mahanaim",
+        "tratamiento": "indicar_hipotesis",
+        "error_maximo_svg": 0.0032
+      },
+      {
+        "id": "lugares/peniel",
+        "tratamiento": "indicar_hipotesis",
+        "error_maximo_svg": 0.0044
+      },
+      {
+        "id": "lugares/sucot-jacob",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.004
+      },
+      {
+        "id": "lugares/bosra",
+        "tratamiento": "conservar_referencia",
+        "error_maximo_svg": 0.004
+      },
+      {
+        "id": "lugares/rehobot-del-rio",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.00444
+      },
+      {
+        "id": "lugares/gosen",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.0
+      },
+      {
+        "id": "lugares/on",
+        "tratamiento": "conservar_referencia",
+        "error_maximo_svg": 0.00444
+      },
+      {
+        "id": "lugares/rameses",
+        "tratamiento": "sustituir_punto_por_contexto",
+        "error_maximo_svg": 0.004
+      }
+    ]
+  },
+  "mapas": [
+    {
+      "id": "ararat",
+      "escena": "6",
+      "formato": "svg",
+      "sha_publicado": "cb612018291042d87ab76a0b82334e099e022bdb",
+      "rotulos_base": 1,
+      "sha_escena": "4ea94f2d66dc1ef120ba79a1ab92a0f7e29529fa",
+      "fuente": "sin_copia_en_assets"
+    },
+    {
+      "id": "jafet",
+      "escena": "10",
+      "formato": "svg",
+      "sha_publicado": "77ac02a2117988bef036ba10ad1fb991cb7ea9e6",
+      "rotulos_base": 14,
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "fuente": "diferente",
+      "sha_fuente": "f2b14cacb476840245a062b27a92b78ca92d4808",
+      "solo_en_fuente": [
+        "Askenaz (escitas)"
+      ],
+      "solo_en_publicado": [
+        "Asquenaz (escitas)"
+      ]
+    },
+    {
+      "id": "cam",
+      "escena": "10",
+      "formato": "svg",
+      "sha_publicado": "84ff5932b5c4cce270f900436dee2486ab7fd790",
+      "rotulos_base": 33,
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "fuente": "diferente",
+      "sha_fuente": "75715a3df5751d162710251abad7bca349590463",
+      "solo_en_fuente": [
+        "Fut (Libia)"
+      ],
+      "solo_en_publicado": [
+        "Put (Libia)"
+      ]
+    },
+    {
+      "id": "sem",
+      "escena": "10",
+      "formato": "svg",
+      "sha_publicado": "29d16c7454254c00d60ef21c6be906f11f2c67d9",
+      "rotulos_base": 15,
+      "sha_escena": "1326c4a3155a03f3347430838c87c6b0b1d25964",
+      "fuente": "idéntica",
+      "sha_fuente": "29d16c7454254c00d60ef21c6be906f11f2c67d9",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "ur-haran",
+      "escena": "11-10",
+      "formato": "svg",
+      "sha_publicado": "605adc6cbd1f7f87a6c111459fed93fdbdc19bc1",
+      "rotulos_base": 3,
+      "sha_escena": "45d048ad1b7071ff4e70cbff2e4963864f6d2068",
+      "fuente": "idéntica",
+      "sha_fuente": "605adc6cbd1f7f87a6c111459fed93fdbdc19bc1",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "viaje-1",
+      "escena": "12",
+      "formato": "svg",
+      "sha_publicado": "146b173c889a30357d44943790b1e3e81832cd3f",
+      "rotulos_base": 5,
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "fuente": "diferente",
+      "sha_fuente": "f47bb1bd9f64754a12fed4034fbd29bd857458ff",
+      "solo_en_fuente": [
+        "Bet-el"
+      ],
+      "solo_en_publicado": [
+        "Betel",
+        "Encina de More (Gn 12:6): en las inmediaciones de Siquem; ubicación del árbol desconocida."
+      ]
+    },
+    {
+      "id": "viaje-2",
+      "escena": "12",
+      "formato": "svg",
+      "sha_publicado": "fe9d9df7eedd5f00fac8e21fa49ec13501e65800",
+      "rotulos_base": 4,
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "fuente": "diferente",
+      "sha_fuente": "c769c2d7f6a61ae1e917b703703bf9f4478c1e27",
+      "solo_en_fuente": [
+        "Bet-el"
+      ],
+      "solo_en_publicado": [
+        "Betel"
+      ]
+    },
+    {
+      "id": "viaje-3",
+      "escena": "12",
+      "formato": "svg",
+      "sha_publicado": "2b8ab46deef79423d3063cdb7557ec79885a3309",
+      "rotulos_base": 3,
+      "sha_escena": "c67026e3befb5df12bc6ce354c3c22898c29d991",
+      "fuente": "diferente",
+      "sha_fuente": "cb59af321186d1faaa93a718deb86c663311cb6e",
+      "solo_en_fuente": [
+        "Bet-el"
+      ],
+      "solo_en_publicado": [
+        "Betel"
+      ]
+    },
+    {
+      "id": "guerra-1",
+      "escena": "14",
+      "formato": "svg",
+      "sha_publicado": "74589063ee7da49399176363fe8c7c776e6b981f",
+      "rotulos_base": 4,
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "fuente": "idéntica",
+      "sha_fuente": "74589063ee7da49399176363fe8c7c776e6b981f",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "guerra-2",
+      "escena": "14",
+      "formato": "svg",
+      "sha_publicado": "724923ba7ec2a0ab2d132865ddb64535025a7b6a",
+      "rotulos_base": 8,
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "fuente": "diferente",
+      "sha_fuente": "221485b959f63de15900b0713df90236d9b76b93",
+      "solo_en_fuente": [
+        "Astarot-carnaim (?)",
+        "Save-quiriataim (?)",
+        "Parán",
+        "Hazezontamar (?)"
+      ],
+      "solo_en_publicado": [
+        "Astarot Karnaim (?)",
+        "Save Quiriataim (?)",
+        "El-Parán (?)",
+        "Hazezon-tamar (?)",
+        "El-Parán: identificación tradicional con Elat, en el extremo norte del golfo de Áqaba;",
+        "Elitzur propone la llanura del Arabá entre el mar Muerto y el mar Rojo.",
+        "El marcador y la ruta conservados son orientativos, no fijan ninguna de las dos hipótesis."
+      ]
+    },
+    {
+      "id": "guerra-3",
+      "escena": "14",
+      "formato": "svg",
+      "sha_publicado": "3204ed8ce7e3ef6bec9785e8fe7a9d9190ba22ef",
+      "rotulos_base": 4,
+      "sha_escena": "f293ccf3c35bb7c48796a836c819ada8617e306f",
+      "fuente": "diferente",
+      "sha_fuente": "54de5c949b571d671d9bed401c7549edec5950bc",
+      "solo_en_fuente": [
+        "Hobá (?)"
+      ],
+      "solo_en_publicado": [
+        "Hoba (?)"
+      ]
+    },
+    {
+      "id": "promesas",
+      "escena": "15",
+      "formato": "svg",
+      "sha_publicado": "8ece94555d4ca8f2f3ac06d9ffcf4e3b60814b35",
+      "rotulos_base": 12,
+      "sha_escena": "591d039f8e003a8152eac7b5296206af22513f24",
+      "fuente": "idéntica",
+      "sha_fuente": "8ece94555d4ca8f2f3ac06d9ffcf4e3b60814b35",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "legado",
+      "escena": "16",
+      "formato": "svg",
+      "sha_publicado": "57bc6ce57813edecc35ec9d3e68eb00920a9a0dd",
+      "rotulos_base": 8,
+      "sha_escena": "dcf206eb5f7f429c2ea1a59d426327e61663c89f",
+      "fuente": "diferente",
+      "sha_fuente": "10dffe6d963b2723de22704db214f35a8640de53",
+      "solo_en_fuente": [
+        "Génesis 16 · El desierto de Shur",
+        "SHUR"
+      ],
+      "solo_en_publicado": [
+        "Génesis 16 · El desierto de Sur",
+        "SUR"
+      ]
+    },
+    {
+      "id": "perdicion",
+      "escena": "18",
+      "formato": "svg",
+      "sha_publicado": "ee2a92f2b3a16c02d4e3ba8e2728efb26047e529",
+      "rotulos_base": 8,
+      "sha_escena": "6a9f303c1caf3e247ade691ee26444f7b94b0180",
+      "fuente": "idéntica",
+      "sha_fuente": "ee2a92f2b3a16c02d4e3ba8e2728efb26047e529",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "cumplimiento",
+      "escena": "20",
+      "formato": "svg",
+      "sha_publicado": "f2c18a7b55c3e4e780d4bdff7f6db48ddff123f9",
+      "rotulos_base": 10,
+      "sha_escena": "7f5f006d768fc826d1d4f280da65559a910c87fe",
+      "fuente": "diferente",
+      "sha_fuente": "83d11b268f2f54450448a7de7a5f27e1e481d524",
+      "solo_en_fuente": [
+        "Moriah (?)",
+        "Moriah es una identificación geográfica debatida."
+      ],
+      "solo_en_publicado": [
+        "Moria (?)",
+        "Moria es una identificación geográfica debatida."
+      ]
+    },
+    {
+      "id": "familia",
+      "escena": "24",
+      "formato": "svg",
+      "sha_publicado": "56334cdb8b82c480ed67351ff471012215b64d4d",
+      "rotulos_base": 11,
+      "sha_escena": "02019913530ce54e4d35ffea0e4fff23c2062fa0",
+      "fuente": "idéntica",
+      "sha_fuente": "56334cdb8b82c480ed67351ff471012215b64d4d",
+      "solo_en_fuente": [],
+      "solo_en_publicado": []
+    },
+    {
+      "id": "p6-17-3",
+      "escena": "25-19",
+      "formato": "webp",
+      "sha_publicado": "deb3a9d50a6abc05c6d70488dac5bd1c47df27a7",
+      "rotulos_base": 4,
+      "sha_escena": "80cf07e8213dffe2fedfea6560221b63a099aded",
+      "sha_png": "5a2e44b380f750d11704b49007e1f2bd4df30c7c",
+      "pixeles": [
+        1520,
+        1920
+      ],
+      "max_rms_rgb": 1.451
+    },
+    {
+      "id": "p6-19-1",
+      "escena": "27-41",
+      "formato": "webp",
+      "sha_publicado": "83a233f841d8578995351ff54f699da4fdc45f2a",
+      "rotulos_base": 3,
+      "sha_escena": "e41c8900e2cd8cce6f6890936f89188ae253d3c4",
+      "sha_png": "17f6fd685f63b4f9e98b8167b660264556239015",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.43
+    },
+    {
+      "id": "p6-22-1",
+      "escena": "30-25",
+      "formato": "webp",
+      "sha_publicado": "a844580e30ea2e2df373e0943b9b2c3dd131b1e1",
+      "rotulos_base": 2,
+      "sha_escena": "768492004e498cd907d13b33466a126e3dc2f118",
+      "sha_png": "48339df8c4b42e9ccf5a2b756628c4d89dfb84c0",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.445
+    },
+    {
+      "id": "p6-23-1",
+      "escena": "32",
+      "formato": "webp",
+      "sha_publicado": "13b0534617bf26248e622e6d52a6ccc859bc7403",
+      "rotulos_base": 5,
+      "sha_escena": "1eebfa2d343075141e1b3415a1f361e2e53ada6f",
+      "sha_png": "230f126e36641461c1dd8819dff11dd84e5b7ceb",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.733
+    },
+    {
+      "id": "p6-24-2",
+      "escena": "33-18",
+      "formato": "webp",
+      "sha_publicado": "cd1a3b3cbb711f1f22db613f912229b75de265fa",
+      "rotulos_base": 1,
+      "sha_escena": "e2c15b2efa3e2891ebbbe771b3ef23ef260d3d76",
+      "sha_png": "e15180255359a4a432db0f9af503418bba32823b",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.281
+    },
+    {
+      "id": "p6-25-1",
+      "escena": "35",
+      "formato": "webp",
+      "sha_publicado": "1636e461e61282f7b69fb836871532c0373d4a05",
+      "rotulos_base": 4,
+      "sha_escena": "e5821c07072117968c7dd1efc5ee7b329fc17e89",
+      "sha_png": "41679083a6e4611c36b4aae696cfa4c36a728377",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.36
+    },
+    {
+      "id": "p6-26-1",
+      "escena": "36",
+      "formato": "webp",
+      "sha_publicado": "d270f369d0bce55322c6eea98b6131be7e94b29a",
+      "rotulos_base": 2,
+      "sha_escena": "c4b536d14ea22d42ebf59332ae52f26806c6b569",
+      "sha_png": "2eb22c906f5c031d6f18909a6a15369afc26b389",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.308
+    },
+    {
+      "id": "p6-27-2",
+      "escena": "37",
+      "formato": "webp",
+      "sha_publicado": "212d0b43b27f4982662d75c03e46ce28ae009b6a",
+      "rotulos_base": 4,
+      "sha_escena": "aa37854cc5b9b87564399cb9b2c32c075c1f6bff",
+      "sha_png": "199cdc8d2252f03a1ac49b9735cc087633dc9695",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.547
+    },
+    {
+      "id": "p6-30-7",
+      "escena": "41-46",
+      "formato": "webp",
+      "sha_publicado": "fcc65da0821e735eaa1d8a4dadaf79a34865e49f",
+      "rotulos_base": 2,
+      "sha_escena": "f3cf4f984a7f240f40bd8ce86ccffefda7b9733e",
+      "sha_png": "25dfe99f3be9c66ad3a07fef874d2abd5a093781",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.657
+    },
+    {
+      "id": "p6-31-10",
+      "escena": "45-4",
+      "formato": "webp",
+      "sha_publicado": "8c09d0ffbd1ebe4cb3b41d93bf1555c34d4606b7",
+      "rotulos_base": 2,
+      "sha_escena": "c8ff67f71f7ff999978621814eda67c9021268b4",
+      "sha_png": "ab24fb467240ab2f364fdab22b1b026fc0d7b73a",
+      "pixeles": [
+        1520,
+        2080
+      ],
+      "max_rms_rgb": 1.515
+    }
+  ],
+  "retornos": [
+    {
+      "ficha": "lugares/acad",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Facad",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/adma",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fadma",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/asiria",
+      "mapa": "sem",
+      "accion": "conservar",
+      "ancla": "#mapa=sem&lugar=lugares%2Fasiria",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/astarot-carnaim",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fastarot-carnaim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/babel",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fbabel",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/beerseba",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fbeerseba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/beerseba",
+      "mapa": "p6-17-3",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-17-3&lugar=lugares%2Fbeerseba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/beerseba",
+      "mapa": "p6-19-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-19-1&lugar=lugares%2Fbeerseba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/beerseba",
+      "mapa": "p6-31-10",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-31-10&lugar=lugares%2Fbeerseba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bela",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fbela",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/belen",
+      "mapa": "p6-25-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-25-1&lugar=lugares%2Fbelen",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bet-el",
+      "mapa": "p6-19-1",
+      "accion": "conservar",
+      "ancla": "#mapa=p6-19-1&lugar=lugares%2Fbet-el",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bet-el",
+      "mapa": "p6-25-1",
+      "accion": "conservar",
+      "ancla": "#mapa=p6-25-1&lugar=lugares%2Fbet-el",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bet-el",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&lugar=lugares%2Fbet-el",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bet-el",
+      "mapa": "viaje-2",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-2&lugar=lugares%2Fbet-el",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bet-el",
+      "mapa": "viaje-3",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-3&lugar=lugares%2Fbet-el",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/bosra",
+      "mapa": "p6-26-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-26-1&lugar=lugares%2Fbosra",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/cades",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fcades",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/cades",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fcades",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/cala",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fcala",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "p6-30-7",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-30-7&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "p6-31-10",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-31-10&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "ur-haran",
+      "accion": "conservar",
+      "ancla": "#mapa=ur-haran&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/canaan",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&lugar=lugares%2Fcanaan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/ciudad-de-nacor",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fciudad-de-nacor",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/cueva-de-macpela",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fcueva-de-macpela",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/damasco",
+      "mapa": "guerra-3",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-3&lugar=lugares%2Fdamasco",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/dan",
+      "mapa": "guerra-3",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-3&lugar=lugares%2Fdan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/dotan",
+      "mapa": "p6-27-2",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-27-2&lugar=lugares%2Fdotan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/edom",
+      "mapa": "p6-26-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-26-1&lugar=lugares%2Fedom",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fegipto",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fegipto",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fegipto",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "p6-27-2",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-27-2&lugar=lugares%2Fegipto",
+      "modulo_externo": true
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "p6-30-7",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-30-7&lugar=lugares%2Fegipto",
+      "modulo_externo": true
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fegipto",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/egipto",
+      "mapa": "viaje-2",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-2&lugar=lugares%2Fegipto",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/el-paran",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fel-paran",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/elam",
+      "mapa": "guerra-1",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-1&lugar=lugares%2Felam",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/elam",
+      "mapa": "sem",
+      "accion": "conservar",
+      "ancla": "#mapa=sem&lugar=lugares%2Felam",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/elasar",
+      "mapa": "guerra-1",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-1&lugar=lugares%2Felasar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/en-mispat",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fen-mispat",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/en-mispat",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fen-mispat",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/encina-de-more",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&contexto=lugares%2Fencina-de-more",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/erec",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Ferec",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/eufrates",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Feufrates",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/eufrates",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Feufrates",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/galaad",
+      "mapa": "p6-22-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-22-1&lugar=lugares%2Fgalaad",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gaza",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fgaza",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gerar",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fgerar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gerar",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fgerar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gerar",
+      "mapa": "p6-17-3",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-17-3&lugar=lugares%2Fgerar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/goim",
+      "mapa": "guerra-1",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-1&lugar=lugares%2Fgoim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gomorra",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fgomorra",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gomorra",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fgomorra",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/gosen",
+      "mapa": "p6-31-10",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-31-10&lugar=lugares%2Fgosen",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/ham",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fham",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/haran",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fharan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/haran",
+      "mapa": "p6-19-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-19-1&lugar=lugares%2Fharan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/haran",
+      "mapa": "p6-22-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-22-1&lugar=lugares%2Fharan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/haran",
+      "mapa": "ur-haran",
+      "accion": "conservar",
+      "ancla": "#mapa=ur-haran&lugar=lugares%2Fharan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/haran",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&lugar=lugares%2Fharan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hazezontamar",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fhazezontamar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "guerra-3",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-3&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "p6-25-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-25-1&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "p6-27-2",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-27-2&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hebron",
+      "mapa": "viaje-3",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-3&lugar=lugares%2Fhebron",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hidekel",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fhidekel",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/hoba",
+      "mapa": "guerra-3",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-3&lugar=lugares%2Fhoba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/jaboc",
+      "mapa": "p6-23-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-23-1&lugar=lugares%2Fjaboc",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/jordan",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fjordan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/jordan",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fjordan",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/lasa",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Flasa",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/macpela",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fmacpela",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mahanaim",
+      "mapa": "p6-23-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-23-1&lugar=lugares%2Fmahanaim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mamre",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fmamre",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mar-salado",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fmar-salado",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mar-salado",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fmar-salado",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mesopotamia",
+      "mapa": "familia",
+      "accion": "conservar",
+      "ancla": "#mapa=familia&lugar=lugares%2Fmesopotamia",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/mesopotamia",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fmesopotamia",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/montes-de-ararat",
+      "mapa": "ararat",
+      "accion": "conservar",
+      "ancla": "#mapa=ararat&lugar=lugares%2Fmontes-de-ararat",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/moriah",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fmoriah",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/neguev",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fneguev",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/neguev",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fneguev",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/neguev",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&lugar=lugares%2Fneguev",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/neguev",
+      "mapa": "viaje-2",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-2&lugar=lugares%2Fneguev",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/ninive",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fninive",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/peniel",
+      "mapa": "p6-23-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-23-1&lugar=lugares%2Fpeniel",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "cumplimiento",
+      "accion": "conservar",
+      "ancla": "#mapa=cumplimiento&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "guerra-3",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-3&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "promesas",
+      "accion": "conservar",
+      "ancla": "#mapa=promesas&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/quiriat-arba",
+      "mapa": "viaje-3",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-3&lugar=lugares%2Fquiriat-arba",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/rehobot-pozo",
+      "mapa": "p6-17-3",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-17-3&lugar=lugares%2Frehobot-pozo",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/save",
+      "mapa": "guerra-2",
+      "accion": "retirar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fsave",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/save-quiriataim",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fsave-quiriataim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/seba-pozo",
+      "mapa": "p6-17-3",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-17-3&lugar=lugares%2Fseba-pozo",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sefar",
+      "mapa": "sem",
+      "accion": "conservar",
+      "ancla": "#mapa=sem&lugar=lugares%2Fsefar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/seir",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fseir",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/seir",
+      "mapa": "p6-23-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-23-1&lugar=lugares%2Fseir",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/seir",
+      "mapa": "p6-26-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-26-1&lugar=lugares%2Fseir",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/shur",
+      "mapa": "legado",
+      "accion": "conservar",
+      "ancla": "#mapa=legado&lugar=lugares%2Fshur",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sidim",
+      "mapa": "guerra-2",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-2&lugar=lugares%2Fsidim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sidon",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fsidon",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sinar",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fsinar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sinar",
+      "mapa": "guerra-1",
+      "accion": "conservar",
+      "ancla": "#mapa=guerra-1&lugar=lugares%2Fsinar",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/siquem",
+      "mapa": "p6-24-2",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-24-2&lugar=lugares%2Fsiquem",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/siquem",
+      "mapa": "p6-25-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-25-1&lugar=lugares%2Fsiquem",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/siquem",
+      "mapa": "p6-27-2",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-27-2&lugar=lugares%2Fsiquem",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/siquem",
+      "mapa": "viaje-1",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-1&lugar=lugares%2Fsiquem",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/siquem",
+      "mapa": "viaje-2",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-2&lugar=lugares%2Fsiquem",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sodoma",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fsodoma",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sodoma",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fsodoma",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sodoma",
+      "mapa": "viaje-3",
+      "accion": "conservar",
+      "ancla": "#mapa=viaje-3&lugar=lugares%2Fsodoma",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/sucot-jacob",
+      "mapa": "p6-23-1",
+      "accion": "añadir",
+      "ancla": "#mapa=p6-23-1&lugar=lugares%2Fsucot-jacob",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/ur-de-los-caldeos",
+      "mapa": "ur-haran",
+      "accion": "conservar",
+      "ancla": "#mapa=ur-haran&lugar=lugares%2Fur-de-los-caldeos",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/zeboim",
+      "mapa": "cam",
+      "accion": "conservar",
+      "ancla": "#mapa=cam&lugar=lugares%2Fzeboim",
+      "modulo_externo": false
+    },
+    {
+      "ficha": "lugares/zoar",
+      "mapa": "perdicion",
+      "accion": "conservar",
+      "ancla": "#mapa=perdicion&lugar=lugares%2Fzoar",
+      "modulo_externo": false
+    }
+  ]
+}

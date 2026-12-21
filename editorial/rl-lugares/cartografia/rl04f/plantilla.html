@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BIBLILU · Atlas de Génesis | Revisión</title>
+<style>
+:root{--ink:#193f3c;--mute:#536966;--deep:#113e39;--paper:#f8f6ee;--ivory:#fffef9;--line:#d5d9c9;--rust:#90421f;--sea:#235767;--light:#e9efe6;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,sans-serif}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+a{color:var(--sea);text-underline-offset:3px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font:normal clamp(30px,3vw,44px)/1.07 var(--serif);letter-spacing:-.03em}
+h3{font:normal 24px/1.15 var(--serif)}
+button,select,input{font:inherit;color:inherit;min-width:0}
+button,select,input[type=search]{border:1px solid var(--line);border-radius:8px;background:var(--ivory);min-height:42px;padding:8px 12px;font-size:15px}
+button,select,label,input[type=checkbox]{cursor:pointer}
+button{font-weight:550;line-height:1.26}
+button:hover:enabled,button[aria-pressed=true]:not(.mark),.primary{color:white;background:var(--deep);border-color:var(--deep)}
+button.primary:hover:enabled{background:#28635a}
+button:disabled{opacity:.42;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #b75c22;outline-offset:3px}
+input[type=checkbox]{accent-color:var(--ink);width:18px;height:18px;margin:0}
+select,input[type=search]{width:100%;font-size:16px}
+.wrap{width:min(1240px,94%);margin:auto}
+header{background:var(--deep);color:#fffdf1}
+header .wrap,.line,.tools,.pager,.title,.legend,.mode,.refs,#views,.switch,.cross,.cap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header .wrap,.title,.tools,.cap{justify-content:space-between}
+header .wrap{padding:13px 0}
+.brand{font-family:var(--serif);font-size:22px;letter-spacing:.18em}
+header .line{gap:16px}
+.sub{border-left:1px solid #75908a;padding-left:16px;color:#ebead3}
+#find{color:#fffef3;background:transparent;border-color:#789791;display:flex;align-items:center;gap:10px}
+#find:hover{background:#28544e}
+.stamp,.over{font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+.over{color:var(--rust)}
+.stamp{color:#ead3a2}
+main.wrap{padding:26px 0 16px}
+.title{align-items:flex-end;margin-bottom:21px;gap:15px}
+#intro{max-width:680px;flex:1}
+#intro .over{margin-bottom:7px}
+.pager{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;max-width:100%;width:422px}
+.pager button,.scale{font-size:21px;padding:4px 10px}
+.layout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(312px,1fr);gap:22px;align-items:start}
+.board,aside{min-width:0}
+.board{border:1px solid #c9cdbf;background:var(--ivory);border-radius:13px;overflow:hidden}
+.tools{padding:10px 14px}
+.tools .line{gap:5px}
+.tools button{font-size:14px;min-height:38px;padding:6px 10px}
+.tools .scale{font-size:21px;width:38px}
+#meter{width:3.3em;font-size:14px;text-align:center;font-variant-numeric:tabular-nums}
+#views{gap:5px}
+#views strong{font:20px/1.2 var(--serif)}
+.shelf{background:#e2e4d7;background-image:repeating-linear-gradient(45deg,transparent 0 6px,#ccd2c34c 6px 7px);border-block:1px solid #cdd1c4}
+#viewport{margin:auto;position:relative;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#field,.mini{overflow:hidden;position:relative;isolation:isolate}
+.terrain,#course{position:absolute;pointer-events:none;user-select:none;max-width:none}
+#course{inset:0;width:100%;height:100%}
+.mark,.orient{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;letter-spacing:0;font:600 clamp(12px,1.12vw,16px)/1.25 system-ui,sans-serif}
+.mark{min-height:26px;padding:4px 8px;border:1px solid #6f8373a6;border-radius:6px;background:rgba(255,253,239,.94);color:#163d34;box-shadow:0 1px 3px #4e482326}
+.mark.doubt{border-style:dashed;color:#813c1b;border-color:#965c35}
+.mark[aria-pressed=true],.mark:hover:enabled{background:var(--deep);border:1px solid white;color:white;z-index:3;box-shadow:0 0 0 2px var(--deep)}
+.mark[aria-pressed=true]{font-size:17px}
+.orient{color:#184857;font:bold italic clamp(13px,1.16vw,17px)/1.1 var(--serif);text-shadow:1px 1px 1px #fffef6,-1px -1px 1px #fffef6,1px -1px 1px #fffef6,-1px 1px 1px #fffef6;pointer-events:none}
+.legend{gap:10px 22px;padding:12px 15px;font-size:14px;justify-content:space-between}
+.switch{gap:7px}
+#zarqa{margin:0 15px 11px;font-size:13px}
+#water{color:#175b85}
+.legend small{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--rust)}
+.legend small:before{content:"?";font-size:13px;text-align:center;border:1px dashed var(--rust);border-radius:5px;width:20px}
+.foot{font-size:13px;color:var(--mute);padding:11px 2px 0}
+#frameHint{font-size:13px;color:var(--mute);padding:0 15px 12px}
+aside{display:grid;gap:18px}
+#read{background:var(--ivory);border:1px solid var(--line);padding:18px;border-radius:13px}
+#read label{display:block;font-weight:650;margin-bottom:9px}
+#choicebox{display:grid;gap:9px;margin-top:12px}
+#chosen{font-size:18px;font-weight:670;overflow-wrap:anywhere}
+#note,#modeText,.small{font-size:14px;color:var(--mute)}
+.refs{gap:7px}
+.refs button{font-size:15px;text-align:left;overflow-wrap:anywhere}
+#center{font-size:14px;color:var(--sea);min-height:35px;padding:5px 8px;justify-self:start}
+#center:hover{color:white}
+#narrative{padding:1px 3px}
+#narrative h3{margin:0 0 8px}
+#noteText{font:19px/1.45 var(--serif);color:#253f3b}
+#route{margin-top:16px;border-top:1px solid var(--line);padding-top:15px}
+#stages{display:flex;align-items:center;flex-wrap:wrap;gap:5px 8px;margin-top:7px;font-weight:550;font-size:15px}
+.sep{color:var(--rust)}
+.cross{margin-top:22px;border-block:1px solid var(--line);padding:16px 0;gap:8px}
+.cross .over{margin-right:7px}
+.cross button{font-size:15px;min-height:38px;background:transparent}
+footer.wrap{color:var(--mute);font-size:13px;padding:0 0 24px}
+dialog{background:var(--ivory);color:var(--ink);border:0;border-radius:14px;width:min(760px,95vw);padding:0;max-height:91dvh;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0b25237a}
+.cap{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 20px}
+.cap button{font-size:14px}
+#inside{padding:21px clamp(14px,4vw,36px) 32px;overflow-wrap:anywhere}
+#inside h2{margin-bottom:12px;font-size:34px}
+#inside h3{font-size:22px;margin-top:22px;margin-bottom:11px}
+#inside .small{margin:9px 0}
+#inside .lead{font:20px/1.4 var(--serif);margin:14px 0 18px}
+#inside .he{font-size:21px}
+#inside .mode{margin:10px 0}
+#inside figure{margin:21px 0 0;border-top:1px solid var(--line);padding-top:17px}
+#inside figure img{display:block;max-height:63vh;object-fit:contain;background:#f2f1e8;width:100%;height:auto;margin:8px 0 12px}
+figcaption{font-size:16px}
+.credit{font-size:13px;color:var(--mute);margin:10px 0}
+summary{font-size:14px;cursor:pointer;color:var(--sea)}
+details p{font:17px/1.45 var(--serif);padding:12px 12px 12px 16px;border-left:3px solid #d6bd93;margin-top:7px}
+#result{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#result button{display:flex;align-items:center;gap:10px;text-align:left;font-size:16px;min-height:50px}
+#result img{width:56px;height:50px;object-fit:contain;flex:0 0 auto}
+.mini{width:min(290px,100%);margin:12px auto;background:#eef0e6}
+.mini .terrain{inset:0;width:100%;height:100%}
+.pin{position:absolute;border-radius:50%;border:2px solid white;background:var(--deep);box-shadow:0 0 0 2px var(--deep);width:14px;height:14px;transform:translate(-50%,-50%)}
+.pin.candidato{background:#fffaf0;color:var(--rust);font-weight:bold;text-align:center;font-size:16px;line-height:20px;box-shadow:none;width:24px;height:24px;border:2px dashed var(--rust)}
+@media(max-width:980px){.title{display:block}.pager{margin-top:16px}.layout{gap:15px}.tools{gap:9px}.legend{gap:10px 12px}.sub{display:none}}
+@media(max-width:775px){.layout{grid-template-columns:100%}.wrap{width:min(94%,650px)}main.wrap{padding-top:18px}.title{margin-bottom:12px}.pager select{font-size:14px}.tools:has(#views strong){gap:10px}.pager{width:100%}.stamp{display:none}.brand{font-size:19px}.tools{padding:8px 10px}.mark{padding:3px 6px}.orient{font-size:13px}#read{padding:14px}.foot{padding-top:7px}.legend{font-size:13px;padding:10px}.tools button{padding:7px 9px}.tools .scale{width:36px}#frameHint{padding:0 10px 10px}.cap{padding:8px 13px}#noteText{font-size:18px}}
+@media(max-width:510px){#result{grid-template-columns:1fr}#find{padding:8px}header .wrap{padding:9px 0}.cross{gap:6px}.cross .over{width:100%}.tools{gap:7px}#views strong{font-size:18px}.cap button{padding:7px 10px}.pager{gap:5px}.pager select{padding-inline:7px}#views button{font-size:13px}#inside h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="line"><span class="brand">BIBLILU</span><span class="sub">Atlas de Génesis</span></div><div class="line"><span class="stamp">Edición en revisión</span><button id="find" aria-label="Buscar lugar en las 106 fichas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg> Buscar lugar</button></div></div></header>
+<main class="wrap">
+<div class="title"><div id="intro"><p id="kicker" class="over"></p><h1 id="title"></h1></div>
+<nav class="pager" aria-label="Mapas de Génesis"><button id="prev" aria-label="Mapa anterior">‹</button><select id="index" aria-label="Elegir mapa"></select><button id="next" aria-label="Mapa siguiente">›</button></nav></div>
+<div class="layout">
+<section class="board" aria-label="Mapa">
+<div class="tools"><div id="views"></div><div class="line"><button class="scale" id="minus" aria-label="Alejar">−</button><span id="meter"></span><button class="scale" id="plus" aria-label="Acercar">+</button><button id="reset">Vista completa</button></div></div>
+<div class="shelf"><div tabindex="0" id="viewport" aria-label="Mapa ampliable. Usa las flechas para desplazarte y más o menos para acercar o alejar."><div id="field"><img class="terrain" id="terrain" alt="" draggable="false"><svg id="course" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"></svg><div id="names"></div></div></div></div>
+<div class="legend"><label class="switch"><input type="checkbox" id="text" checked>Rótulos</label><label class="switch"><input type="checkbox" id="hills" checked>Referencias físicas</label><small>Identificación incierta</small></div>
+<div id="zarqa" hidden><label class="switch" id="water"><input type="checkbox" id="river">Mostrar el cauce actual del Zarqa</label><p id="osm" hidden></p></div>
+<p id="frameHint"></p>
+</section>
+<aside>
+<section id="read"><label for="choice">Leer un rótulo</label><select id="choice"></select>
+<div id="choicebox" aria-live="polite"><strong id="chosen"></strong><p id="note"></p><div id="links" class="refs"></div><button id="center">Centrar el rótulo</button></div></section>
+<div id="narrative"><h3>Claves de lectura</h3><p id="noteText"></p><div id="route"><p class="over" id="routeTitle"></p><div id="stages"></div></div></div>
+</aside>
+</div>
+<nav class="cross" id="six" aria-label="Imágenes de ríos y del mar Salado"><span class="over">Ríos y mar Salado</span></nav>
+</main>
+<footer class="wrap"><p>Relieve e hidrografía actuales · Norte arriba · <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener">Natural Earth</a> 5.1.2, dominio público · <a href="https://www.ncei.noaa.gov/products/etopo-global-relief-model" target="_blank" rel="noopener">NOAA ETOPO 2022</a>, CC0 1.0</p>
+<p class="foot">BIBLILU · Lugares de Génesis · Prueba de lectura RL-04f · 17 de diciembre de 2026. Las fichas se muestran en extracto. Solo los enlaces externos requieren conexión.</p></footer>
+<dialog id="panel" aria-labelledby="heading"><div class="cap"><button id="back">Índice de lugares</button><button id="close">Cerrar ×</button></div><div id="inside"></div></dialog>
+<noscript>Activa JavaScript para consultar los mapas y las fichas del atlas sin conexión.</noscript>
+<script id="data" type="application/json">@@DATOS@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const db=JSON.parse($('data').textContent),maps=db.mapas,places=db.lugares;
+const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ext=(url,name)=>'<a target="_blank" rel="noopener" href="'+safe(url)+'">'+safe(name)+'</a>';
+const num=k=>String(k).padStart(2,'0');
+const opt=(k,t)=>new Option(t,k);
+const fold=s=>(s||'').normalize('NFKD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^\p{L}\d]+/gu,' ').trim();
+const btn=(text,action,cl='')=>{let b=document.createElement('button');b.textContent=text;b.className=cl;b.onclick=action;return b};
+let map,idx,view,vi,box,selected=null,zoom=1,query='',photos=false;
+const viewport=$('viewport'),field=$('field'),panel=$('panel'),names=$('names');
+const findOption=n=>map.opciones.find(q=>q.n===n);
+const hasName=(v,q)=>v.rotulos.some(e=>e[0]===q?.n);
+const activeMark=()=>names.querySelector('button[aria-pressed=true]');
+const optionsFor=q=>map.vistas.findIndex(v=>hasName(v,q));
+const goPlace=i=>{const r=places[i];return btn(r.titulo+'  ›',()=>card(i),'primary')};
+const scales=[1,1.5,2,3,4,6,8];
+function placeImage(){
+  const layer=db.bases[box.fondo],img=$('terrain');
+  const [a,b,c,d]=box.bbox,[A,B,C,D]=layer.bbox;
+  if(img.dataset.key!==box.fondo){img.src=layer.img;img.dataset.key=box.fondo}
+  Object.assign(img.style,{left:100*(A-a)/(c-a)+'%',top:100*(d-D)/(d-b)+'%',width:100*(C-A)/(c-a)+'%',height:100*(D-B)/(d-b)+'%'});
+  const ratio=(c-a)/(d-b)*Math.cos((b+d)*Math.PI/360);
+  const w=Math.min(viewport.parentElement.clientWidth,Math.round((innerWidth>775?610:490)*ratio));
+  viewport.style.width=w+'px';viewport.style.height=Math.round(w/ratio)+'px';
+  field.style.width=(w*zoom)+'px';field.style.height=Math.round(w*zoom/ratio)+'px';
+  $('meter').textContent=Math.round(zoom*100)+'%';
+  $('minus').disabled=zoom===1;$('plus').disabled=zoom===8;$('reset').disabled=zoom===1;
+}
+function water(){
+  const visible=view.marco==='jaboc'&&$('river').checked;
+  $('zarqa').hidden=view.marco!=='jaboc';$('osm').hidden=!visible;
+  const svg=$('course');svg.replaceChildren();
+  if(!visible)return;
+  const [a,b,c,d]=box.bbox;
+  const shape=db.zarqa.geometry.coordinates.map(line=>'M'+line.map(([x,y])=>((x-a)*100/(c-a)).toFixed(5)+','+((d-y)*100/(d-b)).toFixed(5)).join(' L')).join(' ');
+  for(const [color,width] of [['#fffdf4',4],['#12618c',2.4]]){
+    const path=document.createElementNS(svg.namespaceURI,'path');
+    for(const [attr,v] of Object.entries({d:shape,'vector-effect':'non-scaling-stroke',fill:'none',stroke:color,'stroke-width':width,'stroke-linejoin':'round'}))path.setAttribute(attr,v);
+    svg.append(path);
+  }
+  $('osm').innerHTML=ext(db.atribucion.url,db.atribucion.atribucion)+' · '+ext('https://www.openstreetmap.org/relation/10323868','Relación 10323868')+' · ';
+  const download=document.createElement('a');download.href='data:application/geo+json;charset=utf-8,'+encodeURIComponent(JSON.stringify(db.zarqa));download.download='Zarqa-OSM-10323868.geojson';download.textContent='Descargar la capa';$('osm').append(download);
+}
+function labelMap(){
+  const primary=$('text').checked,physical=$('hills').checked;
+  const items=primary?[...view.rotulos]:[];
+  const active=q=>typeof q[0]==='number'&&q[0]===selected?.n;
+  items.sort((a,b)=>Number(active(b))-Number(active(a)));
+  if(physical){
+    const [first,...rest]=view.orientacion;
+    if(first)items.splice(1,0,first);
+    items.push(...rest);
+  }
+  names.replaceChildren();
+  const labels=items.map(([id,x,y])=>{
+    const q=typeof id==='number'?findOption(id):null;
+    const node=q?btn(q.nombre,()=>select(q,true),'mark'):document.createElement('span');
+    if(q){
+      node.dataset.index=id;node.setAttribute('aria-pressed',String(q===selected));
+      node.setAttribute('aria-label','Leer '+q.nombre);
+      if(q.nombre.includes('?')||q.nombre.includes('aprox.'))node.classList.add('doubt');
+    }else{node.textContent=id;node.className='orient'}
+    names.append(node);return {node,x,y,q};
+  });
+  const w=field.clientWidth,h=field.clientHeight,placed=[];
+  // Un único bloque para las dos hipótesis de Tulul adh-Dhahab. Evitar simular su distancia.
+  if(primary&&view.grupo){
+    const stack=view.grupo.map(n=>labels.find(o=>o.q?.n===n));
+    const gap=(stack[0].node.offsetHeight+stack[1].node.offsetHeight)/2+5;
+    const middle=Math.min(h*.32,h*.46-gap/2-19);
+    stack.forEach((o,j)=>{
+      o.y=100*(middle+(j-.5)*gap)/h;
+      o.x=Math.max(o.x,36+(stack[0].node.offsetWidth/2+5)*100/w);
+    });
+  }
+  const measured=labels.map(o=>({...o,width:o.node.offsetWidth,height:o.node.offsetHeight}));
+  // Componer por prioridad. Un nombre sin espacio sigue disponible en el selector.
+  for(const {node,x,y,q,width,height} of measured){
+    let fit=false;
+    for(const dy of [0,-5,5,-11,11,-18,18]){
+      const left=Math.round(Math.max(width/2+5,Math.min(w-width/2-5,w*x/100)));
+      const top=Math.round(Math.max(height/2+5,Math.min(h-height/2-5,h*y/100+dy)));
+      const area={l:left-width/2,r:left+width/2,t:top-height/2,b:top+height/2};
+      if(placed.some(p=>area.l<p.r+4&&area.r>p.l-4&&area.t<p.b+4&&area.b>p.t-4))continue;
+      if(width>w-6)continue;
+      if(q!==selected&&Math.abs(left-w*x/100)>Math.max(28,w*.08))continue;
+      placed.push(area);node.style.left=left+'px';node.style.top=top+'px';fit=true;break;
+    }
+    if(!fit)node.remove();
+  }
+  const visible=names.querySelectorAll('button').length;
+  $('frameHint').textContent=(primary&&visible<view.rotulos.length?'Amplía para ver más nombres. ':'')+
+    (map.lamina?'Los rótulos indican el entorno de la escena. ':'Los rótulos orientan la lectura. ')+
+    'La lista incluye también las referencias sin posición precisa.';
+}
+function draw(){
+  placeImage();water();labelMap();
+}
+function panToLabel(){
+  const mark=activeMark();
+  if(!mark)return;
+  viewport.scrollLeft=mark.offsetLeft-viewport.clientWidth/2;
+  viewport.scrollTop=mark.offsetTop-viewport.clientHeight/2;
+}
+function setZoom(next){
+  const x=(viewport.scrollLeft+viewport.clientWidth/2)/field.clientWidth;
+  const y=(viewport.scrollTop+viewport.clientHeight/2)/field.clientHeight;
+  zoom=next;draw();
+  viewport.scrollLeft=field.clientWidth*x-viewport.clientWidth/2;
+  viewport.scrollTop=field.clientHeight*y-viewport.clientHeight/2;
+}
+function step(n){setZoom(scales[Math.max(0,Math.min(scales.length-1,scales.indexOf(zoom)+n))])}
+function layer(k){
+  vi=k;view=map.vistas[vi];box=db.marcos[view.marco];
+  $('views').replaceChildren();zoom=1;
+  if(map.vistas.length===1){const name=document.createElement('strong');name.textContent=box.nombre;$('views').append(name)}
+  else map.vistas.forEach((v,j)=>{
+    let b=btn(db.marcos[v.marco].nombre,()=>{layer(j);select(null,false)});
+    b.setAttribute('aria-pressed',j===vi);$('views').append(b);
+  });
+}
+function select(q,center=false){
+  selected=q;
+  const k=q?optionsFor(q):-1;
+  const anchored=k!==-1;
+  if(center&&anchored){
+    if(!hasName(view,q))layer(k);
+    $('text').checked=true;
+    if(!map.lamina&&zoom===1)zoom=viewport.parentElement.clientWidth<540?2:1.5;
+  }
+  if(center&&!anchored&&zoom>1)zoom=1;
+  $('choice').value=q?String(q.n):'';
+  $('chosen').hidden=!q;$('chosen').textContent=q?.nombre||'';
+  $('links').replaceChildren();
+  $('center').hidden=!anchored||map.lamina;
+  if(q){
+    $('note').textContent=q.nota||(!anchored?'Se conserva en la lista, sin asignarle una posición en el mapa.':map.lamina?'El nombre remite a la escena. Su posición es orientativa.':q.ids.length?'Consulta la ficha relacionada.':'Rótulo de orientación sin ficha propia en Lugares.');
+    for(const i of q.ids)$('links').append(goPlace(i));
+  }else{
+    $('note').textContent='Elige un nombre en la lista o pulsa un rótulo del mapa.';
+    const ids=[...new Set(map.opciones.flatMap(e=>e.ids))];
+    for(const i of ids.slice(0,4))$('links').append(goPlace(i));
+    if(ids.length>4)$('links').append(btn('Ver los '+ids.length+' lugares',()=>listing(ids)));
+    if(!ids.length)$('note').textContent+=' Esta escena conserva los nombres de los pueblos sin abrir fichas de Lugares.';
+  }
+  $('links').hidden=!$('links').childElementCount;
+  draw();if(center&&anchored&&!map.lamina)panToLabel();
+  if(center&&map.lamina&&zoom>1)setZoom(1);
+}
+function scene(n,place=null){
+  if(panel.open)panel.close();
+  idx=n;map=maps[n];$('index').value=n;
+  $('kicker').textContent='Atlas   ·   '+map.escena+'   ·   Mapa '+num(n+1)+' / 26';
+  document.title=map.tema+' · BIBLILU';
+  $('title').textContent=map.tema;$('prev').disabled=n===0;$('next').disabled=n===maps.length-1;
+  $('noteText').textContent=map.lectura;$('route').hidden=!map.secuencia.length;
+  const split=['viaje-3','p6-23-1'].includes(map.id);
+  $('routeTitle').textContent=split?'Recorridos esquemáticos':map.id==='guerra-1'?'Aliados':'Etapas del relato';
+  $('stages').replaceChildren();
+  map.secuencia.forEach((s,j)=>{
+    if(j){let sep=document.createElement('span');sep.className='sep';sep.textContent=split?'·':'→';$('stages').append(sep)}
+    let e=document.createElement('span');e.textContent=s;$('stages').append(e);
+  });
+  $('choice').replaceChildren(opt('',map.opciones.length===1?'Elegir un rótulo':'Elegir entre '+map.opciones.length+' rótulos'));
+  for(const q of map.opciones)$('choice').add(opt(q.n,q.nombre));
+  $('river').checked=false;$('text').checked=true;$('hills').checked=true;
+  layer(0);
+  const q=map.opciones.find(o=>o.ids.includes(place))||null;
+  select(q,!!q);
+}
+function restore(){
+  const params=new URLSearchParams(location.hash.slice(1));
+  const n=maps.findIndex(m=>m.id===params.get('mapa'));
+  const i=params.get('lugar')||params.get('contexto');
+  scene(n<0?0:n,i);
+  if(n<0&&i&&Object.hasOwn(places,db.alias[i]||i))card(db.alias[i]||i);
+  window.scrollTo(0,0);
+}
+function jump(hash){
+  if(location.hash===hash)restore();else location.hash=hash;
+}
+function go(k){jump('#mapa='+maps[k].id)}
+function show(html,goBack,backText){
+  $('inside').innerHTML=html;$('back').hidden=!goBack;
+  $('back').textContent=backText||'Índice de lugares';$('back').onclick=goBack;
+  if(!panel.open)panel.showModal();
+  panel.scrollTop=0;
+  $('heading').focus({preventScroll:true});
+}
+function listing(ids=null){
+  const short=Array.isArray(ids);
+  show('<h2 id="heading" tabindex="-1">'+(short?safe(map.tema):'Índice de lugares')+'</h2>'+
+    (short?'':'<input id="query" type="search" aria-label="Buscar por nombre o variante" placeholder="Nombre, variante o transliteración"><div class="mode"><label class="switch"><input id="photos" type="checkbox"> Solo fichas ilustradas</label></div>')+
+    '<p class="small" id="matches" aria-live="polite"></p><div id="result"></div>',short?()=>listing():null);
+  function refresh(){
+    const arr=Object.values(places).filter(r=>short?ids.includes(r.id):(!photos||r.figuras.length)&&(!query||r.busqueda.some(t=>t.includes(fold(query)))||fold(r.original).includes(fold(query))));
+    arr.sort((a,b)=>a.orden-b.orden);
+    $('matches').textContent=arr.length?arr.length+(arr.length===1?' ficha':' fichas'):'Sin resultados. Prueba otro nombre.';
+    $('result').replaceChildren();
+    for(const r of arr){
+      const b=btn('',()=>card(r.id,()=>listing(ids)));
+      b.dataset.place=r.id;
+      if(r.figuras.length){
+        const thumb=new Image();thumb.loading='lazy';thumb.alt='';thumb.src=db.fotos[r.figuras[0].recurso].img;b.append(thumb);
+      }
+      const span=document.createElement('span');span.textContent=r.titulo+(r.id!==r.principal?' → '+places[r.principal].titulo:'');
+      b.append(span);$('result').append(b);
+    }
+  }
+  if(!short){
+    $('query').value=query;$('query').oninput=e=>{query=e.target.value;refresh()};
+    $('photos').checked=photos;$('photos').onchange=e=>{photos=e.target.checked;refresh()};
+    $('query').focus({preventScroll:true});
+  }
+  refresh();
+}
+function picture(f){
+  const r=db.fotos[f.recurso];
+  const credit=safe(r.credito).replace('https://exhibo.art',ext('https://exhibo.art','https://exhibo.art')).replace('www.mikepeel.net',ext('https://www.mikepeel.net/','www.mikepeel.net'));
+  const copy=r.copia.pixeles;
+  return '<figure data-photo="'+safe(f.recurso)+'"><span class="over">'+safe(f.clase)+'</span><img loading="lazy" src="'+r.img+'" alt="'+safe(f.alt)+'" width="'+copy[0]+'" height="'+copy[1]+'"><figcaption>'+safe(f.pie)+'</figcaption><div class="credit">'+credit+' · '+ext(r.fuente,r.archivo)+' · '+ext(r.licencia_url,r.licencia==='Public domain'?'Dominio público según la fuente':r.licencia)+'<br>'+safe(r.cambios)+' '+safe(r.condicion_copia)+'</div><details><summary>Ubicación en la ficha · '+safe(f.anclaje.apartado)+' · Tras el párrafo '+f.anclaje.despues_de_parrafo+'</summary><p>'+safe(f.parrafo)+'</p></details></figure>';
+}
+function inset(d){
+  const alt=d.tipo==='candidato',info=db.bases[d.fondo];
+  const title=(alt?'Localización hipotética · ':'Referencia geográfica · ')+d.rotulo;
+  return '<h3>'+safe(title)+'</h3><div class="mini" role="img" aria-label="'+safe(title)+'" style="aspect-ratio:'+info.size[0]+'/'+info.size[1]+'"><img class="terrain" alt="" src="'+info.img+'"><span class="pin '+d.tipo+'" style="left:'+d.x+'%;top:'+d.y+'%">'+(alt?'?':'')+'</span></div><p class="small">'+safe(d.nota)+'</p>';
+}
+function card(i,back=()=>listing()){
+  const r=places[i];
+  show('<p class="over">Lugares · '+(r.principal===i?'Extracto':'Remisión')+'</p><h2 id="heading" tabindex="-1">'+safe(r.titulo)+'</h2>'+
+    (r.transliteracion?'<p><i>'+safe(r.transliteracion)+'</i> · <bdi dir="rtl" class="he">'+safe(r.original)+'</bdi></p>':'')+
+    (r.variantes.length?'<p class="small">También en el índice · '+r.variantes.map(safe).join(' · ')+'</p>':'')+
+    '<p class="lead">'+safe(r.descripcion)+'</p><div id="primary"></div>'+
+    (r.mapas.length?'<h3>Mapas relacionados</h3><div id="related" class="refs"></div>':'')+
+    r.figuras.map(picture).join('')+(r.detalle?inset(r.detalle):''),back);
+  if(i!==r.principal)$('primary').append(goPlace(r.principal));
+  for(const ref of r.mapas){
+    const j=maps.findIndex(m=>m.id===ref.mapa);
+    const b=btn(num(j+1)+'  ·  '+maps[j].tema,()=>jump(ref.vuelta));
+    b.dataset.hash=ref.vuelta;$('related').append(b);
+  }
+}
+$('index').onchange=e=>go(+e.target.value);
+$('next').onclick=()=>go(idx+1);$('prev').onclick=()=>go(idx-1);
+$('plus').onclick=()=>step(1);$('minus').onclick=()=>step(-1);$('reset').onclick=()=>setZoom(1);
+$('choice').onchange=e=>select(e.target.value===''?null:findOption(+e.target.value),true);
+$('center').onclick=()=>select(selected,true);
+$('text').onchange=labelMap;$('hills').onchange=labelMap;$('river').onchange=water;
+$('find').onclick=()=>{photos=false;query='';listing()};
+$('close').onclick=()=>panel.close();
+viewport.addEventListener('keydown',e=>{
+  if(['+','=','-','0'].includes(e.key)){e.preventDefault();if(e.key==='0')setZoom(1);else step(e.key==='-'?-1:1)}
+});
+for(const k of ['jordan','mar-salado','nilo','hidekel','jaboc','eufrates']){
+  let i='lugares/'+k;$('six').append(btn(places[i].titulo,()=>card(i)));
+}
+maps.forEach((m,n)=>$('index').add(opt(n,num(n+1)+'  ·  '+m.tema)));
+addEventListener('hashchange',restore);
+addEventListener('resize',()=>{draw();if(selected&&!map.lamina)panToLabel()});
+restore();
+</script>
+</body></html>

@@ -1,0 +1,1407 @@
+{
+  "fase": "RL-03A-RL-03d.1",
+  "fecha": "2026-12-14",
+  "estado": "cerrada_definitivamente",
+  "base": [
+    {
+      "path": "editorial/rl-lugares/rl03A-ampliacion-protocolo.json",
+      "sha": "8c77204597e849681f0d6e125d4763c385cb4547"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03A-rl03c3-redacciones.json",
+      "sha": "107bef8e7ceadaffad9569d8c3e6ccfe36cb5a6a"
+    },
+    {
+      "path": "editorial/rl-lugares/rl03d1-propuestas.json",
+      "sha": "ad8a9199cffdaae8eaac91217f692468df33fca5"
+    },
+    {
+      "path": "editorial/rl-lugares/rl02c-candidato-consolidado.json",
+      "sha": "1ebce479a439bde8a309f4d6042bf79a708fcd2b"
+    },
+    {
+      "path": "data/genesis_1_24_bes.json",
+      "sha": "4f05134555dd24fb904139ad3801d9295400bf20"
+    },
+    {
+      "path": "data/genesis_25_50_bes.json",
+      "sha": "9edf74029f8b1cc7104ee2582aa9205a31dc09bd"
+    },
+    {
+      "path": "docs/apendices/onomastico/asur/index.html",
+      "sha": "9aedf6a0820a1f08eb7999e1a5553efa7f34f3b7"
+    },
+    {
+      "path": "docs/apendices/onomastico/nacor-ii/index.html",
+      "sha": "235417bfc1092ba8e10e0266c723361f912cc9a1"
+    }
+  ],
+  "presentacion": {
+    "orden_apartados": [
+      "Introducción",
+      "Hechos bíblicos",
+      "Ubicación e identificación",
+      "Historia y arqueología",
+      "Simbolismo",
+      "Etimología",
+      "Referencias",
+      "Bibliografía de apoyo",
+      "Fichas relacionadas",
+      "Menciones bíblicas"
+    ],
+    "simbolismo": {
+      "subtitulos_tematicos_opcionales": true,
+      "formato": "negrita al inicio de párrafo"
+    },
+    "historia_y_arqueologia": {
+      "subtitulos_internos": false
+    },
+    "fuentes_modelo": [
+      {
+        "path": "docs/apendices/materiales/oro/index.html",
+        "sha": "c60d7093f9cf8ab76859ad5b283053887ed4d1b0"
+      },
+      {
+        "path": "docs/apendices/objetos/arca-de-noe/index.html",
+        "sha": "b6c014017f703003f36589b813937b81207ebd00"
+      },
+      {
+        "path": "docs/apendices/animales/serpiente/index.html",
+        "sha": "01c28b5e18179a24179fc0f0595773578ae64fb6"
+      },
+      {
+        "path": "docs/apendices/tribus/cananeo/index.html",
+        "sha": "7f7b8494a8207f692b2a0a5cf72f55aa7765da1d"
+      }
+    ],
+    "fecha": "2026-12-14",
+    "tratamiento_incertidumbre": {
+      "criterio": "mención breve y suficiente, sin reiteraciones; cautela adicional solo cuando aporte una distinción material",
+      "reservas": "mantener en matriz interna y metadatos"
+    }
+  },
+  "fuentes": {
+    "BES": {
+      "autor": "BIBLILU. BES 2026.",
+      "url": "data/genesis_1_24_bes.json; data/genesis_25_50_bes.json",
+      "acceso": "texto cotejado en repositorio",
+      "localizador": "pasajes indicados"
+    },
+    "Howard": {
+      "autor": "Howard, J. C. (2015; revisión 2025). Assyria. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.882",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract; nombre y región"
+    },
+    "Met": {
+      "autor": "Department of Ancient Near Eastern Art. (2004; revisión 2010). Assyria, 1365–609 B.C. Metropolitan Museum of Art.",
+      "url": "https://www.metmuseum.org/es/essays/assyria-1365-609-b-c",
+      "acceso": "HTML consultado, líneas 128–139; no adoptar error del ensayo sobre fecha de caída de Asur",
+      "localizador": "Middle and Neo-Assyrian Period"
+    },
+    "Podany": {
+      "autor": "Podany, A. H. (2022). Merchants and families. En Weavers, scribes, and kings (pp. 218–237). Oxford University Press.",
+      "url": "https://doi.org/10.1093/oso/9780190059040.003.0009",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract; comercio y gobierno de Asur"
+    },
+    "OldMet": {
+      "autor": "Metropolitan Museum of Art. The Old Assyrian Period (ca. 2000–1600 B.C.).",
+      "url": "https://www.metmuseum.org/it/essays/the-old-assyrian-period",
+      "acceso": "extracto indexado",
+      "localizador": "archivos de Kanesh"
+    },
+    "UNESCO": {
+      "autor": "UNESCO World Heritage Centre. Ashur (Qal'at Sherqat).",
+      "url": "https://whc.unesco.org/en/list/1130",
+      "acceso": "extracto institucional indexado",
+      "localizador": "yacimiento y vestigios"
+    },
+    "NET": {
+      "autor": "Biblical Studies Press. NET Bible.",
+      "url": "https://classic.net.bible.org/verse.php?book=Gen&chapter=10&tab=commentaries&verse=11",
+      "acceso": "nota consultada; descartar error geográfico en nota sobre Cala",
+      "localizador": "Gn 10:11, nota 1"
+    },
+    "Road": {
+      "autor": "ORACC / Assyrian Empire Builders. The King's Road – the imperial communication network.",
+      "url": "https://oracc.museum.upenn.edu/saao/aebp/Essentials/Governors/TheKing%27sRoad/index.html",
+      "acceso": "extractos indexados consultados",
+      "localizador": "Road stations; relevo de correspondencia oficial"
+    },
+    "Fales": {
+      "autor": "Fales, F. M., & Del Fabbro, R. (2014; publicación en línea 2015). Back to Sennacherib's aqueduct at Jerwan: A reassessment of the textual evidence. Iraq, 76, 65–98.",
+      "url": "https://www.cambridge.org/core/journals/iraq/article/abs/back-to-sennacheribs-aqueduct-at-jerwan-a-reassessment-of-the-textual-evidence/39A2AECAC027DE734B6087711ACCE754",
+      "acceso": "resumen editorial consultado",
+      "localizador": "Abstract"
+    },
+    "Fall": {
+      "autor": "Livius. ABC 3 (Fall of Nineveh Chronicle).",
+      "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle",
+      "acceso": "extracto indexado de crónica y comentario",
+      "localizador": "614, 612, 609 a. C."
+    },
+    "Kings17": {
+      "autor": "Bible Gateway. 2 Kings 17:6–18, ESV.",
+      "url": "https://www.biblegateway.com/passage/?search=2+Kings+17%3A6-18&version=ESV",
+      "acceso": "texto visible en resultado",
+      "localizador": "2 R 17:6–18"
+    },
+    "Kings19": {
+      "autor": "Bible Gateway. 2 Kings 18:13–19:37, NIV.",
+      "url": "https://www.biblegateway.com/passage/?search=2+Kings+18%3A13-19%3A37&version=NIV",
+      "acceso": "HTML consultado",
+      "localizador": "2 R 18:13–19:37"
+    },
+    "Isaiah": {
+      "autor": "Bible Gateway. Isaiah 10:5–15, NIV.",
+      "url": "https://www.biblegateway.com/passage/?search=ISAIAH+10%3A5-15&version=NIV",
+      "acceso": "extracto visible",
+      "localizador": "Is 10:5–15"
+    },
+    "BDBA": {
+      "autor": "Brown, F., Driver, S. R., & Briggs, C. A. (1906). A Hebrew and English lexicon of the Old Testament. Clarendon Press.",
+      "url": "https://biblehub.com/hebrew/804.htm",
+      "acceso": "entrada BDB reproducida, líneas 15–19",
+      "localizador": "אַשּׁוּר; propuestas lingüísticas"
+    },
+    "OnomA": {
+      "autor": "BIBLILU. Asur (Onomástico).",
+      "url": "docs/apendices/onomastico/asur/index.html",
+      "acceso": "HTML leído en repositorio",
+      "localizador": "Etimología",
+      "sha": "9aedf6a0820a1f08eb7999e1a5553efa7f34f3b7"
+    },
+    "Dalley": {
+      "autor": "Dalley, S. (2016). Nimrud. Oxford Classical Dictionary.",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.4428",
+      "acceso": "extracto editorial consultado",
+      "localizador": "Extract"
+    },
+    "Radner": {
+      "autor": "Radner, K. (2024). Kalhu, Tiglath-pileser's royal residence city. Assyrian Empire Builders. UCL.",
+      "url": "https://oracc2.museum.upenn.edu/saao/aebp/Essentials/Cities/Kalhu/index.html",
+      "acceso": "extracto indexado; apertura directa fallida",
+      "localizador": "ocupación anterior y formas Kawalhum/Kawilhum"
+    },
+    "King": {
+      "autor": "ORACC, Nimrud Project. Assurnasirpal II, king of Assyria (r. 883–859 BC).",
+      "url": "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/assurnasirpalii/index.html",
+      "acceso": "extracto indexado consultado",
+      "localizador": "reconstrucción; canal; jardines"
+    },
+    "Palace": {
+      "autor": "ORACC, Nimrud Project. Assurnasirpal's Northwest Palace.",
+      "url": "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/northwestpalace/index.html",
+      "acceso": "extracto indexado consultado",
+      "localizador": "relieves; tumbas de mujeres reales"
+    },
+    "Stele": {
+      "autor": "ORACC, Nimrud Project. The Standard Inscription of Assurnasirpal II.",
+      "url": "https://oracc.museum.upenn.edu/nimrud/livesofobjects/standardinscription/index.html",
+      "acceso": "extracto indexado consultado",
+      "localizador": "estela del banquete; 879 a. C."
+    },
+    "Ivories": {
+      "autor": "Metropolitan Museum of Art. Nimrud.",
+      "url": "https://www.metmuseum.org/essays/nimrud",
+      "acceso": "extracto indexado consultado",
+      "localizador": "marfiles, metalurgia y excavaciones"
+    },
+    "Late": {
+      "autor": "ORACC, Nimrud Project. Kalhu from the 7th century to the post-Assyrian period.",
+      "url": "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/latekalhu/index.html",
+      "acceso": "extracto indexado consultado",
+      "localizador": "614 y 612; ocupación helenística"
+    },
+    "LexKalhu": {
+      "autor": "ORACC. SAAO/KNPP, glossary of place names.",
+      "url": "https://build-oracc.museum.upenn.edu/saao/knpp/cbd/qpn-x-places/onebigfile.html",
+      "acceso": "extracto lexicográfico indexado",
+      "localizador": "formas Kalhu, Kalha, Kalah"
+    },
+    "JerNah": {
+      "autor": "Jericke, D. Stadt Nahors. Ortsangaben im Buch Genesis.",
+      "url": "https://www.odb.bibelwissenschaft.de/ortsnamen/ortsname.php?n=113",
+      "acceso": "HTML consultado, líneas 31–35",
+      "localizador": "Beschreibung"
+    },
+    "Naaman": {
+      "autor": "Na’aman, N. (2019). The Jacob story: Between oral and written modes. Scandinavian Journal of the Old Testament, 33(1), 136–158.",
+      "url": "https://www.academia.edu/43169831/The_Jacob_Story_Between_Oral_and_Written_Modes_Scandinavian_Journal_of_the_Old_Testament_33_2019_136_158",
+      "acceso": "extracto indexado; no lectura íntegra",
+      "localizador": "Nahor (Akkadian Naḫur); localización regional; DOI 10.1080/09018328.2019.1600260"
+    },
+    "NahEnc": {
+      "autor": "Encyclopedia of the Bible. Nahor.",
+      "url": "https://classic.biblegateway.com/resources/encyclopedia-of-the-bible/Nahor",
+      "acceso": "extracto indexado",
+      "localizador": "ciudad de Gn 24:10; fuentes Mari"
+    },
+    "BDBN": {
+      "autor": "Brown, Driver y Briggs (1906). A Hebrew and English lexicon of the Old Testament.",
+      "url": "https://biblehub.com/strongs/hebrew/5152.htm",
+      "acceso": "extracto BDB consultado",
+      "localizador": "נָחוֹר; conexión con raíz oscura"
+    },
+    "StrongN": {
+      "autor": "Strong, J. (1890). The exhaustive concordance of the Bible.",
+      "url": "https://www.biblehub.com/strongs/hebrew/5152.htm",
+      "acceso": "extracto consultado",
+      "localizador": "H5152; propuesta de derivación"
+    },
+    "OnomN": {
+      "autor": "BIBLILU. Nacor II (Onomástico).",
+      "url": "docs/apendices/onomastico/nacor-ii/index.html",
+      "acceso": "HTML consultado",
+      "localizador": "Etimología",
+      "sha": "235417bfc1092ba8e10e0266c723361f912cc9a1"
+    }
+  },
+  "registros": [
+    {
+      "id_ficha": "lugares/asiria",
+      "titulo": "Asiria",
+      "propuesta": "RL-03A-RL-03d.1a",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "אַשּׁוּר",
+      "transliteracion": "ʾaššūr",
+      "tipo": "territorio_region",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada regional; fronteras variables",
+      "precision_geometrica_provisional": "regional",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Región histórica del norte de Mesopotamia, cuyo núcleo se encontraba en la cuenca del Tigris, en el actual norte de Irak. Recibió su nombre de la antigua ciudad de Asur y dio origen a un Estado que, en distintas etapas de su historia, llegó a dominar extensos territorios de Asia occidental. Génesis menciona Asiria en la descripción de los ríos de Edén y en el relato del reino de Nimrod."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 2:14 sitúa el Tigris al oriente de Asiria. En Génesis 10:8–12, después de enumerar las primeras ciudades del reino de Nimrod en Sinar, la BES relata su salida hacia Asiria y la construcción de Nínive, Cala y Resen. El hebreo de Génesis 10:11 admite también una interpretación en la que Asur es el sujeto de la acción, adoptada por algunas traducciones.",
+            "En el relato de las monarquías de Israel y Judá, Asiria se convierte en una potencia dominante. Según 2 Reyes 17:6–18, la conquista de Samaria fue seguida de la deportación de parte de los israelitas a otros territorios del imperio. La narración bíblica interpreta este acontecimiento en relación con la desobediencia del pueblo a Dios.",
+            "En tiempos de Ezequías, Senaquerib emprendió una campaña contra Judá, conquistó ciudades fortificadas y exigió tributo al rey. Los capítulos 18 y 19 de 2 Reyes relatan las amenazas contra Jerusalén, la intervención del profeta Isaías y la liberación de la ciudad."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El territorio originario de Asiria se extendía a lo largo del Tigris y de sus afluentes, en una región de llanuras agrícolas y tierras próximas a los Zagros. La ciudad de Asur corresponde al yacimiento de Qalʿat Šerqat, situado en la ribera occidental del Tigris. Entre los principales centros asirios se encontraban también Cala, Nínive y Arbela, la actual Erbil.",
+            "El nombre Asiria puede referirse tanto a este núcleo histórico como al conjunto de los territorios sometidos a sus reyes. Las fronteras del Estado cambiaron notablemente a lo largo de los siglos, llegando durante el período neoasirio a comprender regiones del Levante, Babilonia y Egipto."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "La ciudad de Asur existía ya en el tercer milenio a. C. A comienzos del segundo milenio se convirtió en el centro de una extensa red mercantil que la comunicaba con Anatolia. Las tablillas de Kanesh, en la actual Kültepe, conservan contratos, cuentas y cartas de comerciantes asirios que transportaban estaño y tejidos y obtenían a cambio metales preciosos. Estos documentos permiten conocer la actividad económica y las relaciones familiares del período paleoasirio (Podany, 2022).",
+            "Durante la segunda mitad del segundo milenio a. C., Asiria se consolidó como potencia territorial. A partir del reinado de Asur-uballit I, en el siglo XIV a. C., extendió su influencia sobre regiones anteriormente vinculadas a Mitanni. Sus soberanos disputaron también el dominio de Babilonia y de las rutas que comunicaban el Tigris con el Éufrates. Esta etapa se conoce como período medioasirio.",
+            "Tras una etapa de contracción territorial, los reyes neoasirios ampliaron nuevamente sus dominios entre los siglos IX y VII a. C. Asurnasirpal II estableció su capital en Cala; Sargón II fundó Dur-Sharrukin, la actual Jorsabad, y Senaquerib trasladó la sede regia a Nínive. La antigua ciudad de Asur mantuvo su importancia religiosa como sede del culto al dios tutelar del Estado.",
+            "El Estado neoasirio organizó territorios conquistados en provincias administradas por gobernadores y mantuvo relaciones tributarias con reinos dependientes. Una red de vías y estaciones de relevo permitía transmitir comunicaciones de la administración. En los trayectos oficiales, los mensajes podían pasar de un mensajero a otro, con animales de transporte disponibles en las estaciones. Se trataba de una infraestructura al servicio del Estado.",
+            "Los reyes asirios promovieron grandes obras de construcción y de abastecimiento de agua. Entre ellas destaca el acueducto de Jerwan, integrado en el sistema hidráulico de Senaquerib para Nínive. Sus restos de piedra y las inscripciones reales estudiadas por Fales y Del Fabbro permiten conocer el alcance de estos proyectos.",
+            "En el siglo VII a. C., las tensiones internas y la lucha por Babilonia contribuyeron al debilitamiento del imperio. Asur cayó en manos de los medos en 614 a. C. y Nínive fue conquistada por una coalición de medos y babilonios en 612. Los últimos intentos de mantener el poder asirio desde Harán terminaron hacia 609 a. C."
+          ]
+        },
+        {
+          "titulo": "Simbolismo",
+          "parrafos": [
+            "Isaías 10:5–15 presenta a Asiria como instrumento del juicio divino y, al mismo tiempo, denuncia la arrogancia de su rey. La imagen de una vara manejada por Dios contrapone la autoridad divina a las pretensiones del poder imperial."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El hebreo ʾaššūr (אַשּׁוּר) corresponde al acadio Aššur, nombre de la ciudad y de su divinidad tutelar. La expresión māt Aššur, «tierra de Asur», designó el territorio sometido a sus gobernantes. De la forma griega del nombre procede la denominación Asiria.",
+            "Se ha propuesto relacionar el nombre con la raíz semítica ʾ-š-r, asociada en hebreo a ideas de rectitud o prosperidad, interpretación recogida en la ficha onomástica de Asur. El significado originario del nombre mesopotámico es incierto. En Génesis 10:22, Asur designa también a uno de los hijos de Sem."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 2:14",
+          "Gn 10:11"
+        ],
+        "apoyo": [
+          "Gn 2:14",
+          "Gn 10:8–12,22",
+          "2 R 17:6–18",
+          "2 R 18:13–19:37",
+          "Is 10:5–15"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Asur (Asiria)"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "situar_despues_introduccion_geografica_o_mixta_provisional",
+        "asociaciones_indice": [
+          {
+            "mapa": "sem",
+            "escena": "10",
+            "rotulo": "Asur (Asiria)",
+            "index": 1
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "tras_introduccion_provisional"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/hidekel",
+        "lugares/cala",
+        "lugares/ninive",
+        "lugares/resen",
+        "lugares/mesopotamia",
+        "lugares/babel",
+        "lugares/elam",
+        "lugares/montes-de-ararat",
+        "onomastico/asur",
+        "onomastico/nimrod"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "Howard",
+        "BES",
+        "NET",
+        "Kings17",
+        "Kings19",
+        "UNESCO",
+        "Met",
+        "Podany",
+        "OldMet",
+        "Dalley",
+        "Road",
+        "Fales",
+        "Fall",
+        "Isaiah",
+        "BDBA",
+        "OnomA"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/asiria-R1",
+          "seccion": "Introducción",
+          "texto": "Región histórica del norte de Mesopotamia, cuyo núcleo se encontraba en la cuenca del Tigris, en el actual norte de Irak. Recibió su nombre de la antigua ciudad de Asur y dio origen a un Estado que, en distintas etapas de su historia, llegó a dominar extensos territorios de Asia occidental. Génesis menciona Asiria en la descripción de los ríos de Edén y en el relato del reino de Nimrod.",
+          "referencias": "Gn 2:14; 10:11",
+          "fuentes": [
+            "Howard",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:14; 10:11",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 2:14 sitúa el Tigris al oriente de Asiria. En Génesis 10:8–12, después de enumerar las primeras ciudades del reino de Nimrod en Sinar, la BES relata su salida hacia Asiria y la construcción de Nínive, Cala y Resen. El hebreo de Génesis 10:11 admite también una interpretación en la que Asur es el sujeto de la acción, adoptada por algunas traducciones.",
+          "referencias": "Gn 2:14; 10:8–12",
+          "fuentes": [
+            "BES",
+            "NET"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 2:14; 10:8–12",
+              "acceso": "texto cotejado en repositorio"
+            },
+            {
+              "fuente": "NET",
+              "localizador": "Gn 10:11, nota 1",
+              "acceso": "nota consultada; descartar error geográfico en nota sobre Cala"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "En el relato de las monarquías de Israel y Judá, Asiria se convierte en una potencia dominante. Según 2 Reyes 17:6–18, la conquista de Samaria fue seguida de la deportación de parte de los israelitas a otros territorios del imperio. La narración bíblica interpreta este acontecimiento en relación con la desobediencia del pueblo a Dios.",
+          "referencias": "2 R 17:6–18",
+          "fuentes": [
+            "Kings17"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Kings17",
+              "localizador": "2 R 17:6–18",
+              "acceso": "texto visible en resultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "En tiempos de Ezequías, Senaquerib emprendió una campaña contra Judá, conquistó ciudades fortificadas y exigió tributo al rey. Los capítulos 18 y 19 de 2 Reyes relatan las amenazas contra Jerusalén, la intervención del profeta Isaías y la liberación de la ciudad.",
+          "referencias": "2 R 18:13–19:37",
+          "fuentes": [
+            "Kings19"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Kings19",
+              "localizador": "2 R 18:13–19:37",
+              "acceso": "HTML consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "El territorio originario de Asiria se extendía a lo largo del Tigris y de sus afluentes, en una región de llanuras agrícolas y tierras próximas a los Zagros. La ciudad de Asur corresponde al yacimiento de Qalʿat Šerqat, situado en la ribera occidental del Tigris. Entre los principales centros asirios se encontraban también Cala, Nínive y Arbela, la actual Erbil.",
+          "referencias": "Gn 2:14; 10:11 (contexto regional)",
+          "fuentes": [
+            "Howard",
+            "UNESCO",
+            "Met"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "UNESCO",
+              "localizador": "yacimiento y vestigios",
+              "acceso": "extracto institucional indexado"
+            },
+            {
+              "fuente": "Met",
+              "localizador": "Middle and Neo-Assyrian Period",
+              "acceso": "HTML consultado, líneas 128–139; no adoptar error del ensayo sobre fecha de caída de Asur"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "El nombre Asiria puede referirse tanto a este núcleo histórico como al conjunto de los territorios sometidos a sus reyes. Las fronteras del Estado cambiaron notablemente a lo largo de los siglos, llegando durante el período neoasirio a comprender regiones del Levante, Babilonia y Egipto.",
+          "referencias": "contexto regional",
+          "fuentes": [
+            "Howard",
+            "Met"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "Met",
+              "localizador": "Middle and Neo-Assyrian Period",
+              "acceso": "HTML consultado, líneas 128–139; no adoptar error del ensayo sobre fecha de caída de Asur"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "La ciudad de Asur existía ya en el tercer milenio a. C. A comienzos del segundo milenio se convirtió en el centro de una extensa red mercantil que la comunicaba con Anatolia. Las tablillas de Kanesh, en la actual Kültepe, conservan contratos, cuentas y cartas de comerciantes asirios que transportaban estaño y tejidos y obtenían a cambio metales preciosos. Estos documentos permiten conocer la actividad económica y las relaciones familiares del período paleoasirio (Podany, 2022).",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Podany",
+            "OldMet",
+            "Howard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Podany",
+              "localizador": "Abstract; comercio y gobierno de Asur",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "OldMet",
+              "localizador": "archivos de Kanesh",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "Durante la segunda mitad del segundo milenio a. C., Asiria se consolidó como potencia territorial. A partir del reinado de Asur-uballit I, en el siglo XIV a. C., extendió su influencia sobre regiones anteriormente vinculadas a Mitanni. Sus soberanos disputaron también el dominio de Babilonia y de las rutas que comunicaban el Tigris con el Éufrates. Esta etapa se conoce como período medioasirio.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Met",
+            "Howard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Met",
+              "localizador": "Middle and Neo-Assyrian Period",
+              "acceso": "HTML consultado, líneas 128–139; no adoptar error del ensayo sobre fecha de caída de Asur"
+            },
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R9",
+          "seccion": "Historia y arqueología",
+          "texto": "Tras una etapa de contracción territorial, los reyes neoasirios ampliaron nuevamente sus dominios entre los siglos IX y VII a. C. Asurnasirpal II estableció su capital en Cala; Sargón II fundó Dur-Sharrukin, la actual Jorsabad, y Senaquerib trasladó la sede regia a Nínive. La antigua ciudad de Asur mantuvo su importancia religiosa como sede del culto al dios tutelar del Estado.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Met",
+            "Howard",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Met",
+              "localizador": "Middle and Neo-Assyrian Period",
+              "acceso": "HTML consultado, líneas 128–139; no adoptar error del ensayo sobre fecha de caída de Asur"
+            },
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R10",
+          "seccion": "Historia y arqueología",
+          "texto": "El Estado neoasirio organizó territorios conquistados en provincias administradas por gobernadores y mantuvo relaciones tributarias con reinos dependientes. Una red de vías y estaciones de relevo permitía transmitir comunicaciones de la administración. En los trayectos oficiales, los mensajes podían pasar de un mensajero a otro, con animales de transporte disponibles en las estaciones. Se trataba de una infraestructura al servicio del Estado.",
+          "referencias": "contexto administrativo",
+          "fuentes": [
+            "Road",
+            "Howard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Road",
+              "localizador": "Road stations; relevo de correspondencia oficial",
+              "acceso": "extractos indexados consultados"
+            },
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R11",
+          "seccion": "Historia y arqueología",
+          "texto": "Los reyes asirios promovieron grandes obras de construcción y de abastecimiento de agua. Entre ellas destaca el acueducto de Jerwan, integrado en el sistema hidráulico de Senaquerib para Nínive. Sus restos de piedra y las inscripciones reales estudiadas por Fales y Del Fabbro permiten conocer el alcance de estos proyectos.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Fales"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Fales",
+              "localizador": "Abstract",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R12",
+          "seccion": "Historia y arqueología",
+          "texto": "En el siglo VII a. C., las tensiones internas y la lucha por Babilonia contribuyeron al debilitamiento del imperio. Asur cayó en manos de los medos en 614 a. C. y Nínive fue conquistada por una coalición de medos y babilonios en 612. Los últimos intentos de mantener el poder asirio desde Harán terminaron hacia 609 a. C.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Fall",
+            "Howard"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Fall",
+              "localizador": "614, 612, 609 a. C.",
+              "acceso": "extracto indexado de crónica y comentario"
+            },
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R13",
+          "seccion": "Simbolismo",
+          "texto": "Isaías 10:5–15 presenta a Asiria como instrumento del juicio divino y, al mismo tiempo, denuncia la arrogancia de su rey. La imagen de una vara manejada por Dios contrapone la autoridad divina a las pretensiones del poder imperial.",
+          "referencias": "Is 10:5–15",
+          "fuentes": [
+            "Isaiah"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Isaiah",
+              "localizador": "Is 10:5–15",
+              "acceso": "extracto visible"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R14",
+          "seccion": "Etimología",
+          "texto": "El hebreo ʾaššūr (אַשּׁוּר) corresponde al acadio Aššur, nombre de la ciudad y de su divinidad tutelar. La expresión māt Aššur, «tierra de Asur», designó el territorio sometido a sus gobernantes. De la forma griega del nombre procede la denominación Asiria.",
+          "referencias": "Gn 2:14; 10:11",
+          "fuentes": [
+            "Howard",
+            "BDBA"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Howard",
+              "localizador": "Abstract; nombre y región",
+              "acceso": "resumen editorial consultado"
+            },
+            {
+              "fuente": "BDBA",
+              "localizador": "אַשּׁוּר; propuestas lingüísticas",
+              "acceso": "entrada BDB reproducida, líneas 15–19"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/asiria-R15",
+          "seccion": "Etimología",
+          "texto": "Se ha propuesto relacionar el nombre con la raíz semítica ʾ-š-r, asociada en hebreo a ideas de rectitud o prosperidad, interpretación recogida en la ficha onomástica de Asur. El significado originario del nombre mesopotámico es incierto. En Génesis 10:22, Asur designa también a uno de los hijos de Sem.",
+          "referencias": "Gn 10:22",
+          "fuentes": [
+            "BDBA",
+            "OnomA",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDBA",
+              "localizador": "אַשּׁוּר; propuestas lingüísticas",
+              "acceso": "entrada BDB reproducida, líneas 15–19"
+            },
+            {
+              "fuente": "OnomA",
+              "localizador": "Etimología",
+              "acceso": "HTML leído en repositorio"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:22",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Preservar lectura BES Gn 10:11; Gn 25:18: BES omite referencia asiria del MT, registrar cotejo futuro RL-05 sin añadir mención. Gn 10:22 es antropónimo. Revisar marcador Sem como región, no punto seguro de ciudad. No trasladar origen del Estado al tercer milenio. No tratar BDB hipótesis como etimología demostrada.",
+      "palabras": 831,
+      "fecha_aprobacion": "2026-12-14"
+    },
+    {
+      "id_ficha": "lugares/cala",
+      "titulo": "Cala",
+      "propuesta": "RL-03A-RL-03d.1b",
+      "nivel": "amplio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "כָּלַח",
+      "transliteracion": "kālaḥ",
+      "tipo": "asentamiento",
+      "certeza_identidad": "confirmada",
+      "certeza_ubicacion": "confirmada",
+      "precision_geometrica_provisional": "yacimiento",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Antigua ciudad asiria identificada con Kalḫu, actualmente Nimrud, uno de los principales centros políticos y religiosos del Imperio neoasirio. Según la BES 2026, forma parte de las ciudades construidas por Nimrod en Asiria (Gn 10:11–12)."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Génesis 10:11 menciona Cala junto a Nínive. El versículo siguiente sitúa Resen entre ambas ciudades. El pasaje relaciona estos asentamientos con la expansión del reino de Nimrod desde la tierra de Sinar."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "Cala corresponde al yacimiento de Nimrud, situado en el actual Irak, unos 35 kilómetros al sur de Nínive, en la ribera oriental del Tigris y cerca de la confluencia con el Gran Zab. Su posición facilitaba el acceso al agua y a las tierras cultivables de la región."
+          ]
+        },
+        {
+          "titulo": "Historia y arqueología",
+          "parrafos": [
+            "El lugar estuvo habitado mucho antes de convertirse en capital asiria. Las fuentes del segundo milenio a. C. contienen formas antiguas de su nombre, como Kawalḫum y Kawilḫum. En el siglo IX a. C., Asurnasirpal II (883–859 a. C.) trasladó a Cala la sede regia y emprendió un amplio programa de reconstrucción urbana.",
+            "Entre los edificios levantados bajo Asurnasirpal II destaca el Palacio del Noroeste, cuyas estancias estaban ornamentadas con relieves de piedra. En ellos se representaron ceremonias, campañas militares y figuras protectoras. Una inscripción conmemorativa del rey, conocida como Estela del Banquete, recuerda la celebración organizada con motivo de la inauguración de su palacio en 879 a. C.",
+            "La capital contaba con santuarios, jardines y espacios de administración. Para abastecer de agua los cultivos y jardines, Asurnasirpal II hizo construir un canal que conducía agua desde el Gran Zab. Salmanasar III añadió un importante complejo destinado a funciones militares y de almacenamiento, conocido actualmente como Fuerte de Salmanasar.",
+            "Los hallazgos de Cala incluyen esculturas monumentales, marfiles trabajados, recipientes metálicos y documentos cuneiformes. Las tumbas de mujeres de la familia real, descubiertas bajo el Palacio del Noroeste, contenían joyas y otros objetos de gran riqueza. Parte de la producción artesanal refleja los contactos de Asiria con Siria y Fenicia.",
+            "A finales del siglo VIII a. C. Cala perdió su condición de capital en favor de Dur-Sharrukin y, posteriormente, Nínive. Continuó siendo un centro importante hasta la caída del imperio. Los vestigios arqueológicos documentan ataques en 614 y 612 a. C. y una ocupación posterior de menor entidad. En el siglo XIX, las excavaciones de Austen Henry Layard contribuyeron al conocimiento moderno de sus palacios y esculturas."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "El nombre hebreo kālaḥ (כָּלַח) corresponde al antiguo topónimo mesopotámico Kalḫu. En los textos cuneiformes se registran diversas formas, entre ellas Kalḫa y Kalḫi, además de las denominaciones más antiguas Kawalḫum y Kawilḫum. El significado original del nombre no está establecido. Nimrud es la denominación posterior del yacimiento, relacionada con el nombre de Nimrod."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 10:11",
+          "Gn 10:12"
+        ],
+        "apoyo": [
+          "Gn 10:8–12"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Cala"
+          }
+        ],
+        "estado_html": {
+          "anterior": null,
+          "siguiente": null
+        },
+        "accion": "reubicar_despues_geografia",
+        "asociaciones_indice": [
+          {
+            "mapa": "cam",
+            "escena": "10",
+            "rotulo": "Cala",
+            "index": 17
+          }
+        ],
+        "icono_indice": true,
+        "posicion": "despues_ubicacion_e_identificacion"
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/asiria",
+        "lugares/ninive",
+        "lugares/resen",
+        "lugares/hidekel",
+        "onomastico/nimrod"
+      ],
+      "relaciones_no_resueltas": [],
+      "bibliografia": [
+        "BES",
+        "Dalley",
+        "NET",
+        "King",
+        "Radner",
+        "Palace",
+        "Stele",
+        "Ivories",
+        "Late",
+        "LexKalhu"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/cala-R1",
+          "seccion": "Introducción",
+          "texto": "Antigua ciudad asiria identificada con Kalḫu, actualmente Nimrud, uno de los principales centros políticos y religiosos del Imperio neoasirio. Según la BES 2026, forma parte de las ciudades construidas por Nimrod en Asiria (Gn 10:11–12).",
+          "referencias": "Gn 10:11–12",
+          "fuentes": [
+            "BES",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:11–12",
+              "acceso": "texto cotejado en repositorio"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Génesis 10:11 menciona Cala junto a Nínive. El versículo siguiente sitúa Resen entre ambas ciudades. El pasaje relaciona estos asentamientos con la expansión del reino de Nimrod desde la tierra de Sinar.",
+          "referencias": "Gn 10:10–12",
+          "fuentes": [
+            "BES",
+            "NET"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 10:10–12",
+              "acceso": "texto cotejado en repositorio"
+            },
+            {
+              "fuente": "NET",
+              "localizador": "Gn 10:11, nota 1",
+              "acceso": "nota consultada; descartar error geográfico en nota sobre Cala"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R3",
+          "seccion": "Ubicación e identificación",
+          "texto": "Cala corresponde al yacimiento de Nimrud, situado en el actual Irak, unos 35 kilómetros al sur de Nínive, en la ribera oriental del Tigris y cerca de la confluencia con el Gran Zab. Su posición facilitaba el acceso al agua y a las tierras cultivables de la región.",
+          "referencias": "contexto geográfico",
+          "fuentes": [
+            "Dalley",
+            "King"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            },
+            {
+              "fuente": "King",
+              "localizador": "reconstrucción; canal; jardines",
+              "acceso": "extracto indexado consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R4",
+          "seccion": "Historia y arqueología",
+          "texto": "El lugar estuvo habitado mucho antes de convertirse en capital asiria. Las fuentes del segundo milenio a. C. contienen formas antiguas de su nombre, como Kawalḫum y Kawilḫum. En el siglo IX a. C., Asurnasirpal II (883–859 a. C.) trasladó a Cala la sede regia y emprendió un amplio programa de reconstrucción urbana.",
+          "referencias": "contexto histórico",
+          "fuentes": [
+            "Radner",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Radner",
+              "localizador": "ocupación anterior y formas Kawalhum/Kawilhum",
+              "acceso": "extracto indexado; apertura directa fallida"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R5",
+          "seccion": "Historia y arqueología",
+          "texto": "Entre los edificios levantados bajo Asurnasirpal II destaca el Palacio del Noroeste, cuyas estancias estaban ornamentadas con relieves de piedra. En ellos se representaron ceremonias, campañas militares y figuras protectoras. Una inscripción conmemorativa del rey, conocida como Estela del Banquete, recuerda la celebración organizada con motivo de la inauguración de su palacio en 879 a. C.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Palace",
+            "Stele"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Palace",
+              "localizador": "relieves; tumbas de mujeres reales",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Stele",
+              "localizador": "estela del banquete; 879 a. C.",
+              "acceso": "extracto indexado consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R6",
+          "seccion": "Historia y arqueología",
+          "texto": "La capital contaba con santuarios, jardines y espacios de administración. Para abastecer de agua los cultivos y jardines, Asurnasirpal II hizo construir un canal que conducía agua desde el Gran Zab. Salmanasar III añadió un importante complejo destinado a funciones militares y de almacenamiento, conocido actualmente como Fuerte de Salmanasar.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "King",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "King",
+              "localizador": "reconstrucción; canal; jardines",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R7",
+          "seccion": "Historia y arqueología",
+          "texto": "Los hallazgos de Cala incluyen esculturas monumentales, marfiles trabajados, recipientes metálicos y documentos cuneiformes. Las tumbas de mujeres de la familia real, descubiertas bajo el Palacio del Noroeste, contenían joyas y otros objetos de gran riqueza. Parte de la producción artesanal refleja los contactos de Asiria con Siria y Fenicia.",
+          "referencias": "contexto arqueológico",
+          "fuentes": [
+            "Palace",
+            "Ivories",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Palace",
+              "localizador": "relieves; tumbas de mujeres reales",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Ivories",
+              "localizador": "marfiles, metalurgia y excavaciones",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R8",
+          "seccion": "Historia y arqueología",
+          "texto": "A finales del siglo VIII a. C. Cala perdió su condición de capital en favor de Dur-Sharrukin y, posteriormente, Nínive. Continuó siendo un centro importante hasta la caída del imperio. Los vestigios arqueológicos documentan ataques en 614 y 612 a. C. y una ocupación posterior de menor entidad. En el siglo XIX, las excavaciones de Austen Henry Layard contribuyeron al conocimiento moderno de sus palacios y esculturas.",
+          "referencias": "contexto histórico y arqueológico",
+          "fuentes": [
+            "Late",
+            "Ivories",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Late",
+              "localizador": "614 y 612; ocupación helenística",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Ivories",
+              "localizador": "marfiles, metalurgia y excavaciones",
+              "acceso": "extracto indexado consultado"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/cala-R9",
+          "seccion": "Etimología",
+          "texto": "El nombre hebreo kālaḥ (כָּלַח) corresponde al antiguo topónimo mesopotámico Kalḫu. En los textos cuneiformes se registran diversas formas, entre ellas Kalḫa y Kalḫi, además de las denominaciones más antiguas Kawalḫum y Kawilḫum. El significado original del nombre no está establecido. Nimrud es la denominación posterior del yacimiento, relacionada con el nombre de Nimrod.",
+          "referencias": "Gn 10:11–12",
+          "fuentes": [
+            "LexKalhu",
+            "Radner",
+            "Dalley"
+          ],
+          "localizadores": [
+            {
+              "fuente": "LexKalhu",
+              "localizador": "formas Kalhu, Kalha, Kalah",
+              "acceso": "extracto lexicográfico indexado"
+            },
+            {
+              "fuente": "Radner",
+              "localizador": "ocupación anterior y formas Kawalhum/Kawilhum",
+              "acceso": "extracto indexado; apertura directa fallida"
+            },
+            {
+              "fuente": "Dalley",
+              "localizador": "Extract",
+              "acceso": "extracto editorial consultado"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "No atribuir al nombre moderno valor probatorio de fundador. No resolver referente de gran ciudad Gn 10:12. Conservar mapa y denominación Cala.",
+      "palabras": 445,
+      "fecha_aprobacion": "2026-12-14"
+    },
+    {
+      "id_ficha": "lugares/ciudad-de-nacor",
+      "titulo": "Ciudad de Nacor",
+      "propuesta": "RL-03A-RL-03d.1c",
+      "nivel": "intermedio",
+      "estado_academico": "aprobada",
+      "estado_redaccion": "aprobada",
+      "forma_original": "עִיר נָחוֹר",
+      "transliteracion": "ʿīr nāḥōr",
+      "tipo": "asentamiento",
+      "certeza_identidad": "discutida",
+      "certeza_ubicacion": "regional probable; emplazamiento desconocido",
+      "precision_geometrica_provisional": "sin punto principal",
+      "secciones": [
+        {
+          "titulo": "Introducción",
+          "parrafos": [
+            "Localidad de la Alta Mesopotamia a la que se dirigió el siervo de Abraham para buscar esposa para Isaac (Gn 24:10). Su nombre la vincula con Nacor, hermano de Abraham."
+          ]
+        },
+        {
+          "titulo": "Hechos bíblicos",
+          "parrafos": [
+            "Abraham encargó a su siervo que buscara una mujer para Isaac entre sus parientes. Este partió con diez camellos y regalos hacia Mesopotamia, a la ciudad de Nacor. Al llegar, hizo descansar a los camellos junto a un pozo situado fuera de la ciudad, donde las mujeres acudían a sacar agua.",
+            "El siervo pidió a Dios una señal para reconocer a la mujer destinada a Isaac. Rebeca le dio de beber y se ofreció a sacar agua para sus camellos. Era hija de Betuel y nieta de Nacor y Milca. El encuentro condujo al siervo a la casa de la familia, donde expuso el propósito de su viaje.",
+            "Tras el consentimiento de la familia y de la propia Rebeca, esta partió acompañada de su nodriza y sus siervas para encontrarse con Isaac, quien la tomó por esposa (Gn 24:50–67)."
+          ]
+        },
+        {
+          "titulo": "Ubicación e identificación",
+          "parrafos": [
+            "El texto sitúa la localidad en Aram-Naharaim, región denominada Mesopotamia en la BES. Una interpretación la identifica con Harán, en el actual sureste de Turquía, debido a la relación de la familia de Rebeca y Labán con dicha ciudad. Génesis 27:43 y 29:4–5 sitúan a Labán en Harán, aunque el capítulo 24 no menciona expresamente este nombre (Jericke).",
+            "Otra propuesta relaciona la ciudad de Nacor con Naḫur, mencionada en documentos paleoasirios, paleobabilónicos y medioasirios del segundo milenio a. C., entre ellos los textos de Mari. Se ha situado esta localidad en la región de los afluentes occidentales del Jabur, al este de Harán (Na’aman, 2019). El emplazamiento exacto de la ciudad bíblica es incierto."
+          ]
+        },
+        {
+          "titulo": "Etimología",
+          "parrafos": [
+            "La expresión hebrea ʿīr nāḥōr (עִיר נָחוֹר) significa «ciudad de Nacor». Puede designar una localidad llamada Nacor o la ciudad asociada a la familia de este personaje. El término ʿīr significa «ciudad».",
+            "Para el antropónimo nāḥōr se ha propuesto una relación con la raíz hebrea n-ḥ-r, vinculada al resoplido o ronquido (Strong, 1890). Brown et al. (1906) consideran oscura esa conexión. Esta explicación, recogida también en el Onomástico, se refiere al nombre personal; la semejanza con el topónimo cuneiforme Naḫur permite plantear otra posibilidad de origen para la denominación de la localidad."
+          ]
+        }
+      ],
+      "referencias": {
+        "menciones_BES": [
+          "Gn 24:10"
+        ],
+        "apoyo": [
+          "Gn 11:27–31",
+          "Gn 22:20–23",
+          "Gn 24:1–67",
+          "Gn 27:43",
+          "Gn 29:4–5"
+        ]
+      },
+      "mapas": {
+        "asociaciones": [
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Ciudad de Nacor (?)"
+          }
+        ],
+        "estado_html": {
+          "anterior": "Ubicación",
+          "siguiente": "Etimología"
+        },
+        "posicion": "despues_ubicacion_e_identificacion",
+        "accion": "conservar_posicion",
+        "asociaciones_indice": [
+          {
+            "mapa": "familia",
+            "escena": "24",
+            "rotulo": "Ciudad de Nacor (?)",
+            "index": 4
+          }
+        ],
+        "icono_indice": true
+      },
+      "variantes": [],
+      "relaciones_candidatas": [
+        "lugares/haran",
+        "lugares/mesopotamia",
+        "lugares/padan-aram",
+        "lugares/ur-de-los-caldeos",
+        "onomastico/nacor-ii",
+        "onomastico/rebeca",
+        "onomastico/betuel"
+      ],
+      "relaciones_no_resueltas": [
+        "Abraham",
+        "Isaac",
+        "Milca",
+        "Labán"
+      ],
+      "bibliografia": [
+        "BES",
+        "JerNah",
+        "Naaman",
+        "NahEnc",
+        "BDBN",
+        "StrongN",
+        "OnomN"
+      ],
+      "matriz_trazabilidad": [
+        {
+          "id": "lugares/ciudad-de-nacor-R1",
+          "seccion": "Introducción",
+          "texto": "Localidad de la Alta Mesopotamia a la que se dirigió el siervo de Abraham para buscar esposa para Isaac (Gn 24:10). Su nombre la vincula con Nacor, hermano de Abraham.",
+          "referencias": "Gn 24:10",
+          "fuentes": [
+            "BES",
+            "JerNah"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:10",
+              "acceso": "texto cotejado en repositorio"
+            },
+            {
+              "fuente": "JerNah",
+              "localizador": "Beschreibung",
+              "acceso": "HTML consultado, líneas 31–35"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R2",
+          "seccion": "Hechos bíblicos",
+          "texto": "Abraham encargó a su siervo que buscara una mujer para Isaac entre sus parientes. Este partió con diez camellos y regalos hacia Mesopotamia, a la ciudad de Nacor. Al llegar, hizo descansar a los camellos junto a un pozo situado fuera de la ciudad, donde las mujeres acudían a sacar agua.",
+          "referencias": "Gn 24:1–11",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:1–11",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R3",
+          "seccion": "Hechos bíblicos",
+          "texto": "El siervo pidió a Dios una señal para reconocer a la mujer destinada a Isaac. Rebeca le dio de beber y se ofreció a sacar agua para sus camellos. Era hija de Betuel y nieta de Nacor y Milca. El encuentro condujo al siervo a la casa de la familia, donde expuso el propósito de su viaje.",
+          "referencias": "Gn 24:12–49; 22:20–23",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:12–49; 22:20–23",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R4",
+          "seccion": "Hechos bíblicos",
+          "texto": "Tras el consentimiento de la familia y de la propia Rebeca, esta partió acompañada de su nodriza y sus siervas para encontrarse con Isaac, quien la tomó por esposa (Gn 24:50–67).",
+          "referencias": "Gn 24:50–67",
+          "fuentes": [
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:50–67",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R5",
+          "seccion": "Ubicación e identificación",
+          "texto": "El texto sitúa la localidad en Aram-Naharaim, región denominada Mesopotamia en la BES. Una interpretación la identifica con Harán, en el actual sureste de Turquía, debido a la relación de la familia de Rebeca y Labán con dicha ciudad. Génesis 27:43 y 29:4–5 sitúan a Labán en Harán, aunque el capítulo 24 no menciona expresamente este nombre (Jericke).",
+          "referencias": "Gn 24:10; 27:43; 29:4–5",
+          "fuentes": [
+            "JerNah",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "JerNah",
+              "localizador": "Beschreibung",
+              "acceso": "HTML consultado, líneas 31–35"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:10; 27:43; 29:4–5",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R6",
+          "seccion": "Ubicación e identificación",
+          "texto": "Otra propuesta relaciona la ciudad de Nacor con Naḫur, mencionada en documentos paleoasirios, paleobabilónicos y medioasirios del segundo milenio a. C., entre ellos los textos de Mari. Se ha situado esta localidad en la región de los afluentes occidentales del Jabur, al este de Harán (Na’aman, 2019). El emplazamiento exacto de la ciudad bíblica es incierto.",
+          "referencias": "Gn 24:10",
+          "fuentes": [
+            "Naaman",
+            "NahEnc",
+            "JerNah"
+          ],
+          "localizadores": [
+            {
+              "fuente": "Naaman",
+              "localizador": "Nahor (Akkadian Naḫur); localización regional; DOI 10.1080/09018328.2019.1600260",
+              "acceso": "extracto indexado; no lectura íntegra"
+            },
+            {
+              "fuente": "NahEnc",
+              "localizador": "ciudad de Gn 24:10; fuentes Mari",
+              "acceso": "extracto indexado"
+            },
+            {
+              "fuente": "JerNah",
+              "localizador": "Beschreibung",
+              "acceso": "HTML consultado, líneas 31–35"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R7",
+          "seccion": "Etimología",
+          "texto": "La expresión hebrea ʿīr nāḥōr (עִיר נָחוֹר) significa «ciudad de Nacor». Puede designar una localidad llamada Nacor o la ciudad asociada a la familia de este personaje. El término ʿīr significa «ciudad».",
+          "referencias": "Gn 24:10",
+          "fuentes": [
+            "BDBN",
+            "JerNah",
+            "BES"
+          ],
+          "localizadores": [
+            {
+              "fuente": "BDBN",
+              "localizador": "נָחוֹר; conexión con raíz oscura",
+              "acceso": "extracto BDB consultado"
+            },
+            {
+              "fuente": "JerNah",
+              "localizador": "Beschreibung",
+              "acceso": "HTML consultado, líneas 31–35"
+            },
+            {
+              "fuente": "BES",
+              "localizador": "Gn 24:10",
+              "acceso": "texto cotejado en repositorio"
+            }
+          ],
+          "decision": "aprobada"
+        },
+        {
+          "id": "lugares/ciudad-de-nacor-R8",
+          "seccion": "Etimología",
+          "texto": "Para el antropónimo nāḥōr se ha propuesto una relación con la raíz hebrea n-ḥ-r, vinculada al resoplido o ronquido (Strong, 1890). Brown et al. (1906) consideran oscura esa conexión. Esta explicación, recogida también en el Onomástico, se refiere al nombre personal; la semejanza con el topónimo cuneiforme Naḫur permite plantear otra posibilidad de origen para la denominación de la localidad.",
+          "referencias": "Gn 24:10; 11:27",
+          "fuentes": [
+            "StrongN",
+            "BDBN",
+            "OnomN",
+            "Naaman"
+          ],
+          "localizadores": [
+            {
+              "fuente": "StrongN",
+              "localizador": "H5152; propuesta de derivación",
+              "acceso": "extracto consultado"
+            },
+            {
+              "fuente": "BDBN",
+              "localizador": "נָחוֹר; conexión con raíz oscura",
+              "acceso": "extracto BDB consultado"
+            },
+            {
+              "fuente": "OnomN",
+              "localizador": "Etimología",
+              "acceso": "HTML consultado"
+            },
+            {
+              "fuente": "Naaman",
+              "localizador": "Nahor (Akkadian Naḫur); localización regional; DOI 10.1080/09018328.2019.1600260",
+              "acceso": "extracto indexado; no lectura íntegra"
+            }
+          ],
+          "decision": "aprobada"
+        }
+      ],
+      "reservas": "Conservar ficha independiente, no fijar Harán o Naḫur como identidad; mapa contextual y retirar punto hipotético en RL-04 si necesario. Mantener enlaces Rebeca, Betuel, Nacor, Harán y Mesopotamia. No asumir identidad de Naḫur por nombre personal.",
+      "palabras": 375,
+      "fecha_aprobacion": "2026-12-14"
+    }
+  ],
+  "control": {
+    "fichas": 3,
+    "ids_unicos": 3,
+    "unidades": 32,
+    "ids_unidades_unicos": 32,
+    "fuentes_resueltas": true,
+    "matriz_sincronizada": true,
+    "menciones_intactas": true,
+    "menciones_presentes": true,
+    "academicas_preservadas": true,
+    "mapas_intactos": true,
+    "orden_correcto": true,
+    "etimologias": true,
+    "previo_cerrado": true,
+    "publicacion": false,
+    "aprobadas": 3
+  },
+  "siguiente": "RL-03A-RL-03d.2",
+  "siguiente_fichas": [
+    "Harán",
+    "Mesopotamia",
+    "Nínive"
+  ],
+  "limites": "Matriz por párrafo; Howard, Podany, Fales y Dalley resumen/extracto editorial; Na’aman extracto indexado; Radner apertura directa fallida, extracto disponible. Se cotejó error de fecha de caída de Asur en ensayo Met con crónica ABC 3. No CI ni publicación; relaciones y cartografía pendientes.",
+  "publicacion": false,
+  "cierre": {
+    "fecha": "2026-12-14",
+    "siguiente": "RL-03A-RL-03d.2",
+    "publicacion": false
+  }
+}
