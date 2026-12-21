@@ -1,6 +1,6 @@
 # RL-05 · Beerseba, Gaza, Gerar y los pozos de Isaac
 
-20 de diciembre de 2026 · Lote 20. Se cotejaron 32 unidades del [expediente RL-03h.1](../rl03h1-propuestas-integrales.json), ocho exclusivas y veinticuatro mixtas. Las [diez propuestas](rl05-20-propuestas.json) quedan pendientes de aprobación.
+20 de diciembre de 2026 · Lote 20. Se cotejaron 32 unidades del [expediente RL-03h.1](../rl03h1-propuestas-integrales.json), ocho exclusivas y veinticuatro mixtas. Las [diez propuestas](rl05-20-propuestas.json) fueron aprobadas el 20 de diciembre de 2026 e integradas el día 21.
 
 Se cotejó BES 2026 en [Gn 10, 20 y 21](../../../data/genesis_1_24_bes.json) y [Gn 26, 28, 36 y 46](../../../data/genesis_25_50_bes.json). Se conservan los localizadores léxicos y las redacciones de Gaza R3 y Rehobot R3 del [candidato](candidato-aprobado.json). Los enlaces remiten a pasajes, fichas, resúmenes o extractos consultados. Las hipótesis de identificación no modifican el mapa.
 
@@ -71,7 +71,7 @@ Se cotejó BES 2026 en [Gn 10, 20 y 21](../../../data/genesis_1_24_bes.json) y [
 | R3 | [NETBible](https://classic.net.bible.org/dictionary.php?word=Sitnah) atribuye a Palmer el eco toponímico y transcribe Shutnet er Rucheibeh. No se consultó el original de 1871. Se conserva el carácter hipotético. |
 | R4 | Gn 26:21 y la entrada léxica H7856 vinculan el segundo conflicto con la hostilidad. |
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.20a · BeerCrit
 
