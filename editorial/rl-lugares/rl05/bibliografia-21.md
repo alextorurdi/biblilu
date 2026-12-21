@@ -1,6 +1,6 @@
 # RL-05 · Del Neguev al Sinaí
 
-21 de diciembre de 2026 · [Expediente RL-03h.2](../rl03h2-propuestas-integrales.json). Las últimas 29 unidades comprenden 16 exclusivas y 13 mixtas. Seis tenían cotejo de pasajes previo. Se conserva la versión aprobada de En-Mispat R3. Las [seis propuestas](rl05-21-propuestas.json) quedan fuera del candidato hasta su aprobación.
+21 de diciembre de 2026 · [Expediente RL-03h.2](../rl03h2-propuestas-integrales.json). Las últimas 29 unidades comprenden 16 exclusivas y 13 mixtas. Seis tenían cotejo de pasajes previo. Se conserva la versión aprobada de En-Mispat R3. Las [seis propuestas](rl05-21-propuestas.json) se aprobaron e integraron el 21 de diciembre de 2026.
 
 Se contrastaron los pasajes de [BES 2026](../../../data/genesis_1_24_bes.json) y los controles anteriores de pasajes posteriores. Para Cohen se consultó el índice de la parte 1. Para las monografías y los artículos se usaron las secciones, los resúmenes o los extractos indicados. El enlace anterior de ElParan no se pudo abrir.
 
@@ -48,7 +48,7 @@ Se contrastaron los pasajes de [BES 2026](../../../data/genesis_1_24_bes.json) y
 - [UNESCO](https://whc.unesco.org/en/list/1107/) · UNESCO. Incense Route – Desert Cities in the Negev.
 - [Ficha de Road en la Universidad de Haifa](https://cris.haifa.ac.il/en/publications/think-outside-the-road-negev-connectivity-beyond-the-nabatean-inc/)
 
-## Propuestas pendientes
+## Propuestas aprobadas
 
 ### RL-05.21a · fuentes.ElParan
 
