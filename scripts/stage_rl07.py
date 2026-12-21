@@ -77,7 +77,7 @@ def main():
         require(not bad,('Diferencias',len(bad),bad[:10]))
         original={s.decode() for s in entries.split(b'\0') if s}
         require({p.relative_to(w).as_posix() for d in ['docs','data'] for p in (w/d).rglob('*') if p.is_file()}==original|set(expected),'Rutas')
-        baseline={row.split('\t',1)[1]:row.split()[2] for row in git('ls-tree','-r',base,'docs','data').decode().splitlines()}
+        baseline={row.split('\t',1)[1]:row.split()[2] for row in git('ls-tree','-r','-z',base,'docs','data').decode().rstrip('\0').split('\0')}
         require(all(blob(w/k)==sha for k,sha in baseline.items() if k not in expected),'Cambio fuera de alcance')
         verify(w,expected)
         print('RL-07 OK',len(expected),'archivos reproducidos. Sin publicación.')
