@@ -1,0 +1,40 @@
+name: RL-06d · Lugares y atlas
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl06d-control.yml'
+      - 'editorial/rl-lugares/rl06/**'
+      - 'docs/apendices/mapas/index.html'
+      - 'docs/apendices/lugares/**'
+permissions:
+  contents: read
+jobs:
+  revision:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproducir fichas y comprobar notas
+        run: |
+          node editorial/rl-lugares/rl06/integrar.mjs
+          node editorial/rl-lugares/rl06/escenas.mjs
+          node editorial/rl-lugares/rl06/generar.mjs
+          git diff --exit-code
+      - name: Preparar Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/rl" --no-audit --no-fund playwright@1.55.1
+          "$RUNNER_TEMP/rl/node_modules/.bin/playwright" install chromium --only-shell
+      - name: Recorrer atlas, fichas, búsquedas y nota 70
+        run: NODE_PATH="$RUNNER_TEMP/rl/node_modules" node editorial/rl-lugares/rl06/navegador.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RL06d-capturas
+          path: '*.jpg'
+          retention-days: 7

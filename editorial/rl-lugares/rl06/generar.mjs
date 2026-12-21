@@ -52,7 +52,7 @@ function atlas(leer,fichas) {
  }
  if(pares.size)throw Error('Pares incompletos')
  const db={mapas,marcos,bases,lugares,fotos,alias,zarqa,atribucion}
- const html=leer(dir+'plantilla.html').replace(' | Revisión','')
+ const html=leer(dir+'plantilla.html').replace(' | Revisión','').replace('img-src data:',"img-src 'self' data:")
  .replace('<span class="brand">BIBLILU</span>','<a class="brand" style="color:inherit" href="../../index.html">BIBLILU</a>')
  .replace('<span class="stamp">Edición en revisión</span>','<a class="stamp" href="../lugares/index.html">Lugares</a>')
  .replace("scene(n<0?0:n,i);","scene(n<0?0:n,db.alias[i]||i);")
