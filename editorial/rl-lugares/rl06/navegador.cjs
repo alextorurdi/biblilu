@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),assert=require('node:assert/strict')
 ;(async()=>{
- const b=await chromium.launch({headless:true})
+ const b=await chromium.launch({headless:true,channel:process.env.RL_CHROME||undefined})
  try{
  const errors=[]
  for(const width of [390,1440]){
@@ -37,7 +37,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),ass
  console.log(width,JSON.stringify(counts))
  assert.deepEqual(counts,{views:35,labels:174,photos:36,issues:[]})
  await page.click('#prev');await page.waitForFunction(()=>document.querySelector('#index').value==='24')
- await page.click('#reset');await page.click('#plus');assert.notEqual(await page.innerText('#meter'),'100%')
+ await page.click('#plus');assert.notEqual(await page.innerText('#meter'),'100%');await page.click('#reset');assert.equal(await page.innerText('#meter'),'100%')
  await page.click('#find');await page.fill('#query','Hidekel');await page.click('[data-place="lugares/hidekel"]');await check('panel');await shot('tigris')
  await page.click('#primary a');await page.waitForURL('**/lugares/hidekel/index.html');await check('Tigris');await shot('ficha')
  await go('apendices/lugares/index.html')
@@ -46,7 +46,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),ass
  await go('genesis/10/index.html');await page.click('#fnref-70');await page.waitForSelector('#note-dialog[open]');await check('nota');await shot('nota')
  await page.click('#note-dialog a[data-entry="lugares/rehoboot"]');await page.waitForSelector('#entry-dialog[open]');await check('modal')
  for(const slug of Object.keys(JSON.parse(fs.readFileSync('docs/assets/entries.json','utf8'))).filter(k=>k.startsWith('lugares/'))){
- await go('apendices/'+slug+'/index.html');await check(slug)
+ await go('apendices/'+slug+'/index.html');await check(slug); await page.evaluate(async()=>{for(const img of document.querySelectorAll('.place-photo img')){img.loading='eager';await img.decode()}})
  }
  await page.close()
  }

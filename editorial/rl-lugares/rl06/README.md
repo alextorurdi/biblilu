@@ -30,4 +30,12 @@ El atlas de RL-04f ocupa la ruta de Mapas. Contiene 26 mapas, 35 vistas, 174 opc
 
 Ejecutar `node editorial/rl-lugares/rl06/escenas.mjs` y `node editorial/rl-lugares/rl06/generar.mjs` desde la raíz para comprobar la rama. El modo `--escribir` de escenas admite como origen las escenas de RL-06b. El generador de fichas requiere los recursos gráficos ya copiados a la ruta del atlas.
 
-Pendientes para el control integral de RL-06 las pruebas en navegador, la compatibilidad con los procesos de construcción del sitio y la revisión de las relaciones reservadas. La autorización de publicación corresponde a RL-07.
+## RL-06d · Reproducción y regresión en navegador
+
+21 de diciembre de 2026. La política de imágenes de la maqueta admitía solo imágenes incrustadas. Se corrigió el generador y el atlas para admitir también las imágenes del mismo origen. Las pruebas locales en Chrome 159 se completaron a 390 × 844 y 1440 × 960. En ambos tamaños se recorrieron 35 vistas, 174 opciones y 106 fichas sin desbordamiento horizontal de la página. Se decodificaron las 36 fotos, se probó el zoom y se comprobó la navegación desde Hidekel a Tigris, la búsqueda de variantes y la nota 70 con acceso a Rehobot-ir.
+
+La primera prueba automatizada intentó restablecer el zoom cuando ya estaba al 100 %. Se corrigió el orden para ampliar antes de restablecer. El control de GitHub Actions incluye además la decodificación en las páginas individuales y guarda capturas durante siete días.
+
+Gn 10:29 identifica a Havila, hijo de Joctán, y enlaza a onomastico/havila-ii. Gn 10:30 describe los límites territoriales. No se añade desde Mesa o Sefar un enlace geográfico basado en ese nombre personal. Hoba conserva Lebo-Hamat sin crear un destino inexistente.
+
+El candidato sigue en revision-lugares. La publicación y su comprobación externa corresponden a RL-07.
