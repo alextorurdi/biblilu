@@ -34,7 +34,9 @@ El segundo control contrasta el HTML generado con el catálogo y los modelos. Co
 
 Desde la raíz del repositorio con historial completo, ejecutar `node editorial/ron-onomastico/ron02/ron02b.mjs`. El generador reconstruye en memoria el candidato desde 8627e60017729f4d07130ab46cbd0bb4ec377411, sin escribir en docs. Compara los modelos con ron02b-modelos.json y el informe con ron02b.json. Este último incluye la lista individual de pendientes y el detalle de retornos. En esta revisión se ejecutaron las funciones JavaScript en memoria y se comprobó la sintaxis de la aplicación candidata. No se ejecutó el comando de Node en un clon local.
 
-## RON-03a · Propuestas para la revisión individual
+## RON-03a · Decisiones aprobadas para la revisión individual
+
+El 21 de diciembre de 2026 el editor aprobó RON-03a.1, RON-03a.2 y RON-03a.3. Se cierra RON-03a y se abre [RON-03b.1](../ron03/ron03b1.md). La aprobación del método y del lote no supone la aprobación de las nuevas redacciones.
 
 1. **RON-03a.1** Revisar las 322 principales y las tres remisiones por familias narrativas. Evaluar por separado el posible vínculo del nombre con el origen de un pueblo o tribu según RON-00. En las 166 principales señaladas, comprobar la necesidad de identificación inicial (149), relaciones familiares (17) y etimología (83). Los conjuntos se solapan. Evitar duplicar la primera frase del apartado familiar y omitir los apartados sin respaldo.
 2. **RON-03a.2** Contrastar cada afirmación con BES 2026, separar lo expreso de las inferencias y distinguir el juego de palabras narrativo de la etimología documentada. Presentar juntos el texto íntegro propuesto, sus referencias y los cambios de criterio. Reservar la revisión sistemática de fechas y láminas para RON-04.
