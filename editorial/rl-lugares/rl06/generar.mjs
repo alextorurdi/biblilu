@@ -2,6 +2,33 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { salida } from './integrar.mjs'
 
+function cabeceraAtlas(html, indice, css) {
+  // El atlas es autónomo. Incluir solo la cabecera evita que los estilos
+  // generales de diálogos y controles se apliquen también al mapa.
+  const cabecera = indice.match(/<a class="skip"[^]*?<\/header>/)[0]
+  const buscar = html.match(/<button id="find"[^]*?<\/button>/)[0]
+  const reglas = css.match(/(?:\.header(?: nav)?|\.brand(?: span)?|\.skip(?::focus)?)\{[^}]*\}/g)
+  const escritorio = reglas.slice(0,4).concat(reglas.filter(r=>r.startsWith('.skip')))
+  const movil = reglas.slice(-4)
+  if (!movil[0].startsWith('.header{') || !css.includes('@media(max-width:700px){'+movil[0])) throw Error('Revisar cabecera móvil')
+  const estilos = [
+    '.header,.skip{--line:#d9ddd3;color:#242d28;font:16px/1.65 Arial,Helvetica,sans-serif}',
+    '.header a,.skip{color:#242d28;text-decoration:none}',
+    '.header a:hover,.skip:hover{text-decoration:underline;text-underline-offset:5px}',
+    '.header a:focus-visible,.skip:focus-visible{outline:3px solid #9d4e20;outline-offset:5px}',
+    ...escritorio,
+    '@media(max-width:700px){'+movil.join('')+'}',
+    '.atlas-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:16px}',
+    '.atlas-bar .line{gap:12px}.sub{border-left:1px solid var(--line);padding-left:12px;color:var(--mute)}',
+    '#find{display:flex;align-items:center;gap:10px}'
+  ].join('\n')
+  return html.replace('--paper:#f8f6ee','--paper:#f7f5ef')
+    .replace(/header\{background:var\(--deep\)[^]*?(?=\.stamp,\.over)/,s=>s.split('\n').filter(l=>l.startsWith('header .wrap,')).map(l=>l.replace('header .wrap,','')).join('\n')+'\n')
+    .replace('.stamp{display:none}.brand{font-size:19px}','').replace('.stamp{color:#ead3a2}','').replace('header .wrap{padding:9px 0}','')
+    .replace('</style>',estilos+'\n</style>')
+    .replace(/<header>[^]*?<main class="wrap">/,()=>cabecera+'\n<main class="wrap" id="contenido">\n<div class="atlas-bar"><div class="line"><a class="stamp" href="../lugares/index.html">Lugares</a><span class="sub">Atlas de Génesis</span></div>'+buscar+'</div>')
+}
+
 function atlas(leer,fichas) {
  const base='editorial/rl-lugares/cartografia/',dir=base+'rl04f/'
  const json=k=>JSON.parse(leer(k))
@@ -53,8 +80,6 @@ function atlas(leer,fichas) {
  if(pares.size)throw Error('Pares incompletos')
  const db={mapas,marcos,bases,lugares,fotos,alias,zarqa,atribucion}
  const html=leer(dir+'plantilla.html').replace(' | Revisión','').replace('img-src data:',"img-src 'self' data:")
- .replace('<span class="brand">BIBLILU</span>','<a class="brand" style="color:inherit" href="../../index.html">BIBLILU</a>')
- .replace('<span class="stamp">Edición en revisión</span>','<a class="stamp" href="../lugares/index.html">Lugares</a>')
  .replace("scene(n<0?0:n,i);","scene(n<0?0:n,db.alias[i]||i);")
  .replace("if(i!==r.principal)$('primary')","const full=document.createElement('a');full.href='../'+r.id+'/index.html';full.textContent='Abrir ficha completa ↗';$('primary').append(full);if(i!==r.principal)$('primary')")
  .replace(/<details><summary>Ubicación en la ficha.*?<\/details>/,"")
@@ -73,7 +98,6 @@ function generar(leer, fichas) {
   const mod = json('docs/assets/entries.json')
   const datos = json('data/entries.json').filter(x=>x.id!=='lugares/tigris')
   const mapas = atlasData.catalogo
-  salida['docs/apendices/mapas/index.html']=atlasData.html
   for(const mapa of mapas) for(const l of mapa.labels) if(l.entries?.includes('lugares/tigris'))
     l.entries = [...new Set(l.entries.map(x=>x==='lugares/tigris'?'lugares/hidekel':x))]
   const dir = 'docs/apendices/lugares/'
@@ -184,6 +208,7 @@ function generar(leer, fichas) {
   const estilos=leer(css)
   salida[css]=estilos.includes('.place-secondary')?estilos:estilos+'\n.place-secondary{display:block;color:var(--muted);font:italic 400 .62em/1.45 Georgia,serif;overflow-wrap:anywhere;margin-top:.18em}\n.entry-row.lugares .place-secondary{display:inline-block;margin:0 0 0 .45em;font-size:.86em}\n.entry-row.lugares strong,.entry-body.lugares,.place-sources a{overflow-wrap:anywhere}\n.place-sources{margin:1.75rem 0;border-block:1px solid var(--line);padding:.9rem 0;font-size:.92em}\n.place-sources summary{cursor:pointer;font-weight:600}\n.place-sources li+li{margin-top:.6em}\n'
   if(!salida[css].includes('.place-photo')) salida[css]+='\n.place-photo{margin:2em auto;max-width:48rem}.place-photo img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}.place-photo figcaption{font-size:.9em;line-height:1.55;margin-top:.65em}.place-photo details{font-size:.88em;color:var(--muted);overflow-wrap:anywhere;margin-top:.4em}.place-photo summary{cursor:pointer}\n'
+  salida['docs/apendices/mapas/index.html']=cabeceraAtlas(atlasData.html,salida[dir+'index.html'],salida[css])
   return salida
 }
 

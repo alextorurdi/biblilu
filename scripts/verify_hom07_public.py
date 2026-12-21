@@ -40,6 +40,8 @@ if not args.preflight and rum.get('release_ready') is True:
     source=hom.tree(rl['revision'],'docs') | hom.tree(rl['revision'],'data')
     assert all(source[p][1]==h for p,h in rl['objetos'].items())
     assert len(rl['objetos'])==184
+    from stage_rl07 import con_cabecera
+    rl['objetos']=con_cabecera(rl['objetos'])
     current=hom.tree(rl['base'],'docs')
     def rum_digest(path):
         return hashlib.sha256(hom.git('show',rl['base']+':'+path)).hexdigest()
@@ -67,7 +69,7 @@ if not args.preflight and rum.get('release_ready') is True:
         else:assert hom.blob(R/path)==hom.tree(rl['base'],path)[path][1],path
     paths={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in actual if p!='docs/.nojekyll'}
     print('RL SUCCESSOR OK',len(delta),len(paths),flush=True)
-    sentinels=sorted(set(paths)&{p.removeprefix('docs/') for p in m['modificados']+m['nuevos']})
+    sentinels=sorted({'apendices/mapas/index.html'} | set(paths)&{p.removeprefix('docs/') for p in m['modificados']+m['nuevos']})
     print('HOM SUCCESSOR REGRESSION OK',len(expected)-len(changed),'unchanged files; authorized RUM delta',len(changed),len(added),flush=True)
 else:
     m,_,expected=hom.load()

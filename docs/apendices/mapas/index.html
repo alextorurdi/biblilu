@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>BIBLILU · Atlas de Génesis</title>
 <style>
-:root{--ink:#193f3c;--mute:#536966;--deep:#113e39;--paper:#f8f6ee;--ivory:#fffef9;--line:#d5d9c9;--rust:#90421f;--sea:#235767;--light:#e9efe6;--serif:Georgia,"Times New Roman",serif}
+:root{--ink:#193f3c;--mute:#536966;--deep:#113e39;--paper:#f7f5ef;--ivory:#fffef9;--line:#d5d9c9;--rust:#90421f;--sea:#235767;--light:#e9efe6;--serif:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,sans-serif}
 body:has(dialog[open]){overflow:hidden}
@@ -27,18 +27,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,su
 input[type=checkbox]{accent-color:var(--ink);width:18px;height:18px;margin:0}
 select,input[type=search]{width:100%;font-size:16px}
 .wrap{width:min(1240px,94%);margin:auto}
-header{background:var(--deep);color:#fffdf1}
-header .wrap,.line,.tools,.pager,.title,.legend,.mode,.refs,#views,.switch,.cross,.cap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-header .wrap,.title,.tools,.cap{justify-content:space-between}
-header .wrap{padding:13px 0}
-.brand{font-family:var(--serif);font-size:22px;letter-spacing:.18em}
-header .line{gap:16px}
-.sub{border-left:1px solid #75908a;padding-left:16px;color:#ebead3}
-#find{color:#fffef3;background:transparent;border-color:#789791;display:flex;align-items:center;gap:10px}
-#find:hover{background:#28544e}
+.line,.tools,.pager,.title,.legend,.mode,.refs,#views,.switch,.cross,.cap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.title,.tools,.cap{justify-content:space-between}
 .stamp,.over{font-size:12px;line-height:1.4;text-transform:uppercase;letter-spacing:.13em;font-weight:700}
 .over{color:var(--rust)}
-.stamp{color:#ead3a2}
+
 main.wrap{padding:26px 0 16px}
 .title{align-items:flex-end;margin-bottom:21px;gap:15px}
 #intro{max-width:680px;flex:1}
@@ -119,13 +112,28 @@ details p{font:17px/1.45 var(--serif);padding:12px 12px 12px 16px;border-left:3p
 .pin{position:absolute;border-radius:50%;border:2px solid white;background:var(--deep);box-shadow:0 0 0 2px var(--deep);width:14px;height:14px;transform:translate(-50%,-50%)}
 .pin.candidato{background:#fffaf0;color:var(--rust);font-weight:bold;text-align:center;font-size:16px;line-height:20px;box-shadow:none;width:24px;height:24px;border:2px dashed var(--rust)}
 @media(max-width:980px){.title{display:block}.pager{margin-top:16px}.layout{gap:15px}.tools{gap:9px}.legend{gap:10px 12px}.sub{display:none}}
-@media(max-width:775px){.layout{grid-template-columns:100%}.wrap{width:min(94%,650px)}main.wrap{padding-top:18px}.title{margin-bottom:12px}.pager select{font-size:14px}.tools:has(#views strong){gap:10px}.pager{width:100%}.stamp{display:none}.brand{font-size:19px}.tools{padding:8px 10px}.mark{padding:3px 6px}.orient{font-size:13px}#read{padding:14px}.foot{padding-top:7px}.legend{font-size:13px;padding:10px}.tools button{padding:7px 9px}.tools .scale{width:36px}#frameHint{padding:0 10px 10px}.cap{padding:8px 13px}#noteText{font-size:18px}}
-@media(max-width:510px){#result{grid-template-columns:1fr}#find{padding:8px}header .wrap{padding:9px 0}.cross{gap:6px}.cross .over{width:100%}.tools{gap:7px}#views strong{font-size:18px}.cap button{padding:7px 10px}.pager{gap:5px}.pager select{padding-inline:7px}#views button{font-size:13px}#inside h2{font-size:29px}}
+@media(max-width:775px){.layout{grid-template-columns:100%}.wrap{width:min(94%,650px)}main.wrap{padding-top:18px}.title{margin-bottom:12px}.pager select{font-size:14px}.tools:has(#views strong){gap:10px}.pager{width:100%}.tools{padding:8px 10px}.mark{padding:3px 6px}.orient{font-size:13px}#read{padding:14px}.foot{padding-top:7px}.legend{font-size:13px;padding:10px}.tools button{padding:7px 9px}.tools .scale{width:36px}#frameHint{padding:0 10px 10px}.cap{padding:8px 13px}#noteText{font-size:18px}}
+@media(max-width:510px){#result{grid-template-columns:1fr}#find{padding:8px}.cross{gap:6px}.cross .over{width:100%}.tools{gap:7px}#views strong{font-size:18px}.cap button{padding:7px 10px}.pager{gap:5px}.pager select{padding-inline:7px}#views button{font-size:13px}#inside h2{font-size:29px}}
+.header,.skip{--line:#d9ddd3;color:#242d28;font:16px/1.65 Arial,Helvetica,sans-serif}
+.header a,.skip{color:#242d28;text-decoration:none}
+.header a:hover,.skip:hover{text-decoration:underline;text-underline-offset:5px}
+.header a:focus-visible,.skip:focus-visible{outline:3px solid #9d4e20;outline-offset:5px}
+.header{max-width:1440px;padding:29px 5%;margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:30px}
+.brand{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;line-height:1.1}
+.brand span{display:block;font-family:Arial,sans-serif;font-size:8px;letter-spacing:2.6px;margin-top:9px}
+.header nav{display:flex;gap:34px;font-size:13px}
+.skip{position:absolute;left:12px;top:-80px;background:white;padding:12px;z-index:10}
+.skip:focus{top:8px}
+@media(max-width:700px){.header{padding:22px 6%;align-items:flex-start;gap:16px}.brand{font-size:23px;letter-spacing:3px}.brand span{font-size:6px;letter-spacing:1.8px}.header nav{gap:12px;font-size:10px;flex-wrap:wrap;justify-content:flex-end;max-width:190px}}
+.atlas-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.atlas-bar .line{gap:12px}.sub{border-left:1px solid var(--line);padding-left:12px;color:var(--mute)}
+#find{display:flex;align-items:center;gap:10px}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="line"><a class="brand" style="color:inherit" href="../../index.html">BIBLILU</a><span class="sub">Atlas de Génesis</span></div><div class="line"><a class="stamp" href="../lugares/index.html">Lugares</a><button id="find" aria-label="Buscar lugar en las 106 fichas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg> Buscar lugar</button></div></div></header>
-<main class="wrap">
+<a class="skip" href="#contenido">Saltar al contenido</a><header class="header"><a class="brand" href="../../index.html">BIBLILU<span>LA BIBLIA ILUSTRADA</span></a><nav aria-label="Principal"><a href="../../index.html#libros">Los libros</a><a href="../../apendices/index.html">Apéndices</a><a href="../../bibliografia/index.html">Bibliografía</a><a href="../../articulos/index.html">Artículos</a></nav></header>
+<main class="wrap" id="contenido">
+<div class="atlas-bar"><div class="line"><a class="stamp" href="../lugares/index.html">Lugares</a><span class="sub">Atlas de Génesis</span></div><button id="find" aria-label="Buscar lugar en las 106 fichas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg> Buscar lugar</button></div>
 <div class="title"><div id="intro"><p id="kicker" class="over"></p><h1 id="title"></h1></div>
 <nav class="pager" aria-label="Mapas de Génesis"><button id="prev" aria-label="Mapa anterior">‹</button><select id="index" aria-label="Elegir mapa"></select><button id="next" aria-label="Mapa siguiente">›</button></nav></div>
 <div class="layout">

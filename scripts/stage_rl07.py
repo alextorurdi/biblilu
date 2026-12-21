@@ -49,9 +49,17 @@ def verify(w,paths):
                 errors.append([path,link])
     print('Enlaces locales',count,'incidencias',len(errors),flush=True)
     require(not errors,errors[:15])
+def con_cabecera(objetos):
+    # Corrección posterior a la publicación. Conservar intacto el inventario RL-07.
+    atlas='docs/apendices/mapas/index.html'
+    cambio=json.loads((ROOT/'editorial/rl-lugares/rl07/cabecera.json').read_text(encoding='utf8'))
+    require(cambio['archivo']==atlas and cambio['anterior']==objetos[atlas],'Origen del atlas')
+    require(git('rev-parse',cambio['base']+':'+atlas).decode().strip()==objetos[atlas],'Base del atlas')
+    return {**objetos,atlas:cambio['nuevo']}
+
 def main():
     m=json.loads((ROOT/'editorial/rl-lugares/rl07/paquete.json').read_text(encoding='utf8'))
-    base=m['base']; expected=m['objetos']
+    base=m['base']; expected=con_cabecera(m['objetos'])
     require(len(expected)==184 and len(m['recursos'])==39,'Inventario')
     with tempfile.TemporaryDirectory(prefix='rl07-') as tmp:
         w=Path(tmp).resolve()
