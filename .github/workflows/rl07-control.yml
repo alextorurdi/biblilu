@@ -1,0 +1,37 @@
+name: RL-07 · Prepublicación de Lugares
+on:
+  push:
+    branches: [revision-lugares]
+    paths:
+      - '.github/workflows/rl07-control.yml'
+      - 'scripts/stage_rl07.py'
+      - 'editorial/rl-lugares/rl07/paquete.json'
+      - 'scripts/build.py'
+      - 'scripts/build_registry.mjs'
+permissions:
+  contents: read
+  pages: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Confirmar origen y revisión de Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git rev-parse origin/main)" = "$(jq -r .base editorial/rl-lugares/rl07/paquete.json)"
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq .source | jq -e '.branch=="main" and .path=="/docs"'
+      - name: Verificar registro y reconstruir desde main
+        if: success() || failure()
+        run: |
+          node scripts/build_registry.mjs --check
+          python scripts/build.py --check
+          git diff --exit-code

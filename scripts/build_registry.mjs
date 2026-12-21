@@ -8,6 +8,11 @@ import {fileURLToPath} from "node:url";
 import {dirname,resolve} from "node:path";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const homPathExists=p=>{try{lstatSync(resolve(ROOT,p));return true;}catch(e){if(e.code==="ENOENT")return false;throw e;}};
+if(homPathExists("editorial/rl-lugares/rl07/paquete.json")){
+  if(![ "", "--check" ].includes(process.argv.slice(2).join(" ")))throw new Error("Uso: build_registry.mjs [--check]");
+  await import("../editorial/rl-lugares/rl06/registro.mjs");
+  process.exit(0);
+}
 if(homPathExists("editorial/rum-medidas/rum06-reconstruction.json")){
   const manifest=resolve(ROOT,"editorial/rum-medidas/rum06-reconstruction.json");
   if(lstatSync(manifest).isSymbolicLink())throw new Error("RUM: manifiesto no puede ser enlace simbólico");

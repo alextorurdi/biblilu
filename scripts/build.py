@@ -1,3 +1,13 @@
+# RL-07. Reconstruir en un directorio temporal, sin modificar la publicación.
+if __name__ == '__main__':
+ import sys
+ from pathlib import Path
+ if (Path(__file__).resolve().parents[1]/'editorial/rl-lugares/rl07/paquete.json').is_file():
+  if sys.argv[1:] not in ([],['--check']):raise SystemExit('Uso: build.py [--check]')
+  from stage_rl07 import main
+  main()
+  raise SystemExit(0)
+
 # Modo aislado de revisión P8: debe ejecutarse antes de inicializar docs/.
 # La ejecución sin argumentos conserva íntegramente el generador histórico.
 if __name__ == '__main__':
