@@ -31,7 +31,14 @@ if not args.preflight and rum.get('release_ready') is True:
     rl_auth=json.loads((rl_dir/'autorizacion.json').read_text())
     rl=json.loads((rl_dir/'paquete.json').read_text())
     assert rl_auth['inventario']==hom.blob(rl_dir/'paquete.json')
-    assert rl_auth['base']==rl['base'] and rl_auth['revision']==rl['revision']
+    assert rl_auth['base']==rl['base']
+    # El acta incorpora el inventario después de congelar el contenido.
+    # Verificar los dos árboles completos y el paquete que consta en el acta.
+    assert hom.git('rev-parse',rl_auth['revision']+':editorial/rl-lugares/rl07/paquete.json').decode().strip()==rl_auth['inventario']
+    for folder in ('docs','data'):
+        assert hom.git('rev-parse',rl_auth['revision']+':'+folder)==hom.git('rev-parse',rl['revision']+':'+folder)
+    source=hom.tree(rl['revision'],'docs') | hom.tree(rl['revision'],'data')
+    assert all(source[p][1]==h for p,h in rl['objetos'].items())
     assert len(rl['objetos'])==184
     current=hom.tree(rl['base'],'docs')
     def rum_digest(path):
