@@ -1,6 +1,6 @@
-# RON-02a · Inventario estructural y decisiones pendientes
+# RON-02a · Inventario estructural y decisiones aprobadas
 
-21 de diciembre de 2026. Cotejo de las 325 páginas del candidato de navegación de RON-01 con las identidades de RON-01g. El análisis se limita a estructura, títulos, posiciones y retornos. La normalización aún no se ha aplicado.
+21 de diciembre de 2026. Cotejo de las 325 páginas del candidato de navegación de RON-01 con las identidades de RON-01g. El análisis se limita a estructura, títulos, posiciones y retornos. La normalización se documenta en RON-02b.
 
 | Control | Resultado |
 |---|---:|
@@ -37,11 +37,11 @@ En las 14 fichas hay 246 coincidencias de destino dentro de la misma ficha. En l
 | Sara | 3 |
 | Zera (hijo de Simeón) | 1 |
 
-## Propuestas
+## Decisiones aprobadas el 21 de diciembre de 2026
 
 1. **RON-02a.1** Adoptar una plantilla de ficha principal, con secciones condicionales, y una de remisión breve. Mantener el orden de RON-00 y el enlace genealógico inmediatamente después de Relaciones familiares. No añadir Historia y contexto cultural ni Simbología. Para las remisiones, conservar el acceso genealógico después de la remisión. Separar las 22 cronologías como metadato interno sin cambiar su visualización hasta RON-04.
 2. **RON-02a.2** Señalar en el índice los nueve colectivos con acceso contextual ya aprobado (Quitim, Dodanim, Ludim, Anamim, Lehabim, Naftuhim, Patrusim, Casluhim y Caftorim). El indicador indica que existe una representación en el árbol, sin afirmar individualidad histórica.
 3. **RON-02a.3** Consolidar los retornos en un bloque de Menciones por ficha, ordenado por capítulo y versículo. Mostrar una sola vez cada destino idéntico, conservar los títulos de escena y separar las referencias de apoyo de las menciones. No alterar la contabilidad HOM. Verificar los destinos antes y después.
 4. **RON-02a.4** Revisar individualmente en RON-03 las 17 principales sin Relaciones familiares y las 83 sin Etimología. Son conjuntos que pueden solaparse. Incorporar información solo si existe respaldo. Integrar Descripción e Identificación en el texto inicial cuando proceda y conservar las fuentes bibliográficas sin crear apartados vacíos.
 
-El archivo ron02a.json registra el detalle por ficha. El control de reproducción se encuentra en ron01/ron01g.mjs. Próxima etapa tras aprobación: RON-02b, preparación de los modelos y primeros lotes.
+El archivo ron02a.json registra el detalle por ficha. El control de reproducción se encuentra en ron01/ron01g.mjs. Las cuatro decisiones se aplican al candidato editorial de RON-02b.
