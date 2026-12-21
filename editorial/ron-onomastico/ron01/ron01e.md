@@ -1,6 +1,6 @@
 # RON-01e · Personas, pueblos, tribus y territorios
 
-21 de diciembre de 2026 · Revisión editorial sin publicación
+21 de diciembre de 2026 · RON-01e cerrada · Sin publicación
 
 ## RON-01d · Cierre y acuerdos
 
@@ -26,17 +26,27 @@ Se recorrieron los enlaces de las 34 escenas de Génesis. 23 literales completos
 | Descendencias | Nueve nombres de Javán y Mizraim en 10:4,13–14 conservan acceso al Onomástico y condición colectiva en el visor. Los filisteos de 10:14 y pueblos de 10:16–18 remiten a Tribus. Asurim, Letusim y Leumim mantienen sus fichas en 25:3. |
 | Bendiciones | En 49:8–9 Judá es el hijo interpelado y en 49:10 el destino es tribal. En 49:13–21 y 49:27 respetar las asignaciones tribales por contexto. No extrapolar a todos los hijos. |
 
-### Incidencia de Timna
+### Antecedentes de Timna
 
 Gn 36:40 menciona una jefatura. P3 pidió recoger la homonimia en la ficha existente. La segunda pasada de P3 advirtió que no debía identificarse automáticamente con las Timna personales. Hay dos fichas personales, ninguna con 36:40 como mención propia, y el visor ya contiene el nodo independiente chief_timna en la lámina 12 y el árbol general. El texto de la escena no enlaza ese literal. Las jefaturas de Aholibama, Cenaz y Temán en 36:41–42 sí tienen destinos personales homónimos. Coré en 36:16 tiene tratamiento específico aprobado. No se propone alterar esas decisiones.
 
-## Propuestas pendientes
+## Decisiones definitivas del editor · 21 de diciembre de 2026
 
-1. **RON-01e.1** Ratificar los 55 cruces y la selección por contexto. Mantener las decisiones de HOM para Israel, Edom, Dan y las bendiciones de Gn 49, preservando los destinos geográficos.
-2. **RON-01e.2** Mantener los sintagmas identificativos completos y la excepción de hijos de Het. Conservar en el Onomástico la función genealógica de los nueve nombres de Gn 10 y de los tres de Gn 25:3, indicando en la redacción el alcance colectivo cuando corresponda.
-3. **RON-01e.3** Enlazar Timna en Gn 36:40 con el nodo de jefatura en la lámina 12. Añadir a las dos fichas personales una nota contextual que remita a la jefatura, sin contarla como aparición personal ni crear una tercera ficha. Conservar los dos títulos. Verificar al integrar el destino profundo, la selección y el retorno a la escena.
-4. **RON-01e.4** Conservar Alva, Jetet, Ela, Pinón, Mibzar, Magdiel e Iram como jefaturas sin altas personales. Facilitar su consulta desde la misma lámina 12, respetando las atribuciones previamente aprobadas para los demás jefes.
+Se aprueban RON-01e.1 y RON-01e.2. Se rechazan RON-01e.3 y RON-01e.4. No quedan propuestas pendientes en RON-01e. Los textos de los puntos 3 y 4 se conservan como antecedentes y quedan excluidos de la implementación.
+
+1. **RON-01e.1** · **Aprobada** — Ratificar los 55 cruces y la selección por contexto. Mantener las decisiones de HOM para Israel, Edom, Dan y las bendiciones de Gn 49, preservando los destinos geográficos.
+2. **RON-01e.2** · **Aprobada** — Mantener los sintagmas identificativos completos y la excepción de hijos de Het. Conservar en el Onomástico la función genealógica de los nueve nombres de Gn 10 y de los tres de Gn 25:3, indicando en la redacción el alcance colectivo cuando corresponda.
+3. **RON-01e.3** · **Rechazada** — Enlazar Timna en Gn 36:40 con el nodo de jefatura en la lámina 12. Añadir a las dos fichas personales una nota contextual que remita a la jefatura, sin contarla como aparición personal ni crear una tercera ficha. Conservar los dos títulos. Verificar al integrar el destino profundo, la selección y el retorno a la escena.
+4. **RON-01e.4** · **Rechazada** — Conservar Alva, Jetet, Ela, Pinón, Mibzar, Magdiel e Iram como jefaturas sin altas personales. Facilitar su consulta desde la misma lámina 12, respetando las atribuciones previamente aprobadas para los demás jefes.
+
+## Control de cierre
+
+Se ratifican los 55 cruces de P3, los 19 enlaces personales compuestos y las nueve apariciones de «hijos de Het» documentadas en la matriz. Se mantienen los criterios aprobados para Gn 10 y 25:3.
+
+Se comprobó Gn 36:40–43 en la revisión `9b11924707fff1c1cc86d39755dcda07a6462c64`. Se preservan los enlaces existentes. No se añaden accesos a la lámina 12 desde esos versículos ni notas sobre la jefatura en las dos fichas personales de Timna. Se conservan «Timna (hija de Seir)» y «Timna (concubina de Elifaz)», sin atribuirles Gn 36:40. El rechazo de RON-01e.4 no autoriza crear fichas personales ni suprimir nodos existentes.
+
+La siguiente fase prevista es RON-01f, dedicada al hebreo, la transliteración y la normalización ortográfica.
 
 ## Reproducción
 
-Ejecutar `node editorial/ron-onomastico/ron01/ron01e.mjs` en la raíz con historial completo. El JSON registra los destinos, referencias y pruebas de recuperación. El script compone los candidatos aprobados de RON-01a a RON-01d sin escribir en docs ni data. RON-01e queda pendiente de decisión editorial.
+Ejecutar `node editorial/ron-onomastico/ron01/ron01e.mjs` en la raíz con historial completo. El JSON registra los destinos, referencias y pruebas de recuperación. El script compone los candidatos aprobados de RON-01a a RON-01d sin escribir en docs ni data.
