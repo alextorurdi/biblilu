@@ -39,3 +39,9 @@ La primera prueba automatizada intentó restablecer el zoom cuando ya estaba al 
 Gn 10:29 identifica a Havila, hijo de Joctán, y enlaza a onomastico/havila-ii. Gn 10:30 describe los límites territoriales. No se añade desde Mesa o Sefar un enlace geográfico basado en ese nombre personal. Hoba conserva Lebo-Hamat sin crear un destino inexistente.
 
 El candidato sigue en revision-lugares. La publicación y su comprobación externa corresponden a RL-07.
+
+### Registro y reproducción
+
+La ejecución [50747699860](https://github.com/alextorurdi/biblilu/actions/runs/50747699860) superó los controles en Chromium. El registro se comprueba después de generar fichas con `node editorial/rl-lugares/rl06/registro.mjs`. La opción `--escribir` actualiza Lugares, conserva los registros de los demás apéndices y recalcula los totales. Tigris se registra en lugares/hidekel. La ruta histórica lugares/tigris redirige y queda fuera del recuento. El registro contiene 102 fichas principales y cuatro remisiones de Lugares.
+
+El generador histórico scripts/build.py escribe un catálogo de ventanas sin los modelos actuales. Para reproducir esta rama se parte del sitio consolidado y se ejecutan los controles de RL-06. La reconstrucción completa desde la versión inicial del sitio queda fuera de esta prueba.

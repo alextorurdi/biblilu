@@ -7,6 +7,7 @@ on:
       - 'editorial/rl-lugares/rl06/**'
       - 'docs/apendices/mapas/index.html'
       - 'docs/apendices/lugares/**'
+      - 'data/registro_maestro.json'
 permissions:
   contents: read
 jobs:
@@ -25,6 +26,7 @@ jobs:
           node editorial/rl-lugares/rl06/integrar.mjs
           node editorial/rl-lugares/rl06/escenas.mjs
           node editorial/rl-lugares/rl06/generar.mjs
+          node editorial/rl-lugares/rl06/registro.mjs
           git diff --exit-code
       - name: Preparar Chromium
         run: |
