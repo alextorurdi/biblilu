@@ -67,6 +67,10 @@ function preparar(leer,catalogo,escenas){
   const partes=original.split(/<h2>(.*?)<\/h2>/s),secciones={'':partes[0]}
   for(let i=1;i<partes.length;i+=2)secciones[partes[i]]=(secciones[partes[i]]||'')+partes[i+1]
   const sacar=k=>{const t=secciones[k]||'';delete secciones[k];return t}
+  // El encabezado heredado presentaba al personaje. La identificación colectiva se revisa en RON-03.
+  const colectivo=x.identificacionPueblo?.trim()||''
+  err(!colectivo||(!x.remision&&x.id.startsWith('onomastico/')),x.id+' identificación colectiva')
+  const identificacion=colectivo?'<p>'+esc(colectivo)+'</p>':''
   let intro=sacar('')+sacar('Descripción')+sacar('Identificación')
   let familia=sacar('Relaciones familiares'),hechos=sacar('Hechos bíblicos'),etim=sacar('Etimología')
   const apoyo=sacar('Referencias'),fuentes=sacar('Fuentes citadas'),otras=sacar('Fichas relacionadas')
@@ -81,7 +85,7 @@ function preparar(leer,catalogo,escenas){
   if(k==='zohar-heteo')intro=intro.replace('Es distinto de Zohar, hijo de Simeón','Es distinto de Zera, hijo de Simeón, llamado Zohar en la RVR1960')
   err(!arbol||familia||x.remision,x.id+' árbol')
   const bloque=(l,t)=>t?'<h2>'+l+'</h2>'+t:''
-  const principal=intro+bloque('Relaciones familiares',familia)+arbol+bloque('Hechos bíblicos',hechos)+bloque('Etimología',etim)+bloque('Referencias',apoyo)+bloque('Bibliografía',fuentes)+bloque('Fichas relacionadas',otras)+ret.relacionados
+  const principal=intro+bloque('Relaciones familiares',familia)+arbol+bloque('Hechos bíblicos',hechos)+bloque('Identificación',identificacion)+bloque('Etimología',etim)+bloque('Referencias',apoyo)+bloque('Bibliografía',fuentes)+bloque('Fichas relacionadas',otras)+ret.relacionados
   const sub='<span class="place-secondary" lang="he-Latn"><em>'+esc(x.transliteracion)+'</em></span>'
   const pagina=sin.replace(rxViejo,'').replace(rxP6,'').replace(rxBody,()=>'<div class="entry-body onomastico" data-ron="1">'+principal+'</div>').replace('</h1>',sub+'</h1>').replace('</article>',()=>ret.html+'</article>')
   const final=new Set(urls(pagina))
@@ -97,7 +101,7 @@ function preparar(leer,catalogo,escenas){
   const m=mod[x.id]
   err(m.title===x.titulo&&JSON.stringify(m.mentions)===JSON.stringify(x.menciones),x.id+' modal')
   m.body=x.cuerpo
-  m.onomastico_modal={subtitulo:x.transliteracion,inicio:plano(intro),familia:plano(familia),hechos:plano(hechos),etimologia:plano(etim),referencias:plano(apoyo),bibliografia:plano(fuentes.replaceAll('</li>','</li> ')),arbol:urls(arbol).map(u=>u.split('#')[1].replaceAll('&amp;','&')),remision:x.remision?x.principal:null}
+  m.onomastico_modal={subtitulo:x.transliteracion,inicio:plano(intro),familia:plano(familia),hechos:plano(hechos),...(colectivo?{identificacion:colectivo}:{}),etimologia:plano(etim),referencias:plano(apoyo),bibliografia:plano(fuentes.replaceAll('</li>','</li> ')),arbol:urls(arbol).map(u=>u.split('#')[1].replaceAll('&amp;','&')),remision:x.remision?x.principal:null}
   const pendientes=[]
   if(!x.remision){
    if(!plano(intro))pendientes.push('identificación inicial')
@@ -138,6 +142,7 @@ function preparar(leer,catalogo,escenas){
    nodos.push(g)
   }
   par('Hechos bíblicos',m.hechos)
+  par('Identificación',m.identificacion)
   par('Etimología',m.etimologia)
   par('Referencias',m.referencias)
   par('Bibliografía',m.bibliografia)
@@ -170,11 +175,16 @@ function controlar(salida,catalogo,modelos){
   const arbol=h.indexOf('<div class="genealogy-person-links">')
   const pre=h.slice(0,arbol).split('<h2>').at(-1)
   const enlaces=[...h.split('<div class="backlinks">').at(-1).split('</div>')[0].matchAll(/#gn-(\d+)-(\d+)"/g)].map(a=>1000*Number(a[1])+Number(a[2]))
-  if(ids.has(x.id)||f.length!==1||!f[0][3].includes('<em>'+m.subtitulo+'</em>')||f[0][3].includes('entry-row-tail')!==!!m.arbol.length||
+  const etiqueta='<h2>Identificación</h2>',pos=h.indexOf(etiqueta)
+  const texto=x.identificacionPueblo?.trim()||''
+  const ordenCorrecto=h.split(etiqueta).length===(texto?2:1)&&(m.identificacion||'')===texto&&
+    (!texto||(!x.remision&&pos>h.indexOf('<h2>Hechos bíblicos</h2>')&&pos>arbol&&
+      (!h.includes('<h2>Etimología</h2>')||pos<h.indexOf('<h2>Etimología</h2>'))))
+  if(!ordenCorrecto||ids.has(x.id)||f.length!==1||!f[0][3].includes('<em>'+m.subtitulo+'</em>')||f[0][3].includes('entry-row-tail')!==!!m.arbol.length||
     !h.includes('<h1>'+x.titulo+'<span')||!h.includes('<em>'+m.subtitulo+'</em>')||
     (arbol>=0)!==!!m.arbol.length||arbol>=0&&!x.remision&&!pre.startsWith('Relaciones familiares</h2>')||
     x.remision&&!h.includes('href="../../../apendices/'+x.principal+'/index.html"')||
-    /<h2>(Simbología|Historia y contexto cultural|Descripción|Identificación|Introducción)<\/h2>/.test(h)||
+    /<h2>(Simbología|Historia y contexto cultural|Descripción|Introducción)<\/h2>/.test(h)||
     !enlaces.length||enlaces.some((n,i)=>i&&n<=enlaces[i-1]))fallos.push(x.id)
   ids.add(x.id)
  }

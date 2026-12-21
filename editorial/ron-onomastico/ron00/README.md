@@ -20,9 +20,21 @@ Se aprueban RON-00.1 a RON-00.10 con las modificaciones del editor incorporadas 
 
 ## Modelo de ficha
 
-Nombre → subtítulo transliterado cuando proceda → identificación inicial sin rótulo → Relaciones familiares → enlaces al árbol y láminas pertinentes → Hechos bíblicos → Etimología → Bibliografía → Menciones.
+Nombre → subtítulo transliterado cuando proceda → presentación inicial sin rótulo → Relaciones familiares → enlaces al árbol y láminas pertinentes → Hechos bíblicos → Identificación (solo pueblos o tribus, cuando proceda) → Etimología → Bibliografía → Menciones.
 
 Los enlaces se ubican al terminar el contenido familiar, antes de cualquier otra sección. Comprobar persona y lámina en cada destino y el retorno a la ficha. Cuando haya varios destinos se mantienen juntos. Evitar secciones vacías y parentescos sin respaldo. Si faltase la sección familiar en una ficha con árbol, revisar la evidencia antes de generarla. Las remisiones mantienen el acceso a la principal sin inventar una biografía. La exclusión de los dos apartados no autoriza a borrar información ajena a ellos.
+
+### Identificación de pueblos y tribus · Solo Onomástico
+
+Directriz del editor del 21 de diciembre de 2026. El apartado **Identificación** se sitúa después de **Hechos bíblicos** y antes de **Etimología**, tanto en la ficha como en el modal. Si falta uno de esos apartados, se respeta el orden relativo de los demás. El acceso al árbol permanece inmediatamente después de **Relaciones familiares**.
+
+- Incluirlo únicamente cuando el nombre pueda vincularse con el origen de un pueblo o de una tribu. La Tabla de las Naciones (Gn 10) es un ejemplo. La mera pertenencia del personaje a un pueblo o su aparición en una genealogía no bastan.
+- Exponer las distintas teorías documentadas sobre qué pueblo o tribu representa el nombre. Atribuir cada propuesta a sus fuentes, explicar brevemente su fundamento y señalar las incertidumbres. Si solo hay una propuesta fundada, no inventar alternativas.
+- Ofrecer una breve descripción del pueblo o tribu. Si cuenta con ficha propia, resumir lo indispensable para entender la relación y remitir a ella. Si carece de ficha, dar contexto suficiente para situarlo sin extenderse en una historia general.
+- Quedan excluidas de este apartado las comparaciones de personajes bíblicos con personajes de fuentes extrabíblicas. La evidencia extrabíblica sobre el pueblo o la tribu puede respaldar su identificación colectiva.
+- La presentación inicial del personaje sigue sin rótulo. Omitir el apartado cuando no proceda. El título antiguo «Identificación» por sí solo no justifica reutilizar el contenido como identificación colectiva.
+
+En RON-03, comprobar para cada ficha si procede el apartado, qué fuentes respaldan las propuestas y si existe una ficha propia del pueblo. En RON-05 cotejar las referencias y remisiones. En RON-06 verificar el orden y la ausencia de encabezados vacíos en ambas vistas.
 
 ## Base verificada
 

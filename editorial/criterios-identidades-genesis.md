@@ -2,6 +2,10 @@
 
 Resoluciones aceptadas para BIBLILU. Estos criterios afectan a la interpretación y a las fichas onomásticas; no autorizan por sí solos a modificar el visor genealógico.
 
+## Identificación en el Onomástico
+
+Para los nombres asociados al origen de pueblos o tribus, aplicar el [protocolo específico del Onomástico](ron-onomastico/ron00/README.md#modelo-de-ficha). El apartado «Identificación» trata las propuestas sobre el pueblo o la tribu. No se usa para resolver homónimos ni para comparar personajes con fuentes extrabíblicas.
+
 ## Homónimos y variantes
 - **Abimelec (Gn 20–21; 26):** mantener una ficha con ambos episodios; no afirmar ni una identidad única ni dos reyes demostrados.
 - **Ficol (Gn 21:22; 26:26):** mantener una ficha con ambas apariciones; la identidad entre generaciones sigue sin poder determinarse.

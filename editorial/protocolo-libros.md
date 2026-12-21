@@ -58,6 +58,10 @@ Recorrer el libro una sola vez para detectar todas las categorías, con referenc
 
 Trabajar por lotes de cada uno de los ocho apéndices existentes. Crear fichas nuevas, actualizar las existentes con nuevas menciones y resolver remisiones según los criterios ya aprobados. Emplear los esquemas propios de cada categoría; incluir referencias bíblicas, relaciones internas, bibliografía y distinción entre hecho textual, interpretación e hipótesis. **Punto de aprobación editorial:** nuevas fichas y modificaciones de fichas antiguas, categoría por categoría.
 
+### P4 · Regla exclusiva del Onomástico
+
+Desde el 21 de diciembre de 2026, reservar **Identificación** para los nombres vinculables al origen de un pueblo o tribu, como en la Tabla de las Naciones. Colocar el apartado entre **Hechos bíblicos** y **Etimología**. Presentar las teorías documentadas sobre la identificación colectiva y una breve descripción del pueblo, más concisa y con remisión cuando tenga ficha propia. Excluir de este apartado las comparaciones de personajes con fuentes extrabíblicas. Mantener el árbol inmediatamente después de **Relaciones familiares**. Véase el [modelo de ficha y sus controles](ron-onomastico/ron00/README.md#modelo-de-ficha).
+
 ## P5 · Recursos documentales y gráficos
 
 1. **Árboles genealógicos:** crear o ampliar láminas necesarias y vincular personas que aparecen en varios árboles.

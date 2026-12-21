@@ -4,9 +4,11 @@
 
 ## RON-02b · Dos plantillas
 
-Las 322 principales conservan el título y muestran la transliteración en cursiva. El texto inicial integra Descripción e Identificación sin encabezado. Los apartados con contenido siguen el orden Relaciones familiares, acceso al árbol, Hechos bíblicos, Etimología, referencias de apoyo, bibliografía y fichas relacionadas cuando existen. Menciones bíblicas cierra la ficha. Las tres remisiones conservan su enlace principal, el árbol y los accesos de lectura sin contabilizar menciones propias.
+Las 322 principales conservan el título y muestran la transliteración en cursiva. El texto inicial conserva sin encabezado la presentación personal heredada. Los apartados con contenido siguen el orden Relaciones familiares, acceso al árbol, Hechos bíblicos, Identificación (solo para el origen de pueblos o tribus), Etimología, referencias de apoyo, bibliografía y fichas relacionadas cuando existen. Menciones bíblicas cierra la ficha. Las tres remisiones conservan su enlace principal, el árbol y los accesos de lectura sin contabilizar menciones propias.
 
 El índice y los modelos modales incluyen las 325 transliteraciones. Se conservan las 22 cronologías visibles hasta RON-04. Hay 254 indicadores de árbol, incluidos los nueve colectivos aprobados. En las 251 principales con árbol el acceso sigue inmediatamente al bloque familiar. En Abram, Sarai y Varona sigue a la remisión. Se mantienen los rechazos RON-01c.3, RON-01e.3 y RON-01e.4. No se incorporan Historia y contexto cultural ni Simbología.
+
+La [directriz de Identificación](../ron00/README.md#modelo-de-ficha) se aplica desde el 21 de diciembre de 2026. En RON-03 se evaluará la pertinencia individual. El generador admite el campo opcional `identificacionPueblo` con el texto revisado en la ficha principal del candidato. La ausencia del campo conserva los modelos de base. La etiqueta de control «identificación inicial» en el inventario histórico se refiere al texto introductorio sin rótulo.
 
 ## RON-02c · Control de la consolidación
 
@@ -34,6 +36,6 @@ Desde la raíz del repositorio con historial completo, ejecutar `node editorial/
 
 ## RON-03a · Propuestas para la revisión individual
 
-1. **RON-03a.1** Revisar las 322 principales y las tres remisiones por familias narrativas. En las 166 principales señaladas, comprobar la necesidad de identificación inicial (149), relaciones familiares (17) y etimología (83). Los conjuntos se solapan. Evitar duplicar la primera frase del apartado familiar y omitir los apartados sin respaldo.
+1. **RON-03a.1** Revisar las 322 principales y las tres remisiones por familias narrativas. Evaluar por separado el posible vínculo del nombre con el origen de un pueblo o tribu según RON-00. En las 166 principales señaladas, comprobar la necesidad de identificación inicial (149), relaciones familiares (17) y etimología (83). Los conjuntos se solapan. Evitar duplicar la primera frase del apartado familiar y omitir los apartados sin respaldo.
 2. **RON-03a.2** Contrastar cada afirmación con BES 2026, separar lo expreso de las inferencias y distinguir el juego de palabras narrativo de la etimología documentada. Presentar juntos el texto íntegro propuesto, sus referencias y los cambios de criterio. Reservar la revisión sistemática de fechas y láminas para RON-04.
 3. **RON-03a.3** Comenzar con Adán, Eva, la remisión Varona, Caín y Abel. El lote reúne 52 menciones del catálogo y 48 enlaces de lectura. Comprobar especialmente el uso de Adán como nombre, la relación entre Eva y Varona, las motivaciones atribuidas a Caín y las hipótesis sobre el nombre de Abel.
