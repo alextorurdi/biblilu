@@ -26,7 +26,16 @@ if not args.preflight and rum.get('release_ready') is True:
     assert a['publicacion_autorizada'] is True and a['authorization_text']==rum['publication_authorization']
     assert a['inventory_sha256']==rum['inventory_sha256'] and a['snapshot']==rum['snapshot']
     hom.compare(hom.tree(rum['base_publica'],'docs'),expected)
-    current=hom.inventory(R/'docs')
+    # Reproducir primero el inventario histórico HOM → RUM desde su base exacta.
+    rl_dir=R/'editorial/rl-lugares/rl07'
+    rl_auth=json.loads((rl_dir/'autorizacion.json').read_text())
+    rl=json.loads((rl_dir/'paquete.json').read_text())
+    assert rl_auth['inventario']==hom.blob(rl_dir/'paquete.json')
+    assert rl_auth['base']==rl['base'] and rl_auth['revision']==rl['revision']
+    assert len(rl['objetos'])==184
+    current=hom.tree(rl['base'],'docs')
+    def rum_digest(path):
+        return hashlib.sha256(hom.git('show',rl['base']+':'+path)).hexdigest()
     changed={k for k in expected if expected[k]!=current.get(k)}
     added=set(current)-set(expected)
     allowed={'docs/'+p for p in ['index.html','apendices/index.html','assets/style.css','assets/entries.json','apendices/medidas/index.html','bibliografia/index.html','apendices/objetos/aretes/index.html','genesis/24/index.html','genesis/27-41/index.html']}
@@ -36,10 +45,21 @@ if not args.preflight and rum.get('release_ready') is True:
     for path,digest in m['metadatos'].items():
         assert hom.tree(m['candidato'],path)[path][1]==digest,path
         if path not in rum['metadata_sha256']:assert hom.blob(R/path)==digest,path
-    for path,digest in rum['metadata_sha256'].items():assert hashlib.sha256((R/path).read_bytes()).hexdigest()==digest,path
-    full={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in current}
+    for path,digest in rum['metadata_sha256'].items():assert rum_digest(path)==digest,path
+    full={p.removeprefix('docs/'):rum_digest(p) for p in current}
     assert hashlib.sha256((json.dumps(full,sort_keys=True,indent=2)+'\n').encode()).hexdigest()==rum['inventory_sha256']
-    paths={p:h for p,h in full.items() if 'docs/'+p in expected and 'docs/'+p not in changed and p!='.nojekyll'}
+    # Verificar todos los archivos de la edición sucesora, sin excluir los modificados.
+    actual=hom.inventory(R/'docs')
+    delta={p:v[1] for p,v in actual.items() if current.get(p)!=v}
+    assert set(current)<=set(actual)
+    assert delta=={p:h for p,h in rl['objetos'].items() if p.startswith('docs/')}
+    assert len(delta)==182 and len(actual)==1043
+    assert {p for p in rl['objetos'] if p.startswith('data/')}=={'data/entries.json','data/registro_maestro.json'}
+    for path in rum['metadata_sha256']:
+        if path in rl['objetos']:assert hom.blob(R/path)==rl['objetos'][path],path
+        else:assert hom.blob(R/path)==hom.tree(rl['base'],path)[path][1],path
+    paths={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in actual if p!='docs/.nojekyll'}
+    print('RL SUCCESSOR OK',len(delta),len(paths),flush=True)
     sentinels=sorted(set(paths)&{p.removeprefix('docs/') for p in m['modificados']+m['nuevos']})
     print('HOM SUCCESSOR REGRESSION OK',len(expected)-len(changed),'unchanged files; authorized RUM delta',len(changed),len(added),flush=True)
 else:
@@ -106,6 +126,9 @@ with sync_playwright() as pw:
                     im.scroll_into_view_if_needed();im.evaluate('(i)=>i.decode()')
             if p.startswith('genesis/') and p!='genesis/index.html':
                 n=217 if '/37/' in p else 238
+                if (R/'editorial/rl-lugares/rl07/autorizacion.json').exists():
+                    notes=json.loads((R/'editorial/rl-lugares/rl05/notas.json').read_text())
+                    n=next(x['despues'] for x in notes['equivalencias'] if x['antes']==n)
                 page.locator(f'a[data-note="{n}"]').first.click()
                 nd=page.locator('#note-dialog');nd.wait_for(state='visible')
                 nd.locator('a[data-entry="materiales/ladano"]').click()
