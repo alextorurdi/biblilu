@@ -1,15 +1,15 @@
 # RON-03b.1 · Adán, Eva, Varona, Caín y Abel
 
-21 de diciembre de 2026 · Propuestas para revisión editorial · Sin publicación
+21 de diciembre de 2026 · Aprobado y cerrado con la salvedad de Caín · Sin publicación
 
 El [acuerdo RON-03a](../ron02/ron02b.md) rige las cinco propuestas. Se conservan las 52 menciones y los 48 destinos de lectura. El enlace de Varona a Gn 2:23 no le atribuye una mención propia. Los enlaces a las láminas siguen a Relaciones familiares o a la remisión. La cronología visible de Adán queda pendiente de RON-04.
 
-## Decisiones que requieren revisión
+## Decisiones aprobadas
 
 - **a · Adán.** Distinguir el nombre del uso colectivo de la palabra hebrea. Gn 2:15 ya presenta el trabajo en el jardín. La sentencia de Gn 3:17–19 introduce el esfuerzo y la dificultad.
 - **b · Eva.** Diferenciar «mujer» en BES 2026 de la traducción «varona». En Gn 3:23 el texto habla del hombre en singular. Se conserva el retorno sin presentarlo como mención explícita de Eva.
 - **c · Varona.** Mantener la remisión breve a Eva. La explicación lingüística se concentra en la principal.
-- **d · Caín.** Incluir la hipótesis sobre los ceneos por su relación con el origen de un pueblo. La incertidumbre se expresa en la propia introducción. Carr y Wright difieren sobre el alcance de la tradición. Mantener la ficha de Tribus como destino de ampliación.
+- **d · Caín.** El editor rechazó la nueva etimología. Se conserva literalmente la anterior, con sus dos citas originales. Se aprueba el resto de la ficha. Incluir la hipótesis sobre los ceneos por su relación con el origen de un pueblo. La incertidumbre se expresa en la propia introducción. Carr y Wright difieren sobre el alcance de la tradición. Mantener la ficha de Tribus como destino de ampliación.
 - **e · Abel.** Distinguir el relato de Génesis de su recepción en Hebreos. No atribuir a Caín envidia ni afirmar que el motivo del rechazo de su ofrenda se explicita en Gn 4. Documentar la propuesta acadia con la enciclopedia que la recoge.
 
 Las fuentes citadas se proponen para cotejo bibliográfico en RON-05. Las referencias de apoyo no añaden menciones HOM. Las introducciones se leen directamente, sin textos alternativos para modales.
@@ -130,7 +130,7 @@ David M. Carr propone que la historia de Caín y sus descendientes hasta Lamec c
 
 ### Etimología
 
-En Gn 4:1, el nombre *qayin* (קַיִן) recuerda por su sonido a *qānîṯî*, la palabra que emplea Eva al decir que ha recibido un hijo. También se ha comparado el nombre con una voz hebrea que significa «lanza» y con términos de otras lenguas semíticas relacionados con el oficio de herrero. El origen del nombre sigue siendo incierto.
+No hay consenso sobre el origen del nombre, el comentario de Eva (Gn 4:1), parece sugerir que viene de Qana, “Adquisición” [Jones, 1856]; pero también se han propuesto como origen Qayin o Qyn, “Lanza” o “Herrero”. [The New Open Bible, 1990] (Gn 4:1-25)
 
 ### Referencias
 
@@ -139,7 +139,8 @@ Gn 4:1–25. Para los ceneos, véanse Gn 15:19, Nm 24:21–22 y Jue 1:16.
 ### Bibliografía
 
 - BES 2026, notas 23 y 36
-- [NET Bible, nota a Gn 4:1](https://classic.net.bible.org/passage.php?passage=Gen+4%3A1)
+- [Jones, 1856](../../../docs/bibliografia/index.html#bib-jones-a-1856-11)
+- [The New Open Bible, 1990](../../../docs/bibliografia/index.html#bib-the-new-open-1990-14)
 - [D. M. Carr, The Formation of Genesis 1–11, cap. 3, 2020, pp. 66–82](https://doi.org/10.1093/oso/9780190062545.003.0004)
 - [J. L. Wright, «Jael’s Identities», 2020, pp. 222–236](https://doi.org/10.1017/9781108691512.016)
 
