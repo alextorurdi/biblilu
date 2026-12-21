@@ -101,7 +101,7 @@ function preparar(leer,catalogo,escenas){
   const m=mod[x.id]
   err(m.title===x.titulo&&JSON.stringify(m.mentions)===JSON.stringify(x.menciones),x.id+' modal')
   m.body=x.cuerpo
-  m.onomastico_modal={subtitulo:x.transliteracion,inicio:plano(intro),familia:plano(familia),hechos:plano(hechos),...(colectivo?{identificacion:colectivo}:{}),etimologia:plano(etim),referencias:plano(apoyo),bibliografia:plano(fuentes.replaceAll('</li>','</li> ')),arbol:urls(arbol).map(u=>u.split('#')[1].replaceAll('&amp;','&')),remision:x.remision?x.principal:null}
+  m.onomastico_modal={subtitulo:x.transliteracion,inicio:plano(intro),familia:plano(familia),hechos:plano(hechos),etimologia:plano(etim),referencias:plano(apoyo),bibliografia:plano(fuentes.replaceAll('</li>','</li> ')),arbol:urls(arbol).map(u=>u.split('#')[1].replaceAll('&amp;','&')),remision:x.remision?x.principal:null}
   const pendientes=[]
   if(!x.remision){
    if(!plano(intro))pendientes.push('identificación inicial')
@@ -142,7 +142,6 @@ function preparar(leer,catalogo,escenas){
    nodos.push(g)
   }
   par('Hechos bíblicos',m.hechos)
-  par('Identificación',m.identificacion)
   par('Etimología',m.etimologia)
   par('Referencias',m.referencias)
   par('Bibliografía',m.bibliografia)
@@ -177,7 +176,7 @@ function controlar(salida,catalogo,modelos){
   const enlaces=[...h.split('<div class="backlinks">').at(-1).split('</div>')[0].matchAll(/#gn-(\d+)-(\d+)"/g)].map(a=>1000*Number(a[1])+Number(a[2]))
   const etiqueta='<h2>Identificación</h2>',pos=h.indexOf(etiqueta)
   const texto=x.identificacionPueblo?.trim()||''
-  const ordenCorrecto=h.split(etiqueta).length===(texto?2:1)&&(m.identificacion||'')===texto&&
+  const ordenCorrecto=h.split(etiqueta).length===(texto?2:1)&&
     (!texto||(!x.remision&&pos>h.indexOf('<h2>Hechos bíblicos</h2>')&&pos>arbol&&
       (!h.includes('<h2>Etimología</h2>')||pos<h.indexOf('<h2>Etimología</h2>'))))
   if(!ordenCorrecto||ids.has(x.id)||f.length!==1||!f[0][3].includes('<em>'+m.subtitulo+'</em>')||f[0][3].includes('entry-row-tail')!==!!m.arbol.length||

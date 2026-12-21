@@ -4,7 +4,7 @@ Resoluciones aceptadas para BIBLILU. Estos criterios afectan a la interpretació
 
 ## Identificación en el Onomástico
 
-Para los nombres asociados al origen de pueblos o tribus, aplicar el [protocolo específico del Onomástico](ron-onomastico/ron00/README.md#modelo-de-ficha). El apartado «Identificación» trata las propuestas sobre el pueblo o la tribu. No se usa para resolver homónimos ni para comparar personajes con fuentes extrabíblicas.
+Para los nombres asociados al origen de pueblos o tribus, aplicar el [protocolo específico del Onomástico](ron-onomastico/ron00/README.md#modelo-de-ficha). El apartado «Identificación» trata las propuestas sobre el pueblo o la tribu. Cuando proceda este apartado, mencionar brevemente en la propia introducción la identificación más aceptada del pueblo o la tribu. Si no hay una identificación clara, integrar la expresión «identificación incierta» en la redacción. El modal reproduce la introducción tal como está escrita. El apartado no se usa para resolver homónimos ni para comparar personajes con fuentes extrabíblicas.
 
 ## Homónimos y variantes
 - **Abimelec (Gn 20–21; 26):** mantener una ficha con ambos episodios; no afirmar ni una identidad única ni dos reyes demostrados.

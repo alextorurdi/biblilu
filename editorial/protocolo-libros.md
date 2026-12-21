@@ -60,7 +60,7 @@ Trabajar por lotes de cada uno de los ocho apéndices existentes. Crear fichas n
 
 ### P4 · Regla exclusiva del Onomástico
 
-Desde el 21 de diciembre de 2026, reservar **Identificación** para los nombres vinculables al origen de un pueblo o tribu, como en la Tabla de las Naciones. Colocar el apartado entre **Hechos bíblicos** y **Etimología**. Presentar las teorías documentadas sobre la identificación colectiva y una breve descripción del pueblo, más concisa y con remisión cuando tenga ficha propia. Excluir de este apartado las comparaciones de personajes con fuentes extrabíblicas. Mantener el árbol inmediatamente después de **Relaciones familiares**. Véase el [modelo de ficha y sus controles](ron-onomastico/ron00/README.md#modelo-de-ficha).
+Desde el 21 de diciembre de 2026, reservar **Identificación** para los nombres vinculables al origen de un pueblo o tribu, como en la Tabla de las Naciones. Colocar el apartado entre **Hechos bíblicos** y **Etimología**. Cuando proceda este apartado, mencionar brevemente en la propia introducción la identificación más aceptada del pueblo o la tribu. Si no hay una identificación clara, integrar la expresión «identificación incierta» en la redacción. El modal reproduce la introducción tal como está escrita. Presentar las teorías documentadas sobre la identificación colectiva y una breve descripción del pueblo, más concisa y con remisión cuando tenga ficha propia. Excluir de este apartado las comparaciones de personajes con fuentes extrabíblicas. Mantener el árbol inmediatamente después de **Relaciones familiares**. Véase el [modelo de ficha y sus controles](ron-onomastico/ron00/README.md#modelo-de-ficha).
 
 ## P5 · Recursos documentales y gráficos
 
