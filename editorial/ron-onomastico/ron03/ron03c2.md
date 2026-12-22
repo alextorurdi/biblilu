@@ -23,7 +23,7 @@
 
 ## Observaciones de control
 
-- **Gomer y Togarma.** La X conserva en ambos casos la mención del propio personaje entre sus hermanos. Gn 10:2–3 permite retirar a Gomer de su lista y sustituir el segundo Togarma por Rifat. Estas correcciones no se han aplicado.
+- **Gomer y Togarma.** El editor autorizó la corrección de sus parentescos. Gomer tiene seis hermanos y Togarma es hermano de Asquenaz y Rifat. Se emplea la grafía de BES 2026.
 - **Rifat.** El rótulo partido «Identificación/» pertenecía al título antiguo del apartado combinado. Se retira ese fragmento al aceptar las dos secciones separadas, sin alterar la frase familiar.
 - La grafía de los nombres en el cuerpo conservado se cotejará al adaptar los enlaces a HOM. Quitim y Dodanim conservan el acceso contextual al árbol.
 
@@ -35,7 +35,7 @@ Hijo de Jafet. Su nombre suele identificarse con el de los cimerios, un pueblo q
 
 ### Relaciones familiares
 
-Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Tubal, Mesec y Tiras (Gn 10:2). Tuvo, al menos, 3 hijos: Askenaz, Rifat y Togarma (Gn 10:3).
+Hijo de Jafet y hermano de Magog, Madai, Javán, Tubal, Mesec y Tiras (Gn 10:2). Tuvo, al menos, 3 hijos: Asquenaz, Rifat y Togarma (Gn 10:3).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=gomer&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=gomer&lamina=general)
 
@@ -378,7 +378,7 @@ Hijo de Gomer asociado habitualmente con Tegarama, ciudad de Anatolia conocida p
 
 ### Relaciones familiares
 
-Hijo de Gomer, nieto de Jafet y biznieto de Noé, hermano de Askenaz y Togarma (Gn 10:3).
+Hijo de Gomer, nieto de Jafet y biznieto de Noé, hermano de Asquenaz y Rifat (Gn 10:3).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=togarma&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=togarma&lamina=general)
 

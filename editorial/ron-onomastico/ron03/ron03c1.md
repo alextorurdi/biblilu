@@ -13,7 +13,7 @@
 
 ## Observaciones de control
 
-- **Noé.** La X mantiene la comparación extrabíblica anterior pese al criterio general de RON-00. El episodio de Utnapishtim está documentado en la tablilla XI de Gilgamesh. La referencia al Enuma Elish requiere corrección editorial. Se trata de un relato de creación y no respalda esa atribución del diluvio. Véase [Metropolitan Museum, Mesopotamian Creation Myths](https://www.metmuseum.org/ja/essays/epic-of-creation-mesopotamia).
+- **Noé.** Por indicación posterior del editor se suprimen Identificación y su fuente exclusiva. Se mantienen los enlaces al arca y al arco iris.
 - La bibliografía de Sem conserva el respaldo sobre las lenguas semíticas y el elamita. Jafet mantiene las dos propuestas etimológicas de la ficha original.
 
 ## RON-03c.1a · Noé (1056-2006)
@@ -40,10 +40,6 @@ Al salir del arca, Noé levantó un altar y ofreció al Señor animales y aves l
 
 Noé plantó una viña. Después de beber vino, se emborrachó y quedó desnudo en su tienda. Cam lo vio y se lo contó a sus hermanos. Sem y Jafet cubrieron a su padre. Al despertar y saber lo ocurrido, Noé maldijo a Canaán, hijo de Cam, alabó al Señor, Dios de Sem, y pidió que Dios hiciera grande a Jafet. Vivió trescientos cincuenta años después del diluvio y murió a los novecientos cincuenta (Gn 9:18–29).
 
-### Identificación
-
-En textos extrabíblicos, como el Enuma Elish o el relato de Gilgamesh, se le asocia con figuras similares como Utnapishtim, reflejando un relato común de un diluvio en varias culturas.
-
 ### Etimología
 
 El nombre *nōaḥ* se relaciona con el verbo hebreo *nûaḥ*, «descansar». Cuando Lamec explica el nombre de su hijo, emplea una forma de otro verbo, *nāḥam*, «consolar» o «aliviar». La semejanza de los sonidos enlaza el nombre con el alivio que esperaba Lamec (Gn 5:29).
@@ -57,7 +53,6 @@ Gn 5:28–32, 6:8–9:29 y 10:1, 32. Véanse también 1 Cr 1:4, Is 54:9, Ez 14:1
 - BES 2026, notas 51, 61, 65 y 66
 - [Strong, 1890](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
 - [NET Bible, Gn 5:29–31 y notas](https://classic.net.bible.org/passage.php?passage=Gen+5%3A29-31)
-- [British Museum, tablilla XI de Gilgamesh](https://www.britishmuseum.org/sites/default/files/2020-11/British_Museum_Magazine_Autumn2020_reducedsize.pdf#page=10)
 
 ### Fichas relacionadas
 

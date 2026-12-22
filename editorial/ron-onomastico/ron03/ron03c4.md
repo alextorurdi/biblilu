@@ -1,45 +1,44 @@
 # RON-03c.4 · Descendencia de Sem
 
-22 de diciembre de 2026 · Dos lotes de trece propuestas · Gn 10:21–31
+22 de diciembre de 2026 · [Checklist aplicado](https://github.com/alextorurdi/biblilu/blob/c07838475aa35f1602ee0403e0baef33e93fc692/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/c07838475aa35f1602ee0403e0baef33e93fc692/editorial/ron-onomastico/ron03/ron03c4.md)
 
-Las dos listas se pueden revisar por separado. Usar en Checklist los nombres de la segunda columna, sin las fechas. Elam abre la primera lista y Almodad la segunda.
+Las 26 fichas reúnen 81 marcas X y 49 O. Se conservan 72 menciones, 62 destinos de lectura y 56 enlaces genealógicos. Las secciones sin columna quedan aprobadas. La bibliografía se ha ajustado a las secciones conservadas y aceptadas.
 
-| Código | Ficha | Identificación propuesta |
-|---|---|---|
-| RON-03c.4A.1 | Elam | Elamitas del suroeste de Irán |
-| RON-03c.4A.2 | Asur | Asirios |
-| RON-03c.4A.3 | Arfaxad | Incierta. Caldeos o región de Nínive |
-| RON-03c.4A.4 | Lud | Incierta. Lidia o Ludbu del Tigris |
-| RON-03c.4A.5 | Aram (hijo de Sem) | Arameos |
-| RON-03c.4A.6 | Uz (hijo de Aram) | Incierta. Tierra de Uz |
-| RON-03c.4A.7 | Hul | Incierta. Hula, Siria o Armenia |
-| RON-03c.4A.8 | Geter | Incierta. Ámbito arameo |
-| RON-03c.4A.9 | Mas | Incierta. Monte Masius |
-| RON-03c.4A.10 | Sala | Sin identificación colectiva fundada |
-| RON-03c.4A.11 | Heber (hijo de Sala) | Hebreos |
-| RON-03c.4A.12 | Peleg | Sin identificación colectiva fundada |
-| RON-03c.4A.13 | Joctán | Pueblos del sur de Arabia |
-| RON-03c.4B.1 | Almodad | Incierta. Arabia meridional |
-| RON-03c.4B.2 | Selef | Incierta. Yemen |
-| RON-03c.4B.3 | Hazar-mavet | Hadramaut |
-| RON-03c.4B.4 | Jera | Incierta. Sur de Arabia |
-| RON-03c.4B.5 | Adoram | Incierta. Costa de Arabia |
-| RON-03c.4B.6 | Uzal | Saná |
-| RON-03c.4B.7 | Dicla | Incierta. Oasis de Arabia |
-| RON-03c.4B.8 | Obal | Incierta. Yemen |
-| RON-03c.4B.9 | Abimael | Incierta. Ámbito sabeo |
-| RON-03c.4B.10 | Seba (hijo de Joctán) | Saba |
-| RON-03c.4B.11 | Ofir | Incierta. Arabia, África oriental o India |
-| RON-03c.4B.12 | Havila (hijo de Joctán) | Incierta. Arabia |
-| RON-03c.4B.13 | Jobab (hijo de Joctán) | Incierta. Arabia |
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| Elam | O | X | O | X | X |
+| Asur | O | X | O | O | O |
+| Arfaxad | X | X | X | X | X |
+| Lud | O | X | X | X | X |
+| Aram (hijo de Sem) | O | X | O | X | X |
+| Uz (hijo de Aram) | O | X | O | X | X |
+| Hul | O | X | X | X | X |
+| Geter | O | X | X | X | X |
+| Mas | X | X | X | O | X |
+| Sala | O | O | O | O | O |
+| Heber (hijo de Sala) | O | O | O | O | X |
+| Peleg | O | O | X | X | O |
+| Joctán | O | X | O | O | O |
+| Almodad | X | X | X | X | O |
+| Selef | O | X | X | O | O |
+| Hazar-mavet | O | X | X | X | O |
+| Jera | X | X | X | O | O |
+| Adoram | X | X | X | O | O |
+| Uzal | O | X | X | X | X |
+| Dicla | X | X | X | O | O |
+| Obal | O | X | X | O | X |
+| Abimael | X | X | X | X | X |
+| Seba (hijo de Joctán) | O | X | O | X | X |
+| Ofir | O | X | O | X | X |
+| Havila (hijo de Joctán) | X | X | X | X | X |
+| Jobab (hijo de Joctán) | X | X | X | X | X |
 
-## Criterios de la propuesta
+## Observaciones de control
 
-- Se conserva la lectura de BES 2026 en Gn 10:11 y se presenta la alternativa en Asur. En Aram se distingue la mención geográfica de Gn 24:10 del individuo de la genealogía.
-- Se propone retirar la hipótesis de un grupo intermedio en Sala por falta de una identificación documentada. En Peleg se mantiene la separación de pueblos de Gn 10:25. La relación con Babel se presenta como interpretación. Las edades de Gn 11 se distinguen de la cronología de los títulos, pendiente de RON-04.
-- Se conservan las ramas homónimas de Uz, Seba, Havila y Jobab. Se diferencia el oro de Ofir de las propuestas de localización. Cada cita complementaria se cotejará sistemáticamente en RON-05.
-- Se conservan 72 menciones, 62 destinos de lectura y 56 enlaces genealógicos. Hay 48 destinos con enlace directo al mismo identificador. Los otros 14 incluyen nueve comienzos de intervalo en Gn 10:26 y las referencias contextuales de Gn 2:11, 10:11, 10:30, 11:1 y 24:10. Se mantiene la navegación HOM. Las láminas se verificarán visualmente en RON-04.
-- Las fuentes de los textos propuestos se ajustarán cuando se reciban las decisiones por apartado.
+- Se conservan las grafías, interpretaciones y formulaciones de los textos marcados con X. Las referencias complementarias no se suman a HOM. El cotejo individual de afirmaciones y referencias queda para RON-05.
+- En Ofir, el estudio geológico documenta la explotación minera de Mahd adh Dhahab. La identificación bíblica del yacimiento sigue siendo una hipótesis.
+- En Arfaxad se conserva la alternativa de Arrapha. En Uz y Hazar-mavet se recuperan las referencias originales a Josefo y Kitchen.
+- La mención de Asur en Gn 10:11 responde a la nota 71. La de Aram en Gn 24:10 corresponde a la expresión geográfica que BES traduce como Mesopotamia.
 
 ## RON-03c.4A · De Elam a Joctán
 
@@ -51,7 +50,7 @@ Hijo de Sem que da nombre a los elamitas, pueblo del suroeste del actual Irán.
 
 ### Relaciones familiares
 
-Elam encabeza la lista de los cinco hijos de Sem. A continuación figuran Asur, Arfaxad, Lud y Aram (Gn 10:22).
+Hijo de Sem (Gn 10:22), hermano de Asur, Arfaxad, Lud y Aram (hijo de Sem).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=elam&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=elam&lamina=general)
 
@@ -61,11 +60,11 @@ Génesis vuelve a mencionar Elam como el reino de Quedorlaomer en el relato de l
 
 ### Identificación
 
-Los [Elamitas](../../../docs/apendices/tribus/elamitas/index.html) tuvieron entre sus centros principales a Susa y Anshan. Aunque Génesis incluye a Elam en la familia de Sem, la lengua elamita no pertenece a la familia de las lenguas semíticas.
+Identificado como fundador del reino de Elam situado al este del río Tigris, en el actual suroeste de Irán. Desde el tercer milenio a.C., Elam se destacó por su influencia cultural, política y militar en la región, con su capital en Susa, un importante centro urbano. Los elamitas interactuaron estrechamente con las civilizaciones mesopotámicas, participando en alianzas, guerras y comercio.
 
 ### Etimología
 
-La forma hebrea *ʿēlām* designa también al país. Se ha propuesto el significado de «tierra alta», pero el origen del nombre es incierto.
+Derivado de la raíz hebrea 'ulam, que significa "eternidad", "antigüedad" o "mundo". (Gn 10:22; 1 Cr 1:17)
 
 ### Referencias
 
@@ -74,7 +73,7 @@ Gn 10:22, 14:1–5 y 1 Cr 1:17.
 ### Bibliografía
 
 - [NET Bible, Gn 10:21–25 y notas](https://classic.net.bible.org/passage.php?mode=print&passage=Gen+10%3A21-25)
-- [Encyclopaedia Iranica, «Elam v. Elamite language»](https://www.iranicaonline.org/articles/elam-v/)
+- [Encyclopaedia Iranica, «Elam»](https://www.iranicaonline.org/articles/elam-index/)
 
 ### Menciones bíblicas
 
@@ -88,7 +87,7 @@ Hijo de Sem asociado con los asirios. El nombre Asur designó también a la ciud
 
 ### Relaciones familiares
 
-Asur aparece entre Elam y Arfaxad en la genealogía de Sem (Gn 10:22 y 1 Cr 1:17).
+Hijo de Sem (Gn 10:22), hermano de Elam, Arfaxad, Lud y Aram (hijo de Sem).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=asur&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=asur&lamina=general)
 
@@ -122,25 +121,21 @@ Gn 10:11, 22 y 1 Cr 1:17.
 
 *ʾarpaḵšaḏ*
 
-Hijo de Sem y antepasado de Abraham. El pueblo asociado a su nombre es de identificación incierta. Se ha propuesto una relación con los caldeos.
+Antepasado de Abraham, nacido dos años después del Diluvio (Gn 11:10).
 
 ### Relaciones familiares
 
-Arfaxad nació dos años después del diluvio, cuando Sem tenía cien años. Fue padre de Sala a los treinta y cinco y después tuvo otros hijos e hijas (Gn 11:10–13).
+Hijo de Sem, nieto de Noé y hermano de Elam, Asur, Lud y Aram (hijo de Sem) (Gn 10:22). Fue padre de Sala (Gn 11:12).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=arfaxad&lamina=05) · [Lámina 06](../../../docs/apendices/genealogias/index.html#persona=arfaxad&lamina=06) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=arfaxad&lamina=general)
 
-### Hechos bíblicos
-
-Génesis enlaza a Arfaxad con Heber a través de Sala. La genealogía del capítulo 11 retoma esa línea hasta llegar a Taré y a su hijo Abram (Gn 10:24 y 11:10–26).
-
 ### Identificación
 
-Una hipótesis relaciona el final del nombre con la antigua denominación de los [Caldeos](../../../docs/apendices/tribus/caldeos/index.html), en el sur de Mesopotamia. Otra sitúa a sus descendientes al nordeste de Nínive. La distancia entre ambas propuestas ilustra la dificultad de localizar al grupo.
+Tradicionalmente se ha relacionado su nombre con los caldeos, un conjunto de pueblos semíticos establecidos en el sur de Mesopotamia, especialmente en Babilonia, donde alcanzaron una gran influencia política durante el primer milenio a. C. Otra identificación propuesta es la región de Arrapha, situada en torno a la actual Kirkuk, en el norte de Irak.
 
 ### Etimología
 
-Se ha comparado la última parte de *ʾarpaḵšaḏ* con el nombre de Quesed, hijo de Nacor (Gn 22:22). La semejanza deja sin explicar la primera parte del nombre.
+El origen del nombre hebreo ʾArpaḵšad es incierto. Se han propuesto relaciones con términos que significan «límite» o «frontera», con el topónimo Arrapha y con Keśed, nombre relacionado con los caldeos. Ninguna de estas explicaciones goza de aceptación unánime. (Gn 10:22-24; 11:10-13; 1 Cr 1:17,24).
 
 ### Referencias
 
@@ -149,7 +144,7 @@ Gn 10:22–24, 11:10–13 y 1 Cr 1:17, 24.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [NET Bible, Gn 10:21–25 y notas](https://classic.net.bible.org/passage.php?mode=print&passage=Gen+10%3A21-25)
+- [Encyclopedia of the Bible, «Arpachshad»](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Arpachshad)
 
 ### Menciones bíblicas
 
@@ -163,17 +158,17 @@ Hijo de Sem de identificación incierta. Su nombre suele relacionarse con los li
 
 ### Relaciones familiares
 
-Lud figura entre Arfaxad y Aram. En la rama de Mizraim aparece otro nombre parecido, Ludim (Gn 10:13, 22).
+Hijo de Sem (Gn 10:22), hermano de Elam, Asur, Arfaxad y Aram (hijo de Sem).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=lud&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=lud&lamina=general)
 
 ### Identificación
 
-Una propuesta sitúa a Lud en Lidia, región del oeste de Anatolia. Otra lo relaciona con los *Ludbu*, grupo que habría habitado cerca del Tigris. La semejanza con Ludim ha propiciado interpretaciones distintas de los pasajes que mencionan a guerreros de Lud al servicio de Egipto (Jer 46:9).
+En Is 66:19, aparece relacionado con los pueblos de Tubal (localizado en Asia Menor) y Javán (Grecia); por ellos la mayoría de estudiosos coincide en identificar Lud con algún pueblo de la península de Anatolia. La principal opción sería Lidia, un reino que llegó a cubrir casi toda la mitad occidental de la actual Turquía y fue una potencia comercial de la Antigüedad. Otra opción serían los Luwitas, un pueblo de Anatolia que hablaba una lengua indoeuropea y tuvo una gran influencia en la región durante la Edad de Bronce. Sin embargo, las referencias en Ez 27:10 y Jer 46:9 parecen apuntar a un pueblo norteafricano asociado Cus (Nubia/Etiopía) y Fut (Libia).
 
 ### Etimología
 
-El nombre *lūḏ* presenta las mismas consonantes iniciales que *lūḏīm*. La terminación plural del segundo no demuestra que designen al mismo pueblo.
+Se cree que está relacionado con la raíz hebrea lud, que significa "gente de lucha" o "contender". Esto podría implicar un significado como "luchador" o "pueblo guerrero". (Gn 10:22; 1 Cr 1:17)
 
 ### Referencias
 
@@ -197,7 +192,7 @@ Hijo de Sem y antepasado de los arameos, pueblos de Siria y del norte de Mesopot
 
 ### Relaciones familiares
 
-Sus hijos fueron Uz, Hul, Geter y Mas (Gn 10:22–23). En la familia de Nacor aparece otro Aram, hijo de Kemuel (Gn 22:21).
+Hijo de Sem (Gn 10:22), hermano de Elam, Asur, Arfaxad y Lud y padre de Uz (hijo de Aram), Hul, Geter y Mas (Gn 10:23).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=aram_s&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=aram_s&lamina=general)
 
@@ -207,11 +202,11 @@ Al contar el viaje del siervo de Abraham a la ciudad de Nacor, Gn 24:10 emplea l
 
 ### Identificación
 
-Aram llegó a designar a varias comunidades de habla aramea. La genealogía las reúne bajo un mismo antepasado, aunque sus territorios comprendían distintas zonas de Siria y de la alta Mesopotamia.
+Ancestro de los arameos, un pueblo semita que surgió en el norte de Siria y Mesopotamia durante el segundo milenio a.C., formando reinos como Aram-Damasco (2 Reyes 16:6), Aram-Naharaim (Gn 24:10) y Aram-Zobá (2 Sam 10:6). Conocidos por su lengua, el arameo, que se convirtió en la lengua franca del Medio Oriente, los arameos influyeron cultural, comercial y políticamente en la región.
 
 ### Etimología
 
-El hebreo *ʾărām* se usa como nombre personal y geográfico. La explicación tradicional «tierra alta» es incierta.
+Aram significa "alto" o "elevado" en hebreo, relacionado con la región montañosa de Siria. (Gn 10:22-23; 1 Cr 1:17)
 
 ### Referencias
 
@@ -235,7 +230,7 @@ Hijo de Aram. Se ha propuesto que su nombre corresponde a la tierra de Uz donde 
 
 ### Relaciones familiares
 
-Uz aparece antes de Hul, Geter y Mas. Génesis también menciona a un hijo de Nacor y a un hijo de Disán llamados Uz (Gn 10:23, 22:21 y 36:28).
+Hijo de Aram (hijo de Sem) (Gn 10:23), hermano de Hul, Geter y Mas (Gn 10:23).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=uz_s&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=uz_s&lamina=general)
 
@@ -245,11 +240,11 @@ El libro de Job sitúa a su protagonista en la tierra de Uz. Lamentaciones menci
 
 ### Identificación
 
-La mención de Edom favorece una localización al sur del mar Muerto para la tierra de Uz. La genealogía de Aram ha llevado también a considerar el ámbito sirio. Los distintos usos del nombre impiden atribuir todas las referencias a una sola población.
+Como otros nombres de la Tabla de las Naciones, está relacionado con un pueblo o ciudad. Sin embargo, no existe una identificación clara para él; aunque hay dos teorías mayoritarias. La primera, basada en la localización del libro de Job en Uz (Jb 1:1), establecería éste entre el sur de Canaán y Elam en el Golfo Pérsico o el norte de Arabia. Otra opción, sería el reino aramita de Aram-Damasco por su asociación con Aram (hijo de Sem) y los escritos de Josefo [Antigüedades, 1,6,4].
 
 ### Etimología
 
-El significado del hebreo *ʿūṣ* es incierto. El nombre aparece tanto en genealogías como en designaciones de territorio.
+Su nombre, Uz, probablemente deriva de una raíz hebrea que significa "consejo" o "determinación," lo que podría interpretarse como "consejero" o "decidido." (Gn 10:23; 1 Cr 1:17; 1 Cr 1:17; Jb 1:1)
 
 ### Referencias
 
@@ -260,6 +255,7 @@ Gn 10:23, 22:21, 36:28, 1 Cr 1:17, Job 1:1 y Lam 4:21.
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - [Pulpit Commentary, Gn 10](https://www.biblehub.com/commentaries/pulpit/genesis/10.htm)
+- [Antigüedades, 1,6,4](../../../docs/bibliografia/index.html#bib-josefo-f-2024-29)
 
 ### Menciones bíblicas
 
@@ -273,17 +269,17 @@ Hijo de Aram asociado con un pueblo de identificación incierta. Se han propuest
 
 ### Relaciones familiares
 
-Hul figura entre Uz y Geter en la lista de los cuatro hijos de Aram (Gn 10:23).
+Hijo de Aram (hijo de Sem), hermano de Uz (hijo de Aram), Geter y Mas (Gn 10:23).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=hul&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=hul&lamina=general)
 
 ### Identificación
 
-Una propuesta relaciona a Hul con la cuenca de Hula, cerca de las fuentes del Jordán. Otras lecturas lo sitúan en Siria o, siguiendo a Flavio Josefo, en Armenia. La genealogía no proporciona referencias geográficas que permitan decidir entre ellas.
+Se cree que puede estar relacionado con algún pueblo arameo localizado al norte de Fenicia o Mesopotamia (actules Líbano y sur de Siria) como el área del monte Hermón. También se ha postulado el valle de Jule (Huleh en hebreo) en el norte de Israel.
 
 ### Etimología
 
-Se desconoce el origen de *ḥūl*. La comparación con el nombre de Hula depende del parecido entre ambos sonidos.
+Derivado de la raíz hebrea ḥul, que significa "retorcerse", "dar a luz" o "bailar", el nombre Hul podría interpretarse como "retorcimiento", "danza" o "dolor de parto". (Gn 10:23; 1 Cr 1:17)
 
 ### Referencias
 
@@ -292,7 +288,6 @@ Gn 10:23 y 1 Cr 1:17.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [Pulpit Commentary, Gn 10](https://www.biblehub.com/commentaries/pulpit/genesis/10.htm)
 
 ### Menciones bíblicas
 
@@ -306,17 +301,17 @@ Hijo de Aram y nieto de Sem. El pueblo que representa es de identificación inci
 
 ### Relaciones familiares
 
-Geter ocupa el tercer lugar entre los hijos de Aram, después de Uz y Hul y antes de Mas (Gn 10:23).
+Hijo de Aram (hijo de Sem), hermano de Uz (hijo de Aram), Hul y Mas (Gn 10:23).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=geter&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=geter&lamina=general)
 
 ### Identificación
 
-La lista de los hijos de Aram sitúa a Geter en el ámbito de los pueblos arameos. El pasaje paralelo de 1 Crónicas conserva su nombre, pero ninguno de los dos textos aporta una ciudad, una frontera o una actividad que permita precisar su procedencia.
+No se ha encontrado una identificación clara para el pueblo asociado con él más allá de la región general de los arameos en el actual Líbano y sur de Siria. Algunos estudiosos relacionan Geter con el sitio arqueológico de Qatna, una importante ciudad-estado del sur de Siria.
 
 ### Etimología
 
-El significado de *geṯer* es desconocido. Las semejanzas propuestas con raíces hebreas no ofrecen una explicación segura.
+Podría derivar de la raíz hebrea gtr, que significa "rodear" o "cerrar". Esto sugiere que Geter podría interpretarse como "cercado" o "protegido". (Gn 10:23; 1 Cr 1:17)
 
 ### Referencias
 
@@ -335,11 +330,11 @@ Gn 10:23 y 1 Cr 1:17.
 
 *maš*
 
-Último de los hijos de Aram en la lista de Génesis. Su pueblo es de identificación incierta.
+Descendiente de Sem.
 
 ### Relaciones familiares
 
-Mas figura junto a Uz, Hul y Geter en la genealogía de Aram (Gn 10:23).
+Hijo de Aram (hijo de Sem), hermano de Uz (hijo de Aram), Hul, Geter y Mas (Gn 10:23).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=mas&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=mas&lamina=general)
 
@@ -349,7 +344,7 @@ Una antigua propuesta relaciona a Mas con el monte Masius, en la alta Mesopotami
 
 ### Etimología
 
-El texto hebreo de Gn 10:23 presenta la forma *maš*. En el pasaje paralelo de 1 Cr 1:17 se lee Mesec, nombre que aparece también entre los hijos de Jafet. La variante no basta para equiparar las dos ramas.
+Se relaciona con la raíz hebrea mash, que significa "extraer", "quitar" o "retirar". Esto podría sugerir que Mas significa "sacado" o "extraído". (Gn 10:23; 1 Cr 1:17)
 
 ### Referencias
 
@@ -358,7 +353,6 @@ Gn 10:2, 23 y 1 Cr 1:17.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - [Pulpit Commentary, Gn 10](https://www.biblehub.com/commentaries/pulpit/genesis/10.htm)
 
 ### Menciones bíblicas
@@ -420,7 +414,7 @@ La tradición vincula a Heber con los [Hebreos](../../../docs/apendices/tribus/h
 
 ### Etimología
 
-La semejanza entre *ʿēḇer* y *ʿiḇrî*, «hebreo», ha dado lugar a dos explicaciones. Una deriva la denominación del nombre del antepasado. Otra la relaciona con la idea de proceder del otro lado de un río.
+Su nombre viene de abar que significa “cruzar, pasar”. Algunos autores creen que hace referencia a que su tribu cruzó el Éufrates desde territorio arameo a tierras mesopotámicas. Gn 10:25 hace referencia a que “en sus días fue repartida la tierra”. Esto ha llevado a diversas interpretaciones: algunos lo relacionan con la separación de los continentes (si se toma como un evento geológico) o la dispersión de los pueblos tras la Torre de Babel (Gn 11). (Gn 10:24-25; 1 Cr 1:18, 25)
 
 ### Referencias
 
@@ -451,7 +445,7 @@ Hijo de Heber y hermano de Joctán. Peleg tenía treinta años cuando fue padre 
 
 ### Hechos bíblicos
 
-La narración de Babel cuenta cómo los habitantes de una ciudad que compartían una misma lengua acabaron dispersos. La tradición ha visto en ese relato una explicación de la separación mencionada al nacer Peleg. Gn 10:25 no especifica dónde ocurrió ni menciona la ciudad por su nombre.
+Génesis 10:25 señala que durante sus días fue repartida la tierra, sin precisar en qué consistió exactamente dicha división. Este acontecimiento suele relacionarse con la dispersión de los pueblos y la confusión de las lenguas narradas en Génesis 11:1-9, aunque el texto no establece expresamente que ambos episodios sean el mismo.
 
 ### Etimología
 
@@ -479,7 +473,7 @@ Hijo de Heber y antepasado de trece grupos que suelen situarse en la península 
 
 ### Relaciones familiares
 
-Hermano de Peleg. Sus hijos fueron Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba, Ofir, Havila y Jobab (Gn 10:25–29).
+Hijo de Heber, hermano de Peleg y padre de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=joctan&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=joctan&lamina=general)
 
@@ -509,23 +503,23 @@ Gn 10:25–30 y 1 Cr 1:19–23.
 
 [Gn 10:25](../../../docs/genesis/10/index.html#gn-10-25) (Gn 10:25-29) · [Gn 10:26](../../../docs/genesis/10/index.html#gn-10-26) (Gn 10:26-29) · [Gn 10:29](../../../docs/genesis/10/index.html#gn-10-29) · [Gn 10:30](../../../docs/genesis/10/index.html#gn-10-30)
 
-## RON-03c.4B · Los trece hijos de Joctán
+## RON-03c.4B · Los hijos de Joctán
 
 ## RON-03c.4B.1 · Almodad
 
 *ʾalmōḏāḏ*
 
-Primer hijo de Joctán en la lista de Génesis. Se le vincula con un grupo del sur de Arabia de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Nieto de Heber. La genealogía lo sitúa antes de Selef y Hazar-mavet (Gn 10:25–26).
+Hijo de Joctán, hermano de Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=almodad&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=almodad&lamina=general)
 
 ### Identificación
 
-La presencia de Hazar-mavet y Seba en la misma lista orienta la búsqueda hacia el sur de Arabia. No se ha establecido a qué tribu concreta correspondía Almodad.
+Se cree que podría estar relacionado con alguna tribu no identificada de árabes meridionales (qahtanitas).
 
 ### Etimología
 
@@ -552,7 +546,7 @@ Hijo de Joctán de identificación incierta. Se ha relacionado su nombre con un 
 
 ### Relaciones familiares
 
-Selef aparece entre Almodad y Hazar-mavet, al comienzo de la lista de hijos de Joctán (Gn 10:26).
+Hijo de Joctán, hermano de Almodad, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=selef&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=selef&lamina=general)
 
@@ -585,13 +579,13 @@ Hijo de Joctán asociado con Hadramaut, región del sur de la península arábig
 
 ### Relaciones familiares
 
-Hermano de Selef y Jera. Hazar-mavet ocupa el tercer lugar entre los trece hijos de Joctán (Gn 10:26–29).
+Hijo de Joctán, hermano de Almodad, Selef, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=hazarmavet&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=hazarmavet&lamina=general)
 
 ### Identificación
 
-La correspondencia del nombre con Hadramaut y la presencia de Seba entre los hijos de Joctán sitúan esta rama en el actual Yemen. Hadramaut fue uno de los reinos de Arabia meridional. Su nombre ha perdurado como denominación de la región.
+Se suele relacionar con el Reino de Hadramaut, el cuál estaba ubicado en el sureste de Arabia (actual Yemen y Omán). Este reino fue una civilización influyente del primer milenio a.C., conocida por su comercio de incienso y mirra. Controlaba rutas comerciales clave que conectaban Arabia con África y Mesopotamia y prosperó como un centro de riqueza y cultura, manteniendo una importante red de contactos en el mundo antiguo. [Kitchen, 2003].
 
 ### Etimología
 
@@ -606,6 +600,7 @@ Gn 10:26–30 y 1 Cr 1:20.
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:24–30 y notas](https://classic.net.bible.org/passage.php?passage=gen+10%3A24-30)
 - [Léxico de Gn 10:26](https://biblehub.com/lexicon/genesis/10-26.htm)
+- [Kitchen, 2003](../../../docs/bibliografia/index.html#bib-kitchen-k-2003-34)
 
 ### Menciones bíblicas
 
@@ -615,11 +610,11 @@ Gn 10:26–30 y 1 Cr 1:20.
 
 *yeraḥ*
 
-Hijo de Joctán asociado con un grupo de Arabia meridional de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Jera figura después de Hazar-mavet y antes de Adoram (Gn 10:26–27).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=jera&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jera&lamina=general)
 
@@ -648,11 +643,11 @@ Gn 10:26–30 y 1 Cr 1:20.
 
 *hăḏōrām*
 
-Descendiente de Joctán que suele situarse en el sur de Arabia. La identificación de su pueblo es incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Adoram aparece en la lista entre Jera y Uzal (Gn 10:26–27).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=adoram&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=adoram&lamina=general)
 
@@ -685,17 +680,17 @@ Hijo de Joctán. Su nombre suele relacionarse con Saná, en el actual Yemen.
 
 ### Relaciones familiares
 
-Uzal figura entre Adoram y Dicla en la genealogía de Joctán (Gn 10:27).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=uzal&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=uzal&lamina=general)
 
 ### Identificación
 
-Una tradición identifica Uzal con un nombre antiguo de Saná. También se ha propuesto reconocer el nombre en Ez 27:19, dentro de una lista de comerciantes que abastecían a Tiro. La lectura de ese pasaje es discutida.
+Uzal era el nombre histórico de Saná, la capital actual de Yemen. Saná es una de las ciudades más antiguas del mundo, aunque no tenemos muchas referencias directas, las evidencias arqueológicas y los textos posteriores indican que estuvo situada en una región estratégica para el comercio de incienso, mirra y otros bienes valiosos.
 
 ### Etimología
 
-La forma *ʾūzāl* se conserva como nombre propio. La identificación con Saná depende de la tradición geográfica, no de una traducción segura de la palabra hebrea.
+Derivado de la raíz hebrea 'azal, que significa "irse", "partir" o "deslizarse", el nombre puede interpretarse como "partida" o "deslizamiento". (Gn 10:26-29; 1 Cr 1:21)
 
 ### Referencias
 
@@ -703,9 +698,9 @@ Gn 10:27–30, 1 Cr 1:21 y Ez 27:19.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:24–30 y notas](https://classic.net.bible.org/passage.php?passage=gen+10%3A24-30)
 - [Notas a Gn 10:27](https://www.biblehub.com/study/genesis/10-27.htm)
+- [UNESCO, Ciudad vieja de Saná](https://whc.unesco.org/en/list/385)
 
 ### Menciones bíblicas
 
@@ -715,11 +710,11 @@ Gn 10:27–30, 1 Cr 1:21 y Ez 27:19.
 
 *diqlāh*
 
-Hijo de Joctán cuyo nombre alude a la palmera datilera. El pueblo asociado con él es de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Su nombre aparece después de Uzal y antes de Obal (Gn 10:27–28).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Obal, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=dicla&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=dicla&lamina=general)
 
@@ -752,7 +747,7 @@ Hijo de Joctán de identificación incierta. Su nombre se ha comparado con topó
 
 ### Relaciones familiares
 
-Obal figura entre Dicla y Abimael (Gn 10:27–28). En el pasaje paralelo de 1 Cr 1:22 ocupa su lugar Ebal.
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Abimael, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab.
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=obal&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=obal&lamina=general)
 
@@ -762,7 +757,7 @@ Se han señalado varios lugares del Yemen con nombres semejantes. La existencia 
 
 ### Etimología
 
-Génesis conserva la forma *ʿōḇāl*. El parecido con Ebal en la lista paralela ayuda a identificar la entrada genealógica, pero no aclara el significado del nombre.
+En hebreo, Obal podría estar relacionado con una raíz semítica que significa "llevar" o "mover". (Gn 10:26-29; 1 Cr 1:22)
 
 ### Referencias
 
@@ -772,7 +767,6 @@ Gn 10:28–30 y 1 Cr 1:22.
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:24–30 y notas](https://classic.net.bible.org/passage.php?passage=gen+10%3A24-30)
-- [Léxico de 1 Cr 1:22](https://www.biblehub.com/lexicon/1_chronicles/1-22.htm)
 
 ### Menciones bíblicas
 
@@ -782,21 +776,21 @@ Gn 10:28–30 y 1 Cr 1:22.
 
 *ʾăḇīmāʾēl*
 
-Hijo de Joctán. Se ha propuesto un origen sudarábigo para su nombre, aunque el grupo al que representa es de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Abimael aparece entre Obal y Seba en la genealogía de Joctán (Gn 10:28).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Seba (hijo de Joctán), Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=abimael&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=abimael&lamina=general)
 
 ### Identificación
 
-La comparación con nombres sabeos apunta al sur de Arabia. Las fuentes disponibles no permiten identificar una población concreta a partir del nombre de Abimael.
+Se cree que podría estar relacionado con alguna tribu no identificada de árabes meridionales (qahtanitas).
 
 ### Etimología
 
-Una interpretación basada en el sabeo entiende *ʾăḇīmāʾēl* como una afirmación de que Dios es el padre. Suele expresarse en español como «Dios es mi padre».
+En hebreo, Abimael significa "Mi padre es Dios" o "Dios es mi padre". (Gn 10:26-29; 1 Cr 1:22)
 
 ### Referencias
 
@@ -819,7 +813,7 @@ Hijo de Joctán asociado con Saba, antiguo reino del sur de Arabia cuyo centro p
 
 ### Relaciones familiares
 
-Hermano de Abimael y Ofir. El nombre Seba aparece también entre los hijos de Raama y los de Jocsán (Gn 10:7, 28–29 y 25:3).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Ofir, Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=seba_j&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=seba_j&lamina=general)
 
@@ -829,11 +823,11 @@ La reina de Saba visitó a Salomón y le llevó oro, especias y piedras preciosa
 
 ### Identificación
 
-El reino de Saba prosperó gracias al regadío en el oasis de Marib y al comercio de productos aromáticos. La presencia del nombre en varias ramas genealógicas puede reflejar los vínculos de los sabeos con distintas poblaciones de Arabia.
+Al igual que Seba (hijo de Raama) se asocia con el reino árabe de Saba. Es posible que la superposición hiciera referencia al mismo pueblo a través de linajes distintos debido al mestizaje cultural. Otra opción es que Saba fuera habitada por distintos pueblos en distintos periodos como pasó, por ejemplo, con Canáan.
 
 ### Etimología
 
-El hebreo *šəḇāʾ* coincide con el nombre del hijo de Raama. El del hijo de Cus, *səḇāʾ*, se escribe con otra consonante inicial, aunque BES 2026 usa Seba para ambos.
+La raíz s-b-' en hebreo está relacionada con la idea de "saciarse", "abundancia" o "satisfacción". (Gn 10:26-29; 1 Cr 1:22)
 
 ### Referencias
 
@@ -858,7 +852,7 @@ Hijo de Joctán asociado con una tierra célebre por su oro. Ofir es de identifi
 
 ### Relaciones familiares
 
-Ofir figura entre Seba y Havila en la lista de los hijos de Joctán (Gn 10:28–29).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Havila (hijo de Joctán) y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=ofir&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=ofir&lamina=general)
 
@@ -868,11 +862,11 @@ Las naves de Salomón trajeron oro de Ofir. El relato menciona además madera y 
 
 ### Identificación
 
-La genealogía de Joctán ha favorecido una localización en el sur de Arabia. También se han propuesto la costa oriental de África y la India por las rutas marítimas y las mercancías descritas. El puerto desde el que se embarcaban los productos podía estar lejos de su lugar de extracción.
+Se relaciona con el legendario Reino de Ofir (1 Reyes 9:28, 22:48; 1 Cr 29:4) famosa por su comercio de oro y plata. Aunque no se conoce a ciencia cierta su localización, una teoría reciente lo ubica en Mahd adh Dhahab, un sitio arqueológico en la península arábiga que tiene trazas de haber sido una importante mina de oro en la Antigüedad.
 
 ### Etimología
 
-Se desconoce el significado de *ʾōp̄īr*. La expresión «oro de Ofir» hizo del nombre una referencia a la calidad del metal (Job 28:16).
+Derivado de la raíz hebrea 'apar, que significa "polvo" o "arena", puede interpretarse como "tierra rica en polvo" o "lugar arenoso". (Gn 10:26-29; 1 Cr 1:23)
 
 ### Referencias
 
@@ -880,9 +874,9 @@ Gn 10:29–30, 1 Cr 1:23, 1 Re 9:26–28, 10:11 y Job 28:16.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.3 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:24–30 y notas](https://classic.net.bible.org/passage.php?passage=gen+10%3A24-30)
 - [Easton, «Ophir»](https://www.biblegateway.com/resources/eastons-bible-dictionary/Ophir)
+- [USGS, explotación minera de Mahd adh Dhahab](https://www.usgs.gov/publications/geology-and-hydrothermal-alteration-madh-adh-dhahab-epithermal-precious-metal-deposit)
 
 ### Menciones bíblicas
 
@@ -892,25 +886,21 @@ Gn 10:29–30, 1 Cr 1:23, 1 Re 9:26–28, 10:11 y Job 28:16.
 
 *ḥăwīlāh*
 
-Hijo de Joctán asociado con una región de Arabia de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Havila aparece entre Ofir y Jobab. En la descendencia de Cam se menciona a otro Havila, hijo de Cus (Gn 10:7, 29).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir, y Jobab (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=havila_j&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=havila_j&lamina=general)
 
-### Hechos bíblicos
-
-Génesis menciona una tierra de Havila rodeada por el Pisón y conocida por su oro (Gn 2:11–12). El mismo nombre figura en la descripción del territorio de los descendientes de Ismael (Gn 25:18).
-
 ### Identificación
 
-Se ha propuesto situar a este grupo en Arabia por sus vínculos genealógicos con Joctán y por la mención de Havila en la historia de Ismael. La coincidencia del nombre no permite identificar automáticamente esa región con la tierra de Havila del relato de Edén.
+Al igual que su tocayo de la línea de Cam, se le relaciona con la tierra de su mismo nombre (Gn 2: 11, 25:18, 1 Sam 15:7). Es posible que la superposición hiciera referencia al mismo pueblo a través de linajes distintos debido al mestizaje. Otra opción es que Havila fuera habitada por distintos pueblos en distintos periodos como pasó, por ejemplo, con Canáan.
 
 ### Etimología
 
-Para *ḥăwīlāh* se ha propuesto el significado de «extensión de arena». Esta hipótesis no distingue entre las dos ramas que llevan el nombre.
+Derivado de la raíz hebrea ḥwl, que significa "girar", "rodear" o "circular", el nombre puede interpretarse como "circular" o "rodeado". Podría significar también "arena" o "territorio arenoso", especialmente considerando que Havila es asociada con una región rica en recursos como el oro, bedelio y ónice (Gn 2:11-12). (Gn 10:26-29; 1 Cr 1:23)
 
 ### Referencias
 
@@ -929,21 +919,21 @@ Gn 2:11–12, 10:7, 29, 25:18 y 1 Cr 1:23.
 
 *yōḇāḇ*
 
-Último de los trece hijos de Joctán. El pueblo que representa es de identificación incierta.
+Descendiente de Heber, Sem y Noé.
 
 ### Relaciones familiares
 
-Jobab aparece después de Ofir y Havila. Su nombre cierra la lista de hijos de Joctán en Génesis y en 1 Crónicas (Gn 10:29 y 1 Cr 1:23).
+Hijo de Joctán, hermano de Almodad, Selef, Hazar-mavet, Jera, Adoram, Uzal, Dicla, Obal, Abimael, Seba (hijo de Joctán), Ofir y Havila (hijo de Joctán) (Gn 10:26-29).
 
 [Lámina 05](../../../docs/apendices/genealogias/index.html#persona=jobab_j&lamina=05) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jobab_j&lamina=general)
 
 ### Identificación
 
-El versículo siguiente sitúa al conjunto de los descendientes de Joctán entre Mesa y Sefar, en las montañas del oriente. La descripción se refiere al grupo entero. No permite asignar a Jobab un territorio propio dentro de Arabia.
+Se cree que podría estar relacionado con alguna tribu no identificada de árabes meridionales (qahtanitas).
 
 ### Etimología
 
-Se desconoce el origen de *yōḇāḇ*. Génesis emplea también este nombre para un rey de Edom, hijo de Zera (Gn 36:33).
+En hebreo, Yovav puede derivar de la raíz yvb, que significa "gritar" o "gritar de alegría". (Gn 10:26-29; 1 Cr 1:23)
 
 ### Referencias
 

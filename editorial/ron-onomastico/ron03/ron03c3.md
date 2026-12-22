@@ -30,9 +30,9 @@
 
 ## Observaciones de control
 
-- **Nimrod.** La X conserva la comparación con personajes extrabíblicos. La atribución de la torre a Nimrod pertenece a tradiciones posteriores. Gn 11:1–9 no lo menciona. La lista familiar conservada omite a Raama (Gn 10:7).
+- **Nimrod.** La X conserva la comparación con personajes extrabíblicos. La atribución de la torre a Nimrod pertenece a tradiciones posteriores. Gn 11:1–9 no lo menciona. La lista familiar incluye ahora a Raama por indicación del editor (Gn 10:7–8).
 - **Raama.** La introducción aceptada sitúa al pueblo en el suroeste de Arabia. El texto anterior dice noreste y menciona la frontera de Yemen y Omán. Queda por resolver esta discordancia.
-- **Sabteca.** La Identificación conservada sitúa el Cuerno de África y el sur de Arabia a orillas del mar Muerto. El mar que separa ambas regiones es el Rojo. El posible vínculo con el golfo Pérsico de la introducción es otra propuesta.
+- **Sabteca.** Se corrige el nombre del mar a petición del editor. La localización del golfo Pérsico mencionada en la introducción es otra propuesta.
 - **Casluhim y Caftorim.** Se conserva la explicación de la nota 72 en Hechos bíblicos. Los enlaces de «hijos de Het» en Gn 23 mantienen el destino tribal.
 
 ## RON-03c.3A.1 · Cus
@@ -228,7 +228,7 @@ Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de
 
 ### Identificación
 
-No existe consenso sobre su identificación con un pueblo o tribu específico. No obstante, la mayoría de autores coincide en relacionarlo con pueblos ubicados en alguna de las dos orillas del Mar Muerto (el Cuerno de África o el sur de Arabia) dedicados al comercio; ya que los hijos de Cus se distribuyen principalmente por esa región. [Redford, 2001]
+No existe consenso sobre su identificación con un pueblo o tribu específico. No obstante, la mayoría de autores coincide en relacionarlo con pueblos ubicados en alguna de las dos orillas del Mar Rojo (el Cuerno de África o el sur de Arabia) dedicados al comercio; ya que los hijos de Cus se distribuyen principalmente por esa región. [Redford, 2001]
 
 ### Etimología
 
@@ -334,7 +334,7 @@ Descendiente de Cam, fundador de numerosas ciudades mesopotámicas.
 
 ### Relaciones familiares
 
-Hijo de Cus (Gn 10:8), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Sabta y Sabteca (Gn 10:7-12).
+Hijo de Cus (Gn 10:8), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Sabta, Raama y Sabteca (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=nimrod&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=nimrod&lamina=general)
 
