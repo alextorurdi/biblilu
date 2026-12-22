@@ -1,21 +1,17 @@
 # RON-03d.2 · Abraham y Sara
 
-22 de diciembre de 2026 · Cuatro propuestas para revisión
+22 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/editorial/ron-onomastico/ron03/ron03d2.md)
 
-| Código | Ficha | Menciones | Destinos de lectura |
-|---|---|---:|---:|
-| RON-03d.2a | [Abraham (c. 2008–)](#abraham) | 180 | 176 |
-| RON-03d.2b | [Abram](#abram) | 0 | 50 |
-| RON-03d.2c | [Sara](#sara) | 54 | 49 |
-| RON-03d.2d | [Sarai](#sarai) | 0 | 13 |
+Se han aplicado 12 marcas X y 8 marcas O. Se conservan las secciones sin columna y se ajusta la bibliografía al texto resultante.
 
-## Criterios de edición
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Abraham](#abraham) | O | O | O | X | O |
+| [Abram](#abram) | X | X | X | X | X |
+| [Sara](#sara) | O | O | O | X | O |
+| [Sarai](#sarai) | X | X | X | X | X |
 
-- Se conserva la cronología provisional de Abraham hasta RON-04. La partida de Harán se distingue de la salida de Ur y se precisa el desenlace de la prueba de Isaac.
-- Las etimologías siguen las notas 115 y 116 de BES. La descripción del parentesco de Sara se atribuye a Abraham conforme a Gn 20:12 y la nota 129.
-- La promesa de numerosas naciones se explica en las fichas. Ninguna de las dos requiere un apartado de Identificación.
-- Las remisiones mantienen sus accesos de lectura y remiten al árbol de la persona correspondiente. Los totales cuentan destinos por ficha. Las referencias compuestas se agrupan con el versículo inicial.
-- La bibliografía se ajustará al texto que se apruebe. La revisión visual de los árboles corresponde a RON-04.
+4 fichas · 234 menciones · 288 destinos de lectura · 16 accesos genealógicos
 
 <a id="abraham"></a>
 

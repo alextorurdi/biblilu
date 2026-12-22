@@ -1,31 +1,29 @@
 # RON-03d.1 · De Reu a la familia de Taré
 
-22 de diciembre de 2026 · Ocho propuestas para revisión · Gn 11:18–32
+22 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/editorial/ron-onomastico/ron03/ron03d1.md)
 
-| Código | Fila de Checklist | Menciones | Destinos de lectura |
-|---|---|---:|---:|
-| RON-03d.1a | Reu | 5 | 4 |
-| RON-03d.1b | Serug | 5 | 4 |
-| RON-03d.1c | Nacor (hijo de Serug) | 5 | 4 |
-| RON-03d.1d | Taré | 8 | 7 |
-| RON-03d.1e | Harán | 7 | 5 |
-| RON-03d.1f | Nacor (hijo de Taré) | 12 | 11 |
-| RON-03d.1g | Milca | 7 | 6 |
-| RON-03d.1h | Isca | 1 | 1 |
+Se han aplicado 21 marcas X y 19 marcas O. Se conservan las secciones sin columna y se ajusta la bibliografía al texto resultante.
 
-## Criterios de edición
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Reu](#reu) | X | O | X | X | O |
+| [Serug](#serug) | X | O | X | X | O |
+| [Nacor (hijo de Serug)](#nacor-i) | X | O | X | X | X |
+| [Taré](#tare) | X | O | O | X | X |
+| [Harán](#haran) | O | O | O | X | O |
+| [Nacor (hijo de Taré)](#nacor-ii) | O | O | O | X | O |
+| [Milca](#milca) | O | O | O | X | O |
+| [Isca](#isca) | X | X | X | X | X |
 
-- Se mantienen los nombres y los subtítulos aprobados. Los dos Nacor se distinguen por el padre. Las cronologías se revisarán en RON-04.
-- Gn 11:26 no establece el orden de nacimiento de los hijos de Taré. Gn 11:28 permite afirmar que Harán murió antes que su padre sin deducir a qué edad. Se distingue al personaje de la ciudad.
-- En la familia de Nacor se separan los ocho hijos de Milca y los cuatro de Reúma. Se conserva la formulación de BES en Gn 29:5, explicada a la luz de Gn 22:23 y 24:15, 29.
-- Se omite Identificación en las ocho fichas. Ninguna de las propuestas atribuye a estos nombres el origen de un pueblo o de una tribu. La semejanza de un nombre personal con el de una ciudad se trata en Etimología.
-- Se conservan las 50 menciones, los 42 destinos de lectura y los 22 accesos genealógicos. El rótulo compuesto Gn 11:27,29 de Harán comparte destino inicial con Gn 11:27. La comprobación visual de las láminas corresponde a RON-04. Las fuentes se ajustarán al aplicar las decisiones del editor.
+8 fichas · 50 menciones · 42 destinos de lectura · 22 accesos genealógicos
+
+<a id="reu"></a>
 
 ## RON-03d.1a · Reu (1787–2026)
 
 *rəʿū*
 
-Hijo de Peleg y abuelo de Nacor, el padre de Taré. Génesis lo sitúa en la línea de Sem que conduce a Abraham (Gn 11:16–26).
+Ancestro de Abraham.
 
 ### Relaciones familiares
 
@@ -50,11 +48,13 @@ Gn 11:18–21 y 1 Cr 1:25.
 
 [Gn 11:18](../../../docs/genesis/11-10/index.html#gn-11-18) (Gn 11:18-20) · [Gn 11:19](../../../docs/genesis/11-10/index.html#gn-11-19) · [Gn 11:20](../../../docs/genesis/11-10/index.html#gn-11-20) · [Gn 11:21](../../../docs/genesis/11-10/index.html#gn-11-21)
 
+<a id="serug"></a>
+
 ## RON-03d.1b · Serug (1819–2049)
 
 *śərūḡ*
 
-Padre de Nacor y abuelo de Taré. Su nombre aparece en la genealogía de los antepasados de Abraham (Gn 11:20–26).
+Ancestro de Abraham.
 
 ### Relaciones familiares
 
@@ -79,11 +79,13 @@ Gn 11:20–24 y 1 Cr 1:26.
 
 [Gn 11:20](../../../docs/genesis/11-10/index.html#gn-11-20) (Gn 11:20-22) · [Gn 11:21](../../../docs/genesis/11-10/index.html#gn-11-21) · [Gn 11:22](../../../docs/genesis/11-10/index.html#gn-11-22) · [Gn 11:23](../../../docs/genesis/11-10/index.html#gn-11-23)
 
+<a id="nacor-i"></a>
+
 ## RON-03d.1c · Nacor (hijo de Serug) (1849–1997)
 
 *nāḥōr*
 
-Padre de Taré y abuelo de Abraham. Uno de sus nietos, el hermano de Abraham, llevaba también el nombre de Nacor (Gn 11:22–26).
+Abuelo de Abraham.
 
 ### Relaciones familiares
 
@@ -93,7 +95,7 @@ Hijo de Serug y nieto de Reu. Nacor tenía veintinueve años cuando nació Taré
 
 ### Etimología
 
-El nombre hebreo *nāḥōr* se ha relacionado con una palabra que designa un resoplido. La explicación es incierta.
+Existen varias posibilidades para su etimología: puede venir de nakhar que significa “resplandecer, brillar” o de naqor, “soplar, exhalar”.
 
 ### Referencias
 
@@ -101,18 +103,20 @@ Gn 11:22–26 y 1 Cr 1:26.
 
 ### Bibliografía
 
-- [Léxico hebreo, H5152](https://biblehub.com/hebrew/5152.htm)
+- BES 2026, Gn 11:22–26.
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 11](https://biblehub.com/commentaries/cambridge/genesis/11.htm)
 
 ### Menciones bíblicas
 
 [Gn 11:22](../../../docs/genesis/11-10/index.html#gn-11-22) (Gn 11:22-24) · [Gn 11:23](../../../docs/genesis/11-10/index.html#gn-11-23) · [Gn 11:24](../../../docs/genesis/11-10/index.html#gn-11-24) · [Gn 11:25](../../../docs/genesis/11-10/index.html#gn-11-25)
 
+<a id="tare"></a>
+
 ## RON-03d.1d · Taré (1878–2083)
 
 *teraḥ*
 
-Padre de Abraham. Salió de Ur de los caldeos con parte de su familia rumbo a Canaán y se estableció en Harán, donde murió (Gn 11:31–32).
+Padre de Abraham.
 
 ### Relaciones familiares
 
@@ -126,7 +130,7 @@ En Ur de los caldeos, Taré vio morir a su hijo Harán. Tiempo después emprendi
 
 ### Etimología
 
-El origen del nombre *teraḥ* es incierto. Génesis lo conserva tanto en la genealogía de Sem como al presentar la historia de la familia de Abram.
+Su nombre podría significar “resplandor” o “elevación”.
 
 ### Referencias
 
@@ -136,11 +140,12 @@ Gn 11:24–32 y 1 Cr 1:26–27.
 
 - BES 2026, notas 79–81
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 11](https://biblehub.com/commentaries/cambridge/genesis/11.htm)
-- [Léxico de Gn 11:27, H8646](https://biblehub.com/lexicon/genesis/11-27.htm)
 
 ### Menciones bíblicas
 
 [Gn 11:24](../../../docs/genesis/11-10/index.html#gn-11-24) (Gn 11:24-32) · [Gn 11:25](../../../docs/genesis/11-10/index.html#gn-11-25) · [Gn 11:26](../../../docs/genesis/11-10/index.html#gn-11-26) · [Gn 11:27](../../../docs/genesis/11-10/index.html#gn-11-27) · [Gn 11:28](../../../docs/genesis/11-10/index.html#gn-11-28) · [Gn 11:31](../../../docs/genesis/11-10/index.html#gn-11-31) · [Gn 11:32](../../../docs/genesis/11-10/index.html#gn-11-32)
+
+<a id="haran"></a>
 
 ## RON-03d.1e · Harán
 
@@ -174,6 +179,8 @@ Gn 11:26–31.
 ### Menciones bíblicas
 
 [Gn 11:26](../../../docs/genesis/11-10/index.html#gn-11-26) (Gn 11:26-28) · [Gn 11:27](../../../docs/genesis/11-10/index.html#gn-11-27) (Gn 11:27,29) · [Gn 11:28](../../../docs/genesis/11-10/index.html#gn-11-28) · [Gn 11:29](../../../docs/genesis/11-10/index.html#gn-11-29) · [Gn 11:31](../../../docs/genesis/11-10/index.html#gn-11-31)
+
+<a id="nacor-ii"></a>
 
 ## RON-03d.1f · Nacor (hijo de Taré)
 
@@ -209,7 +216,17 @@ Gn 11:26–29, 22:20–24, 24:15, 24, 29, 47, 29:5 y 31:53.
 
 ### Menciones bíblicas
 
-[Gn 11:26](../../../docs/genesis/11-10/index.html#gn-11-26) (Gn 11:26-29) · [Gn 11:27](../../../docs/genesis/11-10/index.html#gn-11-27) · [Gn 11:29](../../../docs/genesis/11-10/index.html#gn-11-29) · [Gn 22:20](../../../docs/genesis/20/index.html#gn-22-20) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23) · [Gn 22:24](../../../docs/genesis/20/index.html#gn-22-24) · [Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47) · [Gn 29:5](../../../docs/genesis/29/index.html#gn-29-5) · [Gn 31:53](../../../docs/genesis/30-25/index.html#gn-31-53)
+[Gn 11:26](../../../docs/genesis/11-10/index.html#gn-11-26) (Gn 11:26-29) · [Gn 11:27](../../../docs/genesis/11-10/index.html#gn-11-27) · [Gn 11:29](../../../docs/genesis/11-10/index.html#gn-11-29)
+
+[Gn 22:20](../../../docs/genesis/20/index.html#gn-22-20) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23) · [Gn 22:24](../../../docs/genesis/20/index.html#gn-22-24)
+
+[Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47)
+
+[Gn 29:5](../../../docs/genesis/29/index.html#gn-29-5)
+
+[Gn 31:53](../../../docs/genesis/30-25/index.html#gn-31-53)
+
+<a id="milca"></a>
 
 ## RON-03d.1g · Milca
 
@@ -242,23 +259,29 @@ Gn 11:27–29, 22:20–23 y 24:15, 24, 29, 47.
 
 ### Menciones bíblicas
 
-[Gn 11:29](../../../docs/genesis/11-10/index.html#gn-11-29) · [Gn 22:20](../../../docs/genesis/20/index.html#gn-22-20) (Gn 22:20-23) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23) · [Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47)
+[Gn 11:29](../../../docs/genesis/11-10/index.html#gn-11-29)
+
+[Gn 22:20](../../../docs/genesis/20/index.html#gn-22-20) (Gn 22:20-23) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23)
+
+[Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47)
+
+<a id="isca"></a>
 
 ## RON-03d.1h · Isca
 
 *yiskāh*
 
-Hija de Harán y sobrina de Abraham. Génesis la menciona una sola vez, junto a su hermana Milca (Gn 11:29).
+Sobrina de Abraham.
 
 ### Relaciones familiares
 
-Isca era nieta de Taré y hermana de Lot y Milca. Su tío Nacor se casó con Milca (Gn 11:27–29).
+Hija de Harán, hermana de Milca y Lot (Gn 11:29), sobrina de Abraham y Nacor (hijo de Taré).
 
 [Lámina 06](../../../docs/apendices/genealogias/index.html#persona=isca&lamina=06) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=isca&lamina=general)
 
 ### Etimología
 
-El nombre *yiskāh* se ha relacionado con una raíz que significa «mirar» u «observar». La interpretación es incierta.
+Su nombre proviene de la raíz sākāh, que puede referirse a "ver", "mirar" o "observar".
 
 ### Referencias
 

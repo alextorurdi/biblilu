@@ -1,31 +1,27 @@
 # RON-03d.3 · La familia de Nacor
 
-22 de diciembre de 2026 · Catorce propuestas para revisión · Gn 22:20–24
+22 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/b79718441d39a9dca1abd245ffdb5287377248b6/editorial/ron-onomastico/ron03/ron03d3.md)
 
-| Código | Ficha | Menciones | Destinos de lectura |
-|---|---|---:|---:|
-| RON-03d.3a | [Uz (hijo de Nacor)](#uz-ii) | 1 | 1 |
-| RON-03d.3b | [Buz](#buz) | 1 | 1 |
-| RON-03d.3c | [Kemuel](#kemuel) | 1 | 1 |
-| RON-03d.3d | [Aram (hijo de Kemuel)](#aram-ii) | 1 | 1 |
-| RON-03d.3e | [Quesed](#kesed) | 2 | 1 |
-| RON-03d.3f | [Hazo](#hazo) | 1 | 1 |
-| RON-03d.3g | [Pildas](#pildas) | 1 | 1 |
-| RON-03d.3h | [Jidlaf](#jidlaf) | 1 | 1 |
-| RON-03d.3i | [Betuel](#betuel) | 10 | 9 |
-| RON-03d.3j | [Reúma](#reuma) | 1 | 1 |
-| RON-03d.3k | [Teba](#teba) | 1 | 1 |
-| RON-03d.3l | [Gaham](#gaham) | 1 | 1 |
-| RON-03d.3m | [Tahas](#tahas) | 1 | 1 |
-| RON-03d.3n | [Maaca](#maaca) | 2 | 1 |
+Se han aplicado 21 marcas X y 49 marcas O. Se conservan las secciones sin columna y se ajusta la bibliografía al texto resultante.
 
-## Criterios de edición
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Uz (hijo de Nacor)](#uz-ii) | O | O | O | O | O |
+| [Buz](#buz) | O | O | O | O | O |
+| [Kemuel](#kemuel) | O | O | O | O | O |
+| [Aram (hijo de Kemuel)](#aram-ii) | O | O | O | O | O |
+| [Quesed](#kesed) | O | O | O | O | O |
+| [Hazo](#hazo) | X | O | O | O | O |
+| [Pildas](#pildas) | X | O | O | O | X |
+| [Jidlaf](#jidlaf) | X | O | O | O | O |
+| [Betuel](#betuel) | O | O | O | X | X |
+| [Reúma](#reuma) | X | X | X | X | O |
+| [Teba](#teba) | X | O | X | X | O |
+| [Gaham](#gaham) | X | O | X | X | O |
+| [Tahas](#tahas) | X | O | X | X | X |
+| [Maaca](#maaca) | O | O | X | O | O |
 
-- Se distingue a los ocho hijos de Milca de los cuatro de Reúma. El texto llama a Uz «el mayor». Para los demás se conserva el orden de la lista sin deducir edades.
-- Aram es hijo de Kemuel. La posible relación con los arameos se trata en su ficha. En Uz, Buz, Aram, Quesed y Maaca la introducción resume la identificación propuesta.
-- La ficha de Maaca sigue la lámina 07 y el árbol general. Gn 22:24 deja abierto el sexo de esta persona. La posible relación con los maacatitas se estudia por separado.
-- Los 25 rótulos corresponden a 22 destinos por ficha. En Quesed y Maaca se unifican las formas «Gn» y «Génesis» en la presentación. El intervalo de Betuel comparte enlace con su primer versículo.
-- Se cotejaron 29 accesos con los nodos del visor y con las correspondencias entre personas y fichas. La comprobación visual queda para RON-04. La bibliografía se ajustará al texto aprobado.
+14 fichas · 25 menciones · 22 destinos de lectura · 29 accesos genealógicos
 
 <a id="uz-ii"></a>
 
@@ -204,7 +200,7 @@ Gn 11:31, 22:20–24 y Job 1:17.
 
 *ḥăzō*
 
-Hijo de Nacor y Milca. Su nombre aparece entre los de Quesed y Pildas en la noticia que recibió Abraham sobre la familia de su hermano.
+Quinto hijo de Nacor con Milca.
 
 ### Relaciones familiares
 
@@ -234,7 +230,7 @@ Gn 22:20–24.
 
 *pildāš*
 
-Hijo de Nacor y Milca y sobrino de Abraham. Génesis lo menciona entre Hazo y Jidlaf.
+Sexto hijo de Nacor con Milca.
 
 ### Relaciones familiares
 
@@ -244,7 +240,7 @@ Hijo de Nacor, hermano de Abraham, y de Milca. Sus hermanos fueron Uz, Buz, Kemu
 
 ### Etimología
 
-El origen y el significado de *pildāš* son inciertos.
+Pildas significa "llama" o "ardor".
 
 ### Referencias
 
@@ -252,7 +248,8 @@ Gn 22:20–24.
 
 ### Bibliografía
 
-- [Léxico hebreo, H6394](https://biblehub.com/hebrew/6394.htm)
+- BES 2026, Gn 22:20–24.
+- [Smith’s Bible Dictionary, «Pildash»](https://classic.net.bible.org/dictionary.php/dictionary.php?word=Pildash)
 
 ### Menciones bíblicas
 
@@ -264,7 +261,7 @@ Gn 22:20–24.
 
 *yiḏlāp̄*
 
-Hijo de Nacor y Milca. Su nombre precede al de Betuel, padre de Rebeca, en la genealogía de Nacor.
+Séptimo hijo de Nacor con Milca.
 
 ### Relaciones familiares
 
@@ -308,7 +305,7 @@ Rebeca se presentó al siervo de Abraham como hija de Betuel. Cuando el siervo e
 
 ### Etimología
 
-El nombre contiene el elemento *ʾēl*, «Dios». Se ha propuesto la lectura «hombre de Dios», pero el sentido de la primera parte del nombre es incierto.
+Betuel significa "morada de Dios".
 
 ### Referencias
 
@@ -317,12 +314,17 @@ Gn 22:20–24, 24:15, 24, 29, 47, 50–51, 25:20–26 y 28:1–5.
 ### Bibliografía
 
 - BES 2026, Gn 24:15–51 y 28:1–5.
-- [Léxico hebreo, H1328](https://biblehub.com/hebrew/1328.htm)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 22:20–24](https://biblehub.com/commentaries/cambridge/genesis/22.htm)
 
 ### Menciones bíblicas
 
-[Gn 22:22](../../../docs/genesis/20/index.html#gn-22-22) (Gn 22:22-23) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23) · [Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47) · [Gn 24:50](../../../docs/genesis/24/index.html#gn-24-50) · [Gn 25:20](../../../docs/genesis/25-19/index.html#gn-25-20) · [Gn 28:2](../../../docs/genesis/27-41/index.html#gn-28-2) · [Gn 28:5](../../../docs/genesis/27-41/index.html#gn-28-5)
+[Gn 22:22](../../../docs/genesis/20/index.html#gn-22-22) (Gn 22:22-23) · [Gn 22:23](../../../docs/genesis/20/index.html#gn-22-23)
+
+[Gn 24:15](../../../docs/genesis/24/index.html#gn-24-15) · [Gn 24:24](../../../docs/genesis/24/index.html#gn-24-24) · [Gn 24:47](../../../docs/genesis/24/index.html#gn-24-47) · [Gn 24:50](../../../docs/genesis/24/index.html#gn-24-50)
+
+[Gn 25:20](../../../docs/genesis/25-19/index.html#gn-25-20)
+
+[Gn 28:2](../../../docs/genesis/27-41/index.html#gn-28-2) · [Gn 28:5](../../../docs/genesis/27-41/index.html#gn-28-5)
 
 <a id="reuma"></a>
 
@@ -330,11 +332,11 @@ Gn 22:20–24, 24:15, 24, 29, 47, 50–51, 25:20–26 y 28:1–5.
 
 *rəʾūmāh*
 
-Concubina de Nacor, hermano de Abraham. La noticia que recibió Abraham sobre su familia concluye con los nombres de los cuatro hijos de Reúma.
+Concubina de Nacor (hijo de Taré), hermano de Abraham.
 
 ### Relaciones familiares
 
-Reúma tuvo con Nacor a Teba, Gaham, Tahas y Maaca. Nacor tuvo otros ocho hijos con Milca, entre ellos Betuel, padre de Rebeca (Gn 22:20–24).
+Concubina de Nacor (hijo de Taré) y madre de Teba, Gaham, Tahas y Maaca.
 
 [Lámina 07](../../../docs/apendices/genealogias/index.html#persona=reuma&lamina=07) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=reuma&lamina=general)
 
@@ -360,7 +362,7 @@ Gn 22:20–24.
 
 *ṭeḇaḥ*
 
-Hijo de Nacor y de su concubina Reúma. Encabeza la lista de los cuatro hijos de esta unión.
+Uno de los hijos de Reúma, concubina de Nacor (hijo de Taré).
 
 ### Relaciones familiares
 
@@ -390,7 +392,7 @@ Gn 22:20–24.
 
 *gaḥam*
 
-Hijo de Nacor y Reúma y sobrino de Abraham. Génesis lo menciona entre Teba y Tahas.
+Uno de los hijos de Reúma, concubina de Nacor (hijo de Taré).
 
 ### Relaciones familiares
 
@@ -420,7 +422,7 @@ Gn 22:20–24.
 
 *taḥaš*
 
-Hijo de Nacor y Reúma. Figura junto a Teba, Gaham y Maaca en la genealogía del hermano de Abraham.
+Uno de los hijos de Reúma, concubina de Nacor (hijo de Taré).
 
 ### Relaciones familiares
 
@@ -430,16 +432,16 @@ Hijo de Nacor y Reúma y hermano de Teba, Gaham y Maaca. Sus medios hermanos por
 
 ### Etimología
 
-El nombre coincide en hebreo con *taḥaš*, término de significado discutido que aparece en las descripciones del tabernáculo (Éx 25:5). El sentido del nombre personal es incierto.
+Tahas puede significar "fuerte" o "apresurarse".
 
 ### Referencias
 
-Gn 22:20–24 y Éx 25:5.
+Gn 22:20–24.
 
 ### Bibliografía
 
-- [Léxico hebreo, H8477](https://biblehub.com/hebrew/8477.htm)
-- [Léxico hebreo, H8476](https://biblehub.com/hebrew/8476.htm)
+- BES 2026, Gn 22:20–24.
+- [Blue Letter Bible, nombre y aparición de Tahas, H8477](https://www.blueletterbible.org/lexicon/h8477/lsb/wlc/0-5/)
 
 ### Menciones bíblicas
 
