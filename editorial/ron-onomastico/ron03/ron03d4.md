@@ -1,10 +1,16 @@
 # RON-03d.4 · Lot y su descendencia
 
-22 de diciembre de 2026 · Tres propuestas para revisión · Gn 11–19
+22 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/85aa9bf69b4fcc6ffa17b44b0b961b019233fd85/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/85aa9bf69b4fcc6ffa17b44b0b961b019233fd85/editorial/ron-onomastico/ron03/ron03d4.md)
 
-[Lot](#lot) · [Moab](#moab) · [Ben-ammi](#ben-ammi)
+Se han aplicado 0 marcas X y 15 marcas O. Se conservan las secciones sin columna y se ajusta la bibliografía al texto resultante.
 
-La identificación de los dos pueblos sigue Gn 19:37–38 y la nota 127 de BES. La afirmación de la hija mayor se limita a la falta de hombres en aquel lugar (Gn 19:31). Los enlaces a Gn 14:1 en Lot y a Gn 19:30 en Moab y Ben-ammi abren el pasaje completo. La revisión visual queda para RON-04.
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Lot](#lot) | O | O | O | O | O |
+| [Moab](#moab) | O | O | O | O | O |
+| [Ben-ammi](#ben-ammi) | O | O | O | O | O |
+
+Los enlaces de Lot a Gn 14:1 y de Moab y Ben-ammi a Gn 19:30 abren los respectivos pasajes.
 
 3 fichas · 42 menciones · 37 destinos de lectura · 7 accesos genealógicos
 
