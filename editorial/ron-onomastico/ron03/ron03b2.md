@@ -27,7 +27,7 @@ Se aplicaron 37 marcas X y 18 O. Se conservan las 26 menciones, los 23 destinos 
 ## Observaciones de control
 
 - **Jabal.** La X conserva la Identificación anterior con la glosa de Hess. La introducción aprobada también describe la actividad pastoril. Se registra la repetición y la discrepancia con el criterio de identificación colectiva, sin extender ese uso a otras fichas.
-- **Zila.** La X conserva la redacción familiar y su referencia a Gn 4:23. El nacimiento de Tubal-caín figura en Gn 4:22. El versículo 23 recoge las palabras de Lamec. Queda anotado para el cotejo de referencias de RON-05.
+- **Zila.** Corrección expresa del editor del 22 de diciembre de 2026, posterior a la X. La cita del nacimiento de Tubal-caín se corrige a Gn 4:22. Se conserva Gn 4:23 por las palabras de Lamec a Ada y Zila.
 - **Bibliografía.** Las citas nominales conservadas remiten a la bibliografía de BIBLILU. Se mantienen los apoyos de las secciones aceptadas y de las lecturas anteriores que siguen presentes. Queda pendiente en RON-05 la localización exacta en Hess (2007) de las atribuciones conservadas en Irad, Mehujael, Metusael, Zila y Jabal.
 
 ## RON-03b.2a · Enoc (hijo de Caín)
@@ -196,7 +196,7 @@ Mujer de Lamec (hijo de Metusael), descendiente de Caín.
 
 ### Relaciones familiares
 
-Mujer de Lamec (hijo de Metusael) (Gn 4:19). Dió a luz a Tubal-caín (Gn 4:23) y Naama (Gn 4:22).
+Mujer de Lamec (hijo de Metusael) (Gn 4:19). Dió a luz a Tubal-caín (Gn 4:22) y Naama (Gn 4:22).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=zila&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=zila&lamina=general)
 
