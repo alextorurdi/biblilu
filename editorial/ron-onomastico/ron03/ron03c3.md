@@ -1,42 +1,39 @@
 # RON-03c.3 · Descendencia de Cam
 
-22 de diciembre de 2026 · Dos lotes de propuestas para revisión · Gn 10:6–20
+22 de diciembre de 2026 · [Decisiones aplicadas](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuesta previa](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/ron03c3.md)
 
-Los lotes anteriores de Noé y de Jafet conservan su estado pendiente. No se han aplicado decisiones nuevas en esta fase.
+59 marcas X conservan la sección anterior y 46 marcas O aceptan la propuesta. Se mantienen los apartados sin columna y se ajustan las referencias bibliográficas al texto resultante. La conservación de una frase por decisión editorial no certifica el respaldo de sus fuentes. La comprobación de cada cita queda para RON-05.
 
-| Código | Ficha | Identificación propuesta |
-|---|---|---|
-| RON-03c.3A.1 | Cus | Nubia y conexiones con Arabia |
-| RON-03c.3A.2 | Seba (hijo de Cus) | Valle del Nilo, probablemente en África |
-| RON-03c.3A.3 | Havila (hijo de Cus) | Incierta. Arabia |
-| RON-03c.3A.4 | Sabta | Incierta. Sabota en Hadramaut |
-| RON-03c.3A.5 | Raama | Suroeste de Arabia |
-| RON-03c.3A.6 | Sabteca | Incierta. Región del golfo Pérsico |
-| RON-03c.3A.7 | Seba (hijo de Raama) | Saba, en el actual Yemen |
-| RON-03c.3A.8 | Dedán (hijo de Raama) | Dadán, en AlUla |
-| RON-03c.3A.9 | Nimrod | Sin apartado colectivo |
-| RON-03c.3A.10 | Put | Antigua Libia. Alternativa de Punt |
-| RON-03c.3B.1 | Mizraim | Egipto |
-| RON-03c.3B.2 | Ludim | Incierta. Norte de África o Lidia |
-| RON-03c.3B.3 | Anamim | Incierta. Cirenaica u oasis de Egipto |
-| RON-03c.3B.4 | Lehabim | Antiguos pueblos libios |
-| RON-03c.3B.5 | Naftuhim | Bajo Egipto o entorno de Menfis |
-| RON-03c.3B.6 | Patrusim | Patros, Alto Egipto |
-| RON-03c.3B.7 | Casluhim | Incierta. Hipótesis norteafricana |
-| RON-03c.3B.8 | Caftorim | Caftor, habitualmente Creta |
-| RON-03c.3B.9 | Canaán | Cananeos del Levante |
-| RON-03c.3B.10 | Sidón | Sidonios de la costa fenicia |
-| RON-03c.3B.11 | Het | Heteos de Canaán. Relación incierta con Hatti |
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| Cus | O | X | X | X | O |
+| Seba (hijo de Cus) | O | X | O | X | X |
+| Havila (hijo de Cus) | O | X | O | O | O |
+| Sabta | O | X | X | X | X |
+| Raama | O | X | O | X | X |
+| Sabteca | O | X | X | X | X |
+| Seba (hijo de Raama) | O | X | O | X | X |
+| Dedán (hijo de Raama) | O | X | O | X | X |
+| Nimrod | X | X | O | X | X |
+| Put | O | X | O | O | O |
+| Mizraim | O | X | X | X | X |
+| Ludim | O | X | O | X | X |
+| Anamim | O | X | X | X | X |
+| Lehabim | O | X | X | O | X |
+| Naftuhim | O | X | X | O | X |
+| Patrusim | O | X | O | X | X |
+| Casluhim | O | X | O | X | X |
+| Caftorim | O | X | O | X | O |
+| Canaán | O | X | O | O | X |
+| Sidón | O | O | O | O | X |
+| Het | O | X | O | O | X |
 
-## Criterios para la revisión
+## Observaciones de control
 
-- **RON-03c.3A · Cus, su descendencia y Put.** Los dos Seba de Gn 10:7 se distinguen por el padre y por la grafía hebrea. Nimrod se trata como personaje, sin comparaciones extrabíblicas. Se incluye a Raama entre sus hermanos por Gn 10:7–8. Se sigue la lectura de BES 2026 «gran arquero» y se recoge la alternativa de la nota 71. Asur corresponde al lote de Sem. Put conserva la ruta histórica de Fut.
-- **RON-03c.3B · Mizraim y Canaán.** Se mantienen como colectivos los siete nombres de Gn 10:13–14. Casluhim y Caftorim distinguen el orden del texto masorético, la decisión de BES y el árbol. Sidón y Het tienen remisiones breves a Tribus. Los nueve pueblos de Gn 10:16–18 ya enlazados a Tribus no se convierten en fichas personales.
-- **Controles.** Se conservan 62 menciones y 46 destinos distintos sumados por ficha. El modelo aporta 42 enlaces al árbol general y a la lámina 04. Su presencia se ha cotejado con RON-02. El ensayo del visor se reserva para RON-04.
-- **Retornos.** De los 46 destinos, 31 contienen enlace directo a la misma ficha, siete empiezan en un versículo de un intervalo sin enlace propio, siete de Gn 23 llevan a Heteos y Gn 10:19 lleva a la ciudad de Sidón en Lugares. No se cambian las prioridades HOM.
-- **Bibliografía.** Las referencias de apoyo no añaden menciones. Se propone la bibliografía por ficha a partir del texto redactado. Se ajustará tras las decisiones editoriales. El cotejo sistemático de las citas complementarias se mantiene en RON-05.
-
-## RON-03c.3A · Cus, su descendencia y Put
+- **Nimrod.** La X conserva la comparación con personajes extrabíblicos. La atribución de la torre a Nimrod pertenece a tradiciones posteriores. Gn 11:1–9 no lo menciona. La lista familiar conservada omite a Raama (Gn 10:7).
+- **Raama.** La introducción aceptada sitúa al pueblo en el suroeste de Arabia. El texto anterior dice noreste y menciona la frontera de Yemen y Omán. Queda por resolver esta discordancia.
+- **Sabteca.** La Identificación conservada sitúa el Cuerno de África y el sur de Arabia a orillas del mar Muerto. El mar que separa ambas regiones es el Rojo. El posible vínculo con el golfo Pérsico de la introducción es otra propuesta.
+- **Casluhim y Caftorim.** Se conserva la explicación de la nota 72 en Hechos bíblicos. Los enlaces de «hijos de Het» en Gn 23 mantienen el destino tribal.
 
 ## RON-03c.3A.1 · Cus
 
@@ -46,19 +43,13 @@ Hijo de Cam cuyo nombre suele designar a Nubia, al sur de Egipto. La genealogía
 
 ### Relaciones familiares
 
-Hermano de Mizraim, Put y Canaán. Génesis enumera cinco hijos de Cus, Seba, Havila, Sabta, Raama y Sabteca. A continuación presenta a Nimrod como otro hijo suyo (Gn 10:6–8).
+Hijo de Cam, nieto de Noé, hermano de Mizraim, Fut y Canaán (Gn 10:6). Fue padre de Seba (hijo de Cus), Havila (hijo de Cus), Sabta, Raama, Sabteca y Nimrod (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=cus&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=cus&lamina=general)
 
-### Hechos bíblicos
-
-La lista se detiene en Raama para nombrar a sus hijos Seba y Dedán. Después, el relato sobre Nimrod traslada la atención a las ciudades de Sinar y Asiria (Gn 10:7–12).
-
 ### Identificación
 
-En el valle del Nilo, Cus corresponde a la región de Nubia, que se extendía al sur de Egipto por el actual Sudán. Allí se desarrolló el reino de Kush. La lista de Génesis incluye también comunidades de la orilla arábiga del mar Rojo.
-
-Para explicar la presencia de Nimrod en esta rama, se ha propuesto que la semejanza de nombres favoreció una asociación con los casitas de Mesopotamia. Esta hipótesis se refiere a la composición de la lista y no demuestra un parentesco entre los casitas y los habitantes de Nubia.
+Se le considera ancestro de los cusitas. El Reino de Kush fue una antigua civilización ubicada al sur de Egipto, en el actual Sudán, que prosperó entre el 2500 a.C. y el 350 d.C. Fue conocido por su riqueza en oro, hierro y otros recursos y mantuvo relaciones comerciales y culturales con Egipto, llegando incluso a dominarlo brevemente durante el período de los faraones kushitas (Dinastía XXV). Sus distintas capitales (Kerma, Napata y Meroe) fueron un centro de desarrollo artístico, arquitectónico y religioso distintivo en el noreste de África. No obstante, el término cusita se amplió con el tiempo para referirse a diversos pueblos de ambas orillas del Mar Rojo, abarcando tanto a árabes como a etíopes. Asimismo, en la Biblia se menciona un pueblo semítico del sur de Israel, conocido por los egipcios como Kwshw y en las Escrituras como Kush o Kushán (2 Cr 14:8, Hab 3:7), posiblemente relacionado con la esposa de Moisés (Nm12:1). Esta diversidad en la aplicación del término refleja la amplia distribución de los descendietes de Cus, cuyos hijos parecen representar un abanico geográfico que abarca desde África hasta Mesopotamia. [Demsky, 2023]
 
 ### Etimología
 
@@ -70,8 +61,8 @@ Gn 10:6–12, 1 Cr 1:8–10 e Is 43:3.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -85,7 +76,7 @@ Primero de los hijos de Cus en la lista de Génesis. Su nombre suele vincularse 
 
 ### Relaciones familiares
 
-Hermano de Havila, Sabta, Raama, Sabteca y Nimrod. Otro Seba figura en el mismo versículo como hijo de Raama y, por tanto, sobrino suyo (Gn 10:7–8).
+Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Havila (hijo de Cus), Sabta, Raama, Sabteca y Nimrod (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=seba_c&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=seba_c&lamina=general)
 
@@ -95,11 +86,11 @@ Isaías menciona a Seba junto a Egipto y Cus. El Salmo 72 nombra por separado lo
 
 ### Identificación
 
-La proximidad de Seba a Egipto y Cus en Isaías favorece una localización africana. Se ha propuesto situar a sus habitantes en el alto valle del Nilo. Otra lectura considera el nombre una variante del de Saba, en Arabia. La distinción entre ambos en Gn 10:7 y Sal 72:10 favorece la primera propuesta.
+Representante o fundador del pueblo de los sabeos, los cuales son mencionados en las Escrituras como hombres de elevada estatura y aliados de Egipto y Etiopía (Is 43:3, 45:14). A veces se le asocia con el Reino de Saba en la península arábiga, aunque en las propias Escrituras aparecen como un pueblo independiente (Sal 72:10); por lo que también se ha propuesto una identificación alternativa con algún reino africano autónomo en la zona de Nubia o Etiopía relacionado con los cusitas. [Redford, 2001]
 
 ### Etimología
 
-La grafía *səḇāʾ* comienza con la letra hebrea *sámej* (ס). El nombre del hijo de Raama, *šəḇāʾ*, empieza con *šin* (שׁ). Esta diferencia permite reconocer las dos entradas en el texto hebreo.
+Podría derivar de la raíz hebrea sava, que significa "saciado," "abundante," o "completo." Esto podría reflejar una región conocida por su riqueza o prosperidad. (Gn 10:7; 1 Cr 1:9)
 
 ### Referencias
 
@@ -109,6 +100,7 @@ Gn 10:7, 1 Cr 1:9, Sal 72:10 e Is 43:3, 45:14.
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:7 y notas](https://www.biblegateway.com/passage/?search=Genesis+10%3A7&version=NET)
+- [Redford, 2001](../../../docs/bibliografia/index.html#bib-redford-d-2001-35)
 
 ### Menciones bíblicas
 
@@ -122,7 +114,7 @@ Hijo de Cus y nieto de Cam. El pueblo asociado con su nombre es de identificaci�
 
 ### Relaciones familiares
 
-Havila aparece entre Seba y Sabta. La genealogía de Sem menciona a otro Havila entre los hijos de Joctán (Gn 10:7, 26–29).
+Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Sabta, Raama Sabteca y Nimrod (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=havila_c&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=havila_c&lamina=general)
 
@@ -159,17 +151,17 @@ Hijo de Cus de identificación incierta. Se ha relacionado su nombre con Sabota,
 
 ### Relaciones familiares
 
-Sabta ocupa el tercer lugar en la lista de Gn 10:7, entre Havila y Raama. Sabteca figura por separado al final de la enumeración.
+Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Raama, Sabteca y Nimrod (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=sabta&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=sabta&lamina=general)
 
 ### Identificación
 
-La propuesta arábiga se apoya en el parecido con el nombre de Sabota, la antigua ciudad de Shabwa, en el actual Yemen. También se han sugerido localizaciones africanas por la relación de Cus con Nubia. Génesis no ofrece otros datos sobre este grupo.
+Se cree que se relaciona con la ciudad de Shabwah, la capital del Reino de Hadramaut, el cuál estaba ubicado en el sureste de Arabia (actual Yemen y Omán). Este reino fue una civilización influyente del primer milenio a.C., conocida por su comercio de incienso y mirra. Controlaba rutas comerciales clave que conectaban Arabia con África y Mesopotamia y prosperó como un centro de riqueza y cultura, manteniendo una importante red de contactos en el mundo antiguo. [Kitchen, 2003]
 
 ### Etimología
 
-La semejanza entre *saḇtāh* y Sabota ha servido para proponer una identificación geográfica. Se desconoce el significado del nombre.
+Puede derivar de la raíz semítica sabat, que podría significar "golpear," "rodear" o "rodeado." (Gn 10:7; 1 Cr 1:9)
 
 ### Referencias
 
@@ -178,7 +170,7 @@ Gn 10:7 y 1 Cr 1:9.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Kitchen, 2003](../../../docs/bibliografia/index.html#bib-kitchen-k-2003-34)
 
 ### Menciones bíblicas
 
@@ -192,7 +184,7 @@ Hijo de Cus y padre de Seba y Dedán. Se suele situar al pueblo de Raama en el s
 
 ### Relaciones familiares
 
-Raama aparece después de Sabta y antes de Sabteca. Es el único de los cinco hijos de Cus enumerados en Gn 10:7 cuyos hijos se nombran en ese mismo versículo.
+Hijo de Cus, nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Sabta, Sabteca y Nimrod (Gn 10:7-12). Fue padre de Seba (hijo de Raama) y Dedán (Gn 10:7).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=raama&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=raama&lamina=general)
 
@@ -202,11 +194,11 @@ Ezequiel menciona a los mercaderes de Seba y Raama entre quienes abastecían a T
 
 ### Identificación
 
-Se ha propuesto relacionar a Raama con una localidad del sur de Arabia conocida por las consonantes *Rgmt*. Su posición entre las regiones de Dedán y Saba encajaría con las relaciones comerciales descritas por Ezequiel. La correspondencia entre ambos nombres presenta dificultades lingüísticas.
+Se suele identificar con el Reino de Ragma, una antigua entidad comercial situada en el noreste de Arabia, en la acutal frontera entre Yemen y Omán. Era conocido por su participación en el comercio de especias, oro y piedras preciosas (Ez 27:22) y desempeñó un papel clave como intermediario en las rutas marítimas que conectaban Arabia, África y el Mediterráneo. [Demsky, 2023]
 
 ### Etimología
 
-El sentido de *raʿmāh* sigue siendo incierto. La semejanza con un verbo hebreo que significa «tronar» no basta para explicar el nombre de este pueblo.
+Podría derivar de raam, “tronar” o “rugir”. (Gn 10:7-8; 1 Cr 1:9)
 
 ### Referencias
 
@@ -214,9 +206,9 @@ Gn 10:7, 1 Cr 1:9 y Ez 27:22.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, Gn 10:7 y notas](https://www.biblegateway.com/passage/?search=Genesis+10%3A7&version=NET)
 - [Ez 27:20–22, NIV](https://www.biblegateway.com/passage/?search=Ezek+27%3A20-Ezek+27%3A22)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -230,17 +222,17 @@ Hijo de Cus de identificación incierta. Una de las propuestas sitúa a sus desc
 
 ### Relaciones familiares
 
-Sabteca cierra la lista de cinco hijos de Cus que precede a la mención de los hijos de Raama. Sabta ocupa un lugar distinto en esa lista (Gn 10:7).
+Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Raama y Nimrod (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=sabteca&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=sabteca&lamina=general)
 
 ### Identificación
 
-Se ha sugerido relacionar el nombre con Samudake, localidad situada hacia el golfo Pérsico. La genealogía de 1 Crónicas repite el nombre sin aportar otros indicios geográficos. No se conoce con seguridad qué comunidad designaba.
+No existe consenso sobre su identificación con un pueblo o tribu específico. No obstante, la mayoría de autores coincide en relacionarlo con pueblos ubicados en alguna de las dos orillas del Mar Muerto (el Cuerno de África o el sur de Arabia) dedicados al comercio; ya que los hijos de Cus se distribuyen principalmente por esa región. [Redford, 2001]
 
 ### Etimología
 
-El significado de *saḇtəḵāʾ* es incierto. El parecido con Sabta no demuestra que ambos nombres tengan el mismo origen.
+Podría estar relacionado con la raíz semítica sabat, que implica "rodear" o "envolver," combinada con un elemento adicional como kah, que puede denotar "fuerza" o "resplandor. (Gn 10:7; 1 Cr 1:9)
 
 ### Referencias
 
@@ -249,8 +241,8 @@ Gn 10:7 y 1 Cr 1:9.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [NET Bible, Gn 10:7 y notas](https://www.biblegateway.com/passage/?search=Genesis+10%3A7&version=NET)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Redford, 2001](../../../docs/bibliografia/index.html#bib-redford-d-2001-35)
 
 ### Menciones bíblicas
 
@@ -264,7 +256,7 @@ Hijo de Raama cuyo nombre se asocia con Saba, reino del sur de Arabia con centro
 
 ### Relaciones familiares
 
-Hermano de Dedán y nieto de Cus. En Gn 10:7, Seba es también el nombre de uno de los hermanos de su padre. Otras genealogías mencionan a un Seba hijo de Joctán y a un Seba hijo de Jocsán (Gn 10:28 y 25:3).
+Hijo de Raama, descendiente de Cam y Noé, hermano de Dedán (Gn 10:7).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=seba_r&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=seba_r&lamina=general)
 
@@ -274,11 +266,11 @@ Los mercaderes de Seba y Raama llevaban a Tiro especias, piedras preciosas y oro
 
 ### Identificación
 
-El reino de Saba prosperó gracias a la agricultura de regadío en torno a Marib y al comercio de aromáticos por las rutas caravaneras de Arabia. La aparición del nombre en varias genealogías bíblicas refleja la diversidad de vínculos que el texto atribuye a los pueblos de la región.
+Existe cierta confusión entre él y su tío, Seba (hijo de Cus) hijo de Cus. Por regla general, éste último se asocia más con África mientras que Seba (hijo de Raama), dado el contexto arábigo de su padre, se asocia más con el Reino de Saba. Éste estuvo ubicado en el sur de Arabia (actual Yemen) y fue una de las civilizaciones más influyentes del primer milenio a.C.. Era conocido por el comercio de incienso, mirra y especias. Su capital, Marib, albergaba una impresionante arquitectura, incluido el famoso dique de Marib, que sostenía una avanzada red de irrigación. Saba mantuvo extensos contactos comerciales con el Cuerno de África, Egipto y Mesopotamia, consolidándose como un eje cultural y económico en la antigüedad. [Redford, 2001]
 
 ### Etimología
 
-El hebreo *šəḇāʾ* corresponde al nombre de Saba. Su consonante inicial lo distingue de *səḇāʾ*, el hijo de Cus, aunque BES 2026 escribe ambos nombres de la misma manera.
+Podría derivar de la raíz hebrea sava, que significa "saciado," "abundante," o "completo." Esto podría reflejar una región conocida por su riqueza o prosperidad. (Gn 10:7; 1 Cr 1:9)
 
 ### Referencias
 
@@ -289,6 +281,7 @@ Gn 10:7, 28, 25:3, 1 Cr 1:9 y Ez 27:22.
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [UNESCO, Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/)
 - [Ez 27:20–22, NIV](https://www.biblegateway.com/passage/?search=Ezek+27%3A20-Ezek+27%3A22)
+- [Redford, 2001](../../../docs/bibliografia/index.html#bib-redford-d-2001-35)
 
 ### Menciones bíblicas
 
@@ -302,7 +295,7 @@ Hijo de Raama asociado con Dadán, antiguo centro comercial del oasis de AlUla, 
 
 ### Relaciones familiares
 
-Hermano de Seba y nieto de Cus. La genealogía de los hijos de Abraham y Cetura menciona también a una pareja de hermanos llamados Seba y Dedán, hijos de Jocsán (Gn 10:7 y 25:1–3).
+Hijo de Raama, descendiente de Cam y Noé, hermano de Seba (hijo de Raama) (Gn 10:7).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=dedan_r&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=dedan_r&lamina=general)
 
@@ -312,11 +305,11 @@ Ezequiel incluye a Dedán entre los socios comerciales de Tiro y menciona los te
 
 ### Identificación
 
-El oasis de Dadán fue centro de los reinos de Dadán y Lihyán en distintas etapas de su historia. Su posición en las rutas que atravesaban Arabia favoreció el intercambio de mercancías. El nombre bíblico puede designar tanto al lugar como a la comunidad vinculada con él.
+Se identifica con el Reino de Lihyan cuya capital fue Dedán. Éste fue un importante reino árabe en el noroeste de Arabia, cerca del actual sitio arqueológico de Al-'Ula. Floreció entre los siglos VI y III a.C., desempeñando un papel clave en las rutas de caravanas que conectaban Arabia del sur con Mesopotamia, Egipto y el Mediterráneo. Lihyan destacó por su avanzada organización política y su control estratégico del comercio de incienso, especias y otros bienes valiosos. [Glueck, 1951]
 
 ### Etimología
 
-La forma hebrea *dəḏān* se compara con el nombre antiguo del oasis. El sentido original del topónimo es incierto.
+Podría derivar de la raíz hebrea dod, que significa "amor" o "tío," lo que podría interpretarse como "amado" o "pariente cercano." Otra posibilidad es que esté vinculado a dadah, que implica "moverse" o "andar errante," lo cual podría describir una característica nómada o mercantil. (Gn 10:7; 1 Cr 1:9)
 
 ### Referencias
 
@@ -327,6 +320,7 @@ Gn 10:7, 25:3, 1 Cr 1:9 y Ez 27:20.
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [Experience AlUla, «Dadan», p. 12](https://www.experiencealula.com/content/dam/rcudxp/global/pdf/en-alulaofficial.pdf#page=12)
 - [Ez 27:20–22, NIV](https://www.biblegateway.com/passage/?search=Ezek+27%3A20-Ezek+27%3A22)
+- [Glueck, 1951](../../../docs/bibliografia/index.html#bib-glueck-n-1951-36)
 
 ### Menciones bíblicas
 
@@ -336,11 +330,11 @@ Gn 10:7, 25:3, 1 Cr 1:9 y Ez 27:20.
 
 *nimrōḏ*
 
-Hijo de Cus y gran arquero. Según Génesis, su reino comprendía al principio varias ciudades de Sinar, entre ellas Babel (Gn 10:8–10).
+Descendiente de Cam, fundador de numerosas ciudades mesopotámicas.
 
 ### Relaciones familiares
 
-Nimrod era nieto de Cam y bisnieto de Noé. Génesis lo presenta como hijo de Cus después de enumerar a Seba, Havila, Sabta, Raama y Sabteca (Gn 10:6–8).
+Hijo de Cus (Gn 10:8), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de Cus), Havila (hijo de Cus), Sabta y Sabteca (Gn 10:7-12).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=nimrod&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=nimrod&lamina=general)
 
@@ -350,9 +344,13 @@ Su fama como arquero dio origen a un dicho que comparaba con él a quienes desta
 
 Según la lectura de BES 2026, Nimrod partió de Sinar hacia Asiria y construyó Nínive con sus amplias calles, Cala y Resen. El relato sitúa Resen entre Nínive y Cala (Gn 10:11–12). Otra lectura del hebreo entiende que fue Asur quien salió de aquella tierra. La nota 71 recoge esta diferencia.
 
+### Identificación
+
+Nimrod es a menudo considerado un símbolo de fuerza y liderazgo, pero también de rebelión, debido a su asociación con Babel y la construcción de su torre (Gn 11). En tradiciones posteriores, se le identifica con figuras históricas o míticas de Mesopotamia, como el rey Gilgamesh o Sargón de Acad, reflejando su importancia como una figura cultural y literaria que encarna los orígenes del poder y la civilización.
+
 ### Etimología
 
-Se ha relacionado *nimrōḏ* con el verbo hebreo *māraḏ*, «rebelarse». La semejanza permite un juego de palabras, pero el origen del nombre es incierto.
+El nombre Nimrod deriva de la raíz hebrea marad, que significa "rebelarse." (Gn 10:7-12; 1 Cr 1:10)
 
 ### Referencias
 
@@ -362,6 +360,7 @@ Gn 10:6–12 y 1 Cr 1:10.
 
 - BES 2026, notas 70 y 71. [NET Bible, Gn 10:8–12 y notas](https://classic.net.bible.org/passage.php?passage=Gen+10%3A8-12)
 - [Brown, Driver y Briggs, entrada de Nimrod, H5248](https://biblehub.com/hebrew/5248.htm)
+- [Nimrod Before and After the Bible, Harvard Theological Review](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/nimrod-before-and-after-the-bible/0BC3FCE0DE038734776EDF2882A9580F)
 
 ### Menciones bíblicas
 
@@ -375,7 +374,7 @@ Hijo de Cam asociado habitualmente con los pueblos de la antigua Libia, al oeste
 
 ### Relaciones familiares
 
-Put es hermano de Cus, Mizraim y Canaán. Es el único de los cuatro hijos de Cam cuya descendencia no se enumera en Génesis 10 (Gn 10:6–20).
+Hijo de Cam, nieto de Noé, hermano de Cus, Mizraim y Canaán (Gn 10:6).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=fut&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=fut&lamina=general)
 
@@ -405,8 +404,6 @@ Gn 10:6, 1 Cr 1:8, Jer 46:9, Ez 30:5 y Nah 3:9.
 
 [Gn 10:6](../../../docs/genesis/10/index.html#gn-10-6)
 
-## RON-03c.3B · Mizraim y Canaán
-
 ## RON-03c.3B.1 · Mizraim
 
 *miṣrayim*
@@ -415,17 +412,17 @@ Hijo de Cam que representa a Egipto en la Tabla de las Naciones. Su nombre es la
 
 ### Relaciones familiares
 
-Hermano de Cus, Put y Canaán. De Mizraim proceden los Ludim, Anamim, Lehabim, Naftuhim, Patrusim, Casluhim y Caftorim (Gn 10:6, 13–14).
+Hijo de Cam, nieto de Noé, hermano de Cus, Fut y Canaán (Gn 10:6). Fue padre de Ludim, Anamim, Lehabim, Naftuhim, Patrusim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=mizraim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=mizraim&lamina=general)
 
 ### Identificación
 
-La genealogía agrupa a poblaciones del valle del Nilo, del delta y de regiones vecinas. Entre los nombres más claros está el de los Patrusim, habitantes del Alto Egipto. Para la historia y la cultura del país, véase [Egipcios](../../../docs/apendices/tribus/egipcios/index.html).
+Su nombre significa literalmente “Egipto” y así se usa repetidamente en la Biblia para referirse a esa nación. Es por tanto, considerado el fundador del pueblo egipcio.
 
 ### Etimología
 
-La terminación de *miṣrayim* tiene la forma del dual hebreo. Se ha interpretado como una alusión al Alto y al Bajo Egipto, aunque la forma del nombre por sí sola no demuestra esa explicación.
+Como curiosidad Mizraim suena en hebreo como matsór, “sitiar” y meitsár “estrechez, dificultad” y quizás llevara esas connotaciones debido a la amenaza que siempre supuso Egipto para los hebreos. (Gn 10:6, 13-14; 1 Cr 1:8)
 
 ### Referencias
 
@@ -449,7 +446,7 @@ Pueblo de la descendencia de Mizraim de identificación incierta. Se ha propuest
 
 ### Relaciones familiares
 
-Los Ludim encabezan los siete grupos vinculados con Mizraim (Gn 10:13–14). La genealogía de Sem menciona por separado a Lud (Gn 10:22).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Anamim, Lehabim, Naftuhim, Patrusim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=ludim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=ludim&lamina=general)
 
@@ -459,11 +456,11 @@ Jeremías menciona a los arqueros de Lud junto a fuerzas de Cus y Put al describ
 
 ### Identificación
 
-El parecido del nombre con el de Lidia ha llevado a relacionar a los Ludim con esa región de Anatolia occidental. Su ubicación en la rama de Mizraim y las menciones de tropas de Lud al servicio de Egipto favorecen para otros autores una localización africana. El servicio militar en Egipto no determina por sí solo la procedencia de esas tropas.
+No existe una identificación clara. Las teorías más populares son Lidia en Asia Menor (aunque ésta también se asocia a Magog hijo de Jafet) y una tribu africana desconocida que posiblemente habitara al noroeste de Egipto (probablemente Libia [Antigüedades, 1.6]). Proveían a Egipto de arqueros (Jer 46:9). [Demsky, 2023]
 
 ### Etimología
 
-La terminación de *lūḏīm* indica plural. La semejanza con el nombre Lud deja abierta la cuestión de si ambos designaban a la misma población.
+No existe una etimología clara. (Gn 10:13; 1 Cr 1:11)
 
 ### Referencias
 
@@ -471,8 +468,9 @@ Gn 10:13, 22, 1 Cr 1:11, Jer 46:9 y Ez 30:5.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Antigüedades, 1.6](../../../docs/bibliografia/index.html#bib-josefo-f-2024-29)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -486,17 +484,17 @@ Pueblo de identificación incierta que Génesis incluye entre los descendientes 
 
 ### Relaciones familiares
 
-Los Anamim aparecen entre los Ludim y los Lehabim en la genealogía de Mizraim (Gn 10:13 y 1 Cr 1:11).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Lehabim, Naftuhim, Patrusim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=anamim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=anamim&lamina=general)
 
 ### Identificación
 
-Una hipótesis sitúa a los Anamim en Cirenaica, en el este de la actual Libia. Otra los relaciona con los habitantes de un oasis del desierto occidental de Egipto. La lista de Génesis conserva el nombre sin aportar otros datos que permitan precisar su territorio.
+No existe ninguna identificación clara. Las teorías más aceptadas es que se trate de una tribu del Norte de África que habría habitado entre la Cirenaica (Libia) y Egipto o, incluso, un grupo étnico que habitara dentro del propio reino egipcio de forma autónoma.
 
 ### Etimología
 
-La forma *ʿănāmīm* es plural. Se desconoce el origen del nombre.
+Derivado de la raíz hebrea 'anan, que significa "nube" o "cubrir", el nombre Ananim podría traducirse como "nubes" o "los cubiertos". Esto podría simbolizar un pueblo o grupo asociado con protección, cobertura o quizás con fenómenos celestes. (Gn 10:13-14; 1 Cr 1:11)
 
 ### Referencias
 
@@ -505,7 +503,6 @@ Gn 10:13–14 y 1 Cr 1:11.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 
 ### Menciones bíblicas
 
@@ -519,7 +516,7 @@ Grupo de la descendencia de Mizraim que suele relacionarse con los antiguos pueb
 
 ### Relaciones familiares
 
-Los Lehabim ocupan el tercer lugar en la lista de pueblos de Mizraim, entre los Anamim y los Naftuhim (Gn 10:13).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Anamim, Naftuhim, Patrusim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=lehabim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=lehabim&lamina=general)
 
@@ -529,7 +526,7 @@ Se ha propuesto identificar a los Lehabim con los Lubim, pueblo mencionado en ot
 
 ### Etimología
 
-La comparación entre *ləhāḇīm* y *lûḇīm* se basa en el parecido de las dos denominaciones. No se conoce con certeza la relación lingüística entre ellas.
+Podría derivar de la raíz hebrea lahav, que significa "llama" o "resplandor." (Gn 10:13-14; 1 Cr 1:11)
 
 ### Referencias
 
@@ -552,7 +549,7 @@ Pueblo de la descendencia de Mizraim que suele situarse en el Bajo Egipto, en to
 
 ### Relaciones familiares
 
-Los Naftuhim aparecen después de los Lehabim y antes de los Patrusim (Gn 10:13–14).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Anamim, Lehabim, Patrusim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=naftuhim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=naftuhim&lamina=general)
 
@@ -562,7 +559,7 @@ Una lectura entiende que el nombre designa a los habitantes del norte de Egipto 
 
 ### Etimología
 
-Se han propuesto dos explicaciones egipcias para *nap̄tuḥīm*. Una remite a una expresión que designaría a los habitantes del norte. La otra interpreta *n-Ptaḥ* como «pertenecientes a Ptah».
+El nombre podría provenir del término egipcio n-Ptah, “perteneciente al dios Pthah”; el cuál era el dios al que estaba erigida Menfis, una de las capitales del Egipto antiguo. Menfis está justo en la desembocadura del Delta. [Demsky, 2023] (Gn 10:13-14; 1 Cr 1:11)
 
 ### Referencias
 
@@ -570,8 +567,8 @@ Gn 10:13–14 y 1 Cr 1:11.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -585,7 +582,7 @@ Habitantes de Patros, nombre bíblico del Alto Egipto, en el sur del valle egipc
 
 ### Relaciones familiares
 
-La genealogía de Mizraim coloca a los Patrusim después de los Naftuhim y antes de los Casluhim (Gn 10:13–14).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Anamim, Lehabim, Naftuhim, Casluhim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=patrusim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=patrusim&lamina=general)
 
@@ -595,11 +592,11 @@ Jeremías se dirige a comunidades de Judá establecidas en distintas regiones de
 
 ### Identificación
 
-El Alto Egipto se extiende por el valle del Nilo al sur de la región del delta. El nombre «Alto» se refiere a su posición río arriba. Véase [Egipcios](../../../docs/apendices/tribus/egipcios/index.html).
+Patros es el nombre que se usa en la Biblia para el Alto Egipto (Is 11:11, Jer 44:1, Ez 29:14, 30:14). Esta región está situada en el valle del Nilo desde Asuán hasta el sur de Menfis y desempeñó un papel crucial en la civilización egipcia durante el primer y segundo milenio a.C. Durante este período, se consolidó como el corazón religioso y político del país, con Tebas como su centro neurálgico. Esta región fue clave en el culto a Amón y alberga los templos de Karnak y Luxor.
 
 ### Etimología
 
-El nombre colectivo *paṯrusīm* deriva de Patros. El topónimo se suele explicar a partir de una expresión egipcia que significa «tierra del sur».
+El término proviene del egipcio antiguo pꜣtꜣ-resy, que significa "la tierra del sur." El sufijo plural -im en hebreo indica un colectivo o grupo, refiriéndose a los habitantes de esta región. (Gn 10:13-14; 1 Cr 1:12)
 
 ### Referencias
 
@@ -623,7 +620,7 @@ Pueblo de identificación incierta incluido en la descendencia de Mizraim. El te
 
 ### Relaciones familiares
 
-Los Casluhim figuran entre los Patrusim y los Caftorim en la genealogía de Mizraim (Gn 10:14 y 1 Cr 1:12).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Anamim, Lehabim, Naftuhim, Patrusim y Caftorim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=casluhim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=casluhim&lamina=general)
 
@@ -633,11 +630,11 @@ En el texto masorético, la frase sobre el origen de los filisteos sigue a Caslu
 
 ### Identificación
 
-Se ha intentado vincular a los Casluhim con los nasamones, pueblo del norte de África, a partir de una variante de la traducción griega. La propuesta carece de confirmación. La relación con los [Filisteos](../../../docs/apendices/tribus/filisteos/index.html) también se ha interpretado como indicio de un itinerario migratorio. La posición de la frase no basta para localizar a los Casluhim.
+Los calushim estuvieron relacionados con los filisteos (Gn:10:14), bien como región de origen o bien como antecesores. Se cree que pudieron haber sido un pueblo del Delta del Nilo o en la frontera de Egipto con Libia que hubiera servido de intermediarios comerciales y diplomáticos entre egipcios y los filisteos. Otra opción es que fueran uno de los Pueblos del Mar, es decir, piratas. [Kitchen, 2003]
 
 ### Etimología
 
-El nombre *kasluḥīm* es plural y su significado se desconoce.
+No tiene una etimología clara. (Gn 10:13-14; 1 Cr 1:12)
 
 ### Referencias
 
@@ -647,8 +644,8 @@ Gn 10:14, 1 Cr 1:12, Jer 47:4 y Am 9:7.
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - BES 2026, nota 72 a Gn 10:14
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - [NET Bible, Gn 10:14 y notas](https://classic.net.bible.org/passage.php?passage=Gen+10%3A14)
+- [Kitchen, 2003](../../../docs/bibliografia/index.html#bib-kitchen-k-2003-34)
 
 ### Menciones bíblicas
 
@@ -662,7 +659,7 @@ Habitantes de Caftor, territorio que se identifica habitualmente con Creta. Gén
 
 ### Relaciones familiares
 
-Los Caftorim cierran la lista de los siete grupos vinculados con Mizraim (Gn 10:13–14 y 1 Cr 1:11–12).
+Hijo de Mizraim, nieto de Cam y bisnieto de Noé, hermano de Ludim, Anamim, Lehabim, Naftuhim, Patrusim y Casluhim (Gn 10:13-14).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=caftorim&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=caftorim&lamina=general)
 
@@ -672,7 +669,7 @@ Deuteronomio relata que los Caftorim salieron de Caftor y ocuparon poblaciones d
 
 ### Identificación
 
-La comparación con nombres conservados en fuentes egipcias, acadias y ugaríticas ha favorecido la identificación de Caftor con Creta. Los pasajes sobre la procedencia de los [Filisteos](../../../docs/apendices/tribus/filisteos/index.html) explican por qué BES 2026 coloca la alusión a su origen después de los Caftorim. La nota 72 recoge el orden del texto masorético.
+El nombre en realidad podría referirse a un pueblo y no, a un individuo concreto (1 Cr 1:12; Dt 2:23). Se asocia tradicionalmente a Creta y la cultura minoica; ya que Creta en egipcio es Keftiu y en Acadio, Kaptara. La cultura minoica, desarrollada en la isla de Creta entre aproximadamente 3000 y 1100 a.C., fue una de las primeras civilizaciones avanzadas de Europa. Destacó por sus impresionantes palacios, como el de Cnosos, su intrincado sistema de escritura (Lineal A) y su sofisticado arte, reflejado en frescos vibrantes. Los minoicos fueron grandes navegantes y comerciantes, influyendo en las culturas del Egeo y el Mediterráneo oriental. Según Deut 2:23 y Jer 47:4, de esta isla migraron los filisteos en dirección a Canaán.
 
 ### Etimología
 
@@ -700,7 +697,7 @@ Hijo de Cam y nieto de Noé. Génesis lo presenta como antepasado de los cananeo
 
 ### Relaciones familiares
 
-Hermano de Cus, Mizraim y Put. Sidón fue su primogénito. La genealogía menciona después a Het y a nueve pueblos, entre ellos los jebuseos, amorreos y gergeseos (Gn 10:6, 15–18).
+Hijo de Cam, nieto de Noé, hermano de Cus, Mizraim y Fut (Gn 10:6). Fue padre de Sidón y Het y ancestro de numerosas tribus que habitaban la Tierra Prometida antes que Israel (Gn 10:15-16).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=canaan&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=canaan&lamina=general)
 
@@ -716,7 +713,7 @@ Canaán designa en la Biblia tanto al antepasado de la genealogía como a la reg
 
 ### Etimología
 
-Se ha relacionado *kənaʿan* con una raíz semítica asociada a la idea de bajar, de donde procede la interpretación «tierra baja». El origen del nombre sigue siendo discutido.
+El término hebreo Kena‘an designa la región bíblica de Canaán y su significado podría provenir de la raíz semítica k-n-‘, que significa "bajar" o "humillarse". Esto podría implicar "tierra baja", refiriéndose a la ubicación geográfica de Canaán, en contraste con las tierras montañosas circundantes o tener relación con la maldición de Noé que sometió a Canaán y sus descendientes a ser súbditos de sus hermanos. (Gn 9:18-27, 10:6-19; Ex 3:8, Js 10, 1 Re 9:16; 1 Cr 1:8)
 
 ### Referencias
 
@@ -754,7 +751,7 @@ Los [Sidonios](../../../docs/apendices/tribus/sidonios/index.html) participaron 
 
 ### Etimología
 
-Se ha relacionado *ṣīḏōn* con una raíz semítica que alude a la caza o a la pesca. De ella procede la interpretación tradicional de Sidón como «pesquería».
+El nombre Sidón proviene de la raíz hebrea tzud, que significa "cazar" o "pescar." Esto sugiere que el nombre Sidón podría interpretarse como "lugar de pesca" o "cazador," reflejando una actividad económica central de la ciudad o de su fundador. (Gn 10:15; 1 Cr 1:13)
 
 ### Referencias
 
@@ -778,7 +775,7 @@ Hijo de Canaán y antepasado de los heteos. Se ha propuesto vincular a este pueb
 
 ### Relaciones familiares
 
-Hermano de Sidón, nieto de Cam y bisnieto de Noé (Gn 10:6, 15).
+Hijo de Canaán, nieto de Cam y biznieto de Noé, hermano de Sidón (Gn 10:15).
 
 [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=het&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=het&lamina=general)
 
@@ -792,7 +789,7 @@ El nombre de los [Heteos](../../../docs/apendices/tribus/heteo/index.html) se ha
 
 ### Etimología
 
-El nombre *ḥēṯ* sirve de base a la denominación hebrea de los heteos. Se desconoce su significado original.
+El nombre Het proviene de la raíz hebrea chet, que puede significar "terror" o "miedo. (Gn 10:15; 1 Cr 1:13)
 
 ### Referencias
 
@@ -802,6 +799,10 @@ Gn 10:15–18, 15:20, 23:3–20 y 1 Cr 1:13.
 
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - BES 2026, nota 73 y Gn 23:3–20
+
+### Fichas relacionadas
+
+[Heteos](../../../docs/apendices/tribus/heteo/index.html)
 
 ### Menciones bíblicas
 

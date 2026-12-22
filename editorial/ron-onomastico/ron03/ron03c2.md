@@ -1,34 +1,31 @@
 # RON-03c.2 · Descendencia de Jafet
 
-22 de diciembre de 2026 · Catorce propuestas · Gn 10:2–5
+22 de diciembre de 2026 · [Decisiones aplicadas](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuesta previa](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/ron03c2.md)
 
-El lote de Noé y sus hijos sigue pendiente. Esta revisión se ha preparado sin consultar ni modificar Checklist.
+36 marcas X conservan la sección anterior y 34 marcas O aceptan la propuesta. Se mantienen los apartados sin columna y se ajustan las referencias bibliográficas al texto resultante. La conservación de una frase por decisión editorial no certifica el respaldo de sus fuentes. La comprobación de cada cita queda para RON-05.
 
-| Código | Ficha | Identificación propuesta |
-|---|---|---|
-| RON-03c.2a | Gomer | Cimerios |
-| RON-03c.2b | Magog | Incierta. Escitas o Lidia |
-| RON-03c.2c | Madai | Medos |
-| RON-03c.2d | Javán | Jonios y, por extensión, griegos |
-| RON-03c.2e | Tubal | Tabal |
-| RON-03c.2f | Mesec | Mushki |
-| RON-03c.2g | Tiras | Incierta. Tracios, tirrenos o turuša |
-| RON-03c.2h | Asquenaz | Escitas, con reservas |
-| RON-03c.2i | Rifat | Incierta. Paflagonia como propuesta antigua |
-| RON-03c.2j | Togarma | Tegarama y Til-Garimmu |
-| RON-03c.2k | Elisa | Alashiya, en Chipre |
-| RON-03c.2l | Tarsis | Incierta. Tarteso, Cerdeña, Tarso u otros centros comerciales |
-| RON-03c.2m | Quitim | Kitión y, por extensión, pueblos occidentales |
-| RON-03c.2n | Dodanim | Incierta. Rodas o danuna |
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| Gomer | O | X | O | X | X |
+| Magog | O | X | O | X | O |
+| Madai | O | X | O | X | X |
+| Javán | O | X | X | X | O |
+| Tubal | O | X | O | X | X |
+| Mesec | O | X | O | X | O |
+| Tiras | O | X | X | X | O |
+| Asquenaz | O | X | X | X | X |
+| Rifat | O | X | X | O | O |
+| Togarma | O | X | O | O | O |
+| Elisa | O | X | O | X | O |
+| Tarsis | O | X | O | X | X |
+| Quitim | O | X | O | X | O |
+| Dodanim | O | X | X | X | O |
 
-## Criterios de edición y controles
+## Observaciones de control
 
-- Se eliminan dos errores de parentesco. Gomer figuraba entre sus propios hermanos. En la ficha de Togarma debe aparecer Rifat en lugar del propio Togarma.
-- Se conserva la grafía Asquenaz de BES 2026 y la ruta histórica de la ficha. En Rifat se separan los dos apartados que antes compartían encabezado. La variante de 1 Cr 1:6 se refiere al texto hebreo.
-- Quitim y Dodanim conservan el tratamiento colectivo. Sus enlaces al árbol muestran su posición en la genealogía. Ninguno de los catorce nombres tiene una ficha propia en el índice actual de Tribus.
-- Se distinguen las identificaciones históricas de las etimologías. Las propuestas de traducción basadas únicamente en raíces de sonido parecido se retiran cuando las fuentes consultadas no las sustentan.
-- Las 29 menciones comprenden 17 referencias de Génesis, que llevan a 16 destinos por ficha, y 12 referencias de otros libros. Se ha comprobado el enlace desde cada uno de los 16 destinos hacia la ficha correspondiente. La diferencia se debe al intervalo de Gomer que empieza en Gn 10:2.
-- Los 28 enlaces genealógicos proceden del modelo RON-02. El control visual del visor corresponde a RON-04. En RON-05 se cotejarán las referencias complementarias, en particular las variantes de lectura de Ez 27:19 y la numeración de Joel. La bibliografía se ajustará al aplicar las decisiones del editor.
+- **Gomer y Togarma.** La X conserva en ambos casos la mención del propio personaje entre sus hermanos. Gn 10:2–3 permite retirar a Gomer de su lista y sustituir el segundo Togarma por Rifat. Estas correcciones no se han aplicado.
+- **Rifat.** El rótulo partido «Identificación/» pertenecía al título antiguo del apartado combinado. Se retira ese fragmento al aceptar las dos secciones separadas, sin alterar la frase familiar.
+- La grafía de los nombres en el cuerpo conservado se cotejará al adaptar los enlaces a HOM. Quitim y Dodanim conservan el acceso contextual al árbol.
 
 ## RON-03c.2a · Gomer
 
@@ -38,7 +35,7 @@ Hijo de Jafet. Su nombre suele identificarse con el de los cimerios, un pueblo q
 
 ### Relaciones familiares
 
-Gomer fue hermano de Magog, Madai, Javán, Tubal, Mesec y Tiras. Sus hijos fueron Asquenaz, Rifat y Togarma (Gn 10:2–3).
+Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Tubal, Mesec y Tiras (Gn 10:2). Tuvo, al menos, 3 hijos: Askenaz, Rifat y Togarma (Gn 10:3).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=gomer&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=gomer&lamina=general)
 
@@ -48,11 +45,11 @@ En la profecía de Ezequiel, Gomer y sus tropas figuran junto a la casa de Togar
 
 ### Identificación
 
-Las fuentes asirias llaman *Gimirrai* a los cimerios de las fuentes griegas. La semejanza de este nombre con Gomer y la presencia de los cimerios en Asia Menor sustentan la identificación. Sus desplazamientos desde las regiones del mar Negro los llevaron a entrar en conflicto con varios reinos de Anatolia.
+Se le suele asociar con los Cimerios, un pueblo nómada de cultura escita, que habitó originalmente en las estepas al norte del Cáucaso y que después se desplazó a Asia Menor [Sayce, 1899] y zonas del norte de Irán [Olbrycht, 2000]. En fuentes helenistas y asirias se hace referencia a ellos como un pueblo invasor conocido con nombres como Gimirru o Gimirrai.
 
 ### Etimología
 
-La forma hebrea *gōmer* se ha comparado con *Gimirrai*. La semejanza con el verbo hebreo que significa «terminar» no basta para traducir el nombre como «fin».
+Su nombre, Gamer, puede referirse a gmr “completitud” o “fin”. [Brown, 1906] (Gn 10:2-3; 1 Cr 1:5)
 
 ### Referencias
 
@@ -62,6 +59,9 @@ Gn 10:2–3, 1 Cr 1:5–6 y Ez 38:6.
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [NET Bible, notas a Gn 10:2–4](https://classic.net.bible.org/passage.php?passage=gen+10%3A2-4)
+- [Sayce, 1899](../../../docs/bibliografia/index.html#bib-sayce-a-1899-20)
+- [Olbrycht, 2000](../../../docs/bibliografia/index.html#bib-olbrycht-m-2000-21)
+- [Brown, 1906](../../../docs/bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon)
 
 ### Menciones bíblicas
 
@@ -75,7 +75,7 @@ Hijo de Jafet. El pueblo al que alude su nombre es de identificación incierta. 
 
 ### Relaciones familiares
 
-Magog aparece entre Gomer y Madai en la lista de los siete hijos de Jafet (Gn 10:2 y 1 Cr 1:5).
+Hijo de Jafet y hermano de Gomer, Madai, Javán, Tubal, Mesec y Tiras (Gn 10:2).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=magog&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=magog&lamina=general)
 
@@ -85,7 +85,7 @@ En Ezequiel, Magog es la tierra de Gog (Ez 38:2 y 39:6). En Apocalipsis, Gog y M
 
 ### Identificación
 
-Una interpretación antigua relaciona a Magog con los escitas, pueblos de las estepas situadas al norte del mar Negro. Otra propuesta sitúa a Magog en Lidia, reino de la parte occidental de Anatolia. Esta segunda lectura depende de cómo se reconstruya el nombre. La genealogía de Génesis no ofrece datos que permitan elegir entre ambas.
+Algunos autores creen que el nombre podría provenir del acadio mat Gugi, "tierra de Gog" o tierra de Giges, fundador de la Dinastía Mermnada en Lidia [Demsky, 2023]. El Reino de Lidia llegó a cubrir casi toda la mitad occidental de la actual Turquía y fue una potencia comercial de la Antigüedad [Hidalgo de la Vega et al., 2008]. Otras fuentes como Josefo, asocian a Magog con los escitas o con poderes de más al Norte. [Antigüedades, 1,6]. También se relaciona a la tribu de Magog con el Apocalipsis debido a su mención en Ezequiel (Ez 38:2, 39:6) y Apocalipsis (Ap 20:8) como uno de los reinos que se unirán al Maligno en los últimos días. [Demsky, 2023]
 
 ### Etimología
 
@@ -97,8 +97,10 @@ Gn 10:2, 1 Cr 1:5, Ez 38:2, 39:6 y Ap 20:8.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
+- [Hidalgo de la Vega et al., 2008](../../../docs/bibliografia/index.html#bib-hidalgo-de-la-2008-28)
+- [Antigüedades, 1,6](../../../docs/bibliografia/index.html#bib-josefo-f-2024-29)
 
 ### Menciones bíblicas
 
@@ -112,7 +114,7 @@ Hijo de Jafet cuyo nombre corresponde al de los medos, pueblo asentado al este d
 
 ### Relaciones familiares
 
-Madai figura entre los hijos de Jafet junto con Gomer, Magog, Javán, Tubal, Mesec y Tiras (Gn 10:2).
+Hijo de Jafet y hermano de Gomer, Magog, Javán, Tubal, Mesec y Tiras (Gn 10:2).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=madai&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=madai&lamina=general)
 
@@ -122,11 +124,11 @@ Jeremías incluye a los reyes de Media entre los convocados para combatir contra
 
 ### Identificación
 
-Los medos habitaban en la región de Media, al noroeste de la meseta iraní. Las inscripciones asirias ya los mencionan en el siglo IX a. C. A finales del siglo VII a. C. participaron en la caída del Imperio asirio. Hacia el año 550 a. C., Ciro de Persia tomó el control de Media.
+Según el consenso mayoritario, podría haber sido el fundador de un pueblo antecesor de los medos. Éstos fueron un pueblo indoeuropeo asentado en la región de Media, en el noroeste de Irán, desde aproximadamente el primer milenio a.C. Conocidos por su organización política y militar, formaron el Imperio Medo, que posteriormente se unió a los persas en la conquista de Asiria. Sin embargo, al ser su aparición más tardía que el resto de pueblos en la Tabla de las Naciones, se han propuesto otras identificaciones como Mitani, Matiene o Mannai, todos ellos reinos de la zona norte de Irán que acabaron siendo conquistados por los medos. [Demsky, 2023]
 
 ### Etimología
 
-El hebreo *māḏay* designa tanto a Media como a sus habitantes. La forma del nombre tiene un paralelo en la denominación asiria de los medos.
+El nombre Madai podría derivar de una raíz que significa "medio" o "central," reflejando la ubicación geográfica de los medos en el Medio Oriente. Otra interpretación relaciona el nombre con la palabra acadia Madāya, utilizada para designar a los medos. (Gn 10:2; 1 Cr 1:5)
 
 ### Referencias
 
@@ -134,9 +136,9 @@ Gn 10:2, 1 Cr 1:5 y Jer 51:28.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - [NET Bible, notas a Gn 10:2–4](https://classic.net.bible.org/passage.php?passage=gen+10%3A2-4)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -150,17 +152,17 @@ Hijo de Jafet asociado con los jonios, griegos de la costa occidental de Asia Me
 
 ### Relaciones familiares
 
-La genealogía de Jafet agrupa bajo Javán cuatro nombres, Elisa, Tarsis, Quitim y Dodanim (Gn 10:2, 4 y 1 Cr 1:5, 7).
+Hijo de Jafet y nieto de Noé. Hermano de Gomer, Magog, Madai, Tubal, Mesec y Tiras. Según Génesis 10:4, sus hijos fueron Elisa, Tarsis, Quitim y Dodanim (Gn 10:2, 4; 1 Cr 1:5, 7).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=javan&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=javan&lamina=general)
 
 ### Hechos bíblicos
 
-Ezequiel menciona a Javán junto a Tubal y Mesec entre los pueblos que comerciaban con Tiro (Ez 27:13). Joel denuncia la venta de habitantes de Judá y Jerusalén a los griegos (Jl 3:6). En Daniel, el nombre se aplica al reino de Grecia en los relatos sobre la sucesión de las grandes potencias (Dn 8:21, 10:20 y 11:2).
+Génesis 10:2–4 y 1 Crónicas 1:5–7 presentan a Javán y sus descendientes dentro de la Tabla de Naciones. En Ezequiel 27:13, Javán aparece entre los pueblos que comerciaban con Tiro. Isaías 66:19 lo menciona entre las naciones lejanas a las que llegaría el anuncio de la gloria de Dios. En Joel 3:6 y Zacarías 9:13, la denominación hebrea Yāwān se refiere a los griegos, aunque la RVR60 utiliza «griegos» y «Grecia», respectivamente. En Daniel 8:21, 10:20 y 11:2, el mismo nombre hebreo designa a Grecia en el contexto de las potencias que sucederían al Imperio persa.
 
 ### Identificación
 
-Las ciudades jonias mantenían contactos marítimos con otros pueblos del Mediterráneo oriental. Desde el Próximo Oriente, el nombre de este grupo de griegos llegó a usarse para un conjunto más amplio. Ese cambio de alcance explica que las traducciones bíblicas empleen, según el contexto, «Javán», «griegos» o «Grecia».
+Javán se identifica generalmente con los jonios, pueblo griego establecido principalmente en las costas occidentales de Asia Menor y las islas del mar Egeo. La identificación se apoya en la correspondencia entre el hebreo Yāwān, el griego Iáones (jonios), el persa antiguo Yaunā y denominaciones similares documentadas en fuentes asirias. Aunque originalmente pudo designar específicamente a los jonios, el término adquirió un significado más amplio y llegó a utilizarse para referirse a los griegos en general. [Brown et al., 1906]
 
 ### Etimología
 
@@ -175,6 +177,7 @@ Gn 10:2, 4, 1 Cr 1:5, 7, Is 66:19, Ez 27:13, 19, Jl 3:6, Zac 9:13, Dn 8:21, 10:2
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
 - [NET Bible, notas a Gn 10:2–4](https://classic.net.bible.org/passage.php?passage=gen+10%3A2-4)
+- [Brown et al., 1906](../../../docs/bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon)
 
 ### Menciones bíblicas
 
@@ -190,7 +193,7 @@ Hijo de Jafet que suele asociarse con Tabal, región de Anatolia en la que coexi
 
 ### Relaciones familiares
 
-Tubal figura entre Javán y Mesec en la genealogía de Jafet (Gn 10:2). La genealogía de Caín menciona a otro personaje, Tubal-caín, hijo de Lamec y Zila (Gn 4:19, 22).
+Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Mesec y Tiras (Gn 10:2).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=tubal&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=tubal&lamina=general)
 
@@ -200,11 +203,11 @@ Según Ezequiel, Tubal, Mesec y Javán comerciaban con Tiro y ofrecían seres hu
 
 ### Identificación
 
-En las fuentes asirias, Tabal designa un territorio que se extendía desde el sur del río Halis hacia los montes Tauro. Los reyes de la zona mantuvieron relaciones cambiantes con Asiria. La aparición conjunta de Tabal y los mushki en fuentes asirias recuerda la frecuente asociación bíblica de Tubal y Mesec.
+Tubal y Mesec son mencionados juntos a menudo en la Biblia (Ez 27:13, 32:26, 38:2-3;39:1; Is 66:19). Actualmente, se les relaciona con dos pueblos que se asentaron en la región de Cilicia (en la costa sur-oriental de la actual Turquía) que los asirios llamaban Tabal y Mushki. [Demsky, 2023] Conocido por su dominio en la metalurgia, Tabal era una confederación de ciudades-estado que desempeñó un papel clave en el comercio de metales. Pasó tanto por periodos de independencia como de vasallaje al Imperio Asirio, hasta que finalmente fueron absorbidos por él [Weeden, 2017]. Herodoto también habla de dos pueblos, Tibareni y Mosinoici, que vivían al sur del Mar Negro.
 
 ### Etimología
 
-El nombre *tūḇal* suele compararse con *Tabal*. Su semejanza con palabras hebreas de sonido parecido no permite fijar un significado léxico seguro.
+Podría derivar de la raíz hebrea taval, que significa "mezclar" o "confundir." (Gn 10:2; 1 Cr 1:5).
 
 ### Referencias
 
@@ -212,8 +215,9 @@ Gn 4:22, 10:2, 1 Cr 1:5, Is 66:19, Ez 27:13, 32:26, 38:2–3 y 39:1.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [T. Bryce, The World of the Neo-Hittite Kingdoms, cap. 7 (2012)](https://e-edu.nbu.bg/pluginfile.php/743597/mod_resource/content/1/Bryce%202012%20-%20The%20World%20of%20the%20Neo-Hittite%20Kingdoms.pdf#page=156)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
+- [Weeden, 2017](../../../docs/bibliografia/index.html#bib-weeden-2017-tabal)
 
 ### Menciones bíblicas
 
@@ -227,7 +231,7 @@ Hijo de Jafet generalmente asociado con los mushki, pueblos de Anatolia menciona
 
 ### Relaciones familiares
 
-Mesec aparece entre Tubal y Tiras en la lista de los hijos de Jafet (Gn 10:2 y 1 Cr 1:5).
+Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Tubal y Tiras (Gn 10:2).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=mesec&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=mesec&lamina=general)
 
@@ -237,7 +241,7 @@ Ezequiel menciona a Mesec y Tubal entre los socios comerciales de Tiro y vuelve 
 
 ### Identificación
 
-Las fuentes asirias mencionan a los mushki en distintas zonas de Anatolia. Algunos investigadores los relacionan con los frigios conocidos por las fuentes griegas. La distancia entre las regiones donde se documenta el nombre ha llevado a plantear tanto desplazamientos de población como la existencia de grupos distintos.
+Tubal y Mesec son mencionados juntos a menudo en la Biblia (Ez 27:13, 32:26, 38:2-3;39:1; Is 66:19). Actualmente, se les relaciona con dos pueblos que se asentaron en la región de Cilicia (en la costa sur-oriental de la actual Turquía) que los asirios llamaban Tabal y Mushki [Demsky, 2023]. Conocidos por su habilidad en la metalurgia, especialmente en la producción de hierro, los mushki jugaron un papel importante en el comercio y en las confrontaciones militares con el Imperio Asirio. Su identidad exacta sigue siendo objeto de debate, pero muchos estudiosos los consideran ancestros de los frigios o como un grupo culturalmente cercano a ellos [Kopanias, 2015]. Herodoto también habla de dos pueblos, Tibareni y Mosinoici, que vivían al sur del Mar Negro.
 
 ### Etimología
 
@@ -249,8 +253,9 @@ Gn 10:2, 1 Cr 1:5, Ez 27:13, 32:26, 38:2–3 y 39:1.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [J. Elayi, «Mushki/Phrygia», p. 87](https://www.sbl-site.org/wp-content/uploads/2024/12/9780884142249_txt.pdf#page=103)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
+- [Kopanias, 2015](../../../docs/bibliografia/index.html#bib-kopanias-k-2015-32)
 
 ### Menciones bíblicas
 
@@ -264,13 +269,13 @@ Gn 10:2, 1 Cr 1:5, Ez 27:13, 32:26, 38:2–3 y 39:1.
 
 ### Relaciones familiares
 
-Tiras figura después de Mesec en las genealogías de Génesis y de 1 Crónicas (Gn 10:2 y 1 Cr 1:5).
+Hijo de Jafet y hermano de Gomer, Magog, Madai, Javán, Tubal y Mesec (Gn 10:2).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=tiras&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=tiras&lamina=general)
 
 ### Identificación
 
-Flavio Josefo vinculó a Tiras con los tracios, que habitaban al norte del Egeo. Otra propuesta lo relaciona con los tirrenos, nombre que los griegos aplicaron a los etruscos. También se ha comparado con los *turuša* mencionados en textos egipcios entre los llamados pueblos del mar. La semejanza de las denominaciones deja abierta la relación entre estos grupos.
+Su identificación histórica es incierta. La tradición antigua lo relaciona con los tracios, mientras que otros investigadores han propuesto identificarlo con los tirrenos (tirsenos), asociados a los etruscos, y con los turuša de los textos egipcios (Skinner, 1910; Demsky, 2023). Billigmeier (1977, p. 9) planteó además una relación con Troya y el noroeste de Anatolia. Ninguna de estas identificaciones es concluyente.
 
 ### Etimología
 
@@ -282,8 +287,10 @@ Gn 10:2 y 1 Cr 1:5.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Skinner, 1910](../../../docs/bibliografia/index.html#bib-skinner-1910-genesis)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
+- [Billigmeier (1977, p. 9)](../../../docs/bibliografia/index.html#bib-billigmeier-1977-troy-taruisa-etruscans)
 
 ### Menciones bíblicas
 
@@ -297,21 +304,21 @@ Hijo de Gomer. Su nombre suele relacionarse con los escitas, aunque se discute s
 
 ### Relaciones familiares
 
-Nieto de Jafet y hermano de Rifat y Togarma (Gn 10:2–3 y 1 Cr 1:6).
+Hijo de Gomer, nieto de Jafet y bisnieto de Noé. Hermano de Rifat y Togarma (Gn 10:3; 1 Cr 1:6).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=askenaz&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=askenaz&lamina=general)
 
 ### Hechos bíblicos
 
-Jeremías convoca a los reinos de Ararat, Minni y Asquenaz para combatir contra Babilonia (Jer 51:27).
+Génesis 10:3 y 1 Crónicas 1:6 presentan a Askenaz entre los descendientes de Gomer. En Jeremías 51:27, Askenaz aparece como uno de los reinos convocados, junto con Ararat y Minni, para combatir contra Babilonia.
 
 ### Identificación
 
-La mención junto a Ararat y Minni sitúa a Asquenaz en el entorno de los reinos al norte de Mesopotamia. Una interpretación extendida asocia a los *Iškūza* de las fuentes asirias con los escitas de las estepas euroasiáticas. Ran Zadok acepta la relación del nombre bíblico con el asirio, pero cuestiona que ese grupo sea el mismo que los griegos llamaron escitas.
+Se ha propuesto identificar al pueblo asociado con Askenaz con los Aškuzāya o Iškuzāya, mencionados en fuentes neoasirias del siglo VII a. C. en regiones próximas a Urartu y Mannea, especialmente en el entorno del lago Urmia. Tradicionalmente se los ha relacionado con los escitas, pueblos de las estepas euroasiáticas que realizaron incursiones en Oriente Próximo. Sin embargo, esta identificación no es unánimemente aceptada, pues algunos investigadores cuestionan la equivalencia lingüística e histórica entre ambas denominaciones. [Ivantchik, 2018] [Zadok, 2018]
 
 ### Etimología
 
-La comparación entre *ʾaškənaz* e *Iškūza* ayuda a reconocer el nombre en otras fuentes, aunque no permite establecer su significado original.
+El nombre hebreo ʾAškenaz (אַשְׁכְּנַז) es de etimología incierta. Su semejanza con las denominaciones acadias Aškuzāya e Iškuzāya ha llevado a proponer una relación entre ellas. Algunos investigadores consideran que la forma hebrea podría reflejar una alteración producida durante la transmisión escrita del nombre. No existe una base lingüística suficientemente sólida para descomponerlo en las supuestas raíces ashak y naz ni para atribuirle el significado «los dispersos».
 
 ### Referencias
 
@@ -320,8 +327,9 @@ Gn 10:3, 1 Cr 1:6 y Jer 51:27.
 ### Bibliografía
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
-- [R. Zadok, «Iškūz(a)» (2018)](https://doi.org/10.32028/ajnes.v12i2.903)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Ivantchik, 2018](../../../docs/bibliografia/index.html#bib-ivantchik-2018-scythians)
+- [Zadok, 2018](../../../docs/bibliografia/index.html#bib-zadok-2018-iskuza)
 
 ### Menciones bíblicas
 
@@ -337,7 +345,7 @@ Hijo de Gomer y nieto de Jafet. El pueblo asociado con su nombre es de identific
 
 ### Relaciones familiares
 
-Rifat ocupa el segundo lugar entre los hijos de Gomer, después de Asquenaz y antes de Togarma (Gn 10:3).
+Hijo de Gomer (Gn 10:3), nieto de Jafet y biznieto de Noé, hermano de Askenaz y Togarma.
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=rifat&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=rifat&lamina=general)
 
@@ -370,7 +378,7 @@ Hijo de Gomer asociado habitualmente con Tegarama, ciudad de Anatolia conocida p
 
 ### Relaciones familiares
 
-Togarma era nieto de Jafet y hermano de Asquenaz y Rifat (Gn 10:2–3).
+Hijo de Gomer, nieto de Jafet y biznieto de Noé, hermano de Askenaz y Togarma (Gn 10:3).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=togarma&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=togarma&lamina=general)
 
@@ -407,7 +415,7 @@ Descendiente de Jafet por medio de Javán. Elisa suele relacionarse con Alashiya
 
 ### Relaciones familiares
 
-Elisa encabeza la lista de los descendientes de Javán, seguido de Tarsis, Quitim y Dodanim (Gn 10:4).
+Hijo de Javán, nieto de Jafet y biznieto de Noé, hermano de Tarsis, Quitim y Dodanim (Gn 10:4).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=elisa&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=elisa&lamina=general)
 
@@ -417,7 +425,7 @@ Ezequiel menciona las costas de Elisa como lugar de procedencia de las telas azu
 
 ### Identificación
 
-El nombre Alashiya aparece en fuentes egipcias, hititas, acadias y ugaríticas. La referencia de Ezequiel a las costas y al comercio marítimo concuerda con la propuesta chipriota. Otras interpretaciones han buscado a Elisa en el mundo griego, entre ellas la de Flavio Josefo, que lo relacionó con los eolios.
+Se le considera el fundador del pueblo chipriota; ya que Chipre era conocida como Alashiya por los acadios, los egipcios, los hititas y los ugaritas. Durante el primer y segundo milenio a.C., Chipre fue un importante centro de comercio y cultura en el Mediterráneo oriental y desarrolló una cultura única influenciada por los pueblos fenicios, micénicos y egipcios. [Demsky, 2023]
 
 ### Etimología
 
@@ -429,8 +437,8 @@ Gn 10:4, 1 Cr 1:7 y Ez 27:7.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -444,7 +452,7 @@ Descendiente de Javán cuyo nombre se asocia con el comercio marítimo de metale
 
 ### Relaciones familiares
 
-Tarsis aparece junto con Elisa, Quitim y Dodanim entre los descendientes de Javán (Gn 10:4 y 1 Cr 1:7).
+Hijo de Javán, nieto de Jafet y biznieto de Noé, hermano de Elisa, Quitim y Dodanim (Gn 10:4).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=tarsis&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=tarsis&lamina=general)
 
@@ -454,13 +462,11 @@ Ezequiel menciona a Tarsis entre los socios comerciales de Tiro que suministraba
 
 ### Identificación
 
-La riqueza minera del suroeste de la península ibérica ha favorecido la identificación con Tarteso. Christine Thompson y Sheldon Skaggs propusieron Cerdeña a partir del análisis de la plata hallada en depósitos fenicios y de su comparación con las fuentes antiguas. Los metales procedían de distintas regiones del Mediterráneo occidental, por lo que su procedencia por sí sola no determina el nombre de un puerto.
-
-También se ha propuesto Tarso, en Cilicia. Otra hipótesis entiende que el nombre pudo aplicarse a varios centros fenicios lejanos donde se comerciaba con metales.
+Tarsis aparece en la Biblia varias veces como un reino o ciudad lejana proveedora de joyas y minerales. Se ha identificado de forma diversa con Cartago, Cerdeña o alguna colonia fenicia del Mediterráneo. Una teoría bastante extendida asocia Tarsis a Tartesos, una antigua civilización situada en el sur de la península ibérica. Tartessos era famosa en el mundo antiguo por su riqueza en metales preciosos, especialmente plata y estaño, y se menciona en textos griegos y romanos. [Demsky, 2023]
 
 ### Etimología
 
-Se desconoce el sentido original de *taršīš*. La expresión «naves de Tarsis» se empleó para embarcaciones de largo recorrido, lo que dificulta localizar Tarsis a partir de cada mención de esas naves.
+Podría derivar de tarash, que está relacionado con “buscar”, “explorar” o “refinar”. (Gn 10:4; 1 Cr 1:7)
 
 ### Referencias
 
@@ -468,8 +474,8 @@ Gn 10:4, 1 Cr 1:7, 1 Re 10:22, Is 23:1, Jer 10:9 y Ez 27:12.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [C. M. Thompson y S. Skaggs, «King Solomon’s Silver?» (2013)](https://intarch.ac.uk/journal/issue35/thompson_index.html)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 
@@ -483,7 +489,7 @@ Nombre colectivo de la descendencia de Javán. Se asocia en primer lugar con los
 
 ### Relaciones familiares
 
-La genealogía de Javán menciona a Quitim junto con Elisa, Tarsis y Dodanim (Gn 10:4 y 1 Cr 1:7).
+Hijo de Javán, nieto de Jafet y biznieto de Noé, hermano de Elisa, Tarsis y Dodanim (Gn 10:4).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=quitim&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=quitim&lamina=general)
 
@@ -493,7 +499,7 @@ Isaías menciona a Quitim en su anuncio sobre Tiro. Jeremías invita a examinar 
 
 ### Identificación
 
-Kitión fue un centro fenicio en la costa de Chipre. El nombre de sus habitantes llegó a designar también a otros pueblos marítimos de occidente. El alcance varía según el pasaje. En Dn 11:30, por ejemplo, se suele entender que las naves representan la intervención romana.
+El nombre en realidad podría referirse a un pueblo y no, a un individuo concreto (1 Cr 1:7; Nm 24:24; Is 23:1,12; Jer 2:10; Ez 27:6; Dn 11:30). Se identifica normalmente con la colonia fenicia de Kitión, localizada en la actual ciudad chipriota de Lárnaca. Fue un centro comercial importante y entre otras cosas comerciaban con madera de pino incrustada en marfil (Ez 27:6). En cualquier caso, la palabra Kitim acabó designando a cualquier pueblo occidental como los romanos o los griegos.
 
 ### Etimología
 
@@ -520,13 +526,13 @@ Nombre colectivo de la descendencia de Javán. La variante Rodanim apunta a los 
 
 ### Relaciones familiares
 
-Dodanim cierra la lista de los descendientes de Javán, después de Elisa, Tarsis y Quitim (Gn 10:4).
+Hijo de Javán, nieto de Jafet y biznieto de Noé, hermano de Elisa, Tarsis y Quitim (Gn 10:4).
 
 [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=dodanim&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=dodanim&lamina=general)
 
 ### Identificación
 
-La lectura Rodanim ha llevado a situar a este grupo en Rodas, isla del Egeo próxima a la costa de Asia Menor. Otra hipótesis relaciona el nombre con los *danuna* y con los grupos documentados en torno a Adana, en el sur de Anatolia. Esta segunda propuesta lo situaría cerca de Chipre, región asociada con Elisa y Quitim.
+En algunas versiones aparece como Rodanim, dando lugar a que se le asocie comúnmente con la isla de Rodas. Situada en la costa de Asia Menor, Rodas fue un importante centro cultural y comercial en el Mediterráneo oriental. Su ubicación estratégica facilitó el intercambio entre civilizaciones como los minóicos, micénicos, fenicios y, posteriormente, los griegos. Además Rodas desarrolló una rica tradición marítima y comercial que la consolidó como una potencia insular clave en la región. Otras identificaciones de Dodanim (o los Dodanim, el nombre puede ser plural y referirse a una tribu o pueblo), lo relacionan con los dánaos, un término que Homero usa para referirse a los griegos, en general. [Demsky, 2023]
 
 ### Etimología
 
@@ -538,9 +544,9 @@ Gn 10:4 y 1 Cr 1:7.
 
 ### Bibliografía
 
-- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.1 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - BES 2026, nota 68 a Gn 10:4
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
+- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
 
 ### Menciones bíblicas
 

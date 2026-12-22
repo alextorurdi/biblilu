@@ -1,32 +1,30 @@
 # RON-03c.1 · Noé y sus hijos
 
-22 de diciembre de 2026 · Cuatro propuestas para Checklist · Gn 5–11
+22 de diciembre de 2026 · [Decisiones aplicadas](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuesta previa](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/ron03c1.md)
 
-| Ficha | Código | Menciones | Destinos de lectura | Enlaces al árbol |
-|---|---|---:|---:|---:|
-| Noé | RON-03c.1a | 44 | 40 | 2 |
-| Sem | RON-03c.1b | 14 | 13 | 4 |
-| Cam | RON-03c.1c | 9 | 9 | 3 |
-| Jafet | RON-03c.1d | 10 | 9 | 3 |
+7 marcas X conservan la sección anterior y 13 marcas O aceptan la propuesta. Se mantienen los apartados sin columna y se ajustan las referencias bibliográficas al texto resultante. La conservación de una frase por decisión editorial no certifica el respaldo de sus fuentes. La comprobación de cada cita queda para RON-05.
 
-## Criterios para la revisión
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| Noé | X | X | O | X | O |
+| Sem | O | O | O | X | O |
+| Cam | O | X | O | O | O |
+| Jafet | O | X | O | O | X |
 
-- **Noé.** La propuesta suprime la comparación con personajes de relatos extrabíblicos. La O en Identificación acepta esa supresión. La introducción presenta el arca y el pacto. Se conserva la distinción entre el origen del nombre y las palabras de Lamec.
-- **Sem.** Se distinguen las genealogías de Gn 10 y 11 y el uso lingüístico moderno de «semítico». Se mantiene la lectura de BES 2026 de Gn 10:21 como referencia, sin resolver la cuestión de la primogenitura a partir del orden de los nombres.
-- **Cam.** Se precisa quién vio a Noé y sobre quién recayó la maldición. El apartado Identificación tiene en cuenta las ramas africanas y asiáticas.
-- **Jafet.** Se explica la distribución de los pueblos más allá de Europa. Se mantiene el juego sonoro de Gn 9:27. La alternativa «ser bello» de la versión anterior se omite por falta de respaldo suficiente en las fuentes cotejadas.
+## Observaciones de control
 
-Las introducciones de los tres hijos resumen las asociaciones colectivas. Los casos individuales se revisarán en sus respectivos lotes. Se conservan las fechas para RON-04 y las menciones del catálogo. La bibliografía se ajustará tras aplicar Checklist. El cotejo sistemático de referencias complementarias corresponde a RON-05.
+- **Noé.** La X mantiene la comparación extrabíblica anterior pese al criterio general de RON-00. El episodio de Utnapishtim está documentado en la tablilla XI de Gilgamesh. La referencia al Enuma Elish requiere corrección editorial. Se trata de un relato de creación y no respalda esa atribución del diluvio. Véase [Metropolitan Museum, Mesopotamian Creation Myths](https://www.metmuseum.org/ja/essays/epic-of-creation-mesopotamia).
+- La bibliografía de Sem conserva el respaldo sobre las lenguas semíticas y el elamita. Jafet mantiene las dos propuestas etimológicas de la ficha original.
 
 ## RON-03c.1a · Noé (1056-2006)
 
 *nōaḥ*
 
-Noé caminó con Dios y construyó el arca en la que su familia y los animales sobrevivieron al diluvio. Después, Dios estableció con ellos un pacto cuya señal fue el arcoíris (Gn 6:9–22 y 9:8–17).
+Hombre justo y perfecto en su generación, elegido por Dios para preservar la humanidad y las especies animales del Diluvio Universal.
 
 ### Relaciones familiares
 
-Hijo de Lamec y nieto de Matusalén. Noé y su mujer entraron en el arca con sus tres hijos, Sem, Cam y Jafet, y las esposas de estos (Gn 5:25–32 y 7:13).
+Hijo de Lamec (hijo de Matusalén) (Gn 5:28-29). Tuvo tres hijos: Sem, Cam y Jafet (Gn 5:32).
 
 [Lámina 02](../../../docs/apendices/genealogias/index.html#persona=noe&lamina=02) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=noe&lamina=general)
 
@@ -42,6 +40,10 @@ Al salir del arca, Noé levantó un altar y ofreció al Señor animales y aves l
 
 Noé plantó una viña. Después de beber vino, se emborrachó y quedó desnudo en su tienda. Cam lo vio y se lo contó a sus hermanos. Sem y Jafet cubrieron a su padre. Al despertar y saber lo ocurrido, Noé maldijo a Canaán, hijo de Cam, alabó al Señor, Dios de Sem, y pidió que Dios hiciera grande a Jafet. Vivió trescientos cincuenta años después del diluvio y murió a los novecientos cincuenta (Gn 9:18–29).
 
+### Identificación
+
+En textos extrabíblicos, como el Enuma Elish o el relato de Gilgamesh, se le asocia con figuras similares como Utnapishtim, reflejando un relato común de un diluvio en varias culturas.
+
 ### Etimología
 
 El nombre *nōaḥ* se relaciona con el verbo hebreo *nûaḥ*, «descansar». Cuando Lamec explica el nombre de su hijo, emplea una forma de otro verbo, *nāḥam*, «consolar» o «aliviar». La semejanza de los sonidos enlaza el nombre con el alivio que esperaba Lamec (Gn 5:29).
@@ -55,6 +57,11 @@ Gn 5:28–32, 6:8–9:29 y 10:1, 32. Véanse también 1 Cr 1:4, Is 54:9, Ez 14:1
 - BES 2026, notas 51, 61, 65 y 66
 - [Strong, 1890](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
 - [NET Bible, Gn 5:29–31 y notas](https://classic.net.bible.org/passage.php?passage=Gen+5%3A29-31)
+- [British Museum, tablilla XI de Gilgamesh](https://www.britishmuseum.org/sites/default/files/2020-11/British_Museum_Magazine_Autumn2020_reducedsize.pdf#page=10)
+
+### Fichas relacionadas
+
+[Arca de Noé](../../../docs/apendices/objetos/arca-de-noe/index.html) · [Arco iris](../../../docs/apendices/objetos/arco-iris/index.html)
 
 ### Menciones bíblicas
 
@@ -80,9 +87,7 @@ Dos años después del diluvio, Sem tenía cien años cuando nació Arfaxad. Viv
 
 ### Identificación
 
-Las dos genealogías de Sem tienen alcances distintos. Génesis 10 agrupa familias, lenguas, tierras y naciones. Génesis 11 sigue una sola línea familiar hasta Abram. Entre los nombres de la primera lista se reconocen Asur, vinculado a Asiria, y Aram, asociado con los arameos (Gn 10:21–31).
-
-Del nombre de Sem procede el término «semítico», aplicado a una familia de lenguas que incluye el hebreo, el arameo y el árabe. Los límites de esa familia lingüística difieren de los de la genealogía. Por ejemplo, Elam aparece entre los hijos de Sem, pero el elamita no pertenece a las lenguas semíticas.
+La Tabla de Naciones presenta a Sem como antepasado de diversos pueblos relacionados principalmente con Mesopotamia, Siria, Arabia y otras regiones del Próximo Oriente. De su nombre procede el término moderno «semita», utilizado especialmente en lingüística para designar una familia de lenguas que incluye el hebreo, el arameo y el árabe. Sin embargo, esta clasificación lingüística no coincide exactamente con la genealogía bíblica. Por ejemplo, Elam aparece como hijo de Sem, aunque la lengua elamita no pertenecía a la familia semítica.
 
 ### Etimología
 
@@ -112,7 +117,7 @@ Hijo de Noé y padre de Canaán. Génesis incluye entre sus descendientes a pueb
 
 ### Relaciones familiares
 
-Hermano de Sem y Jafet. Sus hijos fueron Cus, Mizraim, Put y Canaán (Gn 5:32 y 10:6).
+Hijo de Noé y hermano de Sem y Jafet (Gn 5:32). Fue padre de Cus, Mizraim, Fut y Canaán (Gn 10:6).
 
 [Lámina 02](../../../docs/apendices/genealogias/index.html#persona=cam&lamina=02) · [Lámina 04](../../../docs/apendices/genealogias/index.html#persona=cam&lamina=04) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=cam&lamina=general)
 
@@ -154,7 +159,7 @@ Hijo de Noé. Entre sus descendientes, Génesis reúne a pueblos de las costas y
 
 ### Relaciones familiares
 
-Hermano de Sem y Cam. Sus hijos fueron Gomer, Magog, Madai, Javán, Tubal, Mesec y Tiras (Gn 5:32 y 10:2).
+Hijo de Noé y hermano de Sem y Cam (Gn 5:32). Fue padre de Gomer, Magog, Madai, Javán, Tubal, Mesec y Tiras (Gn 10:2).
 
 [Lámina 02](../../../docs/apendices/genealogias/index.html#persona=jafet&lamina=02) · [Lámina 03](../../../docs/apendices/genealogias/index.html#persona=jafet&lamina=03) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jafet&lamina=general)
 
@@ -170,7 +175,7 @@ La expresión «pueblos de las tierras junto al mar» de Gn 10:5 recoge la impor
 
 ### Etimología
 
-En Gn 9:27, el nombre *yep̄eṯ* y el verbo que expresa el deseo de que Dios haga grande a Jafet suenan de manera parecida en hebreo. Este juego de palabras sugiere la idea de «ensanchar» o «dar espacio». El origen del nombre es incierto.
+El nombre hebreo Yepet podría relacionarse con la raíz pātâ, «ensanchar» o «extender», en posible relación con la bendición de Génesis 9:27. Otra interpretación lo relaciona con la raíz hebrea yāp̄â, «ser bello». (Gn 5:32; 6:10; 9:18-27; 10:2-5; 1 Cr 1:4).
 
 ### Referencias
 
