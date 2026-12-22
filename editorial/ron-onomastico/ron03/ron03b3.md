@@ -1,10 +1,12 @@
 # RON-03b.3 · De Set a Lamec
 
-22 de diciembre de 2026 · Ocho propuestas pendientes de decisión en Checklist · Gn 4:25–5:31
+22 de diciembre de 2026 · Aprobado y cerrado según Checklist · Gn 4:25–5:31
 
 Se preservan las 52 menciones, los 44 destinos de lectura y los 17 enlaces genealógicos. Las referencias complementarias no se suman a las menciones. Se mantienen los títulos y las fechas del candidato hasta RON-04.
 
-## Filas para Checklist
+## Decisiones de Checklist
+
+Las ocho filas de la [revisión aplicada](https://github.com/alextorurdi/biblilu/blob/1d9dc1898e3ecef9e272c4942046e972f3b55aad/editorial/ron-onomastico/ron03/Checklist.csv) tienen O en las cinco columnas. Se aceptan las cuarenta decisiones, incluidos los apartados omitidos. Se aprueban también los apartados sin columna.
 
 - **RON-03b.3a** · Set
 - **RON-03b.3b** · Enós
@@ -26,7 +28,7 @@ Para Enoc y Lamec, la filiación permite distinguir estas dos filas de las ya re
 - **Lamec.** Distinguir su nombre del de Noé, al que se refiere Gn 5:29, y separarlo del hijo de Metusael.
 - **Identificación.** Ninguna de las ocho propuestas atribuye a estos nombres el origen de un pueblo o tribu. Se omite el apartado en las ocho fichas.
 
-La bibliografía es provisional hasta aplicar Checklist. En RON-05 queda por localizar el pasaje preciso de las referencias heredadas a Hamilton para Enós y a Hess para Matusalén.
+Se conserva la bibliografía propuesta al haberse aceptado íntegramente los textos. En RON-05 queda por localizar el pasaje preciso de las referencias heredadas a Hamilton para Enós y a Hess para Matusalén.
 
 ## RON-03b.3a · Set (130-1042)
 
