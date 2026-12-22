@@ -18,6 +18,16 @@ Se aprueban RON-00.1 a RON-00.10 con las modificaciones del editor incorporadas 
 9. Aplicar la metodología optimizada de RL.
 10. Reservar la publicación definitiva para autorización expresa en RON-07.
 
+## Decisiones editoriales mediante Checklist
+
+Desde el 22 de diciembre de 2026, consultar la última versión de [Checklist.csv](../ron03/Checklist.csv) al retomar el Onomástico. El editor mantiene el archivo. Registrar la revisión de Git utilizada junto a cada lote y comparar las marcas con las ya aplicadas.
+
+- Cada fila identifica una ficha. Resolver los homónimos mediante el lote y la filiación antes de aplicar una decisión.
+- Cada columna representa una sección. **X** conserva el texto anterior a la propuesta, incluida la ausencia del apartado, salvo la adaptación a HOM. **O** aprueba la propuesta de esa sección, incluida su retirada si se propuso omitirla.
+- Para las fichas incluidas, los apartados sin columna quedan aprobados automáticamente, incluidos los árboles y las menciones. Una celda vacía en una columna existente no equivale a una columna ausente. No deducir decisiones de filas ausentes ni de marcas ambiguas.
+- Ajustar la bibliografía después de combinar los textos. Conservar las fuentes que respaldan el resultado, recuperar las citas de los apartados preservados y retirar las que solo apoyaban material descartado. Comprobar enlaces y anotar cualquier discrepancia pendiente sin reescribir los apartados protegidos.
+- Guardar la matriz aplicada y el resultado por ficha. En actualizaciones, cotejar cada cambio con el original y con la propuesta de referencia. Mantener separada la autorización de publicación.
+
 ## Modelo de ficha
 
 Nombre → subtítulo transliterado cuando proceda → presentación inicial sin rótulo → Relaciones familiares → enlaces al árbol y láminas pertinentes → Hechos bíblicos → Identificación (solo pueblos o tribus, cuando proceda) → Etimología → Bibliografía → Menciones.

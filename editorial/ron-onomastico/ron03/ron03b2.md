@@ -1,28 +1,44 @@
 # RON-03b.2 · La descendencia de Caín
 
-21 de diciembre de 2026 · Once propuestas pendientes de aprobación · Gn 4:17–24
+22 de diciembre de 2026 · Decisiones aplicadas al candidato editorial · Sin publicación
 
-Se han cotejado las 26 menciones con los 23 destinos de lectura en BES 2026. Las referencias de apoyo no suman menciones. Se conservan los 22 enlaces genealógicos del candidato. La comprobación de las láminas corresponde a RON-04.
+[Checklist aplicado](https://github.com/alextorurdi/biblilu/blob/8f300b0eb1fa5465d9eee636e8cb0d637f64e7d6/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuestas antes de la selección](https://github.com/alextorurdi/biblilu/blob/8f300b0eb1fa5465d9eee636e8cb0d637f64e7d6/editorial/ron-onomastico/ron03/ron03b2.md)
 
-## Criterios para la revisión
+## Decisiones por apartado
 
-- **a–d · Enoc, Irad, Mehujael y Metusael.** Distinguir las generaciones y mantener como hipótesis las explicaciones de los nombres. La asociación de Irad con Eridu no identifica a un pueblo.
-- **e–g · Lamec, Ada y Zila.** Diferenciar los dos Lamec. Conservar el paralelismo del poema sin deducir un número de víctimas ni el arma utilizada. Corregir la referencia al nacimiento de Tubal-caín en la ficha de Zila, de Gn 4:23 a Gn 4:22. El versículo 23 se mantiene entre sus menciones.
-- **h–i · Jabal y Jubal.** Integrar en las introducciones las actividades que BES 2026 atribuye a sus descendientes. El antiguo encabezado «Identificación» describía grupos profesionales. No hay aquí una propuesta de origen étnico.
-- **j · Tubal-caín.** Evaluar la identificación colectiva con Tabal frente a la interpretación profesional del nombre. Conservar separadas ambas genealogías y remitir a Tubal para ampliar la información.
-- **k · Naama.** Distinguir las propuestas de significado de las actividades que el relato atribuye a sus hermanos.
+X conserva el texto de la ficha anterior, salvo la adaptación a HOM. O acepta el texto propuesto, incluida la supresión de un apartado cuando corresponda. Se aprueban los apartados sin columna. Se ajusta la bibliografía a la combinación resultante.
 
-Las notas 27 y 29–38 de BES 2026 y las obras citadas acompañan la revisión. Las glosas de las notas locales no constituyen una segunda fuente académica independiente. Queda para RON-05 localizar los pasajes exactos de las atribuciones anteriores a Hess (2007), especialmente en Irad, Mehujael, Metusael, Zila y Naama. Se mantienen esas lecturas como propuestas sin atribuirle citas aún no comprobadas. La hipótesis de Mowinckel y Albright se recoge a través de la enciclopedia citada.
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| Enoc | X | X | X | X | O |
+| Irad | X | O | X | X | X |
+| Mehujael | X | X | X | X | X |
+| Metusael | X | X | X | X | X |
+| Lamec | O | X | O | X | X |
+| Ada | X | X | X | X | X |
+| Zila | X | X | X | X | X |
+| Jabal | O | O | X | X | O |
+| Jubal | O | O | O | O | X |
+| Tubal-caín | O | O | O | O | O |
+| Naama | X | O | X | X | O |
+
+Se aplicaron 37 marcas X y 18 O. Se conservan las 26 menciones, los 23 destinos de lectura y los 22 enlaces genealógicos.
+
+## Observaciones de control
+
+- **Jabal.** La X conserva la Identificación anterior con la glosa de Hess. La introducción aprobada también describe la actividad pastoril. Se registra la repetición y la discrepancia con el criterio de identificación colectiva, sin extender ese uso a otras fichas.
+- **Zila.** La X conserva la redacción familiar y su referencia a Gn 4:23. El nacimiento de Tubal-caín figura en Gn 4:22. El versículo 23 recoge las palabras de Lamec. Queda anotado para el cotejo de referencias de RON-05.
+- **Bibliografía.** Las citas nominales conservadas remiten a la bibliografía de BIBLILU. Se mantienen los apoyos de las secciones aceptadas y de las lecturas anteriores que siguen presentes. Queda pendiente en RON-05 la localización exacta en Hess (2007) de las atribuciones conservadas en Irad, Mehujael, Metusael, Zila y Jabal.
 
 ## RON-03b.2a · Enoc (hijo de Caín)
 
 *ḥănōḵ*
 
-Caín dio a la ciudad que construyó el nombre de su hijo Enoc (Gn 4:17).
+Hijo de Caín.
 
 ### Relaciones familiares
 
-Hijo de Caín y nieto de Adán y Eva, Enoc fue padre de Irad (Gn 4:17–18). Pertenece a una rama distinta de la de Enoc, hijo de Jared (Gn 5:18).
+Hijo de Caín y nieto de Adán y Eva (Gn 4:17). Tuvo, al menos, un hijo: Irad (Gn 4:18).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=enoc_c&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=enoc_c&lamina=general)
 
@@ -43,7 +59,7 @@ El nombre *ḥănōḵ* se relaciona con un verbo hebreo que puede significar «
 
 *ʿīrāḏ*
 
-Nieto de Caín. Su nombre aparece en la genealogía que une a Enoc con Lamec (Gn 4:17–18).
+Nieto de Caín.
 
 ### Relaciones familiares
 
@@ -53,12 +69,12 @@ Irad fue hijo de Enoc y padre de Mehujael (Gn 4:18).
 
 ### Etimología
 
-El origen de *ʿīrāḏ* es incierto. Se ha sugerido un juego de palabras con el hebreo *ʿîr*, «ciudad», y el nombre de Eridu, antigua ciudad sumeria. La semejanza de los nombres no permite situar allí a Irad.
+Su etimología es incierta. Se ha propuesto relacionar su nombre con Eridu, una antigua ciudad sumeria de Mesopotamia (Hess, 2007). (Gn 4:18)
 
 ### Bibliografía
 
 - BES 2026, nota 29
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 4](https://biblehub.com/commentaries/cambridge/genesis/4.htm)
+- [Hess, 2007](../../../docs/bibliografia/index.html#bib-hess-r-2007-8)
 
 ### Menciones bíblicas
 
@@ -68,22 +84,23 @@ El origen de *ʿīrāḏ* es incierto. Se ha sugerido un juego de palabras con e
 
 *məḥūyāʾēl*
 
-Descendiente de Caín y abuelo de Lamec por la línea de Metusael (Gn 4:18).
+Descendiente de Caín .
 
 ### Relaciones familiares
 
-Irad fue padre de Mehujael y este, a su vez, de Metusael (Gn 4:18).
+Hijo de Irad, tuvo, al menos, un hijo: Metusael (Gn 4:18).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=mehujael&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=mehujael&lamina=general)
 
 ### Etimología
 
-Se han propuesto dos interpretaciones de *məḥūyāʾēl* que difieren en el sentido de la primera parte del nombre. Una alude a Dios como dador de vida. La otra entiende el nombre como «herido por Dios». Ninguna puede establecerse con certeza.
+Su etimología es discutida. Hess (2007) propone entender el nombre como una expresión de la acción vivificadora de una divinidad. Otra interpretación lo relaciona con la raíz māḥâ y le atribuye el sentido de «herido por Dios» (Strong, 1890). (Gn 4:18)
 
 ### Bibliografía
 
 - BES 2026, nota 30
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 4](https://biblehub.com/commentaries/cambridge/genesis/4.htm)
+- [Hess, 2007](../../../docs/bibliografia/index.html#bib-hess-r-2007-8)
+- [Strong, 1890](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
 
 ### Menciones bíblicas
 
@@ -93,22 +110,23 @@ Se han propuesto dos interpretaciones de *məḥūyāʾēl* que difieren en el s
 
 *məṯūšāʾēl*
 
-Descendiente de Caín y padre del Lamec que se dirigió a Ada y Zila en un poema (Gn 4:18–19, 23–24).
+Descendiente de Caín.
 
 ### Relaciones familiares
 
-Hijo de Mehujael y abuelo de Jabal, Jubal, Tubal-caín y Naama (Gn 4:18–22).
+Hijo de Mehujael, tuvo, al menos, un hijo: Lamec (hijo de Metusael) (Gn 4:18).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=metusael&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=metusael&lamina=general)
 
 ### Etimología
 
-Una interpretación de *məṯūšāʾēl* es «hombre de Dios». Otra lo asocia con una divinidad del mundo de los muertos a partir de una posible relación con el término «Seol». El sentido del nombre es incierto.
+Su nombre podría significar «hombre de Dios» (Brown et al., 1906). Hess (2007) propone alternativamente que designaba a un devoto de una divinidad del mundo de los muertos, relacionada con el término Sheol. (Gn 4:18)
 
 ### Bibliografía
 
 - BES 2026, nota 31
-- [Léxico hebreo, H4967](https://biblehub.com/hebrew/4967.htm)
+- [Brown, Driver y Briggs, 1906](../../../docs/bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon)
+- [Hess, 2007](../../../docs/bibliografia/index.html#bib-hess-r-2007-8)
 
 ### Menciones bíblicas
 
@@ -122,7 +140,7 @@ Descendiente de Caín que dirigió a sus mujeres, Ada y Zila, un poema sobre la 
 
 ### Relaciones familiares
 
-Hijo de Metusael. Con Ada tuvo a Jabal y Jubal. Con Zila tuvo a Tubal-caín y Naama (Gn 4:18–22). El padre de Noé, también llamado Lamec, pertenece a la descendencia de Set (Gn 5:25–29).
+Hijo de Metusael (Gn 4:18). Tomó a Ada y Zila por mujeres (Gn 4:19). Con la primera tuvo a Jabal (Gn 4:20) y Jubal (Gn 4:21) y con la segunda a Tubal-caín (Gn 4:22) y Naama (Gn 4:22).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=lamec_c&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=lamec_c&lamina=general)
 
@@ -134,13 +152,12 @@ El poema no indica quién lo hirió ni en qué circunstancias. Aunque el relato 
 
 ### Etimología
 
-Se desconoce el significado del nombre hebreo *lemeḵ*.
+Su nombre no tiene una etimología clara. (Gn 4:18-24)
 
 ### Bibliografía
 
 - BES 2026, nota 38
 - [NET Bible, Gn 4:17–26 y notas](https://classic.net.bible.org/passage.php?passage=Gen+4%3A17-26)
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 4](https://biblehub.com/commentaries/cambridge/genesis/4.htm)
 
 ### Menciones bíblicas
 
@@ -150,22 +167,22 @@ Se desconoce el significado del nombre hebreo *lemeḵ*.
 
 *ʿāḏāh*
 
-Una de las dos mujeres de Lamec a quienes dirigió su poema sobre la venganza (Gn 4:19, 23–24).
+Mujer de Lamec (hijo de Metusael), descendiente de Caín.
 
 ### Relaciones familiares
 
-Ada fue madre de Jabal y Jubal. Zila, la otra esposa de Lamec, fue madre de Tubal-caín y Naama (Gn 4:19–22).
+Esposa de Lamec (hijo de Metusael) (Gn 4:19), dio a luz a Jabal (Gn 4:20) y Jubal (Gn 4:21).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=ada_c&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=ada_c&lamina=general)
 
 ### Etimología
 
-El nombre *ʿāḏāh* se ha relacionado con la idea de adornarse y suele interpretarse como «ornamento».
+Su nombre podría significar «ornamento» (Brown et al., 1906). (Gn 4:19-21)
 
 ### Bibliografía
 
 - BES 2026, nota 32
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 4](https://biblehub.com/commentaries/cambridge/genesis/4.htm)
+- [Brown, Driver y Briggs, 1906](../../../docs/bibliografia/index.html#bib-brown-driver-briggs-1906-lexicon)
 
 ### Menciones bíblicas
 
@@ -175,22 +192,23 @@ El nombre *ʿāḏāh* se ha relacionado con la idea de adornarse y suele interp
 
 *ṣillāh*
 
-Esposa de Lamec y madre de Tubal-caín. Lamec se dirigió a ella y a Ada al recitar su poema (Gn 4:19, 22–24).
+Mujer de Lamec (hijo de Metusael), descendiente de Caín.
 
 ### Relaciones familiares
 
-Zila dio a luz a Tubal-caín. El mismo versículo menciona a Naama como hermana de Tubal-caín (Gn 4:22).
+Mujer de Lamec (hijo de Metusael) (Gn 4:19). Dió a luz a Tubal-caín (Gn 4:23) y Naama (Gn 4:22).
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=zila&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=zila&lamina=general)
 
 ### Etimología
 
-El nombre *ṣillāh* se ha relacionado con la palabra hebrea que significa «sombra». También se ha propuesto una asociación con el nombre de un instrumento de percusión, el címbalo.
+Su nombre podría significar «sombra» (Strong, 1890). También se ha relacionado con un término que designa un címbalo (Hess, 2007). (Gn 4:19-23)
 
 ### Bibliografía
 
 - BES 2026, nota 33
-- [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 4](https://biblehub.com/commentaries/cambridge/genesis/4.htm)
+- [Strong, 1890](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
+- [Hess, 2007](../../../docs/bibliografia/index.html#bib-hess-r-2007-8)
 
 ### Menciones bíblicas
 
@@ -208,6 +226,10 @@ Hijo de Lamec y Ada y hermano de Jubal. Por parte de padre era hermano de Tubal-
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=jabal&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jabal&lamina=general)
 
+### Identificación
+
+Fue padre de los que habitan en tiendas y crían ganado (Gn 4:20). Hess (2007) señala que el término hebreo miqneh puede referirse al ganado o a las posesiones, lo que permite distintas interpretaciones de su asociación cultural.
+
 ### Etimología
 
 Se ha relacionado *yāḇāl* con un verbo hebreo que significa «llevar» o «conducir». Una palabra de igual forma designa una corriente de agua. El significado del nombre es incierto.
@@ -216,6 +238,11 @@ Se ha relacionado *yāḇāl* con un verbo hebreo que significa «llevar» o «c
 
 - BES 2026, nota 34
 - [S. R. Driver, The Book of Genesis, comentario a Gn 4:19–21](https://www.biblicalstudies.gospelstudies.org.uk/pdf/e-books/driver_s-r/genesis_westminster-commentary_driver.pdf#page=197)
+- [Hess, 2007](../../../docs/bibliografia/index.html#bib-hess-r-2007-8)
+
+### Fichas relacionadas
+
+[Tienda](../../../docs/apendices/objetos/tienda/index.html)
 
 ### Menciones bíblicas
 
@@ -239,7 +266,7 @@ Los dos instrumentos que el texto asocia con Jubal reciben en hebreo los nombres
 
 ### Etimología
 
-El nombre *yūḇāl* coincide con una palabra hebrea que designa una corriente de agua. También se ha comparado con *yôḇēl*, «cuerno de carnero». Esta semejanza no permite atribuir a Jubal el uso de ese instrumento.
+Está relacionado con la raíz hebrea yubal, que significa "corriente" o "río," y puede estar asociada con "fluir" o "derramarse". El nombre también puede estar vinculado al término yovel, que se refiere al cuerno de carnero utilizado como instrumento musical. (Gn 4:21)
 
 ### Bibliografía
 
@@ -291,7 +318,7 @@ La segunda parte del nombre *tūḇal-qayin* se ha comparado con palabras del ar
 
 *naʿămāh*
 
-Hermana de Tubal-caín. Es la última persona que la genealogía de Caín menciona por nombre antes del poema de Lamec (Gn 4:22–23).
+Descendiente de Caín.
 
 ### Relaciones familiares
 
