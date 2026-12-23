@@ -1,6 +1,8 @@
 # RON-03g.3 · Seir y los horeos
 
-23 de diciembre de 2026 · Veintiocho propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/a9be0c27b99c2ca49ac3ae1925ca7e071d57b287/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/a9be0c27b99c2ca49ac3ae1925ca7e071d57b287/editorial/ron-onomastico/ron03/ron03g3.md)
+
+138 marcas O y dos X. Aná (hijo de Zibeón) conserva los textos originales de Hechos bíblicos y Etimología. Se ajusta su bibliografía y se aceptan los demás apartados.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
@@ -602,11 +604,11 @@ Era nieto de Seir, hermano de Aja y sobrino de Aná, hijo de Seir. Tuvo dos hijo
 
 ### Hechos bíblicos
 
-Génesis recuerda el hallazgo de Aná al enumerar a los hijos de Zibeón. La palabra hebrea *yēmim*, que la BES traduce como «manantiales», solo aparece en este pasaje. La Vulgata la interpreta como «aguas termales». Otras versiones, como la de Lutero, lo traducen por «mulos» (Gn 36:24).
+Mientras cuidaba los asnos de su padre Zibeón, encontró lo que la BES 2026 llama «manantiales en el desierto» (Gn 36:24). El término hebreo yēmim, aparece únicamente en este versículo y su significado es incierto. La Vulgata lo interpreta como «aguas termales», mientras que la tradición rabínica lo relaciona con la cría de mulos. La primera interpretación predomina en las traducciones modernas y resulta compatible con la existencia de fuentes termales en la región de Transjordania.
 
 ### Etimología
 
-El nombre *ʿănāh* se ha relacionado con el verbo hebreo «responder». De ahí la interpretación «respuesta», aunque el origen del nombre es incierto.
+Del hebreo עֲנָה (ʿănāh), de etimología incierta, posiblemente relacionado con la raíz ענה (ʿānāh, «responder»), con el significado de «respuesta» (Strong, 1890) o «el que responde» (Gesenius, 1857).
 
 ### Referencias
 
@@ -615,8 +617,11 @@ Gn 36:2, 14, 18, 20, 24–25.
 ### Bibliografía
 
 - BES 2026, Gn 36:1–30.
-- [Léxico hebreo, H6034](https://biblehub.com/hebrew/6034.htm)
+- [Gesenius, W. (1857). *Hebrew and Chaldee Lexicon*, עֲנָה](../../../docs/bibliografia/index.html#bib-gesenius-1857-lexicon)
+- [Strong, J. (1890). *The Exhaustive Concordance of the Bible*, H6034](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 36](https://biblehub.com/commentaries/cambridge/genesis/36.htm)
+- [Rashi, comentario a Gn 36:24](https://www.sefaria.org/Rashi_on_Genesis.36.24)
+- [Ellicott, comentario a Gn 36:24](https://biblehub.com/commentaries/genesis/36-24.htm)
 
 ### Menciones bíblicas
 
