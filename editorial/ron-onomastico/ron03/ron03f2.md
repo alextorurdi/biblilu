@@ -1,18 +1,20 @@
 # RON-03f.2 · Jacob y su entorno familiar
 
-23 de diciembre de 2026 · Nueve propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/editorial/ron-onomastico/ron03/ron03f2.md)
 
-| Código | Ficha | Menciones | Destinos de lectura |
-|---|---|---:|---:|
-| RON-03f.2a | [Jacob (Israel)](#jacob) | 220 | 213 |
-| RON-03f.2b | [Labán](#laban) | 57 | 57 |
-| RON-03f.2c | [Lea](#lea) | 35 | 33 |
-| RON-03f.2d | [Raquel](#raquel) | 45 | 43 |
-| RON-03f.2e | [Bilha](#bilha) | 10 | 9 |
-| RON-03f.2f | [Zilpa](#zilpa) | 8 | 7 |
-| RON-03f.2g | [Dina](#dina) | 11 | 9 |
-| RON-03f.2h | [Hamor](#hamor) | 10 | 10 |
-| RON-03f.2i | [Siquem (hijo de Hamor)](#siquem-hijo-de-hamor) | 13 | 13 |
+41 marcas O y 4 marcas X. Siquem conserva la introducción, las relaciones familiares y la etimología originales. Se mantiene la ausencia del apartado de Identificación.
+
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Jacob (Israel)](#jacob) | O | O | O | O | O |
+| [Labán](#laban) | O | O | O | O | O |
+| [Lea](#lea) | O | O | O | O | O |
+| [Raquel](#raquel) | O | O | O | O | O |
+| [Bilha](#bilha) | O | O | O | O | O |
+| [Zilpa](#zilpa) | O | O | O | O | O |
+| [Dina](#dina) | O | O | O | O | O |
+| [Hamor](#hamor) | O | O | O | O | O |
+| [Siquem (hijo de Hamor)](#siquem-hijo-de-hamor) | X | X | O | X | X |
 
 ## Criterios de edición
 
@@ -20,8 +22,8 @@
 - Se conserva la filiación de Labán conforme a [RON-01c.5](../ron01/ron01c.md). La ficha explica la expresión «hijo de Nacor» de Gn 29:5 junto a la mención de Betuel en Gn 28:5.
 - Las fichas de Dina, Hamor y Siquem siguen la redacción de BES en Gn 34:2 y la nota 206. Se distingue al hijo de Hamor de la ciudad del mismo nombre.
 - Los 409 rótulos incluyen referencias familiares. De los 392 destinos previos, 390 enlazan directamente con la persona. En Labán, Gn 22:23 da contexto genealógico y Gn 24:15 abre una referencia compuesta que incluye Gn 24:29.
-- Se proponen dos retornos más para Jacob, en Gn 31:24 y 31:29. Ambos versículos lo nombran y ya constaban entre sus menciones. Los 394 destinos del candidato se cuentan por ficha. Se conservan sin enlace propio siete referencias generales de Jacob y Dina.
-- Los 17 accesos a los árboles se han cotejado con los nodos del visor. Su comprobación visual corresponde a RON-04. La bibliografía se ajustará a la redacción aprobada.
+- Se han aprobado dos retornos más para Jacob, en Gn 31:24 y 31:29. Ambos versículos lo nombran y ya constaban entre sus menciones. Los 394 destinos del candidato se cuentan por ficha. Se conservan sin enlace propio siete referencias generales de Jacob y Dina.
+- Los 17 accesos a los árboles se han cotejado con los nodos del visor. Su comprobación visual corresponde a RON-04. La bibliografía se ha ajustado a las decisiones editoriales.
 
 <a id="jacob"></a>
 
@@ -462,11 +464,11 @@ Gn 33:18–19 y 34:1–31.
 
 *šəḵem*
 
-Hijo de Hamor el heveo. Violó a Dina, hija de Jacob y Lea, y después quiso casarse con ella. Llevaba el mismo nombre que la ciudad donde vivía (Gn 33:18–19 y 34:1–4).
+Hijo de Hamor el heveo. Violó a Dina, hija de Jacob y quiso casarse con ella.
 
 ### Relaciones familiares
 
-Hijo de Hamor. Génesis lo presenta como el hombre más respetado de la casa de su padre (Gn 34:19).
+Hijo de Hamor; se dice que ocupaba una posición destacada en la región.
 
 ### Hechos bíblicos
 
@@ -476,7 +478,7 @@ Los hijos de Jacob pusieron como condición que todos los varones de la ciudad s
 
 ### Etimología
 
-El hebreo *šəḵem* significa «hombro». La misma forma designa al hijo de Hamor y a la ciudad.
+Šəḵem (שְׁכֶם) significa «hombro».
 
 ### Referencias
 
@@ -486,6 +488,7 @@ Gn 33:18–19 y 34:1–31.
 
 - BES 2026, notas 206–208 a Gn 34.
 - [Léxico hebreo, H7928](https://biblehub.com/hebrew/7928.htm)
+- F. Brown, S. R. Driver y C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (1906). Voz šəḵem.
 
 ### Menciones bíblicas
 

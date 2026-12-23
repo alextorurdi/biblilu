@@ -1,18 +1,20 @@
 # RON-03f.1 · Isaac, Rebeca y su entorno
 
-23 de diciembre de 2026 · Nueve propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/editorial/ron-onomastico/ron03/ron03f1.md)
 
-| Código | Ficha | Menciones | Destinos de lectura |
-|---|---|---:|---:|
-| RON-03f.1a | [Isaac](#isaac) | 90 | 90 |
-| RON-03f.1b | [Rebeca](#rebeca) | 32 | 31 |
-| RON-03f.1c | [Débora (nodriza de Rebeca)](#debora-nodriza-rebeca) | 1 | 1 |
-| RON-03f.1d | [Eliezer](#eliezer) | 5 | 2 |
-| RON-03f.1e | [Abimelec](#abimelec) | 26 | 23 |
-| RON-03f.1f | [Ficol](#ficol) | 5 | 3 |
-| RON-03f.1g | [Ahuzat](#ahuzat) | 1 | 1 |
-| RON-03f.1h | [Efrón](#efron) | 11 | 10 |
-| RON-03f.1i | [Zohar (heteo)](#zohar-heteo) | 2 | 2 |
+43 marcas O y 2 marcas X. Se conservan las etimologías originales de Eliezer y Ahuzat.
+
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Isaac](#isaac) | O | O | O | O | O |
+| [Rebeca](#rebeca) | O | O | O | O | O |
+| [Débora (nodriza de Rebeca)](#debora-nodriza-rebeca) | O | O | O | O | O |
+| [Eliezer](#eliezer) | O | O | O | O | X |
+| [Abimelec](#abimelec) | O | O | O | O | O |
+| [Ficol](#ficol) | O | O | O | O | O |
+| [Ahuzat](#ahuzat) | O | O | O | O | X |
+| [Efrón](#efron) | O | O | O | O | O |
+| [Zohar (heteo)](#zohar-heteo) | O | O | O | O | O |
 
 ## Criterios de edición
 
@@ -22,7 +24,7 @@
 - Se conservan 173 rótulos y 163 destinos de lectura. Eliezer reúne las grafías «Gn» y «Génesis» bajo un mismo enlace por destino. Gn 24:1–67 se presenta como referencia tradicional.
 - En la base consultada, 154 destinos tienen enlace directo a la ficha correspondiente. Seis abren pasajes que comienzan antes de la mención o aluden al personaje por su función. En Gn 28:13 y 35:12 el nombre de Isaac aparece sin enlace directo. Se conservan sus retornos para el cotejo de RON-05.
 - En Gn 23:8 la escena aún enlaza al hijo de Simeón. Se mantiene [RON-01a.2](../ron01/ron01a.md) y la distinción de [RON-01c](../ron01/ron01c.md). Gn 23:8 y 25:9 corresponden al padre de Efrón. Al hijo de Simeón solo le corresponde Gn 46:10. Comprobar la dirección del enlace al integrar las escenas.
-- La bibliografía se ajustará a las decisiones editoriales.
+- La bibliografía se ha ajustado a las decisiones editoriales.
 
 <a id="isaac"></a>
 
@@ -211,7 +213,7 @@ Una tradición identifica a Eliezer con el siervo principal que Abraham envió a
 
 ### Etimología
 
-El nombre *ʾĕlīʿezer* combina los elementos hebreos «mi Dios» y «ayuda». Suele traducirse como «mi Dios es ayuda».
+El nombre hebreo *ʾElîʿezer* significa «Mi Dios es ayuda» o «Dios es mi ayuda». En Génesis 15:2 podría existir también un juego de palabras entre *mešeq* y *Dammeśeq* («Damasco»), relacionando la expresión utilizada para describir su posición en la casa de Abram con su procedencia.
 
 ### Referencias
 
@@ -222,6 +224,7 @@ Gn 15:2–5 y 24:1–67.
 - BES 2026, notas 102 y 143.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 24](https://biblehub.com/commentaries/cambridge/genesis/24.htm)
 - [Léxico hebreo, H461](https://biblehub.com/hebrew/461.htm)
+- [H. E. Ryle, comentario a Gn 15:2](https://biblehub.com/commentaries/cambridge/genesis/15.htm)
 
 ### Menciones bíblicas
 
@@ -315,7 +318,7 @@ Isaac preguntó a sus visitantes por qué lo buscaban después de haberlo desped
 
 ### Etimología
 
-El nombre *ʾăḥuzzaṯ* se relaciona con una palabra hebrea que significa «posesión» o «propiedad».
+El hebreo ʾĂḥuzzat (אֲחֻזַּת) está relacionado con el campo semántico de «posesión» o «propiedad». Su “cargo”, mērēaʿ, traducido como «amigo», designa a un compañero cercano o confidente y, en el contexto de una corte real, podría aludir a un consejero del monarca.
 
 ### Referencias
 
@@ -326,6 +329,7 @@ Gn 26:23–31.
 - BES 2026, Gn 26:26–31.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 26](https://biblehub.com/commentaries/cambridge/genesis/26.htm)
 - [Léxico hebreo, H276](https://biblehub.com/hebrew/276.htm)
+- F. Brown, S. R. Driver y C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (1906). Voces ʾăḥuzzaṯ y mērēaʿ.
 
 ### Menciones bíblicas
 

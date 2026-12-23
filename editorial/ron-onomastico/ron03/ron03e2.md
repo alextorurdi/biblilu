@@ -1,14 +1,34 @@
 # RON-03e.2 · Cetura y su descendencia
 
-23 de diciembre de 2026 · Diecisiete propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/cdde37cded3d26dd7cc33fcf26de2733017232a6/editorial/ron-onomastico/ron03/ron03e2.md)
 
-[Cetura](#cetura) · [Zimrán](#zimram) · [Jocsán](#jocsan) · [Medán](#medan) · [Madián](#madian) · [Isbac](#isbac) · [Súa (hijo de Abraham y Cetura)](#sua) · [Seba (hijo de Jocsán)](#seba-hijo-de-jocsan) · [Dedán (hijo de Jocsán)](#dedan-hijo-de-jocsan) · [Asurim](#asurim) · [Letusim](#letusim) · [Leumim](#leumim) · [Efa](#efa) · [Efer](#efer) · [Hanoc (hijo de Madián)](#hanoc-hijo-de-madian) · [Abida](#abida) · [Elda](#elda)
+83 marcas O y 2 marcas X. Seba conserva la introducción y las relaciones aprobadas. La ficha original carecía de apartados de Identificación y Etimología.
+
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Cetura](#cetura) | O | O | O | O | O |
+| [Zimrán](#zimram) | O | O | O | O | O |
+| [Jocsán](#jocsan) | O | O | O | O | O |
+| [Medán](#medan) | O | O | O | O | O |
+| [Madián](#madian) | O | O | O | O | O |
+| [Isbac](#isbac) | O | O | O | O | O |
+| [Súa (hijo de Abraham y Cetura)](#sua) | O | O | O | O | O |
+| [Seba (hijo de Jocsán)](#seba-hijo-de-jocsan) | O | O | O | X | X |
+| [Dedán (hijo de Jocsán)](#dedan-hijo-de-jocsan) | O | O | O | O | O |
+| [Asurim](#asurim) | O | O | O | O | O |
+| [Letusim](#letusim) | O | O | O | O | O |
+| [Leumim](#leumim) | O | O | O | O | O |
+| [Efa](#efa) | O | O | O | O | O |
+| [Efer](#efer) | O | O | O | O | O |
+| [Hanoc (hijo de Madián)](#hanoc-hijo-de-madian) | O | O | O | O | O |
+| [Abida](#abida) | O | O | O | O | O |
+| [Elda](#elda) | O | O | O | O | O |
 
 ## Criterios de edición
 
 - La genealogía sigue Gn 25:1–6 y 1 Cr 1:32–33. Se distinguen Medán y Madián, las genealogías de Seba y Dedán y los homónimos de Súa y Hanoc. Las hipótesis que se apoyan solo en nombres semejantes se presentan como inciertas.
-- Se propone tratar a los asurim, letusim y leumim como colectivos de la rama de Dedán. BES emplea estas formas en plural. La lámina 09 y el árbol general conservan sus identificadores. En RON-04 habrá que revisar los tres nodos clasificados como personas y su representación en el visor.
-- Se mantienen los cinco rótulos generales de Gn 25:1–2 sin destino propio y las tres referencias de Gn 25:3 sin enlace individual. El texto y los enlaces públicos no cambian. La bibliografía se ajustará a las decisiones editoriales.
+- Se ha aprobado tratar a los asurim, letusim y leumim como colectivos de la rama de Dedán. BES emplea estas formas en plural. La lámina 09 y el árbol general conservan sus identificadores. En RON-04 habrá que revisar los tres nodos clasificados como personas y su representación en el visor.
+- Se mantienen los cinco rótulos generales de Gn 25:1–2 sin destino propio y las tres referencias de Gn 25:3 sin enlace individual. El texto y los enlaces públicos no cambian. La bibliografía se ha ajustado a las decisiones editoriales.
 
 17 fichas · 26 menciones · 17 destinos de lectura · 34 accesos genealógicos
 
@@ -289,23 +309,15 @@ Nieto de Abraham y Cetura por medio de Jocsán. Su hermano Dedán encabeza la ra
 
 [Lámina 09](../../../docs/apendices/genealogias/index.html#persona=seba_a&lamina=09) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=seba_a&lamina=general)
 
-### Identificación
-
-El reino de Saba tuvo uno de sus principales centros en Marib, en el actual Yemen. Isaías describe caravanas que llegan de Seba con oro e incienso (Is 60:6). Génesis también recoge el nombre en las genealogías de Raama y de Joctán. Estas tradiciones sitúan a Seba en ramas familiares distintas.
-
-### Etimología
-
-El hebreo *šəḇāʾ* reproduce un nombre de origen extranjero. Su significado es incierto.
-
 ### Referencias
 
-Gn 10:7, 28, 25:1–3, 1 Cr 1:32 e Is 60:6.
+Gn 25:1–3, 1 Cr 1:32 e Is 60:6.
 
 ### Bibliografía
 
+- BES 2026, Gn 25:1–3.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:1–6](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [UNESCO, Landmarks of the Ancient Kingdom of Saba, Marib](https://whc.unesco.org/en/list/1700/)
-- [Léxico hebreo, H7614](https://biblehub.com/hebrew/7614.htm)
 
 ### Menciones bíblicas
 
