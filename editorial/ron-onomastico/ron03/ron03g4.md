@@ -1,6 +1,8 @@
 # RON-03g.4 · Los reyes de Edom y sus familias
 
-23 de diciembre de 2026 · Quince propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/2b6dd299756b65d3dce3ddda72292c791468e202/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/2b6dd299756b65d3dce3ddda72292c791468e202/editorial/ron-onomastico/ron03/ron03g4.md)
+
+75 marcas O y ninguna X. Se mantienen los textos y la bibliografía de las quince fichas. Los rótulos «Sa?l (rey de Edom)» y «Baal-han?n (rey de Edom)» corresponden de forma unívoca a Saúl y Baal-hanán.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
