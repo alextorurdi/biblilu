@@ -1,6 +1,8 @@
 # RON-03g.1 · Esaú y su entorno familiar
 
-23 de diciembre de 2026 · Catorce propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/761928e2676dfea9846ac0adc280ab0983e21cb1/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/761928e2676dfea9846ac0adc280ab0983e21cb1/editorial/ron-onomastico/ron03/ron03g1.md)
+
+70 marcas O y ninguna X. Se aprueban los cinco apartados de las 14 fichas. Se conservan las bibliografías de las propuestas aprobadas.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
