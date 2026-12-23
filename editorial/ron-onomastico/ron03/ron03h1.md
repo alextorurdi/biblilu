@@ -1,6 +1,8 @@
 # RON-03h.1 · La familia de Judá y su entorno
 
-23 de diciembre de 2026 · Diez propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/7d21528925a5ea21b9a513d15c4278fb53a21852/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/7d21528925a5ea21b9a513d15c4278fb53a21852/editorial/ron-onomastico/ron03/ron03h1.md)
+
+49 marcas O y una X. Hira conserva íntegra la etimología original y se restituyen las referencias a Smith y Strong. Se aprueban los demás apartados.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
@@ -38,7 +40,7 @@ Judá envió a Hira a buscar a la mujer que había encontrado junto al camino. D
 
 ### Etimología
 
-Se ha propuesto para *ḥīrāh* el sentido de «esplendor». La etimología es incierta.
+Del hebreo חִירָה (ḥîrāh), de etimología incierta, posiblemente relacionado con la raíz חור (ḥwr), tradicionalmente interpretado como «de linaje noble» (Smith, 1863) o «esplendor» (Strong, 1890).
 
 ### Referencias
 
@@ -47,7 +49,8 @@ Gn 38:1, 12–23.
 ### Bibliografía
 
 - BES 2026, Gn 38:1, 12–23.
-- [Léxico hebreo, H2437](https://biblehub.com/hebrew/2437.htm)
+- [Smith, W. (ed., 1863). *A Dictionary of the Bible*, Hirah](../../../docs/bibliografia/index.html#bib-smith-1863-dictionary)
+- [Strong, J. (1890). *The Exhaustive Concordance of the Bible*, H2437](../../../docs/bibliografia/index.html#bib-strong-1890-concordance)
 
 ### Menciones bíblicas
 
