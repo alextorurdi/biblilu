@@ -1,15 +1,31 @@
 # RON-03e.1 · Agar, Ismael y los doce jefes
 
-22 de diciembre de 2026 · Catorce propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/e7ee1cd23b5fdf939f4427ce425ccd4a38a971f8/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/e7ee1cd23b5fdf939f4427ce425ccd4a38a971f8/editorial/ron-onomastico/ron03/ron03e1.md)
 
-[Agar](#agar) · [Ismael](#ismael) · [Nebaiot](#nebaiot) · [Cedar](#cedar) · [Adbeel](#adbeel) · [Mibsam](#mibsam) · [Misma](#misma) · [Duma](#duma) · [Massa](#massa) · [Hadad (hijo de Ismael)](#hadar) · [Tema](#tema) · [Jetur](#jetur) · [Nafis](#nafis) · [Cedema](#cedema)
+Se han registrado 68 marcas O y 2 X. Las doce fichas de los hijos de Ismael mencionan a su hermana en Relaciones familiares. Gn 28:9 y 36:3 la llaman hija de Ismael y hermana de Nebaiot. Para los otros once hermanos, el parentesco se deduce de la filiación común. La nota 214 de BES explica los dos nombres. Se conservan las entradas independientes y las menciones de cada hijo.
 
-## Criterios de edición
+| Ficha | Introducción | Relaciones Familiares | Hechos Bíblicos | Identificación | Etimología |
+|---|---|---|---|---|---|
+| [Agar](#agar) | O | O | O | X | X |
+| [Ismael](#ismael) | O | O | O | O | O |
+| [Nebaiot](#nebaiot) | O | O | O | O | O |
+| [Cedar](#cedar) | O | O | O | O | O |
+| [Adbeel](#adbeel) | O | O | O | O | O |
+| [Mibsam](#mibsam) | O | O | O | O | O |
+| [Misma](#misma) | O | O | O | O | O |
+| [Duma](#duma) | O | O | O | O | O |
+| [Massa](#massa) | O | O | O | O | O |
+| [Hadad (hijo de Ismael)](#hadar) | O | O | O | O | O |
+| [Tema](#tema) | O | O | O | O | O |
+| [Jetur](#jetur) | O | O | O | O | O |
+| [Nafis](#nafis) | O | O | O | O | O |
+| [Cedema](#cedema) | O | O | O | O | O |
 
-- El orden de los hijos sigue Gn 25:13–15. Se corrige Hadar por Hadad en las once listas de hermanos sin cambiar los destinos de la ficha ni del árbol. Mahalat y Basemat conservan entradas separadas para la revisión de la familia de Esaú.
-- Gn 25:16 asocia a los doce jefes con sus pueblos. Las fichas distinguen entre los nombres de las genealogías y las propuestas de identificación histórica. Ismael remite a la ficha de Ismaelitas.
-- Se conservan once referencias generales a Gn 25:12–16 sin enlace propio y los enlaces a los versículos individuales. En Ismael, Gn 16:1, 21:8 y 21:20 abren pasajes completos. Los accesos al visor se han cotejado con sus nodos. La revisión visual corresponde a RON-04.
-- La bibliografía se ajustará al aplicar las decisiones del editor.
+### Decisión pendiente sobre Agar
+
+Se conserva aquí el texto original marcado con X hasta confirmar su ubicación en la ficha.
+
+> En la tradición islámica, Agar (conocida como Hāŷar) es venerada como un modelo de fe y perseverancia, especialmente en su papel en la narrativa de la Kaaba y el pozo de Zamzam.
 
 14 fichas · 62 menciones · 46 destinos de lectura · 29 accesos genealógicos
 
@@ -35,7 +51,7 @@ El día del destete de Isaac, Sara pidió a Abraham que expulsara a Agar y a su 
 
 ### Etimología
 
-El origen de *hāḡār* es incierto. Se ha propuesto el significado «huida», que recuerda el episodio del camino a Sur. Génesis no explica el nombre de Agar.
+Su nombre en hebreo, Hāgar, tiene significados debatidos, incluyendo "extranjera" o "huida," lo que podría aludir tanto a su origen como a su historia de sufrimiento y búsqueda de ayuda divina.
 
 ### Referencias
 
@@ -45,6 +61,7 @@ Gn 16:1–16, 21:8–21 y 25:12.
 
 - BES 2026, Gn 16 y 21, notas 110–113 y 130.
 - [Léxico hebreo, H1904](https://www.blueletterbible.org/lexicon/h1904/rvr60/wlc/)
+- [Ṣaḥīḥ al-Bujārī, 3362–3363, tradición sobre Agar y Zamzam](https://sunnah.com/bukhari%3A3363)
 
 ### Menciones bíblicas
 
@@ -162,7 +179,7 @@ Segundo hijo de Ismael y nieto de Abraham y Agar. Su nombre designa a los cedari
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=cedar&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=cedar&lamina=general)
 
@@ -176,10 +193,11 @@ El nombre se relaciona con una raíz hebrea que expresa la idea de oscurecerse.
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. Cant 1:5, Is 42:11, 60:7 y Ez 27:21.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. Cant 1:5, Is 42:11, 60:7 y Ez 27:21.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [M. Shuaib, *The Arabs of North Arabia in later Pre-Islamic Times: Qedar, Nebaioth, and Others*](https://research.manchester.ac.uk/en/studentTheses/the-arabs-of-north-arabia-in-later-pre-islamic-timesqedar-nebaiot/)
 - [Léxico hebreo, H6938](https://biblehub.com/hebrew/6938.htm)
@@ -200,7 +218,7 @@ Tercer hijo de Ismael y nieto de Abraham y Agar. Su nombre se ha vinculado con l
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=adbeel&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=adbeel&lamina=general)
 
@@ -214,10 +232,11 @@ El elemento final *ʾēl* significa «Dios». El sentido de la primera parte del
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [M. Shuaib, *The Arabs of North Arabia in later Pre-Islamic Times: Qedar, Nebaioth, and Others*](https://research.manchester.ac.uk/en/studentTheses/the-arabs-of-north-arabia-in-later-pre-islamic-timesqedar-nebaiot/)
 - [Léxico hebreo, H110](https://biblehub.com/hebrew/110.htm)
 
@@ -237,7 +256,7 @@ Cuarto hijo de Ismael y nieto de Abraham y Agar. El pueblo que llevaba su nombre
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Misma, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=mibsam&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=mibsam&lamina=general)
 
@@ -251,10 +270,11 @@ Mibsam y Misma aparecen juntos tanto entre los hijos de Ismael como en la geneal
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. 1 Cr 4:25.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. 1 Cr 4:25.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - BES 2026, Gn 25:12–18.
 - [Léxico hebreo, H4017](https://biblehub.com/hebrew/4017.htm)
 
@@ -274,7 +294,7 @@ Quinto hijo de Ismael y nieto de Abraham y Agar. El grupo asociado a su nombre e
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Duma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=misma&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=misma&lamina=general)
 
@@ -288,10 +308,11 @@ El nombre procede de la raíz hebrea que significa «oír» y puede entenderse c
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. 1 Cr 4:25–26.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. 1 Cr 4:25–26.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - BES 2026, Gn 25:12–18.
 - [Léxico hebreo, H4927](https://biblehub.com/hebrew/4927.htm)
 
@@ -311,7 +332,7 @@ Sexto hijo de Ismael y nieto de Abraham y Agar. Se suele vincular a su pueblo co
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Massa, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=duma&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=duma&lamina=general)
 
@@ -325,10 +346,11 @@ El nombre coincide con el sustantivo hebreo *dūmāh*, «silencio».
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. Is 21:11–12.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. Is 21:11–12.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [UNESCO, The Ancient Walled Oases of Northern Arabia](https://whc.unesco.org/en/tentativelists/6575)
 - [Léxico hebreo, H1746](https://biblehub.com/hebrew/1746.htm)
@@ -349,7 +371,7 @@ Séptimo hijo de Ismael y nieto de Abraham y Agar. Su nombre se ha relacionado c
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Hadad, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=massa&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=massa&lamina=general)
 
@@ -363,10 +385,11 @@ La forma *maśśāʾ* coincide con el sustantivo hebreo «carga». No se conoce 
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [M. Shuaib, *The Arabs of North Arabia in later Pre-Islamic Times: Qedar, Nebaioth, and Others*](https://research.manchester.ac.uk/en/studentTheses/the-arabs-of-north-arabia-in-later-pre-islamic-timesqedar-nebaiot/)
 - [Léxico hebreo, H4854](https://biblehub.com/hebrew/4854.htm)
 
@@ -386,7 +409,7 @@ Octavo hijo de Ismael y nieto de Abraham y Agar. El pueblo que llevaba su nombre
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Tema, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Tema, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=hadar_i&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=hadar_i&lamina=general)
 
@@ -400,10 +423,11 @@ Hadad coincide con el nombre de una divinidad siria. La forma hebrea también se
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. Gn 36:35–36.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. Gn 36:35–36.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [Reina-Valera 1960, Gn 25:15](https://www.biblegateway.com/passage/?search=G%C3%A9nesis+25%3A15-17&version=RVR1960)
 - [Léxico hebreo, H2301](https://biblehub.com/hebrew/2301.htm)
@@ -422,7 +446,7 @@ Noveno hijo de Ismael y nieto de Abraham y Agar. Su pueblo se asocia con el oasi
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Jetur, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Jetur, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=tema&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=tema&lamina=general)
 
@@ -436,10 +460,11 @@ El nombre *têmāʾ* es probablemente de origen extranjero. Su significado es in
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. Job 6:19 e Is 21:14–15.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. Job 6:19 e Is 21:14–15.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [M. Shuaib, *The Arabs of North Arabia in later Pre-Islamic Times: Qedar, Nebaioth, and Others*](https://research.manchester.ac.uk/en/studentTheses/the-arabs-of-north-arabia-in-later-pre-islamic-timesqedar-nebaiot/)
 - [Léxico hebreo, H8485](https://biblehub.com/hebrew/8485.htm)
@@ -460,7 +485,7 @@ Décimo hijo de Ismael y nieto de Abraham y Agar. Se ha propuesto que su nombre 
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Nafis y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Nafis y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=jetur&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jetur&lamina=general)
 
@@ -474,10 +499,11 @@ Se ha propuesto relacionar *yəṭūr* con una palabra hebrea que significa «hi
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. 1 Cr 5:18–22 y Lc 3:1.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. 1 Cr 5:18–22 y Lc 3:1.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [Léxico hebreo, H3195](https://biblehub.com/hebrew/3195.htm)
 
@@ -497,7 +523,7 @@ Undécimo hijo de Ismael y nieto de Abraham y Agar. Crónicas menciona a su pueb
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur y Cedema (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur y Cedema (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=nafis&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=nafis&lamina=general)
 
@@ -511,10 +537,11 @@ Una interpretación relaciona *nāp̄īš* con un verbo hebreo que significa «r
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31. 1 Cr 5:18–22.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31. 1 Cr 5:18–22.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - [H. E. Ryle, *Cambridge Bible for Schools and Colleges*, Gn 25:12–18](https://biblehub.com/commentaries/cambridge/genesis/25.htm)
 - [Léxico hebreo, H5305](https://biblehub.com/hebrew/5305.htm)
 
@@ -534,7 +561,7 @@ Duodécimo hijo de Ismael y nieto de Abraham y Agar. El pueblo que llevaba su no
 
 ### Relaciones familiares
 
-Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur y Nafis (Gn 25:12–16).
+Hermano de Nebaiot, Cedar, Adbeel, Mibsam, Misma, Duma, Massa, Hadad, Tema, Jetur y Nafis (Gn 25:12–16). Su hermana, esposa de Esaú, recibe el nombre de Mahalat en Gn 28:9 y de Basemat en Gn 36:3. Ambos pasajes la llaman hija de Ismael y hermana de Nebaiot.
 
 [Lámina 10](../../../docs/apendices/genealogias/index.html#persona=cedema&lamina=10) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=cedema&lamina=general)
 
@@ -548,10 +575,11 @@ El nombre se ha relacionado con la idea de «oriente». Esta interpretación no 
 
 ### Referencias
 
-Gn 25:12–18 y 1 Cr 1:29–31.
+Gn 25:12–18, 28:9, 36:3 y 1 Cr 1:29–31.
 
 ### Bibliografía
 
+- BES 2026, Gn 28:9 y 36:3, nota 214.
 - BES 2026, Gn 25:12–18.
 - [Léxico hebreo, H6929](https://biblehub.com/hebrew/6929.htm)
 
