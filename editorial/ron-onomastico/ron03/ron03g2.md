@@ -1,6 +1,8 @@
 # RON-03g.2 · Las familias de Elifaz y Reuel
 
-23 de diciembre de 2026 · Once propuestas para revisión
+23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/46aa2e7a04db3417be953fc18a917b6960daa9e1/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/46aa2e7a04db3417be953fc18a917b6960daa9e1/editorial/ron-onomastico/ron03/ron03g2.md)
+
+55 marcas O y ninguna X. Se aprueban los cinco apartados de las once fichas y se mantienen las bibliografías correspondientes.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
