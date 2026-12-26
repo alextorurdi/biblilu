@@ -1,3 +1,5 @@
+import { parentescos } from './parentescos.mjs'
+import { sincronizarNotas } from './notas.mjs'
 import { integrar } from '../ron05/ron05e.mjs'
 
 export function construir(leer){
@@ -24,7 +26,7 @@ export function construir(leer){
      return '<a class="genealogy-person-link" href="../../genealogias/index.html#'+esc(t)+'">'+(l==='general'?'Árbol general':l==='horeos'?'Horeos':'Lámina '+l)+' ↗</a>'
    }).join('')+'</div>':''
    let familia=bloque('Relaciones familiares',f.familia)
-   for(const [slug,n,dest] of [['efron','Zohar','zohar-heteo'],['jobab-rey-de-edom','Zera','zera-padre-de-jobab']])if(k===slug)familia=familia.replace(n,'<a href="../'+dest+'/index.html">'+n+'</a>')
+   familia=parentescos(k,familia,porId)
    let html=f.remision?'<p><a href="../../../apendices/'+f.remision+'/index.html">'+esc(intro)+'</a></p>'+arbol:
      bloque('',f.inicio)+familia+arbol+bloque('Hechos bíblicos',f.hechos)+bloque('Identificación',ident)+bloque('Etimología',f.etimologia)+bloque('Referencias',f.referencias)+h2('Bibliografía')+'<ul>'+f.fuentes.map(s=>'<li>'+formato(s)+'</li>').join('')+'</ul>'
    const relacionados=new Map()
@@ -62,6 +64,7 @@ export function construir(leer){
  }
  out[idx]=indice.replace(/<div class="entry-list">.*?<\/div><\/section>/s,()=>'<div class="entry-list">'+filas.sort((a,b)=>a.titulo.localeCompare(b.titulo,'es')).map(x=>x.html).join('')+'</div></section>').replace('<label class="search-label"',()=>'<p class="source-note">'+esc(c.notaIndice)+'</p><label class="search-label"')
  const app=leer('docs/assets/app.js')
+ .replace("filter(([name])=>name!=='Varona')","filter(([name])=>!['Varona','Zera','Zohar','Hadar'].includes(name))")
  .replace("if(link.dataset.entry.startsWith('onomastico/')){",`if(entry.onomastico_modal){
         const rutas=entry.onomastico_modal.arbol;
         if(rutas.length){
@@ -79,7 +82,9 @@ export function construir(leer){
  out['docs/assets/app.js']=app
  out['docs/assets/style.css']=c.css+'\n.entry-row.onomastico .place-secondary{display:inline-block;margin:0 0 0 .45em;font-size:.86em}\n.entry-body[data-ron]{overflow-wrap:anywhere}\n'
  out['docs/assets/genealogias/visor.html']=c.html
- out['docs/bibliografia/index.html']=c.bibliografia
+ const notas=sincronizarNotas(c.bibliografia,c.paginas)
+ if(notas.cambios!==92||sincronizarNotas(notas.salida,c.paginas).cambios!==0)throw Error('Cotejo de notas')
+ out['docs/bibliografia/index.html']=notas.salida
  for(const [p,h] of Object.entries(c.paginas))if(leer('docs/'+p)!==h)out['docs/'+p]=h
  for(const [p,o] of [['data/entries.json',entries],['data/registro_maestro.json',master],['docs/assets/entries.json',mod]])out[p]=JSON.stringify(o,null,2)+'\n'
  return {out,c}
