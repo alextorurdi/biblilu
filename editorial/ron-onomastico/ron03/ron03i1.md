@@ -1,6 +1,8 @@
 # RON-03i.1 · Descendientes de Jacob por parte de Lea
 
-26 de diciembre de 2026 · Veinte propuestas para revisión
+26 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/8b50aa70f8e02462d4ddd5834f8dcc6b15317acd/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/8b50aa70f8e02462d4ddd5834f8dcc6b15317acd/editorial/ron-onomastico/ron03/ron03i1.md)
+
+100 marcas O y ninguna X. Se aprueban las 20 fichas con sus bibliografías, menciones y accesos genealógicos.
 
 | Código | Ficha | Padre | Mención |
 |---|---|---|---|

@@ -1,5 +1,7 @@
 # RON-03b.2 · La descendencia de Caín
 
+Actualización editorial del 26 de diciembre de 2026 · [Decisiones RON-03j](ron03j.md)
+
 22 de diciembre de 2026 · Decisiones aplicadas al candidato editorial · Sin publicación
 
 [Checklist aplicado](https://github.com/alextorurdi/biblilu/blob/8f300b0eb1fa5465d9eee636e8cb0d637f64e7d6/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuestas antes de la selección](https://github.com/alextorurdi/biblilu/blob/8f300b0eb1fa5465d9eee636e8cb0d637f64e7d6/editorial/ron-onomastico/ron03/ron03b2.md)
@@ -26,7 +28,7 @@ Se aplicaron 37 marcas X y 18 O. Se conservan las 26 menciones, los 23 destinos 
 
 ## Observaciones de control
 
-- **Jabal.** La X conserva la Identificación anterior con la glosa de Hess. La introducción aprobada también describe la actividad pastoril. Se registra la repetición y la discrepancia con el criterio de identificación colectiva, sin extender ese uso a otras fichas.
+- **Jabal.** RON-03j.2 elimina el epígrafe de Identificación. La introducción conserva la referencia a Gn 4:20 y la glosa de Hess pasa a Hechos bíblicos.
 - **Zila.** Corrección expresa del editor del 22 de diciembre de 2026, posterior a la X. La cita del nacimiento de Tubal-caín se corrige a Gn 4:22. Se conserva Gn 4:23 por las palabras de Lamec a Ada y Zila.
 - **Bibliografía.** Las citas nominales conservadas remiten a la bibliografía de BIBLILU. Se mantienen los apoyos de las secciones aceptadas y de las lecturas anteriores que siguen presentes. Queda pendiente en RON-05 la localización exacta en Hess (2007) de las atribuciones conservadas en Irad, Mehujael, Metusael, Zila y Jabal.
 
@@ -226,9 +228,9 @@ Hijo de Lamec y Ada y hermano de Jubal. Por parte de padre era hermano de Tubal-
 
 [Lámina 01](../../../docs/apendices/genealogias/index.html#persona=jabal&lamina=01) · [Árbol general](../../../docs/apendices/genealogias/index.html#persona=jabal&lamina=general)
 
-### Identificación
+### Hechos bíblicos
 
-Fue padre de los que habitan en tiendas y crían ganado (Gn 4:20). Hess (2007) señala que el término hebreo miqneh puede referirse al ganado o a las posesiones, lo que permite distintas interpretaciones de su asociación cultural.
+Hess (2007) señala que el término hebreo miqneh puede referirse al ganado o a las posesiones, lo que permite distintas interpretaciones de su asociación cultural.
 
 ### Etimología
 

@@ -1,5 +1,7 @@
 # RON-03c.3 · Descendencia de Cam
 
+Actualización editorial del 26 de diciembre de 2026 · [Decisiones RON-03j](ron03j.md)
+
 22 de diciembre de 2026 · [Decisiones aplicadas](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/Checklist.csv) · [Propuesta previa](https://github.com/alextorurdi/biblilu/blob/632bdb13dee95f9ffb38de9f2257e778f5bd8e52/editorial/ron-onomastico/ron03/ron03c3.md)
 
 59 marcas X conservan la sección anterior y 46 marcas O aceptan la propuesta. Se mantienen los apartados sin columna y se ajustan las referencias bibliográficas al texto resultante. La conservación de una frase por decisión editorial no certifica el respaldo de sus fuentes. La comprobación de cada cita queda para RON-05.
@@ -30,9 +32,9 @@
 
 ## Observaciones de control
 
-- **Nimrod.** La X conserva la comparación con personajes extrabíblicos. La atribución de la torre a Nimrod pertenece a tradiciones posteriores. Gn 11:1–9 no lo menciona. La lista familiar incluye ahora a Raama por indicación del editor (Gn 10:7–8).
-- **Raama.** La introducción aceptada sitúa al pueblo en el suroeste de Arabia. El texto anterior dice noreste y menciona la frontera de Yemen y Omán. Queda por resolver esta discordancia.
-- **Sabteca.** Se corrige el nombre del mar a petición del editor. La localización del golfo Pérsico mencionada en la introducción es otra propuesta.
+- **Nimrod.** RON-03j.3 conserva por excepción el epígrafe y el texto original. La atribución de la torre a Nimrod pertenece a tradiciones posteriores. Gn 11:1–9 no lo menciona. La lista familiar incluye ahora a Raama por indicación del editor (Gn 10:7–8).
+- **Raama.** RON-03j.4 unifica la ubicación regional en el suroeste de Arabia.
+- **Sabteca.** RON-03j.5 conserva las dos hipótesis de localización y distingue su fundamento.
 - **Casluhim y Caftorim.** Se conserva la explicación de la nota 72 en Hechos bíblicos. Los enlaces de «hijos de Het» en Gn 23 mantienen el destino tribal.
 
 ## RON-03c.3A.1 · Cus
@@ -194,7 +196,7 @@ Ezequiel menciona a los mercaderes de Seba y Raama entre quienes abastecían a T
 
 ### Identificación
 
-Se suele identificar con el Reino de Ragma, una antigua entidad comercial situada en el noreste de Arabia, en la acutal frontera entre Yemen y Omán. Era conocido por su participación en el comercio de especias, oro y piedras preciosas (Ez 27:22) y desempeñó un papel clave como intermediario en las rutas marítimas que conectaban Arabia, África y el Mediterráneo. [Demsky, 2023]
+La genealogía de Génesis vincula a Raama con Seba y Dedán. Los vínculos comerciales que describe Ezequiel concuerdan con una localización en el suroeste de Arabia. Se ha propuesto identificar a Raama con la antigua ciudad de Rgmt, en la región de Najrán, pero la correspondencia entre los dos nombres presenta dificultades lingüísticas.
 
 ### Etimología
 
@@ -206,9 +208,10 @@ Gn 10:7, 1 Cr 1:9 y Ez 27:22.
 
 ### Bibliografía
 
-- [NET Bible, Gn 10:7 y notas](https://www.biblegateway.com/passage/?search=Genesis+10%3A7&version=NET)
+- [NET Bible, Gn 10:7 y notas](https://classic.net.bible.org/passage.php?mode=print&passage=Gen+10%3A7)
 - [Ez 27:20–22, NIV](https://www.biblegateway.com/passage/?search=Ezek+27%3A20-Ezek+27%3A22)
-- [Demsky, 2023](../../../docs/bibliografia/index.html#bib-demsky-2023-genealogy)
+- [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
+- [Ortsangaben im Buch Genesis, «Ragma»](https://odg.bibelwissenschaft.de/ortsnamen/ortsname.php?n=393)
 
 ### Menciones bíblicas
 
@@ -218,7 +221,7 @@ Gn 10:7, 1 Cr 1:9 y Ez 27:22.
 
 *saḇtəḵāʾ*
 
-Hijo de Cus de identificación incierta. Una de las propuestas sitúa a sus descendientes cerca del golfo Pérsico.
+Hijo de Cus, de identificación incierta. Se ha situado a sus descendientes tanto en la región del mar Rojo como en las proximidades del golfo Pérsico.
 
 ### Relaciones familiares
 
@@ -228,7 +231,7 @@ Hijo de Cus (Gn 10:7), nieto de Cam y biznieto de Noé, hermano de Seba (hijo de
 
 ### Identificación
 
-No existe consenso sobre su identificación con un pueblo o tribu específico. No obstante, la mayoría de autores coincide en relacionarlo con pueblos ubicados en alguna de las dos orillas del Mar Rojo (el Cuerno de África o el sur de Arabia) dedicados al comercio; ya que los hijos de Cus se distribuyen principalmente por esa región. [Redford, 2001]
+Una propuesta sitúa a Sabteca en el entorno del mar Rojo porque varios pueblos asociados a Cus habitaban sus orillas africana y arábiga. Este argumento orienta la búsqueda, pero no permite precisar en qué orilla vivieron sus descendientes. Otra propuesta relaciona a Sabteca con Samudake, hacia el golfo Pérsico. Génesis y Crónicas solo mencionan su parentesco con Cus (Gn 10:7 y 1 Cr 1:9).
 
 ### Etimología
 
@@ -242,7 +245,8 @@ Gn 10:7 y 1 Cr 1:9.
 
 - [A. Demsky, «The Genesis of Jewish Genealogy», § 4.2 (2023)](https://www.mdpi.com/2313-5778/7/4/91)
 - [H. E. Ryle, Cambridge Bible for Schools and Colleges, Gn 10](https://biblehub.com/commentaries/cambridge/genesis/10.htm)
-- [Redford, 2001](../../../docs/bibliografia/index.html#bib-redford-d-2001-35)
+- [NET Bible, Gn 10:7 y notas](https://classic.net.bible.org/passage.php?mode=print&passage=Gen+10%3A7)
+- [A. R. Whitham, comentario a Gn 10:7](https://biblicalstudies.gospelstudies.org.uk/pdf/e-books/whitham_a-r/genesis-otfs_whitham.pdf#page=84)
 
 ### Menciones bíblicas
 

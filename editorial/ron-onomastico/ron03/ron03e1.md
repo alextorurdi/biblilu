@@ -1,5 +1,7 @@
 # RON-03e.1 · Agar, Ismael y los doce jefes
 
+Actualización editorial del 26 de diciembre de 2026 · [Decisiones RON-03j](ron03j.md)
+
 23 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/e7ee1cd23b5fdf939f4427ce425ccd4a38a971f8/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/e7ee1cd23b5fdf939f4427ce425ccd4a38a971f8/editorial/ron-onomastico/ron03/ron03e1.md)
 
 Se han registrado 68 marcas O y 2 X. Las doce fichas de los hijos de Ismael mencionan a su hermana en Relaciones familiares. Gn 28:9 y 36:3 la llaman hija de Ismael y hermana de Nebaiot. Para los otros once hermanos, el parentesco se deduce de la filiación común. La nota 214 de BES explica los dos nombres. Se conservan las entradas independientes y las menciones de cada hijo.
@@ -21,11 +23,7 @@ Se han registrado 68 marcas O y 2 X. Las doce fichas de los hijos de Ismael menc
 | [Nafis](#nafis) | O | O | O | O | O |
 | [Cedema](#cedema) | O | O | O | O | O |
 
-### Decisión pendiente sobre Agar
-
-Se conserva aquí el texto original marcado con X hasta confirmar su ubicación en la ficha.
-
-> En la tradición islámica, Agar (conocida como Hāŷar) es venerada como un modelo de fe y perseverancia, especialmente en su papel en la narrativa de la Kaaba y el pozo de Zamzam.
+**RON-03j.1.** Se mantiene el epígrafe de Identificación de Agar por excepción expresa del editor del 26 de diciembre de 2026.
 
 14 fichas · 62 menciones · 46 destinos de lectura · 29 accesos genealógicos
 
@@ -48,6 +46,10 @@ Sarai dio a Agar como mujer a Abram. Agar tuvo a Ismael cuando Abram tenía oche
 Al quedar embarazada, Agar empezó a despreciar a Sarai. Sarai la maltrató y Agar huyó. Un ángel del Señor la encontró junto a una fuente en el camino a Sur. Le pidió que volviera, le prometió una descendencia incontable y le indicó que llamara Ismael a su hijo, porque el Señor había oído su aflicción. Agar llamó al Señor «un Dios que se deja ver» (Gn 16:4–14).
 
 El día del destete de Isaac, Sara pidió a Abraham que expulsara a Agar y a su hijo. Abraham los despidió con pan y un odre de agua. En el desierto de Beerseba, cuando se acabó el agua, Agar dejó al muchacho bajo un arbusto y se alejó para no verlo morir. Dios oyó al muchacho, renovó su promesa y le mostró a Agar un pozo. Ella llenó el odre y dio de beber a su hijo (Gn 21:8–21).
+
+### Identificación
+
+En la tradición islámica, Agar (conocida como Hāŷar) es venerada como un modelo de fe y perseverancia, especialmente en su papel en la narrativa de la Kaaba y el pozo de Zamzam.
 
 ### Etimología
 
