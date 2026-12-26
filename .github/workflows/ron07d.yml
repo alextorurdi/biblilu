@@ -1,0 +1,32 @@
+name: RON-07d · Verificar publicación de las fichas y escenas
+on:
+  push:
+    branches: [editorial/ron-onomastico]
+    paths: ['.github/workflows/ron07d.yml','editorial/ron-onomastico/ron07/publico.py']
+permissions:
+  contents: read
+  pages: read
+jobs:
+  entrega:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: d5c999bc797aa1176ad67fcb4190bb2f9bd80db0
+          persist-credentials: false
+          path: entrega
+      - name: Confirmar origen y verificar hashes públicos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq .source | jq -e '.branch=="main" and .path=="/docs"'
+          python editorial/ron-onomastico/ron07/publico.py
+      - name: Navegación en la publicación
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ron" --no-audit --no-fund playwright@1.55.1
+          "$RUNNER_TEMP/ron/node_modules/.bin/playwright" install chromium --only-shell
+          NODE_PATH="$RUNNER_TEMP/ron/node_modules" node editorial/ron-onomastico/ron07/publico.cjs
