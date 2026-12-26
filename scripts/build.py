@@ -1,3 +1,13 @@
+# RON-07. Verificar la cadena RL → RON en una copia temporal.
+if __name__ == '__main__':
+ import sys
+ from pathlib import Path
+ if (Path(__file__).resolve().parents[1]/'editorial/ron-onomastico/ron07/autorizacion.json').is_file():
+  if sys.argv[1:] not in ([],['--check']):raise SystemExit('Uso: build.py [--check]')
+  from stage_ron07 import main
+  main()
+  raise SystemExit(0)
+
 # RL-07. Reconstruir en un directorio temporal, sin modificar la publicación.
 if __name__ == '__main__':
  import sys

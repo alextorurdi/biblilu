@@ -58,15 +58,21 @@ if not args.preflight and rum.get('release_ready') is True:
     full={p.removeprefix('docs/'):rum_digest(p) for p in current}
     assert hashlib.sha256((json.dumps(full,sort_keys=True,indent=2)+'\n').encode()).hexdigest()==rum['inventory_sha256']
     # Verificar todos los archivos de la edición sucesora, sin excluir los modificados.
-    actual=hom.inventory(R/'docs')
+    # Reproducir el control RL en su revisión exacta y comprobar después toda la entrega RON.
+    from stage_ron07 import BASE, RELEASE, verify_release
+    verify_release()
+    actual=hom.tree(BASE,'docs')
     delta={p:v[1] for p,v in actual.items() if current.get(p)!=v}
     assert set(current)<=set(actual)
     assert delta=={p:h for p,h in rl['objetos'].items() if p.startswith('docs/')}
     assert len(delta)==182 and len(actual)==1043
     assert {p for p in rl['objetos'] if p.startswith('data/')}=={'data/entries.json','data/registro_maestro.json'}
     for path in rum['metadata_sha256']:
-        if path in rl['objetos']:assert hom.blob(R/path)==rl['objetos'][path],path
-        else:assert hom.blob(R/path)==hom.tree(rl['base'],path)[path][1],path
+        if path in rl['objetos']:assert hom.tree(BASE,path)[path][1]==rl['objetos'][path],path
+        else:assert hom.tree(BASE,path)[path][1]==hom.tree(rl['base'],path)[path][1],path
+    actual=hom.inventory(R/'docs')
+    hom.compare(actual,hom.tree(RELEASE,'docs'))
+    print('RON SUCCESSOR OK',len(actual),flush=True)
     paths={p.removeprefix('docs/'):hashlib.sha256((R/p).read_bytes()).hexdigest() for p in actual if p!='docs/.nojekyll'}
     print('RL SUCCESSOR OK',len(delta),len(paths),flush=True)
     sentinels=sorted({'apendices/mapas/index.html'} | set(paths)&{p.removeprefix('docs/') for p in m['modificados']+m['nuevos']})
