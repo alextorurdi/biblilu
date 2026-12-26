@@ -1,6 +1,8 @@
 # RON-03h.2 · José y su entorno egipcio
 
-23 de diciembre de 2026 · Siete propuestas para revisión
+26 de diciembre de 2026 · [Checklist aplicada](https://github.com/alextorurdi/biblilu/blob/b0d5dd92d5c7eae1e3ee88f5095959be2d27740c/Checklist.csv) · [Propuestas anteriores](https://github.com/alextorurdi/biblilu/blob/b0d5dd92d5c7eae1e3ee88f5095959be2d27740c/editorial/ron-onomastico/ron03/ron03h2.md)
+
+31 marcas O y cuatro X. Faraón conserva el epígrafe y el texto de Identificación. Potifar conserva las Relaciones familiares y la Etimología originales, así como la ausencia de Identificación.
 
 | Código | Ficha | Menciones | Destinos de lectura |
 |---|---|---:|---:|
@@ -14,7 +16,7 @@
 
 ## Criterios de edición
 
-- José se revisó en RON-03f.3. Faraón conserva una sola ficha para el título real. Se omiten las propuestas de identificación con monarcas históricos. Potifar y Potifera mantienen entradas independientes.
+- José se revisó en RON-03f.3. Faraón conserva una sola ficha para el título real. Por excepción expresa conserva el apartado de Identificación original. Potifar y Potifera mantienen entradas independientes.
 - Manasés y Efraín llevan Identificación y remiten a Tribus. El grupo familiar de Maquir se recoge dentro de Manasés. Las cuatro personas con nodo propio tienen acceso a la lámina 17 y al árbol general.
 - Se conservan 103 rótulos y 99 destinos. Gn 12:10–20 enlaza al inicio del episodio de Abram y Sarai. Los otros cuatro intervalos de contexto se conservan junto a los versículos correspondientes.
 
@@ -36,6 +38,10 @@ El faraón puso a José al frente de Egipto, le entregó su anillo y le dio el n
 
 Al enterarse de la llegada de los hermanos de José, el faraón los invitó a traer a sus familias. Les permitió instalarse en Gosén y recibió a Jacob, quien lo bendijo. Durante el hambre, José adquirió para el faraón las tierras de los egipcios, salvo las de los sacerdotes, y fijó en una quinta parte de la cosecha la porción del rey (Gn 45:16–21 y 47:1–26). Tras la muerte de Jacob, el faraón autorizó a José a sepultarlo en Canaán (Gn 50:4–7).
 
+### Identificación
+
+Se han propuesto distintas identificaciones históricas para ambos gobernantes. Algunas reconstrucciones sitúan el episodio de Abraham durante el Reino Medio de Egipto, mientras que otras relacionan la historia de José con el Segundo Periodo Intermedio y el dominio de los hicsos, gobernantes de origen asiático que controlaron parte de Egipto. Sin embargo, el texto bíblico no ofrece información suficiente para identificar a estos faraones con monarcas históricos concretos. Tampoco existe consenso académico sobre la cronología precisa de los acontecimientos narrados.
+
 ### Etimología
 
 La palabra procede del egipcio *pr-ꜥꜣ*, «casa grande». Designaba en un principio el palacio real y con el tiempo pasó a designar al propio rey. La forma hebrea es *parʿōh*.
@@ -49,6 +55,8 @@ Gn 12:10–20, 37:36, 39:1, 40:1–41:57, 42:15–16, 44:18, 45:2, 8, 16–21, 4
 - BES 2026, Gn 12, 37 y 39–50.
 - [Encyclopaedia Britannica, «Pharaoh», en *Ancient Egypt: Government and Society*](https://packs.eb.com.au/hss/custom/download/pack/pdf/306661#page=178)
 - [Léxico hebreo, H6547](https://biblehub.com/hebrew/6547.htm)
+- [Museo de Israel, *Egypt and Canaan in the Genesis-Exodus Narratives*](https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf#page=1)
+- [Israel, Egypt, and Canaan, Religious Studies Center](https://rsc.byu.edu/creation-sinai/israel-egypt-canaan)
 
 ### Menciones bíblicas
 
@@ -84,7 +92,7 @@ Alto funcionario egipcio del faraón que compró a José y le confió la adminis
 
 ### Relaciones familiares
 
-Su esposa, cuyo nombre se desconoce, acusó a José ante los criados y después ante su marido (Gn 39:13–18).
+El relato menciona a su mujer, sin indicar su nombre.
 
 ### Hechos bíblicos
 
@@ -94,7 +102,7 @@ La esposa de Potifar insistía en que José se acostara con ella. Un día lo aga
 
 ### Etimología
 
-El nombre *pōṭīp̄ar* suele interpretarse como una forma abreviada del nombre egipcio que también aparece en Génesis como Potifera. Su significado sería «aquel a quien Ra ha dado».
+Del hebreo פּוֹטִיפַר (pôṭîp̄ar), probablemente forma abreviada de Potifera, procedente del egipcio pꜣ-dj-pꜣ-Rꜥ, «aquel a quien Ra ha dado» (Schipper, 2019). El nombre egipcio está documentado en una estela funeraria conservada en el Museo Egipcio de El Cairo, atribuida a la XXI dinastía (c. 1070–945 a. C.).
 
 ### Referencias
 
@@ -106,6 +114,7 @@ Gn 37:36 y 39:1–20.
 - [Schipper, B. U. (2019). *The Egyptian Background of the Joseph Story*](../../../docs/bibliografia/index.html#bib-schipper-2019-egyptian-background)
 - [The Joseph Story between Egypt and Israel, estudios sobre los nombres egipcios](https://access.archive-ouverte.unige.ch/access/metadata/0ce046b0-0cd5-4482-bb78-73e368c25709/download#page=155)
 - [Léxico hebreo, H6318](https://biblehub.com/hebrew/6318.htm)
+- [*The Joseph Narrative (Genesis 37, 39–50)*, estela de El Cairo](https://biblearchaeology.org/research-articles/the-joseph-narrative-genesis-37-39-50/)
 
 ### Menciones bíblicas
 

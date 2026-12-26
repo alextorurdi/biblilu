@@ -1,12 +1,12 @@
 {
   "base": "7d21528925a5ea21b9a513d15c4278fb53a21852",
-  "estado": "propuesto",
+  "estado": "decisiones de Checklist aplicadas al candidato editorial",
   "control": {
     "fichas": 7,
     "menciones": 103,
     "retornos": 99,
     "arboles": 8,
-    "identificaciones": 2
+    "identificaciones": 3
   },
   "fichas": [
     {
@@ -22,7 +22,9 @@
       "fuentes": [
         "BES 2026, Gn 12, 37 y 39–50.",
         "[Encyclopaedia Britannica, «Pharaoh», en *Ancient Egypt: Government and Society*](https://packs.eb.com.au/hss/custom/download/pack/pdf/306661#page=178)",
-        "[Léxico hebreo, H6547](https://biblehub.com/hebrew/6547.htm)"
+        "[Léxico hebreo, H6547](https://biblehub.com/hebrew/6547.htm)",
+        "[Museo de Israel, *Egypt and Canaan in the Genesis-Exodus Narratives*](https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf#page=1)",
+        "[Israel, Egypt, and Canaan, Religious Studies Center](https://rsc.byu.edu/creation-sinai/israel-egypt-canaan)"
       ],
       "menciones": [
         "Gn 12:15",
@@ -168,7 +170,8 @@
         "genesis/50/index.html#gn-50-4",
         "genesis/50/index.html#gn-50-6",
         "genesis/50/index.html#gn-50-7"
-      ]
+      ],
+      "identificacionPersonal": "Se han propuesto distintas identificaciones históricas para ambos gobernantes. Algunas reconstrucciones sitúan el episodio de Abraham durante el Reino Medio de Egipto, mientras que otras relacionan la historia de José con el Segundo Periodo Intermedio y el dominio de los hicsos, gobernantes de origen asiático que controlaron parte de Egipto. Sin embargo, el texto bíblico no ofrece información suficiente para identificar a estos faraones con monarcas históricos concretos. Tampoco existe consenso académico sobre la cronología precisa de los acontecimientos narrados."
     },
     {
       "codigo": "RON-03h.2b",
@@ -176,16 +179,17 @@
       "titulo": "Potifar",
       "subtitulo": "pōṭīp̄ar",
       "inicio": "Alto funcionario egipcio del faraón que compró a José y le confió la administración de su casa (Gn 37:36 y 39:1–6).",
-      "familia": "Su esposa, cuyo nombre se desconoce, acusó a José ante los criados y después ante su marido (Gn 39:13–18).",
+      "familia": "El relato menciona a su mujer, sin indicar su nombre.",
       "arbol": [],
       "hechos": "Al ver que el Señor hacía prosperar cuanto emprendía José, Potifar lo nombró su ayudante personal y le encargó todos sus bienes. Desde entonces solo se ocupaba de lo que comía (Gn 39:2–6).\n\nLa esposa de Potifar insistía en que José se acostara con ella. Un día lo agarró por la ropa y él huyó, dejando la prenda en sus manos. Ella la mostró como prueba de que José había intentado abusar de ella. Al oír la acusación, Potifar se enfureció y envió a José a la cárcel donde estaban los prisioneros del rey (Gn 39:7–20).",
-      "etimologia": "El nombre *pōṭīp̄ar* suele interpretarse como una forma abreviada del nombre egipcio que también aparece en Génesis como Potifera. Su significado sería «aquel a quien Ra ha dado».",
+      "etimologia": "Del hebreo פּוֹטִיפַר (pôṭîp̄ar), probablemente forma abreviada de Potifera, procedente del egipcio pꜣ-dj-pꜣ-Rꜥ, «aquel a quien Ra ha dado» (Schipper, 2019). El nombre egipcio está documentado en una estela funeraria conservada en el Museo Egipcio de El Cairo, atribuida a la XXI dinastía (c. 1070–945 a. C.).",
       "referencias": "Gn 37:36 y 39:1–20.",
       "fuentes": [
         "BES 2026, Gn 37:36 y 39:1–20.",
         "[Schipper, B. U. (2019). *The Egyptian Background of the Joseph Story*](../../../docs/bibliografia/index.html#bib-schipper-2019-egyptian-background)",
         "[The Joseph Story between Egypt and Israel, estudios sobre los nombres egipcios](https://access.archive-ouverte.unige.ch/access/metadata/0ce046b0-0cd5-4482-bb78-73e368c25709/download#page=155)",
-        "[Léxico hebreo, H6318](https://biblehub.com/hebrew/6318.htm)"
+        "[Léxico hebreo, H6318](https://biblehub.com/hebrew/6318.htm)",
+        "[*The Joseph Narrative (Genesis 37, 39–50)*, estela de El Cairo](https://biblearchaeology.org/research-articles/the-joseph-narrative-genesis-37-39-50/)"
       ],
       "menciones": [
         "Gn 37:36",
@@ -380,5 +384,101 @@
       ]
     }
   ],
-  "retornosPropuestos": {}
+  "retornosPropuestos": {},
+  "checklist": {
+    "archivo": "Checklist.csv",
+    "revision": "b0d5dd92d5c7eae1e3ee88f5095959be2d27740c",
+    "fecha": "2026-12-26",
+    "columnas": [
+      "Introducción",
+      "Relaciones Familiares",
+      "Hechos Bíblicos",
+      "Identificación",
+      "Etimología"
+    ],
+    "recuento": {
+      "X": 4,
+      "O": 31
+    },
+    "filas": [
+      {
+        "id": "onomastico/faraon",
+        "ficha": "Faraón",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "X",
+          "O"
+        ]
+      },
+      {
+        "id": "onomastico/potifar",
+        "ficha": "Potifar",
+        "marcas": [
+          "O",
+          "X",
+          "O",
+          "X",
+          "X"
+        ]
+      },
+      {
+        "id": "onomastico/potifera",
+        "ficha": "Potifera",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "id": "onomastico/asenat",
+        "ficha": "Asenat",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "id": "onomastico/manases",
+        "ficha": "Manasés",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "id": "onomastico/efrain",
+        "ficha": "Efraín",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      {
+        "id": "onomastico/maquir",
+        "ficha": "Maquir",
+        "marcas": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      }
+    ],
+    "excepcion": "Faraón conserva también el epígrafe de Identificación por decisión expresa del editor."
+  }
 }
