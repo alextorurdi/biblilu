@@ -1,6 +1,6 @@
 # RON-07a–c · Consolidación y prepublicación
 
-26 de diciembre de 2026 · Candidato preparado. Pendiente de autorización expresa de publicación.
+26 de diciembre de 2026 · Candidato preparado. Publicación autorizada y completada en [RON-07d](ron07d.md).
 
 ## RON-07a · Alcance
 
@@ -16,8 +16,8 @@ La rama principal en `324498f96d501d496434483ef412c3f367f8efef` y la base editor
 
 ## RON-07c · Decisión de publicación
 
-No quedan propuestas editoriales pendientes. La sincronización de las 92 referencias a notas y la desambiguación de enlaces familiares están incluidas en el candidato. El sitio público no se ha modificado. Siguen vigentes las limitaciones de consulta documental de [RON-05d](../ron05/ron05d.md) y de inspección de imágenes de RON-06b.
+No quedan propuestas editoriales pendientes. La sincronización de las 92 referencias a notas y la desambiguación de enlaces familiares están incluidas en el candidato. Al término de RON-07c, el sitio público seguía sin cambios. Siguen vigentes las limitaciones de consulta documental de [RON-05d](../ron05/ron05d.md) y de inspección de imágenes de RON-06b.
 
-## RON-07d · Pendiente
+## RON-07d · Cerrado
 
-Tras la autorización expresa, volver a comparar la base y el manifiesto, integrar únicamente los archivos del candidato, verificar el despliegue y comprobar la web pública antes del cierre definitivo. La revisión de main indicada arriba permite identificar el estado previo a esta operación.
+[Acta de publicación y cierre definitivo](ron07d.md)
