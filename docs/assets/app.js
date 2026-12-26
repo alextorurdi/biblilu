@@ -21,6 +21,7 @@
       if(object?.transliteration){const sub=document.createElement('span');sub.className='object-title-secondary';sub.textContent=object.transliteration;title.append(sub);}
       if(living?.transliteration||living?.qualifier){const sub=document.createElement('span');sub.className='living-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';if(living.transliteration)sub.style.fontStyle='italic';sub.textContent=living.transliteration||'('+living.qualifier+')';title.append(sub);}
       if(instrument?.transliteration){const sub=document.createElement('span');sub.className='instrument-title-secondary';sub.textContent=instrument.transliteration;title.append(sub);}
+      if(entry.onomastico_modal){const sub=document.createElement('span');sub.className='place-secondary';sub.lang='he-Latn';sub.textContent=entry.onomastico_modal.subtitulo;title.append(sub)}
       const place=entry.place_modal;
       if(place?.subtitle){const sub=document.createElement('span');sub.className='place-secondary';sub.textContent=place.subtitle;title.append(sub);}
       const paragraphs=place?place.paragraphs:instrument?instrument.paragraphs:living?living.paragraphs:object?object.paragraphs:material?material.paragraphs:[entry.body];
@@ -53,7 +54,19 @@
         const a=document.createElement('a');a.href=base+'apendices/atlas-pueblos/index.html#pueblo='+encodeURIComponent(tribe?.canonical||link.dataset.entry);
         a.textContent=tribe?.atlas_label||'Mostrar ubicación o estado de identificación ↗';group.append(a);content.append(group);
       }
-      if(link.dataset.entry.startsWith('onomastico/')){
+      if(entry.onomastico_modal){
+        const rutas=entry.onomastico_modal.arbol;
+        if(rutas.length){
+          const group=document.createElement('div');group.className='genealogy-person-links';
+          const heading=document.createElement('strong');heading.textContent='Árboles genealógicos';group.append(heading);
+          for(const ruta of rutas){
+            const section=ruta.split('lamina=')[1],a=document.createElement('a');
+            a.className='genealogy-person-link';a.href=base+'apendices/genealogias/index.html#'+ruta;
+            a.textContent=(section==='general'?'Árbol general':section==='horeos'?'Horeos':'Lámina '+section)+' ↗';group.append(a)
+          }
+          content.append(group)
+        }
+      }else if(link.dataset.entry.startsWith('onomastico/')){
         const slug=link.dataset.entry.split('/')[1];
         fetch(base+'assets/genealogias/enlaces.json').then(r=>{if(!r.ok)throw Error('enlaces');return r.json()}).then(map=>{
           const person=map.entry_to_person&&map.entry_to_person[slug];
@@ -199,7 +212,7 @@
    }
   }
   const id=match&&links[match[1]];
-  if(entry&&id){
+  if(entry&&id&&!document.querySelector(".entry-body[data-ron]")){
     entry.querySelectorAll('.genealogy-person-link,.genealogy-person-links').forEach(a=>a.remove());
     const sheets=(map.person_to_sheets||{})[id]||['general'];
     const group=document.createElement('div');group.className='genealogy-person-links';
@@ -423,7 +436,7 @@
  if(!entry||!location.pathname.includes('/apendices/onomastico/'))return;
  const base=document.body.dataset.base||'';
  fetch(base+'assets/genealogias/familiares.json').then(r=>r.json()).then(names=>{
-   const canon=Object.entries(names).filter(([name])=>name!=='Varona').sort((a,b)=>b[0].length-a[0].length);
+   const canon=Object.entries(names).filter(([name])=>!['Varona','Zera','Zohar','Hadar'].includes(name)).sort((a,b)=>b[0].length-a[0].length);
    const expr=new RegExp('(?<![\\p{L}\\p{N}])('+canon.map(([s])=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}])','gu');
    const slug=location.pathname.match(/\/onomastico\/([^/]+)\//)?.[1];
    const head=Array.from(entry.querySelectorAll('h2')).find(x=>x.textContent.trim()==='Relaciones familiares');
