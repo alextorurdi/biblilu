@@ -1,0 +1,114 @@
+name: P5 seleccion documental ampliada
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-museos.yml'
+permissions:
+  contents: read
+jobs:
+  recursos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar Commons y Met Open Access
+        run: |
+          mkdir -p "$RUNNER_TEMP/p5-museos"
+          python3 - <<'PY'
+          import json, os, re, html, time, concurrent.futures
+          from pathlib import Path
+          from urllib.request import urlopen, Request
+          from urllib.parse import urlencode
+          p=Path(os.environ['RUNNER_TEMP'])/'p5-museos'
+          def get(url):
+              with urlopen(Request(url,headers={'User-Agent':'BIBLILU editorial review/1.0 (https://github.com/alextorurdi/biblilu)'}),timeout=18) as r:return json.load(r)
+          def clean(t):return html.unescape(re.sub(r'<[^>]+>',' ',t or '')).strip()
+          commons={
+          'materiales/aceite':'intitle:"olive oil"',
+          'materiales/agua':'intitle:"water surface"',
+          'materiales/balsamo':'intitle:"mastic resin"',
+          'materiales/leche':'intitle:"goat milk"',
+          'materiales/mirra':'intitle:myrrh',
+          'materiales/piel-animal':'intitle:hide leather',
+          'materiales/polvo':'intitle:"dust soil" OR intitle:"dry soil"',
+          'materiales/sangre':'intitle:"blood drop" OR intitle:"blood sample"',
+          'materiales/vino':'intitle:"red wine"',
+          'objetos/cabana':'intitle:"reed hut" OR intitle:"reed house"',
+          'objetos/cilicio':'intitle:sackcloth OR intitle:"goat hair fabric"',
+          'objetos/estela':'intitle:stele Israel OR intitle:stela Jordan',
+          'objetos/majano':'intitle:cairn Israel OR intitle:cairn Jordan',
+          'objetos/manto':'intitle:cloak Egypt OR intitle:mantle textile',
+          'objetos/sello-y-cordon':'intitle:"cylinder seal"',
+          'objetos/terafin':'intitle:"Judean pillar figurine" OR intitle:teraphim',
+          'objetos/tumba':'intitle:"rock-cut tomb" Israel',
+          'objetos/velo':'intitle:veil Egypt textile',
+          'objetos/yugo':'intitle:yoke oxen',
+          'instrumentos/tof':'intitle:"frame drum"',
+          'animales/caballo':'intitle:horse incategory:"Equus ferus caballus"',
+          'animales/almendro':'intitle:"Prunus dulcis" OR intitle:"almond tree"',
+          'animales/leon':'intitle:"Asiatic lion"',
+          }
+          met={'objetos/anillo':'signet ring','objetos/arco-y-flechas':'bow','objetos/aretes':'earrings','objetos/baston':'walking stick','objetos/cama':'bed','objetos/canasta':'basket','objetos/carro':'chariot','objetos/cetro':'scepter','objetos/copa':'cup','objetos/espada':'sword','objetos/estela':'stela','objetos/idolo':'figurine','objetos/manto':'shawl','objetos/mesa':'table','objetos/saco':'bag','objetos/sello-y-cordon':'cylinder seal','objetos/terafin':'Judean figurine','objetos/tumba':'tomb model','objetos/tunica':'tunic','objetos/velo':'veil','objetos/yugo':'yoke','instrumentos/tof':'drum','materiales/perfume':'perfume vessel'}
+          rows=[]
+          exact={'objetos/cabana':['File:Sumerian Reed Mudhif.jpg','File:Mudhif Reception Hall (30943793762).jpg','File:مضيف قصب سومري Sumerian Reed Mudhif.jpg'],'objetos/estela':['File:Monoliths at gezer.jpg','File:Standing Stones at Gezer B (5759253530).jpg'],'objetos/terafin':['File:Nude female figure (Judean pillar figurine) MET DP-42289-001.jpg']}
+          for eid,term in commons.items():
+              try:
+                  q={'action':'query','format':'json','generator':'search','gsrsearch':term+' filetype:bitmap','gsrnamespace':6,'gsrlimit':16,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':500}
+                  if eid in exact:
+                      q={k:v for k,v in q.items() if k not in ('generator','gsrsearch','gsrnamespace','gsrlimit')}
+                      q['titles']='|'.join(exact[eid]);q['redirects']=1
+                  data=get('https://commons.wikimedia.org/w/api.php?'+urlencode(q))
+                  if 'error' in data:raise ValueError(str(data['error']))
+                  result=[]
+                  for page in data.get('query',{}).get('pages',{}).values():
+                      i=page.get('imageinfo',[{}])[0]; m=i.get('extmetadata',{})
+                      val=lambda k:clean(m.get(k,{}).get('value',''))
+                      lic=val('LicenseShortName')
+                      if not (lic in ('CC0','Public domain') or re.fullmatch(r'CC BY(?:-SA)? [234]\.\d',lic)):continue
+                      if i.get('width',0)<500 or i.get('height',0)<350 or not i.get('thumburl'):continue
+                      if lic not in ('CC0','Public domain') and (not val('LicenseUrl') or not val('Artist')):continue
+                      result.append({'title':page['title'],'source':i.get('descriptionurl'),'license':lic,'license_url':val('LicenseUrl'),'author':val('Artist'),'thumb':i.get('thumburl'),'image':i.get('url'),'description':val('ImageDescription')[:700]})
+                  result.sort(key=lambda x:(0 if x['license']=='CC0' else 1 if x['license']=='Public domain' else 2 if x['license'].startswith('CC BY ') else 3))
+                  rows.append({'id':eid,'query':term,'provider':'Commons','candidates':result[:4]})
+                  print('FICHA',eid,'Commons',len(result[:4]),flush=True)
+                  for a in result[:4]:print('CANDIDATO',json.dumps({'id':eid,**{k:a[k] for k in ['title','source','license','license_url','author','thumb']}},ensure_ascii=False),flush=True)
+              except Exception as e:print('ERROR',eid,'Commons',str(e),flush=True)
+              time.sleep(.4)
+          api='https://collectionapi.metmuseum.org/public/collection/v1/'
+          for eid,term in met.items():
+              try:
+                  ids=get(api.replace('/v1/','/v1.1/')+'search?'+urlencode({'hasImages':'true','title':'true','dateBegin':-3500,'dateEnd':500,'limit':20,'departmentId':10 if eid not in ('objetos/sello-y-cordon','objetos/terafin','objetos/espada','objetos/yugo') else 3,'q':term})).get('objectIDs') or []
+                  result=[]
+                  for oid in ids[:12]:
+                      try:
+                          x=get(api+'objects/'+str(oid))
+                          if not (x.get('isPublicDomain') and x.get('primaryImageSmall') and x.get('objectBeginDate',9999)<=500):continue
+                          result.append({'title':x['title'],'source':x['objectURL'],'license':'CC0','license_url':'https://www.metmuseum.org/policies/image-resources','author':'The Metropolitan Museum of Art, Open Access','thumb':x['primaryImageSmall'],'image':x['primaryImage'],'date':x.get('objectDate'),'culture':x.get('culture'),'medium':x.get('medium'),'accession':x.get('accessionNumber'),'department':x.get('department'),'object_name':x.get('objectName')})
+                          if len(result)==3:break
+                      except Exception:pass
+                      time.sleep(.15)
+                  rows.append({'id':eid,'query':term,'provider':'Met','candidates':result})
+                  print('FICHA',eid,'Met',len(result),flush=True)
+                  for a in result:print('CANDIDATO',json.dumps({'id':eid,**{k:a[k] for k in ['title','source','license','license_url','author','thumb','date','culture','accession','object_name']}},ensure_ascii=False),flush=True)
+              except Exception as e:print('ERROR',eid,'Met',str(e),flush=True)
+          (p/'candidatos-ampliados.json').write_text(json.dumps({'estado':'no_seleccionados','registros':rows},ensure_ascii=False,indent=2))
+          e=html.escape
+          blocks=[]
+          for row in rows:
+              if not row['candidates']:continue
+              cards=[]
+              for x in row['candidates']:
+                  description=' · '.join(str(x.get(k) or '') for k in ('date','culture','medium','accession'))
+                  cards.append(f'<figure><a href="{e(x["source"])}"><img loading="lazy" src="{e(x["thumb"])}" alt="{e(x["title"])}"></a><figcaption><b>{e(x["title"])}</b><p>{e(description)}</p><p>{e(x["author"])} · <a href="{e(x["license_url"] or x["source"])}">{e(x["license"])}</a></p></figcaption></figure>')
+              blocks.append(f'<section><h2>{e(row["id"])} · {e(row["provider"])}</h2><div class="grid">{"".join(cards)}</div></section>')
+          (p/'galeria.html').write_text('<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>BIBLILU · P5 candidatos</title><style>body{font:16px Arial,sans-serif;background:#f7f5ef;color:#293d32;padding:24px}h1,h2{font-family:Georgia,serif}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}figure{margin:0;background:#fff;padding:12px;border:1px solid #d6d1c3}img{width:100%;height:220px;object-fit:contain}figcaption{overflow-wrap:anywhere}section{margin:24px 0}a{color:#284b3d}</style><h1>BIBLILU · Galería de revisión P5</h1><p>Preselección automática; no constituye validación del objeto, especie, fecha ni identificación bíblica. Abrir cada fuente antes de aprobar. Las miniaturas se cargan desde la fuente externa.</p>'+''.join(blocks)+'</html>',encoding='utf-8')
+          print('RESUMEN',len(rows),'consultas',len({r['id'] for r in rows if r['candidates']}),'fichas con resultados',sum(len(r['candidates']) for r in rows),'candidatos',flush=True)
+          PY
+      - run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p5-galeria-revision
+          path: ${{ runner.temp }}/p5-museos
+          retention-days: 7
