@@ -1,0 +1,77 @@
+name: P5 complementos de cierre
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/revision-p5-cierre-documental.yml']
+permissions:
+  contents: read
+jobs:
+  complementos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar Polvo y congelar geometrías
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install Pillow shapely
+          "$RUNNER_TEMP/venv/bin/python" - <<'PY'
+          import sys,os,json,hashlib,html
+          from pathlib import Path
+          from io import BytesIO
+          from PIL import Image,ImageOps
+          from shapely.geometry import shape,box,mapping
+          from shapely.ops import unary_union
+          sys.path.insert(0,'scripts')
+          import build_genesis_p5_galeria as gallery
+          import build_genesis_p5_cartografia as cart
+          out=Path(os.environ['RUNNER_TEMP'])/'p5-complementos'
+          out.mkdir()
+          r=gallery.verify({'id':'materiales/polvo','proveedor':'commons','archivo':'File:Dust cloud (2490809207).jpg'})
+          img=ImageOps.exif_transpose(Image.open(BytesIO(gallery.fetch(r['url_revision'])))).convert('RGB')
+          img.thumbnail((800,800))
+          img.save(out/'polvo.png')
+          r.update(id='materiales/polvo',archivo_revision='polvo.png',dimensiones_revision=list(img.size),sha256_revision=hashlib.sha256((out/'polvo.png').read_bytes()).hexdigest(),nota='Polvo mineral suspendido en el aire, fotografía moderna. No representa un paisaje bíblico.')
+          (out/'polvo.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print('POLVO',json.dumps(r,ensure_ascii=False),flush=True)
+          cart.get_rivers(out)
+          rios=json.loads((out/'rios-modernos-propuestos.geojson').read_text())
+          assert len(rios['features'])==2
+          for f in rios['features']:
+              print('GEOMETRIA',json.dumps(f,ensure_ascii=False,separators=(',',':')),flush=True)
+          # Base vectorial de detalle: costas y lagos, no un relieve inventado.
+          base='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/'
+          bounds=box(24,21,56,44)
+          layers=[]
+          for layer in ('land','lakes'):
+              obj=cart.fetch(base+'ne_10m_'+layer+'.geojson')
+              shapes=[]
+              for f in obj['features']:
+                  g=shape(f['geometry'])
+                  if g.intersects(bounds):
+                      h=g.intersection(bounds).simplify(.001,preserve_topology=True)
+                      if not h.is_empty:shapes.append(h)
+              merged=unary_union(shapes)
+              layers.append({'type':'Feature','properties':{'layer':layer,'source':base+'ne_10m_'+layer+'.geojson','license':'public domain'},'geometry':mapping(merged)})
+          (out/'base-vectorial.geojson').write_text(json.dumps({'type':'FeatureCollection','features':layers},ensure_ascii=False,separators=(',',':')))
+          # Render local SVG: the same equirectangular coordinates as atlas.
+          def ring(c):
+              return 'M'+' L'.join(f'{(x-24)*40:.3f},{(44-y)*40:.3f}' for x,y,*_ in c)+' Z'
+          def path(g):
+              if g['type']=='Polygon':return ' '.join(ring(c) for c in g['coordinates'])
+              if g['type']=='MultiPolygon':return ' '.join(ring(c) for p in g['coordinates'] for c in p)
+              raise ValueError(g['type'])
+          svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920"><title>Base de referencia vectorial moderna. Natural Earth, dominio público.</title><rect width="1280" height="920" fill="#d8e9ef"/>'
+          for f in layers:
+              svg+='<path fill-rule="evenodd" fill="'+('#f2ebd9' if f['properties']['layer']=='land' else '#d8e9ef')+'" stroke="#a0afa9" stroke-width=".3" d="'+path(f['geometry'])+'"/>'
+          svg+='</svg>'
+          (out/'base-vectorial.svg').write_text(svg)
+          print('BASE_VECTORIAL',len(svg),'bytes',flush=True)
+          PY
+      - name: Preservar publicación
+        run: git diff --exit-code -- data docs assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p5-complementos-cierre
+          path: ${{ runner.temp }}/p5-complementos
+          retention-days: 14
