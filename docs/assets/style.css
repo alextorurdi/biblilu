@@ -555,3 +555,31 @@
 
 .entry-row.onomastico .place-secondary{display:inline-block;margin:0 0 0 .45em;font-size:.86em}
 .entry-body[data-ron]{overflow-wrap:anywhere}
+
+/* Fichas de los apéndices */
+article.entry .het {
+  color: inherit;
+  border-block-start: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 28%, transparent);
+  margin: 1.3rem 0 0;
+  padding: .35rem 0;
+  overflow-wrap: anywhere;
+}
+article.entry .het + .het { margin-top: 0 }
+article.entry .het > summary {
+  display: list-item;
+  cursor: pointer;
+  font: 500 1.35rem/1.35 Georgia, serif;
+  color: inherit;
+  padding: .65rem .15rem;
+}
+article.entry .het > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px }
+article.entry .het h3 { font: bold 1.05rem/1.45 Georgia, serif; margin: .85rem 0 .35rem; color: inherit }
+article.entry .het p, article.entry .het ul { margin-block: .4rem 1rem }
+article.entry .het ul { padding-inline-start: 1.35em }
+@media print {
+  article.entry .het { break-inside: auto }
+  article.entry .het > summary { list-style: none; break-after: avoid }
+  article.entry .het > summary::marker { content: "" }
+  article.entry .het h3 { break-after: avoid }
+}
