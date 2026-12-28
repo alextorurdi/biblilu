@@ -1,0 +1,33 @@
+name: Revision P5 GEN 01
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p5-gen-01.yml'
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/consolidate_genesis_p4.py
+      - run: python3 scripts/build_genesis_p4.py --dossiers --output "$RUNNER_TEMP/biblilu-p5-gen01"
+      - run: python3 scripts/check_genesis_p4.py --preview "$RUNNER_TEMP/biblilu-p5-gen01" --write
+      - name: Verificar genealogia
+        run: |
+          python3 - <<'PY'
+          import json, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p = Path('editorial/p5-genesis-25-50')
+          g = json.loads((p/'genealogias-propuestas.json').read_text())
+          h = g['laminas'][0]
+          ids = [n.attrib['data-entry'] for n in ET.parse(p/'horeos.svg').iter() if 'data-entry' in n.attrib]
+          assert len(ids) == len(set(ids)) == 29
+          assert 'onomastico/dison-hijo-de-ana' in ids
+          assert {r['hacia'] for r in h['relaciones'] if r['desde']=='onomastico/dison-hijo-de-seir' and r['ref']=='Gn 36:26'} == {'onomastico/'+x for x in ('hemdan','esban','itran','queran')}
+          assert len(g['laminas']) == 1 and len(g['laminas_descartadas']) == 2
+          print('Genealogia P5-GEN-01 OK')
+          PY
+      - run: git diff --exit-code -- data docs assets
