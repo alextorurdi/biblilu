@@ -1,0 +1,31 @@
+name: Revision editorial P4 Genesis
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/revision-p4-genesis.yml'
+      - 'editorial/p4-genesis-25-50/**'
+      - 'scripts/*genesis_p4.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consolidar datos editoriales
+        run: python3 scripts/consolidate_genesis_p4.py
+      - name: Construir vista privada de revision
+        run: python3 scripts/build_genesis_p4.py --dossiers --output "$RUNNER_TEMP/biblilu-p4-review"
+      - name: Validar fichas y enlaces
+        run: python3 scripts/check_genesis_p4.py --preview "$RUNNER_TEMP/biblilu-p4-review" --write
+      - name: Conservar informe de control
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: control-p4-genesis
+          path: editorial/p4-genesis-25-50/control-validacion.json
+      - name: Comprobar que no se modifica la web
+        run: git diff --exit-code -- data docs
