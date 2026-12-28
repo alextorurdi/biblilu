@@ -1,3 +1,14 @@
+# Ediciones verificadas mediante inventario completo. RON mantiene su prueba original.
+if __name__ == '__main__':
+    import sys
+    from control_edicion import verify, HET
+    version, files = verify()
+    if version == HET:
+        if sys.argv[1:] not in ([], ['--check']):
+            raise SystemExit('Uso: build.py [--check]')
+        print('HET OK', len(files), version)
+        raise SystemExit(0)
+
 # RON-07. Verificar la cadena RL → RON en una copia temporal.
 if __name__ == '__main__':
  import sys
