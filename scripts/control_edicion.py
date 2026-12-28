@@ -1,0 +1,30 @@
+"""Verifica los bytes de la edición antes de consultar el despliegue."""
+from pathlib import Path
+import hashlib
+import json
+
+ROOT = Path(__file__).resolve().parents[1]
+RON = "697973379b380053e0ec2ad427b8576cb8ee56c21e899f7d02b240b876681b1f"
+HET = "afb8cb656d4722bd1ec5f032d7f68c0211af2896d7b3e99305050601bd35c951"
+DATA = "9ba84719eaac1982320b34f7e0ed9185c715c292c1aeaa63ca9f3824c5632644"
+
+def inventory(folder):
+    result = {}
+    for path in folder.rglob("*"):
+        if path.is_symlink():
+            raise ValueError(f"Enlace simbólico en {path}")
+        if path.is_file():
+            result[path.relative_to(folder).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+    return result
+
+def digest(files):
+    return hashlib.sha256(json.dumps(files, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+def verify():
+    if digest(inventory(ROOT/"data")) != DATA:
+        raise ValueError("Ha cambiado data")
+    files = inventory(ROOT/"docs")
+    version = digest(files)
+    if version not in (RON, HET):
+        raise ValueError("Inventario de docs sin certificar")
+    return version, files
