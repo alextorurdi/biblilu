@@ -1,0 +1,54 @@
+name: P5 archivo permanente de imágenes aprobadas
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/archivo-p5-aprobado.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archivar:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'archivo-p5-aprobado-20261130'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: archivo-p5-aprobado-20261130
+      - name: Recuperar artefactos originales aprobados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/p5-inputs"
+          for id in 15360220884 15368215689 15370736124; do
+            mkdir "$RUNNER_TEMP/p5-inputs/$id"
+            gh api "/repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$RUNNER_TEMP/p5-inputs/$id"
+          done
+      - name: Guardar imágenes y atribuciones en directorio editorial
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          p=Path('editorial/p5-genesis-25-50')
+          j=json.loads((p/'seleccion-visual-propuesta.json').read_text())
+          assert j['estado']=='aprobada_editorialmente_no_publicada'
+          out=p/'archivo-aprobado'
+          out.mkdir(exist_ok=False)
+          for i,r in enumerate(j['registros'],1):
+              src=Path(os.environ['RUNNER_TEMP'])/'p5-inputs'/str(r['artefacto_origen'])/r['archivo_revision']
+              assert hashlib.sha256(src.read_bytes()).hexdigest()==r['sha256_revision']
+              dest=out/r['id']/(str(i).zfill(2)+'.png')
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copyfile(src,dest)
+              r['archivo_permanente']=str(dest)
+          assert len(list(out.rglob('*.png')))==54
+          (out/'atribuciones.json').write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          print('ARCHIVO OK: 54 imágenes, 52 fichas, SHA256 idénticos')
+          PY
+          git add editorial/p5-genesis-25-50/archivo-aprobado
+          git diff --cached --exit-code -- data docs assets
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "P5: archivar los 54 recursos aprobados con atribuciones"
+          git push origin HEAD:refs/heads/archivo-p5-aprobado-20261130
+          git rev-parse HEAD
