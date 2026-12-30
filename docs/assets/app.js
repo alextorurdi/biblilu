@@ -9,11 +9,11 @@
     event.preventDefault();
     const request=++requestSerial;
     try{
-      entriesPromise ||= fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
+      if (!entriesPromise) entriesPromise = fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
       const entry=(await entriesPromise)[link.dataset.entry==='lugares/tigris'?'lugares/hidekel':link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
       const tribe=entry.tribe_modal, material=entry.material_modal, object=entry.object_modal, living=entry.living_modal, instrument=link.dataset.entry.startsWith('instrumentos/')?entry.instrument_modal:null;
       modalOrigin=link;
-      const content=document.querySelector('#dialog-content');content.replaceChildren();
+      const content=document.querySelector('#dialog-content');content.textContent='';
       const cat=document.createElement('p');cat.className='eyebrow';cat.textContent=entry.category;
       const title=document.createElement('h2');title.id='dialog-title';title.textContent=instrument?instrument.name:living?living.name:object?object.name:material?material.name:tribe?tribe.name:entry.title;
       if(tribe?.transliteration){const sub=document.createElement('span');sub.className='tribe-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.textContent=tribe.transliteration;title.append(sub);}
@@ -99,7 +99,7 @@
   const trigger=e.target.closest('a[data-note]');if(!trigger||!dialog||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   const note=document.getElementById('fn-'+trigger.dataset.note);if(!note)return;e.preventDefault();origin=trigger;
   document.getElementById('note-dialog-title').textContent='Nota '+trigger.dataset.note;
-  const area=document.getElementById('note-dialog-content');area.replaceChildren();area.append(note.querySelector('div').cloneNode(true));
+  const area=document.getElementById('note-dialog-content');area.textContent='';area.append(note.querySelector('div').cloneNode(true));
   dialog.showModal();dialog.querySelector('.close').focus();
  });
  dialog?.querySelector('.close')?.addEventListener('click',()=>dialog.close());
