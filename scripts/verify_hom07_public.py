@@ -8,13 +8,16 @@ R=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument('--preflight',action='store_true')
 args=parser.parse_args()
-from control_edicion import verify, HET
+from control_edicion import verify, R5, EDICIONES
 version, inventory = verify()
-edition = "HET" if version == HET else "RON"
+edition = EDICIONES[version]
 paths = {k:v for k,v in inventory.items() if k != '.nojekyll'}
 sentinels = ['assets/app.js','assets/style.css','assets/tentacion.webp',
              'apendices/objetos/yugo/index.html','apendices/onomastico/cain/index.html',
              'apendices/mapas/index.html','genesis/27/index.html']
+if version == R5:
+    sentinels.extend(['apendices/animales/index.html', 'apendices/alimentos/index.html',
+                      'apendices/extraordinarios/index.html', 'assets/animales/abeja.webp'])
 if args.preflight:
     print(edition, 'PREFLIGHT OK', len(paths))
     raise SystemExit(0)

@@ -6,6 +6,9 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 RON = "697973379b380053e0ec2ad427b8576cb8ee56c21e899f7d02b240b876681b1f"
 HET = "afb8cb656d4722bd1ec5f032d7f68c0211af2896d7b3e99305050601bd35c951"
+# Fauna y flora R5 · origen 8bfad2905dd354281f6996af53e150df0e2ca4e4
+R5 = "dd1ec235b1a944e5b02371c63ca7ef3e689c50310b032f2b214cdb206c8f146d"
+EDICIONES = {RON: "RON", HET: "HET", R5: "R5"}
 DATA = "9ba84719eaac1982320b34f7e0ed9185c715c292c1aeaa63ca9f3824c5632644"
 
 def inventory(folder):
@@ -25,6 +28,6 @@ def verify():
         raise ValueError("Ha cambiado data")
     files = inventory(ROOT/"docs")
     version = digest(files)
-    if version not in (RON, HET):
+    if version not in EDICIONES:
         raise ValueError("Inventario de docs sin certificar")
     return version, files
