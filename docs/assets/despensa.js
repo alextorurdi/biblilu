@@ -10,16 +10,29 @@
    tab.setAttribute('aria-pressed',visual);
    list.setAttribute('aria-pressed',!visual);
  }
- list.onclick=()=>toggle(false);
+ function setMode(visual){
+   toggle(visual);
+   const url=new URL(location.href);
+   url.hash=visual?'despensa':'';
+   history.replaceState({...history.state,despensa:null},'',url);
+ }
+ list.onclick=()=>setMode(false);
  tab.onclick=()=>{
-   toggle(true);
+   setMode(true);
    if(!host.shadowRoot)mount();
  };
  const saved=history.state?.despensa;
  if(saved && performance.getEntriesByType('navigation')[0]?.type==='back_forward'){
    toggle(true);
    mount(saved);
+ }else if(location.hash==='#despensa'){
+   tab.click();
+   requestAnimationFrame(()=>document.getElementById('modos').scrollIntoView({block:'start'}));
  }
+ window.addEventListener('hashchange',()=>{
+   if(location.hash==='#despensa')tab.click();
+   else if(!location.hash)list.click();
+ });
  function mount(previous){
  const root=host.attachShadow({mode:'open'});
  root.append(document.getElementById('plantilla-despensa').content.cloneNode(true));
