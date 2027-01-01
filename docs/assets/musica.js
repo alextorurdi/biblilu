@@ -51,6 +51,18 @@ function center(k){
 function findView(k,details){
  return groups.findIndex((g,i)=>(i>=4)===details && k in g)
 }
+// El diálogo devuelve el foco al origen, que puede haber quedado lejos del ratón.
+let mouseCard=false;
+document.addEventListener('click',e=>{
+ if(e.isTrusted&&!document.getElementById('entry-dialog').open)mouseCard=e.pointerType==='mouse'&&e.detail>0;
+},true);
+document.getElementById('entry-dialog').addEventListener('close',()=>{
+ if(!mouseCard)return;
+ mouseCard=false;
+ requestAnimationFrame(()=>{
+  if(!document.getElementById('entry-dialog').open&&!scene.querySelector('polygon:hover'))select('');
+ });
+});
 function select(k,move=false){
  if(k && areas[k] && !(k in groups[current]))show(findView(k,current>=4));selected=k;for(const j of keys)el(j).classList.toggle('active',j===k);
  el('status').textContent=k?[data[k].n,data[k].t,data[k].aviso].filter(Boolean).join(' · '):'Toca una vez para identificar y otra para abrir. Con ratón, haz clic.';
@@ -84,6 +96,7 @@ function openCard(k){
 for(const k of keys){
  const p=document.createElementNS(scene.namespaceURI,'polygon');p.id=k;p.setAttribute('points',areas[k]);p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',data[k].n+' '+data[k].t);scene.append(p);
  const b=p.getBBox(),t=document.createElementNS(scene.namespaceURI,'text');t.id='name-'+k;t.textContent=data[k].short||data[k].n;if(t.textContent.length>12)t.classList.add('long');t.setAttribute('x',data[k].xy?.[0]??(b.x+b.width/2));t.setAttribute('y',data[k].xy?.[1]??(b.y+b.height*.55));scene.append(t);
+ p.onpointerleave=e=>{if(e.pointerType==='mouse'&&selected===k)select('')};
  p.onpointermove=e=>{if(e.pointerType==='mouse'&&!e.buttons&&selected!==k&&(e.movementX||e.movementY))select(k)};
  p.onfocus=()=>select(k,!origin&&!document.getElementById('entry-dialog').open);
  p.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();openCard(k)}};
