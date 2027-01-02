@@ -1,9 +1,9 @@
 # Ediciones verificadas mediante inventario completo. RON mantiene su prueba original.
 if __name__ == '__main__':
     import sys
-    from control_edicion import verify, HET, R5, DI_CB, DI_LINK, DI_IM, DI_FF, EDICIONES
+    from control_edicion import verify, HET, R5, DI_CB, DI_LINK, DI_IM, DI_FF, DI_UM, EDICIONES
     version, files = verify()
-    if version in (HET, R5, DI_CB, DI_LINK, DI_IM, DI_FF):
+    if version in (HET, R5, DI_CB, DI_LINK, DI_IM, DI_FF, DI_UM):
         if sys.argv[1:] not in ([], ['--check']):
             raise SystemExit('Uso: build.py [--check]')
         print(EDICIONES[version], 'OK', len(files), version)

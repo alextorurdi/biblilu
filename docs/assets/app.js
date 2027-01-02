@@ -11,20 +11,21 @@
     try{
       if (!entriesPromise) entriesPromise = fetch(base+'assets/entries.json').then(r=>{if(!r.ok)throw Error('fichas');return r.json()});
       const entry=(await entriesPromise)[link.dataset.entry==='lugares/tigris'?'lugares/hidekel':link.dataset.entry];if(request!==requestSerial)return;if(!entry)throw Error('entrada');
-      const tribe=entry.tribe_modal, material=entry.material_modal, object=entry.object_modal, living=entry.living_modal, instrument=link.dataset.entry.startsWith('instrumentos/')?entry.instrument_modal:null;
+      const measure=entry.measure_modal, tribe=entry.tribe_modal, material=entry.material_modal, object=entry.object_modal, living=entry.living_modal, instrument=link.dataset.entry.startsWith('instrumentos/')?entry.instrument_modal:null;
       modalOrigin=link;
       const content=document.querySelector('#dialog-content');content.textContent='';
       const cat=document.createElement('p');cat.className='eyebrow';cat.textContent=entry.category;
-      const title=document.createElement('h2');title.id='dialog-title';title.textContent=instrument?instrument.name:living?living.name:object?object.name:material?material.name:tribe?tribe.name:entry.title;
+      const title=document.createElement('h2');title.id='dialog-title';title.textContent=measure?measure.name:instrument?instrument.name:living?living.name:object?object.name:material?material.name:tribe?tribe.name:entry.title;
       if(tribe?.transliteration){const sub=document.createElement('span');sub.className='tribe-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.textContent=tribe.transliteration;title.append(sub);}
       if(material?.transliteration){const sub=document.createElement('span');sub.className='material-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';sub.style.fontStyle='italic';sub.textContent=material.transliteration;title.append(sub);}
       if(object?.transliteration){const sub=document.createElement('span');sub.className='object-title-secondary';sub.textContent=object.transliteration;title.append(sub);}
       if(living?.transliteration||living?.qualifier){const sub=document.createElement('span');sub.className='living-title-secondary';sub.style.display='block';sub.style.fontSize='.65em';sub.style.fontWeight='normal';if(living.transliteration)sub.style.fontStyle='italic';sub.textContent=living.transliteration||'('+living.qualifier+')';title.append(sub);}
+      if(measure?.transliteration){const sub=document.createElement('span');sub.className='measure-title-secondary';sub.style.cssText='display:block;font-size:.65em;font-weight:normal;font-style:italic';sub.textContent=measure.transliteration;title.append(sub);}
       if(instrument?.transliteration){const sub=document.createElement('span');sub.className='instrument-title-secondary';sub.textContent=instrument.transliteration;title.append(sub);}
       if(entry.onomastico_modal){const sub=document.createElement('span');sub.className='place-secondary';sub.lang='he-Latn';sub.textContent=entry.onomastico_modal.subtitulo;title.append(sub)}
       const place=entry.place_modal;
       if(place?.subtitle){const sub=document.createElement('span');sub.className='place-secondary';sub.textContent=place.subtitle;title.append(sub);}
-      const paragraphs=place?place.paragraphs:instrument?instrument.paragraphs:living?living.paragraphs:object?object.paragraphs:material?material.paragraphs:[entry.body];
+      const paragraphs=measure?measure.paragraphs:place?place.paragraphs:instrument?instrument.paragraphs:living?living.paragraphs:object?object.paragraphs:material?material.paragraphs:[entry.body];
       const texts=paragraphs.map(body=>{const p=document.createElement('p');p.className='dialog-text';p.textContent=body;return p;});
       const full=document.createElement('a');full.href=instrument?base+'apendices/'+instrument.canonical+'/index.html':living?base+'apendices/'+living.canonical+'/index.html':object?base+'apendices/'+object.canonical+'/index.html':material?base+'apendices/'+material.canonical+'/index.html':tribe?base+'apendices/'+tribe.canonical+'/index.html':link.href;full.className='button';full.textContent='Abrir la ficha completa ↗';
       const referralLinks=[];const referral=place?.referral||living?.referral;if(referral){const p=document.createElement('p');p.className='dialog-text';const a=document.createElement('a');a.href=base+'apendices/'+referral.canonical+'/index.html';a.textContent='Ver '+referral.name+' ↗';p.append(a);referralLinks.push(p);}

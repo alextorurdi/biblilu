@@ -8,23 +8,26 @@ R=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument('--preflight',action='store_true')
 args=parser.parse_args()
-from control_edicion import verify, R5, DI_CB, DI_LINK, DI_IM, DI_FF, EDICIONES
+from control_edicion import verify, R5, DI_CB, DI_LINK, DI_IM, DI_FF, DI_UM, EDICIONES
 version, inventory = verify()
 edition = EDICIONES[version]
 paths = {k:v for k,v in inventory.items() if k != '.nojekyll'}
 sentinels = ['assets/app.js','assets/style.css','assets/tentacion.webp',
              'apendices/objetos/yugo/index.html','apendices/onomastico/cain/index.html',
              'apendices/mapas/index.html','genesis/27/index.html']
-if version == DI_FF:
+if version == DI_UM:
+    sentinels.extend(['apendices/medidas/index.html', 'assets/equivalencias.js', 'assets/entries.json',
+                      'apendices/medidas/codo/index.html', 'apendices/medidas/abib/index.html'])
+if version in (DI_FF, DI_UM):
     sentinels.extend(['assets/fauna.js', *[f'assets/lamina-{i:02}.webp' for i in range(1,14)]])
-if version in (DI_IM, DI_FF):
+if version in (DI_IM, DI_FF, DI_UM):
     sentinels.extend(['apendices/instrumentos/index.html', 'assets/musica.js',
                       *[f'assets/musica-{i}.webp' for i in range(9)]])
-if version in (DI_LINK, DI_IM, DI_FF):
+if version in (DI_LINK, DI_IM, DI_FF, DI_UM):
     sentinels.extend(['index.html', 'apendices/index.html'])
-if version in (DI_CB, DI_LINK, DI_IM, DI_FF):
+if version in (DI_CB, DI_LINK, DI_IM, DI_FF, DI_UM):
     sentinels.extend(['assets/despensa.js', *[f'assets/despensa-{i}.webp' for i in range(6)]])
-if version in (R5, DI_CB, DI_LINK, DI_IM, DI_FF):
+if version in (R5, DI_CB, DI_LINK, DI_IM, DI_FF, DI_UM):
     sentinels.extend(['apendices/animales/index.html', 'apendices/alimentos/index.html',
                       'apendices/extraordinarios/index.html', 'assets/animales/abeja.webp'])
 if args.preflight:
